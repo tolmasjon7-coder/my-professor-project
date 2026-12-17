@@ -1,0 +1,2740 @@
+{
+  "topics": [
+    {
+      "id": "education",
+      "title": "Education",
+      "titleUz": "Ta'lim",
+      "category": "task2",
+      "words": [
+        {
+          "word": "academic performance",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "how well a student does in their studies, usually measured by grades and exam results",
+          "uz": "o'zlashtirish darajasi, o'quv natijalari",
+          "collocations": [
+            "improve academic performance",
+            "poor academic performance",
+            "have an impact on academic performance",
+            "a decline in academic performance"
+          ],
+          "example": "Research suggests that students who sleep for at least eight hours a night tend to show better academic performance.",
+          "synonyms": [
+            "academic achievement",
+            "educational outcomes"
+          ]
+        },
+        {
+          "word": "drop out",
+          "pos": "phrasal verb",
+          "stage": 1,
+          "definition": "to leave school, college or university before finishing a course",
+          "uz": "o'qishni tashlab ketmoq",
+          "collocations": [
+            "drop out of school",
+            "drop out of university",
+            "students who drop out",
+            "the drop-out rate"
+          ],
+          "example": "Financial pressure is one of the main reasons why young people drop out of higher education.",
+          "synonyms": [
+            "leave early",
+            "quit"
+          ]
+        },
+        {
+          "word": "distance learning",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a way of studying in which students work from home and communicate with teachers online",
+          "uz": "masofaviy ta'lim",
+          "collocations": [
+            "offer distance learning",
+            "distance learning courses",
+            "the rise of distance learning",
+            "study via distance learning"
+          ],
+          "example": "Distance learning has opened up university education to adults who cannot attend classes in person.",
+          "synonyms": [
+            "online learning",
+            "remote education"
+          ]
+        },
+        {
+          "word": "mixed-ability classes",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "classes in which students of different levels of ability are taught together",
+          "uz": "turli darajadagi o'quvchilar birga o'qiydigan sinflar",
+          "collocations": [
+            "teach mixed-ability classes",
+            "in mixed-ability classes",
+            "the challenge of mixed-ability classes",
+            "a large mixed-ability class"
+          ],
+          "example": "Teachers of mixed-ability classes must find ways to challenge stronger pupils without leaving weaker ones behind.",
+          "synonyms": [
+            "non-streamed classes",
+            "heterogeneous classes"
+          ]
+        },
+        {
+          "word": "hands-on experience",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "practical knowledge gained by actually doing something rather than reading or hearing about it",
+          "uz": "amaliy tajriba",
+          "collocations": [
+            "gain hands-on experience",
+            "valuable hands-on experience",
+            "provide hands-on experience",
+            "hands-on experience of"
+          ],
+          "example": "Work placements give students valuable hands-on experience that lectures alone cannot provide.",
+          "synonyms": [
+            "practical experience",
+            "first-hand experience"
+          ]
+        },
+        {
+          "word": "single-sex school",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a school attended only by boys or only by girls",
+          "uz": "faqat o'g'il bolalar yoki faqat qiz bolalar o'qiydigan maktab",
+          "collocations": [
+            "attend a single-sex school",
+            "send children to a single-sex school",
+            "single-sex schools and mixed schools",
+            "the benefits of single-sex schools"
+          ],
+          "example": "Some parents believe that girls at single-sex schools are more confident in subjects such as physics.",
+          "synonyms": [
+            "single-gender school"
+          ]
+        },
+        {
+          "word": "gap year",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a year between finishing school and starting university, often spent travelling or working",
+          "uz": "maktabni tugatib, universitetga kirishdan oldingi bir yillik tanaffus",
+          "collocations": [
+            "take a gap year",
+            "spend a gap year",
+            "a gap year abroad",
+            "during a gap year"
+          ],
+          "example": "Students who take a gap year often return to their studies with clearer goals and greater maturity.",
+          "synonyms": [
+            "year out",
+            "break year"
+          ]
+        },
+        {
+          "word": "enrol",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to officially join a school, college or course",
+          "uz": "(o'qishga) yozilmoq, ro'yxatdan o'tmoq",
+          "collocations": [
+            "enrol on a course",
+            "enrol at a university",
+            "enrol in a programme",
+            "the number of students enrolled"
+          ],
+          "example": "The number of mature students enrolling on part-time degree courses has risen steadily.",
+          "synonyms": [
+            "register",
+            "sign up"
+          ]
+        },
+        {
+          "word": "numeracy",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the ability to understand and work with numbers",
+          "uz": "hisob-kitob savodxonligi, sonlar bilan ishlay olish",
+          "collocations": [
+            "literacy and numeracy",
+            "basic numeracy skills",
+            "improve numeracy",
+            "poor numeracy"
+          ],
+          "example": "Employers frequently complain that school leavers lack basic numeracy skills.",
+          "synonyms": [
+            "numerical skills",
+            "mathematical ability"
+          ]
+        },
+        {
+          "word": "scholarship",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "money given to a student, usually for excellent results, to help pay for their studies",
+          "uz": "o'qish uchun grant, stipendiya",
+          "collocations": [
+            "win a scholarship",
+            "award a scholarship",
+            "a full scholarship",
+            "study on a scholarship"
+          ],
+          "example": "Generous scholarships enable talented students from low-income families to attend prestigious universities.",
+          "synonyms": [
+            "grant",
+            "bursary"
+          ]
+        },
+        {
+          "word": "academic integrity",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "honesty in study and research, for example not cheating or copying other people's work",
+          "uz": "akademik halollik",
+          "collocations": [
+            "maintain academic integrity",
+            "a breach of academic integrity",
+            "threaten academic integrity",
+            "uphold academic integrity"
+          ],
+          "example": "The spread of AI writing tools has raised serious concerns about academic integrity in universities.",
+          "synonyms": [
+            "academic honesty",
+            "scholarly ethics"
+          ]
+        },
+        {
+          "word": "pupil-teacher ratio",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the average number of pupils for every teacher in a school or education system",
+          "uz": "bir o'qituvchiga to'g'ri keladigan o'quvchilar soni",
+          "collocations": [
+            "a low pupil-teacher ratio",
+            "reduce the pupil-teacher ratio",
+            "a high pupil-teacher ratio",
+            "the pupil-teacher ratio in state schools"
+          ],
+          "example": "Private schools often attract parents by advertising a much lower pupil-teacher ratio than state schools.",
+          "synonyms": [
+            "student-teacher ratio",
+            "class size"
+          ]
+        },
+        {
+          "word": "streaming",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the practice of placing students in different classes according to their ability",
+          "uz": "o'quvchilarni qobiliyatiga qarab alohida sinflarga ajratish",
+          "collocations": [
+            "streaming by ability",
+            "the practice of streaming",
+            "abolish streaming",
+            "streaming in secondary schools"
+          ],
+          "example": "Critics argue that streaming labels some children as failures at a very early age.",
+          "synonyms": [
+            "ability grouping",
+            "setting"
+          ]
+        },
+        {
+          "word": "underachieve",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to do less well than you are capable of, especially at school",
+          "uz": "o'z imkoniyatidan past natija ko'rsatmoq",
+          "collocations": [
+            "pupils who underachieve",
+            "tend to underachieve",
+            "underachieving students",
+            "consistently underachieve"
+          ],
+          "example": "Boys tend to underachieve in reading compared with girls of the same age.",
+          "synonyms": [
+            "fall short",
+            "perform below potential"
+          ]
+        },
+        {
+          "word": "formative assessment",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "regular checking of students' progress during a course in order to guide teaching and learning",
+          "uz": "joriy (shakllantiruvchi) baholash",
+          "collocations": [
+            "use formative assessment",
+            "formative assessment techniques",
+            "effective formative assessment",
+            "rely on formative assessment"
+          ],
+          "example": "Regular formative assessment allows teachers to identify misunderstandings before the final examination.",
+          "synonyms": [
+            "continuous assessment",
+            "assessment for learning"
+          ]
+        },
+        {
+          "word": "cognitive development",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the growth of a child's ability to think, reason and understand",
+          "uz": "kognitiv (aqliy) rivojlanish",
+          "collocations": [
+            "promote cognitive development",
+            "early cognitive development",
+            "stages of cognitive development",
+            "hinder cognitive development"
+          ],
+          "example": "Play-based activities in nursery schools are thought to promote cognitive development as well as social skills.",
+          "synonyms": [
+            "intellectual development",
+            "mental growth"
+          ]
+        },
+        {
+          "word": "truancy",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the act of staying away from school without permission",
+          "uz": "sababsiz dars qoldirish",
+          "collocations": [
+            "persistent truancy",
+            "tackle truancy",
+            "truancy rates",
+            "reduce truancy"
+          ],
+          "example": "Fining parents for their children's truancy has done little to address the reasons pupils avoid school.",
+          "synonyms": [
+            "absenteeism",
+            "skipping school"
+          ]
+        },
+        {
+          "word": "spoon-feed",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to give students so much help that they do not need to think for themselves",
+          "uz": "hamma narsani tayyor holda berib, mustaqil fikrlashga o'rgatmaslik",
+          "collocations": [
+            "spoon-feed students",
+            "be spoon-fed information",
+            "spoon-fed answers",
+            "rather than spoon-feed learners"
+          ],
+          "example": "Students who are spoon-fed facts at school often struggle with independent research at university.",
+          "synonyms": [
+            "hand-hold",
+            "over-direct"
+          ]
+        },
+        {
+          "word": "interdisciplinary",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "involving two or more academic subjects or areas of knowledge",
+          "uz": "fanlararo",
+          "collocations": [
+            "an interdisciplinary approach",
+            "interdisciplinary research",
+            "interdisciplinary studies",
+            "interdisciplinary collaboration"
+          ],
+          "example": "Complex problems such as climate change require an interdisciplinary approach that combines science and economics.",
+          "synonyms": [
+            "cross-disciplinary",
+            "multidisciplinary"
+          ]
+        },
+        {
+          "word": "grade inflation",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a gradual rise in the marks given to students without a matching rise in their real ability",
+          "uz": "baholarning asossiz ravishda oshib borishi",
+          "collocations": [
+            "concerns about grade inflation",
+            "combat grade inflation",
+            "the problem of grade inflation",
+            "evidence of grade inflation"
+          ],
+          "example": "Grade inflation makes it difficult for employers to distinguish genuinely outstanding graduates from average ones.",
+          "synonyms": [
+            "mark inflation",
+            "devaluation of grades"
+          ]
+        },
+        {
+          "word": "erudite",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "having or showing great knowledge gained from a lot of study",
+          "uz": "bilimdon, chuqur ilmli",
+          "collocations": [
+            "an erudite scholar",
+            "highly erudite",
+            "an erudite discussion",
+            "erudite and articulate"
+          ],
+          "example": "The professor's erudite lectures drew students from departments across the university.",
+          "synonyms": [
+            "learned",
+            "scholarly"
+          ]
+        },
+        {
+          "word": "credentialism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the excessive importance given to formal qualifications rather than to actual skills or ability",
+          "uz": "diplom va rasmiy malakaga haqiqiy ko'nikmadan ortiq ahamiyat berish",
+          "collocations": [
+            "the rise of credentialism",
+            "a culture of credentialism",
+            "critics of credentialism",
+            "credentialism in the labour market"
+          ],
+          "example": "Credentialism has led employers to demand degrees for jobs that were once done perfectly well by school leavers.",
+          "synonyms": [
+            "qualification inflation",
+            "diploma disease"
+          ]
+        },
+        {
+          "word": "teach to the test",
+          "pos": "verb phrase",
+          "stage": 3,
+          "definition": "to focus teaching narrowly on what will appear in exams instead of on broader understanding",
+          "uz": "faqat imtihonga tayyorlash maqsadida o'qitmoq",
+          "collocations": [
+            "pressure to teach to the test",
+            "teaching to the test",
+            "schools that teach to the test",
+            "be forced to teach to the test"
+          ],
+          "example": "When school funding depends on exam results, many teachers feel compelled to teach to the test.",
+          "synonyms": [
+            "exam drilling",
+            "narrow exam preparation"
+          ]
+        },
+        {
+          "word": "the hidden curriculum",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the values, attitudes and behaviour that students learn at school without being formally taught them",
+          "uz": "yashirin o'quv dasturi (rasman o'qitilmaydigan qadriyat va xulq-atvor)",
+          "collocations": [
+            "part of the hidden curriculum",
+            "the hidden curriculum of schooling",
+            "learnt through the hidden curriculum",
+            "the influence of the hidden curriculum"
+          ],
+          "example": "Through the hidden curriculum, children learn punctuality, obedience and respect for authority.",
+          "synonyms": [
+            "implicit curriculum",
+            "informal learning"
+          ]
+        },
+        {
+          "word": "autodidact",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a person who has taught themselves rather than learning through formal education",
+          "uz": "o'zini o'zi o'qitgan, mustaqil o'rgangan odam",
+          "collocations": [
+            "a gifted autodidact",
+            "an avid autodidact",
+            "become an autodidact",
+            "a generation of autodidacts"
+          ],
+          "example": "Free online courses have created a new generation of autodidacts who learn entirely outside formal institutions.",
+          "synonyms": [
+            "self-taught person",
+            "self-learner"
+          ]
+        },
+        {
+          "word": "scaffold",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to support learners with temporary help that is gradually removed as they become more capable",
+          "uz": "bosqichma-bosqich yordam berib o'rgatmoq",
+          "collocations": [
+            "scaffold learning",
+            "scaffold students' understanding",
+            "carefully scaffolded tasks",
+            "scaffolded support"
+          ],
+          "example": "Effective teachers scaffold complex tasks by breaking them into manageable steps.",
+          "synonyms": [
+            "support",
+            "guide"
+          ]
+        },
+        {
+          "word": "attrition rate",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the rate at which students leave a course or institution before completing it",
+          "uz": "o'qishni tugatmay ketish darajasi",
+          "collocations": [
+            "a high attrition rate",
+            "reduce the attrition rate",
+            "attrition rates among first-year students",
+            "the attrition rate in online courses"
+          ],
+          "example": "Online degree programmes typically suffer from a much higher attrition rate than campus-based courses.",
+          "synonyms": [
+            "drop-out rate",
+            "non-completion rate"
+          ]
+        },
+        {
+          "word": "inquiry-based learning",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an approach in which students learn by asking questions, investigating and finding answers themselves",
+          "uz": "izlanishga asoslangan ta'lim",
+          "collocations": [
+            "promote inquiry-based learning",
+            "an inquiry-based learning approach",
+            "the benefits of inquiry-based learning",
+            "adopt inquiry-based learning"
+          ],
+          "example": "Inquiry-based learning encourages pupils to design their own experiments rather than simply memorising results.",
+          "synonyms": [
+            "discovery learning",
+            "problem-based learning"
+          ]
+        },
+        {
+          "word": "meritocratic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "based on rewarding people for their ability and achievement rather than their wealth or social class",
+          "uz": "qobiliyat va yutuqqa asoslangan (meritokratik)",
+          "collocations": [
+            "a meritocratic system",
+            "truly meritocratic",
+            "meritocratic ideals",
+            "a meritocratic society"
+          ],
+          "example": "Unequal access to private tutoring undermines the claim that university admissions are truly meritocratic.",
+          "synonyms": [
+            "merit-based",
+            "achievement-based"
+          ]
+        },
+        {
+          "word": "pedagogically sound",
+          "pos": "adjective phrase",
+          "stage": 3,
+          "definition": "based on good principles of teaching and learning",
+          "uz": "pedagogik jihatdan asosli",
+          "collocations": [
+            "a pedagogically sound approach",
+            "pedagogically sound methods",
+            "pedagogically sound and engaging",
+            "ensure that materials are pedagogically sound"
+          ],
+          "example": "Educational apps should be evaluated to ensure that they are pedagogically sound rather than merely entertaining.",
+          "synonyms": [
+            "educationally effective",
+            "well-founded"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Family & Children",
+      "titleUz": "Oila va bolalar",
+      "category": "task2",
+      "words": [
+        {
+          "word": "sibling rivalry",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "competition or jealousy between brothers and sisters",
+          "uz": "aka-uka, opa-singillar o'rtasidagi raqobat",
+          "collocations": [
+            "intense sibling rivalry",
+            "fuel sibling rivalry",
+            "a source of sibling rivalry",
+            "sibling rivalry for parental attention"
+          ],
+          "example": "Parents who openly compare their children may unintentionally fuel sibling rivalry.",
+          "synonyms": [
+            "sibling competition",
+            "jealousy between siblings"
+          ]
+        },
+        {
+          "word": "household chores",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "regular jobs done in the home, such as cleaning, cooking and washing",
+          "uz": "uy yumushlari",
+          "collocations": [
+            "do household chores",
+            "share household chores",
+            "help with household chores",
+            "the burden of household chores"
+          ],
+          "example": "Children who help with household chores tend to develop a stronger sense of responsibility.",
+          "synonyms": [
+            "housework",
+            "domestic tasks"
+          ]
+        },
+        {
+          "word": "breadwinner",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the member of a family who earns the money that the family needs to live",
+          "uz": "oila boquvchisi",
+          "collocations": [
+            "the main breadwinner",
+            "the sole breadwinner",
+            "the family breadwinner",
+            "the traditional male breadwinner"
+          ],
+          "example": "In many households today, the woman is the main breadwinner, a reversal of traditional roles.",
+          "synonyms": [
+            "earner",
+            "provider"
+          ]
+        },
+        {
+          "word": "child-rearing",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the process of bringing up children",
+          "uz": "bola tarbiyasi, farzand tarbiyalash",
+          "collocations": [
+            "child-rearing practices",
+            "child-rearing responsibilities",
+            "approaches to child-rearing",
+            "share the child-rearing"
+          ],
+          "example": "Grandparents in many cultures play an active role in child-rearing while both parents work.",
+          "synonyms": [
+            "parenting",
+            "raising children"
+          ]
+        },
+        {
+          "word": "close-knit",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "(of a family or group) with members who care about and support each other closely",
+          "uz": "ahil, bir-biriga juda yaqin (oila, jamoa)",
+          "collocations": [
+            "a close-knit family",
+            "a close-knit community",
+            "remain close-knit",
+            "close-knit relationships"
+          ],
+          "example": "Growing up in a close-knit family can give children a strong sense of security.",
+          "synonyms": [
+            "tight-knit",
+            "united"
+          ]
+        },
+        {
+          "word": "divorce rate",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the number of marriages that end in divorce in a particular period or population",
+          "uz": "ajrimlar darajasi",
+          "collocations": [
+            "a rising divorce rate",
+            "the divorce rate has doubled",
+            "a high divorce rate",
+            "reduce the divorce rate"
+          ],
+          "example": "Greater financial independence for women is often cited as one reason for the rising divorce rate.",
+          "synonyms": [
+            "rate of marital breakdown",
+            "divorce statistics"
+          ]
+        },
+        {
+          "word": "parental guidance",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "advice and supervision that parents give their children",
+          "uz": "ota-onaning yo'l-yo'rig'i va nazorati",
+          "collocations": [
+            "under parental guidance",
+            "a lack of parental guidance",
+            "need parental guidance",
+            "proper parental guidance"
+          ],
+          "example": "Without proper parental guidance, young children may be exposed to harmful content online.",
+          "synonyms": [
+            "parental supervision",
+            "parental advice"
+          ]
+        },
+        {
+          "word": "raise a family",
+          "pos": "verb phrase",
+          "stage": 1,
+          "definition": "to bring up children",
+          "uz": "oila qurib, farzand tarbiyalamoq",
+          "collocations": [
+            "settle down and raise a family",
+            "the cost of raising a family",
+            "a good place to raise a family",
+            "raise a family on a single income"
+          ],
+          "example": "Soaring house prices mean that many young couples are delaying the decision to raise a family.",
+          "synonyms": [
+            "bring up children",
+            "start a family"
+          ]
+        },
+        {
+          "word": "bond",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a close emotional connection between people",
+          "uz": "rishta, yaqin bog'liqlik",
+          "collocations": [
+            "a strong bond",
+            "strengthen the bond between",
+            "form a bond",
+            "the parent-child bond"
+          ],
+          "example": "Eating meals together regularly helps to strengthen the bond between parents and teenagers.",
+          "synonyms": [
+            "connection",
+            "attachment"
+          ]
+        },
+        {
+          "word": "spoil",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to harm a child's character by giving them everything they want",
+          "uz": "(bolani) erkalatib buzmoq",
+          "collocations": [
+            "spoil a child",
+            "spoilt children",
+            "spoil grandchildren",
+            "be spoilt by relatives"
+          ],
+          "example": "Some psychologists warn that parents who spoil their children with expensive gifts may hinder their emotional development.",
+          "synonyms": [
+            "indulge",
+            "overindulge"
+          ]
+        },
+        {
+          "word": "dual-income household",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a home in which both partners earn money from paid work",
+          "uz": "er-xotinning ikkalasi ham ishlaydigan oila",
+          "collocations": [
+            "the rise of dual-income households",
+            "in a dual-income household",
+            "dual-income households with children",
+            "become a dual-income household"
+          ],
+          "example": "As living costs have risen, the dual-income household has become the norm in most developed countries.",
+          "synonyms": [
+            "two-earner family",
+            "two-income family"
+          ]
+        },
+        {
+          "word": "parental leave",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "time off work that a mother or father may take after having or adopting a baby",
+          "uz": "bola parvarishi uchun ota-onaga beriladigan ta'til",
+          "collocations": [
+            "take parental leave",
+            "paid parental leave",
+            "extend parental leave",
+            "shared parental leave"
+          ],
+          "example": "Countries with generous paid parental leave tend to have higher rates of female employment.",
+          "synonyms": [
+            "maternity and paternity leave",
+            "family leave"
+          ]
+        },
+        {
+          "word": "foster care",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a system in which a child lives with another family for a period without being legally adopted",
+          "uz": "bolani vaqtincha boshqa oila tarbiyasiga berish tizimi",
+          "collocations": [
+            "be placed in foster care",
+            "children in foster care",
+            "leave foster care",
+            "the foster care system"
+          ],
+          "example": "Young people leaving foster care at eighteen often lack the support network that most of their peers take for granted.",
+          "synonyms": [
+            "fostering",
+            "substitute care"
+          ]
+        },
+        {
+          "word": "adolescence",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the period of life between childhood and adulthood",
+          "uz": "o'smirlik davri",
+          "collocations": [
+            "during adolescence",
+            "early adolescence",
+            "the challenges of adolescence",
+            "throughout adolescence"
+          ],
+          "example": "Adolescence is a period when the opinions of friends can matter more than those of parents.",
+          "synonyms": [
+            "teenage years",
+            "youth"
+          ]
+        },
+        {
+          "word": "rebellious",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "deliberately refusing to obey rules or people in authority",
+          "uz": "itoatsiz, isyonkor",
+          "collocations": [
+            "rebellious teenagers",
+            "a rebellious phase",
+            "rebellious behaviour",
+            "become rebellious"
+          ],
+          "example": "Most rebellious behaviour in teenagers is a normal part of developing an independent identity.",
+          "synonyms": [
+            "defiant",
+            "disobedient"
+          ]
+        },
+        {
+          "word": "cohabitation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "living together as a couple without being married",
+          "uz": "nikohsiz birga yashash",
+          "collocations": [
+            "cohabitation before marriage",
+            "the rise in cohabitation",
+            "unmarried cohabitation",
+            "cohabitation rates"
+          ],
+          "example": "In much of Europe, cohabitation has become a widely accepted alternative to marriage.",
+          "synonyms": [
+            "living together",
+            "de facto partnership"
+          ]
+        },
+        {
+          "word": "custody",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the legal right to look after a child, especially after the parents separate",
+          "uz": "vasiylik, bolani o'z qaramog'ida saqlash huquqi",
+          "collocations": [
+            "gain custody of",
+            "joint custody",
+            "a custody battle",
+            "sole custody"
+          ],
+          "example": "Courts increasingly favour joint custody so that children can maintain a relationship with both parents.",
+          "synonyms": [
+            "guardianship",
+            "care"
+          ]
+        },
+        {
+          "word": "family breakdown",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the failure of a family to stay together, for example because of separation or divorce",
+          "uz": "oilaning buzilishi, parchalanishi",
+          "collocations": [
+            "the effects of family breakdown",
+            "family breakdown and crime",
+            "prevent family breakdown",
+            "the causes of family breakdown"
+          ],
+          "example": "Some sociologists link family breakdown to lower educational achievement among children.",
+          "synonyms": [
+            "family disintegration",
+            "marital breakdown"
+          ]
+        },
+        {
+          "word": "authoritarian",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "very strict and demanding complete obedience, with little warmth or discussion",
+          "uz": "qattiqqo'l, avtoritar",
+          "collocations": [
+            "authoritarian parents",
+            "an authoritarian parenting style",
+            "authoritarian discipline",
+            "overly authoritarian"
+          ],
+          "example": "Children raised by authoritarian parents may be obedient but often struggle to make decisions for themselves.",
+          "synonyms": [
+            "strict",
+            "domineering"
+          ]
+        },
+        {
+          "word": "offspring",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a person's children",
+          "uz": "farzandlar, zurriyot",
+          "collocations": [
+            "their offspring",
+            "the welfare of offspring",
+            "adult offspring",
+            "invest in their offspring"
+          ],
+          "example": "Many parents make great financial sacrifices to invest in their offspring's education.",
+          "synonyms": [
+            "children",
+            "descendants"
+          ]
+        },
+        {
+          "word": "kinship",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a family relationship, or a feeling of being closely connected to other people",
+          "uz": "qarindoshlik, yaqinlik",
+          "collocations": [
+            "kinship ties",
+            "kinship networks",
+            "a sense of kinship",
+            "bonds of kinship"
+          ],
+          "example": "In rural areas, strong kinship networks often provide the childcare and financial support that the state cannot.",
+          "synonyms": [
+            "blood relationship",
+            "family ties"
+          ]
+        },
+        {
+          "word": "patriarchal",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "controlled by men, with the father or oldest male holding most of the power",
+          "uz": "patriarxal, erkaklar hukmron bo'lgan",
+          "collocations": [
+            "a patriarchal society",
+            "patriarchal family structures",
+            "patriarchal attitudes",
+            "deeply patriarchal"
+          ],
+          "example": "Traditional patriarchal family structures have weakened as women have gained greater access to education and work.",
+          "synonyms": [
+            "male-dominated",
+            "father-led"
+          ]
+        },
+        {
+          "word": "matriarch",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a woman, usually the oldest, who is the head of a family and has great authority in it",
+          "uz": "oila boshlig'i bo'lgan nufuzli ayol (ko'pincha buvi)",
+          "collocations": [
+            "the family matriarch",
+            "a formidable matriarch",
+            "act as the matriarch",
+            "the role of the matriarch"
+          ],
+          "example": "In many Uzbek households, the grandmother acts as the family matriarch and has the final say on important decisions.",
+          "synonyms": [
+            "female head of the family"
+          ]
+        },
+        {
+          "word": "doting",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "showing great, sometimes excessive, love for someone",
+          "uz": "jonini beradigan darajada mehribon, haddan ortiq erkalovchi",
+          "collocations": [
+            "doting parents",
+            "a doting grandmother",
+            "doting grandparents",
+            "a doting father"
+          ],
+          "example": "Only children raised by doting parents and grandparents are sometimes accused of being self-centred.",
+          "synonyms": [
+            "adoring",
+            "devoted"
+          ]
+        },
+        {
+          "word": "mollycoddle",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to protect and pamper someone too much",
+          "uz": "haddan tashqari avaylab-asramoq, erkalatib yubormoq",
+          "collocations": [
+            "mollycoddle children",
+            "be mollycoddled",
+            "mollycoddled by their parents",
+            "refuse to mollycoddle"
+          ],
+          "example": "Children who are mollycoddled may find it difficult to cope with setbacks in adult life.",
+          "synonyms": [
+            "pamper",
+            "cosset"
+          ]
+        },
+        {
+          "word": "acrimonious",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "angry, bitter and full of argument",
+          "uz": "achchiq janjalli, adovatli",
+          "collocations": [
+            "an acrimonious divorce",
+            "an acrimonious dispute",
+            "an acrimonious separation",
+            "become acrimonious"
+          ],
+          "example": "An acrimonious divorce can cause lasting emotional harm, especially when children are caught in the middle.",
+          "synonyms": [
+            "bitter",
+            "hostile"
+          ]
+        },
+        {
+          "word": "fractured",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "broken or divided, so that relationships no longer function well",
+          "uz": "parchalangan, bo'linib ketgan",
+          "collocations": [
+            "fractured families",
+            "a fractured relationship",
+            "deeply fractured",
+            "fractured family ties"
+          ],
+          "example": "Long-term labour migration has left many communities with fractured families and children raised by relatives.",
+          "synonyms": [
+            "broken",
+            "divided"
+          ]
+        },
+        {
+          "word": "in loco parentis",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "in the place of a parent, with a parent's responsibility for a child",
+          "uz": "ota-ona o'rnida (ularning mas'uliyatini zimmasiga olib)",
+          "collocations": [
+            "act in loco parentis",
+            "a duty to act in loco parentis",
+            "schools acting in loco parentis",
+            "staff in loco parentis"
+          ],
+          "example": "Boarding schools act in loco parentis and therefore carry legal responsibility for pupils' welfare.",
+          "synonyms": [
+            "as a guardian",
+            "in place of a parent"
+          ]
+        },
+        {
+          "word": "the domestic sphere",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "home and family life, traditionally seen as the place of women's work",
+          "uz": "uy-ro'zg'or doirasi, oilaviy hayot sohasi",
+          "collocations": [
+            "confined to the domestic sphere",
+            "women's role in the domestic sphere",
+            "beyond the domestic sphere",
+            "the domestic sphere and the workplace"
+          ],
+          "example": "For centuries, women's contributions were largely confined to the domestic sphere and went unrecognised.",
+          "synonyms": [
+            "home life",
+            "the private sphere"
+          ]
+        },
+        {
+          "word": "estranged",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "no longer in contact or on good terms with a family member",
+          "uz": "aloqasi uzilgan, begonalashib qolgan",
+          "collocations": [
+            "estranged from their children",
+            "an estranged father",
+            "become estranged",
+            "estranged family members"
+          ],
+          "example": "Elderly people who are estranged from their children are particularly vulnerable to loneliness.",
+          "synonyms": [
+            "alienated",
+            "separated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Culture & Tradition",
+      "titleUz": "Madaniyat va an'analar",
+      "category": "task2",
+      "words": [
+        {
+          "word": "culture shock",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the confusion and anxiety people may feel when they start living in a very different culture",
+          "uz": "madaniy zarba (yangi madaniyatga ko'nika olmaslik hissi)",
+          "collocations": [
+            "experience culture shock",
+            "suffer from culture shock",
+            "overcome culture shock",
+            "reverse culture shock"
+          ],
+          "example": "International students often experience culture shock during their first months abroad.",
+          "synonyms": [
+            "cultural disorientation"
+          ]
+        },
+        {
+          "word": "mother tongue",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the first language a person learns as a child",
+          "uz": "ona tili",
+          "collocations": [
+            "speak their mother tongue",
+            "lose their mother tongue",
+            "education in the mother tongue",
+            "a mother tongue other than English"
+          ],
+          "example": "Children of migrants frequently lose fluency in their mother tongue by the second generation.",
+          "synonyms": [
+            "first language",
+            "native language"
+          ]
+        },
+        {
+          "word": "way of life",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the typical habits, customs and behaviour of a person or group",
+          "uz": "turmush tarzi",
+          "collocations": [
+            "a traditional way of life",
+            "threaten a way of life",
+            "a nomadic way of life",
+            "protect their way of life"
+          ],
+          "example": "Rapid urbanisation is threatening the traditional way of life of nomadic herders.",
+          "synonyms": [
+            "lifestyle",
+            "culture"
+          ]
+        },
+        {
+          "word": "folk music",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the traditional music of a people or region, often passed on orally",
+          "uz": "xalq musiqasi",
+          "collocations": [
+            "traditional folk music",
+            "folk music and dance",
+            "revive folk music",
+            "a folk music festival"
+          ],
+          "example": "Government funding has helped to revive folk music among young people who had grown up listening only to pop.",
+          "synonyms": [
+            "traditional music",
+            "folk songs"
+          ]
+        },
+        {
+          "word": "handicrafts",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "objects such as pottery, carpets or embroidery that are skilfully made by hand",
+          "uz": "hunarmandchilik buyumlari, qo'l mehnati mahsulotlari",
+          "collocations": [
+            "traditional handicrafts",
+            "sell handicrafts",
+            "local handicrafts",
+            "the handicrafts industry"
+          ],
+          "example": "Tourism provides a valuable market for traditional handicrafts such as silk carpets and ceramics.",
+          "synonyms": [
+            "crafts",
+            "handmade goods"
+          ]
+        },
+        {
+          "word": "ritual",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a set of actions always performed in the same way, especially as part of a ceremony",
+          "uz": "marosim, rasm-rusum",
+          "collocations": [
+            "religious rituals",
+            "perform a ritual",
+            "an ancient ritual",
+            "wedding rituals"
+          ],
+          "example": "Wedding rituals in Central Asia often last several days and involve the whole community.",
+          "synonyms": [
+            "ceremony",
+            "rite"
+          ]
+        },
+        {
+          "word": "artefact",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an object made by people, especially one of historical or cultural interest",
+          "uz": "tarixiy-madaniy ashyo, artefakt",
+          "collocations": [
+            "ancient artefacts",
+            "cultural artefacts",
+            "return artefacts to",
+            "display artefacts"
+          ],
+          "example": "Several countries are demanding that museums return artefacts taken during the colonial era.",
+          "synonyms": [
+            "relic",
+            "object"
+          ]
+        },
+        {
+          "word": "ethnic minority",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a group of people whose race or culture differs from that of most people in a country",
+          "uz": "milliy (etnik) ozchilik",
+          "collocations": [
+            "ethnic minority groups",
+            "members of ethnic minorities",
+            "ethnic minority communities",
+            "protect ethnic minorities"
+          ],
+          "example": "Members of ethnic minority communities are still underrepresented in national television.",
+          "synonyms": [
+            "minority group",
+            "minority community"
+          ]
+        },
+        {
+          "word": "tolerance",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "willingness to accept beliefs or behaviour that are different from your own",
+          "uz": "bag'rikenglik",
+          "collocations": [
+            "promote tolerance",
+            "religious tolerance",
+            "tolerance of other cultures",
+            "mutual tolerance"
+          ],
+          "example": "Exposure to other cultures from an early age can promote tolerance and reduce prejudice.",
+          "synonyms": [
+            "open-mindedness",
+            "acceptance"
+          ]
+        },
+        {
+          "word": "cultural diversity",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the existence of many different cultures within one society",
+          "uz": "madaniy xilma-xillik",
+          "collocations": [
+            "celebrate cultural diversity",
+            "respect for cultural diversity",
+            "rich cultural diversity",
+            "promote cultural diversity"
+          ],
+          "example": "Large cities such as London benefit enormously from their cultural diversity.",
+          "synonyms": [
+            "multiculturalism",
+            "cultural variety"
+          ]
+        },
+        {
+          "word": "cultural exchange",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the sharing of ideas, art and traditions between people from different cultures",
+          "uz": "madaniy almashinuv",
+          "collocations": [
+            "promote cultural exchange",
+            "a cultural exchange programme",
+            "encourage cultural exchange",
+            "through cultural exchange"
+          ],
+          "example": "Student exchange schemes are among the most effective forms of cultural exchange.",
+          "synonyms": [
+            "intercultural dialogue",
+            "cultural interaction"
+          ]
+        },
+        {
+          "word": "die out",
+          "pos": "phrasal verb",
+          "stage": 2,
+          "definition": "to become less and less common and finally disappear completely",
+          "uz": "asta-sekin yo'qolib ketmoq, barham topmoq",
+          "collocations": [
+            "gradually die out",
+            "die out completely",
+            "have largely died out",
+            "be allowed to die out"
+          ],
+          "example": "Many traditional crafts have largely died out because young people see no future in them.",
+          "synonyms": [
+            "disappear",
+            "vanish"
+          ]
+        },
+        {
+          "word": "ancestral",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to or inherited from family members who lived long ago",
+          "uz": "ajdodlarga oid, ota-bobolardan qolgan",
+          "collocations": [
+            "ancestral land",
+            "ancestral home",
+            "ancestral traditions",
+            "ancestral roots"
+          ],
+          "example": "Indigenous groups continue to campaign for the return of their ancestral land.",
+          "synonyms": [
+            "inherited",
+            "hereditary"
+          ]
+        },
+        {
+          "word": "folklore",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the traditional stories, beliefs and customs of a community, passed down by word of mouth",
+          "uz": "xalq og'zaki ijodi, folklor",
+          "collocations": [
+            "local folklore",
+            "rich folklore",
+            "according to folklore",
+            "myths and folklore"
+          ],
+          "example": "According to local folklore, the mountain was once home to a powerful spirit.",
+          "synonyms": [
+            "legends",
+            "myths"
+          ]
+        },
+        {
+          "word": "oral tradition",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the passing of history, stories and knowledge from one generation to the next through speech",
+          "uz": "og'zaki an'ana",
+          "collocations": [
+            "a rich oral tradition",
+            "passed down through oral tradition",
+            "keep the oral tradition alive",
+            "the oral tradition of"
+          ],
+          "example": "Epic poems such as Alpomish survived for centuries through oral tradition before being written down.",
+          "synonyms": [
+            "storytelling tradition",
+            "spoken heritage"
+          ]
+        },
+        {
+          "word": "endangered language",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a language at risk of disappearing because very few people still speak it",
+          "uz": "yo'qolib ketish xavfi ostidagi til",
+          "collocations": [
+            "revive an endangered language",
+            "document endangered languages",
+            "the last speakers of an endangered language",
+            "endangered languages worldwide"
+          ],
+          "example": "Linguists are racing to document endangered languages before their last native speakers pass away.",
+          "synonyms": [
+            "dying language",
+            "threatened language"
+          ]
+        },
+        {
+          "word": "stereotype",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a fixed and oversimplified idea about what a particular type of person or group is like",
+          "uz": "stereotip, qolipga solingan tasavvur",
+          "collocations": [
+            "reinforce stereotypes",
+            "challenge stereotypes",
+            "a negative stereotype",
+            "cultural stereotypes"
+          ],
+          "example": "Films and television can either challenge or reinforce cultural stereotypes about other nations.",
+          "synonyms": [
+            "generalisation",
+            "cliché"
+          ]
+        },
+        {
+          "word": "xenophobia",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "fear or hatred of people from other countries",
+          "uz": "ksenofobiya, chet elliklarga nisbatan qo'rquv va nafrat",
+          "collocations": [
+            "rising xenophobia",
+            "combat xenophobia",
+            "fuel xenophobia",
+            "racism and xenophobia"
+          ],
+          "example": "Economic insecurity can fuel xenophobia, as migrants are wrongly blamed for unemployment.",
+          "synonyms": [
+            "hostility to foreigners",
+            "nativism"
+          ]
+        },
+        {
+          "word": "cultural norms",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the accepted standards of behaviour in a particular society",
+          "uz": "madaniy me'yorlar",
+          "collocations": [
+            "challenge cultural norms",
+            "conform to cultural norms",
+            "deeply rooted cultural norms",
+            "shifting cultural norms"
+          ],
+          "example": "Cultural norms surrounding marriage have changed considerably over the past fifty years.",
+          "synonyms": [
+            "social conventions",
+            "accepted practices"
+          ]
+        },
+        {
+          "word": "commemorate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to honour and remember an important person or event",
+          "uz": "xotirlamoq, yodga olmoq",
+          "collocations": [
+            "commemorate the anniversary of",
+            "a festival to commemorate",
+            "commemorate the victims",
+            "erected to commemorate"
+          ],
+          "example": "Many national holidays commemorate historical events that shaped the country's identity.",
+          "synonyms": [
+            "honour",
+            "mark"
+          ]
+        },
+        {
+          "word": "ethnocentric",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "judging other cultures by the standards of your own and believing your own is superior",
+          "uz": "o'z madaniyatini boshqalardan ustun qo'yuvchi (etnosentrik)",
+          "collocations": [
+            "an ethnocentric view",
+            "ethnocentric attitudes",
+            "deeply ethnocentric",
+            "an ethnocentric bias"
+          ],
+          "example": "History textbooks have been criticised for presenting an ethnocentric view of world events.",
+          "synonyms": [
+            "culturally biased",
+            "chauvinistic"
+          ]
+        },
+        {
+          "word": "cultural relativism",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the idea that a culture's beliefs and practices should be understood in their own context rather than judged by outside standards",
+          "uz": "madaniy relyativizm (har bir madaniyatni o'z mezonlari bilan baholash g'oyasi)",
+          "collocations": [
+            "the principle of cultural relativism",
+            "a form of cultural relativism",
+            "the limits of cultural relativism",
+            "cultural relativism and human rights"
+          ],
+          "example": "Critics argue that cultural relativism can be used to excuse practices that violate basic human rights.",
+          "synonyms": [
+            "relativism"
+          ]
+        },
+        {
+          "word": "insular",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "interested only in your own group or country and not open to ideas from outside",
+          "uz": "tor doiradagi, tashqi ta'sirga yopiq",
+          "collocations": [
+            "an insular community",
+            "insular attitudes",
+            "become increasingly insular",
+            "an insular outlook"
+          ],
+          "example": "Isolated mountain villages have often remained insular, preserving dialects that have vanished elsewhere.",
+          "synonyms": [
+            "inward-looking",
+            "narrow-minded"
+          ]
+        },
+        {
+          "word": "hybridity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the mixing of different cultures to create new forms",
+          "uz": "madaniyatlarning qorishuvi, duragaylik",
+          "collocations": [
+            "cultural hybridity",
+            "a sense of hybridity",
+            "hybridity and identity",
+            "celebrate hybridity"
+          ],
+          "example": "The cuisine of port cities often reflects a cultural hybridity shaped by centuries of trade.",
+          "synonyms": [
+            "fusion",
+            "cultural blending"
+          ]
+        },
+        {
+          "word": "ossify",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to become fixed and unable to change or develop",
+          "uz": "qotib qolmoq, rivojlanishdan to'xtamoq",
+          "collocations": [
+            "traditions ossify",
+            "become ossified",
+            "an ossified culture",
+            "ossified institutions"
+          ],
+          "example": "Without fresh interpretation, cultural traditions risk becoming ossified museum pieces.",
+          "synonyms": [
+            "stagnate",
+            "fossilise"
+          ]
+        },
+        {
+          "word": "anachronistic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "belonging to an earlier period and no longer suitable for the present",
+          "uz": "eskirgan, zamonga mos kelmaydigan",
+          "collocations": [
+            "seem anachronistic",
+            "an anachronistic custom",
+            "increasingly anachronistic",
+            "anachronistic attitudes"
+          ],
+          "example": "Some argue that elaborate royal ceremonies seem anachronistic in a modern democracy.",
+          "synonyms": [
+            "outdated",
+            "antiquated"
+          ]
+        },
+        {
+          "word": "cultural capital",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the knowledge, tastes and skills, often gained from family background, that give people an advantage in society",
+          "uz": "madaniy kapital (jamiyatda ustunlik beradigan bilim, did va ko'nikmalar)",
+          "collocations": [
+            "accumulate cultural capital",
+            "a lack of cultural capital",
+            "possess cultural capital",
+            "the transmission of cultural capital"
+          ],
+          "example": "Children from wealthier families often start school with more cultural capital, such as familiarity with books and museums.",
+          "synonyms": [
+            "social advantage",
+            "cultural know-how"
+          ]
+        },
+        {
+          "word": "venerate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to treat someone or something with deep respect and admiration",
+          "uz": "e'zozlamoq, ulug'lamoq",
+          "collocations": [
+            "venerate ancestors",
+            "be venerated as",
+            "widely venerated",
+            "venerate the elderly"
+          ],
+          "example": "In many East Asian societies, ancestors are venerated through regular household ceremonies.",
+          "synonyms": [
+            "revere",
+            "honour"
+          ]
+        },
+        {
+          "word": "diaspora",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "people who have spread from their original homeland to live in other countries",
+          "uz": "diaspora, vatanidan tashqarida yashovchi xalq vakillari",
+          "collocations": [
+            "the Uzbek diaspora",
+            "diaspora communities",
+            "a large diaspora",
+            "members of the diaspora"
+          ],
+          "example": "Diaspora communities often play a vital role in keeping traditional music and cuisine alive abroad.",
+          "synonyms": [
+            "expatriate community",
+            "dispersed population"
+          ]
+        },
+        {
+          "word": "mores",
+          "pos": "noun (plural)",
+          "stage": 3,
+          "definition": "the customs and moral values that are typical of a particular society",
+          "uz": "urf-odatlar va axloqiy qadriyatlar",
+          "collocations": [
+            "social mores",
+            "cultural mores",
+            "changing mores",
+            "traditional mores"
+          ],
+          "example": "Television dramas both reflect and shape the changing social mores of a generation.",
+          "synonyms": [
+            "conventions",
+            "values"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Media & Advertising",
+      "titleUz": "Media va reklama",
+      "category": "task2",
+      "words": [
+        {
+          "word": "news outlet",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an organisation that publishes or broadcasts news, such as a newspaper or TV channel",
+          "uz": "axborot vositasi, yangiliklar nashri",
+          "collocations": [
+            "major news outlets",
+            "a reputable news outlet",
+            "online news outlets",
+            "independent news outlets"
+          ],
+          "example": "Reputable news outlets check their sources carefully before publishing a story.",
+          "synonyms": [
+            "media organisation",
+            "news organisation"
+          ]
+        },
+        {
+          "word": "advertising campaign",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a planned series of advertisements designed to promote a product or message",
+          "uz": "reklama kampaniyasi",
+          "collocations": [
+            "launch an advertising campaign",
+            "a successful advertising campaign",
+            "a nationwide advertising campaign",
+            "an aggressive advertising campaign"
+          ],
+          "example": "A nationwide advertising campaign helped to reduce the number of young people taking up smoking.",
+          "synonyms": [
+            "promotional campaign",
+            "marketing campaign"
+          ]
+        },
+        {
+          "word": "brand loyalty",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the tendency of customers to keep buying products from the same company",
+          "uz": "brendga sodiqlik",
+          "collocations": [
+            "build brand loyalty",
+            "strong brand loyalty",
+            "create brand loyalty",
+            "brand loyalty among young consumers"
+          ],
+          "example": "Companies target children early in order to build brand loyalty that may last a lifetime.",
+          "synonyms": [
+            "customer loyalty",
+            "brand allegiance"
+          ]
+        },
+        {
+          "word": "press freedom",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the right of newspapers and broadcasters to report news without control by the government",
+          "uz": "matbuot erkinligi",
+          "collocations": [
+            "restrictions on press freedom",
+            "defend press freedom",
+            "a threat to press freedom",
+            "the press freedom index"
+          ],
+          "example": "A healthy democracy depends on press freedom and the ability of journalists to criticise those in power.",
+          "synonyms": [
+            "freedom of the press",
+            "media freedom"
+          ]
+        },
+        {
+          "word": "tabloid",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a newspaper with small pages and short stories that focuses on scandal and celebrities",
+          "uz": "sensatsion (\"sariq\") gazeta",
+          "collocations": [
+            "tabloid newspapers",
+            "the tabloid press",
+            "tabloid journalism",
+            "tabloid headlines"
+          ],
+          "example": "Tabloid newspapers are often accused of intruding into the private lives of public figures.",
+          "synonyms": [
+            "gutter press",
+            "popular press"
+          ]
+        },
+        {
+          "word": "broadcast",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to send out a programme on television, radio or the internet",
+          "uz": "efirga uzatmoq, translyatsiya qilmoq",
+          "collocations": [
+            "broadcast live",
+            "be broadcast on national television",
+            "broadcast the news",
+            "broadcast to millions"
+          ],
+          "example": "Major sporting events are broadcast live to audiences of hundreds of millions.",
+          "synonyms": [
+            "air",
+            "transmit"
+          ]
+        },
+        {
+          "word": "censorship",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the control or banning of information, books or films that are considered unacceptable",
+          "uz": "senzura",
+          "collocations": [
+            "government censorship",
+            "strict censorship",
+            "impose censorship",
+            "internet censorship"
+          ],
+          "example": "Strict censorship of the internet prevents citizens from accessing a wide range of opinions.",
+          "synonyms": [
+            "suppression",
+            "restriction"
+          ]
+        },
+        {
+          "word": "go viral",
+          "pos": "verb phrase",
+          "stage": 1,
+          "definition": "(of a video, image or story) to spread very quickly across the internet",
+          "uz": "internetda juda tez tarqalib ketmoq",
+          "collocations": [
+            "quickly go viral",
+            "a clip that has gone viral",
+            "go viral overnight",
+            "content designed to go viral"
+          ],
+          "example": "Posts containing shocking or emotional content are far more likely to go viral than balanced reporting.",
+          "synonyms": [
+            "spread rapidly",
+            "circulate widely"
+          ]
+        },
+        {
+          "word": "viewing figures",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the number of people who watch a television programme",
+          "uz": "tomoshabinlar soni (reyting)",
+          "collocations": [
+            "high viewing figures",
+            "boost viewing figures",
+            "viewing figures fell",
+            "record viewing figures"
+          ],
+          "example": "Reality shows attract high viewing figures, which explains why broadcasters keep producing them.",
+          "synonyms": [
+            "ratings",
+            "audience figures"
+          ]
+        },
+        {
+          "word": "public opinion",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the views held by most people in a society",
+          "uz": "jamoatchilik fikri",
+          "collocations": [
+            "shape public opinion",
+            "influence public opinion",
+            "sway public opinion",
+            "public opinion polls"
+          ],
+          "example": "The media plays a powerful role in shaping public opinion on issues such as immigration.",
+          "synonyms": [
+            "popular opinion",
+            "public sentiment"
+          ]
+        },
+        {
+          "word": "investigative journalism",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "reporting that involves long and detailed research in order to uncover hidden wrongdoing",
+          "uz": "surishtiruv (tergov) jurnalistikasi",
+          "collocations": [
+            "fund investigative journalism",
+            "a piece of investigative journalism",
+            "the decline of investigative journalism",
+            "serious investigative journalism"
+          ],
+          "example": "Investigative journalism has exposed corruption that would otherwise have remained hidden.",
+          "synonyms": [
+            "in-depth reporting",
+            "exposé journalism"
+          ]
+        },
+        {
+          "word": "clickbait",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "online content with a misleading or exaggerated headline designed to make people click on it",
+          "uz": "bosishga undovchi aldamchi sarlavha yoki kontent",
+          "collocations": [
+            "clickbait headlines",
+            "rely on clickbait",
+            "pure clickbait",
+            "clickbait articles"
+          ],
+          "example": "The pressure to generate advertising revenue has led many websites to rely on clickbait.",
+          "synonyms": [
+            "sensational headlines",
+            "link bait"
+          ]
+        },
+        {
+          "word": "product placement",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a form of advertising in which brands are deliberately shown within films or programmes",
+          "uz": "film yoki ko'rsatuv ichiga mahsulotni reklama maqsadida joylashtirish",
+          "collocations": [
+            "paid product placement",
+            "the use of product placement",
+            "subtle product placement",
+            "product placement in films"
+          ],
+          "example": "Product placement allows companies to reach viewers who would normally skip conventional advertisements.",
+          "synonyms": [
+            "embedded marketing",
+            "brand integration"
+          ]
+        },
+        {
+          "word": "media literacy",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the ability to understand, question and evaluate information from the media",
+          "uz": "media savodxonlik",
+          "collocations": [
+            "teach media literacy",
+            "improve media literacy",
+            "media literacy skills",
+            "a lack of media literacy"
+          ],
+          "example": "Schools should teach media literacy so that young people can recognise biased or false information.",
+          "synonyms": [
+            "information literacy",
+            "critical media awareness"
+          ]
+        },
+        {
+          "word": "the 24-hour news cycle",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the constant, non-stop production of news on television and online",
+          "uz": "kecha-kunduz to'xtovsiz yangiliklar oqimi",
+          "collocations": [
+            "the pressures of the 24-hour news cycle",
+            "in the 24-hour news cycle",
+            "dominate the 24-hour news cycle",
+            "feed the 24-hour news cycle"
+          ],
+          "example": "The 24-hour news cycle encourages broadcasters to prioritise speed over accuracy.",
+          "synonyms": [
+            "rolling news",
+            "round-the-clock news"
+          ]
+        },
+        {
+          "word": "influencer marketing",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "promoting products through popular social media users who have many followers",
+          "uz": "influenserlar (blogerlar) orqali marketing",
+          "collocations": [
+            "invest in influencer marketing",
+            "the rise of influencer marketing",
+            "influencer marketing campaigns",
+            "regulate influencer marketing"
+          ],
+          "example": "Regulators now require influencer marketing to be clearly labelled as advertising.",
+          "synonyms": [
+            "creator marketing",
+            "social media promotion"
+          ]
+        },
+        {
+          "word": "watchdog",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a person or organisation that monitors others to prevent illegal or unfair practices",
+          "uz": "nazoratchi organ yoki tashkilot",
+          "collocations": [
+            "act as a watchdog",
+            "a media watchdog",
+            "an independent watchdog",
+            "a government watchdog"
+          ],
+          "example": "The press is often described as a watchdog that holds governments to account.",
+          "synonyms": [
+            "monitor",
+            "regulator"
+          ]
+        },
+        {
+          "word": "defamation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the act of damaging someone's reputation by saying or writing false things about them",
+          "uz": "tuhmat, obro'ga putur yetkazish",
+          "collocations": [
+            "sue for defamation",
+            "defamation laws",
+            "accused of defamation",
+            "a defamation case"
+          ],
+          "example": "Strict defamation laws can discourage journalists from reporting on powerful individuals.",
+          "synonyms": [
+            "libel",
+            "slander"
+          ]
+        },
+        {
+          "word": "subliminal",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "affecting the mind without the person being aware of it",
+          "uz": "ongsiz ravishda ta'sir qiluvchi",
+          "collocations": [
+            "subliminal messages",
+            "subliminal advertising",
+            "subliminal influence",
+            "at a subliminal level"
+          ],
+          "example": "Although subliminal advertising is banned in many countries, its actual effectiveness remains disputed.",
+          "synonyms": [
+            "subconscious",
+            "hidden"
+          ]
+        },
+        {
+          "word": "gatekeeper",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a person or organisation that controls what information reaches the public",
+          "uz": "axborot oqimini nazorat qiluvchi (\"darvozabon\")",
+          "collocations": [
+            "act as gatekeepers",
+            "traditional gatekeepers",
+            "the gatekeepers of information",
+            "bypass the gatekeepers"
+          ],
+          "example": "Social media has allowed ordinary citizens to bypass the traditional gatekeepers of news.",
+          "synonyms": [
+            "controller",
+            "filter"
+          ]
+        },
+        {
+          "word": "the fourth estate",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the press and news media, seen as an important force in public and political life",
+          "uz": "\"to'rtinchi hokimiyat\" (matbuot va OAV)",
+          "collocations": [
+            "the role of the fourth estate",
+            "the fourth estate in a democracy",
+            "undermine the fourth estate",
+            "the independence of the fourth estate"
+          ],
+          "example": "Without the fourth estate, abuses of power would frequently go unreported.",
+          "synonyms": [
+            "the press",
+            "the news media"
+          ]
+        },
+        {
+          "word": "partisan",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "strongly supporting one political party or side, often unfairly",
+          "uz": "bir tomonlama, xolis bo'lmagan (partiyaviy)",
+          "collocations": [
+            "partisan reporting",
+            "partisan media",
+            "highly partisan",
+            "along partisan lines"
+          ],
+          "example": "The growth of highly partisan news channels has made it harder for citizens to agree on basic facts.",
+          "synonyms": [
+            "biased",
+            "one-sided"
+          ]
+        },
+        {
+          "word": "infotainment",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "television or online content that mixes news and information with entertainment",
+          "uz": "axborot va ko'ngilochar kontent aralashmasi (infoteynment)",
+          "collocations": [
+            "the rise of infotainment",
+            "a diet of infotainment",
+            "infotainment programmes",
+            "a slide into infotainment"
+          ],
+          "example": "Critics complain that serious news has increasingly been replaced by infotainment focusing on celebrities.",
+          "synonyms": [
+            "soft news",
+            "light news"
+          ]
+        },
+        {
+          "word": "salacious",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "focusing on sexual or scandalous details in order to excite interest",
+          "uz": "shov-shuvli va odobsiz tafsilotlarga to'la",
+          "collocations": [
+            "salacious gossip",
+            "salacious details",
+            "salacious headlines",
+            "salacious stories"
+          ],
+          "example": "Some newspapers boost sales by publishing salacious details about celebrities' private lives.",
+          "synonyms": [
+            "scandalous",
+            "lurid"
+          ]
+        },
+        {
+          "word": "pander to",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "to give people what they want, even if it is not good or right, in order to please them",
+          "uz": "(ko'pchilik) didiga yoqish uchun yon bosmoq",
+          "collocations": [
+            "pander to popular taste",
+            "pander to advertisers",
+            "pandering to the lowest common denominator",
+            "pander to prejudice"
+          ],
+          "example": "Broadcasters that pander to the lowest common denominator underestimate the intelligence of their audience.",
+          "synonyms": [
+            "cater to",
+            "indulge"
+          ]
+        },
+        {
+          "word": "obfuscate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to make something deliberately unclear or difficult to understand",
+          "uz": "ataylab chalkashtirmoq, mavhumlashtirmoq",
+          "collocations": [
+            "obfuscate the truth",
+            "obfuscate the issue",
+            "deliberately obfuscate",
+            "attempts to obfuscate"
+          ],
+          "example": "Press officers are sometimes accused of using jargon to obfuscate the facts.",
+          "synonyms": [
+            "obscure",
+            "cloud"
+          ]
+        },
+        {
+          "word": "media conglomerate",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a large company that owns many different media businesses",
+          "uz": "ko'plab OAVga egalik qiluvchi yirik kompaniya (media konglomerat)",
+          "collocations": [
+            "a global media conglomerate",
+            "owned by a media conglomerate",
+            "powerful media conglomerates",
+            "the dominance of media conglomerates"
+          ],
+          "example": "When a handful of media conglomerates control most outlets, the diversity of opinion inevitably suffers.",
+          "synonyms": [
+            "media empire",
+            "media giant"
+          ]
+        },
+        {
+          "word": "agenda-setting",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the media's ability to influence which issues the public regards as important",
+          "uz": "kun tartibini belgilash (jamoatchilik uchun muhim mavzularni tanlash)",
+          "collocations": [
+            "the agenda-setting role of the media",
+            "agenda-setting power",
+            "the agenda-setting function",
+            "agenda-setting theory"
+          ],
+          "example": "The agenda-setting power of the media means that issues ignored by newspapers rarely reach the political mainstream.",
+          "synonyms": [
+            "issue framing",
+            "priority-setting"
+          ]
+        },
+        {
+          "word": "hyperbole",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "deliberate exaggeration used for effect",
+          "uz": "mubolag'a",
+          "collocations": [
+            "media hyperbole",
+            "resort to hyperbole",
+            "without hyperbole",
+            "political hyperbole"
+          ],
+          "example": "Advertisers routinely resort to hyperbole, describing ordinary products as revolutionary.",
+          "synonyms": [
+            "exaggeration",
+            "overstatement"
+          ]
+        },
+        {
+          "word": "doctored",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of a photo, video or document) changed dishonestly in order to deceive people",
+          "uz": "soxtalashtirilgan, qalbakilashtirilgan",
+          "collocations": [
+            "a doctored image",
+            "doctored photographs",
+            "doctored footage",
+            "a doctored video"
+          ],
+          "example": "Doctored images circulated on social media can damage a politician's reputation within hours.",
+          "synonyms": [
+            "falsified",
+            "altered"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "title": "Sport & Leisure",
+      "titleUz": "Sport va bo'sh vaqt",
+      "category": "task2",
+      "words": [
+        {
+          "word": "team spirit",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a feeling of loyalty and cooperation among the members of a team",
+          "uz": "jamoaviy ruh",
+          "collocations": [
+            "build team spirit",
+            "a strong team spirit",
+            "develop team spirit",
+            "a sense of team spirit"
+          ],
+          "example": "Team sports help children develop team spirit and learn to cooperate with others.",
+          "synonyms": [
+            "esprit de corps",
+            "team cohesion"
+          ]
+        },
+        {
+          "word": "sports facilities",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "buildings and areas such as gyms, pools and pitches where people play sport",
+          "uz": "sport inshootlari",
+          "collocations": [
+            "access to sports facilities",
+            "invest in sports facilities",
+            "modern sports facilities",
+            "public sports facilities"
+          ],
+          "example": "Local councils should invest in public sports facilities to encourage residents to stay active.",
+          "synonyms": [
+            "leisure facilities",
+            "sports venues"
+          ]
+        },
+        {
+          "word": "professional athlete",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a person who earns a living by competing in sport",
+          "uz": "professional sportchi",
+          "collocations": [
+            "become a professional athlete",
+            "highly paid professional athletes",
+            "the career of a professional athlete",
+            "aspiring professional athletes"
+          ],
+          "example": "Only a tiny fraction of young people who dream of becoming a professional athlete ever achieve it.",
+          "synonyms": [
+            "professional sportsperson",
+            "pro"
+          ]
+        },
+        {
+          "word": "leisure activities",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "things people do for enjoyment in their free time",
+          "uz": "bo'sh vaqtdagi mashg'ulotlar",
+          "collocations": [
+            "popular leisure activities",
+            "take part in leisure activities",
+            "outdoor leisure activities",
+            "spend money on leisure activities"
+          ],
+          "example": "Screen-based entertainment has replaced many outdoor leisure activities among teenagers.",
+          "synonyms": [
+            "hobbies",
+            "free-time pursuits"
+          ]
+        },
+        {
+          "word": "physical education",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the school subject in which students do sport and exercise",
+          "uz": "jismoniy tarbiya",
+          "collocations": [
+            "compulsory physical education",
+            "physical education lessons",
+            "cut back on physical education",
+            "physical education teachers"
+          ],
+          "example": "Reducing physical education lessons to make room for exam subjects may contribute to rising childhood obesity.",
+          "synonyms": [
+            "PE",
+            "school sport"
+          ]
+        },
+        {
+          "word": "host",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to organise an event such as a tournament and provide the place where it happens",
+          "uz": "mezbonlik qilmoq, (tadbirni) o'tkazmoq",
+          "collocations": [
+            "host the Olympic Games",
+            "host a major tournament",
+            "win the right to host",
+            "host the World Cup"
+          ],
+          "example": "Countries that host the Olympic Games often spend far more than originally planned.",
+          "synonyms": [
+            "stage",
+            "organise"
+          ]
+        },
+        {
+          "word": "tournament",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a competition in which many players or teams compete in a series of games",
+          "uz": "turnir, musobaqa",
+          "collocations": [
+            "an international tournament",
+            "win a tournament",
+            "a knockout tournament",
+            "take part in a tournament"
+          ],
+          "example": "Hosting an international tournament can attract tourists and boost a country's global profile.",
+          "synonyms": [
+            "competition",
+            "championship"
+          ]
+        },
+        {
+          "word": "fan base",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the group of people who support a particular team, player or performer",
+          "uz": "muxlislar doirasi",
+          "collocations": [
+            "a loyal fan base",
+            "a global fan base",
+            "build a fan base",
+            "expand the fan base"
+          ],
+          "example": "Leading football clubs now have a global fan base, particularly in Asia.",
+          "synonyms": [
+            "supporters",
+            "following"
+          ]
+        },
+        {
+          "word": "work out",
+          "pos": "phrasal verb",
+          "stage": 1,
+          "definition": "to do physical exercise in order to improve strength or fitness",
+          "uz": "jismoniy mashq qilmoq, shug'ullanmoq",
+          "collocations": [
+            "work out regularly",
+            "work out at the gym",
+            "work out three times a week",
+            "people who work out"
+          ],
+          "example": "People who work out regularly report lower levels of stress and better sleep.",
+          "synonyms": [
+            "exercise",
+            "train"
+          ]
+        },
+        {
+          "word": "sporting event",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an organised sports competition that people watch or take part in",
+          "uz": "sport tadbiri",
+          "collocations": [
+            "a major sporting event",
+            "international sporting events",
+            "attend a sporting event",
+            "host sporting events"
+          ],
+          "example": "Major sporting events can unite a nation, at least temporarily.",
+          "synonyms": [
+            "sports competition",
+            "fixture"
+          ]
+        },
+        {
+          "word": "doping",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the illegal use of drugs to improve performance in sport",
+          "uz": "doping, taqiqlangan vositalarni qo'llash",
+          "collocations": [
+            "doping scandals",
+            "anti-doping rules",
+            "be banned for doping",
+            "a doping test"
+          ],
+          "example": "A series of doping scandals has seriously damaged public trust in athletics.",
+          "synonyms": [
+            "drug-taking",
+            "drug use"
+          ]
+        },
+        {
+          "word": "match-fixing",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "illegally arranging the result of a game in advance, usually to make money from betting",
+          "uz": "o'yin natijasini oldindan kelishib qo'yish",
+          "collocations": [
+            "allegations of match-fixing",
+            "a match-fixing scandal",
+            "be involved in match-fixing",
+            "combat match-fixing"
+          ],
+          "example": "The growth of online betting has increased the risk of match-fixing in lower leagues.",
+          "synonyms": [
+            "game-rigging",
+            "result manipulation"
+          ]
+        },
+        {
+          "word": "hooliganism",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "violent and destructive behaviour, especially by sports fans",
+          "uz": "bezorilik (ayniqsa muxlislar tomonidan)",
+          "collocations": [
+            "football hooliganism",
+            "tackle hooliganism",
+            "acts of hooliganism",
+            "a resurgence of hooliganism"
+          ],
+          "example": "Stricter stadium security has greatly reduced football hooliganism since the 1980s.",
+          "synonyms": [
+            "fan violence",
+            "rowdyism"
+          ]
+        },
+        {
+          "word": "endurance",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the ability to keep doing something difficult or tiring for a long time",
+          "uz": "chidamlilik",
+          "collocations": [
+            "physical endurance",
+            "build endurance",
+            "endurance sports",
+            "a test of endurance"
+          ],
+          "example": "Marathon running is a test of endurance as much as of speed.",
+          "synonyms": [
+            "staying power",
+            "resilience"
+          ]
+        },
+        {
+          "word": "broadcasting rights",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the legal right to show sports events on television or online",
+          "uz": "translyatsiya huquqlari",
+          "collocations": [
+            "sell broadcasting rights",
+            "lucrative broadcasting rights",
+            "bid for broadcasting rights",
+            "television broadcasting rights"
+          ],
+          "example": "The sale of broadcasting rights now provides the majority of income for top football leagues.",
+          "synonyms": [
+            "TV rights",
+            "media rights"
+          ]
+        },
+        {
+          "word": "extreme sports",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "sports that involve speed, height or danger, such as skydiving or rock climbing",
+          "uz": "ekstremal sport turlari",
+          "collocations": [
+            "take up extreme sports",
+            "dangerous extreme sports",
+            "the popularity of extreme sports",
+            "extreme sports enthusiasts"
+          ],
+          "example": "Insurance companies often refuse to cover injuries caused by extreme sports.",
+          "synonyms": [
+            "action sports",
+            "adventure sports"
+          ]
+        },
+        {
+          "word": "legacy",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the long-term effects of an event, such as new facilities or increased participation",
+          "uz": "meros, uzoq muddatli natija",
+          "collocations": [
+            "a lasting legacy",
+            "the Olympic legacy",
+            "leave a legacy",
+            "a sporting legacy"
+          ],
+          "example": "Organisers promised that the games would leave a lasting legacy of improved sports facilities.",
+          "synonyms": [
+            "long-term impact",
+            "heritage"
+          ]
+        },
+        {
+          "word": "gruelling",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "extremely tiring and demanding",
+          "uz": "juda og'ir, holdan toydiradigan",
+          "collocations": [
+            "a gruelling schedule",
+            "gruelling training",
+            "a gruelling race",
+            "a gruelling season"
+          ],
+          "example": "Elite gymnasts follow a gruelling training schedule from a very young age.",
+          "synonyms": [
+            "exhausting",
+            "punishing"
+          ]
+        },
+        {
+          "word": "adrenaline rush",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a sudden feeling of excitement and energy, often caused by danger",
+          "uz": "adrenalin to'lqini, kuchli hayajon",
+          "collocations": [
+            "get an adrenaline rush",
+            "seek an adrenaline rush",
+            "the adrenaline rush of",
+            "a huge adrenaline rush"
+          ],
+          "example": "Many young people take up skydiving simply for the adrenaline rush it provides.",
+          "synonyms": [
+            "thrill",
+            "buzz"
+          ]
+        },
+        {
+          "word": "transfer fee",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the money paid by one club to another in order to sign a player",
+          "uz": "transfer to'lovi (o'yinchini sotib olish narxi)",
+          "collocations": [
+            "a record transfer fee",
+            "pay a transfer fee",
+            "inflated transfer fees",
+            "transfer fees of over"
+          ],
+          "example": "Record transfer fees have prompted calls for spending limits in professional football.",
+          "synonyms": [
+            "signing fee",
+            "transfer price"
+          ]
+        },
+        {
+          "word": "prowess",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "great skill or ability in a particular activity",
+          "uz": "yuksak mahorat, qobiliyat",
+          "collocations": [
+            "athletic prowess",
+            "sporting prowess",
+            "physical prowess",
+            "demonstrate their prowess"
+          ],
+          "example": "Nations often use success at the Olympics to showcase their sporting prowess.",
+          "synonyms": [
+            "expertise",
+            "skill"
+          ]
+        },
+        {
+          "word": "jingoistic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "showing aggressive and excessive pride in your own country",
+          "uz": "haddan oshgan, tajovuzkor millatparvarlik ruhidagi",
+          "collocations": [
+            "jingoistic coverage",
+            "jingoistic headlines",
+            "jingoistic fervour",
+            "openly jingoistic"
+          ],
+          "example": "Jingoistic media coverage of international matches can inflame tensions between rival supporters.",
+          "synonyms": [
+            "chauvinistic",
+            "nationalistic"
+          ]
+        },
+        {
+          "word": "sportswashing",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "using investment in sport to improve the reputation of a government or company with a poor record",
+          "uz": "sport orqali obro'ni \"oqlash\" (yomon nomni yashirish)",
+          "collocations": [
+            "accusations of sportswashing",
+            "a form of sportswashing",
+            "sportswashing by wealthy states",
+            "criticised as sportswashing"
+          ],
+          "example": "Human rights groups have condemned the purchase of famous football clubs by wealthy states as sportswashing.",
+          "synonyms": [
+            "reputation laundering",
+            "image laundering"
+          ]
+        },
+        {
+          "word": "white elephant",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an expensive building or project that is useless or costs too much to maintain",
+          "uz": "foydasiz, saqlash qimmatga tushadigan inshoot (\"oq fil\")",
+          "collocations": [
+            "become a white elephant",
+            "an expensive white elephant",
+            "stadiums that are now white elephants",
+            "turn into a white elephant"
+          ],
+          "example": "Several stadiums built for the tournament have become white elephants, standing empty for most of the year.",
+          "synonyms": [
+            "costly failure",
+            "money pit"
+          ]
+        },
+        {
+          "word": "physical literacy",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the confidence, skills and motivation needed to stay physically active throughout life",
+          "uz": "jismoniy savodxonlik (umrbod faol bo'lish uchun ko'nikma va motivatsiya)",
+          "collocations": [
+            "develop physical literacy",
+            "promote physical literacy",
+            "physical literacy in early childhood",
+            "a foundation of physical literacy"
+          ],
+          "example": "Primary schools play a key role in developing the physical literacy that underpins an active adult life.",
+          "synonyms": [
+            "movement competence",
+            "physical competence"
+          ]
+        },
+        {
+          "word": "tribalism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "strong loyalty to your own group, often combined with hostility towards rivals",
+          "uz": "guruhbozlik, o'z guruhiga ko'r-ko'rona sadoqat",
+          "collocations": [
+            "sporting tribalism",
+            "fan tribalism",
+            "a sense of tribalism",
+            "fuel tribalism"
+          ],
+          "example": "Fierce tribalism among supporters can turn friendly rivalry into open hostility.",
+          "synonyms": [
+            "factionalism",
+            "partisanship"
+          ]
+        },
+        {
+          "word": "disrepute",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a state of having lost the respect or good opinion of others",
+          "uz": "obro'sizlik, sharmandalik",
+          "collocations": [
+            "bring the game into disrepute",
+            "bring the sport into disrepute",
+            "fall into disrepute",
+            "charged with bringing the game into disrepute"
+          ],
+          "example": "Players who abuse referees are frequently fined for bringing the game into disrepute.",
+          "synonyms": [
+            "dishonour",
+            "discredit"
+          ]
+        },
+        {
+          "word": "cut-throat",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "extremely competitive in a ruthless way",
+          "uz": "shafqatsiz, ayovsiz (raqobat)",
+          "collocations": [
+            "cut-throat competition",
+            "a cut-throat industry",
+            "the cut-throat world of",
+            "a cut-throat environment"
+          ],
+          "example": "The cut-throat world of professional tennis leaves little room for players who lose form.",
+          "synonyms": [
+            "ruthless",
+            "fierce"
+          ]
+        },
+        {
+          "word": "marginal gains",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "many small improvements that together lead to a significant overall advantage",
+          "uz": "mayda yaxshilanishlar (yig'indisi katta ustunlik beradi)",
+          "collocations": [
+            "the pursuit of marginal gains",
+            "a philosophy of marginal gains",
+            "focus on marginal gains",
+            "the marginal gains approach"
+          ],
+          "example": "British cycling's success was attributed to a philosophy of marginal gains, from improved diet to better sleep.",
+          "synonyms": [
+            "incremental improvements",
+            "small gains"
+          ]
+        },
+        {
+          "word": "regimen",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a strict plan of exercise, diet or treatment",
+          "uz": "qat'iy rejim (mashg'ulot, parhez)",
+          "collocations": [
+            "a training regimen",
+            "a strict regimen",
+            "a demanding regimen",
+            "follow a regimen"
+          ],
+          "example": "Olympic swimmers follow a demanding regimen that can include over twenty hours of training a week.",
+          "synonyms": [
+            "routine",
+            "programme"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
-import '../models/content.dart';
 import '../theme.dart';
+import '../screens/app_shell.dart';
+import '../screens/course_screen.dart';
 import '../zoom.dart';
 
 /// Limits content width so pages look good on a wide Windows screen, and
@@ -66,7 +67,7 @@ class SectionPage extends StatelessWidget {
   }
 }
 
-/// Large page title with the stage switcher on the right.
+/// Large page title with zoom and the current band on the right.
 class PageHeader extends StatelessWidget {
   const PageHeader({super.key, required this.title, this.subtitle, this.eyebrow});
 
@@ -142,138 +143,51 @@ class PageHeader extends StatelessWidget {
   }
 }
 
-/// Shows the current stage; tapping it lets the learner change stage.
+/// Shows the learner's current band in the course; tapping it opens the
+/// course tab.
 class StageChip extends StatelessWidget {
   const StageChip({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final progress = AppScope.of(context).progress;
+    final scope = AppScope.of(context);
+    final progress = scope.progress;
     final theme = Theme.of(context);
     return ListenableBuilder(
       listenable: progress,
-      builder: (context, _) => Material(
-        color: theme.colorScheme.surface,
-        shape: StadiumBorder(
-            side: BorderSide(color: theme.colorScheme.outlineVariant)),
-        child: InkWell(
-          customBorder: const StadiumBorder(),
-          onTap: () => showStagePicker(context),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(12, 8, 8, 8),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Container(
-                  width: 8,
-                  height: 8,
-                  decoration: const BoxDecoration(
-                      color: AppColors.accent, shape: BoxShape.circle),
-                ),
-                const SizedBox(width: 8),
-                Flexible(
-                  child: Text('Band ${progress.stage.short}',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: theme.textTheme.labelLarge),
-                ),
-                const Icon(Icons.expand_more, size: 20),
-              ],
+      builder: (context, _) {
+        final band = scope.content.course.currentBand(progress);
+        return Material(
+          color: theme.colorScheme.surface,
+          shape: StadiumBorder(
+              side: BorderSide(color: theme.colorScheme.outlineVariant)),
+          child: InkWell(
+            customBorder: const StadiumBorder(),
+            onTap: () => goToTab(context, AppTab.course, () => const CourseScreen()),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Container(
+                    width: 8,
+                    height: 8,
+                    decoration: const BoxDecoration(
+                        color: AppColors.accent, shape: BoxShape.circle),
+                  ),
+                  const SizedBox(width: 8),
+                  Flexible(
+                    child: Text('Band ${band.toStringAsFixed(1)} → 9',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: theme.textTheme.labelLarge),
+                  ),
+                ],
+              ),
             ),
           ),
-        ),
-      ),
-    );
-  }
-}
-
-Future<void> showStagePicker(BuildContext context) {
-  final progress = AppScope.of(context).progress;
-  return showModalBottomSheet<void>(
-    context: context,
-    showDragHandle: true,
-    backgroundColor: Theme.of(context).colorScheme.surface,
-    constraints: const BoxConstraints(maxWidth: 560),
-    builder: (context) => SafeArea(
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text('Choose your stage',
-                style: Theme.of(context).textTheme.titleLarge),
-            const SizedBox(height: 4),
-            Text('Pick the step that matches your current IELTS band.',
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: Theme.of(context).colorScheme.onSurfaceVariant)),
-            const SizedBox(height: 14),
-            for (final s in Stage.values)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 8),
-                child: _StageOption(
-                  stage: s,
-                  selected: progress.stage == s,
-                  onTap: () {
-                    progress.setStage(s);
-                    Navigator.of(context).pop();
-                  },
-                ),
-              ),
-          ],
-        ),
-      ),
-    ),
-  );
-}
-
-class _StageOption extends StatelessWidget {
-  const _StageOption(
-      {required this.stage, required this.selected, required this.onTap});
-
-  final Stage stage;
-  final bool selected;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return Material(
-      color: selected
-          ? theme.colorScheme.primaryContainer
-          : theme.colorScheme.surfaceContainerLow,
-      borderRadius: BorderRadius.circular(18),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(18),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(14),
-          child: Row(
-            children: [
-              IconBubble(
-                icon: Icons.trending_up,
-                color: selected ? Colors.white : AppColors.accent,
-                background: selected ? AppColors.accent : AppColors.accentSoft,
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text('Band ${stage.short}',
-                        style: theme.textTheme.titleMedium),
-                    Text(stage.long,
-                        style: theme.textTheme.bodySmall?.copyWith(
-                            color: theme.colorScheme.onSurfaceVariant)),
-                  ],
-                ),
-              ),
-              if (selected)
-                const Icon(Icons.check_circle, color: AppColors.accent),
-            ],
-          ),
-        ),
-      ),
+        );
+      },
     );
   }
 }
@@ -366,6 +280,8 @@ abstract final class Accents {
   static const blue = (Color(0xFF3E6FD8), Color(0xFFE3EBFB));
   static const green = (AppColors.success, AppColors.successSoft);
   static const navy = (AppColors.inkSoft, AppColors.cool);
+
+  static const all = [orange, blue, green, lilac, navy];
 }
 
 class SectionTitle extends StatelessWidget {

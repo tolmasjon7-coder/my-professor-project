@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 
 import '../models/content.dart';
+import 'course.dart';
 
 /// Loads all learning content from the bundled JSON files once.
 ///
@@ -14,12 +15,17 @@ class ContentRepository {
     required this.passages,
     required this.lessons,
     required this.exercises,
+    this.tests = const [],
   });
 
   final List<Topic> topics;
   final List<Passage> passages;
   final List<Lesson> lessons;
   final List<Exercise> exercises;
+  final List<ReadingTest> tests;
+
+  /// The Band 6 → 9 day-by-day course built from this content.
+  late final Course course = Course.build(this);
 
   static Future<ContentRepository> load([AssetBundle? bundle]) async {
     final b = bundle ?? rootBundle;
@@ -36,6 +42,7 @@ class ContentRepository {
       vocabulary: await folder('vocabulary'),
       reading: await folder('reading'),
       writing: await folder('writing'),
+      tests: await folder('tests'),
     );
   }
 
@@ -43,6 +50,7 @@ class ContentRepository {
     required List<Map<String, dynamic>> vocabulary,
     required List<Map<String, dynamic>> reading,
     required List<Map<String, dynamic>> writing,
+    List<Map<String, dynamic>> tests = const [],
   }) {
     final topics = <String, Topic>{};
     for (final file in vocabulary) {
@@ -71,11 +79,17 @@ class ContentRepository {
         for (final x in (file['exercises'] as List? ?? const []))
           Exercise.fromJson(x as Map<String, dynamic>),
     ];
+    final fullTests = [
+      for (final file in tests)
+        for (final t in (file['tests'] as List? ?? const []))
+          ReadingTest.fromJson(t as Map<String, dynamic>),
+    ]..sort((a, b) => a.id.compareTo(b.id));
     return ContentRepository(
       topics: topics.values.toList(),
       passages: passages,
       lessons: lessons,
       exercises: exercises,
+      tests: fullTests,
     );
   }
 
@@ -106,6 +120,34 @@ class ContentRepository {
       if (x.id == id && index != null && index < x.items.length) {
         return (x, index);
       }
+    }
+    return null;
+  }
+
+  Passage? passageById(String id) {
+    for (final p in passages) {
+      if (p.id == id) return p;
+    }
+    return null;
+  }
+
+  Lesson? lessonById(String id) {
+    for (final l in lessons) {
+      if (l.id == id) return l;
+    }
+    return null;
+  }
+
+  Exercise? exerciseById(String id) {
+    for (final x in exercises) {
+      if (x.id == id) return x;
+    }
+    return null;
+  }
+
+  ReadingTest? testById(String id) {
+    for (final t in tests) {
+      if (t.id == id) return t;
     }
     return null;
   }

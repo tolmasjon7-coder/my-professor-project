@@ -1,0 +1,433 @@
+{
+  "tests": [
+    {
+      "id": "t02",
+      "title": "Full Reading Test 2",
+      "passages": [
+        {
+          "id": "t02-p1-mangroves",
+          "stage": 1,
+          "title": "Guardians of the Coast: Why Mangroves Matter",
+          "topic": "Environment",
+          "skill": "Full test: matching headings, True / False / Not Given, sentence completion",
+          "paragraphs": [
+            "Along many tropical and subtropical coastlines grows a type of forest unlike any other. Mangroves are trees and shrubs that live in the zone between high and low tide, with their roots regularly flooded by salt water. They are found mainly in the tropics, although a few hardy species extend into warm temperate regions, such as northern New Zealand. For much of history, these muddy swamps were regarded as worthless land, fit only to be cleared or drained. Over the past few decades, however, scientists have come to see them as among the most valuable ecosystems on the planet.",
+            "Living on the edge of the sea is demanding. Salt is harmful to most plants, and the waterlogged mud in which mangroves grow contains very little oxygen. Some species filter out most of the salt as water is absorbed by their roots, while others take salt in and get rid of it through special glands on their leaves. To cope with the lack of oxygen, many mangroves produce roots that grow upwards out of the mud like rows of pencils, allowing air to reach the root system at low tide. Others are supported by arching stilt roots. Even their way of reproducing is unusual: in several species the seeds begin to grow while still attached to the parent tree, and the young plants that eventually drop off can float for long periods before settling on a suitable shore.",
+            "The most immediate benefit that mangroves provide to people is protection. The dense tangle of roots and trunks acts as a brake on incoming water, absorbing part of the energy of waves before they reach the shore. Research suggests that wide forests in particular may lessen the impact of storm surges, although the degree of protection depends on the width of the forest and the strength of the storm. The roots also trap mud and sand, which helps to prevent erosion. Where mangroves have been removed, the alternative is often a sea wall, which is costly to build and maintain. Mangroves are not, however, a complete defence against the most extreme events, such as tsunamis, and experts warn against treating them as a substitute for proper warning systems.",
+            "Mangroves are equally important below the waterline. The sheltered channels between their roots offer food and protection from predators to young fish, crabs, prawns and shellfish, and some species that are later caught far out at sea spend the early part of their lives there. As a result, the health of mangrove forests is closely linked to the productivity of nearby fisheries. Large numbers of people living along tropical coasts also depend on mangroves for fish, firewood, building materials and, in some places, honey.",
+            "Mangroves have recently attracted attention for a less visible reason: their role in storing carbon. Like all plants, they absorb carbon dioxide as they grow, but because the soil is waterlogged and short of oxygen, their dead leaves, branches and roots decay extremely slowly and build up over hundreds or even thousands of years. The greater part of the carbon in a mangrove forest is therefore found not in the trees themselves but in the soil beneath them. Area for area, mangroves can hold considerably more carbon than many forests on land, which is why they are often described as a 'blue carbon' ecosystem. When mangroves are cleared, however, much of this stored carbon may be released.",
+            "Despite their value, mangroves have been disappearing. A significant proportion of the world's mangrove area has been lost since the middle of the twentieth century, although estimates of the exact figure vary. In parts of South-East Asia and Latin America, large areas were cleared to make way for ponds in which shrimp are farmed, while elsewhere forests have been converted into rice fields or plantations, or removed for ports, hotels and housing. Pollution and dams on rivers have also taken their toll. There is some encouraging news, however: according to several recent assessments, the rate of loss appears to have slowed.",
+            "Efforts to bring mangroves back have produced mixed results. Many early projects simply planted large numbers of seedlings on open mudflats that were too low and stayed underwater for too long, and a high proportion of the young trees died. Ecologists now argue that a better approach is to restore tidal flow, for example by breaking down the walls of abandoned ponds, so that seeds carried by the water can establish themselves naturally. Looking ahead, rising sea levels pose a further challenge. Mangroves can cope with gradual change by trapping sediment and building up the ground beneath them, or by spreading inland. Where sea walls, roads or buildings stand in the way, however, the forests may be caught in what is known as 'coastal squeeze' and slowly disappear."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  The forces behind a shrinking habitat",
+                "ii  How mangroves spread across the oceans",
+                "iii  Surviving where few trees can",
+                "iv  A natural barrier against the sea",
+                "v  The commercial value of mangrove timber",
+                "vi  A shelter for young marine life and a source of livelihoods",
+                "vii  Rebuilding forests and the challenges ahead",
+                "viii  Hidden stores beneath the forest floor",
+                "ix  Government schemes that pay for replanting"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "iii  Surviving where few trees can",
+                  "evidence": "Living on the edge of the sea is demanding.",
+                  "explanation": "The paragraph explains how mangroves deal with salt and a lack of oxygen, conditions that are 'harmful to most plants'. Heading ii is a trap: floating seedlings are mentioned only in the last sentence, as one more adaptation."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "iv  A natural barrier against the sea",
+                  "evidence": "The dense tangle of roots and trunks acts as a brake on incoming water",
+                  "explanation": "'A natural barrier against the sea' paraphrases the idea that roots and trunks act 'as a brake on incoming water', reduce waves and prevent erosion. The comparison with a sea wall supports this heading."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "vi  A shelter for young marine life and a source of livelihoods",
+                  "evidence": "The sheltered channels between their roots offer food and protection from predators to young fish, crabs, prawns and shellfish",
+                  "explanation": "'Shelter for young marine life' paraphrases 'protection ... to young fish, crabs, prawns', and 'a source of livelihoods' covers people who 'depend on mangroves for fish, firewood, building materials'. Heading v is wrong: timber is not discussed as a commercial product."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "viii  Hidden stores beneath the forest floor",
+                  "evidence": "The greater part of the carbon in a mangrove forest is therefore found not in the trees themselves but in the soil beneath them.",
+                  "explanation": "'Hidden stores' refers to the carbon ('a less visible reason'), and 'beneath the forest floor' paraphrases 'in the soil beneath them'."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "i  The forces behind a shrinking habitat",
+                  "evidence": "Despite their value, mangroves have been disappearing.",
+                  "explanation": "'A shrinking habitat' = 'mangroves have been disappearing', and 'the forces behind' it are the causes the paragraph lists: shrimp ponds, farming, development, pollution and dams on rivers."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "vii  Rebuilding forests and the challenges ahead",
+                  "evidence": "Efforts to bring mangroves back have produced mixed results.",
+                  "explanation": "'Rebuilding forests' = 'efforts to bring mangroves back', and 'the challenges ahead' = 'Looking ahead, rising sea levels pose a further challenge'. Heading ix is a distractor: governments and payments are never mentioned."
+                }
+              ]
+            },
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+              "questions": [
+                {
+                  "prompt": "Some kinds of mangrove are able to grow beyond the tropics.",
+                  "answer": "True",
+                  "evidence": "a few hardy species extend into warm temperate regions",
+                  "explanation": "'Some kinds' = 'a few hardy species'; 'beyond the tropics' = 'into warm temperate regions'. The word 'mainly' in the same sentence tells you the tropics are not the only place they grow."
+                },
+                {
+                  "prompt": "Mangrove forests can be relied on to protect coastal communities from tsunamis.",
+                  "answer": "False",
+                  "evidence": "Mangroves are not, however, a complete defence against the most extreme events, such as tsunamis",
+                  "explanation": "'Can be relied on to protect' contradicts 'not ... a complete defence'. Experts even warn against treating mangroves 'as a substitute for proper warning systems'."
+                },
+                {
+                  "prompt": "Fish that spend their early lives among mangroves grow larger than those that do not.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage says young fish find 'food and protection' there and that mangroves are linked to 'the productivity of nearby fisheries', but it never compares the size of fish. Do not turn 'productivity' into 'larger fish'."
+                },
+                {
+                  "prompt": "Mangroves take in carbon dioxide more quickly than any other type of forest.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage compares how much carbon mangroves can 'hold' (storage), not how fast they absorb it, and the comparison is only with 'many forests on land', not every other type. The speed of absorption is not mentioned."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Most of the carbon held in a mangrove forest is located in the ______ rather than in the trees.",
+                  "answer": "soil",
+                  "accept": [
+                    "soil",
+                    "the soil"
+                  ],
+                  "evidence": "The greater part of the carbon in a mangrove forest is therefore found not in the trees themselves but in the soil beneath them.",
+                  "explanation": "'Most of' = 'the greater part of'; 'rather than in the trees' = 'not in the trees themselves'. 'Atmosphere' is wrong: that is where the carbon comes from and may return to."
+                },
+                {
+                  "prompt": "Instead of just planting seedlings, ecologists now recommend restoring ______ so that the forest can re-establish itself.",
+                  "answer": "tidal flow",
+                  "accept": [
+                    "tidal flow"
+                  ],
+                  "evidence": "to restore tidal flow, for example by breaking down the walls of abandoned ponds, so that seeds carried by the water can establish themselves naturally",
+                  "explanation": "'Re-establish itself' paraphrases 'seeds ... can establish themselves naturally'. Breaking down pond walls is only an example of how tidal flow is restored."
+                },
+                {
+                  "prompt": "When sea walls or buildings prevent mangroves from moving inland as the sea rises, the forests may be lost through ______.",
+                  "answer": "coastal squeeze",
+                  "accept": [
+                    "coastal squeeze"
+                  ],
+                  "evidence": "the forests may be caught in what is known as 'coastal squeeze' and slowly disappear",
+                  "explanation": "'Prevent mangroves from moving inland' paraphrases 'Where sea walls, roads or buildings stand in the way' of 'spreading inland'; 'be lost' = 'disappear'."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t02-p2-gamification",
+          "stage": 2,
+          "title": "Points, Badges and Learning: Does Gamification Work?",
+          "topic": "Education",
+          "skill": "Full test: matching information, writer's views (Yes / No / Not Given), multiple choice",
+          "paragraphs": [
+            "Anyone who has used a language-learning app in recent years will be familiar with the experience: a cheerful animation celebrates a correct answer, points accumulate, and a counter records how many days in a row the user has practised. Such features are examples of what has come to be called 'gamification', the use of elements borrowed from games in settings that are not themselves games. Since the term came into wide use in the early 2010s, the idea has spread from marketing and fitness apps into schools and universities, where its supporters claim that it can turn reluctant pupils into enthusiastic learners. Whether it actually helps people learn, rather than simply keeping them busy, is a more complicated question than its popularity might suggest.",
+            "It is worth being clear about what gamification is and is not. It does not normally involve playing a game. A teacher who asks a class to build a medieval town in a video game in order to learn about history is using what researchers call game-based learning. Gamification, by contrast, leaves the original task largely unchanged and adds a layer of game-like features on top: points for completed exercises, badges for reaching milestones, levels that unlock new material and leaderboards that rank participants against one another. The two approaches are frequently confused in public discussion, yet they raise rather different questions, and evidence about one cannot simply be transferred to the other.",
+            "The appeal of gamification rests on a plausible idea. Games are remarkably good at holding attention; people will spend hours trying to complete a difficult level, failing repeatedly without giving up. If the features that make games so compelling could be attached to schoolwork, the argument runs, students might bring the same persistence to their studies. Some of these features also have a sound educational basis. Frequent, immediate feedback is known to support learning, and breaking a large goal into visible steps, as a progress bar does, can make a demanding course seem more manageable. In this sense, a well-designed gamified course may simply be applying good teaching principles in a new form.",
+            "The difficulty is that motivation is not a single quantity that can be increased by adding rewards. Psychologists have long distinguished between intrinsic motivation, which comes from interest in or enjoyment of an activity itself, and extrinsic motivation, which depends on some external reward. A substantial body of research suggests that, under certain conditions, offering rewards for an activity that people already find interesting can reduce their interest in it, presumably because they begin to see the activity as a means to an end rather than as worthwhile in itself. Points and badges are, in effect, extrinsic rewards. If they are attached to tasks that students would otherwise enjoy, there is a risk that they will crowd out the very curiosity that teachers hope to encourage.",
+            "Leaderboards illustrate a further problem. Ranking students publicly may spur on those near the top, but it can have the opposite effect on those near the bottom, who may conclude that there is little point in trying. Since the students who are struggling are often precisely those whom teachers most want to engage, a feature that motivates mainly the already successful is of doubtful value. There is also the matter of what gamified systems actually reward. Points are usually given for things that are easy to count, such as the number of exercises completed or the number of consecutive days of practice, rather than for depth of understanding. A learner who protects a long streak by completing the quickest possible exercise each evening has satisfied the system without necessarily learning very much.",
+            "What, then, does the evidence show? Reviews that have combined the results of many studies generally report that gamification has a positive effect on learning outcomes, but the average effect tends to be modest, and the results of individual studies vary widely. Some interventions appear highly effective; others make no difference, and a few seem to be counterproductive. Interpreting this research is not straightforward. Many studies are small, last only a few weeks, and compare a gamified course with an ordinary one without allowing for the extra attention that any new approach brings. Students often respond positively to something unfamiliar, and there is some evidence that the initial enthusiasm for gamified features fades once they become routine.",
+            "None of this means that gamification should be abandoned. Rather, it suggests that the question 'Does gamification work?' is too broad to be answered usefully. A more productive question is which elements work, for which learners and for which kinds of task. Features that provide clear feedback and a sense of progress seem more promising than those that depend on competition or on rewards for their own sake. Allowing students some choice, for example over the order in which they tackle topics, may support the sense of control that is associated with lasting motivation. Game designers themselves would probably point out that the best games are not enjoyable because of their points and badges; they are enjoyable because the challenges are well judged and the activity is satisfying in itself. Education might gain more from borrowing that insight than from borrowing the scoreboard."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "questions": [
+                {
+                  "prompt": "a warning that findings about one teaching approach should not be applied to a different one",
+                  "answer": "B",
+                  "evidence": "evidence about one cannot simply be transferred to the other",
+                  "explanation": "'Should not be applied to a different one' paraphrases 'cannot simply be transferred to the other', referring to gamification and game-based learning."
+                },
+                {
+                  "prompt": "a reason why a ranking system may fail the learners who most need help",
+                  "answer": "E",
+                  "evidence": "Since the students who are struggling are often precisely those whom teachers most want to engage, a feature that motivates mainly the already successful is of doubtful value.",
+                  "explanation": "'A ranking system' = 'Leaderboards' / 'Ranking students publicly'; 'the learners who most need help' = 'the students who are struggling'."
+                },
+                {
+                  "prompt": "an explanation of how rewards might lessen enjoyment of an activity",
+                  "answer": "D",
+                  "evidence": "offering rewards for an activity that people already find interesting can reduce their interest in it",
+                  "explanation": "'Lessen enjoyment' paraphrases 'reduce their interest', and the paragraph explains why: people 'see the activity as a means to an end'. Paragraph E also discusses a problem with rewards, but it concerns what is rewarded, not loss of enjoyment."
+                },
+                {
+                  "prompt": "a reference to a positive reaction that may not last",
+                  "answer": "F",
+                  "evidence": "there is some evidence that the initial enthusiasm for gamified features fades once they become routine",
+                  "explanation": "'A positive reaction' = 'initial enthusiasm'; 'may not last' = 'fades once they become routine'. This is the 'novelty effect', which makes short studies hard to interpret."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "Gamification typically requires learners to take part in a game.",
+                  "answer": "No",
+                  "evidence": "It does not normally involve playing a game.",
+                  "explanation": "'Typically' = 'normally', but the writer says gamification does NOT involve playing a game; that describes game-based learning. The statement contradicts the writer."
+                },
+                {
+                  "prompt": "Certain features of gamified courses reflect established principles of good teaching.",
+                  "answer": "Yes",
+                  "evidence": "a well-designed gamified course may simply be applying good teaching principles in a new form",
+                  "explanation": "The writer says some features 'have a sound educational basis', such as immediate feedback and visible steps, and calls them 'good teaching principles in a new form'."
+                },
+                {
+                  "prompt": "The motivational effect of badges is stronger than that of points.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer groups points and badges together as 'extrinsic rewards' and never compares their effects. The mention of both in paragraph D may tempt you, but no comparison is made."
+                },
+                {
+                  "prompt": "Gamified systems tend to reward the amount of activity rather than the quality of learning.",
+                  "answer": "Yes",
+                  "evidence": "Points are usually given for things that are easy to count, such as the number of exercises completed or the number of consecutive days of practice, rather than for depth of understanding.",
+                  "explanation": "'Tend to' = 'usually'; 'the amount of activity' = 'things that are easy to count' (number of exercises and days); 'quality of learning' = 'depth of understanding'."
+                },
+                {
+                  "prompt": "Most students say they prefer gamified courses to conventional ones.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph F says students 'often respond positively to something unfamiliar', but this is about reactions to novelty, not stated preferences, and there is no information about what most students say."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "What point does the writer make in the first paragraph?",
+                  "options": [
+                    "Language-learning apps were the first products to use gamification.",
+                    "The success of gamification in schools has encouraged its use in marketing.",
+                    "The fact that gamification is popular does not prove that it helps people learn.",
+                    "Reluctant pupils have been shown to benefit most from gamified lessons."
+                  ],
+                  "answer": "The fact that gamification is popular does not prove that it helps people learn.",
+                  "evidence": "Whether it actually helps people learn, rather than simply keeping them busy, is a more complicated question than its popularity might suggest.",
+                  "explanation": "The writer contrasts popularity with real learning. A is not stated; B reverses the direction (it spread from marketing into schools); D is only a claim made by 'its supporters', not something shown."
+                },
+                {
+                  "prompt": "According to paragraph D, points and badges may reduce students' curiosity because",
+                  "options": [
+                    "students may come to regard a task merely as a way of obtaining something else.",
+                    "students who fail to earn rewards may feel embarrassed in front of others.",
+                    "rewards are given too rarely to keep students interested.",
+                    "they make tasks seem easier than they really are."
+                  ],
+                  "answer": "students may come to regard a task merely as a way of obtaining something else.",
+                  "evidence": "presumably because they begin to see the activity as a means to an end rather than as worthwhile in itself",
+                  "explanation": "'A way of obtaining something else' paraphrases 'a means to an end'. B describes the leaderboard problem in paragraph E, and C and D are not mentioned."
+                },
+                {
+                  "prompt": "What does the writer say about reviews that combine many studies of gamification?",
+                  "options": [
+                    "They show that gamification usually harms learning.",
+                    "They report an overall benefit that is fairly small and hides wide variation.",
+                    "They prove that only well-designed courses produce any benefit at all.",
+                    "They have been carried out over too short a period to be useful."
+                  ],
+                  "answer": "They report an overall benefit that is fairly small and hides wide variation.",
+                  "evidence": "the average effect tends to be modest, and the results of individual studies vary widely",
+                  "explanation": "'Fairly small' = 'modest'; 'wide variation' = 'vary widely'. A is wrong because only 'a few' studies are counterproductive. D confuses the reviews with the individual studies, many of which 'last only a few weeks'."
+                },
+                {
+                  "prompt": "What is the writer's main conclusion in the final paragraph?",
+                  "options": [
+                    "Gamification has failed and should be replaced by game-based learning.",
+                    "Competition is the most effective way to motivate students.",
+                    "Teachers should allow students to choose which topics to study.",
+                    "Education should copy what makes games satisfying rather than their reward systems."
+                  ],
+                  "answer": "Education should copy what makes games satisfying rather than their reward systems.",
+                  "evidence": "Education might gain more from borrowing that insight than from borrowing the scoreboard.",
+                  "explanation": "'That insight' is that good games are enjoyable because 'the activity is satisfying in itself'; 'the scoreboard' stands for points and badges. A contradicts 'None of this means that gamification should be abandoned'; B contradicts the doubts about competition; C is only one example ('some choice ... over the order'), not the main conclusion."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t02-p3-de-extinction",
+          "stage": 3,
+          "title": "Raising the Dead? The Science and Ethics of De-extinction",
+          "topic": "Science and Ethics",
+          "skill": "Full test: matching features, writer's claims (Yes / No / Not Given), summary completion",
+          "paragraphs": [
+            "For most of the history of conservation, extinction has been regarded as the one truly irreversible loss. A forest can be replanted and a polluted river cleaned, but a species, once gone, was assumed to be gone for ever. Advances in genetics have begun to unsettle that assumption. 'De-extinction', the attempt to recreate extinct animals or close approximations of them, has moved from the pages of science fiction into the laboratory, attracting substantial private investment and intense media interest. Its critics, however, are no less vocal than its champions, and the debate it has provoked touches on fundamental questions about what conservation is for.",
+            "Three broad methods are under discussion, and they differ considerably in what they could achieve. The oldest is back-breeding: selectively breeding living animals that retain traces of an extinct ancestor in order to concentrate those traits. Projects of this kind have sought to produce cattle resembling the aurochs, the wild ancestor of domestic cattle, in size, shape and behaviour. The second method, cloning, involves transferring the nucleus of a preserved cell into an egg cell from a related living species, and therefore requires that intact cells from the extinct animal survive. The third and most ambitious approach uses genome editing to alter the DNA of a living relative so that it carries particular genes of the lost species: an Asian elephant, for instance, might be modified to have the dense hair and thick layer of fat that allowed mammoths to endure the cold.",
+            "Each method is constrained by the material available. DNA begins to break down soon after death, and although usable genetic information has been recovered from remains preserved in permafrost, the prospects for animals that died out tens of millions of years ago, dinosaurs included, are generally considered to be nil. Even with a well-reconstructed genome, the product of editing would not be a mammoth in any strict sense, but an elephant carrying a modest number of mammoth genes, born to an elephant mother. Cloning has had its own sobering history. In the early 2000s, scientists produced a clone of the Pyrenean ibex, a wild goat whose last known individual had died a few years earlier, but the newborn animal survived for only a few minutes because of a defect in its lungs.",
+            "Supporters of de-extinction rarely claim that they can restore lost species exactly. Their case is rather that a functional substitute could perform the ecological role the original once played. The conservation biologist Ruth Callander, for example, argues that the disappearance of large grazing animals from parts of the far north may have contributed to the replacement of open grassland by less productive vegetation, and that cold-adapted elephants could, in principle, help to reverse this. Others advance a moral rather than an ecological argument. Since many recent extinctions were caused directly by human activity, the philosopher Mark Ellison contends that we have not merely the right but an obligation to undo the damage where we can, much as a person who breaks something is expected to mend it.",
+            "Critics respond on several fronts. One objection concerns cost. The ecologist Laura Benton points out that the money required to recreate a single species could protect large areas of habitat for many species that still exist, and she suspects that de-extinction appeals to wealthy donors precisely because it offers spectacle rather than the slow, unglamorous work of conservation. A related concern is sometimes described as 'moral hazard'. If the public comes to believe that extinction can be reversed, the argument goes, the political will to prevent it may weaken. This danger is difficult to quantify, and some commentators regard it as overstated, but it is taken seriously by many conservationists.",
+            "A further set of problems arises after birth. Many animals acquire crucial behaviour from their parents and from others of their kind: where to migrate, what to eat, how to avoid predators. A recreated animal raised by a surrogate of another species would have no one from whom to learn these things. The geneticist Samuel Hayward has stressed that a genome is not an organism; the microbes in an animal's gut, the social structure of its group and the environment in which it develops all shape what it becomes, and none of these can be retrieved from DNA alone. Animal welfare is also at stake. Cloning and genetic engineering in large mammals typically involve many failed pregnancies, and elephants, which are themselves endangered and highly social, would be problematic surrogates.",
+            "Even a healthy, well-adjusted animal would need somewhere to live. The pressures that drove a species to extinction, whether hunting, habitat loss or disease, have often not gone away, and releasing a recreated population into a landscape that can no longer support it would achieve little. Then there is the question of identity. When animals produced by editing a living species to resemble an extinct relative have been publicly presented as the return of that relative, many biologists have objected that altering a handful of genes does not recreate a species. The evolutionary biologist Anna Whitfield has suggested that it would be more honest to call such creatures newly engineered organisms. The disagreement is partly about definitions, but it matters, because the label 'de-extinct' may shape how the public judges the success of such projects.",
+            "It may be that the most valuable legacy of de-extinction research will lie elsewhere. The techniques it is refining, such as cloning from cells frozen decades ago and editing genes to improve resistance to disease, could help to preserve the genetic diversity of endangered species that still survive. Seen in this light, the choice between de-extinction and conventional conservation may be less stark than it first appears. What seems clear is that recreating lost animals cannot serve as a substitute for protecting living ones. A technology that offers, at best, a faint echo of what has been lost should not distract attention from the far larger number of species that can still be saved by more familiar means."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–E. You may use any letter more than once. NB Not all of the people are used.",
+              "options": [
+                "A  Ruth Callander",
+                "B  Mark Ellison",
+                "C  Laura Benton",
+                "D  Samuel Hayward",
+                "E  Anna Whitfield"
+              ],
+              "questions": [
+                {
+                  "prompt": "Funds devoted to reviving one extinct animal might achieve more if used to safeguard existing habitats.",
+                  "answer": "C  Laura Benton",
+                  "evidence": "the money required to recreate a single species could protect large areas of habitat for many species that still exist",
+                  "explanation": "'Funds devoted to reviving one extinct animal' paraphrases 'the money required to recreate a single species'; 'safeguard existing habitats' = 'protect large areas of habitat'."
+                },
+                {
+                  "prompt": "A revived species could help to restore a type of landscape that has largely disappeared.",
+                  "answer": "A  Ruth Callander",
+                  "evidence": "cold-adapted elephants could, in principle, help to reverse this",
+                  "explanation": "'This' refers to 'the replacement of open grassland by less productive vegetation'. Callander's argument is ecological: the substitute animal would 'perform the ecological role the original once played'."
+                },
+                {
+                  "prompt": "Information contained in DNA cannot by itself reproduce everything that makes an animal what it is.",
+                  "answer": "D  Samuel Hayward",
+                  "evidence": "a genome is not an organism",
+                  "explanation": "Hayward says gut microbes, social structure and environment 'shape what it becomes' and 'none of these can be retrieved from DNA alone'. Whitfield (E) is a distractor: she comments on what such animals should be called, not on the limits of DNA."
+                },
+                {
+                  "prompt": "Humans are morally bound to repair harm they have done to the natural world.",
+                  "answer": "B  Mark Ellison",
+                  "evidence": "we have not merely the right but an obligation to undo the damage where we can",
+                  "explanation": "'Morally bound' = 'an obligation'; 'repair harm' = 'undo the damage'. Ellison's argument is described as 'moral rather than ... ecological', which separates him from Callander."
+                },
+                {
+                  "prompt": "The attraction of de-extinction for some funders may lie in its dramatic quality.",
+                  "answer": "C  Laura Benton",
+                  "evidence": "she suspects that de-extinction appeals to wealthy donors precisely because it offers spectacle",
+                  "explanation": "'Funders' = 'wealthy donors'; 'its dramatic quality' = 'spectacle'. This is Benton's second point, so C is used twice."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "Media coverage of de-extinction has generally been favourable.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer mentions 'intense media interest', but interest is not the same as approval; nothing is said about whether the coverage was positive or negative."
+                },
+                {
+                  "prompt": "Recreating dinosaurs is a realistic long-term possibility.",
+                  "answer": "No",
+                  "evidence": "the prospects for animals that died out tens of millions of years ago, dinosaurs included, are generally considered to be nil",
+                  "explanation": "'Nil' prospects contradict 'a realistic possibility'. The reason given is that 'DNA begins to break down soon after death'."
+                },
+                {
+                  "prompt": "An animal recreated with the help of a surrogate of another species would lack important behaviour normally learned from its own kind.",
+                  "answer": "Yes",
+                  "evidence": "A recreated animal raised by a surrogate of another species would have no one from whom to learn these things.",
+                  "explanation": "'These things' are 'where to migrate, what to eat, how to avoid predators', behaviour that animals acquire 'from their parents and from others of their kind'."
+                },
+                {
+                  "prompt": "Methods developed for de-extinction may be of use to species that have not yet died out.",
+                  "answer": "Yes",
+                  "evidence": "could help to preserve the genetic diversity of endangered species that still survive",
+                  "explanation": "'Methods developed for de-extinction' = 'The techniques it is refining'; 'species that have not yet died out' = 'endangered species that still survive'. The writer presents this as possibly the research's 'most valuable legacy'."
+                },
+                {
+                  "prompt": "Recreating extinct species could reasonably take the place of efforts to protect species that are still alive.",
+                  "answer": "No",
+                  "evidence": "recreating lost animals cannot serve as a substitute for protecting living ones",
+                  "explanation": "'Take the place of' = 'serve as a substitute for'. The writer explicitly says it 'cannot', so the statement contradicts the writer. Note that the writer does say the two approaches may overlap ('less stark than it first appears'), which is different from one replacing the other."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "In back-breeding, living animals that still show some features of an extinct ancestor are bred selectively in order to ______ those features.",
+                  "answer": "concentrate",
+                  "accept": [
+                    "concentrate"
+                  ],
+                  "evidence": "selectively breeding living animals that retain traces of an extinct ancestor in order to concentrate those traits",
+                  "explanation": "'Still show some features' paraphrases 'retain traces'; 'those features' = 'those traits'. The verb needed after 'in order to' is 'concentrate'."
+                },
+                {
+                  "prompt": "Cloning is possible only if ______ from the extinct animal have been preserved.",
+                  "answer": "intact cells",
+                  "accept": [
+                    "intact cells",
+                    "cells"
+                  ],
+                  "evidence": "and therefore requires that intact cells from the extinct animal survive",
+                  "explanation": "'Is possible only if' paraphrases 'requires that'; 'have been preserved' = 'survive'. 'Egg cell' is wrong: that comes from a related living species."
+                },
+                {
+                  "prompt": "Genome editing would involve changing the DNA of a ______ so that it carries certain genes of the vanished species.",
+                  "answer": "living relative",
+                  "accept": [
+                    "living relative"
+                  ],
+                  "evidence": "uses genome editing to alter the DNA of a living relative so that it carries particular genes of the lost species",
+                  "explanation": "'Changing' = 'alter'; 'vanished species' = 'lost species'. 'Asian elephant' is only an example ('for instance') and would not fit after 'a'; the general answer is 'living relative'."
+                },
+                {
+                  "prompt": "A cloned Pyrenean ibex died within minutes of birth as a result of a problem with its ______.",
+                  "answer": "lungs",
+                  "accept": [
+                    "lungs"
+                  ],
+                  "evidence": "the newborn animal survived for only a few minutes because of a defect in its lungs",
+                  "explanation": "'Died within minutes' paraphrases 'survived for only a few minutes'; 'a problem with' = 'a defect in'."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

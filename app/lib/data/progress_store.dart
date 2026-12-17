@@ -16,6 +16,43 @@ enum ReviewGrade {
   final String label;
 }
 
+/// One full Reading test taken in the course.
+class TestAttempt {
+  const TestAttempt({
+    required this.testId,
+    required this.block,
+    required this.score,
+    required this.total,
+    required this.day,
+  });
+
+  factory TestAttempt.fromJson(Map<String, dynamic> j) => TestAttempt(
+        testId: j['test'] as String,
+        block: j['block'] as int,
+        score: j['score'] as int,
+        total: j['total'] as int,
+        day: j['day'] as int,
+      );
+
+  final String testId;
+
+  /// Course block (0–5) the test counted for.
+  final int block;
+  final int score;
+  final int total;
+
+  /// [ProgressStore.today] when the test was taken.
+  final int day;
+
+  /// Score scaled to the 40-question test.
+  int get outOf40 => total == 0 ? 0 : (score * 40 / total).round();
+
+  double get band => academicReadingBand(outOf40);
+
+  Map<String, dynamic> toJson() =>
+      {'test': testId, 'block': block, 'score': score, 'total': total, 'day': day};
+}
+
 /// Keeps all learner progress on the device (works offline).
 ///
 /// Vocabulary uses a Leitner-style spaced-repetition system: a word moves up
@@ -32,6 +69,18 @@ class ProgressStore extends ChangeNotifier {
     _xp = _decodeMap(_prefs.getString('xp'));
     _mistakes = (_prefs.getStringList('mistakes') ?? const []).toSet();
     _starred = (_prefs.getStringList('starred') ?? const []).toSet();
+    _courseFlags = (_prefs.getStringList('courseFlags') ?? const []).toSet();
+    _gatesPassed = {
+      for (final g in _prefs.getStringList('gatesPassed') ?? const <String>[])
+        int.parse(g),
+    };
+    final raw = _prefs.getString('testAttempts');
+    _testAttempts = raw == null
+        ? []
+        : [
+            for (final a in jsonDecode(raw) as List)
+              TestAttempt.fromJson(Map<String, dynamic>.from(a as Map)),
+          ];
   }
 
   /// Days until the next review for each box.
@@ -48,6 +97,9 @@ class ProgressStore extends ChangeNotifier {
   late Map<String, dynamic> _xp;
   late Set<String> _mistakes;
   late Set<String> _starred;
+  late Set<String> _courseFlags;
+  late Set<int> _gatesPassed;
+  late List<TestAttempt> _testAttempts;
 
   // XP rewards.
   static const xpCorrect = 10;
@@ -56,6 +108,8 @@ class ProgressStore extends ChangeNotifier {
   static const xpReadingCorrect = 5;
   static const xpPassageBonus = 20;
   static const xpLesson = 30;
+  static const xpTestBonus = 50;
+  static const xpGate = 200;
 
   static Future<ProgressStore> load() async =>
       ProgressStore._(await SharedPreferences.getInstance());
@@ -280,6 +334,8 @@ class ProgressStore extends ChangeNotifier {
 
   int? exerciseBest(String id) => _exercises[id]?['best'] as int?;
 
+  int? exerciseTotal(String id) => _exercises[id]?['total'] as int?;
+
   Future<void> saveExerciseScore(String id, int score, int total) async {
     final prev = exerciseBest(id) ?? -1;
     if (score > prev) {
@@ -310,5 +366,41 @@ class ProgressStore extends ChangeNotifier {
       await _markActive();
       notifyListeners();
     }
+  }
+
+  // ---- Course: tests, gates and day steps -----------------------------------
+
+  List<TestAttempt> get testAttempts => List.unmodifiable(_testAttempts);
+
+  List<TestAttempt> testAttemptsInBlock(int block) =>
+      [for (final a in _testAttempts) if (a.block == block) a];
+
+  Future<void> saveTestAttempt(
+      String testId, int block, int score, int total) async {
+    _testAttempts.add(TestAttempt(
+        testId: testId, block: block, score: score, total: total, day: today()));
+    await _prefs.setString(
+        'testAttempts', jsonEncode([for (final a in _testAttempts) a.toJson()]));
+    await _addXp(score * xpReadingCorrect + xpTestBonus);
+    await _markActive();
+    notifyListeners();
+  }
+
+  bool gatePassed(int block) => _gatesPassed.contains(block);
+
+  Future<void> passGate(int block) async {
+    if (!_gatesPassed.add(block)) return;
+    await _prefs.setStringList(
+        'gatesPassed', [for (final g in _gatesPassed) '$g']);
+    await _addXp(xpGate);
+    notifyListeners();
+  }
+
+  bool hasCourseFlag(String key) => _courseFlags.contains(key);
+
+  Future<void> setCourseFlag(String key) async {
+    if (!_courseFlags.add(key)) return;
+    await _prefs.setStringList('courseFlags', _courseFlags.toList());
+    notifyListeners();
   }
 }

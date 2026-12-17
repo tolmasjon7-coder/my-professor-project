@@ -1,0 +1,2624 @@
+{
+  "topics": [
+    {
+      "id": "technology",
+      "title": "Technology",
+      "titleUz": "Texnologiya",
+      "category": "task2",
+      "words": [
+        {
+          "word": "artificial intelligence",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the ability of computer systems to carry out tasks that normally need human thinking, such as recognising speech or making decisions",
+          "uz": "sun'iy intellekt",
+          "collocations": [
+            "advances in artificial intelligence",
+            "the rise of artificial intelligence",
+            "artificial intelligence tools",
+            "powered by artificial intelligence"
+          ],
+          "example": "As artificial intelligence takes over routine office tasks, many clerical jobs may disappear within a generation.",
+          "synonyms": [
+            "AI",
+            "machine intelligence"
+          ]
+        },
+        {
+          "word": "digital literacy",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the skills needed to find, judge and use information safely and effectively with digital devices",
+          "uz": "raqamli savodxonlik",
+          "collocations": [
+            "improve digital literacy",
+            "a lack of digital literacy",
+            "digital literacy skills",
+            "promote digital literacy among"
+          ],
+          "example": "Schools should teach digital literacy so that pupils can distinguish reliable sources from misleading ones.",
+          "synonyms": [
+            "computer literacy",
+            "digital competence"
+          ]
+        },
+        {
+          "word": "user-friendly",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "simple to understand and operate, even for people without technical knowledge",
+          "uz": "foydalanishga qulay, ishlatish oson",
+          "collocations": [
+            "a user-friendly interface",
+            "user-friendly design",
+            "make something more user-friendly",
+            "highly user-friendly"
+          ],
+          "example": "Banking apps have become so user-friendly that many older customers now manage their accounts on their phones.",
+          "synonyms": [
+            "easy to use",
+            "accessible"
+          ]
+        },
+        {
+          "word": "cyberbullying",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the use of messages, posts or images online to frighten, humiliate or harass someone",
+          "uz": "kiberbulling, internet orqali ta'qib qilish va kamsitish",
+          "collocations": [
+            "victims of cyberbullying",
+            "tackle cyberbullying",
+            "the rise of cyberbullying",
+            "cyberbullying among teenagers"
+          ],
+          "example": "Unlike playground bullying, cyberbullying can follow a child home and continue at any hour of the day.",
+          "synonyms": [
+            "online harassment",
+            "online abuse"
+          ]
+        },
+        {
+          "word": "tech-savvy",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "confident and skilled at using modern technology",
+          "uz": "texnologiyani yaxshi biladigan, zamonaviy texnikadan bemalol foydalanadigan",
+          "collocations": [
+            "tech-savvy young people",
+            "a tech-savvy generation",
+            "increasingly tech-savvy",
+            "tech-savvy consumers"
+          ],
+          "example": "Even a tech-savvy generation needs guidance on how to protect its personal information online.",
+          "synonyms": [
+            "technologically literate",
+            "computer-literate"
+          ]
+        },
+        {
+          "word": "labour-saving",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "designed to reduce the amount of physical work or time needed to do a task",
+          "uz": "mehnatni yengillashtiradigan, vaqt va kuchni tejaydigan",
+          "collocations": [
+            "labour-saving devices",
+            "labour-saving technology",
+            "labour-saving appliances",
+            "a labour-saving innovation"
+          ],
+          "example": "Labour-saving devices such as washing machines freed many women to enter paid employment in the twentieth century.",
+          "synonyms": [
+            "time-saving",
+            "efficient"
+          ]
+        },
+        {
+          "word": "e-commerce",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the buying and selling of goods and services over the internet",
+          "uz": "elektron tijorat, internet orqali savdo",
+          "collocations": [
+            "the growth of e-commerce",
+            "e-commerce platforms",
+            "e-commerce giants",
+            "the e-commerce boom"
+          ],
+          "example": "The rapid growth of e-commerce has forced many high-street shops to close or move their business online.",
+          "synonyms": [
+            "online retail",
+            "online shopping"
+          ]
+        },
+        {
+          "word": "cybercrime",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "illegal activity carried out using computers or the internet, such as fraud, identity theft or hacking",
+          "uz": "kiberjinoyat, internet orqali sodir etiladigan jinoyat",
+          "collocations": [
+            "combat cybercrime",
+            "a rise in cybercrime",
+            "victims of cybercrime",
+            "the cost of cybercrime"
+          ],
+          "example": "Governments are investing in specialist police units to combat cybercrime, which crosses national borders with ease.",
+          "synonyms": [
+            "computer crime",
+            "online fraud"
+          ]
+        },
+        {
+          "word": "technological advancement",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "progress in the development of new or better tools, machines and systems",
+          "uz": "texnologik taraqqiyot, texnologiyaning rivojlanishi",
+          "collocations": [
+            "rapid technological advancement",
+            "the pace of technological advancement",
+            "keep up with technological advancements",
+            "driven by technological advancement"
+          ],
+          "example": "The pace of technological advancement means that skills learnt at university may be outdated within a decade.",
+          "synonyms": [
+            "technological progress",
+            "innovation"
+          ]
+        },
+        {
+          "word": "cyber security",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the protection of computer systems, networks and data from attack, damage or theft",
+          "uz": "kiberxavfsizlik",
+          "collocations": [
+            "strengthen cyber security",
+            "cyber security threats",
+            "invest in cyber security",
+            "a breach of cyber security"
+          ],
+          "example": "As more public services move online, strong cyber security has become a matter of national importance.",
+          "synonyms": [
+            "online security",
+            "information security"
+          ]
+        },
+        {
+          "word": "planned obsolescence",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the practice of designing products so that they stop working or become outdated quickly, which forces consumers to buy new ones",
+          "uz": "rejalashtirilgan eskirish (mahsulotni ataylab tez yaroqsiz bo'ladigan qilib ishlab chiqarish)",
+          "collocations": [
+            "the practice of planned obsolescence",
+            "accuse manufacturers of planned obsolescence",
+            "a culture of planned obsolescence",
+            "combat planned obsolescence"
+          ],
+          "example": "Critics argue that planned obsolescence in smartphones generates huge quantities of electronic waste every year.",
+          "synonyms": [
+            "built-in obsolescence"
+          ]
+        },
+        {
+          "word": "encryption",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process of converting data into a code so that only authorised people can read it",
+          "uz": "shifrlash, ma'lumotni maxfiy kodga aylantirish",
+          "collocations": [
+            "end-to-end encryption",
+            "strong encryption",
+            "data encryption",
+            "weaken encryption"
+          ],
+          "example": "End-to-end encryption ensures that messages can be read only by the sender and the recipient, not by the service provider.",
+          "synonyms": [
+            "encoding",
+            "cryptography"
+          ]
+        },
+        {
+          "word": "digitise",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to convert documents, images or records into a digital form that can be stored and processed by computers",
+          "uz": "raqamlashtirmoq, raqamli shaklga o'tkazmoq",
+          "collocations": [
+            "digitise records",
+            "digitise archives",
+            "fully digitised",
+            "digitise public services"
+          ],
+          "example": "Many national libraries are digitising rare manuscripts so that researchers anywhere in the world can consult them.",
+          "synonyms": [
+            "computerise",
+            "digitalise"
+          ]
+        },
+        {
+          "word": "interconnected",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "linked to each other so closely that a change in one part affects the others",
+          "uz": "o'zaro bog'langan, bir-biriga chambarchas bog'liq",
+          "collocations": [
+            "an interconnected world",
+            "highly interconnected",
+            "interconnected systems",
+            "increasingly interconnected"
+          ],
+          "example": "In an increasingly interconnected world, a single software failure can disrupt airlines, banks and hospitals at once.",
+          "synonyms": [
+            "interlinked",
+            "networked"
+          ]
+        },
+        {
+          "word": "intuitive",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "easy to use or understand without needing instructions or training",
+          "uz": "intuitiv, ko'rsatmasiz ham tushunarli bo'lgan",
+          "collocations": [
+            "an intuitive interface",
+            "intuitive design",
+            "highly intuitive",
+            "intuitive to use"
+          ],
+          "example": "Touchscreen devices are so intuitive that very young children can operate them before they learn to read.",
+          "synonyms": [
+            "user-friendly",
+            "straightforward"
+          ]
+        },
+        {
+          "word": "data harvesting",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the large-scale collection of personal information about users, often without their full awareness and usually for commercial purposes",
+          "uz": "ma'lumotlarni ommaviy to'plash (foydalanuvchilar haqidagi shaxsiy ma'lumotlarni yig'ib olish)",
+          "collocations": [
+            "large-scale data harvesting",
+            "data harvesting practices",
+            "the ethics of data harvesting",
+            "restrict data harvesting"
+          ],
+          "example": "Stricter laws are needed to restrict data harvesting by apps that collect far more information than they actually require.",
+          "synonyms": [
+            "data mining",
+            "data collection"
+          ]
+        },
+        {
+          "word": "early adopter",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a person or organisation that starts using a new product or technology as soon as it becomes available",
+          "uz": "yangi texnologiyani birinchilardan bo'lib qo'llovchi (shaxs yoki tashkilot)",
+          "collocations": [
+            "an early adopter of",
+            "early adopters of new technology",
+            "appeal to early adopters",
+            "among early adopters"
+          ],
+          "example": "Some developing countries were early adopters of mobile banking, largely because traditional bank branches were scarce.",
+          "synonyms": [
+            "pioneer",
+            "trendsetter"
+          ]
+        },
+        {
+          "word": "teething problems",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "small difficulties that occur in the early stages of a new system, product or project",
+          "uz": "boshlang'ich (dastlabki) muammolar",
+          "collocations": [
+            "experience teething problems",
+            "initial teething problems",
+            "iron out teething problems",
+            "minor teething problems"
+          ],
+          "example": "The new online tax system suffered from teething problems, but most of them were resolved within a few months.",
+          "synonyms": [
+            "initial difficulties",
+            "early hitches"
+          ]
+        },
+        {
+          "word": "facial recognition",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "technology that identifies people by analysing the features of their faces in photographs or video",
+          "uz": "yuzni tanib olish (texnologiyasi)",
+          "collocations": [
+            "facial recognition technology",
+            "facial recognition software",
+            "the use of facial recognition",
+            "deploy facial recognition"
+          ],
+          "example": "Civil liberties groups warn that police use of facial recognition in public places could make constant monitoring seem normal.",
+          "synonyms": [
+            "face recognition",
+            "biometric identification"
+          ]
+        },
+        {
+          "word": "digital footprint",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the record of information that a person leaves behind through their online activities",
+          "uz": "raqamli iz (internetda qoldirilgan ma'lumotlar majmuyi)",
+          "collocations": [
+            "leave a digital footprint",
+            "a permanent digital footprint",
+            "manage your digital footprint",
+            "minimise your digital footprint"
+          ],
+          "example": "Young people are often unaware that their digital footprint may later be examined by universities and employers.",
+          "synonyms": [
+            "online presence",
+            "data trail"
+          ]
+        },
+        {
+          "word": "technological determinism",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the theory that technology is the main force shaping a society's values, institutions and history",
+          "uz": "texnologik determinizm (jamiyat taraqqiyotini asosan texnologiya belgilaydi degan nazariya)",
+          "collocations": [
+            "a form of technological determinism",
+            "reject technological determinism",
+            "the logic of technological determinism",
+            "critics of technological determinism"
+          ],
+          "example": "Claiming that smartphones alone have made teenagers less sociable risks lapsing into technological determinism, since it ignores wider social changes.",
+          "synonyms": [
+            "techno-determinism"
+          ]
+        },
+        {
+          "word": "Luddite",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a person who opposes new technology or refuses to use it, often because they fear its effects",
+          "uz": "yangi texnologiyaga qarshi chiquvchi odam, luddit",
+          "collocations": [
+            "dismissed as a Luddite",
+            "a modern-day Luddite",
+            "Luddite fears",
+            "Luddite attitudes"
+          ],
+          "example": "Questioning the spread of automation does not make someone a Luddite; it simply reflects concern about its social costs.",
+          "synonyms": [
+            "technophobe",
+            "traditionalist"
+          ]
+        },
+        {
+          "word": "panacea",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a single solution that is wrongly believed to be able to solve every problem or cure every illness",
+          "uz": "hamma dardga davo, barcha muammolarni hal qiluvchi vosita",
+          "collocations": [
+            "no panacea for",
+            "a panacea for all",
+            "be seen as a panacea",
+            "hardly a panacea"
+          ],
+          "example": "Online learning was once hailed as a panacea for unequal access to education, yet it has often widened existing gaps.",
+          "synonyms": [
+            "cure-all",
+            "magic bullet"
+          ]
+        },
+        {
+          "word": "dystopian",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "describing an imagined future society in which life is extremely unpleasant because of oppression, technology or disaster",
+          "uz": "distopik (zulm va qo'rquv hukm surgan dahshatli kelajakka oid)",
+          "collocations": [
+            "a dystopian future",
+            "dystopian fiction",
+            "paint a dystopian picture",
+            "a dystopian scenario"
+          ],
+          "example": "Some commentators paint a dystopian picture of a future in which algorithms decide who receives jobs, loans and medical care.",
+          "synonyms": [
+            "nightmarish",
+            "apocalyptic"
+          ]
+        },
+        {
+          "word": "attention economy",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an economic system in which digital companies compete for people's limited attention, which they then sell to advertisers",
+          "uz": "e'tibor iqtisodiyoti (foydalanuvchi diqqati asosiy tovarga aylangan tizim)",
+          "collocations": [
+            "in the attention economy",
+            "the business model of the attention economy",
+            "compete in the attention economy",
+            "the attention economy rewards"
+          ],
+          "example": "In the attention economy, platforms are rewarded for keeping users scrolling rather than for informing them accurately.",
+          "synonyms": [
+            "engagement economy"
+          ]
+        },
+        {
+          "word": "opaque",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "not clear or transparent, so that it is difficult to understand how something works or why decisions are made",
+          "uz": "noaniq, shaffof bo'lmagan, ichki mexanizmi tushunarsiz",
+          "collocations": [
+            "opaque algorithms",
+            "an opaque process",
+            "largely opaque",
+            "remain opaque"
+          ],
+          "example": "Because many recommendation algorithms are opaque, users rarely understand why certain content appears in their feeds.",
+          "synonyms": [
+            "obscure",
+            "impenetrable"
+          ]
+        },
+        {
+          "word": "leapfrog",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to skip an intermediate stage of development and move straight to a more advanced one",
+          "uz": "oraliq bosqichlarni chetlab o'tib oldinga sakramoq",
+          "collocations": [
+            "leapfrog older technologies",
+            "leapfrog straight to",
+            "leapfrog the competition",
+            "enable countries to leapfrog"
+          ],
+          "example": "Many African nations leapfrogged landline networks almost entirely and moved directly to mobile phones.",
+          "synonyms": [
+            "bypass",
+            "jump ahead of"
+          ]
+        },
+        {
+          "word": "Faustian bargain",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an agreement in which someone gains a short-term benefit by giving up something of much greater long-term value",
+          "uz": "Faust bitimi (qisqa muddatli foyda uchun ancha qimmatli narsadan voz kechish)",
+          "collocations": [
+            "strike a Faustian bargain",
+            "a Faustian bargain with",
+            "amount to a Faustian bargain",
+            "enter into a Faustian bargain"
+          ],
+          "example": "Accepting free online services in exchange for personal data may amount to a Faustian bargain that users later come to regret.",
+          "synonyms": [
+            "devil's bargain",
+            "a deal with the devil"
+          ]
+        },
+        {
+          "word": "interoperability",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the ability of different computer systems, devices or programs to work together and exchange information",
+          "uz": "o'zaro moslik (turli tizimlarning birgalikda ishlay olishi va ma'lumot almasha olishi)",
+          "collocations": [
+            "improve interoperability",
+            "interoperability between systems",
+            "a lack of interoperability",
+            "interoperability standards"
+          ],
+          "example": "A lack of interoperability between hospital databases means that patient records are often re-entered by hand.",
+          "synonyms": [
+            "compatibility",
+            "integration"
+          ]
+        },
+        {
+          "word": "proprietary",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "owned and controlled by a particular company, which prevents others from using or copying it freely",
+          "uz": "xususiy mulk bo'lgan, mualliflik huquqi bilan himoyalangan (yopiq)",
+          "collocations": [
+            "proprietary software",
+            "proprietary technology",
+            "proprietary data",
+            "a proprietary system"
+          ],
+          "example": "Governments that rely on proprietary software may find it costly to switch to another supplier later.",
+          "synonyms": [
+            "patented",
+            "exclusive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science & Research",
+      "titleUz": "Fan va tadqiqot",
+      "category": "task2",
+      "words": [
+        {
+          "word": "scientific method",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the systematic process of observing, forming a hypothesis, testing it through experiments and drawing conclusions",
+          "uz": "ilmiy uslub (ilmiy metod)",
+          "collocations": [
+            "apply the scientific method",
+            "the principles of the scientific method",
+            "follow the scientific method",
+            "rooted in the scientific method"
+          ],
+          "example": "Teaching children the scientific method encourages them to test ideas rather than simply accept what they are told.",
+          "synonyms": [
+            "scientific approach",
+            "empirical method"
+          ]
+        },
+        {
+          "word": "controlled experiment",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a test in which only one factor is changed at a time so that its effect can be measured accurately",
+          "uz": "nazorat ostidagi tajriba",
+          "collocations": [
+            "conduct a controlled experiment",
+            "a carefully controlled experiment",
+            "the results of a controlled experiment",
+            "in a controlled experiment"
+          ],
+          "example": "In a controlled experiment, all the plants received identical light and water, and only the type of fertiliser varied.",
+          "synonyms": [
+            "controlled trial",
+            "laboratory test"
+          ]
+        },
+        {
+          "word": "findings",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the information or conclusions that are discovered as a result of a study or investigation",
+          "uz": "(tadqiqot) natijalari, xulosalari",
+          "collocations": [
+            "publish findings",
+            "the findings suggest",
+            "preliminary findings",
+            "key findings"
+          ],
+          "example": "The findings suggest that regular exercise may slow memory loss in older adults, although further research is needed.",
+          "synonyms": [
+            "results",
+            "conclusions"
+          ]
+        },
+        {
+          "word": "evidence-based",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "based on facts and the results of careful research rather than on opinion or tradition",
+          "uz": "dalillarga asoslangan",
+          "collocations": [
+            "evidence-based policy",
+            "evidence-based medicine",
+            "an evidence-based approach",
+            "evidence-based decisions"
+          ],
+          "example": "Governments are increasingly expected to adopt evidence-based policy rather than respond to public pressure alone.",
+          "synonyms": [
+            "research-based",
+            "data-driven"
+          ]
+        },
+        {
+          "word": "scientific community",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "scientists considered as a group, especially in terms of their shared views and standards",
+          "uz": "ilmiy jamoatchilik, olimlar hamjamiyati",
+          "collocations": [
+            "the wider scientific community",
+            "the international scientific community",
+            "gain acceptance in the scientific community",
+            "widely accepted by the scientific community"
+          ],
+          "example": "The theory was initially ridiculed but eventually gained acceptance in the scientific community.",
+          "synonyms": [
+            "scientists",
+            "research community"
+          ]
+        },
+        {
+          "word": "data collection",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the process of gathering information in an organised way so that it can be analysed",
+          "uz": "ma'lumot to'plash",
+          "collocations": [
+            "methods of data collection",
+            "large-scale data collection",
+            "systematic data collection",
+            "data collection techniques"
+          ],
+          "example": "Satellite technology has made large-scale data collection on rainfall and crop growth far cheaper than before.",
+          "synonyms": [
+            "data gathering",
+            "information gathering"
+          ]
+        },
+        {
+          "word": "research and development",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "work done by companies or governments to discover new knowledge and create new products or processes; often shortened to R&D",
+          "uz": "ilmiy-tadqiqot va tajriba-konstruktorlik ishlari (R&D)",
+          "collocations": [
+            "invest in research and development",
+            "spending on research and development",
+            "a research and development budget",
+            "a research and development centre"
+          ],
+          "example": "Countries that spend a high share of their GDP on research and development tend to register more patents.",
+          "synonyms": [
+            "R&D",
+            "innovation"
+          ]
+        },
+        {
+          "word": "variable",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a factor in an experiment or situation that can change and may affect the result",
+          "uz": "o'zgaruvchi (natijaga ta'sir qiluvchi omil)",
+          "collocations": [
+            "control the variables",
+            "a key variable",
+            "the dependent variable",
+            "the independent variable"
+          ],
+          "example": "To produce reliable results, researchers must control every variable except the one they are testing.",
+          "synonyms": [
+            "factor",
+            "parameter"
+          ]
+        },
+        {
+          "word": "sample size",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the number of people or items included in a study, which affects how reliable the results are",
+          "uz": "tanlanma hajmi (tadqiqot ishtirokchilari soni)",
+          "collocations": [
+            "a small sample size",
+            "a large sample size",
+            "increase the sample size",
+            "an adequate sample size"
+          ],
+          "example": "Because the sample size was only forty students, the conclusions cannot be applied to the whole population.",
+          "synonyms": [
+            "sample",
+            "number of participants"
+          ]
+        },
+        {
+          "word": "cloning",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the scientific process of producing an animal or plant that is genetically identical to another",
+          "uz": "klonlash (genetik jihatdan bir xil nusxa yaratish)",
+          "collocations": [
+            "human cloning",
+            "animal cloning",
+            "the ethics of cloning",
+            "a ban on cloning"
+          ],
+          "example": "Although animal cloning is technically possible, many countries have banned human cloning on ethical grounds.",
+          "synonyms": [
+            "genetic replication",
+            "genetic duplication"
+          ]
+        },
+        {
+          "word": "methodology",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the set of methods and principles used to carry out a particular study",
+          "uz": "metodologiya, tadqiqot uslubiyati",
+          "collocations": [
+            "research methodology",
+            "a flawed methodology",
+            "a robust methodology",
+            "question the methodology"
+          ],
+          "example": "Other researchers questioned the methodology of the study, pointing out that participants had not been randomly selected.",
+          "synonyms": [
+            "approach",
+            "procedure"
+          ]
+        },
+        {
+          "word": "anomaly",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "something that differs from what is normal or expected, especially a result that does not fit a pattern",
+          "uz": "anomaliya, odatdan tashqari holat (natija)",
+          "collocations": [
+            "a statistical anomaly",
+            "dismiss something as an anomaly",
+            "an apparent anomaly",
+            "detect anomalies"
+          ],
+          "example": "What was first dismissed as a statistical anomaly later turned out to be the earliest evidence of a previously unknown process.",
+          "synonyms": [
+            "irregularity",
+            "aberration"
+          ]
+        },
+        {
+          "word": "inconclusive",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "not leading to a firm conclusion or decision",
+          "uz": "aniq xulosaga olib kelmaydigan, noaniq",
+          "collocations": [
+            "inconclusive results",
+            "inconclusive evidence",
+            "remain inconclusive",
+            "prove inconclusive"
+          ],
+          "example": "The evidence linking heavy mobile phone use to serious illness remains inconclusive.",
+          "synonyms": [
+            "indecisive",
+            "open to question"
+          ]
+        },
+        {
+          "word": "verify",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to check or prove that something is true or accurate",
+          "uz": "tasdiqlamoq, tekshirib haqiqatligini isbotlamoq",
+          "collocations": [
+            "verify the results",
+            "independently verified",
+            "verify a claim",
+            "difficult to verify"
+          ],
+          "example": "Scientific claims should be independently verified before they are reported as established facts.",
+          "synonyms": [
+            "confirm",
+            "validate"
+          ]
+        },
+        {
+          "word": "quantify",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to measure something or express it as an amount or number",
+          "uz": "miqdoriy jihatdan o'lchamoq, son bilan ifodalamoq",
+          "collocations": [
+            "difficult to quantify",
+            "quantify the impact of",
+            "quantify the risk",
+            "accurately quantified"
+          ],
+          "example": "It is notoriously difficult to quantify the long-term benefits of basic research.",
+          "synonyms": [
+            "measure",
+            "calculate"
+          ]
+        },
+        {
+          "word": "control group",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a group in an experiment that does not receive the treatment being tested, so that it can be compared with the group that does",
+          "uz": "nazorat guruhi",
+          "collocations": [
+            "compared with a control group",
+            "a randomised control group",
+            "the control group received",
+            "assign participants to a control group"
+          ],
+          "example": "Patients who took the new drug recovered faster than those in the control group, who were given a placebo.",
+          "synonyms": [
+            "comparison group"
+          ]
+        },
+        {
+          "word": "scientific consensus",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the general agreement among most experts in a field about a particular question",
+          "uz": "ilmiy konsensus (olimlarning umumiy kelishilgan fikri)",
+          "collocations": [
+            "an overwhelming scientific consensus",
+            "a broad scientific consensus",
+            "challenge the scientific consensus",
+            "the scientific consensus on climate change"
+          ],
+          "example": "There is an overwhelming scientific consensus that human activity is the main driver of global warming.",
+          "synonyms": [
+            "expert agreement",
+            "general agreement"
+          ]
+        },
+        {
+          "word": "gene editing",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "techniques that allow scientists to change the DNA of living organisms in precise ways",
+          "uz": "gen tahriri (DNKni aniq o'zgartirish texnologiyasi)",
+          "collocations": [
+            "gene editing technology",
+            "the ethics of gene editing",
+            "gene editing techniques",
+            "human gene editing"
+          ],
+          "example": "Gene editing could one day eliminate some inherited diseases, but it also raises fears of so-called designer babies.",
+          "synonyms": [
+            "genome editing",
+            "genetic engineering"
+          ]
+        },
+        {
+          "word": "anecdotal evidence",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "information based on personal stories or individual cases rather than on systematic research",
+          "uz": "shaxsiy hikoya va alohida holatlarga asoslangan (ilmiy bo'lmagan) dalil",
+          "collocations": [
+            "rely on anecdotal evidence",
+            "purely anecdotal evidence",
+            "there is anecdotal evidence that",
+            "dismiss anecdotal evidence"
+          ],
+          "example": "Although there is plenty of anecdotal evidence that the herbal remedy works, no controlled trial has confirmed it.",
+          "synonyms": [
+            "hearsay",
+            "personal testimony"
+          ]
+        },
+        {
+          "word": "debunk",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to show that a belief, claim or theory is false or greatly exaggerated",
+          "uz": "(noto'g'ri fikr yoki afsonani) fosh qilmoq, rad etmoq",
+          "collocations": [
+            "debunk a myth",
+            "debunk the claim that",
+            "thoroughly debunked",
+            "widely debunked"
+          ],
+          "example": "Despite being thoroughly debunked, the claim that vaccines cause autism continues to circulate online.",
+          "synonyms": [
+            "disprove",
+            "discredit"
+          ]
+        },
+        {
+          "word": "falsifiable",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "capable of being shown to be false by observation or experiment, which many philosophers see as a requirement of a scientific theory",
+          "uz": "soxtaligi isbotlanishi (rad etilishi) mumkin bo'lgan",
+          "collocations": [
+            "a falsifiable hypothesis",
+            "falsifiable predictions",
+            "genuinely falsifiable",
+            "testable and falsifiable"
+          ],
+          "example": "A theory that is not falsifiable cannot, strictly speaking, be regarded as scientific.",
+          "synonyms": [
+            "testable",
+            "refutable"
+          ]
+        },
+        {
+          "word": "extrapolate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to use known facts or trends to estimate what is likely to happen in a different or future situation",
+          "uz": "mavjud ma'lumotlar asosida kelajak yoki boshqa holat haqida xulosa chiqarmoq",
+          "collocations": [
+            "extrapolate from the data",
+            "extrapolate current trends",
+            "extrapolate the findings to",
+            "dangerous to extrapolate"
+          ],
+          "example": "It would be unwise to extrapolate the findings of a study on mice directly to human patients.",
+          "synonyms": [
+            "project",
+            "infer"
+          ]
+        },
+        {
+          "word": "blue-sky research",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "research done purely to expand knowledge, without any immediate practical or commercial aim",
+          "uz": "fundamental (darhol amaliy maqsad ko'zlamaydigan) tadqiqot",
+          "collocations": [
+            "fund blue-sky research",
+            "support for blue-sky research",
+            "the value of blue-sky research",
+            "blue-sky research projects"
+          ],
+          "example": "Many technologies we now take for granted, including the laser, grew out of blue-sky research with no obvious application.",
+          "synonyms": [
+            "basic research",
+            "curiosity-driven research"
+          ]
+        },
+        {
+          "word": "confounding variable",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a hidden factor that influences both the supposed cause and the effect being studied, making the link between them seem stronger or weaker than it really is",
+          "uz": "chalg'ituvchi (yashirin) o'zgaruvchi",
+          "collocations": [
+            "control for confounding variables",
+            "a potential confounding variable",
+            "account for confounding variables",
+            "an unmeasured confounding variable"
+          ],
+          "example": "Income may be a confounding variable, since wealthier families both eat more vegetables and have better access to healthcare.",
+          "synonyms": [
+            "confounder",
+            "hidden variable"
+          ]
+        },
+        {
+          "word": "replication crisis",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the discovery that the results of many published studies cannot be reproduced when the experiments are repeated",
+          "uz": "takrorlanuvchanlik inqirozi (e'lon qilingan natijalarni qayta tasdiqlab bo'lmasligi)",
+          "collocations": [
+            "the replication crisis in psychology",
+            "address the replication crisis",
+            "in the wake of the replication crisis",
+            "fuel the replication crisis"
+          ],
+          "example": "The replication crisis has prompted many journals to require researchers to share their raw data.",
+          "synonyms": [
+            "reproducibility crisis"
+          ]
+        },
+        {
+          "word": "pseudoscience",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "beliefs or practices that claim to be scientific but are not based on reliable evidence or proper methods",
+          "uz": "soxta fan, psevdofan",
+          "collocations": [
+            "dismissed as pseudoscience",
+            "the spread of pseudoscience",
+            "promote pseudoscience",
+            "a form of pseudoscience"
+          ],
+          "example": "Astrology is widely dismissed as pseudoscience because its predictions fail under controlled testing.",
+          "synonyms": [
+            "junk science",
+            "quackery"
+          ]
+        },
+        {
+          "word": "orthodoxy",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a belief or theory that most people in a field accept as correct",
+          "uz": "hukmron (umumqabul qilingan) qarash, ortodoksiya",
+          "collocations": [
+            "challenge the prevailing orthodoxy",
+            "scientific orthodoxy",
+            "break with orthodoxy",
+            "the received orthodoxy"
+          ],
+          "example": "Scientists who challenge the prevailing orthodoxy often struggle to obtain funding, even when their ideas later prove correct.",
+          "synonyms": [
+            "conventional wisdom",
+            "established view"
+          ]
+        },
+        {
+          "word": "conjecture",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "an opinion or theory formed on the basis of incomplete information",
+          "uz": "taxmin, isbotlanmagan faraz",
+          "collocations": [
+            "mere conjecture",
+            "pure conjecture",
+            "a matter of conjecture",
+            "remain largely conjecture"
+          ],
+          "example": "Without further fossil evidence, claims about how the species behaved remain largely conjecture.",
+          "synonyms": [
+            "speculation",
+            "supposition"
+          ]
+        },
+        {
+          "word": "posit",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to put forward an idea or theory as a basis for argument or investigation",
+          "uz": "(g'oya yoki nazariyani) ilgari surmoq, taxmin sifatida qabul qilmoq",
+          "collocations": [
+            "posit a theory",
+            "posit that",
+            "researchers posit",
+            "posit the existence of"
+          ],
+          "example": "Physicists posit the existence of dark matter to explain why galaxies rotate faster than their visible mass would allow.",
+          "synonyms": [
+            "propose",
+            "postulate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "title": "Space & Exploration",
+      "titleUz": "Koinot va tadqiqotlar",
+      "category": "task2",
+      "words": [
+        {
+          "word": "space agency",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a government organisation responsible for a country's space programme",
+          "uz": "kosmik agentlik",
+          "collocations": [
+            "a national space agency",
+            "the European Space Agency",
+            "space agency funding",
+            "work with space agencies"
+          ],
+          "example": "Several smaller nations have recently set up their own space agencies to develop satellite technology.",
+          "synonyms": [
+            "space administration",
+            "space organisation"
+          ]
+        },
+        {
+          "word": "space station",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a large spacecraft that stays in orbit for long periods and where astronauts can live and carry out research",
+          "uz": "kosmik stansiya",
+          "collocations": [
+            "the International Space Station",
+            "build a space station",
+            "aboard the space station",
+            "a crewed space station"
+          ],
+          "example": "Experiments carried out aboard the International Space Station have improved our understanding of how the human body adapts to life in orbit.",
+          "synonyms": [
+            "orbital station",
+            "orbital laboratory"
+          ]
+        },
+        {
+          "word": "spacecraft",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a vehicle designed to travel in space",
+          "uz": "kosmik kema, kosmik apparat",
+          "collocations": [
+            "launch a spacecraft",
+            "an uncrewed spacecraft",
+            "a reusable spacecraft",
+            "the spacecraft landed"
+          ],
+          "example": "Reusable spacecraft have dramatically reduced the cost of sending equipment into orbit.",
+          "synonyms": [
+            "spaceship",
+            "space vehicle"
+          ]
+        },
+        {
+          "word": "solar system",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the sun together with all the planets, moons and other objects that travel around it",
+          "uz": "Quyosh tizimi",
+          "collocations": [
+            "the outer solar system",
+            "explore the solar system",
+            "the origins of the solar system",
+            "beyond the solar system"
+          ],
+          "example": "Probes sent to the outer solar system suggest that some moons may hold liquid water beneath their icy surfaces.",
+          "synonyms": [
+            "planetary system"
+          ]
+        },
+        {
+          "word": "galaxy",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a very large group of stars, gas and dust held together by gravity",
+          "uz": "galaktika",
+          "collocations": [
+            "a distant galaxy",
+            "our own galaxy",
+            "billions of galaxies",
+            "the formation of galaxies"
+          ],
+          "example": "Powerful telescopes allow astronomers to observe galaxies whose light has travelled for billions of years.",
+          "synonyms": [
+            "star system"
+          ]
+        },
+        {
+          "word": "gravity",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the natural force that pulls objects towards each other, such as the force that keeps us on the ground",
+          "uz": "tortishish kuchi, gravitatsiya",
+          "collocations": [
+            "the force of gravity",
+            "escape Earth's gravity",
+            "low gravity",
+            "zero gravity"
+          ],
+          "example": "Rockets need enormous amounts of fuel to escape Earth's gravity, which is a major reason why launches are so expensive.",
+          "synonyms": [
+            "gravitational force",
+            "gravitation"
+          ]
+        },
+        {
+          "word": "space tourism",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the business of taking paying members of the public on trips into space",
+          "uz": "kosmik turizm",
+          "collocations": [
+            "the rise of space tourism",
+            "the space tourism industry",
+            "a market for space tourism",
+            "affordable space tourism"
+          ],
+          "example": "Critics regard space tourism as an extravagant hobby for the super-rich that adds to carbon emissions.",
+          "synonyms": [
+            "commercial space travel",
+            "private spaceflight"
+          ]
+        },
+        {
+          "word": "telescope",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an instrument that makes distant objects appear larger and closer, used to study stars and planets",
+          "uz": "teleskop",
+          "collocations": [
+            "a space telescope",
+            "a powerful telescope",
+            "observe through a telescope",
+            "telescope images"
+          ],
+          "example": "A space telescope can produce sharper images than one on the ground because it is not affected by the atmosphere.",
+          "synonyms": [
+            "optical instrument"
+          ]
+        },
+        {
+          "word": "crewed mission",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a space flight with people on board",
+          "uz": "ekipajli (odamlar ishtirokidagi) kosmik parvoz",
+          "collocations": [
+            "a crewed mission to Mars",
+            "the first crewed mission",
+            "plan a crewed mission",
+            "return to crewed missions"
+          ],
+          "example": "A crewed mission to Mars would be far more costly and dangerous than sending robotic rovers.",
+          "synonyms": [
+            "manned mission",
+            "human spaceflight"
+          ]
+        },
+        {
+          "word": "atmosphere",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the layer of gases that surrounds a planet",
+          "uz": "atmosfera (sayyorani o'rab turgan gaz qatlami)",
+          "collocations": [
+            "the Earth's atmosphere",
+            "a thin atmosphere",
+            "burn up in the atmosphere",
+            "the upper atmosphere"
+          ],
+          "example": "Mars has a thin atmosphere that offers little protection from harmful radiation.",
+          "synonyms": [
+            "air",
+            "gaseous envelope"
+          ]
+        },
+        {
+          "word": "lunar",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to the moon",
+          "uz": "Oyga oid, Oy (Oy yuzasi, Oy bazasi kabi birikmalarda)",
+          "collocations": [
+            "a lunar landing",
+            "the lunar surface",
+            "a lunar base",
+            "lunar exploration"
+          ],
+          "example": "Several countries plan to build a permanent lunar base that could serve as a stepping stone to Mars.",
+          "synonyms": [
+            "moon-related"
+          ]
+        },
+        {
+          "word": "space race",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "competition between countries to achieve success in space exploration, originally between the USA and the Soviet Union during the Cold War",
+          "uz": "kosmik poyga (davlatlarning koinotni o'zlashtirishdagi raqobati)",
+          "collocations": [
+            "the Cold War space race",
+            "a new space race",
+            "win the space race",
+            "fuel a space race"
+          ],
+          "example": "Some analysts warn that a new space race between major powers could increase the risk of conflict beyond Earth.",
+          "synonyms": [
+            "space competition"
+          ]
+        },
+        {
+          "word": "propulsion",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the force that pushes a vehicle forward, or the system that produces this force",
+          "uz": "harakatlantiruvchi kuch, dvigatel tizimi",
+          "collocations": [
+            "rocket propulsion",
+            "propulsion systems",
+            "nuclear propulsion",
+            "advances in propulsion"
+          ],
+          "example": "Without major advances in propulsion, a journey to the nearest star would take tens of thousands of years.",
+          "synonyms": [
+            "thrust",
+            "drive"
+          ]
+        },
+        {
+          "word": "payload",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the satellites, equipment or people carried by a rocket or spacecraft",
+          "uz": "foydali yuk (raketa olib chiqadigan sun'iy yo'ldosh, uskuna va h.k.)",
+          "collocations": [
+            "carry a payload",
+            "a heavy payload",
+            "deliver a payload into orbit",
+            "payload capacity"
+          ],
+          "example": "The new rocket can deliver a heavy payload into orbit at a fraction of the previous cost.",
+          "synonyms": [
+            "cargo",
+            "load"
+          ]
+        },
+        {
+          "word": "weightlessness",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the state of having no apparent weight, experienced by astronauts in orbit",
+          "uz": "vaznsizlik",
+          "collocations": [
+            "prolonged weightlessness",
+            "the effects of weightlessness",
+            "a state of weightlessness",
+            "experience weightlessness"
+          ],
+          "example": "Prolonged weightlessness causes astronauts to lose bone density and muscle mass.",
+          "synonyms": [
+            "zero gravity",
+            "microgravity"
+          ]
+        },
+        {
+          "word": "celestial body",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a natural object in space, such as a planet, moon, star or asteroid",
+          "uz": "osmon jismi",
+          "collocations": [
+            "a distant celestial body",
+            "land on a celestial body",
+            "celestial bodies in the solar system",
+            "study celestial bodies"
+          ],
+          "example": "Under international law, no nation can claim ownership of the moon or any other celestial body.",
+          "synonyms": [
+            "heavenly body",
+            "astronomical object"
+          ]
+        },
+        {
+          "word": "re-entry",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the return of a spacecraft or object into the Earth's atmosphere",
+          "uz": "(kosmik kema yoki jismning) atmosferaga qayta kirishi",
+          "collocations": [
+            "atmospheric re-entry",
+            "survive re-entry",
+            "burn up on re-entry",
+            "re-entry into the atmosphere"
+          ],
+          "example": "Most small pieces of debris burn up on re-entry, but larger fragments can occasionally reach the ground.",
+          "synonyms": [
+            "return",
+            "descent"
+          ]
+        },
+        {
+          "word": "light year",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the distance that light travels in one year, used to measure distances in space",
+          "uz": "yorug'lik yili (yorug'lik bir yilda bosib o'tadigan masofa)",
+          "collocations": [
+            "thousands of light years away",
+            "light years from Earth",
+            "measured in light years",
+            "a few light years"
+          ],
+          "example": "Even the nearest star beyond the sun is more than four light years from Earth.",
+          "synonyms": [
+            "astronomical distance unit"
+          ]
+        },
+        {
+          "word": "uninhabitable",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "not suitable for people or other living things to live in",
+          "uz": "yashash uchun yaroqsiz",
+          "collocations": [
+            "an uninhabitable planet",
+            "render uninhabitable",
+            "largely uninhabitable",
+            "hostile and uninhabitable"
+          ],
+          "example": "Without a breathable atmosphere, Mars would remain uninhabitable for humans unless they relied on complex life-support systems.",
+          "synonyms": [
+            "inhospitable",
+            "unliveable"
+          ]
+        },
+        {
+          "word": "cosmic radiation",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "high-energy particles from space that can damage living tissue and electronic equipment",
+          "uz": "kosmik nurlanish",
+          "collocations": [
+            "exposure to cosmic radiation",
+            "shield against cosmic radiation",
+            "high levels of cosmic radiation",
+            "the dangers of cosmic radiation"
+          ],
+          "example": "Long-term exposure to cosmic radiation is one of the greatest health risks facing astronauts on a voyage to Mars.",
+          "synonyms": [
+            "space radiation",
+            "cosmic rays"
+          ]
+        },
+        {
+          "word": "terraform",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to change the environment of another planet so that humans could live there",
+          "uz": "(sayyorani) Yer sharoitiga moslashtirmoq, terraformatsiya qilmoq",
+          "collocations": [
+            "terraform Mars",
+            "attempt to terraform",
+            "terraforming a planet",
+            "the idea of terraforming"
+          ],
+          "example": "Proposals to terraform Mars remain highly speculative, as they would require centuries of engineering on an enormous scale.",
+          "synonyms": [
+            "make habitable",
+            "planetary engineering"
+          ]
+        },
+        {
+          "word": "asteroid mining",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the extraction of valuable metals and other resources from asteroids",
+          "uz": "asteroidlardan foydali qazilmalar qazib olish",
+          "collocations": [
+            "the prospect of asteroid mining",
+            "commercial asteroid mining",
+            "asteroid mining ventures",
+            "regulate asteroid mining"
+          ],
+          "example": "Supporters claim that asteroid mining could one day reduce environmentally damaging extraction on Earth.",
+          "synonyms": [
+            "space mining"
+          ]
+        },
+        {
+          "word": "astrobiology",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the scientific study of whether life exists elsewhere in the universe and what form it might take",
+          "uz": "astrobiologiya (koinotdagi hayot imkoniyatini o'rganuvchi fan)",
+          "collocations": [
+            "the emerging field of astrobiology",
+            "research in astrobiology",
+            "astrobiology missions",
+            "advances in astrobiology"
+          ],
+          "example": "The emerging field of astrobiology combines chemistry, geology and biology to assess whether life could exist on other worlds.",
+          "synonyms": [
+            "exobiology"
+          ]
+        },
+        {
+          "word": "exoplanet",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a planet that orbits a star other than our sun",
+          "uz": "ekzoplaneta (Quyosh tizimidan tashqaridagi sayyora)",
+          "collocations": [
+            "discover an exoplanet",
+            "a potentially habitable exoplanet",
+            "exoplanet research",
+            "detect exoplanets"
+          ],
+          "example": "Astronomers have now confirmed thousands of exoplanets, a few of which lie in zones where liquid water could exist.",
+          "synonyms": [
+            "extrasolar planet"
+          ]
+        },
+        {
+          "word": "interstellar",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "existing or travelling between the stars",
+          "uz": "yulduzlararo",
+          "collocations": [
+            "interstellar travel",
+            "interstellar space",
+            "an interstellar mission",
+            "interstellar distances"
+          ],
+          "example": "Interstellar travel remains beyond current technology because of the immense distances involved.",
+          "synonyms": [
+            "deep-space"
+          ]
+        },
+        {
+          "word": "planetary protection",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the practice of preventing organisms from Earth contaminating other worlds, and material from other worlds contaminating Earth",
+          "uz": "sayyoralarni biologik ifloslanishdan himoya qilish",
+          "collocations": [
+            "planetary protection rules",
+            "planetary protection protocols",
+            "comply with planetary protection",
+            "principles of planetary protection"
+          ],
+          "example": "Strict planetary protection protocols require spacecraft bound for Mars to be carefully sterilised before launch.",
+          "synonyms": [
+            "contamination control"
+          ]
+        },
+        {
+          "word": "geostationary orbit",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an orbit in which a satellite moves at the same speed as the Earth rotates, so that it stays above the same point on the ground",
+          "uz": "geostatsionar orbita",
+          "collocations": [
+            "a satellite in geostationary orbit",
+            "placed in geostationary orbit",
+            "slots in geostationary orbit",
+            "congestion in geostationary orbit"
+          ],
+          "example": "Communications satellites in geostationary orbit appear fixed in the sky, so dishes on the ground can point permanently at them.",
+          "synonyms": [
+            "geosynchronous orbit"
+          ]
+        },
+        {
+          "word": "spacefaring",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "able to travel in space, or having the technology to do so",
+          "uz": "kosmosga parvoz qila oladigan, kosmik salohiyatga ega",
+          "collocations": [
+            "a spacefaring nation",
+            "a spacefaring civilisation",
+            "become a spacefaring species",
+            "spacefaring powers"
+          ],
+          "example": "As more countries become spacefaring nations, agreeing on rules for the use of orbit becomes increasingly urgent.",
+          "synonyms": [
+            "space-capable"
+          ]
+        },
+        {
+          "word": "existential risk",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a danger that could wipe out humanity or permanently destroy its future",
+          "uz": "ekzistensial xavf (insoniyatning yo'q bo'lib ketish xavfi)",
+          "collocations": [
+            "pose an existential risk",
+            "existential risks to humanity",
+            "mitigate existential risk",
+            "reduce existential risk"
+          ],
+          "example": "Advocates of settling Mars argue that becoming a multi-planet species would reduce the existential risk posed by a single global catastrophe.",
+          "synonyms": [
+            "existential threat",
+            "extinction risk"
+          ]
+        },
+        {
+          "word": "self-sustaining colony",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a settlement that can produce all the food, water, energy and materials it needs without supplies from elsewhere",
+          "uz": "o'zini o'zi ta'minlaydigan koloniya (manzilgoh)",
+          "collocations": [
+            "establish a self-sustaining colony",
+            "a self-sustaining colony on Mars",
+            "build a self-sustaining colony",
+            "the goal of a self-sustaining colony"
+          ],
+          "example": "Building a self-sustaining colony on Mars would require methods of growing food and recycling water that do not yet exist at scale.",
+          "synonyms": [
+            "self-sufficient settlement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "titleUz": "Sog'liq",
+      "category": "task2",
+      "words": [
+        {
+          "word": "healthcare system",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the organisation of people, institutions and resources that provides medical care to a population",
+          "uz": "sog'liqni saqlash tizimi",
+          "collocations": [
+            "a publicly funded healthcare system",
+            "put pressure on the healthcare system",
+            "reform the healthcare system",
+            "an overstretched healthcare system"
+          ],
+          "example": "An ageing population is putting enormous pressure on the healthcare system in many European countries.",
+          "synonyms": [
+            "health service",
+            "medical system"
+          ]
+        },
+        {
+          "word": "lifestyle disease",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an illness, such as type 2 diabetes or heart disease, that is mainly caused by the way people live, for example a poor diet or lack of exercise",
+          "uz": "turmush tarziga bog'liq kasallik",
+          "collocations": [
+            "the rise of lifestyle diseases",
+            "prevent lifestyle diseases",
+            "tackle lifestyle diseases",
+            "lifestyle diseases such as diabetes"
+          ],
+          "example": "Lifestyle diseases such as type 2 diabetes are now among the leading causes of death in many middle-income countries.",
+          "synonyms": [
+            "non-communicable disease",
+            "diet-related illness"
+          ]
+        },
+        {
+          "word": "mental health",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a person's psychological and emotional condition",
+          "uz": "ruhiy salomatlik",
+          "collocations": [
+            "mental health problems",
+            "mental health services",
+            "raise awareness of mental health",
+            "poor mental health"
+          ],
+          "example": "Many universities have expanded their mental health services in response to rising levels of student anxiety.",
+          "synonyms": [
+            "psychological well-being",
+            "emotional health"
+          ]
+        },
+        {
+          "word": "vaccination",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the act of giving someone a vaccine to protect them against a disease",
+          "uz": "emlash, vaksinatsiya",
+          "collocations": [
+            "vaccination programmes",
+            "compulsory vaccination",
+            "vaccination rates",
+            "mass vaccination"
+          ],
+          "example": "Mass vaccination programmes have eliminated polio from most parts of the world.",
+          "synonyms": [
+            "immunisation",
+            "inoculation"
+          ]
+        },
+        {
+          "word": "public health",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the health of the population as a whole, and the work done by governments to protect and improve it",
+          "uz": "jamoat (aholi) salomatligi",
+          "collocations": [
+            "a threat to public health",
+            "public health campaigns",
+            "improve public health",
+            "public health measures"
+          ],
+          "example": "Smoking bans in restaurants and bars were introduced primarily as a public health measure.",
+          "synonyms": [
+            "population health",
+            "community health"
+          ]
+        },
+        {
+          "word": "physical activity",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "movement of the body that uses energy, such as walking, sport or exercise",
+          "uz": "jismoniy faollik",
+          "collocations": [
+            "regular physical activity",
+            "levels of physical activity",
+            "promote physical activity",
+            "a lack of physical activity"
+          ],
+          "example": "A lack of physical activity is one of the main reasons for rising rates of obesity among children.",
+          "synonyms": [
+            "exercise",
+            "physical exercise"
+          ]
+        },
+        {
+          "word": "side effect",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an unwanted and usually unpleasant effect of a drug or medical treatment",
+          "uz": "nojo'ya ta'sir",
+          "collocations": [
+            "serious side effects",
+            "have side effects",
+            "minimise side effects",
+            "an unwanted side effect"
+          ],
+          "example": "All medicines carry some risk of side effects, which must be weighed against their benefits.",
+          "synonyms": [
+            "adverse effect",
+            "adverse reaction"
+          ]
+        },
+        {
+          "word": "infectious disease",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an illness that can be passed from one person or animal to another",
+          "uz": "yuqumli kasallik",
+          "collocations": [
+            "the spread of infectious diseases",
+            "combat infectious disease",
+            "a highly infectious disease",
+            "outbreaks of infectious disease"
+          ],
+          "example": "Improvements in sanitation played a major role in reducing deaths from infectious disease in nineteenth-century cities.",
+          "synonyms": [
+            "communicable disease",
+            "contagious disease"
+          ]
+        },
+        {
+          "word": "diagnose",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to identify an illness or problem by examining someone or something",
+          "uz": "tashxis qo'ymoq, kasallikni aniqlamoq",
+          "collocations": [
+            "be diagnosed with",
+            "diagnose a condition",
+            "diagnose early",
+            "correctly diagnosed"
+          ],
+          "example": "When cancer is diagnosed early, the chances of successful treatment are significantly higher.",
+          "synonyms": [
+            "identify",
+            "detect"
+          ]
+        },
+        {
+          "word": "outbreak",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the sudden start or appearance of a disease in a particular place",
+          "uz": "(kasallikning) to'satdan tarqalishi, avj olishi",
+          "collocations": [
+            "an outbreak of measles",
+            "contain an outbreak",
+            "a major outbreak",
+            "the outbreak spread"
+          ],
+          "example": "Health authorities acted quickly to contain the outbreak before it could spread to neighbouring regions.",
+          "synonyms": [
+            "epidemic",
+            "flare-up"
+          ]
+        },
+        {
+          "word": "pandemic",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "an outbreak of a disease that spreads across many countries or the whole world",
+          "uz": "pandemiya (butun dunyo bo'ylab tarqalgan epidemiya)",
+          "collocations": [
+            "a global pandemic",
+            "in the wake of the pandemic",
+            "prepare for future pandemics",
+            "pandemic preparedness"
+          ],
+          "example": "The recent pandemic exposed serious weaknesses in the supply of medical equipment in many countries.",
+          "synonyms": [
+            "global epidemic",
+            "worldwide outbreak"
+          ]
+        },
+        {
+          "word": "life-threatening",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "serious enough to cause death",
+          "uz": "hayot uchun xavfli",
+          "collocations": [
+            "a life-threatening condition",
+            "a life-threatening illness",
+            "potentially life-threatening",
+            "life-threatening complications"
+          ],
+          "example": "Even a minor infection can become life-threatening for patients with weakened immune systems.",
+          "synonyms": [
+            "fatal",
+            "potentially fatal"
+          ]
+        },
+        {
+          "word": "immune system",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the system of cells and processes in the body that fights infection and disease",
+          "uz": "immunitet tizimi",
+          "collocations": [
+            "a weakened immune system",
+            "strengthen the immune system",
+            "the body's immune system",
+            "boost the immune system"
+          ],
+          "example": "Chronic stress can weaken the immune system, making people more vulnerable to common infections.",
+          "synonyms": [
+            "immunity",
+            "the body's defences"
+          ]
+        },
+        {
+          "word": "pharmaceutical industry",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the companies that research, develop, produce and sell medicines",
+          "uz": "farmatsevtika sanoati",
+          "collocations": [
+            "the powerful pharmaceutical industry",
+            "regulate the pharmaceutical industry",
+            "funded by the pharmaceutical industry",
+            "profits of the pharmaceutical industry"
+          ],
+          "example": "Critics argue that the pharmaceutical industry invests too little in treatments for diseases that mainly affect poorer countries.",
+          "synonyms": [
+            "drug companies",
+            "Big Pharma"
+          ]
+        },
+        {
+          "word": "health inequalities",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "unfair and avoidable differences in health between groups of people, for example between the rich and the poor",
+          "uz": "salomatlikdagi tengsizlik (aholi guruhlari o'rtasidagi sog'liq farqlari)",
+          "collocations": [
+            "reduce health inequalities",
+            "widening health inequalities",
+            "tackle health inequalities",
+            "persistent health inequalities"
+          ],
+          "example": "Life expectancy can differ by several years between the richest and poorest districts of the same city, a stark example of health inequalities.",
+          "synonyms": [
+            "health disparities",
+            "unequal health outcomes"
+          ]
+        },
+        {
+          "word": "primary care",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the first level of medical care, provided by family doctors and local clinics rather than hospitals",
+          "uz": "birlamchi tibbiy yordam (oilaviy shifokor, poliklinika)",
+          "collocations": [
+            "access to primary care",
+            "invest in primary care",
+            "primary care services",
+            "primary care doctors"
+          ],
+          "example": "Investing in primary care can reduce pressure on hospitals by treating health problems before they become serious.",
+          "synonyms": [
+            "basic healthcare",
+            "general practice"
+          ]
+        },
+        {
+          "word": "herd immunity",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "protection of a whole community from a disease because a large proportion of people are immune to it",
+          "uz": "jamoaviy immunitet",
+          "collocations": [
+            "achieve herd immunity",
+            "maintain herd immunity",
+            "the herd immunity threshold",
+            "undermine herd immunity"
+          ],
+          "example": "When vaccination rates fall, herd immunity is lost and diseases such as measles can return.",
+          "synonyms": [
+            "community immunity",
+            "population immunity"
+          ]
+        },
+        {
+          "word": "eradicate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to destroy or get rid of something completely, especially a disease",
+          "uz": "butunlay yo'q qilmoq, tugatmoq",
+          "collocations": [
+            "eradicate a disease",
+            "completely eradicated",
+            "eradicate poverty",
+            "efforts to eradicate"
+          ],
+          "example": "Smallpox remains the only human disease to have been completely eradicated through vaccination.",
+          "synonyms": [
+            "eliminate",
+            "wipe out"
+          ]
+        },
+        {
+          "word": "palliative care",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "medical care that focuses on relieving pain and improving quality of life for people with serious or terminal illnesses, rather than curing them",
+          "uz": "palliativ yordam (og'ir bemorlarning og'rig'ini yengillashtiruvchi parvarish)",
+          "collocations": [
+            "receive palliative care",
+            "access to palliative care",
+            "palliative care services",
+            "high-quality palliative care"
+          ],
+          "example": "Better access to palliative care allows terminally ill patients to spend their final weeks at home rather than in hospital.",
+          "synonyms": [
+            "end-of-life care",
+            "hospice care"
+          ]
+        },
+        {
+          "word": "comorbidity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the presence of two or more illnesses in the same person at the same time",
+          "uz": "komorbidlik, hamroh (bir vaqtda kechadigan) kasalliklar",
+          "collocations": [
+            "patients with comorbidities",
+            "multiple comorbidities",
+            "the risk of comorbidity",
+            "underlying comorbidities"
+          ],
+          "example": "Older patients often have several comorbidities, which makes their treatment more complex and expensive.",
+          "synonyms": [
+            "co-existing condition",
+            "multimorbidity"
+          ]
+        },
+        {
+          "word": "nanny state",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a government that is seen as interfering too much in people's personal choices, especially about health and lifestyle",
+          "uz": "enagalik qiluvchi davlat (fuqarolarning shaxsiy tanloviga haddan tashqari aralashuvchi davlat)",
+          "collocations": [
+            "accused of creating a nanny state",
+            "nanny state policies",
+            "the rise of the nanny state",
+            "nanny state interference"
+          ],
+          "example": "Opponents of the smoking ban dismissed it as yet another example of the nanny state.",
+          "synonyms": [
+            "paternalism",
+            "state interference"
+          ]
+        },
+        {
+          "word": "overprescription",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the practice of giving patients more medicine than they need, or medicine they do not need at all",
+          "uz": "dori-darmonni haddan tashqari ko'p (keraksiz) buyurish",
+          "collocations": [
+            "the overprescription of antibiotics",
+            "tackle overprescription",
+            "widespread overprescription",
+            "the overprescription of painkillers"
+          ],
+          "example": "The overprescription of antibiotics has accelerated the emergence of drug-resistant bacteria.",
+          "synonyms": [
+            "overmedication",
+            "excessive prescribing"
+          ]
+        },
+        {
+          "word": "medicalisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process by which normal human experiences, such as sadness or ageing, come to be treated as medical problems",
+          "uz": "tibbiylashtirish (oddiy hayotiy holatlarni kasallik sifatida ko'rish)",
+          "collocations": [
+            "the medicalisation of everyday life",
+            "the medicalisation of ageing",
+            "critics of medicalisation",
+            "resist medicalisation"
+          ],
+          "example": "Some psychiatrists warn against the medicalisation of ordinary grief, arguing that not every form of sadness requires medication.",
+          "synonyms": [
+            "pathologisation"
+          ]
+        },
+        {
+          "word": "efficacy",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the ability of a drug or treatment to produce the intended result",
+          "uz": "samaradorlik, ta'sirchanlik (dori yoki davolash usulining)",
+          "collocations": [
+            "the efficacy of a treatment",
+            "proven efficacy",
+            "clinical efficacy",
+            "doubts about the efficacy of"
+          ],
+          "example": "Large clinical trials are needed to establish the efficacy of a new vaccine before it can be approved.",
+          "synonyms": [
+            "effectiveness",
+            "potency"
+          ]
+        },
+        {
+          "word": "placebo effect",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an improvement in a patient's condition caused by their belief in a treatment rather than by the treatment itself",
+          "uz": "platsebo effekti (davoga ishonch tufayli yuzaga keladigan yaxshilanish)",
+          "collocations": [
+            "a powerful placebo effect",
+            "attribute something to the placebo effect",
+            "the role of the placebo effect",
+            "beyond the placebo effect"
+          ],
+          "example": "Many of the benefits reported by users of alternative remedies may be explained by the placebo effect.",
+          "synonyms": [
+            "placebo response"
+          ]
+        },
+        {
+          "word": "triage",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process of deciding the order in which patients are treated, based on how urgent their needs are",
+          "uz": "triaj (bemorlarni ahvolining og'irligiga qarab navbatga saralash)",
+          "collocations": [
+            "a triage system",
+            "triage nurses",
+            "medical triage",
+            "effective triage"
+          ],
+          "example": "In overcrowded emergency departments, a triage system ensures that the most critically ill patients are seen first.",
+          "synonyms": [
+            "prioritisation",
+            "sorting"
+          ]
+        },
+        {
+          "word": "asymptomatic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "having a disease but showing no signs or symptoms of it",
+          "uz": "belgisiz (simptomsiz) kechadigan",
+          "collocations": [
+            "asymptomatic carriers",
+            "largely asymptomatic",
+            "remain asymptomatic",
+            "an asymptomatic infection"
+          ],
+          "example": "Asymptomatic carriers can spread a virus without realising that they are infected.",
+          "synonyms": [
+            "symptom-free",
+            "without symptoms"
+          ]
+        },
+        {
+          "word": "postcode lottery",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which the quality of public services, especially healthcare, depends on where a person happens to live",
+          "uz": "yashash joyiga qarab xizmat sifatining tasodifiy farqlanishi (so'zma-so'z: pochta indeksi lotereyasi)",
+          "collocations": [
+            "a postcode lottery for",
+            "end the postcode lottery",
+            "a postcode lottery in healthcare",
+            "victims of the postcode lottery"
+          ],
+          "example": "Because some treatments are funded differently in each region, patients face a postcode lottery in the care they receive.",
+          "synonyms": [
+            "regional inequality",
+            "geographical disparity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "population",
+      "title": "Population & Ageing",
+      "titleUz": "Aholi va qarish",
+      "category": "task2",
+      "words": [
+        {
+          "word": "population growth",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an increase in the number of people living in a particular area",
+          "uz": "aholi o'sishi",
+          "collocations": [
+            "rapid population growth",
+            "slow down population growth",
+            "the rate of population growth",
+            "curb population growth"
+          ],
+          "example": "Rapid population growth in cities has outpaced the construction of affordable homes.",
+          "synonyms": [
+            "population increase",
+            "demographic growth"
+          ]
+        },
+        {
+          "word": "fertility rate",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the average number of children born to each woman in a population",
+          "uz": "tug'ilish koeffitsiyenti (bir ayolga to'g'ri keladigan bolalar soni)",
+          "collocations": [
+            "a declining fertility rate",
+            "a low fertility rate",
+            "the total fertility rate",
+            "fertility rates have fallen"
+          ],
+          "example": "When the fertility rate stays below about 2.1 children per woman, a population will eventually shrink unless immigration fills the gap.",
+          "synonyms": [
+            "birth rate"
+          ]
+        },
+        {
+          "word": "brain drain",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the movement of highly skilled and educated people from one country to another where pay and conditions are better",
+          "uz": "intellektual salohiyatning chetga oqishi (malakali kadrlarning chet elga ketishi)",
+          "collocations": [
+            "suffer from a brain drain",
+            "reverse the brain drain",
+            "a brain drain of doctors",
+            "stem the brain drain"
+          ],
+          "example": "Many developing countries suffer from a brain drain as doctors and engineers emigrate in search of higher salaries.",
+          "synonyms": [
+            "exodus of talent",
+            "human capital flight"
+          ]
+        },
+        {
+          "word": "immigration policy",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the rules a government uses to decide who may enter, live and work in the country",
+          "uz": "immigratsiya siyosati",
+          "collocations": [
+            "a strict immigration policy",
+            "relax immigration policy",
+            "tighten immigration policy",
+            "a points-based immigration policy"
+          ],
+          "example": "Countries with shrinking workforces may need to relax their immigration policy to fill labour shortages.",
+          "synonyms": [
+            "migration policy",
+            "border policy"
+          ]
+        },
+        {
+          "word": "population density",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the number of people living in a particular area, usually measured per square kilometre",
+          "uz": "aholi zichligi",
+          "collocations": [
+            "high population density",
+            "areas of low population density",
+            "population density per square kilometre",
+            "an increase in population density"
+          ],
+          "example": "Cities with high population density can provide public transport more efficiently than sprawling suburbs.",
+          "synonyms": [
+            "density of population"
+          ]
+        },
+        {
+          "word": "census",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an official count of a country's population, usually including information about age, jobs and housing",
+          "uz": "aholini ro'yxatga olish",
+          "collocations": [
+            "a national census",
+            "conduct a census",
+            "census data",
+            "according to the latest census"
+          ],
+          "example": "According to the latest census, the proportion of residents over sixty-five has risen steadily over the past decade.",
+          "synonyms": [
+            "population count",
+            "population survey"
+          ]
+        },
+        {
+          "word": "working-age population",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the part of a population that is old enough to work and has not yet retired, usually people aged 15 to 64",
+          "uz": "mehnatga layoqatli yoshdagi aholi",
+          "collocations": [
+            "a shrinking working-age population",
+            "the size of the working-age population",
+            "a growing working-age population",
+            "support from the working-age population"
+          ],
+          "example": "As the working-age population shrinks, fewer taxpayers are left to fund pensions and healthcare for retirees.",
+          "synonyms": [
+            "labour force",
+            "economically active population"
+          ]
+        },
+        {
+          "word": "senior citizens",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "older people, especially those who have retired",
+          "uz": "keksa fuqarolar, qariyalar",
+          "collocations": [
+            "care for senior citizens",
+            "discounts for senior citizens",
+            "the needs of senior citizens",
+            "isolated senior citizens"
+          ],
+          "example": "Free bus passes help senior citizens remain active and stay connected with their communities.",
+          "synonyms": [
+            "pensioners",
+            "older people"
+          ]
+        },
+        {
+          "word": "sparsely populated",
+          "pos": "adjective phrase",
+          "stage": 1,
+          "definition": "having very few people living over a large area",
+          "uz": "aholisi siyrak, kam aholili",
+          "collocations": [
+            "a sparsely populated region",
+            "sparsely populated rural areas",
+            "remain sparsely populated",
+            "sparsely populated countryside"
+          ],
+          "example": "Providing hospitals and schools in sparsely populated regions is far more expensive per person than in cities.",
+          "synonyms": [
+            "thinly populated",
+            "underpopulated"
+          ]
+        },
+        {
+          "word": "emigrate",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to leave your own country in order to live permanently in another",
+          "uz": "(doimiy yashash uchun) chet elga ko'chib ketmoq, emigratsiya qilmoq",
+          "collocations": [
+            "emigrate to",
+            "emigrate in search of work",
+            "forced to emigrate",
+            "choose to emigrate"
+          ],
+          "example": "Each year, thousands of young graduates emigrate in search of better-paid jobs abroad.",
+          "synonyms": [
+            "move abroad",
+            "relocate"
+          ]
+        },
+        {
+          "word": "remittances",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "money sent home by people working abroad to support their families",
+          "uz": "pul o'tkazmalari (xorijdagi mehnat muhojirlarining oilasiga yuboradigan puli)",
+          "collocations": [
+            "send remittances",
+            "rely on remittances",
+            "remittances from abroad",
+            "a flow of remittances"
+          ],
+          "example": "In several Central Asian economies, remittances from workers abroad account for a large share of national income.",
+          "synonyms": [
+            "money transfers",
+            "migrant transfers"
+          ]
+        },
+        {
+          "word": "shrinking population",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a population that is getting smaller over time",
+          "uz": "qisqarib borayotgan aholi",
+          "collocations": [
+            "cope with a shrinking population",
+            "a rapidly shrinking population",
+            "the consequences of a shrinking population",
+            "face a shrinking population"
+          ],
+          "example": "Japan faces a shrinking population, which threatens the survival of many rural towns.",
+          "synonyms": [
+            "population decline",
+            "declining population"
+          ]
+        },
+        {
+          "word": "age structure",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the proportion of people in each age group within a population",
+          "uz": "(aholining) yosh tarkibi",
+          "collocations": [
+            "the age structure of the population",
+            "a youthful age structure",
+            "a changing age structure",
+            "shifts in age structure"
+          ],
+          "example": "Countries with a youthful age structure must create millions of jobs each year for young people entering the labour market.",
+          "synonyms": [
+            "age profile",
+            "age distribution"
+          ]
+        },
+        {
+          "word": "population pyramid",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a graph showing the number of males and females in each age group of a population",
+          "uz": "aholi piramidasi (yosh va jins bo'yicha diagramma)",
+          "collocations": [
+            "an inverted population pyramid",
+            "the shape of the population pyramid",
+            "a broad-based population pyramid",
+            "the population pyramid shows"
+          ],
+          "example": "The population pyramid shows a narrow base, which indicates a low birth rate and an ageing society.",
+          "synonyms": [
+            "age-sex pyramid",
+            "age-sex structure"
+          ]
+        },
+        {
+          "word": "natural increase",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the growth of a population when births exceed deaths, not counting migration",
+          "uz": "aholining tabiiy o'sishi (tug'ilganlar sonining vafot etganlardan ortiqligi)",
+          "collocations": [
+            "the rate of natural increase",
+            "negative natural increase",
+            "natural increase and migration",
+            "a high rate of natural increase"
+          ],
+          "example": "In some European countries, natural increase has turned negative, so any population growth now comes from immigration.",
+          "synonyms": [
+            "natural growth"
+          ]
+        },
+        {
+          "word": "net migration",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the difference between the number of people entering a country and the number leaving it",
+          "uz": "sof migratsiya (kelganlar va ketganlar soni o'rtasidagi farq)",
+          "collocations": [
+            "positive net migration",
+            "net migration figures",
+            "reduce net migration",
+            "high levels of net migration"
+          ],
+          "example": "Net migration figures have become a central issue in political debates across Europe.",
+          "synonyms": [
+            "migration balance"
+          ]
+        },
+        {
+          "word": "skilled migrants",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "people with valuable qualifications or experience who move to another country to work",
+          "uz": "malakali migrantlar",
+          "collocations": [
+            "attract skilled migrants",
+            "highly skilled migrants",
+            "visas for skilled migrants",
+            "rely on skilled migrants"
+          ],
+          "example": "Canada and Australia use points-based systems to attract skilled migrants in fields such as medicine and engineering.",
+          "synonyms": [
+            "skilled workers from abroad",
+            "economic migrants"
+          ]
+        },
+        {
+          "word": "infant mortality",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the number of babies who die before their first birthday, usually measured per 1,000 live births",
+          "uz": "go'daklar o'limi (bir yoshgacha bo'lgan bolalar o'limi)",
+          "collocations": [
+            "reduce infant mortality",
+            "high infant mortality",
+            "the infant mortality rate",
+            "a decline in infant mortality"
+          ],
+          "example": "Falling infant mortality is usually followed by a fall in birth rates, as parents no longer need large families to ensure that some children survive.",
+          "synonyms": [
+            "infant death rate"
+          ]
+        },
+        {
+          "word": "geriatric care",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "medical and personal care for elderly people",
+          "uz": "geriatrik parvarish (keksalarga tibbiy va maishiy yordam)",
+          "collocations": [
+            "demand for geriatric care",
+            "specialist geriatric care",
+            "invest in geriatric care",
+            "the cost of geriatric care"
+          ],
+          "example": "Rising demand for geriatric care has created a shortage of trained nurses and carers in many wealthy nations.",
+          "synonyms": [
+            "elderly care",
+            "eldercare"
+          ]
+        },
+        {
+          "word": "pronatalist",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "encouraging people to have more children, especially through government policy",
+          "uz": "tug'ilishni rag'batlantiruvchi",
+          "collocations": [
+            "pronatalist policies",
+            "a pronatalist government",
+            "pronatalist incentives",
+            "pronatalist measures"
+          ],
+          "example": "Despite generous pronatalist policies such as cash payments for each child, birth rates in several East Asian countries remain very low.",
+          "synonyms": [
+            "pro-birth",
+            "natalist"
+          ]
+        },
+        {
+          "word": "demographic dividend",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the economic growth that can result when a country has a large working-age population and relatively few dependants",
+          "uz": "demografik dividend (mehnatga layoqatli aholi ko'pligidan keladigan iqtisodiy foyda)",
+          "collocations": [
+            "reap a demographic dividend",
+            "harness the demographic dividend",
+            "squander the demographic dividend",
+            "benefit from a demographic dividend"
+          ],
+          "example": "Countries that invest in education and jobs can reap a demographic dividend as their large youth population enters the workforce.",
+          "synonyms": [
+            "demographic bonus"
+          ]
+        },
+        {
+          "word": "demographic transition",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the shift from high birth and death rates to low birth and death rates as a country develops economically",
+          "uz": "demografik o'tish (yuqori tug'ilish va o'lim darajasidan pastiga o'tish)",
+          "collocations": [
+            "the demographic transition model",
+            "undergo a demographic transition",
+            "the stages of demographic transition",
+            "complete the demographic transition"
+          ],
+          "example": "Most industrialised countries have completed the demographic transition, with both birth and death rates now low.",
+          "synonyms": [
+            "demographic shift"
+          ]
+        },
+        {
+          "word": "Malthusian",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to the idea that population growth will eventually outstrip the food supply, leading to famine and disaster",
+          "uz": "Maltus nazariyasiga oid (aholi o'sishi oziq-ovqat zaxirasidan oshib ketadi degan qarash)",
+          "collocations": [
+            "Malthusian fears",
+            "a Malthusian catastrophe",
+            "Malthusian predictions",
+            "a Malthusian trap"
+          ],
+          "example": "So far, Malthusian predictions of mass famine have been confounded by dramatic increases in agricultural productivity.",
+          "synonyms": [
+            "alarmist"
+          ]
+        },
+        {
+          "word": "sub-replacement fertility",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a birth rate that is too low for a population to replace itself from one generation to the next",
+          "uz": "aholining o'rnini to'ldirish darajasidan past tug'ilish",
+          "collocations": [
+            "a period of sub-replacement fertility",
+            "persistent sub-replacement fertility",
+            "countries with sub-replacement fertility",
+            "fall into sub-replacement fertility"
+          ],
+          "example": "Decades of sub-replacement fertility mean that some countries will see their populations fall even if birth rates recover.",
+          "synonyms": [
+            "below-replacement fertility"
+          ]
+        },
+        {
+          "word": "silver economy",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the market for goods and services aimed at older people, which grows as populations age",
+          "uz": "kumush iqtisodiyot (keksalar ehtiyojlariga yo'naltirilgan bozor)",
+          "collocations": [
+            "the growing silver economy",
+            "tap into the silver economy",
+            "opportunities in the silver economy",
+            "the rise of the silver economy"
+          ],
+          "example": "Businesses are increasingly tapping into the silver economy by designing products and services for active retirees.",
+          "synonyms": [
+            "grey market",
+            "senior market"
+          ]
+        },
+        {
+          "word": "zero population growth",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which the size of a population stays the same because births and arrivals equal deaths and departures",
+          "uz": "aholi sonining o'zgarmasligi (nol o'sish)",
+          "collocations": [
+            "achieve zero population growth",
+            "approach zero population growth",
+            "a state of zero population growth",
+            "advocates of zero population growth"
+          ],
+          "example": "Some environmentalists argue that zero population growth is essential if consumption is to stay within the planet's limits.",
+          "synonyms": [
+            "population stability",
+            "a stable population"
+          ]
+        },
+        {
+          "word": "cohort",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a group of people of a similar age, or who share an experience, that are studied or considered together",
+          "uz": "kogorta (bir davrda tug'ilgan yoki umumiy belgiga ega odamlar guruhi)",
+          "collocations": [
+            "a large cohort of",
+            "the baby boom cohort",
+            "successive cohorts",
+            "an ageing cohort"
+          ],
+          "example": "As the large cohort born after the Second World War retires, pension systems face unprecedented strain.",
+          "synonyms": [
+            "generation",
+            "age group"
+          ]
+        },
+        {
+          "word": "brain gain",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the arrival of highly educated and skilled people from other countries, which benefits the receiving country",
+          "uz": "intellektual salohiyatning kirib kelishi (malakali kadrlar oqimi)",
+          "collocations": [
+            "benefit from a brain gain",
+            "turn brain drain into brain gain",
+            "a net brain gain",
+            "brain gain for host countries"
+          ],
+          "example": "Returning graduates can turn a brain drain into a brain gain by bringing back new skills and international contacts.",
+          "synonyms": [
+            "talent influx",
+            "inflow of talent"
+          ]
+        }
+      ]
+    }
+  ]
+}

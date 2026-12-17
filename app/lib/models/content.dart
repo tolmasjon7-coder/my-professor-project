@@ -2,11 +2,12 @@
 /// CONTENT_SCHEMA.md).
 library;
 
-/// The three learning stages of the programme.
+/// Difficulty levels of the content. The course runs through all three in
+/// one continuous path from Band 6 to Band 9.
 enum Stage {
-  s1(1, '6 → 7', 'Band 6.0 to 7.0'),
-  s2(2, '7 → 8', 'Band 7.0 to 8.0'),
-  s3(3, '8 → 9', 'Band 8.0 to 9.0');
+  s1(1, '6–7', 'Band 6–7 level'),
+  s2(2, '7–8', 'Band 7–8 level'),
+  s3(3, '8–9', 'Band 8–9 level');
 
   const Stage(this.number, this.short, this.long);
 
@@ -27,7 +28,8 @@ List<String> _strings(Object? v) => v == null ? [] : List<String>.from(v as List
 enum TopicCategory {
   task2('Essay topics', 'Task 2 mavzulari'),
   task1('Task 1 language', 'Grafik va jarayonlar tili'),
-  academic('Academic language', 'Akademik ifodalar');
+  academic('Academic language', 'Akademik ifodalar'),
+  reading('Reading topics', 'Reading mavzulari');
 
   const TopicCategory(this.title, this.titleUz);
 
@@ -247,6 +249,28 @@ class Passage {
       paragraphs.fold(0, (n, p) => n + p.split(RegExp(r'\s+')).length);
 
   Set<String> get groupLabels => {for (final g in groups) g.label};
+}
+
+/// A full Academic Reading test: three passages, 40 questions, 60 minutes.
+class ReadingTest {
+  ReadingTest({required this.id, required this.title, required this.passages});
+
+  factory ReadingTest.fromJson(Map<String, dynamic> j) => ReadingTest(
+        id: j['id'] as String,
+        title: j['title'] as String,
+        passages: (j['passages'] as List)
+            .map((p) => Passage.fromJson(p as Map<String, dynamic>))
+            .toList(),
+      );
+
+  static const timeLimit = Duration(minutes: 60);
+
+  final String id;
+  final String title;
+  final List<Passage> passages;
+
+  int get questionCount =>
+      passages.fold(0, (n, p) => n + p.questions.length);
 }
 
 /// IELTS Academic Reading raw score (out of 40) to band.

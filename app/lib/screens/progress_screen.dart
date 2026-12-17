@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
+import '../data/course.dart';
 import '../data/progress_store.dart';
 import '../models/content.dart';
 import '../theme.dart';
@@ -69,21 +70,60 @@ class ProgressScreen extends StatelessWidget {
                 ),
               ],
             ),
-            const SectionTitle('Stages',
-                subtitle: 'How far you are in each step'),
+            const SectionTitle('Band gates',
+                subtitle: 'Two full tests in a row + words + Writing exercises'),
             ResponsiveGrid(
-              minItemWidth: 320,
+              minItemWidth: 300,
               maxColumns: 3,
               children: [
-                for (final s in Stage.values)
-                  _StageCard(
-                    stage: s,
-                    current: s == progress.stage,
-                    progress: progress,
-                  ),
+                for (final g in content.course.gates)
+                  _GateCard(gate: g, progress: progress),
               ],
             ),
-            const SectionTitle('Reading scores'),
+            const SectionTitle('Full Reading tests'),
+            if (progress.testAttempts.isEmpty)
+              AppCard(
+                child: Row(
+                  children: [
+                    const IconBubble(icon: Icons.timer_rounded),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: Text('Your first full test is on day 7 of the '
+                          'course. Scores out of 40 will appear here.',
+                          style: theme.textTheme.bodyMedium),
+                    ),
+                  ],
+                ),
+              ),
+            for (final a in progress.testAttempts.reversed)
+              AppCard(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(content.testById(a.testId)?.title ?? a.testId,
+                              style: theme.textTheme.titleMedium),
+                          Text(
+                              'For the ${content.course.gateOfBlock(a.block).label} '
+                              'gate · Reading band ≈ ${a.band.toStringAsFixed(1)}',
+                              style: theme.textTheme.bodySmall?.copyWith(
+                                  color: theme.colorScheme.onSurfaceVariant)),
+                        ],
+                      ),
+                    ),
+                    Tag(
+                      '${a.outOf40} / 40',
+                      color: AppColors.success,
+                      background: AppColors.successSoft,
+                    ),
+                  ],
+                ),
+              ),
+            const SectionTitle('Practice passages'),
             if (scored.isEmpty)
               AppCard(
                 child: Row(
@@ -109,7 +149,7 @@ class ProgressScreen extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(p.title, style: theme.textTheme.titleMedium),
-                          Text('Band ${Stage.fromNumber(p.stage).short}',
+                          Text(Stage.fromNumber(p.stage).long,
                               style: theme.textTheme.bodySmall?.copyWith(
                                   color: theme.colorScheme.onSurfaceVariant)),
                         ],
@@ -324,25 +364,19 @@ class _MiniStat extends StatelessWidget {
   }
 }
 
-class _StageCard extends StatelessWidget {
-  const _StageCard({
-    required this.stage,
-    required this.current,
-    required this.progress,
-  });
+class _GateCard extends StatelessWidget {
+  const _GateCard({required this.gate, required this.progress});
 
-  final Stage stage;
-  final bool current;
+  final Gate gate;
   final ProgressStore progress;
 
   @override
   Widget build(BuildContext context) {
-    final content = AppScope.of(context).content;
+    final course = AppScope.of(context).content.course;
     final theme = Theme.of(context);
-    final words = content.wordsFor(stage);
-    final passages = content.passagesFor(stage);
-    final lessons = content.lessonsFor(stage);
-    final exercises = content.exercisesFor(stage);
+    final status = course.gateStatus(gate, progress);
+    final current = course.currentDay(progress).block == gate.index &&
+        !status.passed;
     return AppCard(
       border: current ? Border.all(color: AppColors.accent, width: 1.6) : null,
       child: Column(
@@ -351,42 +385,39 @@ class _StageCard extends StatelessWidget {
           Row(
             children: [
               Expanded(
-                child: Text('Band ${stage.short}',
-                    style: theme.textTheme.titleLarge),
+                child: Text(gate.label, style: theme.textTheme.titleLarge),
               ),
-              if (current)
+              if (status.passed)
+                const Tag('Passed',
+                    color: AppColors.success, background: AppColors.successSoft)
+              else if (current)
                 const Tag('Current',
                     color: Colors.white, background: AppColors.accent),
             ],
           ),
-          Text(stage.long,
+          Text('Days ${gate.day - 13}–${gate.day}',
               style: theme.textTheme.bodySmall
                   ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
           const SizedBox(height: 8),
-          LabeledBar(
-              label: 'Words mastered',
-              done: progress.masteredCount(words),
-              total: words.length,
-              color: Accents.blue.$1),
-          LabeledBar(
-              label: 'Reading passages',
-              done: passages
-                  .where((p) => progress.bestScore(p.id) != null)
-                  .length,
-              total: passages.length,
-              color: AppColors.accent),
-          LabeledBar(
-              label: 'Writing lessons',
-              done: progress.lessonsDoneCount(lessons.map((l) => l.id)),
-              total: lessons.length,
-              color: Accents.lilac.$1),
-          LabeledBar(
-              label: 'Writing exercise sets',
-              done: exercises
-                  .where((x) => progress.exerciseBest(x.id) != null)
-                  .length,
-              total: exercises.length,
-              color: AppColors.success),
+          for (final c in status.conditions)
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 4),
+              child: Row(
+                children: [
+                  Icon(
+                    c.met
+                        ? Icons.check_circle_rounded
+                        : Icons.radio_button_unchecked,
+                    size: 18,
+                    color: c.met ? AppColors.success : theme.colorScheme.outline,
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(c.title, style: theme.textTheme.bodyMedium),
+                  ),
+                ],
+              ),
+            ),
         ],
       ),
     );

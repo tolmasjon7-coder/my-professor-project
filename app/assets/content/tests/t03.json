@@ -1,0 +1,448 @@
+{
+  "tests": [
+    {
+      "id": "t03",
+      "title": "Full Reading Test 3",
+      "passages": [
+        {
+          "id": "t03-p1-libraries",
+          "stage": 1,
+          "title": "The Development of Public Libraries",
+          "topic": "History",
+          "skill": "Full test: matching headings, True / False / Not Given and sentence completion",
+          "paragraphs": [
+            "Few institutions are as familiar as the public library. In most towns, anyone can walk in, sit down with a newspaper or borrow a novel without paying anything at all, and it is easy to assume that things have always been this way. In fact, the idea that books should be freely available to every member of a community is a relatively recent one. For most of history, collections of written material certainly existed, but access to them was carefully restricted.",
+            "Some of the earliest known libraries were created in the ancient cities of Mesopotamia, where texts were written on tablets of clay. Later, the rulers of Egypt established the famous library at Alexandria, which is said to have attempted to gather copies of every important work in the Greek-speaking world. Such collections were remarkable achievements, but they were not intended for ordinary people. Their users were mainly scholars, priests and officials, and the libraries themselves served partly to display the wealth and power of the rulers who funded them.",
+            "In medieval Europe, many of the most important collections were held by monasteries. Because every book had to be copied by hand, often over many months, books were extremely valuable, and some libraries chained their volumes to the shelves or desks to prevent theft. The introduction of printing with movable type in the fifteenth century gradually changed this situation. Books could now be produced in far larger numbers and at a much lower cost, and the ownership of books slowly spread beyond the Church and the aristocracy. Even so, a substantial personal library remained a luxury that only the well-off could afford.",
+            "By the eighteenth century, a new type of institution had appeared in Britain and its colonies: the subscription library. Members paid an annual fee, and in return they could borrow from a shared collection that none of them could have bought alone. Commercial circulating libraries, which lent popular novels for a small charge, also became common. These arrangements made reading cheaper for the middle classes, but the fees still excluded most working people. Some workers tried to fill the gap themselves by forming reading societies, while in the early nineteenth century mechanics' institutes, which offered technical education to skilled workers, often included a library among their facilities.",
+            "The decisive change came in the middle of the nineteenth century, when Parliament passed legislation allowing local councils in England and Wales to fund libraries from local taxes. The early law was cautious. A town could only adopt it if local ratepayers agreed, and at first the money raised could be spent on buildings and staff but not on books, which were expected to come from donations. Many councils were slow to take up the opportunity. Opponents complained about the cost to taxpayers, and some feared that libraries would become places for idle people to waste their time. Supporters, on the other hand, argued that libraries would offer working men an alternative to the public house and help them to improve their skills.",
+            "In the decades that followed, libraries spread rapidly, helped considerably by private generosity. The Scottish-born industrialist Andrew Carnegie, who had made a vast fortune in the American steel industry, paid for the construction of thousands of library buildings across the English-speaking world. He usually attached conditions to his gifts: the local community was expected to provide the land and to commit public money to running the library once it had been built. Around the same period, the way readers used libraries also began to change. In many early public libraries, visitors had to choose a title from a catalogue and ask a member of staff to fetch it. Gradually, more libraries adopted open shelves, allowing people to browse the collection for themselves.",
+            "In recent decades, some commentators have predicted that the internet would make libraries unnecessary. So far, this has not happened, although the role of libraries has shifted. Alongside books, many now provide free computers and internet access, quiet places to study, activities for young children and help for people who need to complete official forms online. For those without a reliable connection at home, these services can be essential. However, libraries in a number of countries have faced reduced budgets, and some branches have closed or shortened their opening hours. Whether libraries will continue to be regarded as a basic public service, rather than an optional extra, remains an open question."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  The loss of a great ancient collection",
+                "ii  Wealthy support and a new freedom for readers",
+                "iii  Impressive collections for a privileged few",
+                "iv  Workers' demands for a national library service",
+                "v  A cautious first step towards public funding",
+                "vi  Adapting to new needs in uncertain times",
+                "vii  Precious manuscripts and the impact of a new technology",
+                "viii  Sharing the cost of access to books",
+                "ix  Why readers still prefer printed books to screens"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "iii  Impressive collections for a privileged few",
+                  "evidence": "Such collections were remarkable achievements, but they were not intended for ordinary people.",
+                  "explanation": "'Impressive collections' paraphrases 'remarkable achievements'; 'a privileged few' = 'scholars, priests and officials' rather than 'ordinary people'. Heading i is a trap: Alexandria is mentioned, but nothing is said about its loss."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "vii  Precious manuscripts and the impact of a new technology",
+                  "evidence": "The introduction of printing with movable type in the fifteenth century gradually changed this situation.",
+                  "explanation": "'Precious manuscripts' = books copied 'by hand' that were 'extremely valuable'; 'a new technology' = 'printing with movable type', which made books cheaper. Heading ix is wrong: the paragraph does not compare printed books with screens."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "viii  Sharing the cost of access to books",
+                  "evidence": "Members paid an annual fee, and in return they could borrow from a shared collection that none of them could have bought alone.",
+                  "explanation": "'Sharing the cost of access' paraphrases members paying a fee to use 'a shared collection'. Heading iv is a trap: workers formed reading societies, but the passage never says they demanded a national service."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "v  A cautious first step towards public funding",
+                  "evidence": "The early law was cautious.",
+                  "explanation": "'A cautious first step' = 'the early law was cautious'; 'public funding' = libraries funded 'from local taxes'. The paragraph then explains the limits of this law (ratepayers had to agree, no money for books)."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "ii  Wealthy support and a new freedom for readers",
+                  "evidence": "Gradually, more libraries adopted open shelves, allowing people to browse the collection for themselves.",
+                  "explanation": "'Wealthy support' refers to Carnegie's 'private generosity'; 'a new freedom for readers' paraphrases open shelves that let people 'browse the collection for themselves' instead of asking staff."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "vi  Adapting to new needs in uncertain times",
+                  "evidence": "Whether libraries will continue to be regarded as a basic public service, rather than an optional extra, remains an open question.",
+                  "explanation": "'Adapting to new needs' = the new services such as computers and help with online forms; 'uncertain times' = reduced budgets and the 'open question' about the future. Heading ix is a trap: the paragraph does not discuss what readers prefer."
+                }
+              ]
+            },
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+              "questions": [
+                {
+                  "prompt": "Chaining books in some medieval libraries was intended to stop them from being stolen.",
+                  "answer": "True",
+                  "evidence": "some libraries chained their volumes to the shelves or desks to prevent theft",
+                  "explanation": "'Stop them from being stolen' paraphrases 'to prevent theft'. The statement matches the passage."
+                },
+                {
+                  "prompt": "The library at Alexandria was destroyed in a single fire.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph B says only that the library 'is said to have attempted to gather copies of every important work'. Nothing is said about how or whether it was destroyed, even though many readers know stories about this."
+                },
+                {
+                  "prompt": "Once printing had been introduced, large private book collections became common among ordinary people.",
+                  "answer": "False",
+                  "evidence": "Even so, a substantial personal library remained a luxury that only the well-off could afford.",
+                  "explanation": "'Large private book collections' = 'a substantial personal library'. The passage says this remained 'a luxury' for 'the well-off', which contradicts 'common among ordinary people'."
+                },
+                {
+                  "prompt": "Members of subscription libraries could borrow books that they would have been unable to afford individually.",
+                  "answer": "True",
+                  "evidence": "a shared collection that none of them could have bought alone",
+                  "explanation": "'Unable to afford individually' paraphrases 'none of them could have bought alone'."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Under the first library law, a town needed the approval of its ______ before it could open a library.",
+                  "answer": "ratepayers",
+                  "accept": [
+                    "ratepayers",
+                    "local ratepayers"
+                  ],
+                  "evidence": "A town could only adopt it if local ratepayers agreed",
+                  "explanation": "'Needed the approval of' paraphrases 'could only adopt it if ... agreed'. 'Councils' is wrong: the councils adopted the law, but it was the ratepayers who had to agree."
+                },
+                {
+                  "prompt": "At first, the books in the new public libraries had to be obtained through ______.",
+                  "answer": "donations",
+                  "accept": [
+                    "donations"
+                  ],
+                  "evidence": "which were expected to come from donations",
+                  "explanation": "Tax money could not be spent on books, so they were 'expected to come from donations'. 'Taxes' is a trap: tax money paid for buildings and staff, not books."
+                },
+                {
+                  "prompt": "Communities that received a library building from Carnegie normally had to supply the ______ for it.",
+                  "answer": "land",
+                  "accept": [
+                    "land",
+                    "the land"
+                  ],
+                  "evidence": "the local community was expected to provide the land",
+                  "explanation": "'Supply' paraphrases 'provide'; 'normally' reflects 'usually attached conditions'. The other condition was public money for running costs, but only 'land' fits the sentence."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t03-p2-noise",
+          "stage": 2,
+          "title": "The Hidden Cost of Urban Noise",
+          "topic": "Health",
+          "skill": "Full test: matching information, the writer's views and summary completion",
+          "paragraphs": [
+            "Of all the forms of pollution affecting city dwellers, noise is perhaps the one most readily dismissed. Unlike dirty air or contaminated water, it leaves no visible trace and no residue, and it vanishes the moment its source is switched off. Many people regard it as an unavoidable nuisance, the price of living somewhere lively, rather than as a genuine threat to health. Yet a substantial body of research now suggests that persistent exposure to environmental noise, particularly from road traffic, aircraft and railways, may have consequences that extend well beyond irritation. The World Health Organization has issued guidelines on environmental noise, and in some European assessments noise is ranked among the most harmful environmental risks, behind only air pollution.",
+            "Part of the difficulty in taking noise seriously lies in how it is measured. Sound levels are expressed in decibels, a logarithmic scale on which an increase of around ten decibels is generally perceived as a doubling of loudness. This means that apparently modest numerical differences can correspond to large differences in experience. Moreover, a single average figure can conceal a great deal. A street that is moderately noisy throughout the day may produce the same average as one that is quiet for long periods but interrupted by sudden, intense bursts of sound, such as passing motorcycles, and yet the two may affect residents quite differently.",
+            "The most direct and best-documented effect of noise is on sleep. Noise at night can delay the onset of sleep, wake people up or shift them into lighter stages of sleep, and these disturbances can occur even when the sleeper has no memory of them the following morning. Laboratory studies have shown that the body continues to react to sound during sleep, with brief increases in heart rate and blood pressure in response to individual noise events. People often report that they have grown used to the traffic outside their window, and in a subjective sense this may be true; however, there is evidence that some of the physiological responses do not diminish in the same way, which suggests that habituation may be only partial.",
+            "It is these repeated physiological reactions that are thought to underlie the more serious long-term risks. Noise appears to act as a stressor, activating the body's 'fight or flight' response and raising levels of stress hormones. Over months and years, it is plausible that such responses contribute to high blood pressure and, in turn, to heart disease. Several large population studies have found that people living with high levels of road or aircraft noise have somewhat higher rates of cardiovascular disease, even after other factors such as income and air pollution have been taken into account. Researchers are generally careful to stress that the increase in risk for any one person is modest. The concern is rather that, because so many people are exposed, even a small increase in risk could translate into a considerable burden across a whole population.",
+            "Children may be vulnerable in a different way. Studies of schools located near busy airports have suggested that chronic exposure to aircraft noise is associated with poorer reading comprehension and memory, possibly because constant interruptions make it harder for pupils to concentrate and for teachers to be heard. The size of these effects varies between studies, and it is difficult to separate the influence of noise from that of other disadvantages that often affect the same neighbourhoods. Nevertheless, the findings have been consistent enough to persuade some authorities to pay for the soundproofing of classrooms.",
+            "Then there is annoyance, which is sometimes treated as the trivial end of the spectrum. This seems to me a mistake. Annoyance is not simply a matter of personal taste; chronic irritation at an intrusive sound that one cannot control is itself a source of stress, and it spoils people's enjoyment of their homes. It is also strikingly dependent on context. Surveys tend to find that, at the same measured level, aircraft noise is reported as more annoying than road traffic noise, and that people who believe the authorities are ignoring their complaints report greater annoyance than those who feel they are being listened to. Noise, in other words, is not only a physical phenomenon but a social one.",
+            "What, then, can be done? Some of the most effective measures are technical: quieter road surfaces, barriers alongside motorways, better insulation and restrictions on night flights. Lower speed limits can also help, since tyre noise rises with speed. The spread of electric vehicles is often presented as a solution, and it will certainly reduce engine noise in slow-moving traffic. I suspect, however, that its benefits will prove more limited than many expect, because at higher speeds the noise of tyres on the road surface tends to dominate, whatever powers the car.",
+            "A further approach, favoured by some urban planners, goes beyond reducing decibels. Rather than treating all sound as waste to be eliminated, this 'soundscape' approach asks which sounds people value, such as birdsong, running water or the murmur of a market, and how these can be protected or introduced. Homes can be designed so that bedrooms face a quiet courtyard rather than the street, and small parks can offer refuges from traffic. Such ideas will not replace regulation, but they reflect a welcome recognition that a healthy city is not necessarily a silent one."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information? You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G",
+                "H"
+              ],
+              "questions": [
+                {
+                  "prompt": "a reason why two places with the same recorded noise level may not be equally disturbing",
+                  "answer": "B",
+                  "evidence": "A street that is moderately noisy throughout the day may produce the same average as one that is quiet for long periods but interrupted by sudden, intense bursts of sound",
+                  "explanation": "'The same recorded noise level' = 'the same average'; 'not equally disturbing' = 'may affect residents quite differently'. Paragraph F also compares sounds at 'the same measured level', but there the reason is the type of source and people's attitudes, not the pattern of the sound over time."
+                },
+                {
+                  "prompt": "a claim that people's opinion of officials can affect how much noise bothers them",
+                  "answer": "F",
+                  "evidence": "people who believe the authorities are ignoring their complaints report greater annoyance than those who feel they are being listened to",
+                  "explanation": "'Officials' = 'the authorities'; 'how much noise bothers them' = 'greater annoyance'."
+                },
+                {
+                  "prompt": "a practical step taken as a result of research into young people",
+                  "answer": "E",
+                  "evidence": "the findings have been consistent enough to persuade some authorities to pay for the soundproofing of classrooms",
+                  "explanation": "'A practical step' = paying for 'soundproofing of classrooms'; 'research into young people' = studies of children in schools near airports. Paragraph G lists practical measures too, but they are not linked to research on children."
+                },
+                {
+                  "prompt": "an explanation of why a small risk to individuals may still be a serious public health issue",
+                  "answer": "D",
+                  "evidence": "because so many people are exposed, even a small increase in risk could translate into a considerable burden across a whole population",
+                  "explanation": "'A small risk to individuals' paraphrases 'the increase in risk for any one person is modest'; 'a serious public health issue' = 'a considerable burden across a whole population'."
+                },
+                {
+                  "prompt": "a comparison between noise and other types of pollution",
+                  "answer": "A",
+                  "evidence": "Unlike dirty air or contaminated water, it leaves no visible trace and no residue",
+                  "explanation": "'Other types of pollution' = 'dirty air or contaminated water'. The word 'unlike' signals the comparison. Paragraph D mentions air pollution only as a factor to be 'taken into account', not as a comparison."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the views of the writer in the passage? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "Annoyance deserves less attention than the other effects of noise on health.",
+                  "answer": "No",
+                  "evidence": "Then there is annoyance, which is sometimes treated as the trivial end of the spectrum. This seems to me a mistake.",
+                  "explanation": "Some people treat annoyance as 'trivial', but the writer calls this 'a mistake' and says annoyance is 'itself a source of stress'. The statement contradicts the writer's view."
+                },
+                {
+                  "prompt": "Governments should regulate noise more strictly than air pollution.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer mentions that some assessments rank noise 'behind only air pollution', and calls for measures against noise, but never compares how strictly the two should be regulated. The mention of air pollution makes this tempting, but no view is given."
+                },
+                {
+                  "prompt": "The switch to electric cars is likely to reduce noise on fast roads less than is commonly assumed.",
+                  "answer": "Yes",
+                  "evidence": "I suspect, however, that its benefits will prove more limited than many expect, because at higher speeds the noise of tyres on the road surface tends to dominate",
+                  "explanation": "'Less than is commonly assumed' paraphrases 'more limited than many expect'; 'fast roads' = 'higher speeds'. 'I suspect' shows that this is the writer's own view."
+                },
+                {
+                  "prompt": "Planning for pleasant sounds could make noise regulations unnecessary.",
+                  "answer": "No",
+                  "evidence": "Such ideas will not replace regulation",
+                  "explanation": "'Make noise regulations unnecessary' would mean replacing them, but the writer says these ideas 'will not replace regulation'. The writer welcomes the soundscape approach only as an addition."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary of paragraphs C and D below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Even when people are asleep, single noise events can cause short rises in their heart rate and ______.",
+                  "answer": "blood pressure",
+                  "accept": [
+                    "blood pressure"
+                  ],
+                  "evidence": "with brief increases in heart rate and blood pressure in response to individual noise events",
+                  "explanation": "'Short rises' = 'brief increases'; 'single noise events' = 'individual noise events'. 'Stress hormones' is a trap from paragraph D: they are linked to longer-term stress, not to the brief reactions during sleep."
+                },
+                {
+                  "prompt": "People may feel that they no longer notice the noise, but their bodies' ______ to it appears to be incomplete.",
+                  "answer": "habituation",
+                  "accept": [
+                    "habituation"
+                  ],
+                  "evidence": "which suggests that habituation may be only partial",
+                  "explanation": "'Habituation' means getting used to something; 'appears to be incomplete' paraphrases 'may be only partial'. 'No longer notice the noise' reflects people saying they have 'grown used to' the traffic."
+                },
+                {
+                  "prompt": "Over time, noise seems to work as a ______, increasing the amount of certain hormones in the body.",
+                  "answer": "stressor",
+                  "accept": [
+                    "stressor"
+                  ],
+                  "evidence": "Noise appears to act as a stressor, activating the body's 'fight or flight' response and raising levels of stress hormones.",
+                  "explanation": "'Seems to work as' = 'appears to act as'; 'increasing the amount of certain hormones' = 'raising levels of stress hormones'. Only a noun fits after 'a'."
+                },
+                {
+                  "prompt": "Large studies have linked high noise levels to heart disease even after allowing for other influences, such as people's ______ and the quality of the air.",
+                  "answer": "income",
+                  "accept": [
+                    "income"
+                  ],
+                  "evidence": "even after other factors such as income and air pollution have been taken into account",
+                  "explanation": "'Allowing for other influences' paraphrases 'other factors ... have been taken into account'; 'the quality of the air' already covers 'air pollution', so the missing factor is 'income'."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t03-p3-tipping-points",
+          "stage": 3,
+          "title": "Thresholds of Change: Can Tipping Points Be Foreseen?",
+          "topic": "Science",
+          "skill": "Full test: matching features, multiple choice and summary completion from the passage",
+          "paragraphs": [
+            "Most change in the natural and social world is gradual. A forest grows a little denser each year; average temperatures creep upwards. It is tempting to assume that a small push will always produce a correspondingly small response. Yet there is a class of systems in which this assumption fails dramatically. In these systems, a slowly changing condition can approach a critical threshold beyond which the system reorganises itself abruptly into a quite different state, often with little warning and sometimes irreversibly. The popular term for such a threshold is a 'tipping point', and whether tipping points can be anticipated has become a question of real consequence.",
+            "The concept is perhaps most clearly illustrated by shallow lakes. Such a lake may persist for decades in a clear state, its water dominated by rooted plants that stabilise sediments and absorb nutrients. As fertiliser runoff from farmland gradually increases the nutrient load, little seems to change, because the plants buffer the effect. Beyond a certain point, however, algae proliferate, the water turns cloudy, the submerged plants die for lack of light, and the lake flips into a turbid state maintained by its own feedbacks. Crucially, reducing nutrient inputs to the level at which the lake was formerly clear is frequently insufficient to restore it; nutrients must often be cut much further. This asymmetry, which ecologists term hysteresis, means that the route out of a degraded state is not simply the route in, reversed.",
+            "The hope of anticipating such shifts rests on an insight that applies, in principle, to many kinds of system. As a system approaches certain kinds of threshold, its capacity to recover from small disturbances tends to weaken, so that it takes progressively longer to return to equilibrium after each perturbation. This phenomenon, known as critical slowing down, should leave statistical fingerprints in time-series data: fluctuations grow larger, and each moment comes to resemble the one before it more closely. If such signatures could be reliably detected, they might serve as generic early-warning signals, indicating that a system is losing resilience even while its average state appears unchanged. The ecologist Helen Marsh has argued that its appeal lies precisely in its generality: one need not understand every mechanism within a system to recognise that the system as a whole is becoming fragile.",
+            "The idea has received some encouraging support. In controlled experiments, including manipulations of entire lakes deliberately pushed towards a transition, signs of slowing down have been observed before the shift occurred. Yet the leap from controlled conditions to real-world forecasting is considerable. The statistician Tomas Varga has pointed out that the indicators require long, high-quality records, sampled frequently enough to capture fluctuations, and that such records are rare for most ecosystems. More fundamentally, he notes, rising variance can have causes unrelated to any approaching threshold, such as a change in the external forces acting on a system, so that an apparent warning may prove a false alarm. Conversely, not every abrupt shift is preceded by slowing down at all: a system can be knocked across a threshold by a sudden large shock, or by conditions changing faster than it can adjust, without any gradual loss of resilience to detect.",
+            "Climate science has embraced this vocabulary with particular enthusiasm. Researchers have identified a number of candidate tipping elements in the Earth system, among them the ice sheets of Greenland and West Antarctica, the Atlantic circulation that carries warm water northwards, and parts of the Amazon rainforest, which some models suggest could degrade towards a drier, more open landscape. The climate modeller Daniel Pryce has emphasised that estimates of the warming at which these elements might tip remain highly uncertain, and that some of the processes involved could unfold over centuries rather than decades. In his view, however, this uncertainty strengthens rather than weakens the case for cutting emissions, since a threshold whose location is unknown cannot safely be approached on the assumption that it lies some distance away.",
+            "The extension of the concept to human societies is more contentious still. The sociologist Ruth Okafor argues that once a committed minority reaches a certain size, a new norm can spread with surprising speed, as individuals who were privately sympathetic but publicly conforming alter their behaviour together. Such accounts help to explain why shifts in attitudes can appear sudden after long periods of apparent stability. Okafor herself, however, cautions against treating any particular figure for the size of that minority as a universal constant, since it is likely to depend on the network of relationships through which ideas travel.",
+            "Critics of such accounts raise an objection that has no obvious parallel in lakes or ice sheets. People, unlike algae, form expectations about the future and act on them. A prediction that a market or a political order is close to collapse may itself precipitate the collapse, as individuals rush to act before others do; equally, a warning may prompt corrective action that prevents the predicted transition. The philosopher Anna Lindqvist has suggested that this reflexivity makes social forecasts fundamentally unlike forecasts of physical systems, because the forecast becomes one of the forces acting on the very system it describes. On this view, the failure of a predicted social tipping point to materialise would not necessarily show that the analysis was wrong.",
+            "What, then, is the status of the concept? It would be a mistake to conclude that, because tipping points resist precise prediction, they are of little practical value. Even an imperfect understanding of where thresholds might lie can inform decisions: it suggests that preserving resilience, by maintaining biodiversity, varied economies or spare capacity in infrastructure, may be wiser than optimising a system for efficiency alone, and that the costs of delay may be far greater than straight-line projections imply. The more modest ambition is not to announce the date of a collapse, but to recognise the conditions under which collapse becomes more likely, and to keep systems as far from those conditions as circumstances allow."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–E. You may use any letter more than once.",
+              "options": [
+                "A  Helen Marsh",
+                "B  Tomas Varga",
+                "C  Daniel Pryce",
+                "D  Ruth Okafor",
+                "E  Anna Lindqvist"
+              ],
+              "questions": [
+                {
+                  "prompt": "Publishing a forecast may alter the course of events that it attempts to predict.",
+                  "answer": "E  Anna Lindqvist",
+                  "evidence": "because the forecast becomes one of the forces acting on the very system it describes",
+                  "explanation": "'Alter the course of events' paraphrases 'one of the forces acting on the very system'. This is Lindqvist's idea of 'reflexivity'. The examples of self-fulfilling and self-preventing predictions come just before her name."
+                },
+                {
+                  "prompt": "Not knowing exactly where a threshold lies is a reason for acting sooner rather than later.",
+                  "answer": "C  Daniel Pryce",
+                  "evidence": "this uncertainty strengthens rather than weakens the case for cutting emissions",
+                  "explanation": "Pryce argues that uncertainty about 'the warming at which these elements might tip' supports cutting emissions, since an unknown threshold 'cannot safely be approached'. Varga also discusses limits of knowledge, but he draws no conclusion about action."
+                },
+                {
+                  "prompt": "Evidence of declining stability can be recognised without a detailed understanding of how a system works.",
+                  "answer": "A  Helen Marsh",
+                  "evidence": "one need not understand every mechanism within a system to recognise that the system as a whole is becoming fragile",
+                  "explanation": "'Without a detailed understanding of how a system works' = 'need not understand every mechanism'; 'declining stability' = 'becoming fragile'."
+                },
+                {
+                  "prompt": "The data needed to apply certain warning indicators are seldom available for natural systems.",
+                  "answer": "B  Tomas Varga",
+                  "evidence": "the indicators require long, high-quality records, sampled frequently enough to capture fluctuations, and that such records are rare for most ecosystems",
+                  "explanation": "'Seldom available' paraphrases 'rare'; 'natural systems' = 'ecosystems'."
+                },
+                {
+                  "prompt": "An apparent signal of approaching change may in fact have an unrelated cause.",
+                  "answer": "B  Tomas Varga",
+                  "evidence": "rising variance can have causes unrelated to any approaching threshold",
+                  "explanation": "Varga notes that rising variance may come from 'a change in the external forces', so a warning 'may prove a false alarm'. This is the second statement linked to Varga."
+                },
+                {
+                  "prompt": "The point at which a new form of behaviour spreads rapidly is unlikely to be the same in every situation.",
+                  "answer": "D  Ruth Okafor",
+                  "evidence": "cautions against treating any particular figure for the size of that minority as a universal constant",
+                  "explanation": "'Unlikely to be the same in every situation' paraphrases 'not ... a universal constant'; it depends on 'the network of relationships'. Lindqvist also writes about societies, but about forecasting, not about the size of a minority."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "What does the example of shallow lakes in paragraph B show?",
+                  "options": [
+                    "Lakes become cloudy as soon as fertiliser starts to enter them.",
+                    "Rooted plants are the main cause of the growth of algae.",
+                    "Undoing the cause of a shift may not be enough to reverse it.",
+                    "Cloudy lakes usually return to a clear state within a few decades."
+                  ],
+                  "answer": "Undoing the cause of a shift may not be enough to reverse it.",
+                  "evidence": "reducing nutrient inputs to the level at which the lake was formerly clear is frequently insufficient to restore it",
+                  "explanation": "This is the idea of hysteresis: returning nutrients to the old level is 'frequently insufficient'. A is wrong because at first 'little seems to change'; B reverses the role of the plants, which absorb nutrients; D is not stated."
+                },
+                {
+                  "prompt": "According to paragraph C, what happens to a system as it approaches certain thresholds?",
+                  "options": [
+                    "Its average state changes more and more quickly.",
+                    "It returns to normal more slowly after small disturbances.",
+                    "Its fluctuations gradually become smaller and less frequent.",
+                    "It becomes less sensitive to external disturbances."
+                  ],
+                  "answer": "It returns to normal more slowly after small disturbances.",
+                  "evidence": "it takes progressively longer to return to equilibrium after each perturbation",
+                  "explanation": "'Returns to normal more slowly' = 'takes progressively longer to return to equilibrium'; 'small disturbances' = 'perturbation'. A is wrong because the average state 'appears unchanged'; C is the opposite of 'fluctuations grow larger'."
+                },
+                {
+                  "prompt": "Which limitation of early-warning signals is mentioned in paragraph D?",
+                  "options": [
+                    "They have only ever been observed in computer simulations.",
+                    "They cannot be applied to climate systems.",
+                    "They are too complicated for most ecologists to calculate.",
+                    "Some sudden changes occur without any warning signs beforehand."
+                  ],
+                  "answer": "Some sudden changes occur without any warning signs beforehand.",
+                  "evidence": "not every abrupt shift is preceded by slowing down at all",
+                  "explanation": "'Sudden changes' = 'abrupt shift'; 'without any warning signs' = not 'preceded by slowing down'. A is false because signals were seen in real lake experiments; B and C are not stated."
+                },
+                {
+                  "prompt": "What is the writer's main conclusion in the final paragraph?",
+                  "options": [
+                    "The concept of tipping points can guide decisions even without precise predictions.",
+                    "Systems should be designed above all to be as efficient as possible.",
+                    "Scientists will soon be able to name the date of future collapses.",
+                    "The concept of tipping points should be limited to natural systems."
+                  ],
+                  "answer": "The concept of tipping points can guide decisions even without precise predictions.",
+                  "evidence": "Even an imperfect understanding of where thresholds might lie can inform decisions",
+                  "explanation": "'Guide decisions' = 'inform decisions'; 'even without precise predictions' reflects 'because tipping points resist precise prediction' and 'imperfect understanding'. B contradicts the advice to prefer resilience over 'efficiency alone'; C is the ambition the writer rejects."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "In climate science, researchers have pointed to several possible ______, such as large ice sheets and an Atlantic ocean current.",
+                  "answer": "tipping elements",
+                  "accept": [
+                    "tipping elements"
+                  ],
+                  "evidence": "Researchers have identified a number of candidate tipping elements in the Earth system",
+                  "explanation": "'Several possible' paraphrases 'a number of candidate', so 'candidate' is already expressed by 'possible'. 'Candidate tipping elements' would also break the two-word limit."
+                },
+                {
+                  "prompt": "However, it is uncertain when these elements might tip, and some changes could take ______ rather than decades to complete.",
+                  "answer": "centuries",
+                  "accept": [
+                    "centuries"
+                  ],
+                  "evidence": "some of the processes involved could unfold over centuries rather than decades",
+                  "explanation": "'Take ... to complete' paraphrases 'unfold over'. The contrast 'rather than decades' is kept in the prompt, so the answer must be 'centuries'."
+                },
+                {
+                  "prompt": "In societies, a new norm may spread quickly once a ______ has grown large enough.",
+                  "answer": "committed minority",
+                  "accept": [
+                    "committed minority",
+                    "minority"
+                  ],
+                  "evidence": "once a committed minority reaches a certain size, a new norm can spread with surprising speed",
+                  "explanation": "'Has grown large enough' paraphrases 'reaches a certain size'; 'quickly' = 'with surprising speed'."
+                },
+                {
+                  "prompt": "Critics point out that, unlike natural systems, societies consist of people whose ______ about what will happen influence what they do.",
+                  "answer": "expectations",
+                  "accept": [
+                    "expectations"
+                  ],
+                  "evidence": "People, unlike algae, form expectations about the future and act on them.",
+                  "explanation": "'About what will happen' = 'about the future'; 'influence what they do' = 'act on them'. A plural noun is needed before 'influence'."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2732 @@
+{
+  "topics": [
+    {
+      "id": "environment",
+      "title": "Environment",
+      "titleUz": "Atrof-muhit",
+      "category": "task2",
+      "words": [
+        {
+          "word": "ecosystem",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "all the plants, animals and other organisms in an area, together with the physical environment they depend on",
+          "uz": "ekotizim",
+          "collocations": [
+            "a fragile ecosystem",
+            "marine ecosystems",
+            "damage / disrupt an ecosystem",
+            "a healthy ecosystem"
+          ],
+          "example": "The release of untreated waste into rivers can disrupt entire ecosystems, affecting species far downstream.",
+          "synonyms": [
+            "ecological system",
+            "natural environment"
+          ]
+        },
+        {
+          "word": "endangered species",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a type of animal or plant that is at serious risk of disappearing completely",
+          "uz": "yo'qolib ketish xavfi ostidagi tur",
+          "collocations": [
+            "protect endangered species",
+            "a list of endangered species",
+            "endangered species legislation",
+            "save endangered species from extinction"
+          ],
+          "example": "Wildlife reserves play a vital role in protecting endangered species from poaching and the loss of their habitats.",
+          "synonyms": [
+            "threatened species",
+            "at-risk species"
+          ]
+        },
+        {
+          "word": "greenhouse gases",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "gases such as carbon dioxide and methane that trap heat in the earth's atmosphere",
+          "uz": "issiqxona gazlari",
+          "collocations": [
+            "emit greenhouse gases",
+            "cut emissions of greenhouse gases",
+            "concentrations of greenhouse gases",
+            "release greenhouse gases into the atmosphere"
+          ],
+          "example": "Agriculture, particularly cattle farming, releases large quantities of greenhouse gases such as methane.",
+          "synonyms": [
+            "heat-trapping gases",
+            "carbon emissions"
+          ]
+        },
+        {
+          "word": "landfill",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a large area where rubbish is buried under the ground, or the practice of getting rid of waste in this way",
+          "uz": "chiqindi poligoni (axlat ko'miladigan joy)",
+          "collocations": [
+            "end up in landfill",
+            "landfill sites",
+            "divert waste from landfill",
+            "a landfill tax"
+          ],
+          "example": "Millions of tonnes of plastic packaging end up in landfill each year, where it may take centuries to break down.",
+          "synonyms": [
+            "rubbish dump",
+            "waste disposal site"
+          ]
+        },
+        {
+          "word": "contaminate",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to make water, soil, food or air dirty or harmful by adding a dangerous substance to it",
+          "uz": "ifloslantirmoq, zaharlamoq",
+          "collocations": [
+            "contaminate water supplies",
+            "contaminated soil",
+            "become contaminated with",
+            "contaminate the food chain"
+          ],
+          "example": "Chemicals leaking from abandoned mines have contaminated the water supplies of several nearby villages.",
+          "synonyms": [
+            "pollute",
+            "poison"
+          ]
+        },
+        {
+          "word": "conservation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the protection of natural environments, wildlife and resources from damage or loss",
+          "uz": "tabiatni muhofaza qilish, asrash",
+          "collocations": [
+            "wildlife conservation",
+            "conservation efforts",
+            "a conservation area",
+            "marine conservation"
+          ],
+          "example": "Conservation efforts have helped several species of whale recover from the brink of extinction.",
+          "synonyms": [
+            "preservation",
+            "protection"
+          ]
+        },
+        {
+          "word": "drought",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a long period with little or no rain, which causes a serious shortage of water",
+          "uz": "qurg'oqchilik",
+          "collocations": [
+            "a severe drought",
+            "a prolonged drought",
+            "drought-stricken regions",
+            "suffer from drought"
+          ],
+          "example": "Prolonged droughts in Central Asia have reduced harvests and placed further pressure on scarce water resources.",
+          "synonyms": [
+            "dry spell",
+            "water shortage"
+          ]
+        },
+        {
+          "word": "air quality",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "how clean or polluted the air in a particular place is",
+          "uz": "havo sifati",
+          "collocations": [
+            "poor air quality",
+            "improve air quality",
+            "air quality standards",
+            "monitor air quality"
+          ],
+          "example": "Poor air quality in industrial cities has been linked to a rise in asthma and other respiratory illnesses.",
+          "synonyms": [
+            "air purity",
+            "air cleanliness"
+          ]
+        },
+        {
+          "word": "single-use plastics",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "plastic items such as bags, straws and bottles that are designed to be thrown away after being used once",
+          "uz": "bir martalik plastmassa buyumlar",
+          "collocations": [
+            "ban single-use plastics",
+            "reduce our use of single-use plastics",
+            "a levy on single-use plastics",
+            "phase out single-use plastics"
+          ],
+          "example": "Several countries have banned single-use plastics such as straws and carrier bags in order to reduce marine litter.",
+          "synonyms": [
+            "disposable plastics",
+            "throwaway plastics"
+          ]
+        },
+        {
+          "word": "extreme weather events",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "unusually severe weather such as floods, heatwaves and violent storms",
+          "uz": "favqulodda (ekstremal) ob-havo hodisalari",
+          "collocations": [
+            "more frequent extreme weather events",
+            "the impact of extreme weather events",
+            "vulnerable to extreme weather events",
+            "an increase in extreme weather events"
+          ],
+          "example": "Scientists warn that rising global temperatures are likely to make extreme weather events more frequent and more intense.",
+          "synonyms": [
+            "natural disasters",
+            "severe weather"
+          ]
+        },
+        {
+          "word": "reforestation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process of planting trees in an area where forest has been cut down or destroyed",
+          "uz": "o'rmonlarni qayta tiklash",
+          "collocations": [
+            "reforestation projects",
+            "large-scale reforestation",
+            "invest in reforestation",
+            "reforestation programmes"
+          ],
+          "example": "Large-scale reforestation can restore damaged soils while also absorbing carbon dioxide from the atmosphere.",
+          "synonyms": [
+            "replanting",
+            "tree planting"
+          ]
+        },
+        {
+          "word": "desertification",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process by which fertile land gradually turns into desert, usually because of drought, deforestation or poor farming",
+          "uz": "cho'llanish (yerlarning cho'lga aylanishi)",
+          "collocations": [
+            "combat desertification",
+            "the spread of desertification",
+            "land affected by desertification",
+            "halt desertification"
+          ],
+          "example": "Overgrazing and the excessive use of water for irrigation have accelerated desertification in the region around the former Aral Sea.",
+          "synonyms": [
+            "land degradation",
+            "soil degradation"
+          ]
+        },
+        {
+          "word": "rewilding",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "returning an area of land to its natural state, often by bringing back animals that once lived there and reducing human management",
+          "uz": "tabiatni yovvoyi holatiga qaytarish",
+          "collocations": [
+            "rewilding projects",
+            "a rewilding scheme",
+            "support rewilding",
+            "large-scale rewilding"
+          ],
+          "example": "Supporters of rewilding argue that reintroducing predators such as wolves can restore the natural balance of an ecosystem.",
+          "synonyms": [
+            "ecological restoration",
+            "habitat restoration"
+          ]
+        },
+        {
+          "word": "biodegradable",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "able to be broken down naturally by bacteria into harmless substances",
+          "uz": "tabiiy ravishda parchalanadigan",
+          "collocations": [
+            "biodegradable packaging",
+            "biodegradable materials",
+            "fully biodegradable",
+            "biodegradable alternatives to plastic"
+          ],
+          "example": "Supermarkets are increasingly replacing plastic wrapping with biodegradable packaging made from plant fibres.",
+          "synonyms": [
+            "compostable",
+            "decomposable"
+          ]
+        },
+        {
+          "word": "greenwashing",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the practice of making misleading claims that a company or product is better for the environment than it really is",
+          "uz": "soxta ekologik reklama (kompaniyaning o'zini ekologik toza qilib ko'rsatishi)",
+          "collocations": [
+            "accuse a company of greenwashing",
+            "corporate greenwashing",
+            "a form of greenwashing",
+            "crack down on greenwashing"
+          ],
+          "example": "Consumer groups have accused several airlines of greenwashing by exaggerating the benefits of their carbon offset schemes.",
+          "synonyms": [
+            "misleading environmental claims",
+            "green spin"
+          ]
+        },
+        {
+          "word": "ocean acidification",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the gradual fall in the pH of seawater as the oceans absorb more carbon dioxide from the air",
+          "uz": "okean suvining kislotalanishi",
+          "collocations": [
+            "the effects of ocean acidification",
+            "ocean acidification threatens",
+            "slow ocean acidification",
+            "ocean acidification and warming"
+          ],
+          "example": "Ocean acidification makes it harder for corals and shellfish to build their skeletons and shells.",
+          "synonyms": [
+            "seawater acidification"
+          ]
+        },
+        {
+          "word": "sea-level rise",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the increase in the average height of the sea, caused mainly by melting ice and warming water",
+          "uz": "dengiz sathining ko'tarilishi",
+          "collocations": [
+            "the threat of sea-level rise",
+            "vulnerable to sea-level rise",
+            "accelerating sea-level rise",
+            "adapt to sea-level rise"
+          ],
+          "example": "Low-lying coastal cities will need to invest heavily in flood defences in order to cope with sea-level rise.",
+          "synonyms": [
+            "rising sea levels",
+            "coastal inundation"
+          ]
+        },
+        {
+          "word": "mass extinction",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the dying out of a very large number of species within a relatively short period",
+          "uz": "turlarning ommaviy qirilib ketishi",
+          "collocations": [
+            "a sixth mass extinction",
+            "on the brink of mass extinction",
+            "trigger a mass extinction",
+            "a mass extinction event"
+          ],
+          "example": "Some biologists warn that human activity may be pushing the planet towards a sixth mass extinction.",
+          "synonyms": [
+            "extinction event",
+            "large-scale species loss"
+          ]
+        },
+        {
+          "word": "polluter pays principle",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the idea that whoever causes pollution should pay the cost of dealing with the damage",
+          "uz": "ifloslantiruvchi to'laydi tamoyili",
+          "collocations": [
+            "apply the polluter pays principle",
+            "based on the polluter pays principle",
+            "the polluter pays principle requires",
+            "enforce the polluter pays principle"
+          ],
+          "example": "Under the polluter pays principle, factories would be required to cover the full cost of cleaning up the rivers they contaminate.",
+          "synonyms": [
+            "environmental liability"
+          ]
+        },
+        {
+          "word": "carbon neutral",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "releasing no more carbon dioxide into the atmosphere than is removed or balanced out",
+          "uz": "uglerod jihatidan neytral (chiqarilgan CO2 to'liq qoplangan)",
+          "collocations": [
+            "become carbon neutral",
+            "carbon neutral by 2050",
+            "a carbon neutral economy",
+            "achieve carbon neutral status"
+          ],
+          "example": "The city has pledged to become carbon neutral by 2040 by expanding public transport and planting urban forests.",
+          "synonyms": [
+            "net zero",
+            "climate neutral"
+          ]
+        },
+        {
+          "word": "deleterious",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "causing harm or damage, often in a gradual or not immediately obvious way",
+          "uz": "zararli, salbiy ta'sir ko'rsatuvchi",
+          "collocations": [
+            "deleterious effects",
+            "a deleterious impact on",
+            "deleterious consequences",
+            "potentially deleterious"
+          ],
+          "example": "The deleterious effects of microplastics on marine life are only beginning to be understood.",
+          "synonyms": [
+            "harmful",
+            "damaging"
+          ]
+        },
+        {
+          "word": "despoil",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to seriously damage or ruin a place, especially by stripping it of its resources or making it ugly",
+          "uz": "vayron qilmoq, talon-taroj qilmoq (tabiatni)",
+          "collocations": [
+            "despoil the landscape",
+            "despoil the countryside",
+            "despoiled by mining",
+            "despoil natural habitats"
+          ],
+          "example": "Critics argue that open-cast mining has despoiled the landscape and left local communities with little lasting benefit.",
+          "synonyms": [
+            "ravage",
+            "spoil"
+          ]
+        },
+        {
+          "word": "irreparable damage",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "harm so serious that it can never be repaired or put right",
+          "uz": "tuzatib bo'lmaydigan zarar",
+          "collocations": [
+            "cause irreparable damage to",
+            "suffer irreparable damage",
+            "risk irreparable damage",
+            "irreparable damage to ecosystems"
+          ],
+          "example": "Without urgent action, rising water temperatures could cause irreparable damage to the world's coral reefs.",
+          "synonyms": [
+            "permanent harm",
+            "irreversible damage"
+          ]
+        },
+        {
+          "word": "precautionary principle",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the idea that action should be taken to prevent possible serious harm even before there is complete scientific proof of the risk",
+          "uz": "ehtiyotkorlik tamoyili",
+          "collocations": [
+            "apply the precautionary principle",
+            "invoke the precautionary principle",
+            "in line with the precautionary principle",
+            "the precautionary principle suggests"
+          ],
+          "example": "Applying the precautionary principle, the government banned the pesticide before its long-term effects on bees had been fully established.",
+          "synonyms": [
+            "risk-averse approach",
+            "preventive approach"
+          ]
+        },
+        {
+          "word": "tragedy of the commons",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which individuals acting in their own interest overuse a shared resource until it is ruined for everyone",
+          "uz": "umumiy resurs fojiasi (har kim o'z manfaatini ko'zlab umumiy boylikni tugatishi)",
+          "collocations": [
+            "a classic tragedy of the commons",
+            "avoid a tragedy of the commons",
+            "an example of the tragedy of the commons",
+            "the tragedy of the commons in fisheries"
+          ],
+          "example": "Overfishing in international waters is often cited as a classic tragedy of the commons, since no single nation has an incentive to limit its catch.",
+          "synonyms": [
+            "overexploitation of shared resources"
+          ]
+        },
+        {
+          "word": "carbon sink",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a natural area, such as a forest, ocean or peat bog, that absorbs more carbon dioxide than it releases",
+          "uz": "uglerodni yutuvchi tabiiy hudud (o'rmon, okean va h.k.)",
+          "collocations": [
+            "act as a carbon sink",
+            "a natural carbon sink",
+            "a vital carbon sink",
+            "destroy carbon sinks"
+          ],
+          "example": "Tropical rainforests act as vast carbon sinks, which is why their destruction accelerates climate change.",
+          "synonyms": [
+            "carbon reservoir",
+            "carbon store"
+          ]
+        },
+        {
+          "word": "ecological collapse",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the breakdown of an ecosystem to the point where it can no longer support the life that once depended on it",
+          "uz": "ekologik halokat (ekotizimning izdan chiqishi)",
+          "collocations": [
+            "on the verge of ecological collapse",
+            "lead to ecological collapse",
+            "the risk of ecological collapse",
+            "avert ecological collapse"
+          ],
+          "example": "The shrinking of the Aral Sea is frequently described as one of the most severe cases of ecological collapse in modern history.",
+          "synonyms": [
+            "environmental catastrophe",
+            "ecosystem breakdown"
+          ]
+        },
+        {
+          "word": "climate resilience",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the ability of communities, systems or ecosystems to withstand and recover from the effects of climate change",
+          "uz": "iqlim o'zgarishlariga bardoshlilik",
+          "collocations": [
+            "build climate resilience",
+            "strengthen climate resilience",
+            "investment in climate resilience",
+            "climate resilience strategies"
+          ],
+          "example": "Building climate resilience in farming communities may involve introducing drought-tolerant crops and better water storage.",
+          "synonyms": [
+            "climate adaptation",
+            "adaptive capacity"
+          ]
+        },
+        {
+          "word": "denude",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to strip land of its trees, plants or soil, leaving it bare",
+          "uz": "yalang'ochlamoq (yerni o'simlik qoplamidan mahrum qilmoq)",
+          "collocations": [
+            "denuded hillsides",
+            "denude the land of",
+            "denuded of vegetation",
+            "forests denuded by logging"
+          ],
+          "example": "Decades of logging have left many hillsides denuded, making them vulnerable to landslides during heavy rain.",
+          "synonyms": [
+            "strip",
+            "lay bare"
+          ]
+        },
+        {
+          "word": "planetary boundaries",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the environmental limits within which humanity can live safely without causing dangerous and lasting change to the earth's systems",
+          "uz": "sayyoraviy chegaralar (Yer tizimlarining xavfsiz chegaralari)",
+          "collocations": [
+            "exceed planetary boundaries",
+            "within planetary boundaries",
+            "transgress planetary boundaries",
+            "respect planetary boundaries"
+          ],
+          "example": "Some scientists argue that humanity has already exceeded several planetary boundaries, including those for biodiversity loss and climate change.",
+          "synonyms": [
+            "ecological limits",
+            "environmental thresholds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Energy & Resources",
+      "titleUz": "Energiya va resurslar",
+      "category": "task2",
+      "words": [
+        {
+          "word": "power station",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a large building or group of buildings where electricity is produced",
+          "uz": "elektr stansiyasi",
+          "collocations": [
+            "a coal-fired power station",
+            "build a new power station",
+            "a nuclear power station",
+            "power station emissions"
+          ],
+          "example": "The government plans to close its last coal-fired power station within the next decade.",
+          "synonyms": [
+            "power plant",
+            "generating station"
+          ]
+        },
+        {
+          "word": "wind farm",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an area of land or sea where many wind turbines are grouped together to generate electricity",
+          "uz": "shamol elektr stansiyasi (shamol turbinalari majmuasi)",
+          "collocations": [
+            "an offshore wind farm",
+            "build / construct a wind farm",
+            "onshore wind farms",
+            "a wind farm project"
+          ],
+          "example": "Offshore wind farms can generate more electricity than those on land because winds at sea are stronger and more consistent.",
+          "synonyms": [
+            "wind park",
+            "wind power plant"
+          ]
+        },
+        {
+          "word": "hydroelectric power",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "electricity produced by the force of moving water, usually from a river held back by a dam",
+          "uz": "gidroelektr energiyasi",
+          "collocations": [
+            "generate hydroelectric power",
+            "a hydroelectric power plant",
+            "rely on hydroelectric power",
+            "harness hydroelectric power"
+          ],
+          "example": "Mountainous countries such as Kyrgyzstan and Tajikistan rely heavily on hydroelectric power for their electricity.",
+          "synonyms": [
+            "hydropower",
+            "water power"
+          ]
+        },
+        {
+          "word": "nuclear waste",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "dangerous radioactive material that is left over after nuclear fuel has been used",
+          "uz": "yadro chiqindilari",
+          "collocations": [
+            "dispose of nuclear waste",
+            "store nuclear waste safely",
+            "the disposal of nuclear waste",
+            "highly radioactive nuclear waste"
+          ],
+          "example": "The safe storage of nuclear waste for thousands of years remains one of the strongest arguments against building more reactors.",
+          "synonyms": [
+            "radioactive waste"
+          ]
+        },
+        {
+          "word": "insulation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "material used to stop heat from escaping from a building, or the act of fitting such material",
+          "uz": "issiqlik izolyatsiyasi",
+          "collocations": [
+            "loft insulation",
+            "improve insulation",
+            "poor insulation",
+            "wall insulation"
+          ],
+          "example": "Improving the insulation of older homes is one of the cheapest ways to cut household energy use.",
+          "synonyms": [
+            "thermal protection",
+            "lagging"
+          ]
+        },
+        {
+          "word": "energy bills",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the regular charges that a household or business pays for the gas and electricity it uses",
+          "uz": "kommunal to'lovlar (elektr va gaz uchun to'lovlar)",
+          "collocations": [
+            "rising energy bills",
+            "cut energy bills",
+            "help with energy bills",
+            "pay energy bills"
+          ],
+          "example": "Rising energy bills have forced many low-income families to choose between heating their homes and buying food.",
+          "synonyms": [
+            "utility bills",
+            "fuel bills"
+          ]
+        },
+        {
+          "word": "power cuts",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "periods when the electricity supply to an area stops",
+          "uz": "elektr energiyasining uzilishi (chiroq o'chishi)",
+          "collocations": [
+            "frequent power cuts",
+            "suffer power cuts",
+            "lead to power cuts",
+            "widespread power cuts"
+          ],
+          "example": "During the coldest weeks of winter, rising demand can lead to frequent power cuts in rural areas.",
+          "synonyms": [
+            "blackouts",
+            "power outages"
+          ]
+        },
+        {
+          "word": "geothermal energy",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "energy that comes from the natural heat inside the earth",
+          "uz": "geotermal energiya (yer ostidagi issiqlik energiyasi)",
+          "collocations": [
+            "harness geothermal energy",
+            "geothermal energy plants",
+            "a source of geothermal energy",
+            "tap into geothermal energy"
+          ],
+          "example": "Iceland meets much of its heating demand with geothermal energy, thanks to its volcanic geology.",
+          "synonyms": [
+            "geothermal power",
+            "earth heat"
+          ]
+        },
+        {
+          "word": "energy demand",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the total amount of energy that people, businesses and industries need",
+          "uz": "energiyaga bo'lgan talab",
+          "collocations": [
+            "growing energy demand",
+            "meet energy demand",
+            "global energy demand",
+            "reduce energy demand"
+          ],
+          "example": "Rapid industrialisation in developing countries is expected to push global energy demand even higher.",
+          "synonyms": [
+            "energy requirements",
+            "power needs"
+          ]
+        },
+        {
+          "word": "non-renewable",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "describing a resource, such as coal or oil, that exists in limited amounts and cannot be replaced once it is used",
+          "uz": "qayta tiklanmaydigan",
+          "collocations": [
+            "non-renewable resources",
+            "non-renewable sources of energy",
+            "non-renewable fuels",
+            "dependence on non-renewable energy"
+          ],
+          "example": "Oil and gas are non-renewable resources, so economies that depend on them must eventually find alternatives.",
+          "synonyms": [
+            "exhaustible",
+            "finite"
+          ]
+        },
+        {
+          "word": "baseload power",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the minimum, constant level of electricity that a grid needs at all times, usually supplied by reliable power stations",
+          "uz": "bazaviy (doimiy) elektr quvvati",
+          "collocations": [
+            "provide baseload power",
+            "a reliable source of baseload power",
+            "baseload power stations",
+            "demand for baseload power"
+          ],
+          "example": "Supporters of nuclear energy argue that it provides reliable baseload power when the sun is not shining and the wind is not blowing.",
+          "synonyms": [
+            "continuous supply",
+            "base-level generation"
+          ]
+        },
+        {
+          "word": "energy storage",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "ways of capturing energy produced at one time so that it can be used later, for example in batteries",
+          "uz": "energiyani saqlash (to'plash)",
+          "collocations": [
+            "energy storage systems",
+            "invest in energy storage",
+            "large-scale energy storage",
+            "battery energy storage"
+          ],
+          "example": "Without affordable large-scale energy storage, it is difficult to rely on solar and wind power around the clock.",
+          "synonyms": [
+            "power storage",
+            "battery storage"
+          ]
+        },
+        {
+          "word": "smart grid",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "an electricity network that uses digital technology to monitor supply and demand and to manage power more efficiently",
+          "uz": "aqlli elektr tarmog'i",
+          "collocations": [
+            "develop a smart grid",
+            "smart grid technology",
+            "upgrade to a smart grid",
+            "smart grid infrastructure"
+          ],
+          "example": "A smart grid can shift electricity use to times when renewable power is plentiful, reducing both waste and costs.",
+          "synonyms": [
+            "intelligent grid",
+            "digital grid"
+          ]
+        },
+        {
+          "word": "biofuels",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "fuels made from plant material or animal waste rather than from fossil sources",
+          "uz": "bioyoqilg'i",
+          "collocations": [
+            "produce biofuels",
+            "biofuels such as ethanol",
+            "first-generation biofuels",
+            "demand for biofuels"
+          ],
+          "example": "Critics argue that growing crops for biofuels reduces the land available for food production and can drive up food prices.",
+          "synonyms": [
+            "agrofuels",
+            "plant-based fuels"
+          ]
+        },
+        {
+          "word": "carbon capture and storage",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "technology that traps carbon dioxide from power stations or factories and stores it underground so that it cannot enter the atmosphere",
+          "uz": "uglerodni ushlab qolish va saqlash texnologiyasi",
+          "collocations": [
+            "invest in carbon capture and storage",
+            "carbon capture and storage technology",
+            "deploy carbon capture and storage",
+            "carbon capture and storage projects"
+          ],
+          "example": "Carbon capture and storage remains expensive, and critics doubt whether it can be scaled up quickly enough to make a real difference.",
+          "synonyms": [
+            "CCS",
+            "carbon sequestration"
+          ]
+        },
+        {
+          "word": "energy transition",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the long-term shift from an energy system based on fossil fuels to one based on low-carbon sources",
+          "uz": "energetik o'tish (qazilma yoqilg'idan toza energiyaga o'tish)",
+          "collocations": [
+            "a just energy transition",
+            "accelerate the energy transition",
+            "the global energy transition",
+            "manage the energy transition"
+          ],
+          "example": "A fair energy transition must protect workers in coal-mining regions who are likely to lose their jobs.",
+          "synonyms": [
+            "shift to clean energy",
+            "green transition"
+          ]
+        },
+        {
+          "word": "retrofit",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to add new equipment or features to an older building or machine that did not have them when it was built",
+          "uz": "zamonaviylashtirmoq (eski bino yoki uskunaga yangi tizim o'rnatmoq)",
+          "collocations": [
+            "retrofit existing buildings",
+            "retrofit homes with insulation",
+            "be retrofitted with",
+            "a retrofitting programme"
+          ],
+          "example": "Retrofitting existing homes with heat pumps and better insulation could cut national emissions significantly.",
+          "synonyms": [
+            "upgrade",
+            "modernise"
+          ]
+        },
+        {
+          "word": "off-grid",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "not connected to the main public electricity supply, and producing power independently",
+          "uz": "markaziy elektr tarmog'iga ulanmagan (avtonom)",
+          "collocations": [
+            "off-grid communities",
+            "off-grid solar systems",
+            "live off-grid",
+            "off-grid electricity"
+          ],
+          "example": "Small off-grid solar systems have brought electricity to remote villages that the national network has never reached.",
+          "synonyms": [
+            "stand-alone",
+            "independent of the grid"
+          ]
+        },
+        {
+          "word": "peak demand",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the time, or level, at which the need for electricity is at its highest",
+          "uz": "eng yuqori (cho'qqi) talab",
+          "collocations": [
+            "meet peak demand",
+            "during periods of peak demand",
+            "reduce peak demand",
+            "peak demand hours"
+          ],
+          "example": "Power companies often charge higher prices at times of peak demand to encourage consumers to use less.",
+          "synonyms": [
+            "maximum load",
+            "peak load"
+          ]
+        },
+        {
+          "word": "energy-intensive",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "using a large amount of energy, especially in production",
+          "uz": "ko'p energiya talab qiladigan",
+          "collocations": [
+            "energy-intensive industries",
+            "highly energy-intensive",
+            "energy-intensive processes",
+            "energy-intensive manufacturing"
+          ],
+          "example": "Energy-intensive industries such as steel and cement production are among the hardest sectors to decarbonise.",
+          "synonyms": [
+            "power-hungry",
+            "energy-hungry"
+          ]
+        },
+        {
+          "word": "stranded assets",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "investments, such as oil reserves or coal plants, that lose their value early because of changes in regulation, technology or markets",
+          "uz": "qadrsizlangan aktivlar (vaqtidan oldin qiymatini yo'qotgan investitsiyalar)",
+          "collocations": [
+            "become stranded assets",
+            "the risk of stranded assets",
+            "leave investors with stranded assets",
+            "write off stranded assets"
+          ],
+          "example": "If climate policies tighten, many oil and gas reserves could become stranded assets that can never be profitably extracted.",
+          "synonyms": [
+            "write-offs",
+            "devalued investments"
+          ]
+        },
+        {
+          "word": "rebound effect",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the tendency for savings from greater energy efficiency to be partly cancelled out because people then use more energy",
+          "uz": "qaytish effekti (samaradorlik oshgach iste'molning ko'payishi)",
+          "collocations": [
+            "the rebound effect undermines",
+            "account for the rebound effect",
+            "a significant rebound effect",
+            "the rebound effect of efficiency gains"
+          ],
+          "example": "Because of the rebound effect, more fuel-efficient cars may encourage people to drive further, reducing the expected fall in emissions.",
+          "synonyms": [
+            "Jevons paradox",
+            "take-back effect"
+          ]
+        },
+        {
+          "word": "decommission",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to officially close down a power station, weapon or large machine and take it out of use",
+          "uz": "foydalanishdan chiqarmoq (stansiyani yopmoq)",
+          "collocations": [
+            "decommission a nuclear plant",
+            "be decommissioned",
+            "the cost of decommissioning",
+            "plans to decommission"
+          ],
+          "example": "Decommissioning an ageing nuclear plant can take decades and cost billions of pounds.",
+          "synonyms": [
+            "shut down",
+            "close down"
+          ]
+        },
+        {
+          "word": "carbon lock-in",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which existing fossil-fuel infrastructure and habits make it very hard to switch to cleaner alternatives",
+          "uz": "uglerodga bog'lanib qolish (qazilma yoqilg'i infratuzilmasidan chiqa olmaslik)",
+          "collocations": [
+            "avoid carbon lock-in",
+            "the risk of carbon lock-in",
+            "lead to carbon lock-in",
+            "decades of carbon lock-in"
+          ],
+          "example": "Building new coal plants today risks carbon lock-in, as the investment will only pay off if they run for forty years or more.",
+          "synonyms": [
+            "path dependency",
+            "fossil fuel dependence"
+          ]
+        },
+        {
+          "word": "extractive industries",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "businesses that remove raw materials such as oil, gas, metals and minerals from the earth",
+          "uz": "qazib olish sanoati",
+          "collocations": [
+            "reliance on extractive industries",
+            "regulate extractive industries",
+            "revenues from extractive industries",
+            "workers in extractive industries"
+          ],
+          "example": "Economies that rely heavily on extractive industries are often exposed to sharp swings in global commodity prices.",
+          "synonyms": [
+            "mining and drilling",
+            "resource extraction"
+          ]
+        },
+        {
+          "word": "grid parity",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the point at which electricity from a new source, such as solar, costs the same as or less than power bought from the grid",
+          "uz": "tarmoq pariteti (yangi manba narxining tarmoq narxiga tenglashishi)",
+          "collocations": [
+            "reach grid parity",
+            "achieve grid parity",
+            "approach grid parity",
+            "grid parity has been reached"
+          ],
+          "example": "In many sunny countries, solar power has already reached grid parity, making subsidies far less necessary.",
+          "synonyms": [
+            "cost parity",
+            "price parity"
+          ]
+        },
+        {
+          "word": "dispatchable",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "describing a power source whose output can be increased or reduced quickly according to demand",
+          "uz": "talabga qarab boshqariladigan (quvvati tez o'zgartiriladigan)",
+          "collocations": [
+            "dispatchable power",
+            "dispatchable generation",
+            "a dispatchable source of electricity",
+            "dispatchable capacity"
+          ],
+          "example": "Gas turbines are often kept as dispatchable power to fill the gaps when renewable output falls.",
+          "synonyms": [
+            "on-demand",
+            "flexible"
+          ]
+        },
+        {
+          "word": "resource nationalism",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a government policy of taking greater control over a country's natural resources, often at the expense of foreign companies",
+          "uz": "resurs millatchiligi (davlatning tabiiy resurslarni o'z nazoratiga olishi)",
+          "collocations": [
+            "a rise in resource nationalism",
+            "a wave of resource nationalism",
+            "the threat of resource nationalism",
+            "fears of resource nationalism"
+          ],
+          "example": "A wave of resource nationalism has seen several governments renegotiate mining contracts to secure a larger share of the profits.",
+          "synonyms": [
+            "state control of resources",
+            "economic nationalism"
+          ]
+        },
+        {
+          "word": "nascent",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "only recently formed or started, and still developing",
+          "uz": "yangi paydo bo'layotgan, hali shakllanayotgan",
+          "collocations": [
+            "a nascent industry",
+            "nascent technology",
+            "still nascent",
+            "in its nascent stages"
+          ],
+          "example": "The green hydrogen industry is still nascent, and its costs remain far higher than those of conventional fuels.",
+          "synonyms": [
+            "emerging",
+            "budding"
+          ]
+        },
+        {
+          "word": "wean",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to gradually make a person, economy or country stop depending on something (usually 'wean ... off')",
+          "uz": "asta-sekin voz kechtirmoq, qaramlikdan chiqarmoq",
+          "collocations": [
+            "wean the economy off fossil fuels",
+            "wean ourselves off coal",
+            "be weaned off subsidies",
+            "wean consumers off cheap energy"
+          ],
+          "example": "Weaning the economy off imported gas will require both large investment in renewables and changes in consumer behaviour.",
+          "synonyms": [
+            "gradually free from",
+            "reduce dependence on"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food & Agriculture",
+      "titleUz": "Oziq-ovqat va qishloq xo'jaligi",
+      "category": "task2",
+      "words": [
+        {
+          "word": "junk food",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "food that is high in fat, sugar or salt and has little nutritional value",
+          "uz": "zararli ovqat (yog', shakar va tuzga boy, foydasi kam taomlar)",
+          "collocations": [
+            "eat junk food",
+            "junk food advertising",
+            "ban junk food in schools",
+            "a diet high in junk food"
+          ],
+          "example": "Many health experts support restrictions on junk food advertising during children's television programmes.",
+          "synonyms": [
+            "fast food",
+            "unhealthy food"
+          ]
+        },
+        {
+          "word": "eating habits",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the usual way in which a person chooses what, when and how much to eat",
+          "uz": "ovqatlanish odatlari",
+          "collocations": [
+            "healthy eating habits",
+            "change eating habits",
+            "poor eating habits",
+            "develop good eating habits"
+          ],
+          "example": "Schools have a key role in helping children develop healthy eating habits that will last into adulthood.",
+          "synonyms": [
+            "dietary habits",
+            "diet"
+          ]
+        },
+        {
+          "word": "irrigation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the supply of water to land or crops through channels, pipes or sprinklers",
+          "uz": "sug'orish",
+          "collocations": [
+            "irrigation systems",
+            "drip irrigation",
+            "irrigation canals",
+            "water for irrigation"
+          ],
+          "example": "Poorly maintained irrigation canals lose a large share of their water before it ever reaches the fields.",
+          "synonyms": [
+            "watering",
+            "water supply for crops"
+          ]
+        },
+        {
+          "word": "fertiliser",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a natural or chemical substance added to soil to help plants grow",
+          "uz": "o'g'it",
+          "collocations": [
+            "chemical fertilisers",
+            "apply fertiliser",
+            "the overuse of fertilisers",
+            "organic fertiliser"
+          ],
+          "example": "The overuse of chemical fertilisers can pollute rivers and gradually reduce the long-term fertility of the soil.",
+          "synonyms": [
+            "manure",
+            "plant food"
+          ]
+        },
+        {
+          "word": "harvest",
+          "pos": "noun / verb",
+          "stage": 1,
+          "definition": "the gathering of a crop, or the amount of crop gathered in one season; to gather a crop",
+          "uz": "hosil; hosil yig'moq",
+          "collocations": [
+            "a good / poor harvest",
+            "harvest time",
+            "harvest crops",
+            "a bumper harvest"
+          ],
+          "example": "A poor harvest in a major exporting country can cause global grain prices to rise sharply.",
+          "synonyms": [
+            "crop",
+            "yield"
+          ]
+        },
+        {
+          "word": "famine",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an extreme shortage of food in an area, leading to widespread hunger and death",
+          "uz": "ocharchilik",
+          "collocations": [
+            "widespread famine",
+            "famine relief",
+            "on the brink of famine",
+            "prevent famine"
+          ],
+          "example": "Modern early-warning systems help aid agencies respond to drought before it turns into famine.",
+          "synonyms": [
+            "starvation",
+            "mass hunger"
+          ]
+        },
+        {
+          "word": "nutritional value",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "how much a food contributes to a healthy diet through its vitamins, minerals and other nutrients",
+          "uz": "ozuqaviy qiymat",
+          "collocations": [
+            "high nutritional value",
+            "little nutritional value",
+            "the nutritional value of food",
+            "improve the nutritional value"
+          ],
+          "example": "Heavily processed snacks often contain plenty of calories but very little nutritional value.",
+          "synonyms": [
+            "nutrient content",
+            "food value"
+          ]
+        },
+        {
+          "word": "plant-based diet",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a way of eating that is based mainly or entirely on foods from plants rather than animals",
+          "uz": "o'simlik mahsulotlariga asoslangan ovqatlanish",
+          "collocations": [
+            "adopt a plant-based diet",
+            "switch to a plant-based diet",
+            "the benefits of a plant-based diet",
+            "a largely plant-based diet"
+          ],
+          "example": "Adopting a largely plant-based diet is one of the most effective ways for individuals to reduce their environmental impact.",
+          "synonyms": [
+            "vegetarian diet",
+            "vegan diet"
+          ]
+        },
+        {
+          "word": "food shortages",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "situations in which there is not enough food available for a population",
+          "uz": "oziq-ovqat tanqisligi",
+          "collocations": [
+            "severe food shortages",
+            "cause food shortages",
+            "face food shortages",
+            "chronic food shortages"
+          ],
+          "example": "Conflict and repeated crop failure combined to cause severe food shortages across the region.",
+          "synonyms": [
+            "food scarcity",
+            "lack of food"
+          ]
+        },
+        {
+          "word": "free-range",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "describing farm animals, especially chickens, that can move around outdoors instead of being kept in cages, or food from such animals",
+          "uz": "erkin yayratib boqilgan (qafasda emas)",
+          "collocations": [
+            "free-range eggs",
+            "free-range chickens",
+            "free-range farming",
+            "free-range meat"
+          ],
+          "example": "Many consumers are willing to pay more for free-range eggs because of concerns about animal welfare.",
+          "synonyms": [
+            "outdoor-reared",
+            "cage-free"
+          ]
+        },
+        {
+          "word": "food supply chain",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "all the stages that food passes through from the farm to the consumer, including processing, transport and retail",
+          "uz": "oziq-ovqat ta'minot zanjiri",
+          "collocations": [
+            "disruptions to the food supply chain",
+            "a global food supply chain",
+            "along the food supply chain",
+            "a resilient food supply chain"
+          ],
+          "example": "Waste occurs at every stage of the food supply chain, from harvesting and storage to supermarket shelves.",
+          "synonyms": [
+            "food distribution network",
+            "farm-to-table chain"
+          ]
+        },
+        {
+          "word": "crop rotation",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the practice of growing different crops on the same land in successive seasons to keep the soil healthy",
+          "uz": "almashlab ekish",
+          "collocations": [
+            "practise crop rotation",
+            "a system of crop rotation",
+            "traditional crop rotation",
+            "the benefits of crop rotation"
+          ],
+          "example": "Crop rotation reduces the need for chemical inputs by naturally restoring nutrients and breaking pest cycles.",
+          "synonyms": [
+            "rotational cropping"
+          ]
+        },
+        {
+          "word": "soil erosion",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the gradual loss of the top layer of soil, usually through wind, water or poor land management",
+          "uz": "tuproq eroziyasi (yemirilishi)",
+          "collocations": [
+            "prevent soil erosion",
+            "severe soil erosion",
+            "contribute to soil erosion",
+            "soil erosion and degradation"
+          ],
+          "example": "Removing hedgerows and trees from farmland can leave fields exposed to severe soil erosion.",
+          "synonyms": [
+            "land degradation",
+            "topsoil loss"
+          ]
+        },
+        {
+          "word": "factory farming",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a system of raising large numbers of animals indoors in crowded conditions to produce meat, milk or eggs cheaply",
+          "uz": "sanoat usulidagi chorvachilik (hayvonlarni zich, yopiq sharoitda boqish)",
+          "collocations": [
+            "the ethics of factory farming",
+            "the spread of factory farming",
+            "factory farming methods",
+            "oppose factory farming"
+          ],
+          "example": "Opponents of factory farming argue that cheap meat comes at a high cost to animal welfare and public health.",
+          "synonyms": [
+            "industrial livestock farming",
+            "intensive animal farming"
+          ]
+        },
+        {
+          "word": "overfishing",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "catching so many fish that the population cannot recover",
+          "uz": "baliqni haddan tashqari ko'p ovlash",
+          "collocations": [
+            "combat overfishing",
+            "the problem of overfishing",
+            "overfishing has led to",
+            "the effects of overfishing"
+          ],
+          "example": "Decades of overfishing have caused the collapse of several once-plentiful fish stocks.",
+          "synonyms": [
+            "excessive fishing",
+            "overexploitation of fish stocks"
+          ]
+        },
+        {
+          "word": "subsistence farming",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "farming in which families grow only enough food to feed themselves, with little or nothing left to sell",
+          "uz": "faqat o'z ehtiyoji uchun dehqonchilik qilish",
+          "collocations": [
+            "rely on subsistence farming",
+            "a subsistence farming economy",
+            "move beyond subsistence farming",
+            "small-scale subsistence farming"
+          ],
+          "example": "In many rural areas, families still rely on subsistence farming and have little access to markets.",
+          "synonyms": [
+            "small-scale farming",
+            "peasant farming"
+          ]
+        },
+        {
+          "word": "sugar tax",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a tax on drinks or foods that contain high levels of sugar, intended to reduce consumption",
+          "uz": "shakar solig'i",
+          "collocations": [
+            "introduce a sugar tax",
+            "a sugar tax on soft drinks",
+            "revenue from the sugar tax",
+            "the impact of a sugar tax"
+          ],
+          "example": "Following the introduction of a sugar tax, many drinks manufacturers reduced the sugar content of their products.",
+          "synonyms": [
+            "levy on sugary drinks",
+            "soda tax"
+          ]
+        },
+        {
+          "word": "food labelling",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "information printed on food packaging about ingredients, nutrition and origin",
+          "uz": "oziq-ovqat mahsulotlarini yorliqlash (tarkibini ko'rsatish)",
+          "collocations": [
+            "clear food labelling",
+            "food labelling regulations",
+            "improve food labelling",
+            "misleading food labelling"
+          ],
+          "example": "Clearer food labelling would help shoppers compare the salt, fat and sugar content of different products.",
+          "synonyms": [
+            "nutrition labelling",
+            "product labelling"
+          ]
+        },
+        {
+          "word": "perishable",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "describing food that goes bad quickly if it is not kept cold or eaten soon",
+          "uz": "tez buziladigan",
+          "collocations": [
+            "perishable goods",
+            "perishable food",
+            "highly perishable",
+            "perishable products"
+          ],
+          "example": "Fruit, dairy products and other perishable goods require refrigerated transport, which adds to their environmental cost.",
+          "synonyms": [
+            "short-lived",
+            "easily spoiled"
+          ]
+        },
+        {
+          "word": "drought-resistant",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "describing crops or plants that can survive and grow with very little water",
+          "uz": "qurg'oqchilikka chidamli",
+          "collocations": [
+            "drought-resistant crops",
+            "drought-resistant varieties",
+            "develop drought-resistant seeds",
+            "drought-resistant plants"
+          ],
+          "example": "Developing drought-resistant crops will be essential as rainfall becomes less predictable.",
+          "synonyms": [
+            "drought-tolerant",
+            "hardy"
+          ]
+        },
+        {
+          "word": "food sovereignty",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the right of a nation or community to decide its own food and farming policies instead of depending on global markets",
+          "uz": "oziq-ovqat suvereniteti (o'z oziq-ovqat siyosatini mustaqil belgilash huquqi)",
+          "collocations": [
+            "promote food sovereignty",
+            "the principle of food sovereignty",
+            "food sovereignty movements",
+            "undermine food sovereignty"
+          ],
+          "example": "Campaigners for food sovereignty argue that small farmers, not multinational corporations, should shape agricultural policy.",
+          "synonyms": [
+            "food self-determination",
+            "food autonomy"
+          ]
+        },
+        {
+          "word": "micronutrient deficiency",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a lack of essential vitamins or minerals, such as iron or iodine, in a person's diet",
+          "uz": "mikroelementlar (vitamin va minerallar) yetishmovchiligi",
+          "collocations": [
+            "widespread micronutrient deficiency",
+            "tackle micronutrient deficiency",
+            "suffer from micronutrient deficiency",
+            "micronutrient deficiency in children"
+          ],
+          "example": "Even where people consume enough calories, micronutrient deficiency can impair children's growth and learning.",
+          "synonyms": [
+            "hidden hunger",
+            "vitamin deficiency"
+          ]
+        },
+        {
+          "word": "food desert",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an area, often a poor urban district, where it is difficult to buy fresh, affordable and healthy food",
+          "uz": "sog'lom oziq-ovqat topish qiyin bo'lgan hudud",
+          "collocations": [
+            "live in a food desert",
+            "urban food deserts",
+            "tackle food deserts",
+            "food deserts in low-income areas"
+          ],
+          "example": "Residents of food deserts often depend on convenience stores that sell mainly processed food.",
+          "synonyms": [
+            "underserved area"
+          ]
+        },
+        {
+          "word": "fallow",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "describing farmland that is left unplanted for a season so that the soil can recover",
+          "uz": "ekilmay dam berib qo'yilgan (yer)",
+          "collocations": [
+            "lie fallow",
+            "leave land fallow",
+            "fallow fields",
+            "a fallow period"
+          ],
+          "example": "Traditionally, farmers left part of their land fallow each year to allow the soil to regain its fertility.",
+          "synonyms": [
+            "uncultivated",
+            "unplanted"
+          ]
+        },
+        {
+          "word": "glut",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a situation in which far more of a product is available than people want to buy",
+          "uz": "ortiqchalik (bozorda mahsulotning haddan ziyod ko'pligi)",
+          "collocations": [
+            "a glut of",
+            "a global glut",
+            "a glut on the market",
+            "a temporary glut"
+          ],
+          "example": "A glut of milk on the market drove prices so low that many dairy farmers could no longer cover their costs.",
+          "synonyms": [
+            "surplus",
+            "oversupply"
+          ]
+        },
+        {
+          "word": "provenance",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the place where something, such as food, comes from or originates",
+          "uz": "kelib chiqishi (mahsulot qayerdan kelgani)",
+          "collocations": [
+            "the provenance of food",
+            "clear provenance",
+            "of known provenance",
+            "information about provenance"
+          ],
+          "example": "Shoppers are paying increasing attention to the provenance of their food, favouring products with clear local origins.",
+          "synonyms": [
+            "origin",
+            "source"
+          ]
+        },
+        {
+          "word": "precision agriculture",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "farming that uses data, sensors and satellite technology to apply exactly the right amount of water, fertiliser or pesticide to each part of a field",
+          "uz": "aniq (raqamli) dehqonchilik",
+          "collocations": [
+            "adopt precision agriculture",
+            "precision agriculture technologies",
+            "the rise of precision agriculture",
+            "advances in precision agriculture"
+          ],
+          "example": "Precision agriculture allows farmers to reduce fertiliser use by targeting only the parts of a field that need it.",
+          "synonyms": [
+            "precision farming",
+            "smart farming"
+          ]
+        },
+        {
+          "word": "agroforestry",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a farming system that combines trees and shrubs with crops or livestock on the same land",
+          "uz": "agroo'rmonchilik (daraxtlarni ekin yoki chorva bilan birga yetishtirish)",
+          "collocations": [
+            "agroforestry systems",
+            "promote agroforestry",
+            "agroforestry practices",
+            "agroforestry projects"
+          ],
+          "example": "Agroforestry can improve soil quality and provide farmers with additional income from fruit and timber.",
+          "synonyms": [
+            "tree-based farming",
+            "forest farming"
+          ]
+        },
+        {
+          "word": "salinisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the build-up of salt in soil or water, which makes land less fertile",
+          "uz": "sho'rlanish (tuproqning)",
+          "collocations": [
+            "soil salinisation",
+            "the problem of salinisation",
+            "affected by salinisation",
+            "prevent salinisation"
+          ],
+          "example": "Poorly managed irrigation has led to widespread salinisation of farmland in parts of Central Asia.",
+          "synonyms": [
+            "salt build-up",
+            "soil salinity"
+          ]
+        },
+        {
+          "word": "overgrazing",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "allowing animals to eat so much of the vegetation in an area that the land becomes damaged",
+          "uz": "yaylovlardan haddan tashqari ko'p foydalanish (ortiqcha mol boqish)",
+          "collocations": [
+            "the effects of overgrazing",
+            "overgrazing by livestock",
+            "overgrazing leads to",
+            "prevent overgrazing"
+          ],
+          "example": "Overgrazing by sheep and goats has stripped vegetation from large areas of pasture, leaving the soil exposed.",
+          "synonyms": [
+            "overexploitation of pasture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "titleUz": "Transport",
+      "category": "task2",
+      "words": [
+        {
+          "word": "electric vehicles",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "cars, buses and other vehicles powered by batteries instead of petrol or diesel",
+          "uz": "elektromobillar, elektr transport vositalari",
+          "collocations": [
+            "switch to electric vehicles",
+            "charging points for electric vehicles",
+            "the uptake of electric vehicles",
+            "subsidies for electric vehicles"
+          ],
+          "example": "Governments are offering tax incentives to encourage drivers to switch to electric vehicles.",
+          "synonyms": [
+            "EVs",
+            "battery-powered cars"
+          ]
+        },
+        {
+          "word": "rush hour",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the busy times of day when most people are travelling to or from work",
+          "uz": "tig'iz soat (ishga borish va qaytish paytidagi gavjum vaqt)",
+          "collocations": [
+            "during the rush hour",
+            "the morning rush hour",
+            "rush-hour traffic",
+            "avoid the rush hour"
+          ],
+          "example": "Staggering working hours could ease overcrowding on trains during the morning rush hour.",
+          "synonyms": [
+            "peak hours",
+            "peak time"
+          ]
+        },
+        {
+          "word": "fare",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the money a passenger pays to travel on a bus, train, plane or taxi",
+          "uz": "yo'l haqi",
+          "collocations": [
+            "bus fares",
+            "raise / cut fares",
+            "fare increases",
+            "affordable fares"
+          ],
+          "example": "Cutting bus fares for students and pensioners could encourage more people to leave their cars at home.",
+          "synonyms": [
+            "ticket price",
+            "travel cost"
+          ]
+        },
+        {
+          "word": "car sharing",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an arrangement in which people share the use of cars, either by travelling together or by renting shared vehicles",
+          "uz": "avtomobildan birgalikda foydalanish",
+          "collocations": [
+            "car-sharing schemes",
+            "promote car sharing",
+            "a car-sharing club",
+            "car-sharing apps"
+          ],
+          "example": "Car sharing reduces the number of vehicles on the road, since a single car can serve several households.",
+          "synonyms": [
+            "carpooling",
+            "ride sharing"
+          ]
+        },
+        {
+          "word": "road network",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the system of roads that connects places in a country or region",
+          "uz": "avtomobil yo'llari tarmog'i",
+          "collocations": [
+            "expand the road network",
+            "a well-developed road network",
+            "the national road network",
+            "maintain the road network"
+          ],
+          "example": "Expanding the road network rarely solves congestion for long, as new roads tend to fill quickly with traffic.",
+          "synonyms": [
+            "road system",
+            "highway network"
+          ]
+        },
+        {
+          "word": "air travel",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "travelling by plane",
+          "uz": "havo yo'li bilan sayohat, aviaqatnovlar",
+          "collocations": [
+            "the growth in air travel",
+            "cheap air travel",
+            "reduce air travel",
+            "the environmental cost of air travel"
+          ],
+          "example": "The rapid growth in cheap air travel has made aviation one of the fastest-growing sources of emissions.",
+          "synonyms": [
+            "flying",
+            "air transport"
+          ]
+        },
+        {
+          "word": "speed limit",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the highest speed at which vehicles are legally allowed to travel on a particular road",
+          "uz": "tezlik chegarasi",
+          "collocations": [
+            "lower the speed limit",
+            "exceed the speed limit",
+            "enforce speed limits",
+            "a 20 mph speed limit"
+          ],
+          "example": "Lowering the speed limit in residential areas can significantly reduce the number of serious accidents.",
+          "synonyms": [
+            "maximum speed",
+            "speed restriction"
+          ]
+        },
+        {
+          "word": "freight",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "goods that are transported in large quantities by lorry, train, ship or plane",
+          "uz": "yuk, tashiladigan yuklar",
+          "collocations": [
+            "rail freight",
+            "freight transport",
+            "move freight by road",
+            "freight costs"
+          ],
+          "example": "Shifting freight from road to rail would reduce both congestion and emissions on major motorways.",
+          "synonyms": [
+            "cargo",
+            "goods"
+          ]
+        },
+        {
+          "word": "journey times",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the length of time it takes to travel from one place to another",
+          "uz": "yo'lda sarflanadigan vaqt",
+          "collocations": [
+            "cut journey times",
+            "shorter journey times",
+            "average journey times",
+            "reduce journey times"
+          ],
+          "example": "The new rail line is expected to cut journey times between the two cities by almost half.",
+          "synonyms": [
+            "travel times",
+            "commuting time"
+          ]
+        },
+        {
+          "word": "parking spaces",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "places where a vehicle can be left for a period of time",
+          "uz": "avtoturargoh joylari",
+          "collocations": [
+            "a shortage of parking spaces",
+            "reduce the number of parking spaces",
+            "free parking spaces",
+            "on-street parking spaces"
+          ],
+          "example": "Some city councils have deliberately reduced parking spaces in the centre to discourage people from driving.",
+          "synonyms": [
+            "car parking",
+            "parking bays"
+          ]
+        },
+        {
+          "word": "pedestrianise",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to close a street or area to traffic so that only people on foot can use it",
+          "uz": "piyodalar zonasiga aylantirmoq",
+          "collocations": [
+            "pedestrianise the city centre",
+            "a pedestrianised street",
+            "plans to pedestrianise",
+            "pedestrianised zones"
+          ],
+          "example": "Although shopkeepers often oppose plans to pedestrianise high streets, the number of shoppers frequently rises once cars are removed.",
+          "synonyms": [
+            "make car-free",
+            "close to traffic"
+          ]
+        },
+        {
+          "word": "low-emission zone",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "an area of a city where the most polluting vehicles are banned or must pay a charge to enter",
+          "uz": "past emissiyali zona (ifloslantiruvchi avtomobillar cheklangan hudud)",
+          "collocations": [
+            "introduce a low-emission zone",
+            "expand the low-emission zone",
+            "enter a low-emission zone",
+            "low-emission zone charges"
+          ],
+          "example": "Introducing a low-emission zone can quickly improve air quality by keeping older diesel vehicles out of the centre.",
+          "synonyms": [
+            "clean air zone",
+            "ultra-low emission zone"
+          ]
+        },
+        {
+          "word": "park-and-ride",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a system in which drivers leave their cars in car parks on the edge of a city and travel into the centre by public transport",
+          "uz": "park-and-ride tizimi (mashinani shahar chetida qoldirib, markazga jamoat transportida borish)",
+          "collocations": [
+            "park-and-ride schemes",
+            "park-and-ride facilities",
+            "use park-and-ride",
+            "a park-and-ride service"
+          ],
+          "example": "Park-and-ride schemes allow commuters from rural areas to avoid driving into the congested city centre.",
+          "synonyms": [
+            "out-of-town parking scheme"
+          ]
+        },
+        {
+          "word": "traffic calming",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "measures such as speed bumps and narrower roads that are designed to make drivers slow down",
+          "uz": "harakat tezligini pasaytirish choralari (sun'iy notekisliklar va h.k.)",
+          "collocations": [
+            "traffic calming measures",
+            "introduce traffic calming",
+            "traffic calming schemes",
+            "the effectiveness of traffic calming"
+          ],
+          "example": "Traffic calming measures such as speed bumps have made residential streets safer for children.",
+          "synonyms": [
+            "speed reduction measures",
+            "traffic management"
+          ]
+        },
+        {
+          "word": "short-haul flights",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "flights that cover relatively short distances, usually lasting a few hours or less",
+          "uz": "qisqa masofali reyslar",
+          "collocations": [
+            "ban short-haul flights",
+            "cheap short-haul flights",
+            "replace short-haul flights with rail",
+            "the demand for short-haul flights"
+          ],
+          "example": "Some European governments have moved to restrict short-haul flights on routes where a fast train alternative exists.",
+          "synonyms": [
+            "domestic flights",
+            "short-distance flights"
+          ]
+        },
+        {
+          "word": "urban mobility",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the ways in which people move around a city and how easily they can do so",
+          "uz": "shahar ichida harakatlanish imkoniyatlari",
+          "collocations": [
+            "sustainable urban mobility",
+            "improve urban mobility",
+            "the future of urban mobility",
+            "urban mobility plans"
+          ],
+          "example": "Sustainable urban mobility depends on giving walking, cycling and public transport priority over private cars.",
+          "synonyms": [
+            "city transport",
+            "urban transport"
+          ]
+        },
+        {
+          "word": "logistics",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the planning and organisation involved in moving goods from one place to another",
+          "uz": "logistika (yuklarni tashish va yetkazishni tashkil etish)",
+          "collocations": [
+            "the logistics industry",
+            "logistics costs",
+            "a logistics hub",
+            "logistics networks"
+          ],
+          "example": "Its location at the crossroads of major trade routes could make the country a regional logistics hub.",
+          "synonyms": [
+            "distribution",
+            "supply management"
+          ]
+        },
+        {
+          "word": "ride-hailing",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a service that allows people to book a car and driver through a smartphone app",
+          "uz": "ilova orqali taksi chaqirish xizmati",
+          "collocations": [
+            "ride-hailing apps",
+            "ride-hailing services",
+            "ride-hailing companies",
+            "the rise of ride-hailing"
+          ],
+          "example": "The rise of ride-hailing apps has transformed the taxi industry but may have added to congestion in some cities.",
+          "synonyms": [
+            "app-based taxi services",
+            "ride-sourcing"
+          ]
+        },
+        {
+          "word": "bottleneck",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a narrow or busy point where traffic or a process slows down because too much is trying to pass through",
+          "uz": "tor joy (tirbandlik yuzaga keladigan nuqta)",
+          "collocations": [
+            "a traffic bottleneck",
+            "ease / remove bottlenecks",
+            "a major bottleneck",
+            "create a bottleneck"
+          ],
+          "example": "Widening a single bridge removed a major bottleneck that had delayed commuters for years.",
+          "synonyms": [
+            "choke point",
+            "obstruction"
+          ]
+        },
+        {
+          "word": "aviation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the industry and activity of designing, building and operating aircraft",
+          "uz": "aviatsiya, fuqaro aviatsiyasi",
+          "collocations": [
+            "the aviation industry",
+            "aviation fuel",
+            "emissions from aviation",
+            "tax aviation fuel"
+          ],
+          "example": "Unlike road transport, aviation remains extremely difficult to decarbonise with current technology.",
+          "synonyms": [
+            "air transport",
+            "the airline industry"
+          ]
+        },
+        {
+          "word": "induced demand",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the tendency for new or wider roads to attract more traffic, so that congestion soon returns",
+          "uz": "yuzaga keltirilgan talab (yangi yo'l qo'shimcha transport oqimini keltirib chiqarishi)",
+          "collocations": [
+            "the problem of induced demand",
+            "a classic case of induced demand",
+            "generate induced demand",
+            "induced demand means"
+          ],
+          "example": "Because of induced demand, building extra motorway lanes often brings only temporary relief from congestion.",
+          "synonyms": [
+            "generated traffic",
+            "traffic generation"
+          ]
+        },
+        {
+          "word": "active travel",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "getting from place to place by physically active means, mainly walking and cycling",
+          "uz": "faol harakatlanish (piyoda va velosipedda yurish)",
+          "collocations": [
+            "promote active travel",
+            "active travel infrastructure",
+            "investment in active travel",
+            "active travel routes"
+          ],
+          "example": "Investment in active travel can deliver health benefits as well as cutting traffic and pollution.",
+          "synonyms": [
+            "walking and cycling",
+            "non-motorised transport"
+          ]
+        },
+        {
+          "word": "last-mile delivery",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the final stage of moving goods from a local depot to the customer's door",
+          "uz": "so'nggi bosqichdagi yetkazib berish (mahsulotni mijoz eshigigacha)",
+          "collocations": [
+            "last-mile delivery services",
+            "the cost of last-mile delivery",
+            "electric last-mile delivery",
+            "last-mile delivery vans"
+          ],
+          "example": "The boom in online shopping has greatly increased last-mile delivery traffic in residential streets.",
+          "synonyms": [
+            "final-mile delivery",
+            "doorstep delivery"
+          ]
+        },
+        {
+          "word": "transit-oriented development",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "planning that concentrates housing, offices and shops close to public transport stations",
+          "uz": "jamoat transporti bekatlari atrofida rejalashtirilgan qurilish",
+          "collocations": [
+            "promote transit-oriented development",
+            "a model of transit-oriented development",
+            "transit-oriented development around stations",
+            "the principles of transit-oriented development"
+          ],
+          "example": "Transit-oriented development can reduce car dependency by placing homes within walking distance of rail stations.",
+          "synonyms": [
+            "public transport-led planning"
+          ]
+        },
+        {
+          "word": "arterial roads",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the main roads that carry large volumes of traffic into, out of and across a city",
+          "uz": "magistral (asosiy) yo'llar",
+          "collocations": [
+            "major arterial roads",
+            "congested arterial roads",
+            "widen arterial roads",
+            "arterial roads into the city"
+          ],
+          "example": "Congestion on the arterial roads into the capital has worsened as more families have moved to the suburbs.",
+          "synonyms": [
+            "main roads",
+            "trunk roads"
+          ]
+        },
+        {
+          "word": "intermodal",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "involving more than one type of transport, such as rail and road, in a single journey or system",
+          "uz": "turli transport turlarini birlashtirgan",
+          "collocations": [
+            "intermodal transport",
+            "intermodal freight",
+            "an intermodal hub",
+            "intermodal connections"
+          ],
+          "example": "An intermodal hub where trains, buses and bicycles meet can make it far easier to travel without a car.",
+          "synonyms": [
+            "multimodal",
+            "combined-transport"
+          ]
+        },
+        {
+          "word": "frequent flyer levy",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a proposed tax that rises with the number of flights a person takes in a year",
+          "uz": "tez-tez uchadiganlarga solinadigan qo'shimcha soliq",
+          "collocations": [
+            "introduce a frequent flyer levy",
+            "a progressive frequent flyer levy",
+            "support for a frequent flyer levy",
+            "a frequent flyer levy would"
+          ],
+          "example": "Supporters of a frequent flyer levy point out that a small minority of passengers take the majority of flights.",
+          "synonyms": [
+            "air miles levy",
+            "progressive flight tax"
+          ]
+        },
+        {
+          "word": "car culture",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a society's strong attachment to private cars as a symbol of freedom, status and convenience",
+          "uz": "avtomobil madaniyati (shaxsiy mashinaga kuchli bog'liqlik)",
+          "collocations": [
+            "an entrenched car culture",
+            "challenge car culture",
+            "a deep-rooted car culture",
+            "move away from car culture"
+          ],
+          "example": "Changing an entrenched car culture requires more than new bus routes; it also involves shifting public attitudes.",
+          "synonyms": [
+            "car dependence",
+            "car-centric lifestyle"
+          ]
+        },
+        {
+          "word": "vehicular",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to or used for vehicles",
+          "uz": "transport vositalariga oid",
+          "collocations": [
+            "vehicular traffic",
+            "vehicular access",
+            "vehicular emissions",
+            "restrict vehicular access"
+          ],
+          "example": "Restricting vehicular access to the old town has made it quieter and more attractive to visitors.",
+          "synonyms": [
+            "motor",
+            "automotive"
+          ]
+        },
+        {
+          "word": "electrification",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process of changing a system, such as a railway or a vehicle fleet, so that it runs on electricity",
+          "uz": "elektrlashtirish",
+          "collocations": [
+            "rail electrification",
+            "the electrification of transport",
+            "the electrification of the bus fleet",
+            "accelerate electrification"
+          ],
+          "example": "The electrification of transport will only reduce emissions if the extra power comes from low-carbon sources.",
+          "synonyms": [
+            "conversion to electric power"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cities",
+      "title": "Cities & Housing",
+      "titleUz": "Shaharlar va uy-joy",
+      "category": "task2",
+      "words": [
+        {
+          "word": "urban planning",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the process of designing and organising how land in a town or city is used",
+          "uz": "shaharsozlik, shaharni rejalashtirish",
+          "collocations": [
+            "poor urban planning",
+            "urban planning policies",
+            "careful urban planning",
+            "urban planning authorities"
+          ],
+          "example": "Careful urban planning can ensure that new housing developments include schools, parks and public transport links.",
+          "synonyms": [
+            "town planning",
+            "city planning"
+          ]
+        },
+        {
+          "word": "slum",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a very poor and overcrowded area of a city with low-quality housing",
+          "uz": "qashshoqlar mahallasi (xarob uylar joylashgan hudud)",
+          "collocations": [
+            "live in slums",
+            "slum dwellers",
+            "slum clearance",
+            "sprawling slums"
+          ],
+          "example": "Rapid urbanisation has left millions of people living in slums without clean water or proper sanitation.",
+          "synonyms": [
+            "shanty town",
+            "deprived area"
+          ]
+        },
+        {
+          "word": "outskirts",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the parts of a town or city that are furthest from the centre",
+          "uz": "shahar chekkasi",
+          "collocations": [
+            "on the outskirts of",
+            "the northern outskirts",
+            "move to the outskirts",
+            "the outskirts of the city"
+          ],
+          "example": "Large shopping centres on the outskirts of towns have drawn customers away from traditional high streets.",
+          "synonyms": [
+            "edge of town",
+            "periphery"
+          ]
+        },
+        {
+          "word": "cost of living",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the amount of money needed to pay for basic things such as housing, food and transport in a particular place",
+          "uz": "turmush qiymati (yashash xarajatlari)",
+          "collocations": [
+            "a high cost of living",
+            "the rising cost of living",
+            "the cost-of-living crisis",
+            "keep up with the cost of living"
+          ],
+          "example": "The high cost of living in capital cities makes it difficult for young professionals to save for a home.",
+          "synonyms": [
+            "living costs",
+            "living expenses"
+          ]
+        },
+        {
+          "word": "public spaces",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "areas such as squares, parks and streets that are open to everyone",
+          "uz": "jamoat joylari",
+          "collocations": [
+            "well-designed public spaces",
+            "create public spaces",
+            "access to public spaces",
+            "safe public spaces"
+          ],
+          "example": "Well-designed public spaces encourage residents to meet one another and strengthen a sense of community.",
+          "synonyms": [
+            "communal areas",
+            "open spaces"
+          ]
+        },
+        {
+          "word": "noise pollution",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "unpleasant or harmful levels of noise from traffic, industry or construction",
+          "uz": "shovqin ifloslanishi",
+          "collocations": [
+            "reduce noise pollution",
+            "high levels of noise pollution",
+            "suffer from noise pollution",
+            "noise pollution from traffic"
+          ],
+          "example": "Residents living near airports often complain that noise pollution disturbs their sleep and affects their health.",
+          "synonyms": [
+            "excessive noise",
+            "sound pollution"
+          ]
+        },
+        {
+          "word": "local residents",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the people who live in a particular area",
+          "uz": "mahalliy aholi",
+          "collocations": [
+            "consult local residents",
+            "local residents object to",
+            "the needs of local residents",
+            "local residents' groups"
+          ],
+          "example": "Planners should consult local residents before approving large developments that will change the character of a neighbourhood.",
+          "synonyms": [
+            "inhabitants",
+            "locals"
+          ]
+        },
+        {
+          "word": "city centre",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the main central part of a city, where many shops, offices and services are located",
+          "uz": "shahar markazi",
+          "collocations": [
+            "in the city centre",
+            "a vibrant city centre",
+            "revive the city centre",
+            "city-centre apartments"
+          ],
+          "example": "Many city centres have struggled as shoppers move online and offices remain partly empty.",
+          "synonyms": [
+            "town centre",
+            "downtown"
+          ]
+        },
+        {
+          "word": "landmark",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a famous building or structure that is easy to recognise and helps people to identify a place",
+          "uz": "diqqatga sazovor joy, ramziy bino",
+          "collocations": [
+            "a historic landmark",
+            "a famous landmark",
+            "a city landmark",
+            "become a landmark"
+          ],
+          "example": "The restored railway station has become a landmark that attracts both tourists and local businesses.",
+          "synonyms": [
+            "monument",
+            "iconic building"
+          ]
+        },
+        {
+          "word": "housing estate",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a large group of houses or flats built in one area at the same time, often by a local authority",
+          "uz": "turar-joy massivi (mavze)",
+          "collocations": [
+            "a council housing estate",
+            "a new housing estate",
+            "live on a housing estate",
+            "post-war housing estates"
+          ],
+          "example": "Many post-war housing estates were built quickly and now require extensive renovation.",
+          "synonyms": [
+            "housing development",
+            "residential estate"
+          ]
+        },
+        {
+          "word": "rural exodus",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the large-scale movement of people from the countryside to towns and cities",
+          "uz": "qishloqdan shaharga ommaviy ko'chish",
+          "collocations": [
+            "a rural exodus",
+            "the rural exodus to cities",
+            "slow the rural exodus",
+            "the consequences of the rural exodus"
+          ],
+          "example": "The rural exodus has left many villages with ageing populations and few young workers.",
+          "synonyms": [
+            "rural-urban migration",
+            "rural depopulation"
+          ]
+        },
+        {
+          "word": "brownfield site",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "land that was previously used for industry or building and is available for redevelopment",
+          "uz": "avval foydalanilgan (sobiq sanoat) yer maydoni",
+          "collocations": [
+            "build on brownfield sites",
+            "redevelop brownfield sites",
+            "prioritise brownfield sites",
+            "a former industrial brownfield site"
+          ],
+          "example": "Building on brownfield sites protects the countryside while bringing neglected areas back into use.",
+          "synonyms": [
+            "previously developed land",
+            "derelict land"
+          ]
+        },
+        {
+          "word": "megacity",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a very large city, usually one with more than ten million inhabitants",
+          "uz": "megapolis (aholisi 10 milliondan ortiq shahar)",
+          "collocations": [
+            "the rise of megacities",
+            "sprawling megacities",
+            "a megacity of 20 million people",
+            "megacities in developing countries"
+          ],
+          "example": "Many of the world's fastest-growing megacities are in Asia and Africa, where infrastructure struggles to keep pace.",
+          "synonyms": [
+            "metropolis"
+          ]
+        },
+        {
+          "word": "informal settlements",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "areas where people have built homes without legal permission, usually without basic services",
+          "uz": "norasmiy (ruxsatsiz qurilgan) turar-joylar",
+          "collocations": [
+            "live in informal settlements",
+            "the growth of informal settlements",
+            "upgrade informal settlements",
+            "residents of informal settlements"
+          ],
+          "example": "Upgrading informal settlements with water, sanitation and secure land rights is often more effective than demolishing them.",
+          "synonyms": [
+            "shanty towns",
+            "squatter settlements"
+          ]
+        },
+        {
+          "word": "derelict",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "describing a building or piece of land that has been abandoned and allowed to fall into very poor condition",
+          "uz": "tashlandiq, qarovsiz qolgan (vayron bo'layotgan)",
+          "collocations": [
+            "derelict buildings",
+            "derelict land",
+            "lie derelict",
+            "a derelict factory"
+          ],
+          "example": "Several derelict factories along the river have been converted into flats, offices and galleries.",
+          "synonyms": [
+            "abandoned",
+            "neglected"
+          ]
+        },
+        {
+          "word": "planning permission",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "official approval from a local authority that is needed before a building can be constructed or changed",
+          "uz": "qurilish uchun rasmiy ruxsatnoma",
+          "collocations": [
+            "apply for planning permission",
+            "grant planning permission",
+            "be refused planning permission",
+            "without planning permission"
+          ],
+          "example": "The developers were refused planning permission because the proposed tower would have overshadowed a historic square.",
+          "synonyms": [
+            "building permit",
+            "planning consent"
+          ]
+        },
+        {
+          "word": "social housing",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "homes owned by the state or non-profit organisations and rented at low cost to people on lower incomes",
+          "uz": "ijtimoiy uy-joy (kam ta'minlanganlar uchun arzon ijara uylar)",
+          "collocations": [
+            "build more social housing",
+            "a shortage of social housing",
+            "social housing tenants",
+            "invest in social housing"
+          ],
+          "example": "Investing in social housing is one way to reduce homelessness and ease pressure on the private rental market.",
+          "synonyms": [
+            "council housing",
+            "public housing"
+          ]
+        },
+        {
+          "word": "walkable",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "describing an area where shops, services and workplaces are close enough and safe enough to reach on foot",
+          "uz": "piyoda yurish uchun qulay",
+          "collocations": [
+            "walkable neighbourhoods",
+            "a walkable city",
+            "highly walkable",
+            "make streets more walkable"
+          ],
+          "example": "Walkable neighbourhoods tend to have healthier residents and livelier local businesses.",
+          "synonyms": [
+            "pedestrian-friendly",
+            "compact"
+          ]
+        },
+        {
+          "word": "rent control",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "government limits on how much landlords can charge for rent or how much they can increase it",
+          "uz": "ijara haqini nazorat qilish (cheklash)",
+          "collocations": [
+            "introduce rent controls",
+            "strict rent control",
+            "rent control policies",
+            "the effects of rent control"
+          ],
+          "example": "Economists disagree about whether rent control protects tenants or simply reduces the supply of rental housing.",
+          "synonyms": [
+            "rent regulation",
+            "rent caps"
+          ]
+        },
+        {
+          "word": "urban decay",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the process by which part of a city becomes run-down, with empty buildings, unemployment and crime",
+          "uz": "shahar hududining tanazzuli (eskirib, xarobaga aylanishi)",
+          "collocations": [
+            "signs of urban decay",
+            "suffer from urban decay",
+            "reverse urban decay",
+            "a cycle of urban decay"
+          ],
+          "example": "The closure of the city's main factories led to decades of unemployment and urban decay.",
+          "synonyms": [
+            "urban decline",
+            "blight"
+          ]
+        },
+        {
+          "word": "urban heat island",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a city area that is noticeably warmer than the surrounding countryside because buildings and roads absorb and hold heat",
+          "uz": "shahar issiqlik oroli (shaharning atrofdagi hududlardan issiqroq bo'lishi)",
+          "collocations": [
+            "the urban heat island effect",
+            "reduce the urban heat island",
+            "intensify the urban heat island effect",
+            "urban heat island mitigation"
+          ],
+          "example": "Green roofs and street trees can help to counter the urban heat island effect during summer heatwaves.",
+          "synonyms": [
+            "heat island effect"
+          ]
+        },
+        {
+          "word": "conurbation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a large urban area formed when several towns and cities grow until they join together",
+          "uz": "konurbatsiya (bir-biriga qo'shilib ketgan shaharlar majmuasi)",
+          "collocations": [
+            "a sprawling conurbation",
+            "a major conurbation",
+            "the largest conurbation in",
+            "towns absorbed into the conurbation"
+          ],
+          "example": "As neighbouring towns expanded, they merged into a single conurbation with no clear boundaries between them.",
+          "synonyms": [
+            "metropolitan area",
+            "urban agglomeration"
+          ]
+        },
+        {
+          "word": "ghettoisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process by which a particular social or ethnic group becomes concentrated and isolated in one part of a city",
+          "uz": "gettolashuv (ma'lum guruhning alohida hududda ajralib qolishi)",
+          "collocations": [
+            "the ghettoisation of",
+            "lead to ghettoisation",
+            "prevent ghettoisation",
+            "social and ethnic ghettoisation"
+          ],
+          "example": "Mixing social and private housing within the same development is intended to prevent the ghettoisation of low-income families.",
+          "synonyms": [
+            "segregation",
+            "marginalisation"
+          ]
+        },
+        {
+          "word": "suburbanisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the movement of people and businesses from city centres to the surrounding suburbs",
+          "uz": "aholining shahar atrofiga ko'chishi (suburbanizatsiya)",
+          "collocations": [
+            "rapid suburbanisation",
+            "the process of suburbanisation",
+            "suburbanisation and car dependence",
+            "driven by suburbanisation"
+          ],
+          "example": "Post-war suburbanisation drew middle-class families out of city centres, often leaving inner areas poorer.",
+          "synonyms": [
+            "suburban growth",
+            "decentralisation"
+          ]
+        },
+        {
+          "word": "hinterland",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the area around a city or port that depends on it economically, or remote areas far from the coast and main towns",
+          "uz": "shaharga iqtisodiy bog'liq atrof hudud; ichkari hudud",
+          "collocations": [
+            "the rural hinterland",
+            "the city and its hinterland",
+            "an economic hinterland",
+            "serve a wide hinterland"
+          ],
+          "example": "A thriving regional city can bring jobs and services to the rural hinterland that surrounds it.",
+          "synonyms": [
+            "surrounding region",
+            "catchment area"
+          ]
+        },
+        {
+          "word": "urban fabric",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the physical character of a city, made up of its streets, buildings and open spaces and the way they fit together",
+          "uz": "shahar qiyofasi (ko'cha, bino va maydonlarning uyg'unligi)",
+          "collocations": [
+            "the historic urban fabric",
+            "damage the urban fabric",
+            "integrate into the urban fabric",
+            "repair the urban fabric"
+          ],
+          "example": "Large motorway projects in the 1960s cut through the urban fabric of many European cities, dividing communities.",
+          "synonyms": [
+            "townscape",
+            "built environment"
+          ]
+        },
+        {
+          "word": "infill development",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "building new homes or other structures on empty or unused plots within an existing built-up area",
+          "uz": "mavjud shahar hududidagi bo'sh joylarga qurilish",
+          "collocations": [
+            "encourage infill development",
+            "small-scale infill development",
+            "infill development on vacant plots",
+            "opposition to infill development"
+          ],
+          "example": "Infill development makes better use of existing infrastructure than building new estates on greenfield land.",
+          "synonyms": [
+            "densification",
+            "urban infill"
+          ]
+        },
+        {
+          "word": "sense of place",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the feeling that a location has a distinctive identity and character that people feel attached to",
+          "uz": "joyning o'ziga xosligi hissi (joyga bog'liqlik tuyg'usi)",
+          "collocations": [
+            "a strong sense of place",
+            "create a sense of place",
+            "lack a sense of place",
+            "erode a sense of place"
+          ],
+          "example": "Identical shopping malls and chain stores can erode a town's sense of place, making it indistinguishable from any other.",
+          "synonyms": [
+            "local character",
+            "local identity"
+          ]
+        },
+        {
+          "word": "polycentric",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "describing a city or region that has several centres of activity instead of one main centre",
+          "uz": "ko'p markazli",
+          "collocations": [
+            "a polycentric city",
+            "polycentric development",
+            "a polycentric urban region",
+            "polycentric planning"
+          ],
+          "example": "A polycentric city, with several smaller hubs, can reduce the need for long commutes into a single congested centre.",
+          "synonyms": [
+            "multi-centred",
+            "decentralised"
+          ]
+        },
+        {
+          "word": "soulless",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "lacking character, warmth or individuality, so that a place feels dull and impersonal",
+          "uz": "ruhsiz, o'ziga xosligi yo'q",
+          "collocations": [
+            "soulless tower blocks",
+            "a soulless suburb",
+            "soulless architecture",
+            "feel soulless"
+          ],
+          "example": "Critics describe many modern business districts as soulless, busy during the day but deserted after office hours.",
+          "synonyms": [
+            "characterless",
+            "impersonal"
+          ]
+        }
+      ]
+    }
+  ]
+}

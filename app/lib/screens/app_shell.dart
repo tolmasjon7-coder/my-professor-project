@@ -4,8 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
 import '../theme.dart';
-import '../widgets/common.dart';
-import 'home_screen.dart';
+import 'course_screen.dart';
 import 'progress_screen.dart';
 import 'reading_list_screen.dart';
 import 'vocabulary_screen.dart';
@@ -13,7 +12,7 @@ import 'writing_screen.dart';
 import '../zoom.dart';
 
 enum AppTab {
-  home('Home', Icons.home_outlined, Icons.home_rounded),
+  course('Course', Icons.route_outlined, Icons.route_rounded),
   reading('Reading', Icons.menu_book_outlined, Icons.menu_book_rounded),
   writing('Writing', Icons.edit_note_outlined, Icons.edit_note_rounded),
   words('Words', Icons.style_outlined, Icons.style_rounded),
@@ -25,7 +24,7 @@ enum AppTab {
   final IconData selectedIcon;
 }
 
-/// Lets any page switch the main tab (e.g. Home → Reading).
+/// Lets any page switch the main tab (e.g. Course → Reading).
 class ShellTabs extends InheritedNotifier<ValueNotifier<AppTab>> {
   const ShellTabs({super.key, required super.notifier, required super.child});
 
@@ -54,10 +53,10 @@ class AppShell extends StatefulWidget {
 }
 
 class _AppShellState extends State<AppShell> {
-  final _tab = ValueNotifier(AppTab.home);
+  final _tab = ValueNotifier(AppTab.course);
 
   static const _pages = [
-    HomeScreen(),
+    CourseScreen(),
     ReadingListScreen(),
     WritingScreen(),
     VocabularyScreen(),
@@ -93,9 +92,9 @@ class _AppShellState extends State<AppShell> {
             );
           }
           return PopScope(
-            canPop: tab == AppTab.home,
+            canPop: tab == AppTab.course,
             onPopInvokedWithResult: (didPop, _) {
-              if (!didPop) _tab.value = AppTab.home;
+              if (!didPop) _tab.value = AppTab.course;
             },
             child: Scaffold(
               extendBody: true,
@@ -249,7 +248,9 @@ class _Sidebar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final progress = AppScope.of(context).progress;
+    final scope = AppScope.of(context);
+    final progress = scope.progress;
+    final course = scope.content.course;
     return Container(
       width: 252,
       margin: const EdgeInsets.all(14),
@@ -370,13 +371,13 @@ class _Sidebar extends StatelessWidget {
                           ),
                           const SizedBox(height: 10),
                           Text(
-                            'Band ${progress.stage.short}',
+                            'Band ${course.currentBand(progress).toStringAsFixed(1)}',
                             style: theme.textTheme.headlineSmall?.copyWith(
                               color: AppColors.ink,
                             ),
                           ),
                           Text(
-                            'Current stage',
+                            'Day ${course.currentDay(progress).number} of 84 · target Band 9',
                             style: theme.textTheme.bodySmall?.copyWith(
                               color: AppColors.inkSoft,
                             ),
@@ -391,8 +392,8 @@ class _Sidebar extends StatelessWidget {
                                   vertical: 12,
                                 ),
                               ),
-                              onPressed: () => showStagePicker(context),
-                              child: const Text('Change stage'),
+                              onPressed: () => onSelect(AppTab.course),
+                              child: const Text("Today's plan"),
                             ),
                           ),
                         ],

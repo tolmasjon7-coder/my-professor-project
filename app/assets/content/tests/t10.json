@@ -1,0 +1,426 @@
+{
+  "tests": [
+    {
+      "id": "t10",
+      "title": "Full Reading Test 10",
+      "passages": [
+        {
+          "id": "t10-p1-camels",
+          "stage": 1,
+          "title": "Built for the Desert: How Camels Survive",
+          "topic": "Biology",
+          "skill": "Matching information, True / False / Not Given and sentence completion",
+          "paragraphs": [
+            "Few animals are as closely associated with deserts as the camel. For thousands of years, people in the dry regions of North Africa, the Middle East and Central Asia have relied on camels to carry goods across terrain where horses and cattle would quickly fail. There are two domesticated species. The one-humped dromedary is found mainly in the hot deserts stretching from North Africa to north-western India, while the two-humped Bactrian camel lives in Central Asia, where summers are hot but winters can be bitterly cold. Both are remarkably well suited to places where water is scarce and temperatures extreme.",
+            "Perhaps the most widespread belief about camels is that they store water in their humps. In fact, the hump consists largely of fat, which the animal can draw on for energy when food is scarce; a poorly fed camel's hump may shrink and even flop to one side. Breaking down fat does release some water, but the process also requires extra oxygen, so the animal breathes more and loses moisture as a result. For this reason, most physiologists do not regard the hump as a useful water reserve. Its real advantage may lie in where the fat is kept: because it is concentrated in one place rather than spread beneath the skin, the rest of the body can lose heat more easily.",
+            "Camels are, nevertheless, extremely economical with water. Their kidneys produce highly concentrated urine, and their droppings are dry enough to be burned as fuel. Even the nose plays a part. As a camel breathes out, warm, moist air passes over cooler surfaces inside its nasal passages, where some of the water vapour condenses and is reabsorbed rather than being lost to the dry desert air. As a result, a camel loses far less water each day than an animal of similar size such as a cow.",
+            "When water is unavailable, camels can tolerate a degree of dehydration that would kill most mammals, reportedly surviving the loss of water equivalent to a quarter or more of their body weight. Part of the explanation lies in their blood. In most dehydrated animals, the blood becomes thick and difficult to pump, so heat can no longer be carried efficiently to the skin. Camels appear to maintain the volume of their blood plasma better, drawing water from other tissues instead. When a thirsty camel reaches water, it can drink an enormous quantity rapidly: over a hundred litres in a few minutes, according to some accounts. In most animals, such a sudden intake would cause red blood cells to burst, but a camel's cells, which are oval rather than round, are able to swell considerably without being damaged.",
+            "Heat is a related challenge, since sweating uses up precious water. Camels avoid much of this cost by allowing their body temperature to vary: during the day it may rise by several degrees before heavy sweating begins, and the stored heat is released during the cool desert night. Because the animal starts each morning with a lower temperature, it takes longer to heat up again. Although a thick coat might seem a disadvantage, the dense hair on a camel's back acts as a barrier, slowing the transfer of heat from the sun-baked air to the skin. Long legs keep the body above the scorching ground, and hardened patches of skin on the chest and knees allow the animal to kneel on hot sand. Camels resting in groups have also been observed pressing closely together in the heat of the day; since their bodies are cooler than the air, lying side by side reduces the surface through which they gain heat.",
+            "Other features offer protection from the desert's physical hazards. Their broad, two-toed feet have a tough, flexible pad that spreads out under the animal's weight, preventing the animal from sinking into soft sand. A double row of long eyelashes keeps windblown sand out of the eyes, a thin third eyelid can wipe particles away, and the nostrils can be closed almost completely during sandstorms. Camels are also unfussy eaters: tough projections lining the mouth allow them to chew thorny plants that most grazing animals avoid, and they can eat salty vegetation that would make many other animals ill.",
+            "These adaptations have made camels valuable to people for millennia. Besides carrying loads, they provide milk, meat, hair and leather, and in many pastoral communities camel milk is a dietary staple, partly because camels often continue to produce milk during dry periods when cattle cannot. In some drought-prone regions, herders who once relied mainly on cattle are reported to have added camels to their herds as rainfall has become less predictable. The qualities that once made the camel indispensable to desert traders may therefore become increasingly valuable in a warming world."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Choose the correct letter, A–G. You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "questions": [
+                {
+                  "prompt": "a popular misunderstanding about the purpose of a part of the camel's body",
+                  "answer": "B",
+                  "evidence": "Perhaps the most widespread belief about camels is that they store water in their humps.",
+                  "explanation": "'A popular misunderstanding' paraphrases 'the most widespread belief', which the paragraph then corrects ('In fact, the hump consists largely of fat'). Paragraph A mentions the hump only to tell the two species apart."
+                },
+                {
+                  "prompt": "an explanation of how some moisture is recovered from the air a camel exhales",
+                  "answer": "C",
+                  "evidence": "where some of the water vapour condenses and is reabsorbed rather than being lost to the dry desert air",
+                  "explanation": "'Exhales' = 'breathes out'; 'recovered' = 'reabsorbed'. Paragraph B also mentions losing moisture through breathing, but it does not explain how moisture is saved."
+                },
+                {
+                  "prompt": "a description of behaviour that might be expected to make camels hotter",
+                  "answer": "E",
+                  "evidence": "Camels resting in groups have also been observed pressing closely together in the heat of the day",
+                  "explanation": "Lying close together in hot weather seems likely to increase heat, but the paragraph explains that it actually 'reduces the surface area through which they gain heat'."
+                },
+                {
+                  "prompt": "a reference to a shift in the type of animals kept by some livestock farmers",
+                  "answer": "G",
+                  "evidence": "herders who once relied mainly on cattle are reported to have added camels to their herds",
+                  "explanation": "'Livestock farmers' paraphrases 'herders'; the 'shift' is from relying 'mainly on cattle' to adding camels. Paragraph A mentions cattle too, but only as animals that 'would quickly fail' in the desert."
+                }
+              ]
+            },
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+              "questions": [
+                {
+                  "prompt": "The region where Bactrian camels live experiences both high and low temperatures in the course of a year.",
+                  "answer": "True",
+                  "evidence": "where summers are hot but winters can be bitterly cold",
+                  "explanation": "'High and low temperatures in the course of a year' paraphrases 'summers are hot but winters can be bitterly cold'."
+                },
+                {
+                  "prompt": "Specialists generally consider the hump to be an important store of water for the camel.",
+                  "answer": "False",
+                  "evidence": "most physiologists do not regard the hump as a useful water reserve",
+                  "explanation": "'Specialists generally' = 'most physiologists'; 'important store of water' = 'useful water reserve'. The passage says they do NOT regard it in this way, so the statement contradicts it."
+                },
+                {
+                  "prompt": "Camel milk contains more nutrients than the milk produced by cattle.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph G compares camels and cattle only in terms of their ability to keep producing milk 'during dry periods'. Nothing is said about how nutritious camel milk is."
+                },
+                {
+                  "prompt": "A camel's body is generally cooler at the beginning of the day than it is later on.",
+                  "answer": "True",
+                  "evidence": "Because the animal starts each morning with a lower temperature, it takes longer to heat up again.",
+                  "explanation": "'At the beginning of the day' = 'each morning'; 'cooler' = 'a lower temperature'. Its temperature rises during the day and falls again at night."
+                },
+                {
+                  "prompt": "The thick hair on a camel's back increases the amount of heat that reaches its skin.",
+                  "answer": "False",
+                  "evidence": "the dense hair on a camel's back acts as a barrier, slowing the transfer of heat from the sun-baked air to the skin",
+                  "explanation": "The hair 'acts as a barrier' that slows heat transfer, so it reduces, not increases, the heat reaching the skin. The phrase 'might seem a disadvantage' is the trap: it describes a wrong expectation."
+                },
+                {
+                  "prompt": "Camels usually stop travelling when a sandstorm begins.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph F says that camels can close their nostrils 'during sandstorms', but it says nothing about whether they stop moving or keep travelling."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "A dehydrated camel keeps the volume of its ______ relatively stable by taking water from other parts of its body.",
+                  "answer": "blood plasma",
+                  "accept": [
+                    "blood plasma",
+                    "plasma"
+                  ],
+                  "evidence": "Camels appear to maintain the volume of their blood plasma better, drawing water from other tissues instead.",
+                  "explanation": "'Keeps ... relatively stable' paraphrases 'maintain ... better'; 'taking water from other parts of its body' = 'drawing water from other tissues'."
+                },
+                {
+                  "prompt": "When a camel drinks a large amount very quickly, its red blood cells can ______ a great deal without harm.",
+                  "answer": "swell",
+                  "accept": [
+                    "swell"
+                  ],
+                  "evidence": "a camel's cells, which are oval rather than round, are able to swell considerably without being damaged",
+                  "explanation": "'A great deal' = 'considerably'; 'without harm' = 'without being damaged'. 'Burst' is wrong: that is what would happen in most other animals."
+                },
+                {
+                  "prompt": "As a camel puts weight on its feet, a pad spreads out and stops the animal ______ into loose ground.",
+                  "answer": "sinking",
+                  "accept": [
+                    "sinking"
+                  ],
+                  "evidence": "preventing the animal from sinking into soft sand",
+                  "explanation": "'Stops the animal' paraphrases 'preventing the animal from'; 'loose ground' = 'soft sand'. The gap needs an -ing verb after 'stops the animal'."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t10-p2-microplastics",
+          "stage": 2,
+          "title": "Microplastics: A Pervasive but Poorly Understood Pollutant",
+          "topic": "Environment",
+          "skill": "Matching headings, the writer's claims (Yes / No / Not Given) and multiple choice",
+          "paragraphs": [
+            "Plastic pollution was long thought of as a problem of visible litter: bottles on beaches, bags caught in trees, nets entangling seabirds. Over the past two decades, however, attention has increasingly turned to fragments that are far harder to see. Microplastics, usually defined as pieces of plastic smaller than five millimetres across, were once of interest to only a handful of marine scientists. They are now the subject of a large and rapidly expanding body of research. Yet the speed with which public concern has grown has, in some respects, outpaced the science, and it is worth separating what is reasonably well established from what remains uncertain.",
+            "Microplastics are conventionally divided into two categories. Primary microplastics are manufactured at a small size, either as raw material, such as the tiny pellets from which plastic goods are moulded, or for use in products such as the exfoliating beads once common in facial scrubs. Secondary microplastics, by contrast, form when larger items gradually break apart under the influence of sunlight, heat and mechanical abrasion. A third group fits neither label neatly. Fibres shed from synthetic clothing during washing and particles worn from vehicle tyres as they grip the road are released in small form during the ordinary use of a product, and some researchers believe that these may be among the most significant sources of all.",
+            "What is no longer in doubt is how widely these particles have spread. Microplastics have been detected in deep-sea sediments, in Arctic sea ice and in snow on remote mountains, carried there by ocean currents and, perhaps more surprisingly, by the wind. They have been found in farm soils, in rivers and lakes, and in both tap and bottled drinking water, as well as in seafood, table salt and other foods. More recently, studies have reported microplastics in samples of human tissue, including blood and lung tissue. Some of these findings have yet to be confirmed by independent laboratories, but taken together they leave little room to doubt that human exposure is widespread.",
+            "Establishing how much plastic is present, however, is far from straightforward. Because plastic is used so widely in laboratory equipment and in everyday clothing, samples are easily contaminated during collection and analysis, and careful researchers now process 'blank' samples alongside real ones to estimate how many particles they have introduced themselves; some avoid wearing synthetic fabrics altogether while they work. Different research groups also use different methods to extract and identify particles, which makes their results difficult to compare. Most importantly, the smallest particles are the hardest to detect. Many techniques struggle to identify fragments below a certain size, and so-called nanoplastics, which are far smaller still, largely escape routine measurement. Since fragmentation tends to produce ever more numerous small pieces, it seems likely that existing estimates understate rather than exaggerate the true number of particles in the environment.",
+            "Concern about microplastics rests largely on evidence that they can harm living organisms. In laboratory experiments, a range of small marine animals, from zooplankton to mussels, have shown reduced feeding, slower growth or lower reproductive success when exposed to the particles. Plastics may also carry chemicals, both additives incorporated during manufacture and pollutants from the surrounding water that stick to particle surfaces. The relevance of these findings to natural conditions, though, has been questioned. Many experiments have used concentrations far higher than those typically measured in the sea, and have often employed uniform spheres of a single type of plastic, whereas the particles that organisms actually encounter vary enormously in shape, size and composition. This does not mean that the laboratory results are wrong, merely that they cannot simply be transferred to the wild.",
+            "The question that most concerns the public, namely whether microplastics damage human health, is also the one on which the evidence is thinnest. Particles that are swallowed may mostly pass through the digestive system, but the smallest could in principle cross into tissues, and inhaled fibres might irritate the lungs. Reviews of the evidence have generally concluded that there is not yet enough information to determine whether current levels of exposure pose a risk. It would be a mistake to read this as reassurance. An absence of evidence of harm, in a field where the necessary studies have barely begun, is not the same as evidence that harm is absent.",
+            "What, then, should be done? Some measures are already in place. Several countries have banned plastic microbeads in rinse-off cosmetics, although these accounted for only a small share of the problem. Wastewater treatment plants capture a high proportion of the particles that reach them, but this success has an awkward consequence: the particles end up concentrated in sewage sludge, which in many places is spread on agricultural land as fertiliser, returning plastic to the environment by another route. Filters fitted to washing machines may reduce the release of fibres, and improvements in tyre design might reduce abrasion. Yet because plastic continues to fragment for decades once it escapes, every capture technology is, to some extent, engaged in a race against an ever-growing stock. The more durable solution is likely to lie in limiting the amount of plastic that is produced and lost in the first place. Waiting for scientific certainty before acting would mean waiting until a far larger quantity of plastic is already beyond recall."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  How sunlight and waves break plastic down",
+                "ii  Detected almost everywhere, including in ourselves",
+                "iii  Particles made small and particles that become small",
+                "iv  Why preventing release matters more than capturing particles",
+                "v  Official confirmation that current exposure is safe",
+                "vi  Experimental evidence of harm and its limits",
+                "vii  Obstacles to obtaining reliable figures",
+                "viii  New technology that removes particles from the ocean",
+                "ix  An open question about risks to people"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "iii  Particles made small and particles that become small",
+                  "evidence": "Microplastics are conventionally divided into two categories.",
+                  "explanation": "The paragraph contrasts particles 'manufactured at a small size' (made small) with those that 'form when larger items gradually break apart' (become small). Heading i is a trap: sunlight is mentioned, but only as one detail of the second category."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "ii  Detected almost everywhere, including in ourselves",
+                  "evidence": "What is no longer in doubt is how widely these particles have spread.",
+                  "explanation": "The paragraph lists remote places, soils, water and food, and ends with 'samples of human tissue', which 'including in ourselves' paraphrases."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "vii  Obstacles to obtaining reliable figures",
+                  "evidence": "Establishing how much plastic is present, however, is far from straightforward.",
+                  "explanation": "'Obstacles' paraphrases 'far from straightforward'; the paragraph describes contamination, incompatible methods and particles too small to detect, all of which make the numbers unreliable."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "vi  Experimental evidence of harm and its limits",
+                  "evidence": "This does not mean that the laboratory results are wrong, merely that they cannot simply be transferred to the wild.",
+                  "explanation": "The paragraph first reports harm found 'in laboratory experiments' and then explains why these results may not apply to 'natural conditions', which are the 'limits' in the heading."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "ix  An open question about risks to people",
+                  "evidence": "there is not yet enough information to determine whether current levels of exposure pose a risk",
+                  "explanation": "'An open question' = there is 'not yet enough information to determine' the answer; 'risks to people' = 'human health'. Heading v is the opposite: the writer warns that this should not be read 'as reassurance'."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "iv  Why preventing release matters more than capturing particles",
+                  "evidence": "The more durable solution is likely to lie in limiting the amount of plastic that is produced and lost in the first place.",
+                  "explanation": "The paragraph explains that capture technologies are 'a race against an ever-growing stock' and that limiting what is 'produced and lost in the first place' is the better solution. Heading viii is wrong: no ocean clean-up technology is described."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "The actual quantity of microplastic particles in the environment is probably greater than current figures indicate.",
+                  "answer": "Yes",
+                  "evidence": "it seems likely that existing estimates understate rather than exaggerate the true number of particles in the environment",
+                  "explanation": "'Probably' = 'it seems likely'; 'greater than current figures indicate' = 'existing estimates understate ... the true number'."
+                },
+                {
+                  "prompt": "Bans on microbeads in cosmetics have dealt with the greater part of the microplastics problem.",
+                  "answer": "No",
+                  "evidence": "although these accounted for only a small share of the problem",
+                  "explanation": "The writer says microbeads were 'only a small share of the problem', so banning them cannot have dealt with 'the greater part' of it."
+                },
+                {
+                  "prompt": "Sewage sludge should no longer be spread on farmland.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer describes the use of sludge as an 'awkward consequence' that returns plastic to the environment, but does not recommend stopping the practice. A criticism of a practice is not the same as a call to ban it."
+                },
+                {
+                  "prompt": "The lack of firm evidence about effects on human health suggests that microplastics are probably harmless to people.",
+                  "answer": "No",
+                  "evidence": "It would be a mistake to read this as reassurance.",
+                  "explanation": "The writer rejects this conclusion directly: 'an absence of evidence of harm ... is not the same as evidence that harm is absent'."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "What does the writer say about fibres from clothing and particles from tyres?",
+                  "options": [
+                    "They make up the majority of the microplastics found in the sea.",
+                    "They cannot easily be classed as either primary or secondary microplastics.",
+                    "They are released mainly when products are thrown away.",
+                    "They were the first type of microplastic to be studied by scientists."
+                  ],
+                  "answer": "They cannot easily be classed as either primary or secondary microplastics.",
+                  "evidence": "A third group fits neither label neatly.",
+                  "explanation": "'Cannot easily be classed' paraphrases 'fits neither label neatly'. A overstates the hedged claim that they 'may be among the most significant sources'; C is wrong because they are released 'during the ordinary use of a product'; D is not mentioned."
+                },
+                {
+                  "prompt": "Why do some researchers avoid wearing synthetic fabrics while they work?",
+                  "options": [
+                    "to protect themselves from chemicals in the samples",
+                    "to make their methods identical to those of other research groups",
+                    "to reduce the chance of adding particles to their own samples",
+                    "to make it easier to detect the smallest particles"
+                  ],
+                  "answer": "to reduce the chance of adding particles to their own samples",
+                  "evidence": "samples are easily contaminated during collection and analysis",
+                  "explanation": "Synthetic clothing sheds plastic fibres, so it could contaminate samples with particles the researchers 'have introduced themselves'. B is tempting because the paragraph mentions differing methods, but that is a separate problem."
+                },
+                {
+                  "prompt": "According to the writer, why might laboratory findings not apply directly to natural conditions?",
+                  "options": [
+                    "The particles used in experiments are less varied than those found in the environment.",
+                    "The animals used in experiments do not normally live in the sea.",
+                    "The chemicals carried by plastics are removed before experiments begin.",
+                    "Laboratory animals are given more food than wild animals."
+                  ],
+                  "answer": "The particles used in experiments are less varied than those found in the environment.",
+                  "evidence": "whereas the particles that organisms actually encounter vary enormously in shape, size and composition",
+                  "explanation": "Experiments 'often employed uniform spheres of a single type of plastic', whereas real particles 'vary enormously', so the laboratory particles are less varied. B contradicts 'small marine animals'; C and D are not stated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t10-p3-language-change",
+          "stage": 3,
+          "title": "Why Languages Never Stand Still",
+          "topic": "Linguistics",
+          "skill": "The writer's claims (Yes / No / Not Given), matching features and summary completion",
+          "paragraphs": [
+            "Every generation, it seems, produces commentators convinced that their language is falling apart. Letters to newspapers lament new pronunciations and fashionable words, implying that some earlier, purer state of the language is being abandoned. Historical linguists tend to regard such complaints with a degree of detachment, because the record shows that laments of this kind are themselves very old, and that forms once condemned as corruptions have frequently become the standard usage defended by later generations of critics. Change, from this perspective, is not a symptom of decay but the normal condition of any living language.",
+            "The evidence for change is abundant once one knows where to look. A reader of English today can follow Shakespeare with occasional help, struggles considerably with Chaucer, and finds the Old English of a thousand years ago essentially a foreign language. The differences are not confined to vocabulary. Between the late Middle Ages and the early modern period, the long vowels of English underwent a series of linked shifts, known as the Great Vowel Shift, which largely explains why English spelling, fixed in part before the process was complete, so often seems to misrepresent pronunciation. Meanings drift as well: 'nice' once meant something closer to 'foolish', and 'meat' could refer to food in general rather than specifically to flesh. Grammar, too, is reshaped. Old English signalled the role of a noun in a sentence by altering its ending; most of these endings have since disappeared, and English now relies far more heavily on word order to indicate who did what to whom.",
+            "One of the most consequential discoveries of nineteenth-century scholarship was that sound change is, to a striking degree, regular. When a sound changes in a particular phonetic environment, it tends to change in all words where that environment occurs, not merely in a few. It was this regularity that made it possible to compare related languages systematically. The consistent correspondence between a 'p' at the start of many Latin words and an 'f' at the start of their English counterparts (pater and father, piscis and fish, pes and foot) could not plausibly be a matter of chance. By working backwards from such correspondences, linguists were able to reconstruct features of ancestral languages for which no written records survive, including the common ancestor of most European and many South Asian languages.",
+            "Some of the early scholars went further, insisting that sound laws operate without exception, in the manner of physical laws. That position now appears too strong. Studies of changes in progress suggest that a new pronunciation often spreads gradually through the vocabulary, affecting some words before others, and that a change may stall before it has run its course, leaving a scattering of irregular forms behind. Moreover, the regularity that does exist is a description of outcomes rather than an explanation of causes. To observe that a sound changed is not to say why it changed when it did, in the community where it did, and not elsewhere. This question has most occupied linguists in recent decades.",
+            "One long-standing answer locates the source of change in the way children acquire language. According to the linguist Helen Marsh, children do not inherit their parents' grammar directly; they construct their own from the speech they hear, and where that speech is ambiguous, they may arrive at a slightly different analysis from the one their elders hold. An often-cited example is the reinterpretation of 'a napron' as 'an apron', which occurred centuries ago. Marsh argues that small reanalyses of this kind, repeated across a generation, account for many grammatical changes. Critics such as David Okafor point out that the most conspicuous innovations are typically led not by young children but by adolescents and young adults. For Okafor, the decisive arena is social: speakers, often without conscious intention, adopt features that signal membership of a group they identify with, and a variant that begins as a local marker may spread as its social meaning changes.",
+            "Ruth Lindqvist emphasises instead the competing pressures that bear on every act of communication. Speakers, she suggests, tend to minimise effort, which encourages the shortening and blurring of frequently used words and phrases, as when 'going to' is reduced to 'gonna'. Listeners, however, need to distinguish one word from another, and when erosion threatens to obliterate important distinctions, speakers may compensate, for example by recruiting a separate word to carry the meaning that a worn-down ending once expressed. Language change, on this account, is a perpetual negotiation between ease and clarity, and Lindqvist maintains that it has no fixed direction: a language may become simpler in one respect while growing more complex in another.",
+            "Peter Hale, drawing on an analogy that has become familiar in the field, asks how changes that nobody intends can nonetheless take place. A path worn across a lawn is planned by no single walker, yet the accumulation of countless individual short cuts produces a pattern that none of them set out to create. Speakers, in Hale's view, are pursuing immediate goals, such as being understood, being liked or sounding appropriate, and the large-scale changes that historians record are a by-product of those goals rather than their aim. This, he argues, is why the efforts of academies and style guides to halt particular changes have seldom succeeded: they address the outcome while ignoring the innumerable motives from which it emerges.",
+            "These accounts are less incompatible than their proponents sometimes imply. Each of these mechanisms may prove decisive in different cases, and it would be surprising if a phenomenon as varied as language change had a single cause. Contact between communities adds a further dimension: the vast influx of French vocabulary into English after the Norman Conquest is a reminder that languages are not sealed systems. What the various explanations share is the recognition that change arises from the ordinary activity of speakers rather than from carelessness. A language that had stopped changing would be one that nobody spoke any longer."
+          ],
+          "groups": [
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "People who complain about linguistic decline are generally unaware that similar complaints were made in the past.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer says that such complaints 'are themselves very old', but says nothing about whether today's critics know this. The statement adds an idea about awareness that the passage does not address."
+                },
+                {
+                  "prompt": "Usages that were once criticised have often come to be regarded as correct.",
+                  "answer": "Yes",
+                  "evidence": "forms once condemned as corruptions have frequently become the standard usage defended by later generations of critics",
+                  "explanation": "'Criticised' paraphrases 'condemned as corruptions'; 'often come to be regarded as correct' = 'frequently become the standard usage'."
+                },
+                {
+                  "prompt": "Research has confirmed the early view that sound laws admit no exceptions.",
+                  "answer": "No",
+                  "evidence": "That position now appears too strong.",
+                  "explanation": "The early scholars insisted 'that sound laws operate without exception', but the writer says this 'now appears too strong', citing changes that stall and leave 'irregular forms behind'. This contradicts 'confirmed'."
+                },
+                {
+                  "prompt": "The Norman Conquest also brought about major changes in English grammar.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer mentions the Norman Conquest only in connection with 'French vocabulary'. The loss of noun endings is discussed in paragraph B, but it is never linked to the Conquest."
+                },
+                {
+                  "prompt": "It is unlikely that any one theory can account for every instance of language change.",
+                  "answer": "Yes",
+                  "evidence": "it would be surprising if a phenomenon as varied as language change had a single cause",
+                  "explanation": "'It is unlikely' paraphrases 'it would be surprising'; 'any one theory can account for every instance' corresponds to the idea of 'a single cause'."
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of linguists below. Match each statement with the correct linguist, A–D. NB You may use any letter more than once.",
+              "options": [
+                "A  Helen Marsh",
+                "B  David Okafor",
+                "C  Ruth Lindqvist",
+                "D  Peter Hale"
+              ],
+              "questions": [
+                {
+                  "prompt": "Uncertainty in the language that learners are exposed to can lead them to interpret its structure in a new way.",
+                  "answer": "A  Helen Marsh",
+                  "evidence": "where that speech is ambiguous, they may arrive at a slightly different analysis from the one their elders hold",
+                  "explanation": "'Uncertainty' = 'ambiguous'; 'interpret its structure in a new way' = 'arrive at a slightly different analysis'. This is Marsh's account of how children construct their own grammar."
+                },
+                {
+                  "prompt": "Speakers may take up particular features as a way of showing that they belong to a certain community.",
+                  "answer": "B  David Okafor",
+                  "evidence": "adopt features that signal membership of a group they identify with",
+                  "explanation": "'Take up' = 'adopt'; 'showing that they belong to a certain community' = 'signal membership of a group'."
+                },
+                {
+                  "prompt": "Language change does not move consistently towards either greater or lesser complexity.",
+                  "answer": "C  Ruth Lindqvist",
+                  "evidence": "a language may become simpler in one respect while growing more complex in another",
+                  "explanation": "Lindqvist 'maintains that it has no fixed direction', which the statement paraphrases as not moving 'consistently' one way or the other."
+                },
+                {
+                  "prompt": "Attempts to prevent specific changes have generally failed because they overlook the reasons why individuals speak as they do.",
+                  "answer": "D  Peter Hale",
+                  "evidence": "they address the outcome while ignoring the innumerable motives from which it emerges",
+                  "explanation": "'Generally failed' = 'have seldom succeeded'; 'overlook the reasons' = 'ignoring the innumerable motives'."
+                },
+                {
+                  "prompt": "The loss of a grammatical marker may prompt speakers to introduce a substitute for it.",
+                  "answer": "C  Ruth Lindqvist",
+                  "evidence": "speakers may compensate, for example by recruiting a separate word to carry the meaning that a worn-down ending once expressed",
+                  "explanation": "'Introduce a substitute' paraphrases 'recruiting a separate word to carry the meaning'; 'grammatical marker' = 'ending'. Marsh (A) also discusses grammar, but she explains change through children's reanalysis, not through compensation."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Since most of the noun endings of Old English have been lost, modern English depends much more on ______ to show the grammatical roles of words.",
+                  "answer": "word order",
+                  "accept": [
+                    "word order"
+                  ],
+                  "evidence": "English now relies far more heavily on word order to indicate who did what to whom",
+                  "explanation": "'Depends much more on' paraphrases 'relies far more heavily on'; 'show the grammatical roles' = 'indicate who did what to whom'."
+                },
+                {
+                  "prompt": "Because sound change is largely regular, linguists have been able to recover features of ______ that left no written evidence.",
+                  "answer": "ancestral languages",
+                  "accept": [
+                    "ancestral languages"
+                  ],
+                  "evidence": "linguists were able to reconstruct features of ancestral languages for which no written records survive",
+                  "explanation": "'Recover' paraphrases 'reconstruct'; 'left no written evidence' = 'for which no written records survive'."
+                },
+                {
+                  "prompt": "However, observation of changes still under way indicates that a new pronunciation frequently moves step by step through the ______ of a language.",
+                  "answer": "vocabulary",
+                  "accept": [
+                    "vocabulary",
+                    "the vocabulary"
+                  ],
+                  "evidence": "a new pronunciation often spreads gradually through the vocabulary",
+                  "explanation": "'Changes still under way' = 'changes in progress'; 'moves step by step' = 'spreads gradually'."
+                },
+                {
+                  "prompt": "A change may also ______ before reaching completion, so that some irregular forms remain.",
+                  "answer": "stall",
+                  "accept": [
+                    "stall"
+                  ],
+                  "evidence": "a change may stall before it has run its course, leaving a scattering of irregular forms behind",
+                  "explanation": "'Before reaching completion' paraphrases 'before it has run its course'; 'some irregular forms remain' = 'leaving a scattering of irregular forms behind'."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

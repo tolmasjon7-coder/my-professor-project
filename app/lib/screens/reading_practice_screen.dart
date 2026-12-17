@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
 import '../data/progress_store.dart';
+import '../data/test_session.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -16,9 +17,20 @@ import 'vocabulary_screen.dart';
 /// a question navigator, vocabulary help in the passage, automatic marking,
 /// explanations and evidence highlighted in the passage.
 class ReadingPracticeScreen extends StatefulWidget {
-  const ReadingPracticeScreen({super.key, required this.passage});
+  const ReadingPracticeScreen({
+    super.key,
+    required this.passage,
+    this.session,
+    this.part = 0,
+  });
 
   final Passage passage;
+
+  /// Set when the passage is part [part] of a full test: the test's shared
+  /// 60-minute timer is used, answers are kept in the session and marking
+  /// happens only when the whole test is submitted.
+  final TestSession? session;
+  final int part;
 
   @override
   State<ReadingPracticeScreen> createState() => _ReadingPracticeScreenState();
@@ -41,11 +53,18 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
   static const timeLimit = Duration(minutes: 20);
   static const _wideBreakpoint = 900.0;
 
-  final Map<int, String> _answers = {};
+  late final Map<int, String> _answers =
+      widget.session?.answers[widget.part] ?? {};
   final Map<int, TextEditingController> _gapControllers = {};
-  bool _checked = false;
+  late bool _checked = widget.session?.submitted ?? false;
   int _round = 0;
-  final _stopwatch = Stopwatch()..start();
+  late final Stopwatch _stopwatch =
+      widget.session?.stopwatch ?? (Stopwatch()..start());
+
+  TestSession? get _session => widget.session;
+  bool get _inTest => _session != null;
+  int get _offset => _session?.offsetOf(widget.part) ?? 0;
+  Duration get _limit => _inTest ? ReadingTest.timeLimit : timeLimit;
   Timer? _ticker;
 
   late final TabController _tabs = TabController(length: 2, vsync: this);
@@ -63,8 +82,16 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
   @override
   void initState() {
     super.initState();
+    _session?.start();
     _ticker = Timer.periodic(const Duration(seconds: 1), (_) {
-      if (mounted && !_checked) setState(() {});
+      if (!mounted || _checked) return;
+      final s = _session;
+      if (s != null && s.timeUp) {
+        s.submit();
+        Navigator.of(context).pop();
+        return;
+      }
+      setState(() {});
     });
   }
 
@@ -332,10 +359,10 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final elapsed = _stopwatch.elapsed;
-    final remaining = timeLimit - elapsed;
+    final remaining = _limit - elapsed;
     final over = remaining.isNegative;
     final timeBar = LinearProgressIndicator(
-      value: (elapsed.inMilliseconds / timeLimit.inMilliseconds).clamp(0.0, 1.0),
+      value: (elapsed.inMilliseconds / _limit.inMilliseconds).clamp(0.0, 1.0),
       minHeight: 3,
       borderRadius: BorderRadius.zero,
       color: over ? theme.colorScheme.error : AppColors.accent,
@@ -355,7 +382,12 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
       const ZoomButton(),
       const SizedBox(width: 8),
     ];
-    final title = Text(p.title, maxLines: 1, overflow: TextOverflow.ellipsis);
+    final title = Text(
+        _inTest
+            ? 'Passage ${widget.part + 1} of ${_session!.test.passages.length}'
+            : p.title,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis);
 
     if (_wide) {
       return Scaffold(
@@ -625,7 +657,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
                               theme.colorScheme.onSurfaceVariant);
                   return Semantics(
                     button: true,
-                    label: 'Go to question ${i + 1}',
+                    label: 'Go to question ${_offset + i + 1}',
                     excludeSemantics: true,
                     child: InkResponse(
                       onTap: () => _reveal(_questionKeys[i], tab: 1),
@@ -639,7 +671,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
                           shape: BoxShape.circle,
                           border: Border.all(color: border, width: 1.4),
                         ),
-                        child: Text('${i + 1}',
+                        child: Text('${_offset + i + 1}',
                             style: theme.textTheme.labelLarge?.copyWith(
                                 color: fg, fontWeight: FontWeight.w700)),
                       ),
@@ -656,7 +688,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
 
   Widget _questionsView(BuildContext context) {
     final children = <Widget>[];
-    if (_checked) children.addAll(_results(context));
+    if (_checked && !_inTest) children.addAll(_results(context));
 
     var number = 0;
     for (final g in p.groups) {
@@ -665,7 +697,9 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
     }
 
     children.add(const SizedBox(height: 10));
-    if (!_checked) {
+    if (_inTest) {
+      children.add(_testButtons(context));
+    } else if (!_checked) {
       children.add(SizedBox(
         width: double.infinity,
         child: FilledButton.icon(
@@ -716,6 +750,79 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
         ),
       ],
     );
+  }
+
+  // ---- Full test mode ------------------------------------------------------
+
+  Widget _testButtons(BuildContext context) {
+    final s = _session!;
+    final last = widget.part == s.test.passages.length - 1;
+    if (_checked) {
+      return FilledButton.icon(
+        onPressed: () => Navigator.of(context).pop(),
+        icon: const Icon(Icons.arrow_back_rounded),
+        label: const Text('Back to test results'),
+      );
+    }
+    void open(int part) => Navigator.of(context).pushReplacement(
+          MaterialPageRoute(
+            builder: (_) => ReadingPracticeScreen(
+              passage: s.test.passages[part],
+              session: s,
+              part: part,
+            ),
+          ),
+        );
+    return Row(
+      children: [
+        if (widget.part > 0) ...[
+          Expanded(
+            child: OutlinedButton.icon(
+              onPressed: () => open(widget.part - 1),
+              icon: const Icon(Icons.arrow_back_rounded),
+              label: const Text('Previous'),
+            ),
+          ),
+          const SizedBox(width: 10),
+        ],
+        Expanded(
+          flex: 2,
+          child: FilledButton.icon(
+            onPressed: last ? _finishTest : () => open(widget.part + 1),
+            icon: Icon(last ? Icons.flag_rounded : Icons.arrow_forward_rounded),
+            label: Text(last ? 'Finish test' : 'Next: Passage ${widget.part + 2}'),
+          ),
+        ),
+      ],
+    );
+  }
+
+  Future<void> _finishTest() async {
+    final s = _session!;
+    final missing = s.total - s.answered;
+    final go = await showDialog<bool>(
+      context: context,
+      builder: (dialog) => AlertDialog(
+        title: const Text('Finish the test?'),
+        content: Text(missing > 0
+            ? 'You have $missing unanswered question${missing == 1 ? '' : 's'} '
+                'in the whole test. You cannot change answers after finishing.'
+            : 'You cannot change your answers after finishing.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialog).pop(false),
+            child: const Text('Keep working'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(dialog).pop(true),
+            child: const Text('Finish test'),
+          ),
+        ],
+      ),
+    );
+    if (go != true || !mounted) return;
+    s.submit();
+    Navigator.of(context).pop();
   }
 
   List<Widget> _results(BuildContext context) {
@@ -849,8 +956,8 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
 
   Widget _groupCard(BuildContext context, QuestionGroup g, int start) {
     final theme = Theme.of(context);
-    final first = start + 1;
-    final last = start + g.questions.length;
+    final first = _offset + start + 1;
+    final last = _offset + start + g.questions.length;
     return AppCard(
       padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
       child: Column(
@@ -983,7 +1090,8 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
         ),
       GroupType.gap => TextField(
           controller:
-              _gapControllers.putIfAbsent(i, () => TextEditingController()),
+              _gapControllers.putIfAbsent(
+                  i, () => TextEditingController(text: _answers[i] ?? '')),
           enabled: !_checked,
           autocorrect: false,
           decoration: InputDecoration(

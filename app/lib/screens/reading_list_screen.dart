@@ -6,27 +6,33 @@ import '../theme.dart';
 import '../widgets/common.dart';
 import 'reading_practice_screen.dart';
 
+/// All practice passages, grouped by level from Band 6–7 to Band 8–9.
 class ReadingListScreen extends StatelessWidget {
   const ReadingListScreen({super.key});
 
-  static const _tips = {
-    1: [
-      'Spend about 20 minutes on each passage: 3–4 minutes skimming, the rest on the questions.',
+  /// Advice that holds for every passage.
+  static const _generalTips = [
+    'Spend about 20 minutes on each passage: 3–4 minutes skimming, the rest on the questions.',
+    'Answers almost always use paraphrases, not the same words as the passage.',
+    'Never use your background knowledge: only the passage counts.',
+    'In a full test, aim to finish all 40 questions in 55 minutes to leave time for checking spelling.',
+  ];
+
+  /// What to focus on at each level.
+  static const _levelTips = {
+    Stage.s1: [
       'TRUE / FALSE / NOT GIVEN: FALSE means the passage says the opposite; NOT GIVEN means it says nothing about it.',
       'Matching headings: read the first and last sentences of each paragraph and look for its MAIN idea, not a detail.',
-      'Answers almost always use paraphrases, not the same words as the passage.',
     ],
-    2: [
+    Stage.s2: [
       'YES / NO / NOT GIVEN tests the writer\'s opinions, not facts. Look for evaluative words (convincing, flawed, regrettably).',
       'Watch hedging (may, appears, remains a subject of debate) – it often decides between TRUE and NOT GIVEN.',
       'Summary completion: decide the word class needed (noun, adjective, verb) before searching.',
-      'Never use your background knowledge: only the passage counts.',
     ],
-    3: [
+    Stage.s3: [
       'Distractors repeat passage words but change the meaning – match ideas, not words.',
       'In "writer\'s purpose / attitude" questions, reject options that are too extreme or only partly true.',
       'Separate NO (the writer disagrees) from NOT GIVEN (the writer does not say) with total precision.',
-      'Aim to finish all 40 questions in 55 minutes to leave time for checking spelling.',
     ],
   };
 
@@ -36,49 +42,106 @@ class ReadingListScreen extends StatelessWidget {
     return ListenableBuilder(
       listenable: scope.progress,
       builder: (context, _) {
-        final stage = scope.progress.stage;
-        final passages = scope.content.passagesFor(stage);
-        final theme = Theme.of(context);
-        final done =
-            passages.where((p) => scope.progress.bestScore(p.id) != null).length;
+        final progress = scope.progress;
+        final byLevel = {
+          for (final s in Stage.values) s: <Passage>[],
+        };
+        for (final p in scope.content.passages) {
+          byLevel[Stage.fromNumber(p.stage)]!.add(p);
+        }
+        final total = scope.content.passages.length;
+        final done = scope.content.passages
+            .where((p) => progress.bestScore(p.id) != null)
+            .length;
+        var index = 0;
         return SectionPage(
           title: 'Reading',
           subtitle: 'IELTS Academic · 60 min · 40 questions',
           children: [
-            AppCard(
-              color: AppColors.lilac,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Row(
-                    children: [
-                      const IconBubble(
-                        icon: Icons.lightbulb_rounded,
-                        color: Color(0xFF7B61C9),
-                        background: Colors.white,
-                        size: 40,
-                      ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: Text('Strategy for Band ${stage.short}',
-                            style: theme.textTheme.titleMedium),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 10),
-                  Bullets(_tips[stage.number]!,
-                      icon: Icons.arrow_right_alt_rounded),
-                ],
-              ),
+            _TipsCard(
+              title: 'Reading strategy',
+              subtitle: '$done of ${plural(total, 'passage')} done · '
+                  'from Band 6–7 to Band 8–9',
+              tips: _generalTips,
             ),
-            SectionTitle('Passages',
-                subtitle: '$done of ${plural(passages.length, 'passage')} done'
-                    ' · about 20 minutes each'),
-            for (var i = 0; i < passages.length; i++)
-              _PassageCard(passage: passages[i], index: i + 1),
+            if (total == 0) const Text('No passages yet.'),
+            for (final entry in byLevel.entries)
+              if (entry.value.isNotEmpty) ...[
+                SectionTitle(
+                  entry.key.long,
+                  subtitle: '${plural(entry.value.length, 'passage')} · '
+                      '${entry.value.where((p) => progress.bestScore(p.id) != null).length}'
+                      ' done · about 20 minutes each',
+                ),
+                _TipsCard(
+                  title: 'Focus at Band ${entry.key.short}',
+                  tips: _levelTips[entry.key]!,
+                  compact: true,
+                ),
+                for (final p in entry.value)
+                  _PassageCard(passage: p, index: ++index),
+              ],
           ],
         );
       },
+    );
+  }
+}
+
+class _TipsCard extends StatelessWidget {
+  const _TipsCard({
+    required this.title,
+    required this.tips,
+    this.subtitle,
+    this.compact = false,
+  });
+
+  final String title;
+  final String? subtitle;
+  final List<String> tips;
+  final bool compact;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return AppCard(
+      color: AppColors.lilac,
+      padding: EdgeInsets.all(compact ? 14 : 18),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              IconBubble(
+                icon: compact
+                    ? Icons.center_focus_strong_rounded
+                    : Icons.lightbulb_rounded,
+                color: Accents.lilac.$1,
+                background: Colors.white,
+                size: compact ? 32 : 40,
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(title,
+                        style: compact
+                            ? theme.textTheme.titleSmall
+                            : theme.textTheme.titleMedium),
+                    if (subtitle != null)
+                      Text(subtitle!,
+                          style: theme.textTheme.bodySmall?.copyWith(
+                              color: theme.colorScheme.onSurfaceVariant)),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          SizedBox(height: compact ? 6 : 10),
+          Bullets(tips, icon: Icons.arrow_right_alt_rounded),
+        ],
+      ),
     );
   }
 }

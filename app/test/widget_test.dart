@@ -3,12 +3,15 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:english_with_me/data/content_repository.dart';
+import 'package:english_with_me/data/course.dart';
 import 'package:english_with_me/data/progress_store.dart';
 import 'package:english_with_me/data/quiz_generator.dart';
 import 'package:english_with_me/main.dart';
 import 'package:english_with_me/screens/app_shell.dart';
 import 'package:english_with_me/screens/exercise_screen.dart';
+import 'package:english_with_me/screens/day_screen.dart';
 import 'package:english_with_me/screens/flashcards_screen.dart';
+import 'package:english_with_me/screens/full_test_screen.dart';
 import 'package:english_with_me/screens/lesson_screen.dart';
 import 'package:english_with_me/screens/reading_list_screen.dart';
 import 'package:english_with_me/screens/reading_practice_screen.dart';
@@ -39,6 +42,7 @@ ContentRepository _content() => ContentRepository.fromJson(
       vocabulary: _folder('vocabulary'),
       reading: _folder('reading'),
       writing: _folder('writing'),
+      tests: _folder('tests'),
     );
 
 void main() {
@@ -227,6 +231,141 @@ void main() {
     });
   });
 
+  group('course', () {
+    final content = _content();
+    final course = content.course;
+
+    test('84 days with a checkpoint on day 7 and a gate on day 14 of each block',
+        () {
+      expect(course.days, hasLength(Course.totalDays));
+      expect(course.gates, hasLength(6));
+      for (final d in course.days) {
+        final inBlock = (d.number - 1) % 14 + 1;
+        expect(d.kind,
+            inBlock == 14 ? DayKind.gate : inBlock == 7 ? DayKind.checkpoint : DayKind.study,
+            reason: 'day ${d.number}');
+        expect(d.steps, isNotEmpty, reason: 'day ${d.number}');
+      }
+      expect([for (final g in course.gates) g.band],
+          [6.5, 7.0, 7.5, 8.0, 8.5, 9.0]);
+      expect([for (final g in course.gates) g.readingMin],
+          [27, 30, 33, 35, 37, 39]);
+    });
+
+    test('every lesson, exercise set and passage is used exactly once', () {
+      List<String> ids(StepKind k) => [
+            for (final d in course.days)
+              for (final s in d.steps)
+                if (s.kind == k) s.id!,
+          ];
+      expect(ids(StepKind.lesson)..sort(),
+          [for (final l in content.lessons) l.id]..sort());
+      expect(ids(StepKind.exercise)..sort(),
+          [for (final x in content.exercises) x.id]..sort());
+      expect(ids(StepKind.passage)..sort(),
+          [for (final p in content.passages) p.id]..sort());
+    });
+
+    test('difficulty rises through the course', () {
+      for (final d in course.days) {
+        final stage = d.block ~/ 2 + 1;
+        for (final s in d.steps) {
+          if (s.kind == StepKind.passage) {
+            expect(content.passageById(s.id!)!.stage, stage);
+          }
+          if (s.kind == StepKind.lesson) {
+            expect(content.lessonById(s.id!)!.stage, stage);
+          }
+        }
+        for (final w in d.newWords) {
+          expect(w.stage, stage);
+        }
+      }
+      final keys = [for (final w in course.courseWords) w.key];
+      expect(keys.toSet(), hasLength(keys.length));
+      final targets = [for (final g in course.gates) g.wordsMin];
+      for (var i = 1; i < targets.length; i++) {
+        expect(targets[i], greaterThan(targets[i - 1]));
+      }
+    });
+
+    test('full tests have 3 passages and 40 questions', () {
+      expect(content.tests.length, greaterThanOrEqualTo(8));
+      for (final t in content.tests) {
+        expect(t.passages, hasLength(3), reason: t.id);
+        expect(t.questionCount, 40, reason: t.id);
+      }
+    });
+
+    test('days unlock in order and a gate needs two good tests', () async {
+      SharedPreferences.setMockInitialValues({});
+      final p = await ProgressStore.load();
+      expect(course.currentDay(p).number, 1);
+      expect(course.dayUnlocked(course.day(2), p), isFalse);
+
+      // Finish the whole first block apart from the tests.
+      Future<void> finishStudy(CourseDay d) async {
+        for (final s in d.steps) {
+          switch (s.kind) {
+            case StepKind.words:
+              for (final w in s.words) {
+                for (var i = 0; i < 4; i++) {
+                  await p.grade(w, ReviewGrade.good);
+                }
+              }
+            case StepKind.lesson:
+              await p.markLessonDone(s.id!);
+            case StepKind.exercise:
+              final x = content.exerciseById(s.id!)!;
+              await p.saveExerciseScore(x.id, x.items.length, x.items.length);
+            case StepKind.passage:
+              await p.saveReadingScore(s.id!, 10, 13);
+            case StepKind.review || StepKind.mistakes:
+              await p.setCourseFlag(Course.flagKey(d.number, s.kind));
+            case StepKind.test:
+              break;
+          }
+        }
+      }
+
+      for (final d in course.daysOfBlock(0)) {
+        await finishStudy(d);
+      }
+      expect(course.currentDay(p).number, 7);
+      final first = course.nextTest(content, 0, p)!;
+      expect(first.id, content.tests[0].id);
+      await p.saveTestAttempt(first.id, 0, 25, 40); // below 27
+      expect(course.currentDay(p).number, 14);
+      final second = course.nextTest(content, 0, p)!;
+      expect(second.id, content.tests[1].id);
+      await p.saveTestAttempt(second.id, 0, 30, 40);
+
+      var status = course.gateStatus(course.gates[0], p);
+      expect(status.conditions[0].met, isFalse); // 25 and 30: not two in a row
+      expect(status.conditions[1].met, isTrue);
+      expect(status.conditions[2].met, isTrue);
+      expect(await course.refreshGates(p), isEmpty);
+      expect(course.dayUnlocked(course.day(15), p), isFalse);
+
+      // A retake uses a test no later block needs.
+      final retake = course.nextTest(content, 0, p)!;
+      // With no spare test left it reuses the one taken longest ago, never
+      // a test that a later block still needs.
+      expect(retake.id, content.tests.length > 12
+          ? content.tests[12].id
+          : content.tests[0].id);
+      await p.saveTestAttempt(retake.id, 0, 28, 40);
+      status = course.gateStatus(course.gates[0], p);
+      expect(status.allMet, isTrue);
+      final newly = await course.refreshGates(p);
+      expect([for (final g in newly) g.index], [0]);
+      expect(p.gatePassed(0), isTrue);
+      expect(course.currentBand(p), 6.5);
+      expect(course.currentDay(p).number, 15);
+      expect(course.dayUnlocked(course.day(15), p), isTrue);
+    });
+  });
+
   test('academic reading band table', () {
     expect(academicReadingBand(40), 9.0);
     expect(academicReadingBand(30), 7.0);
@@ -249,7 +388,7 @@ void main() {
 
   testWidgets('phone: bottom bar opens every section', (tester) async {
     final progress = await startApp(tester, const Size(400, 860));
-    expect(find.text('English with me'), findsOneWidget);
+    expect(find.text('Band 6 → 9 course'), findsOneWidget);
 
     final headers = {
       AppTab.reading: 'Reading',
@@ -285,14 +424,24 @@ void main() {
     await tester.tap(find.byType(BackButton).last);
     await tester.pumpAndSettle();
 
-    // The stage can be changed from the page header.
-    await tester.tap(find.byIcon(AppTab.home.icon));
+    // The course tab opens today's plan.
+    await tester.tap(find.byIcon(AppTab.course.icon));
+    await tester.pumpAndSettle();
+    expect(find.text('Band 6 → 9 course'), findsOneWidget);
+    await tester.tap(find.textContaining('Start day 1'));
+    await tester.pumpAndSettle();
+    expect(find.byType(DayScreen), findsOneWidget);
+    expect(find.text("Today's plan"), findsOneWidget);
+    await tester.tap(find.byType(BackButton).last);
+    await tester.pumpAndSettle();
+
+    // The band chip in a page header leads back to the course.
+    await tester.tap(find.byIcon(AppTab.words.icon));
     await tester.pumpAndSettle();
     await tester.tap(find.byType(StageChip).first);
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Band 8 → 9'));
-    await tester.pumpAndSettle();
-    expect(progress.stage, Stage.s3);
+    expect(find.text('Band 6 → 9 course'), findsOneWidget);
+    expect(progress.testAttempts, isEmpty);
   });
 
   testWidgets('desktop: sidebar and home tiles switch sections',
@@ -300,7 +449,8 @@ void main() {
     await startApp(tester, const Size(1366, 900));
     expect(find.text('MENU'), findsOneWidget);
 
-    await tester.tap(find.text('Vocabulary'));
+    expect(find.text('Band 6 → 9 course'), findsOneWidget);
+    await tester.tap(find.text('Words').first);
     await tester.pumpAndSettle();
     expect(find.text('Words & collocations for Academic writing'),
         findsOneWidget);
@@ -316,6 +466,48 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Words & collocations for Academic writing'),
         findsOneWidget);
+  });
+
+  testWidgets('full test: start, answer, finish and see the band',
+      (tester) async {
+    final progress = await startApp(tester, const Size(1366, 900));
+    final content = _content();
+    final test = content.tests.first;
+    final nav = tester.state<NavigatorState>(find.byType(Navigator).first);
+    nav.push(MaterialPageRoute(
+        builder: (_) =>
+            FullTestScreen(test: test, block: 0, purpose: 'Checkpoint')));
+    await tester.pumpAndSettle();
+    expect(find.text('Exam rules'), findsOneWidget);
+    await tester.tap(find.text('Start the test'));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.text('Passage 1 of 3'), findsOneWidget);
+    expect(find.textContaining('Questions 1–'), findsWidgets);
+    await tester.ensureVisible(find.text('Next: Passage 2'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Next: Passage 2'));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.text('Passage 2 of 3'), findsOneWidget);
+    // Question numbers continue from passage 1.
+    final p1 = test.passages.first.questions.length;
+    expect(find.textContaining('Questions ${p1 + 1}–'), findsWidgets);
+    await tester.ensureVisible(find.text('Next: Passage 3'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Next: Passage 3'));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    await tester.ensureVisible(find.text('Finish test'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Finish test'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Finish test').last);
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 2));
+    expect(find.text('Review your answers'), findsOneWidget);
+    expect(progress.testAttempts, hasLength(1));
+    expect(progress.testAttempts.first.testId, test.id);
   });
 
   test('zoom steps and limits', () {
@@ -366,7 +558,7 @@ void main() {
     final mq = MediaQuery.of(tester.element(find.byType(AppShell)));
     expect(mq.size.width, greaterThanOrEqualTo(AppZoom.minLayoutWidth - 0.01));
     expect(mq.textScaler.scale(10), greaterThan(10));
-    for (final t in [...AppTab.values.skip(1), AppTab.home]) {
+    for (final t in [...AppTab.values.skip(1), AppTab.course]) {
       await tester.tap(find.byIcon(t.icon).hitTestable().first);
       await tester.pumpAndSettle();
     }

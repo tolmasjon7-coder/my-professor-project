@@ -1,0 +1,428 @@
+{
+  "tests": [
+    {
+      "id": "t01",
+      "title": "Full Reading Test 1",
+      "passages": [
+        {
+          "id": "t01-p1-tea",
+          "stage": 1,
+          "title": "From Mountain Shrub to Global Drink: The Spread of Tea",
+          "topic": "History",
+          "skill": "True / False / Not Given, matching information and sentence completion",
+          "paragraphs": [
+            "After water, tea is often said to be the most widely consumed drink on Earth, yet every cup comes from the leaves of a single species of evergreen shrub, Camellia sinensis. The plant is believed to have originated in the hilly borderlands where present-day south-western China meets north-eastern India and northern Myanmar. A well-known Chinese legend attributes the discovery of tea to an ancient emperor who noticed that a few leaves had drifted into a pot of water he was boiling. The tale cannot be taken literally, but archaeological evidence indicates that tea was being consumed in China more than two thousand years ago, possibly valued at first chiefly as a medicine.",
+            "Over the following centuries, tea became part of daily life across China, and methods of preparation changed considerably. In the early period, the leaves were commonly steamed and pressed into hard cakes, which were then broken up and boiled, sometimes with salt or spices. In the eighth century, a scholar produced what is generally regarded as the first book devoted entirely to tea, offering detailed guidance on everything from cultivation to the choice of water and utensils. Later, it became fashionable to grind the leaves into a fine powder and whisk it with hot water in a bowl. Only from around the fourteenth century did the method most familiar today, steeping loose leaves in a pot, become the usual practice.",
+            "Tea reached Japan largely through religious connections. Buddhist monks who had studied in China brought back seeds and drinking customs, and in the monasteries tea was appreciated because it helped monks to remain alert through long hours of meditation. The powdered form, which eventually fell out of favour in China itself, survived in Japan and became the focus of an elaborate ceremony in which each movement of the host follows a strict sequence.",
+            "Elsewhere, tea travelled along trade routes. In south-western China, mountain trails carried bricks of compressed tea to Tibet, where they were exchanged for horses, and Tibetans developed their own way of drinking it, churned with butter and salt. Further north, camel caravans transported tea across Mongolia and Siberia to Russia, a journey that could last many months. These routes have even left their mark on language. Where tea arrived overland, its name usually resembles the Chinese word 'cha', which is why Russian, Persian, Turkish and Uzbek all use words close to 'chai'. Where it was first carried by sea from ports on China's south-eastern coast, the name tends to resemble 'te', the local form there, which explains the English 'tea' and the French 'thé'.",
+            "Western Europe received its tea by sea at the beginning of the seventeenth century, when Dutch and Portuguese merchants began shipping it from Asia. At first it was an expensive curiosity, sold by apothecaries as a remedy, and in Britain it was initially less popular than coffee. Its fortunes there improved after the Portuguese princess Catherine of Braganza married the English king in the 1660s; she is widely credited with making tea-drinking fashionable at court. Heavy taxation encouraged a vast illegal trade in the eighteenth century, and some historians estimate that smuggled tea exceeded legal imports. When the duty was sharply cut towards the end of the century, smuggling largely ceased to be worthwhile, and tea became affordable for ordinary households.",
+            "For most of this period, China was the only significant supplier, and British traders found that there was little they could offer in exchange except silver. In the nineteenth century, Britain therefore set out to grow tea within its own empire. A local variety of the tea plant was identified growing wild in Assam, in north-eastern India, and plantations were established there. A Scottish plant collector also travelled through China's tea districts in disguise, obtaining seeds and plants and recruiting experienced workers for India. Growing tea outside China proved harder than expected: many of the Chinese plants struggled in the hot, humid lowlands of Assam, where the native variety thrived, although they did better in cooler hill areas. Later in the century, planters in Ceylon, now Sri Lanka, switched to tea after a fungal disease devastated their coffee crops.",
+            "In the twentieth century, cultivation expanded further, particularly in East Africa, and Kenya is now among the world's leading exporters of black tea. The tea bag, which according to a popular account owes its existence to American customers who mistook small sample pouches for a brewing device, made preparation quicker and cleaner, and in some countries, including Britain, the great majority of tea is now sold in this form. Yet the industry still depends heavily on manual labour: in many producing regions, the leaves are picked by hand, much as they were centuries ago."
+          ],
+          "groups": [
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+              "questions": [
+                {
+                  "prompt": "The tea plant is thought to have first grown in an area that is now divided between more than one country.",
+                  "answer": "True",
+                  "evidence": "The plant is believed to have originated in the hilly borderlands where present-day south-western China meets north-eastern India and northern Myanmar.",
+                  "explanation": "'Is thought to have first grown' paraphrases 'is believed to have originated'. A borderland where China, India and Myanmar meet is, by definition, an area divided between several countries."
+                },
+                {
+                  "prompt": "In China, whisking powdered tea in a bowl became popular after the custom of steeping loose leaves.",
+                  "answer": "False",
+                  "evidence": "Only from around the fourteenth century did the method most familiar today, steeping loose leaves in a pot, become the usual practice.",
+                  "explanation": "The passage gives the order: cakes, then powder ('Later, it became fashionable to grind the leaves into a fine powder'), and 'only' after that loose leaves. So the powdered method came before steeping, not after it."
+                },
+                {
+                  "prompt": "Japanese monks drank tea partly because they believed it would help them to live longer.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The only reason given is that tea 'helped monks to remain alert through long hours of meditation'. Staying awake is not the same as living longer, and the passage says nothing about long life. Do not choose FALSE: the passage does not say that monks did NOT hold this belief."
+                },
+                {
+                  "prompt": "When tea first arrived in Britain, coffee was the more popular of the two drinks.",
+                  "answer": "True",
+                  "evidence": "in Britain it was initially less popular than coffee",
+                  "explanation": "'When tea first arrived' = 'initially'; if tea was 'less popular than coffee', then coffee was 'the more popular of the two'. This is the same fact seen from the other side."
+                },
+                {
+                  "prompt": "Catherine of Braganza brought a supply of tea with her when she came to England.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage says only that she 'is widely credited with making tea-drinking fashionable at court'. It does not say how she obtained tea or whether she brought any with her. This is a popular story, but it is not in the passage, so the answer is NOT GIVEN."
+                },
+                {
+                  "prompt": "The practice of picking tea leaves by hand has now largely disappeared.",
+                  "answer": "False",
+                  "evidence": "in many producing regions, the leaves are picked by hand, much as they were centuries ago",
+                  "explanation": "The passage says the industry 'still depends heavily on manual labour' and that leaves are still picked by hand in many regions. This contradicts the claim that hand-picking 'has largely disappeared'."
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Choose the correct letter, A–G. NB You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "questions": [
+                {
+                  "prompt": "a reference to an early written work on how to make and serve tea",
+                  "answer": "B",
+                  "evidence": "a scholar produced what is generally regarded as the first book devoted entirely to tea",
+                  "explanation": "'An early written work' paraphrases 'the first book devoted entirely to tea'; 'how to make and serve' reflects 'guidance on ... the choice of water and utensils'."
+                },
+                {
+                  "prompt": "an explanation of why the word for tea varies from one language to another",
+                  "answer": "D",
+                  "evidence": "These routes have even left their mark on language.",
+                  "explanation": "Paragraph D explains that the name resembles 'cha' where tea came overland and 'te' where it came by sea. The language point appears inside a paragraph about trade routes, so it is easy to miss when skimming."
+                },
+                {
+                  "prompt": "an example of an illness affecting one crop that led to the planting of another",
+                  "answer": "F",
+                  "evidence": "planters in Ceylon, now Sri Lanka, switched to tea after a fungal disease devastated their coffee crops",
+                  "explanation": "'An illness affecting one crop' = 'a fungal disease devastated their coffee crops'; 'led to the planting of another' = 'switched to tea'."
+                },
+                {
+                  "prompt": "a possible accidental origin of a modern way of selling tea",
+                  "answer": "G",
+                  "evidence": "according to a popular account owes its existence to American customers who mistook small sample pouches for a brewing device",
+                  "explanation": "'Accidental' reflects the customers' mistake ('mistook'); 'possible' reflects the hedge 'according to a popular account'. The 'modern way of selling tea' is the tea bag."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "In Japan, powdered tea became central to a formal ______ in which the host's actions follow a fixed order.",
+                  "answer": "ceremony",
+                  "evidence": "became the focus of an elaborate ceremony in which each movement of the host follows a strict sequence",
+                  "explanation": "'Became central to' paraphrases 'became the focus of'; 'the host's actions follow a fixed order' = 'each movement of the host follows a strict sequence'. 'Meditation' is a trap: it was the monks' practice, not the event centred on powdered tea.",
+                  "accept": [
+                    "ceremony",
+                    "elaborate ceremony"
+                  ]
+                },
+                {
+                  "prompt": "Compressed tea was taken to Tibet, where it was traded for ______.",
+                  "answer": "horses",
+                  "evidence": "mountain trails carried bricks of compressed tea to Tibet, where they were exchanged for horses",
+                  "explanation": "'Traded for' paraphrases 'exchanged for'. 'Butter' and 'salt' are wrong: they were added to the tea when it was drunk, not received in exchange for it.",
+                  "accept": [
+                    "horses"
+                  ]
+                },
+                {
+                  "prompt": "Before tea was grown in India, British merchants had to pay for Chinese tea mainly with ______.",
+                  "answer": "silver",
+                  "evidence": "British traders found that there was little they could offer in exchange except silver",
+                  "explanation": "'Had to pay ... mainly with' paraphrases 'there was little they could offer in exchange except'. The sentence describes the period when 'China was the only significant supplier', i.e. before Indian plantations existed.",
+                  "accept": [
+                    "silver"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t01-p2-light-pollution",
+          "stage": 2,
+          "title": "Losing the Dark: The Hidden Costs of Artificial Light",
+          "topic": "Environment",
+          "skill": "Matching headings, the writer's claims and summary completion",
+          "paragraphs": [
+            "For almost all of human history, the arrival of night meant genuine darkness, relieved only by the moon, the stars and the occasional flame. Within little more than a century, electric lighting has transformed that experience so thoroughly that a substantial proportion of humanity, including most people in Europe and North America, can no longer see the Milky Way from where they live. The term 'light pollution' covers several related phenomena: the diffuse glow that hangs over towns and cities, known as skyglow; glare from poorly designed lamps; and light trespass, in which illumination spills into places where it is neither wanted nor needed. Satellite observations suggest that the artificially lit area of the planet is still expanding. Astronomers were the first to complain, and for decades the issue was treated as their specialist grievance. That view now looks hopelessly narrow.",
+            "Many animals rely on natural light to find their way, and artificial light can lead them dangerously astray. Newly hatched sea turtles, emerging from nests on the beach at night, normally reach the sea by heading towards the brightest horizon, which on an undeveloped coast lies over the water. Where hotels and roads are illuminated, hatchlings may crawl inland instead, where many die from exhaustion, dehydration or predators. Birds that migrate at night face a comparable hazard. Brightly lit buildings, particularly in fog or low cloud, can draw them off course; some circle the lights until they are exhausted, while others collide with glass. In response, a number of cities now encourage the owners of tall buildings to switch off unnecessary lighting during the busiest migration periods.",
+            "Insects are perhaps the most conspicuous victims. Why moths whirl around street lamps is still not fully understood, but one recent explanation is that flying insects instinctively keep their backs turned towards the brightest part of their surroundings, a rule that works well under an open sky but sends them into confused circles around a lamp. Trapped insects may die of exhaustion or be picked off by predators, and while they circle they are neither feeding nor mating. Because many nocturnal insects are pollinators, there is concern that lighting may also reduce the pollination of some wild plants. Not every species loses out: certain fast-flying bats feed eagerly on the insects gathered around lamps, whereas slower species tend to avoid lit areas altogether. Whether light has contributed significantly to the widely reported decline in insect numbers is harder to establish. Some ecologists rank it alongside habitat loss and pesticides; others consider its role minor. The most plausible reading of the evidence is that it is unlikely to be the main cause, but that it is one pressure among several, and the one that could most easily be removed.",
+            "Light also serves as a clock and a calendar. Many organisms use the length of the day to time seasonal events such as flowering, breeding and migration, and artificial light can blur these signals. Trees growing close to street lamps have been observed to keep their leaves later into the autumn and, in some cases, to come into bud earlier in spring. In towns, certain songbirds begin singing earlier in the morning than their rural counterparts, and there is some evidence that urban populations may also start breeding earlier. Such shifts may seem trivial, but ecological relationships often depend on precise timing: a bird that lays its eggs before the caterpillars its chicks need have appeared, for example, may struggle to raise its young.",
+            "Humans are not exempt. Our internal body clock, which regulates sleep, hormone release and other functions over a roughly twenty-four-hour cycle, is reset each day mainly by light. Exposure to light in the evening suppresses the production of melatonin, a hormone that rises in darkness and helps to prepare the body for sleep, and light rich in blue wavelengths has a particularly strong effect. Research on night-shift workers has linked prolonged disruption of the body clock to a range of health problems. It is tempting to conclude that the glow from street lamps poses a serious threat to public health, but this goes beyond the evidence. Most people receive far more evening light from indoor lamps and screens than from outdoor lighting, and studies linking outdoor light at night to disease cannot easily rule out other features of urban life. The honest position, for now, is that outdoor light is a plausible but unproven contributor.",
+            "The rapid replacement of older street lamps with light-emitting diodes (LEDs) shows how good intentions can have unexpected consequences. LEDs use far less electricity, which is plainly welcome. Yet because light has become so cheap to produce, some places have simply installed more of it, and many early LED lamps gave off a harsh white light with a large blue component, the part of the spectrum that scatters most readily in the atmosphere and to which many animals are especially sensitive. None of this means that the technology should be abandoned. LEDs can easily be dimmed, fitted with shields that direct light downwards and tuned to warmer colours. Indeed, what distinguishes light pollution from almost every other kind is that it leaves no residue: unlike plastic in the ocean or carbon dioxide in the atmosphere, it vanishes the moment a switch is turned off. The obstacle is not technical; it is a matter of attention."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below. There are more headings than paragraphs.",
+              "options": [
+                "i  Efficient lighting: a mixed blessing that can be put right",
+                "ii  Natural guides to direction and how they are confused",
+                "iii  A problem wider than once assumed",
+                "iv  A risk to people that remains unconfirmed",
+                "v  The disruption of nature's timetable",
+                "vi  A fatal attraction with uncertain wider effects",
+                "vii  Why darker streets may be less safe",
+                "viii  The advantages of artificial light for wildlife",
+                "ix  Measuring the spread of light from space"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph A",
+                  "answer": "iii  A problem wider than once assumed",
+                  "evidence": "Astronomers were the first to complain, and for decades the issue was treated as their specialist grievance. That view now looks hopelessly narrow.",
+                  "explanation": "The paragraph builds to the point that light pollution is not just an astronomers' issue: 'wider than once assumed' paraphrases 'that view now looks hopelessly narrow'. Heading ix is a trap: satellites are mentioned in only one sentence, which is a detail, not the main idea."
+                },
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "ii  Natural guides to direction and how they are confused",
+                  "evidence": "Many animals rely on natural light to find their way, and artificial light can lead them dangerously astray.",
+                  "explanation": "'Natural guides to direction' = 'natural light to find their way'; 'confused' = 'lead them ... astray'. Both examples, turtles and migrating birds, are about losing direction."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "vi  A fatal attraction with uncertain wider effects",
+                  "evidence": "Whether light has contributed significantly to the widely reported decline in insect numbers is harder to establish.",
+                  "explanation": "'Fatal attraction' describes insects drawn to lamps where they 'die of exhaustion or be picked off by predators'; 'uncertain wider effects' matches the doubt about pollination and insect decline. Heading viii is a near miss: the bats that benefit are only one detail, and the paragraph is mainly about harm."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "v  The disruption of nature's timetable",
+                  "evidence": "Light also serves as a clock and a calendar.",
+                  "explanation": "'Nature's timetable' paraphrases 'a clock and a calendar'; 'disruption' reflects 'artificial light can blur these signals'. The examples (leaves, budding, singing, breeding) are all about timing."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "iv  A risk to people that remains unconfirmed",
+                  "evidence": "The honest position, for now, is that outdoor light is a plausible but unproven contributor.",
+                  "explanation": "'Remains unconfirmed' paraphrases 'plausible but unproven'. The paragraph is about human health ('Humans are not exempt'), and the writer warns that a 'serious threat to public health' goes 'beyond the evidence'."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "i  Efficient lighting: a mixed blessing that can be put right",
+                  "evidence": "None of this means that the technology should be abandoned.",
+                  "explanation": "LEDs are 'efficient lighting'; the 'mixed blessing' is that they save electricity but have led to more and bluer light; 'can be put right' reflects dimming, shields, warmer colours and the fact that light 'vanishes the moment a switch is turned off'."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "It is reasonable to regard light pollution as mainly a concern for astronomers.",
+                  "answer": "No",
+                  "evidence": "That view now looks hopelessly narrow.",
+                  "explanation": "'That view' is the idea that light pollution was the astronomers' 'specialist grievance'. Calling it 'hopelessly narrow' shows the writer rejects it, so the statement contradicts the writer."
+                },
+                {
+                  "prompt": "Of the various threats facing insects, artificial light would be among the easiest to deal with.",
+                  "answer": "Yes",
+                  "evidence": "it is one pressure among several, and the one that could most easily be removed",
+                  "explanation": "'The various threats' = 'one pressure among several'; 'the easiest to deal with' = 'the one that could most easily be removed'. The writer presents this as 'the most plausible reading of the evidence', so it is the writer's own claim."
+                },
+                {
+                  "prompt": "Overall, more animal species gain from artificial light than are harmed by it.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer mentions one group that gains ('certain fast-flying bats') and many that suffer, but never compares the total numbers of winners and losers. It is tempting to answer NO, but the writer makes no claim about which group is larger."
+                },
+                {
+                  "prompt": "Local authorities should replace LED street lamps with older types of lighting.",
+                  "answer": "No",
+                  "evidence": "None of this means that the technology should be abandoned.",
+                  "explanation": "Replacing LEDs with older lamps would mean abandoning the technology, which the writer rejects. Instead, the writer recommends improving LEDs: dimming them, adding shields and using warmer colours."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary of paragraph E below. Choose ONE WORD ONLY from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Light in the evening reduces the body's production of melatonin, a ______ which increases in the dark and helps us to get ready for sleep.",
+                  "answer": "hormone",
+                  "evidence": "suppresses the production of melatonin, a hormone that rises in darkness and helps to prepare the body for sleep",
+                  "explanation": "'Reduces' = 'suppresses'; 'increases in the dark' = 'rises in darkness'. The gap needs a noun describing what melatonin is.",
+                  "accept": [
+                    "hormone"
+                  ]
+                },
+                {
+                  "prompt": "This effect is especially strong when the light contains a high proportion of blue ______.",
+                  "answer": "wavelengths",
+                  "evidence": "light rich in blue wavelengths has a particularly strong effect",
+                  "explanation": "'Contains a high proportion of' paraphrases 'rich in'; 'especially strong' = 'particularly strong'. 'Light' cannot fit because the sentence already refers to the light.",
+                  "accept": [
+                    "wavelengths"
+                  ]
+                },
+                {
+                  "prompt": "However, for most people, outdoor lighting is a smaller source of evening light than indoor lamps and ______.",
+                  "answer": "screens",
+                  "evidence": "Most people receive far more evening light from indoor lamps and screens than from outdoor lighting",
+                  "explanation": "The summary reverses the comparison: if people get 'far more' light from indoor lamps and screens, outdoor lighting is the 'smaller source'.",
+                  "accept": [
+                    "screens"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t01-p3-language-origins",
+          "stage": 3,
+          "title": "The Puzzle of Language Origins",
+          "topic": "Language and Evolution",
+          "skill": "Writer's claims, matching features and multiple choice",
+          "paragraphs": [
+            "Few questions about our species are as fundamental, or as frustrating, as how language began. Every human society has language of comparable complexity, no other animal has anything quite like it, and yet its emergence has left almost no direct trace. Spoken words do not fossilise, and writing appeared only a few thousand years ago, long after language itself must have existed. Small wonder that in 1866 the Linguistic Society of Paris barred papers on the subject from its meetings. The ban is often recounted as an episode of scholarly timidity, but it is better understood as a sober judgement on the material then available: the speculation of the day had far outrun anything that could be tested.",
+            "That speculation had produced a crop of theories that later acquired mocking nicknames. The 'bow-wow' theory held that words began as imitations of animal noises and other natural sounds; the 'pooh-pooh' theory derived them from involuntary cries of pain, surprise or disgust. Each captured something genuine, since every language contains imitative and exclamatory words, but neither could account for the feature that most sharply distinguishes human language from a mere collection of signals: grammar, the system that allows a finite stock of words to be combined into an unlimited number of novel sentences.",
+            "When serious inquiry resumed, the debate came to be organised around a central division. Continuity theorists hold that language evolved gradually from the communication systems of our primate ancestors. Discontinuity theorists counter that the core of the language faculty is so unlike anything found in other species that it is unlikely to have been assembled piecemeal; some propose that a relatively minor change in the brain, perhaps quite late in human evolution, yielded the capacity for combining concepts on which grammar depends. Ruth Lindqvist defends a version of this position, arguing that a half-formed grammar would have conferred little advantage on its possessors, so the capacity probably arose more or less at a stroke. Her critics reply that much the same objection was once raised against the evolution of the eye, and that intermediate stages frequently prove more useful than they first appear.",
+            "A long-standing variant of the continuity approach locates the origin of language not in the voice but in the hands. Its supporters observe that the vocal calls of apes are largely fixed and tied to particular emotional states, whereas their gestures are used flexibly and deliberately, adjusted to whether the recipient is watching. Helen Marsh, who has long observed captive chimpanzees, regards this contrast as decisive: in her view, the voluntary control over communication that language demands was available to our ancestors only through gesture. New sign languages, which have arisen spontaneously among communities of deaf children and acquired complex grammar within a few generations, are frequently cited in support. Such cases show that a fully fledged language need not be spoken, but not that the first languages were signed, and the gestural account faces an awkward question of its own: if language began with the hands, why did virtually every human community subsequently shift to speech?",
+            "Advocates of a vocal origin, such as the phonetician David Okafor, look instead to anatomy. Okafor contends that the human vocal tract, with its lowered larynx, is too specialised for speech to explain unless speech had mattered for a very long time, particularly since a lowered larynx also increases the risk of choking, a cost unlikely to have been tolerated without a substantial benefit. The genetic evidence is more equivocal. FOXP2, a gene in which certain mutations cause severe speech difficulties in humans, was briefly celebrated as a 'language gene'. The label is misleading: the gene influences many aspects of development in many species. That Neanderthals appear to have carried the same version of FOXP2 as modern humans is intriguing, but it reveals little about what, if anything, they were able to say.",
+            "A different line of inquiry asks not how language became possible but why it was worth having. Tomas Varga maintains that it arose chiefly as a means of sustaining relationships within groups that had grown too large for grooming, the physical contact by which other primates cement their alliances, to remain practical. Varga points to the large share of everyday conversation still devoted to social matters. His critics accept the observation but question the inference: a system able to convey social information would serve equally well for sharing knowledge about food and danger, and modern conversation may reveal what we enjoy talking about rather than why we first began.",
+            "A significant recent development is the recognition that languages themselves evolve, through transmission between generations of learners, far faster than the brains that acquire them. In laboratory experiments, volunteers learn an invented language with little consistent structure and pass on what they remember to the next participant, and so on along a chain. Over successive 'generations', such languages tend to become more regular and easier to learn, acquiring systematic patterns that no participant deliberately introduced. Priya Nair, who has modelled the same process in computer simulations, concludes that much of the structure of grammar may be a product of cultural transmission rather than of a dedicated genetic endowment. If she is right, the biological changes requiring explanation may have been more modest than discontinuity theorists suppose.",
+            "It is tempting to treat these proposals as rivals, one of which must eventually prevail. Yet they are not all answers to the same question. Some concern the medium of communication, some its anatomical prerequisites, some the social pressures that made it valuable and some the processes by which its structure accumulated. A complete account will probably draw on several of them, and is more likely to emerge from the gradual convergence of evidence from once separate disciplines than from any single discovery. What the Paris society could not have foreseen is that the subject it banished would return not because speculation became bolder, but because the evidence became richer."
+          ],
+          "groups": [
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "The decision taken by the Linguistic Society of Paris was justified by the state of knowledge at the time.",
+                  "answer": "Yes",
+                  "evidence": "it is better understood as a sober judgement on the material then available",
+                  "explanation": "'Justified by the state of knowledge at the time' paraphrases 'a sober judgement on the material then available'. The writer explicitly rejects the popular view that the ban showed 'scholarly timidity'."
+                },
+                {
+                  "prompt": "The nineteenth-century theories that were given nicknames contained no element of truth.",
+                  "answer": "No",
+                  "evidence": "Each captured something genuine, since every language contains imitative and exclamatory words",
+                  "explanation": "'Captured something genuine' directly contradicts 'contained no element of truth'. The writer's criticism is narrower: the theories could not explain grammar."
+                },
+                {
+                  "prompt": "Discontinuity theorists are now outnumbered by researchers who favour continuity.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph C describes the two camps and one defender of the discontinuity view, but the writer never says how many researchers belong to each side. The amount of space given to continuity theories in the passage is not a claim about their popularity."
+                },
+                {
+                  "prompt": "The appearance of new sign languages proves that the earliest human languages were based on gesture.",
+                  "answer": "No",
+                  "evidence": "but not that the first languages were signed",
+                  "explanation": "The writer accepts that new sign languages show a language 'need not be spoken', but explicitly denies that they show 'the first languages were signed'. 'Proves' in the statement is therefore contradicted."
+                },
+                {
+                  "prompt": "Neanderthals were capable of producing the same range of speech sounds as modern humans.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Neanderthals are mentioned only in connection with FOXP2, and the writer says this 'reveals little about what, if anything, they were able to say'. The writer does not claim they could or could not produce a full range of sounds; nothing is said about their vocal anatomy."
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A–E. NB You may use any letter more than once, and not all letters may be needed.",
+              "options": [
+                "A  Ruth Lindqvist",
+                "B  Helen Marsh",
+                "C  David Okafor",
+                "D  Tomas Varga",
+                "E  Priya Nair"
+              ],
+              "questions": [
+                {
+                  "prompt": "A physical feature that carries a danger would only have developed if it brought a considerable advantage.",
+                  "answer": "C  David Okafor",
+                  "evidence": "a cost unlikely to have been tolerated without a substantial benefit",
+                  "explanation": "'Carries a danger' = 'increases the risk of choking'; 'considerable advantage' = 'substantial benefit'. The feature is the lowered larynx, which Okafor discusses."
+                },
+                {
+                  "prompt": "An incomplete version of the ability to use grammar would have been of little value.",
+                  "answer": "A  Ruth Lindqvist",
+                  "evidence": "a half-formed grammar would have conferred little advantage on its possessors",
+                  "explanation": "'Incomplete version' = 'half-formed'; 'of little value' = 'conferred little advantage'. This is Lindqvist's reason for thinking the capacity appeared 'at a stroke'. Nair also discusses grammar, but she explains its structure through cultural transmission."
+                },
+                {
+                  "prompt": "The structure of language may owe more to the way it is passed on than to inherited biology.",
+                  "answer": "E  Priya Nair",
+                  "evidence": "much of the structure of grammar may be a product of cultural transmission rather than of a dedicated genetic endowment",
+                  "explanation": "'The way it is passed on' = 'cultural transmission'; 'inherited biology' = 'a dedicated genetic endowment'."
+                },
+                {
+                  "prompt": "As communities expanded, physical contact became an inadequate way of maintaining social bonds.",
+                  "answer": "D  Tomas Varga",
+                  "evidence": "groups that had grown too large for grooming, the physical contact by which other primates cement their alliances, to remain practical",
+                  "explanation": "'Communities expanded' = 'groups that had grown too large'; 'inadequate' = no longer 'practical'; 'maintaining social bonds' = 'sustaining relationships' and 'cement their alliances'."
+                },
+                {
+                  "prompt": "What people talk about today indicates the purpose for which language first developed.",
+                  "answer": "D  Tomas Varga",
+                  "evidence": "Varga points to the large share of everyday conversation still devoted to social matters.",
+                  "explanation": "Varga uses modern conversation as evidence that language arose for social reasons. Be careful: his critics argue the opposite, that conversation shows only 'what we enjoy talking about rather than why we first began'."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "Why does the writer mention the evolution of the eye in paragraph C?",
+                  "answer": "to show how critics challenge the idea that grammar must have appeared suddenly",
+                  "evidence": "Her critics reply that much the same objection was once raised against the evolution of the eye",
+                  "explanation": "The eye is the critics' counter-example: like grammar, it was once said to be useless in partial form, yet it evolved gradually. C is the reverse (it is Lindqvist's own argument, which the eye example is used to attack); A and D are not stated.",
+                  "options": [
+                    "to suggest that language and vision evolved at roughly the same time",
+                    "to show how critics challenge the idea that grammar must have appeared suddenly",
+                    "to support the claim that a partial capacity for grammar is of little use",
+                    "to argue that discontinuity theorists have misunderstood how the eye works"
+                  ]
+                },
+                {
+                  "prompt": "According to the writer, a major difficulty for the gestural theory is that",
+                  "answer": "it cannot easily explain why speech later became dominant.",
+                  "evidence": "if language began with the hands, why did virtually every human community subsequently shift to speech?",
+                  "explanation": "'Later became dominant' paraphrases 'subsequently shift to speech'; the writer calls this 'an awkward question'. A contradicts the passage (ape gestures are 'flexible'); B is tempting because Marsh studies captive chimpanzees, but the writer never criticises this; C contradicts the claim that new sign languages 'acquired complex grammar'.",
+                  "options": [
+                    "ape gestures turn out to be as rigid as ape vocal calls.",
+                    "its main evidence comes from animals living in captivity.",
+                    "new sign languages have failed to develop a full grammar.",
+                    "it cannot easily explain why speech later became dominant."
+                  ]
+                },
+                {
+                  "prompt": "What does the writer say about FOXP2?",
+                  "answer": "Its importance for language has been exaggerated.",
+                  "evidence": "The label is misleading",
+                  "explanation": "Calling FOXP2 a 'language gene' is 'misleading', because the gene 'influences many aspects of development in many species'; it is not specific to language, so its importance was exaggerated. A contradicts 'many species'; C contradicts the Neanderthal evidence; D is the opposite of the writer's conclusion that it 'reveals little'.",
+                  "options": [
+                    "Its importance for language has been exaggerated.",
+                    "It is found only in humans and their closest relatives.",
+                    "A different version of it was carried by Neanderthals.",
+                    "It shows that Neanderthals were capable of speech."
+                  ]
+                },
+                {
+                  "prompt": "What is the writer's main point in the final paragraph?",
+                  "answer": "The theories may be compatible because they address different aspects of the problem.",
+                  "evidence": "Yet they are not all answers to the same question.",
+                  "explanation": "The writer argues that the proposals deal with different questions (medium, anatomy, social pressures, structure), so 'a complete account will probably draw on several of them'. A is the view the writer rejects; B contradicts 'than from any single discovery'; D contradicts 'not because speculation became bolder'.",
+                  "options": [
+                    "One of the competing theories is likely to prove correct in the end.",
+                    "A single discovery will probably settle the question of origins.",
+                    "The theories may be compatible because they address different aspects of the problem.",
+                    "Progress has come mainly from bolder speculation about the past."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

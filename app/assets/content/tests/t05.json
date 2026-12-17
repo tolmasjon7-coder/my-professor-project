@@ -1,0 +1,436 @@
+{
+  "tests": [
+    {
+      "id": "t05",
+      "title": "Full Reading Test 5",
+      "passages": [
+        {
+          "id": "t05-p1-maps",
+          "stage": 1,
+          "title": "Drawing the World: A Short History of Map-Making",
+          "topic": "History",
+          "skill": "Matching headings, True / False / Not Given and sentence completion",
+          "paragraphs": [
+            "Few objects are as familiar as a map. We tend to treat maps as neutral pictures of reality. Yet every map is the result of countless decisions about what to include, what to leave out and how to squeeze the curved surface of the Earth onto a flat sheet. The history of map-making is therefore not simply a story of steadily growing accuracy. It is also a record of what different societies wanted their maps to do.",
+            "Nobody knows exactly when the first map was made. Some prehistoric carvings on rock and bone have been interpreted as plans of settlements or hunting grounds, although scholars continue to disagree about whether they were intended as maps at all. Firmer evidence comes from ancient Mesopotamia, where a small clay tablet, usually dated to around the sixth century BCE, presents the world as a flat disc. The city of Babylon lies near the middle, encircled by a ring of water. The tablet tells us little about real geography, but a great deal about how its makers understood their place in the universe.",
+            "A more systematic approach emerged in the Greek-speaking world. In the second century CE, Claudius Ptolemy, a scholar working in the Egyptian city of Alexandria, produced a work known as the Geography, which listed the positions of several thousand places using a grid of latitude and longitude. Many of his figures were wrong; he greatly overestimated, for example, how far Asia extended to the east. But his central idea, that any location could be fixed by a pair of numbers, proved enormously influential. Largely unknown in western Europe for centuries, his work survived in the Byzantine and Islamic worlds, and a Latin translation made in the early fifteenth century inspired a new generation of European mapmakers.",
+            "In medieval Europe, the best-known maps served quite different ends. The large world maps known as mappae mundi, some of which were displayed in cathedrals, typically placed Jerusalem at the centre and showed east at the top. They combined geography with history, religion and legend, and were intended to instruct and inspire rather than to guide travellers. Meanwhile, in twelfth-century Sicily, the Arab scholar al-Idrisi gathered reports from merchants and travellers to produce one of the most detailed world maps of its age. Later, from around the thirteenth century, sailors in the Mediterranean began to use portolan charts. These were strikingly practical: coastlines and harbours were drawn with remarkable precision, while the interior of the land was often left almost blank.",
+            "The arrival of printing in Europe in the fifteenth century transformed the way maps circulated. Instead of being copied laboriously by hand, a map engraved on wood or copper could be reproduced in large numbers. The same technology, however, meant that a mistake on the original plate would appear in every copy. In 1569 the Flemish cartographer Gerardus Mercator published a world map based on a new projection. Its great advantage was that a line of constant compass bearing appeared as a straight line, which allowed sailors to plot a course with a ruler. The price of this convenience was distortion: the further a region lies from the equator, the larger it appears, so that Greenland looks roughly the size of Africa, although Africa is in fact many times bigger. Critics have argued that this image has shaped popular ideas about the importance of different continents.",
+            "From the seventeenth century onwards, map-making increasingly became a matter for governments and scientists. The key technique was triangulation. Surveyors first measured a baseline with great care, then calculated the positions of distant landmarks by measuring angles from each end of it, building up a chain of triangles across the countryside. In France, members of the Cassini family directed a survey of the entire kingdom that took most of the eighteenth century. In Britain, the organisation that became the Ordnance Survey was established in the late eighteenth century, at a time when fears of invasion made accurate maps of the south coast a military priority.",
+            "In the twentieth century, aerial photography and later satellite imagery allowed large areas to be mapped far more quickly than surveyors on foot could manage. Digital technology has also changed what a map is. Rather than a fixed sheet, the map on a screen is redrawn constantly, recalculating routes as traffic builds up and highlighting shops and restaurants that may differ from one user to the next. This flexibility is useful, but when maps are tailored to each person by software that few people understand, the choices about what to show and what to hide are no less real than they were for the makers of the Babylonian tablet. They are simply harder to see."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  Early images that reveal beliefs more than geography",
+                "ii  Locating places by means of a numerical system",
+                "iii  Maps of the same period made for contrasting purposes",
+                "iv  Wider circulation and a design that trades accuracy for convenience",
+                "v  Precise measurement as a task for the state",
+                "vi  Personalised maps and less visible decisions",
+                "vii  The first map to show the whole globe correctly",
+                "viii  How religious authorities controlled the production of maps",
+                "ix  Why satellites have made human surveyors unnecessary"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "i  Early images that reveal beliefs more than geography",
+                  "evidence": "The tablet tells us little about real geography, but a great deal about how its makers understood their place in the universe.",
+                  "explanation": "Paragraph B describes the earliest possible maps and the Babylonian tablet. 'Reveal beliefs more than geography' paraphrases 'tells us little about real geography, but a great deal about how its makers understood their place in the universe'."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "ii  Locating places by means of a numerical system",
+                  "evidence": "his central idea, that any location could be fixed by a pair of numbers, proved enormously influential",
+                  "explanation": "'Locating places' = 'any location could be fixed'; 'a numerical system' = 'a grid of latitude and longitude' and 'a pair of numbers'. Heading vii is a trap: Ptolemy's figures were often wrong, so his map did not show the globe 'correctly'."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "iii  Maps of the same period made for contrasting purposes",
+                  "evidence": "In medieval Europe, the best-known maps served quite different ends.",
+                  "explanation": "The paragraph contrasts mappae mundi, which were meant 'to instruct and inspire rather than to guide travellers', with practical portolan charts for sailors. 'Served quite different ends' = 'contrasting purposes'. Heading viii is tempting because of 'religion' and 'cathedrals', but the paragraph never says who controlled map production."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "iv  Wider circulation and a design that trades accuracy for convenience",
+                  "evidence": "The price of this convenience was distortion",
+                  "explanation": "'Wider circulation' reflects printing, which let maps 'be reproduced in large numbers'. 'Trades accuracy for convenience' paraphrases 'the price of this convenience was distortion' in Mercator's projection."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "v  Precise measurement as a task for the state",
+                  "evidence": "map-making increasingly became a matter for governments and scientists",
+                  "explanation": "'A task for the state' = 'a matter for governments'; 'precise measurement' refers to triangulation and to national surveys in France and Britain."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "vi  Personalised maps and less visible decisions",
+                  "evidence": "When maps are tailored to each person by software that few people understand",
+                  "explanation": "'Personalised' = 'tailored to each person'; 'less visible decisions' = the choices are 'simply harder to see'. Heading ix is wrong: satellites made mapping quicker, but the paragraph never says surveyors are no longer needed."
+                }
+              ]
+            },
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+              "questions": [
+                {
+                  "prompt": "Experts now accept that certain prehistoric carvings were created as maps.",
+                  "answer": "False",
+                  "evidence": "scholars continue to disagree about whether they were intended as maps at all",
+                  "explanation": "'Experts now accept' contradicts 'scholars continue to disagree'. Some carvings 'have been interpreted' as plans, but there is no agreement."
+                },
+                {
+                  "prompt": "A translation of Ptolemy's work into Latin influenced European mapmakers.",
+                  "answer": "True",
+                  "evidence": "a Latin translation made in the early fifteenth century inspired a new generation of European mapmakers",
+                  "explanation": "'Influenced' paraphrases 'inspired'. Note that the work had been 'largely unknown in western Europe' before this translation."
+                },
+                {
+                  "prompt": "Most mappae mundi were made by monks.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage says some mappae mundi 'were displayed in cathedrals' and that they combined geography with religion, but it says nothing about who made them. Do not use background knowledge."
+                },
+                {
+                  "prompt": "Printing made it possible for a single error to be repeated in a large number of maps.",
+                  "answer": "True",
+                  "evidence": "a mistake on the original plate would appear in every copy",
+                  "explanation": "'A single error' = 'a mistake on the original plate'; 'repeated in a large number of maps' = 'appear in every copy' of a map 'reproduced in large numbers'."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Portolan charts showed coasts in detail but often contained almost nothing about the ______ of the land.",
+                  "answer": "interior",
+                  "accept": [
+                    "interior",
+                    "the interior"
+                  ],
+                  "evidence": "the interior of the land was often left almost blank",
+                  "explanation": "'Contained almost nothing' paraphrases 'was often left almost blank'. The contrast is between the precise 'coastlines and harbours' and the empty inland areas."
+                },
+                {
+                  "prompt": "Sailors could plot a course with a ruler on Mercator's map because a line of constant ______ was shown as straight.",
+                  "answer": "compass bearing",
+                  "accept": [
+                    "compass bearing",
+                    "bearing"
+                  ],
+                  "evidence": "a line of constant compass bearing appeared as a straight line",
+                  "explanation": "'Was shown as straight' paraphrases 'appeared as a straight line'. This was the projection's 'great advantage' for navigation."
+                },
+                {
+                  "prompt": "Triangulation started with the careful measurement of a ______.",
+                  "answer": "baseline",
+                  "accept": [
+                    "baseline",
+                    "base line"
+                  ],
+                  "evidence": "Surveyors first measured a baseline with great care",
+                  "explanation": "'Started with' = 'first'; 'careful measurement' = 'measured... with great care'. The angles were then measured 'from each end of it'."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t05-p2-citizen-science",
+          "stage": 2,
+          "title": "Science by the Crowd: The Rise of Citizen Science",
+          "topic": "Science and Society",
+          "skill": "Matching information, multiple choice and identifying the writer's views",
+          "paragraphs": [
+            "The idea that research belongs to professionals in laboratories is a relatively recent one. Until the nineteenth century, when science gradually became a salaried occupation, much of what was known about the natural world had been gathered by amateurs: clergymen recording the weather in their parishes, doctors collecting fossils, and landowners cataloguing the plants on their estates. Some of these traditions never died out. In North America, a bird count first organised on Christmas Day in 1900 has been repeated every winter since, producing one of the longest continuous records of bird populations anywhere. What has changed in recent decades is the scale of such efforts and the label attached to them. 'Citizen science', a term that came into wide use in the 1990s, now covers projects involving millions of people, many of whom take part through nothing more than a phone or a laptop.",
+            "The most obvious attraction for scientists is sheer coverage. No research team, however well funded, can watch every garden, river and hillside across a continent, but thousands of volunteers can come surprisingly close. This matters particularly in ecology, where many of the most pressing questions concern change over large areas and long periods. Records submitted by amateur naturalists over decades have been used to show that, in many places, plants are flowering earlier and migrating birds are arriving sooner than they once did, shifts widely linked to a warming climate. Assembling comparable data with paid staff would be prohibitively expensive, and in practice it would simply not have been done.",
+            "The internet has added an entirely different kind of contribution. Rather than collecting observations outdoors, online volunteers sort and interpret material that already exists. In one well-known astronomy project, launched in 2007, members of the public were asked to classify galaxies by their shape from telescope images, a task involving too many images for professionals to handle and, at the time, too subtle for software. Other projects ask participants to identify animals in photographs taken by automatic cameras, or to transcribe the handwritten weather observations in old ships' logbooks so that historical climate records can be analysed by computer. Occasionally volunteers notice something nobody was looking for: an unusual object spotted by a participant in the galaxy project went on to become the subject of considerable professional research. In a further variation, players of an online puzzle game have helped scientists work out the folded structures of proteins, in at least one case cracking a problem that had resisted specialists for years.",
+            "Sceptics have long questioned whether data gathered by untrained people can be trusted, and the concern is not unreasonable. Volunteers may misidentify species, and they tend to record what is convenient rather than what is representative: observations cluster near roads and towns, at weekends, and around species that are attractive or easy to recognise. Yet these problems are better understood, and more manageable, than critics sometimes assume. Many online projects show the same image to several volunteers and accept only a consensus answer; unusual records are often checked by experts before they are accepted; and statisticians have developed methods that adjust for uneven effort. Where volunteer data have been compared with professional surveys, they have often proved reliable for well-defined tasks. To dismiss such information as second-rate by definition is, in my view, to confuse the status of the collector with the quality of the evidence.",
+            "Supporters frequently claim a second benefit: that taking part makes people better informed about science and more inclined to trust it. Here the evidence is thinner. Participants certainly learn about the particular subject they study, but whether their broader attitudes change is harder to establish, not least because those who volunteer are usually enthusiastic to begin with. Surveys of participants in many projects suggest that they are disproportionately well educated and comfortably off. If citizen science is to justify its democratic rhetoric, it will have to reach people who do not already feel at home in the world of research, and so far, it seems to me, the movement has made only limited progress in this respect.",
+            "There are ethical questions too. Volunteers contribute labour that, in other circumstances, would have to be paid for, and it is fair to ask what they receive in return. Some projects name participants in publications, and a few volunteers have been listed as co-authors, but practices vary considerably. Acknowledging contributors properly seems to me the very least that researchers owe them. A newer concern is that volunteer classifications are increasingly used to train machine-learning systems, which may eventually perform the same tasks automatically. Some see this as a sensible division of labour, with people freed for harder problems; others suspect that enthusiasts are, in effect, helping to make their own contribution unnecessary.",
+            "Perhaps the most significant development is a shift in who sets the agenda. In most projects, professional scientists design the research and volunteers supply data. In a growing number of cases, however, communities have initiated studies themselves, for instance by monitoring air or water quality near industrial sites when they felt that official measurements were inadequate. Such projects can produce friction with the authorities, and their findings are sometimes contested. But they point to what may be citizen science's most valuable potential: not merely the recruitment of many hands, but a genuine sharing of decisions about which questions are worth asking."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "questions": [
+                {
+                  "prompt": "an example of written historical records being converted into a form that machines can process",
+                  "answer": "C",
+                  "evidence": "to transcribe the handwritten weather observations in old ships' logbooks so that historical climate records can be analysed by computer",
+                  "explanation": "'Written historical records' = 'handwritten weather observations in old ships' logbooks'; 'a form that machines can process' = 'can be analysed by computer'."
+                },
+                {
+                  "prompt": "a description of the social background of typical volunteers",
+                  "answer": "E",
+                  "evidence": "they are disproportionately well educated and comfortably off",
+                  "explanation": "'Social background' covers education and wealth: 'well educated and comfortably off'. Paragraph A mentions clergymen and landowners, but these were historical amateurs, not typical volunteers today."
+                },
+                {
+                  "prompt": "a reference to the people who carried out research before it became a paid profession",
+                  "answer": "A",
+                  "evidence": "Until the nineteenth century, when science gradually became a salaried occupation, much of what was known about the natural world had been gathered by amateurs",
+                  "explanation": "'Before it became a paid profession' paraphrases 'until... science gradually became a salaried occupation'; the people were 'amateurs' such as clergymen and doctors."
+                },
+                {
+                  "prompt": "a suggestion that volunteers may be helping to bring about their own replacement",
+                  "answer": "F",
+                  "evidence": "others suspect that enthusiasts are, in effect, helping to make their own contribution unnecessary",
+                  "explanation": "Volunteer classifications 'train machine-learning systems, which may eventually perform the same tasks automatically'. 'Bring about their own replacement' = 'make their own contribution unnecessary'."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "Why does the writer mention the bird count in paragraph A?",
+                  "options": [
+                    "to show that citizen science first developed in North America",
+                    "to explain why birds were the first subject of amateur study",
+                    "to illustrate that some amateur research has continued for a very long time",
+                    "to identify the project for which the term 'citizen science' was invented"
+                  ],
+                  "answer": "to illustrate that some amateur research has continued for a very long time",
+                  "evidence": "Some of these traditions never died out.",
+                  "explanation": "The bird count is an example of a tradition that 'never died out', 'repeated every winter since' 1900. The passage does not say citizen science began in North America or with birds, and the term came into use in the 1990s, long after the count began."
+                },
+                {
+                  "prompt": "According to paragraph C, volunteers were needed in the astronomy project because",
+                  "options": [
+                    "there were too many images for experts, and computers could not yet do the work well.",
+                    "professional astronomers lacked access to powerful telescopes.",
+                    "the images contained objects that experts were not trained to recognise.",
+                    "software at the time produced too many unusual results."
+                  ],
+                  "answer": "there were too many images for experts, and computers could not yet do the work well.",
+                  "evidence": "a task involving too many images for professionals to handle and, at the time, too subtle for software",
+                  "explanation": "'Too many images for experts' = 'too many images for professionals to handle'; 'computers could not yet do the work well' = 'at the time, too subtle for software'. The 'unusual object' was a later, unexpected discovery, not the reason for using volunteers."
+                },
+                {
+                  "prompt": "Which weakness of volunteer observations is mentioned in paragraph D?",
+                  "options": [
+                    "Volunteers rarely report species that are difficult to find.",
+                    "Volunteers often exaggerate the number of animals they see.",
+                    "Volunteers usually submit their records too late to be useful.",
+                    "Volunteers tend to make observations in places that are easy to reach."
+                  ],
+                  "answer": "Volunteers tend to make observations in places that are easy to reach.",
+                  "evidence": "observations cluster near roads and towns",
+                  "explanation": "Recording 'what is convenient rather than what is representative' means observations 'cluster near roads and towns', i.e. accessible places. The first option is tempting, but the passage says volunteers favour species that are 'attractive or easy to recognise', not that they rarely report hard-to-find ones."
+                },
+                {
+                  "prompt": "What is the writer's main point in paragraph G?",
+                  "options": [
+                    "Community-led studies are generally more accurate than official measurements.",
+                    "Citizen science is most valuable when the public helps to decide what is studied.",
+                    "Professional scientists should stop designing citizen science projects.",
+                    "The authorities are usually willing to accept the findings of local communities."
+                  ],
+                  "answer": "Citizen science is most valuable when the public helps to decide what is studied.",
+                  "evidence": "a genuine sharing of decisions about which questions are worth asking",
+                  "explanation": "The writer sees the 'most valuable potential' in 'sharing of decisions about which questions are worth asking'. The accuracy of community studies is never compared, their findings are 'sometimes contested', and the writer wants sharing, not an end to professional design."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "Long-term ecological records of the kind collected by volunteers would probably not exist without them.",
+                  "answer": "Yes",
+                  "evidence": "Assembling comparable data with paid staff would be prohibitively expensive, and in practice it would simply not have been done.",
+                  "explanation": "'Would probably not exist without them' paraphrases 'in practice it would simply not have been done' by paid staff, because it 'would be prohibitively expensive'."
+                },
+                {
+                  "prompt": "Information gathered by volunteers should be regarded as inferior simply because they lack professional status.",
+                  "answer": "No",
+                  "evidence": "To dismiss such information as second-rate by definition is, in my view, to confuse the status of the collector with the quality of the evidence.",
+                  "explanation": "'Inferior' = 'second-rate'; 'simply because they lack professional status' = 'by definition', i.e. judging by 'the status of the collector'. The writer rejects this view, although he or she agrees that the sceptics' concern 'is not unreasonable'."
+                },
+                {
+                  "prompt": "Citizen science has so far been successful in attracting people from a wide range of social groups.",
+                  "answer": "No",
+                  "evidence": "so far, it seems to me, the movement has made only limited progress in this respect",
+                  "explanation": "The writer says participants are 'disproportionately well educated and comfortably off' and that progress in reaching other people has been 'only limited', which contradicts 'successful' and 'a wide range'."
+                },
+                {
+                  "prompt": "Volunteers ought to receive payment for the work they do on research projects.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer says 'it is fair to ask what they receive in return' and that proper acknowledgement is 'the very least' researchers owe them. Whether they should be paid is never stated, so this is a tempting but unsupported step."
+                },
+                {
+                  "prompt": "Studies started by local communities tend to produce more reliable results than those designed by professional scientists.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer says community findings 'are sometimes contested' and praises the sharing of decisions, but never compares the reliability of community studies with that of professional ones."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t05-p3-attention-economy",
+          "stage": 3,
+          "title": "Competing for Our Gaze: The Attention Economy and Its Critics",
+          "topic": "Technology and Society",
+          "skill": "Matching features, Yes / No / Not Given and summary completion",
+          "paragraphs": [
+            "When information was scarce, the chief difficulty for most people was obtaining it. Today the difficulty is largely the reverse. As the economist and psychologist Herbert Simon observed as early as the 1970s, an abundance of information creates a shortage of something else: the attention needed to absorb it. This insight lies at the heart of what has come to be called the 'attention economy', a phrase used to describe a marketplace in which the commodity being competed for is not money directly but the time and focus of users. Unlike money, attention cannot be saved up or expanded: each person has only so many waking hours, and an hour spent on one application is an hour unavailable to any other. Many of the most widely used digital services are free at the point of use, and their revenue depends, directly or indirectly, on capturing as much of that attention as possible and selling access to it, chiefly to advertisers.",
+            "Critics argue that this arrangement has shaped the design of digital products in ways that do not serve users' interests. Features such as endlessly scrolling feeds, videos that play automatically one after another, and a steady stream of notifications are said to remove the natural stopping points that once punctuated media consumption, such as the last page of a newspaper or the end of a television programme. The psychologist Martin Hale, for example, contends that the unpredictable timing of rewards on social platforms, whether a new message or an unexpected 'like', exploits the same learning mechanisms that make gambling machines so compelling, and that the language of 'engagement' conceals what is really a form of extraction. On this view, users are not so much customers as raw material: it is their attention, packaged and sold to others, that generates the revenue.",
+            "A second line of criticism concerns not individual users but public life. Because content that provokes strong emotion tends to attract more clicks, shares and comments, systems that rank material by engagement may systematically favour the sensational, the divisive and the outrageous. Some researchers have linked this dynamic to growing political polarisation, although how strong that link is remains fiercely disputed. The media scholar Elena Ross argues that the problem lies less in any particular feature than in the underlying business model: so long as revenue rises with time spent, she maintains, companies will have every incentive to reintroduce by one route whatever compulsive design they abandon by another. Only a change in how platforms earn money, whether through subscriptions or through the regulation of advertising, would in her view alter their behaviour fundamentally.",
+            "These arguments have been influential, and in some respects they are persuasive. Yet the most dramatic claims, that digital media are rewiring brains, destroying the capacity for sustained thought or causing a generation-wide crisis in mental health, rest on considerably shakier ground. The psychologist Priya Desai points out that large studies of screen use and adolescent wellbeing have generally found associations that are small on average, and that in such data correlation is difficult to disentangle from causation: unhappy teenagers may spend more time online, rather than time online making them unhappy. She also notes that alarm about new media is hardly novel. Novels, comics, radio and television were each accused in their day of corrupting the young and eroding concentration, and many of those warnings look exaggerated in hindsight.",
+            "Desai's scepticism is a valuable corrective, but it does not dispose of the critique entirely. For one thing, small average effects can conceal substantial harm to a vulnerable minority. For another, the structural argument does not depend on proving damage to mental health. Even if most people use digital media without ill effect, it remains significant that some of the most sophisticated design work of the age is directed at keeping people looking at screens for longer than they might, on reflection, choose to. The historian Tom Whitfield draws a different lesson from the history of media panics: earlier technologies, he argues, were eventually domesticated by social norms and etiquette, and the same process is likely to occur with smartphones, though perhaps more slowly, because these devices are engineered to adapt continually to the habits of their users.",
+            "Proposed remedies divide broadly into two kinds. The first places responsibility on individuals, who are urged to switch off notifications, keep phones out of bedrooms or take periodic breaks from the internet altogether. Such advice may well help those who follow it, but the sociologist Sarah Okafor argues that it quietly transfers responsibility from the companies that design the products to the people who use them, much as campaigns urging consumers to recycle can deflect attention from the manufacturers of packaging. The second kind of remedy targets the products themselves: some governments have begun to consider restrictions on certain design features, particularly for children, and several technology companies have introduced tools that allow users to monitor and limit their own screen time.",
+            "Whether such measures will make much difference remains an open question. Tools that rely on users to set their own limits may be undermined by the very pressures they are meant to counter, much as a dieter's resolve can weaken in a well-stocked kitchen, and regulating design is difficult when features change faster than legislation. What the debate has achieved, perhaps, is a shift in the terms of discussion. Attention, once regarded as a purely private matter of willpower, is increasingly treated as a resource with economic value, and therefore as something whose capture can legitimately be subject to public scrutiny. That shift seems to me more defensible than either the apocalyptic warnings of some critics or the complacent assurance that every new medium simply repeats an old panic."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–E. NB Not all of the people are used.",
+              "options": [
+                "A  Martin Hale",
+                "B  Elena Ross",
+                "C  Priya Desai",
+                "D  Tom Whitfield",
+                "E  Sarah Okafor"
+              ],
+              "questions": [
+                {
+                  "prompt": "Removing individual design features will achieve little unless the way companies make money also changes.",
+                  "answer": "B  Elena Ross",
+                  "evidence": "the problem lies less in any particular feature than in the underlying business model",
+                  "explanation": "Ross argues that companies will 'reintroduce by one route whatever compulsive design they abandon by another', so only 'a change in how platforms earn money' would work. 'Removing individual design features' paraphrases 'whatever compulsive design they abandon'."
+                },
+                {
+                  "prompt": "Societies tend to develop customs that gradually bring new technologies under control.",
+                  "answer": "D  Tom Whitfield",
+                  "evidence": "earlier technologies, he argues, were eventually domesticated by social norms and etiquette",
+                  "explanation": "'Customs' = 'social norms and etiquette'; 'bring under control' = 'domesticated'. Desai (C) also discusses earlier media, but she uses them to show that past warnings were exaggerated, not that norms tamed the technologies."
+                },
+                {
+                  "prompt": "Advice directed at users may divert attention from those who create the products.",
+                  "answer": "E  Sarah Okafor",
+                  "evidence": "it quietly transfers responsibility from the companies that design the products to the people who use them",
+                  "explanation": "'Advice directed at users' refers to urging individuals to switch off notifications and so on; 'those who create the products' = 'the companies that design the products'. Her recycling comparison makes the same point ('deflect attention')."
+                },
+                {
+                  "prompt": "Some digital design relies on the same psychological processes that make gambling attractive.",
+                  "answer": "A  Martin Hale",
+                  "evidence": "exploits the same learning mechanisms that make gambling machines so compelling",
+                  "explanation": "'Relies on the same psychological processes' paraphrases 'exploits the same learning mechanisms'; 'attractive' = 'compelling'."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "There is convincing evidence that digital media have damaged the mental health of an entire generation.",
+                  "answer": "No",
+                  "evidence": "rest on considerably shakier ground",
+                  "explanation": "The writer lists 'causing a generation-wide crisis in mental health' among 'the most dramatic claims' that 'rest on considerably shakier ground'. 'Convincing evidence' contradicts this."
+                },
+                {
+                  "prompt": "Findings about average effects may hide serious harm suffered by a small number of people.",
+                  "answer": "Yes",
+                  "evidence": "small average effects can conceal substantial harm to a vulnerable minority",
+                  "explanation": "'Hide' = 'conceal'; 'serious harm' = 'substantial harm'; 'a small number of people' = 'a vulnerable minority'. This is the writer's own reply to Desai."
+                },
+                {
+                  "prompt": "Technology companies introduced screen-time tools mainly in response to public criticism.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer says several companies 'have introduced tools that allow users to monitor and limit their own screen time', but gives no reason why they did so. The criticism described earlier makes this tempting, but no link is stated."
+                },
+                {
+                  "prompt": "Attention is increasingly seen as something that the public may properly examine.",
+                  "answer": "Yes",
+                  "evidence": "something whose capture can legitimately be subject to public scrutiny",
+                  "explanation": "'Increasingly seen' = 'increasingly treated'; 'properly' = 'legitimately'; 'the public may examine' = 'subject to public scrutiny'. The writer presents this shift approvingly as 'more defensible'."
+                },
+                {
+                  "prompt": "The argument that each new medium causes an unnecessary panic is an adequate answer to the critics of digital media.",
+                  "answer": "No",
+                  "evidence": "the complacent assurance that every new medium simply repeats an old panic",
+                  "explanation": "The writer calls this assurance 'complacent' and prefers a different position, so the writer does not think it answers the critics adequately. Note that the writer also accepts Desai's point as 'a valuable corrective', but not as a complete reply: it 'does not dispose of the critique entirely'."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Many popular online services cost users nothing; instead, they earn money by selling access to people's attention, mostly to ______.",
+                  "answer": "advertisers",
+                  "accept": [
+                    "advertisers"
+                  ],
+                  "evidence": "selling access to it, chiefly to advertisers",
+                  "explanation": "'Cost users nothing' = 'free at the point of use'; 'mostly' = 'chiefly'."
+                },
+                {
+                  "prompt": "Critics say that features such as continuous feeds take away the natural ______ that older media used to provide.",
+                  "answer": "stopping points",
+                  "accept": [
+                    "stopping points"
+                  ],
+                  "evidence": "remove the natural stopping points that once punctuated media consumption",
+                  "explanation": "'Take away' = 'remove'; 'older media used to provide' paraphrases 'once punctuated media consumption', e.g. the end of a television programme."
+                },
+                {
+                  "prompt": "Hale believes that the word ______ disguises a process that is really a kind of extraction.",
+                  "answer": "engagement",
+                  "accept": [
+                    "engagement"
+                  ],
+                  "evidence": "the language of 'engagement' conceals what is really a form of extraction",
+                  "explanation": "'Disguises' = 'conceals'; 'a kind of extraction' = 'a form of extraction'."
+                },
+                {
+                  "prompt": "According to Ross, the root of the problem is the platforms' ______ rather than any single feature.",
+                  "answer": "business model",
+                  "accept": [
+                    "business model"
+                  ],
+                  "evidence": "the problem lies less in any particular feature than in the underlying business model",
+                  "explanation": "'The root of the problem' paraphrases 'the problem lies... in'; 'rather than any single feature' = 'less in any particular feature'. 'Underlying business model' is three words, so the two-word answer is 'business model'."
+                },
+                {
+                  "prompt": "Desai warns that in studies of screen use it is hard to separate ______ from causation.",
+                  "answer": "correlation",
+                  "accept": [
+                    "correlation"
+                  ],
+                  "evidence": "correlation is difficult to disentangle from causation",
+                  "explanation": "'Hard to separate' paraphrases 'difficult to disentangle'. Her example: unhappy teenagers may go online more, rather than going online making them unhappy."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

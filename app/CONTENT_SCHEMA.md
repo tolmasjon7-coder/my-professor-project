@@ -62,8 +62,12 @@ The validator must print `OK` with no errors before a file is committed.
 ```
 
 - `category`: `"task2"` (essay topic vocabulary), `"task1"` (language for
-  describing graphs, tables, processes and maps) or `"academic"` (general
-  academic writing language: linking, hedging, cause and effect, argument).
+  describing graphs, tables, processes and maps), `"academic"` (general
+  academic writing language: linking, hedging, cause and effect, argument) or
+  `"reading"` (subject vocabulary that often appears in Academic Reading
+  passages: biology, earth science, psychology, history and so on).
+- A `word` must be unique across **all** vocabulary files. Check a file with
+  `python3 tool/validate_content.py --dupes assets/content/vocabulary/<file>.json`.
 - Topics with the same `id` in different files are merged, so a file may add
   more words to an existing topic.
 - `pos`: noun, verb, adjective, adverb, phrase, phrasal verb, noun phrase,
@@ -221,3 +225,26 @@ Learners do not submit essays.
   question, Task 1 data language (trends, comparisons, approximations,
   proportions), process passives and sequencers, map language, article and
   preposition accuracy, academic tone (informal → formal).
+
+## Full Reading tests: `assets/content/tests/*.json`
+
+```json
+{
+  "tests": [
+    {
+      "id": "t01",
+      "title": "Full Reading Test 1",
+      "passages": [ { "id": "t01-p1-...", "stage": 1, ... }, { "stage": 2 }, { "stage": 3 } ]
+    }
+  ]
+}
+```
+
+- Exactly **3 passages** in the reading format above, rising in difficulty
+  (`stage` 1, 2, 3), with **40 questions in total** (13 + 13 + 14).
+- Passage ids start with the test id (`t01-p1-...`).
+- Test passages are kept apart from the practice passages: they are only used
+  for checkpoint and gate tests (60 minutes, scored out of 40).
+- Across the three passages use at least six different question tasks, as in
+  the real test: matching headings, matching information, matching features,
+  T/F/NG, Y/N/NG, multiple choice, sentence completion, summary completion.

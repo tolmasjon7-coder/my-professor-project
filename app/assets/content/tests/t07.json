@@ -1,0 +1,456 @@
+{
+  "tests": [
+    {
+      "id": "t07",
+      "title": "Full Reading Test 7",
+      "passages": [
+        {
+          "id": "t07-p1-salt",
+          "stage": 1,
+          "title": "Salt: The Ordinary Mineral That Shaped History",
+          "topic": "History",
+          "skill": "Scanning for information and sentence completion",
+          "paragraphs": [
+            "Today salt is so cheap and plentiful that it is hard to imagine anyone fighting over it. It can be bought for very little almost anywhere in the world, and many people are more concerned about eating too much of it than about obtaining enough. Yet for most of recorded history, salt was a valuable commodity, traded over long distances, taxed heavily by governments and, on occasion, the cause of serious unrest. Its story reveals a great deal about how human societies have fed themselves and how states have raised money.",
+            "Part of salt's importance lies in biology. The human body needs sodium to regulate its fluids and to allow nerves and muscles to work properly, and it cannot store large reserves of it. Hunter-gatherers whose diet included plenty of meat probably obtained much of what they needed from their food. However, as people settled down and came to depend on cereal crops, which contain relatively little sodium, they had to find salt from other sources. Domestic animals also required it, so farming communities had a double reason to secure a reliable supply.",
+            "Its second great value was as a preservative. Before refrigeration, meat and fish spoiled quickly, particularly in warm weather. Salt draws water out of food, and most of the bacteria that cause decay cannot survive in such dry, salty conditions. This made it possible to store food through the winter and to carry it on long journeys. In medieval northern Europe, huge quantities of herring were salted and packed into barrels, and later salted cod from the North Atlantic became a staple food for sailors and a major item of trade. Salt was also used to turn animal skins into leather, and in ancient Egypt a naturally occurring salt mixture known as natron was used to dry out bodies before burial.",
+            "Methods of obtaining salt depended on local geography. In hot coastal regions, seawater could be let into shallow ponds and left for the sun and wind to evaporate, leaving a crust of salt behind. In cooler or cloudier places this process was too slow, so salt water from the sea or from inland springs was boiled in large pans over fires, which consumed enormous amounts of fuel. A third method was to dig rock salt from underground deposits, the remains of ancient seas that dried up millions of years ago.",
+            "Because good sources were unevenly distributed, salt was carried along some of the oldest trade routes in the world. One of the major roads leading into ancient Rome was named after the salt that travelled along it. In West Africa, camel caravans crossed the Sahara carrying slabs of rock salt cut from desert deposits to markets further south, where salt was scarce, and returned with gold and other goods. Some early accounts suggest that the two were sometimes exchanged in roughly equal weight, although such stories may well have been exaggerated. It is often claimed, too, that Roman soldiers were paid in salt and that this is the origin of the English word 'salary'. The word does come from the Latin for salt, but historians have found little firm evidence that soldiers actually received their wages in this form.",
+            "Governments were quick to recognise that a product everyone needed could be a dependable source of revenue. In China, the state took control of salt production more than two thousand years ago, and income from salt remained important to Chinese rulers for centuries. In France, a salt tax known as the gabelle obliged people in some regions to buy a fixed amount of salt each year at prices set by the state. The burden of the tax varied enormously from one province to another, which encouraged widespread smuggling, and it was so unpopular that it was abolished during the Revolution, although a salt tax was later reintroduced. In British-ruled India, laws that prohibited Indians from making or selling their own salt became a symbol of colonial injustice. In 1930, Mohandas Gandhi led a long march to the coast, where he and his followers made salt from seawater in open defiance of the law, an act that attracted international attention.",
+            "Over the past two centuries, salt has lost much of its former status. Geologists located vast new deposits, industrial methods made extraction cheap, and refrigeration and canning reduced the need to preserve food with salt. Today, only a modest share of the salt produced worldwide ends up on dinner tables. Far more is used by the chemical industry to manufacture products such as chlorine and caustic soda, and in colder countries large amounts are spread on roads in winter to prevent ice from forming. Salt has become so ordinary that its long history as a source of wealth, conflict and power is easily forgotten."
+          ],
+          "groups": [
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+              "questions": [
+                {
+                  "prompt": "A diet based mainly on grain provides less sodium than one containing a large amount of meat.",
+                  "answer": "True",
+                  "evidence": "as people settled down and came to depend on cereal crops, which contain relatively little sodium, they had to find salt from other sources",
+                  "explanation": "'Grain' = 'cereal crops'. Meat-eating hunter-gatherers 'obtained much of what they needed from their food', whereas cereals 'contain relatively little sodium', so the comparison in the statement is supported."
+                },
+                {
+                  "prompt": "Salted cod was eaten mainly by people who lived in coastal towns.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage says salted cod was 'a staple food for sailors' and 'a major item of trade', but it says nothing about which groups ate most of it on land. The mention of the sea makes 'coastal towns' tempting, but there is no information."
+                },
+                {
+                  "prompt": "Boiling salt water was the usual method of producing salt in hot, sunny coastal areas.",
+                  "answer": "False",
+                  "evidence": "In cooler or cloudier places this process was too slow, so salt water from the sea or from inland springs was boiled in large pans over fires",
+                  "explanation": "In hot coastal regions the sun and wind evaporated seawater in shallow ponds. Boiling was used in the opposite conditions, 'cooler or cloudier places', so the statement contradicts the passage."
+                },
+                {
+                  "prompt": "There is strong evidence that Roman soldiers were given salt instead of money as payment.",
+                  "answer": "False",
+                  "evidence": "historians have found little firm evidence that soldiers actually received their wages in this form",
+                  "explanation": "'Strong evidence' is the opposite of 'little firm evidence'. The link between 'salary' and the Latin word for salt is real, but the story about soldiers' pay is not supported."
+                },
+                {
+                  "prompt": "In parts of France, people were required to purchase salt whether they wanted it or not.",
+                  "answer": "True",
+                  "evidence": "a salt tax known as the gabelle obliged people in some regions to buy a fixed amount of salt each year",
+                  "explanation": "'Were required to purchase' paraphrases 'obliged ... to buy', and 'in parts of France' = 'in some regions'. A fixed yearly amount means people had no choice."
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Choose the correct letter, A–G. You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "questions": [
+                {
+                  "prompt": "a reference to a modern concern about salt",
+                  "answer": "A",
+                  "evidence": "many people are more concerned about eating too much of it than about obtaining enough",
+                  "explanation": "'A modern concern' = people today being 'concerned about eating too much of it'. Paragraph G also describes the present, but it is about how salt is used, not about worries."
+                },
+                {
+                  "prompt": "a reason why agricultural communities needed salt for more than their own diet",
+                  "answer": "B",
+                  "evidence": "Domestic animals also required it, so farming communities had a double reason to secure a reliable supply.",
+                  "explanation": "'Agricultural communities' = 'farming communities'; 'more than their own diet' = their 'domestic animals' also needed salt, giving them 'a double reason'."
+                },
+                {
+                  "prompt": "a mention of a road whose name came from a product carried on it",
+                  "answer": "E",
+                  "evidence": "One of the major roads leading into ancient Rome was named after the salt that travelled along it.",
+                  "explanation": "'A road whose name came from a product' paraphrases 'named after the salt that travelled along it'. Do not confuse this with the camel caravan routes across the Sahara, which are not said to be named after salt."
+                },
+                {
+                  "prompt": "a list of developments that made salt less valuable",
+                  "answer": "G",
+                  "evidence": "Geologists located vast new deposits, industrial methods made extraction cheap, and refrigeration and canning reduced the need to preserve food with salt.",
+                  "explanation": "'Made salt less valuable' paraphrases 'lost much of its former status', and the sentence lists three developments: new deposits, cheap extraction and new ways of preserving food."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "The ancient Egyptians used a natural mixture of salts to ______ the bodies of the dead before they were buried.",
+                  "answer": "dry out",
+                  "accept": [
+                    "dry out"
+                  ],
+                  "evidence": "in ancient Egypt a naturally occurring salt mixture known as natron was used to dry out bodies before burial",
+                  "explanation": "'A natural mixture of salts' = 'a naturally occurring salt mixture'; 'before they were buried' = 'before burial'. The gap needs a verb, so the answer is 'dry out'."
+                },
+                {
+                  "prompt": "Heating salt water in pans over fires was a method that required very large quantities of ______.",
+                  "answer": "fuel",
+                  "accept": [
+                    "fuel"
+                  ],
+                  "evidence": "boiled in large pans over fires, which consumed enormous amounts of fuel",
+                  "explanation": "'Required very large quantities of' paraphrases 'consumed enormous amounts of'. 'Pans' and 'fires' appear in the prompt already, so the missing word is 'fuel'."
+                },
+                {
+                  "prompt": "Deposits of rock salt found underground were left behind when ______ dried up millions of years ago.",
+                  "answer": "ancient seas",
+                  "accept": [
+                    "ancient seas",
+                    "seas"
+                  ],
+                  "evidence": "the remains of ancient seas that dried up millions of years ago",
+                  "explanation": "'Were left behind' paraphrases 'the remains of'. 'Seas' alone is incomplete; the passage specifies 'ancient seas', which fits the two-word limit."
+                },
+                {
+                  "prompt": "Most of the salt produced today is used not as food but by the ______.",
+                  "answer": "chemical industry",
+                  "accept": [
+                    "chemical industry",
+                    "the chemical industry"
+                  ],
+                  "evidence": "Far more is used by the chemical industry to manufacture products such as chlorine and caustic soda",
+                  "explanation": "'Most ... not as food' paraphrases 'only a modest share ... ends up on dinner tables' and 'far more'. Roads are another use, but the passage says 'far more' goes to the chemical industry."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t07-p2-glaciers",
+          "stage": 2,
+          "title": "Vanishing Ice: Mountain Glaciers and the Water Downstream",
+          "topic": "Environment",
+          "skill": "Matching headings, writer's views and summary completion",
+          "paragraphs": [
+            "For centuries, the glaciers of the world's great mountain ranges seemed as permanent as the peaks themselves. Today, few features of the landscape illustrate environmental change more vividly. Across the Alps, the Andes, the Himalaya and the ranges of Central Asia, most glaciers have been shrinking since at least the late nineteenth century, and measurements suggest that the rate of loss has increased markedly in recent decades. Photographs taken from the same viewpoint a century apart often show valleys once filled with ice now covered in bare rock and rubble. Yet the most significant consequences of this retreat may be felt not in the mountains but far below them, by people who have never seen a glacier.",
+            "To understand why, it helps to think of a glacier as a natural reservoir. In winter, snow accumulates at high altitude and is gradually compressed into ice, locking away water that would otherwise run off immediately. In summer, part of this ice melts and feeds the rivers below. Crucially, the release is greatest during the hottest and often driest months, exactly when crops need water most and when rainfall may be scarce. In effect, glaciers transfer water from wetter seasons, and from wetter years, to periods of need, smoothing out the natural variability of supply in a way that few artificial structures can match.",
+            "Paradoxically, a melting glacier at first provides more water, not less. As temperatures rise, the ice melts faster, and rivers fed by glaciers may carry larger summer flows than before. Hydrologists refer to the point at which this extra flow reaches its maximum as 'peak water'. Beyond that point, the glacier has become too small to sustain high levels of melting, and summer flows begin to decline, eventually leaving rivers dependent on rain and seasonal snow alone. Some river basins may already have passed this peak, while in others it is expected later in the century. For communities that have grown accustomed to abundant meltwater, the early phase of glacier loss can therefore create a dangerously misleading impression of plenty.",
+            "How serious the eventual decline will be depends greatly on location. In regions dominated by monsoon rains, such as the plains of the Ganges, meltwater makes up a relatively small proportion of total river flow, and changes in rainfall are likely to matter more. In drier regions the picture is very different. In parts of the central Andes, glaciers supply a substantial share of river water during the long dry season, supporting cities, farms and hydroelectric plants. Similarly, the rivers that flow from the Pamir and Tien Shan mountains across the plains of Central Asia carry meltwater that irrigates cotton, wheat and orchards hundreds of kilometres from its source. In such places, the gradual disappearance of glacial ice threatens not only drinking water but also agriculture and energy supplies.",
+            "Retreating glaciers also bring more immediate dangers. As the ice withdraws, meltwater often collects in lakes held back by loose ridges of rock and debris that the glacier deposited earlier. These natural dams can fail suddenly, perhaps after an avalanche or landslide plunges into the lake, releasing a flood that may sweep away roads, bridges and villages far downstream. The number and size of such lakes appear to have increased in several mountain ranges, and some governments have begun to install warning systems or to lower water levels artificially, although monitoring remote lakes remains difficult and expensive.",
+            "Forecasting the future of glaciers is complicated by gaps in knowledge. Many high mountain regions have few weather stations, and direct measurements of glacier mass exist for only a small fraction of the world's glaciers, so scientists rely heavily on satellite observations and computer models. Nor have all glaciers behaved in the same way. In the Karakoram range, for example, a number of glaciers remained stable or even advanced for a time while those elsewhere were shrinking, a pattern that researchers have linked to local factors such as changes in snowfall, although the explanation is still debated. Such exceptions do not reverse the overall trend, but they are a reminder that predictions for individual regions should be treated with caution.",
+            "Downstream communities are already experimenting with ways to adapt. Some are building additional reservoirs to store water in place of the ice, though dams are costly and can have damaging effects of their own. Others are concentrating on using water more efficiently, for instance by repairing leaking canals or replacing flood irrigation with methods that deliver water directly to the roots of crops. In the high desert of Ladakh in northern India, villagers have built so-called 'ice stupas', tall cones of ice formed by spraying water into the freezing winter air; these melt slowly in spring, when fields need watering before the natural meltwater arrives. Local ingenuity of this kind deserves recognition, but it would be unrealistic to expect it to replace a resource on the scale of a glacier. In the long run, the most important measures may well be political: because major rivers often cross national borders, the countries that share them will need agreements on how a diminishing resource is to be divided."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs.",
+              "options": [
+                "i  A sudden threat created by melting ice",
+                "ii  Why some glaciers are now growing again",
+                "iii  Glaciers as a way of saving water for times of need",
+                "iv  Incomplete data and unexpected exceptions",
+                "v  The rising cost of hydroelectric power",
+                "vi  A temporary gain that may give false reassurance",
+                "vii  Practical and political responses to a dwindling supply",
+                "viii  Large dams as the best solution for farmers",
+                "ix  Why the impact will vary from one region to another"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "iii  Glaciers as a way of saving water for times of need",
+                  "evidence": "it helps to think of a glacier as a natural reservoir",
+                  "explanation": "'Saving water' paraphrases 'locking away water', and 'times of need' = 'periods of need'. The paragraph explains how glaciers store winter snow and release it in the driest months."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "vi  A temporary gain that may give false reassurance",
+                  "evidence": "the early phase of glacier loss can therefore create a dangerously misleading impression of plenty",
+                  "explanation": "'A temporary gain' = more water at first, until 'peak water'; 'false reassurance' = 'a dangerously misleading impression of plenty'."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "ix  Why the impact will vary from one region to another",
+                  "evidence": "How serious the eventual decline will be depends greatly on location.",
+                  "explanation": "'Vary from one region to another' paraphrases 'depends greatly on location'; the paragraph contrasts the Ganges plains with the Andes and Central Asia. Heading v is a trap: hydroelectric plants are mentioned only as one example, and nothing is said about costs."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "i  A sudden threat created by melting ice",
+                  "evidence": "Retreating glaciers also bring more immediate dangers.",
+                  "explanation": "'A sudden threat' paraphrases 'more immediate dangers', namely lakes whose natural dams 'can fail suddenly' and cause floods."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "iv  Incomplete data and unexpected exceptions",
+                  "evidence": "Forecasting the future of glaciers is complicated by gaps in knowledge.",
+                  "explanation": "'Incomplete data' = 'gaps in knowledge' and few weather stations; 'unexpected exceptions' = the Karakoram glaciers. Heading ii is wrong: these glaciers were stable or advanced 'for a time', and the passage does not say glaciers are growing now."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "vii  Practical and political responses to a dwindling supply",
+                  "evidence": "the most important measures may well be political",
+                  "explanation": "The paragraph describes practical measures (reservoirs, efficient irrigation, ice stupas) and political ones (agreements between countries); 'dwindling' = 'diminishing'. Heading viii is wrong because dams are described as 'costly' with 'damaging effects', not as the best solution."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "According to the writer, the most important effects of glacier retreat may be experienced by",
+                  "options": [
+                    "communities living close to the glaciers themselves.",
+                    "people living far from the mountains.",
+                    "scientists who photograph mountain landscapes.",
+                    "visitors to the Alps and the Himalaya."
+                  ],
+                  "answer": "people living far from the mountains.",
+                  "evidence": "the most significant consequences of this retreat may be felt not in the mountains but far below them, by people who have never seen a glacier",
+                  "explanation": "'Far from the mountains' paraphrases 'far below them' and 'people who have never seen a glacier'. Option A is the opposite of the writer's point; the Alps and photographs are mentioned only as evidence of retreat."
+                },
+                {
+                  "prompt": "What does the writer say about glaciers as natural reservoirs?",
+                  "options": [
+                    "They collect most of their water from summer rainfall.",
+                    "They supply rivers at an even rate throughout the year.",
+                    "They hold more water than any artificial reservoir.",
+                    "They release most water when it is needed most."
+                  ],
+                  "answer": "They release most water when it is needed most.",
+                  "evidence": "the release is greatest during the hottest and often driest months, exactly when crops need water most",
+                  "explanation": "'Release most water' = 'the release is greatest'; 'when it is needed most' = 'when crops need water most'. Option C is a trap: 'few artificial structures can match' refers to smoothing out supply, not to the amount of water stored."
+                },
+                {
+                  "prompt": "Why is glacier loss expected to have a smaller effect on the plains of the Ganges?",
+                  "options": [
+                    "The glaciers that feed the river are retreating more slowly.",
+                    "Farmers there have already built large reservoirs.",
+                    "Most of the river's water comes from rainfall.",
+                    "The river is supplied mainly by groundwater."
+                  ],
+                  "answer": "Most of the river's water comes from rainfall.",
+                  "evidence": "meltwater makes up a relatively small proportion of total river flow, and changes in rainfall are likely to matter more",
+                  "explanation": "The Ganges region is 'dominated by monsoon rains', so meltwater is only 'a relatively small proportion' of the flow. The passage does not compare the speed of glacier retreat there (A), mention reservoirs there (C) or groundwater (D)."
+                },
+                {
+                  "prompt": "What is the writer's view of the ice stupas built in Ladakh?",
+                  "options": [
+                    "They are too expensive for most villages to build.",
+                    "They are admirable but cannot solve the problem on their own.",
+                    "They are likely to be copied widely in other countries.",
+                    "They are less effective than large dams."
+                  ],
+                  "answer": "They are admirable but cannot solve the problem on their own.",
+                  "evidence": "Local ingenuity of this kind deserves recognition, but it would be unrealistic to expect it to replace a resource on the scale of a glacier.",
+                  "explanation": "'Admirable' = 'deserves recognition'; 'cannot solve the problem on their own' = 'unrealistic to expect it to replace a resource on the scale of a glacier'. Cost is discussed for dams, not for ice stupas, and the writer never compares the two directly."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Lakes formed by meltwater are held back by unstable natural dams, which may burst if, for example, an ______ or a landslide falls into the water.",
+                  "answer": "avalanche",
+                  "accept": [
+                    "avalanche"
+                  ],
+                  "evidence": "perhaps after an avalanche or landslide plunges into the lake",
+                  "explanation": "'Burst' paraphrases 'fail suddenly' and 'falls into the water' = 'plunges into the lake'. The grammar ('an ______') needs a noun beginning with a vowel."
+                },
+                {
+                  "prompt": "To reduce the risk, some governments are introducing ______ or artificially reducing the amount of water in the lakes.",
+                  "answer": "warning systems",
+                  "accept": [
+                    "warning systems"
+                  ],
+                  "evidence": "some governments have begun to install warning systems or to lower water levels artificially",
+                  "explanation": "'Introducing' paraphrases 'install', and 'artificially reducing the amount of water' = 'lower water levels artificially'."
+                },
+                {
+                  "prompt": "Predictions are difficult because there are not many ______ in high mountain areas, so researchers depend largely on satellites and models.",
+                  "answer": "weather stations",
+                  "accept": [
+                    "weather stations"
+                  ],
+                  "evidence": "Many high mountain regions have few weather stations",
+                  "explanation": "'Not many' = 'few'; 'depend largely on' = 'rely heavily on'. 'Computer models' also appears nearby, but the prompt already mentions models as the alternative."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t07-p3-ai-creativity",
+          "stage": 3,
+          "title": "Can a Machine Be Creative?",
+          "topic": "Technology and Philosophy",
+          "skill": "Matching features and identifying the writer's views",
+          "paragraphs": [
+            "The question of whether machines might one day be creative is considerably older than the technology that has recently brought it to public attention. In the 1840s, Ada Lovelace, reflecting on Charles Babbage's design for a mechanical computing engine, observed that such a device could do only what it had been instructed to do and could therefore originate nothing of its own. A little over a century later, Alan Turing returned to this objection, suggesting that it underestimated how often machines surprise even the people who build them. What has changed in recent years is not the shape of the argument but its urgency. Systems trained on enormous quantities of human-made text, images and music now produce poems, pictures and melodies that many people cannot readily distinguish from human work, and what was once an abstract puzzle has become a practical matter for artists, educators and lawmakers.",
+            "Much of the disagreement turns on what is meant by the word itself. Researchers who study creativity commonly define it as the production of something that is both new and valuable, and some add that it must also be surprising. On this definition, judged purely by results, it is difficult to deny that certain programs qualify. When a game-playing system defeated one of the strongest players of Go, it made at least one move that many expert commentators initially took for a mistake and later came to admire as strikingly original. Yet the definition is less decisive than it appears, for it says nothing about how the novelty arises, and it is precisely this that sceptics regard as essential.",
+            "Among philosophers, Helen Marsh argues that creativity is a property not of objects but of agents. A painting, in her account, is creative because someone was trying to achieve something with it, was capable of failing, and could recognise whether the result was any good. Current systems, she contends, generate outputs without caring about them in any sense, and cannot judge their own work except by measures their designers have supplied. The novelist Ruth Calloway approaches the matter from a different angle. For her, much of what readers value in a work of fiction is the knowledge that it emerged from a particular life; remove the person, she suggests, and the same words lose part of their meaning, however accomplished they may be.",
+            "Computer scientists are themselves divided. Priya Raman points out that human artists do not create from nothing either: they absorb the conventions of their predecessors, imitate before they innovate, and combine familiar elements in unfamiliar ways. The difference between a human and a machine, on this view, is one of degree rather than of kind, and much of the reluctance to credit machines with any creativity reflects an attachment to human uniqueness rather than a reasoned position. Tomas Lindqvist, who also designs such systems, is less persuaded. He accepts that their outputs can be new, but maintains that they are new only within the boundaries of the material on which the systems were trained. Such programs, he argues, are superb at filling the spaces between existing examples but incapable of the kind of leap that redefines what a style or a genre can be.",
+            "This distinction echoes an influential account that separates three kinds of creativity. The first combines familiar ideas in new ways; the second explores the possibilities of an established style or set of rules, as a composer might work within the conventions of a traditional musical form; the third transforms the rules themselves, so that things become possible which previously could not even have been conceived. Few would dispute that machines can at least produce outputs of the first two kinds. The third is far more contentious, although it is worth remembering that genuinely transformational achievements are rare among humans too, and that most of the work people happily describe as creative belongs to the first two categories.",
+            "Artists who actually work with these tools often describe a more modest and practical reality. The composer Daniel Okafor, who uses a music-generating system, reports that most of its suggestions are unremarkable, and that the skill lies in recognising the occasional idea worth developing and discarding the rest. He likens the process to improvising with a partner whose contributions are unpredictable. Such accounts suggest that the creative act may be shared between person and machine, with judgement and selection resting firmly with the human. Historical parallels are tempting here. When photography emerged in the nineteenth century, some feared that it would make painting redundant. In the event, painting did not disappear; relieved in part of the task of recording appearances accurately, many painters turned their attention to other aims.",
+            "Whether this precedent will hold is uncertain, and it would be unwise to dismiss the economic anxieties of illustrators, musicians and writers whose livelihoods may be affected regardless of how the philosophical argument is resolved. Nevertheless, the persistent difficulty of answering the question arguably reveals as much about our concept of creativity as it does about the machines. We have tended to treat creativity as a single faculty that a being either possesses or lacks. It may be more useful to regard it as a cluster of capacities, among them the generation of novelty, the evaluation of results and the intention that lies behind them, some of which machines plainly display and others of which, so far at least, they do not. On that view, the question of whether a machine can be creative admits no simple yes or no, and perhaps it never did."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–E.",
+              "options": [
+                "A  Helen Marsh",
+                "B  Ruth Calloway",
+                "C  Priya Raman",
+                "D  Tomas Lindqvist",
+                "E  Daniel Okafor"
+              ],
+              "questions": [
+                {
+                  "prompt": "Machine-generated work is original only within the limits of what the system has previously been exposed to.",
+                  "answer": "D  Tomas Lindqvist",
+                  "evidence": "maintains that they are new only within the boundaries of the material on which the systems were trained",
+                  "explanation": "'Original only within the limits' paraphrases 'new only within the boundaries'; 'what the system has previously been exposed to' = 'the material on which the systems were trained'. Raman (C) also discusses learning from earlier work, but she uses it to defend machines, not to limit them."
+                },
+                {
+                  "prompt": "Resistance to the idea that machines can be creative is based more on emotion than on argument.",
+                  "answer": "C  Priya Raman",
+                  "evidence": "much of the reluctance to credit machines with any creativity reflects an attachment to human uniqueness rather than a reasoned position",
+                  "explanation": "'Resistance' = 'reluctance'; 'based more on emotion than on argument' = 'an attachment to human uniqueness rather than a reasoned position'."
+                },
+                {
+                  "prompt": "The significance of a piece of writing is partly bound up with the life of the person who wrote it.",
+                  "answer": "B  Ruth Calloway",
+                  "evidence": "much of what readers value in a work of fiction is the knowledge that it emerged from a particular life",
+                  "explanation": "'A piece of writing' = 'a work of fiction'; Calloway says that without the person 'the same words lose part of their meaning'. Marsh (A) also stresses the human maker, but her focus is intention and self-judgement, not the writer's life."
+                },
+                {
+                  "prompt": "The person's main contribution lies in deciding which machine-generated ideas are worth pursuing.",
+                  "answer": "E  Daniel Okafor",
+                  "evidence": "the skill lies in recognising the occasional idea worth developing and discarding the rest",
+                  "explanation": "'Deciding which ideas are worth pursuing' paraphrases 'recognising the occasional idea worth developing and discarding the rest'."
+                },
+                {
+                  "prompt": "Genuine creativity requires the possibility that the creator might not succeed.",
+                  "answer": "A  Helen Marsh",
+                  "evidence": "someone was trying to achieve something with it, was capable of failing",
+                  "explanation": "'Might not succeed' paraphrases 'was capable of failing'. For Marsh, a creative agent must try, risk failure and judge the result, which current systems cannot do."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "The debate about machine creativity has become more pressing because it now has real-world consequences.",
+                  "answer": "Yes",
+                  "evidence": "What has changed in recent years is not the shape of the argument but its urgency.",
+                  "explanation": "'More pressing' = 'urgency', and 'real-world consequences' paraphrases 'has become a practical matter for artists, educators and lawmakers'."
+                },
+                {
+                  "prompt": "The widely accepted definition of creativity is enough to settle whether machines are creative.",
+                  "answer": "No",
+                  "evidence": "Yet the definition is less decisive than it appears",
+                  "explanation": "'Enough to settle' is contradicted by 'less decisive than it appears': the writer says the definition ignores 'how the novelty arises', which is the very point in dispute."
+                },
+                {
+                  "prompt": "The unusual move made by the Go-playing system has since been widely adopted by human players.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer says commentators first saw the move as a mistake and later admired it as original, but says nothing about whether human players went on to copy it. Admiration is not the same as adoption."
+                },
+                {
+                  "prompt": "Most of the human work that people regard as creative involves changing the basic rules of a field.",
+                  "answer": "No",
+                  "evidence": "most of the work people happily describe as creative belongs to the first two categories",
+                  "explanation": "Changing the rules is the third, 'transformational' kind of creativity, which the writer says is 'rare among humans too'. Most creative work belongs to the first two kinds, so the statement contradicts the writer."
+                },
+                {
+                  "prompt": "The financial worries of people working in creative professions deserve to be taken seriously.",
+                  "answer": "Yes",
+                  "evidence": "it would be unwise to dismiss the economic anxieties of illustrators, musicians and writers",
+                  "explanation": "'Financial worries' = 'economic anxieties'; 'deserve to be taken seriously' paraphrases 'it would be unwise to dismiss'. The writer adds that this is true 'regardless of how the philosophical argument is resolved'."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "Why does the writer refer to Ada Lovelace and Alan Turing in the first paragraph?",
+                  "options": [
+                    "to show that the central question existed long before today's technology",
+                    "to demonstrate that Turing proved Lovelace's objection to be wrong",
+                    "to argue that early machines were more creative than is usually believed",
+                    "to explain why modern systems are trained on human-made material"
+                  ],
+                  "answer": "to show that the central question existed long before today's technology",
+                  "evidence": "The question of whether machines might one day be creative is considerably older than the technology that has recently brought it to public attention.",
+                  "explanation": "The two historical figures illustrate that the question is 'considerably older than the technology'. Turing only 'suggested' that the objection underestimated machines, so B is too strong; C and D are not stated."
+                },
+                {
+                  "prompt": "In paragraph E, what does the writer suggest about the claim that machines cannot achieve the third kind of creativity?",
+                  "options": [
+                    "It has now been proved by experts in the field.",
+                    "Even if it is true, it does not clearly separate machines from most human creators.",
+                    "It will probably be disproved by the next generation of systems.",
+                    "It shows that only the third kind of creativity has real value."
+                  ],
+                  "answer": "Even if it is true, it does not clearly separate machines from most human creators.",
+                  "evidence": "genuinely transformational achievements are rare among humans too",
+                  "explanation": "Because transformational creativity is 'rare among humans too', failing to achieve it would not make machines very different from most people. The writer calls the issue 'contentious', so A (proved) and C (soon overcome) are not supported, and D is never claimed."
+                },
+                {
+                  "prompt": "The writer mentions the arrival of photography in order to",
+                  "options": [
+                    "prove that fears about the effects of AI on artists are unjustified.",
+                    "argue that painters should make greater use of new tools.",
+                    "suggest that a new technology may change an art form rather than destroy it.",
+                    "explain why illustrators are more at risk than other artists."
+                  ],
+                  "answer": "suggest that a new technology may change an art form rather than destroy it.",
+                  "evidence": "In the event, painting did not disappear",
+                  "explanation": "Painting survived and 'many painters turned their attention to other aims', i.e. the art form changed. A is a trap: the writer says 'whether this precedent will hold is uncertain', so fears about AI are not dismissed."
+                },
+                {
+                  "prompt": "Which of the following best summarises the writer's conclusion?",
+                  "options": [
+                    "Machines will eventually equal humans in every aspect of creativity.",
+                    "Only humans can be creative, because only they act with intention.",
+                    "Creativity is better seen as a set of abilities, some of which machines already show.",
+                    "The question of machine creativity is meaningless and should be abandoned."
+                  ],
+                  "answer": "Creativity is better seen as a set of abilities, some of which machines already show.",
+                  "evidence": "It may be more useful to regard it as a cluster of capacities",
+                  "explanation": "'A set of abilities' = 'a cluster of capacities', some of which 'machines plainly display'. D is a trap: 'admits no simple yes or no' means the answer is complex, not that the question is meaningless. A and B each give the simple answer the writer rejects."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

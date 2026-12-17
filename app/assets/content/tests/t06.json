@@ -1,0 +1,450 @@
+{
+  "tests": [
+    {
+      "id": "t06",
+      "title": "Full Reading Test 6",
+      "passages": [
+        {
+          "id": "t06-p1-locusts",
+          "stage": 1,
+          "title": "The Desert Locust: From Loner to Swarm",
+          "topic": "Biology and Agriculture",
+          "skill": "Matching headings, True / False / Not Given and sentence completion",
+          "paragraphs": [
+            "For much of its life, the desert locust is an unremarkable insect. It looks very like an ordinary grasshopper, and in most years it lives quietly in the dry lands that stretch from West Africa across the Arabian Peninsula to South-west Asia. Yet under certain conditions this same species can transform itself into one of the most destructive pests on Earth, and farmers in the regions its swarms reach still regard it with a mixture of dread and resignation. Understanding how a solitary insect becomes part of a vast, travelling swarm has been a central aim of scientists since the early twentieth century.",
+            "In its normal state, which scientists call the solitarious phase, the desert locust is shy and avoids its own kind. Individuals are scattered thinly across a huge area, and their sandy or greenish colouring helps them blend into their surroundings. Solitarious adults tend to fly at night, usually alone, and their numbers are generally too low to cause any noticeable damage to crops. Long quiet periods of this kind, known as recessions, may last for many years, during which the insect attracts little attention outside the specialist organisations that track it.",
+            "Change usually begins with rain. Desert locusts lay their eggs in moist, sandy soil, where the female pushes the tip of her abdomen several centimetres below the surface. When unusually heavy rain falls in a normally dry area, conditions improve dramatically: the soil remains damp long enough for eggs to develop, and fresh plants appear for the young to eat. Several generations may then be produced in quick succession, multiplying the population many times over within a few months. The danger arises when the rains end. As the desert dries, green vegetation shrinks into ever smaller patches, and the growing numbers of locusts are forced together in the places where food remains.",
+            "It is this crowding that triggers the remarkable change known as gregarisation. Laboratory experiments have shown that repeated physical contact, especially when the insects' hind legs are touched, is enough to alter their behaviour. Within hours, a locust that once avoided others becomes more active and is attracted to them rather than repelled. This rapid shift has been linked to a rise in a chemical messenger in the insect's nervous system. Other changes take longer. Young gregarious locusts develop striking black and yellow markings instead of green camouflage, and over successive generations adult body proportions also change. Importantly, the process can run in reverse: if the insects are separated again, their descendants gradually return to the solitary form.",
+            "Once enough locusts have become gregarious, they act together. The wingless young, known as hoppers, gather in groups called bands, which march across the ground, feeding as they go. As winged adults, they form swarms that may cover many square kilometres, with tens of millions of insects in each one. Swarms generally travel downwind and can move well over a hundred kilometres in a single day; on at least one occasion a swarm has even crossed the Atlantic Ocean. Because a single adult can eat roughly its own weight in fresh vegetation daily, a large swarm can consume as much food in a day as a substantial human population. Crops, pasture and trees may all be stripped bare.",
+            "Because swarms are so difficult to stop once they have formed, the emphasis today is on early warning. National teams in affected countries survey remote breeding areas, recording the numbers and development of any locusts they find and the state of the vegetation. Much of this information is now entered into handheld devices and sent by satellite link to national locust centres, and from there to an international information service run under the Food and Agriculture Organization of the United Nations. Analysts combine these field reports with satellite images that show where rain has fallen and where plants are growing, and issue regular bulletins and, when necessary, warnings to countries likely to be affected.",
+            "The aim of this monitoring is preventive control: finding and treating outbreaks while they are still small, before bands and swarms can form. In practice, treatment usually means spraying chemical pesticides from vehicles or aircraft, although products based on a naturally occurring fungus are increasingly used in sensitive areas. These are safer for other wildlife but act more slowly, typically taking a week or more to kill the insects. Prevention is not always successful. Breeding areas may be too remote or too dangerous for survey teams to reach, and during long recessions governments and donors may lose interest, so that funding, equipment and trained staff are reduced. When exceptional rains arrive, as they did after cyclones struck the Arabian Peninsula in the late 2010s, a small outbreak can grow into a regional emergency surprisingly quickly."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  The trigger for a change in character",
+                "ii  Disagreement among scientists about what causes swarming",
+                "iii  Living alone and largely unnoticed",
+                "iv  Combining ground reports with views from space",
+                "v  How a temporary abundance leads to overcrowding",
+                "vi  Attempts to wipe out the species completely",
+                "vii  Collective movement and its consequences for farmland",
+                "viii  The influence of wind on where eggs are laid",
+                "ix  Why early action is the goal but not always achieved"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "iii  Living alone and largely unnoticed",
+                  "evidence": "In its normal state, which scientists call the solitarious phase, the desert locust is shy and avoids its own kind.",
+                  "explanation": "'Living alone' paraphrases 'avoids its own kind' and 'scattered thinly'; 'largely unnoticed' reflects 'attracts little attention outside the specialist organisations'. The whole paragraph describes the quiet, solitary phase."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "v  How a temporary abundance leads to overcrowding",
+                  "evidence": "the growing numbers of locusts are forced together in the places where food remains.",
+                  "explanation": "Rain brings a temporary abundance (damp soil, fresh plants, rapid breeding); when the desert dries, the locusts are 'forced together', i.e. overcrowded. Heading viii is a trap: eggs are mentioned, but the paragraph says nothing about wind."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "i  The trigger for a change in character",
+                  "evidence": "It is this crowding that triggers the remarkable change known as gregarisation.",
+                  "explanation": "'The trigger' = 'triggers'; 'a change in character' reflects the shift from avoiding other locusts to being attracted to them. Heading ii is wrong: the paragraph reports experimental findings, not a scientific disagreement."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "vii  Collective movement and its consequences for farmland",
+                  "evidence": "Crops, pasture and trees may all be stripped bare.",
+                  "explanation": "'Collective movement' paraphrases bands that 'march' and swarms that 'travel downwind'; 'consequences for farmland' = crops and pasture 'stripped bare'."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "iv  Combining ground reports with views from space",
+                  "evidence": "Analysts combine these field reports with satellite images that show where rain has fallen and where plants are growing",
+                  "explanation": "'Ground reports' = 'field reports' from survey teams; 'views from space' = 'satellite images'. The paragraph explains how this information is gathered and shared to give early warning."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "ix  Why early action is the goal but not always achieved",
+                  "evidence": "Prevention is not always successful.",
+                  "explanation": "'Early action is the goal' paraphrases 'treating outbreaks while they are still small'; 'not always achieved' = 'not always successful'. Heading vi is a trap: the aim is to control outbreaks, not to wipe out the species."
+                }
+              ]
+            },
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+              "questions": [
+                {
+                  "prompt": "Solitarious adult locusts are more likely to fly in darkness than in daylight.",
+                  "answer": "True",
+                  "evidence": "Solitarious adults tend to fly at night, usually alone",
+                  "explanation": "'More likely to fly in darkness' paraphrases 'tend to fly at night', so the statement agrees with the passage."
+                },
+                {
+                  "prompt": "The black and yellow markings of young gregarious locusts warn birds and other predators to keep away.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage describes the markings ('striking black and yellow markings instead of green camouflage') but never says what they are for. Predators are not mentioned at all, so we cannot tell."
+                },
+                {
+                  "prompt": "Once a population has become gregarious, its later generations are unable to return to the solitary form.",
+                  "answer": "False",
+                  "evidence": "if the insects are separated again, their descendants gradually return to the solitary form.",
+                  "explanation": "'Later generations' = 'descendants'. The passage says the process 'can run in reverse' and descendants DO return to the solitary form, so the statement contradicts it."
+                },
+                {
+                  "prompt": "Fungus-based treatments kill locusts more quickly than chemical pesticides.",
+                  "answer": "False",
+                  "evidence": "These are safer for other wildlife but act more slowly, typically taking a week or more to kill the insects.",
+                  "explanation": "The biological products 'act more slowly', which is the opposite of 'more quickly'. Note that they are safer for wildlife, but that is not what the statement says."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "To lay her eggs, the female locust inserts the end of her body several centimetres into damp ______.",
+                  "accept": [
+                    "sandy soil",
+                    "soil"
+                  ],
+                  "answer": "sandy soil",
+                  "evidence": "Desert locusts lay their eggs in moist, sandy soil, where the female pushes the tip of her abdomen several centimetres below the surface.",
+                  "explanation": "'Damp' paraphrases 'moist'; 'inserts the end of her body' = 'pushes the tip of her abdomen'. 'Moist' cannot be added because 'damp' is already in the sentence."
+                },
+                {
+                  "prompt": "Before they have wings, young locusts move across the ground together in groups called ______.",
+                  "accept": [
+                    "bands"
+                  ],
+                  "answer": "bands",
+                  "evidence": "The wingless young, known as hoppers, gather in groups called bands, which march across the ground",
+                  "explanation": "'Before they have wings' = 'wingless'; 'move across the ground' = 'march across the ground'. 'Swarms' is wrong: swarms are formed by winged adults."
+                },
+                {
+                  "prompt": "Survey information is often recorded on ______ before being sent by satellite to national centres.",
+                  "accept": [
+                    "handheld devices",
+                    "handheld device"
+                  ],
+                  "answer": "handheld devices",
+                  "evidence": "Much of this information is now entered into handheld devices and sent by satellite link to national locust centres",
+                  "explanation": "'Recorded on' paraphrases 'entered into'; 'sent by satellite' = 'sent by satellite link'. 'Satellite images' is a trap: these are used by analysts, not by survey teams to record data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t06-p2-four-day-week",
+          "stage": 2,
+          "title": "Is Four Days Enough?",
+          "topic": "Work and Society",
+          "skill": "Writer's views, matching features and summary completion with a word box",
+          "paragraphs": [
+            "The idea that people might one day work far less is not new. In 1930 the economist John Maynard Keynes speculated that, within a century, rising productivity could allow his grandchildren's generation to work perhaps fifteen hours a week. For several decades the trend seemed to be moving in that direction: in many industrialised countries the six-day week gave way to five days, and annual working hours fell steadily. Since the late twentieth century, however, that decline has slowed considerably in much of the developed world, and for many professionals the boundary between work and home has, if anything, become less distinct. Against this background, the four-day week has moved from the margins of debate into the mainstream.",
+            "The proposal comes in several forms, and much confusion arises from treating them as one. In the version most often promoted by campaigners, employees work around eighty per cent of their previous hours for the same pay, on the understanding that they will maintain their previous output. A quite different arrangement, sometimes called the compressed week, keeps total hours unchanged but squeezes them into four longer days. Other organisations stagger employees' days off so that the business can remain open five or more days. Critics and supporters frequently talk past each other because they have different models in mind, and evidence about one does not automatically apply to the others.",
+            "Advocates base their case partly on a long-standing observation: beyond a certain point, extra hours yield diminishing returns. Tired employees make more mistakes, and a good deal of time at work, so the argument goes, is absorbed by unnecessary meetings, interruptions and tasks that exist largely to fill the day. Remove a day, and organisations are forced to identify and eliminate this waste. Several pilot schemes in recent years, including a widely reported trial involving several dozen British companies in 2022, appear to support this view: most participating firms reported that output had held steady and chose to continue with the shorter week after the trial ended, while staff described lower levels of stress and exhaustion.",
+            "Such findings deserve to be taken seriously, but they should not be taken at face value. Companies that volunteer for a trial are unlikely to be typical; they are often small, managed by enthusiasts and engaged in office work whose output is hard to measure precisely. Much of the evidence on productivity comes from the firms' own assessments or from surveys of staff, who have an obvious interest in the arrangement being judged a success. Moreover, a trial lasting six months may capture a burst of enthusiasm rather than a lasting change. None of this means the results are wrong, but it does mean that they show what is possible in favourable conditions rather than what would happen across an entire economy.",
+            "The difficulties become clearer when one moves beyond the office. In hospitals, schools, care homes and public transport, work cannot simply be done faster, because what is being provided is, in large part, the presence of a person. A nurse who works four days instead of five does not care for the same patients more efficiently; someone else must cover the fifth day. In such sectors a shorter week either requires more staff, and therefore higher costs, or results in a reduction in service. Trials in parts of the Icelandic public sector, which reduced weekly hours rather than introducing a full four-day week, suggest that some savings can be found through reorganisation, but even supporters acknowledge that the gains are less straightforward in roles of this kind.",
+            "Specialists draw strikingly different conclusions. The organisational psychologist Helen Ward argues that the most valuable effect of a shorter week is not on output at all but on retention: firms that offer it find it easier to keep experienced staff, saving the cost of recruiting and training replacements. The economist Daniel Okafor is more cautious. He accepts that individual firms may benefit, but warns that if the policy were made compulsory, businesses unable to raise productivity would either cut jobs or pass costs on to customers. Sarah Lindqvist, who advises companies on working practices, has noticed that some employees in four-day schemes report feeling under greater pressure on the days they do work, as tasks are compressed rather than removed. The sociologist Anna Kowalski is concerned about fairness, suggesting that well-paid professionals are far more likely to be offered a shorter week than people in low-wage jobs. Meanwhile, the labour historian Paul Mendes points out that the five-day week itself was once dismissed as unaffordable, and that predictions of economic ruin have accompanied almost every reduction in working time.",
+            "What, then, should we conclude? It would be premature to declare the four-day week either a proven success or an impractical fantasy. The evidence so far suggests that it can work well in organisations whose output depends on concentration rather than presence, and where managers are willing to rethink how work is done rather than simply removing a day. It is far less clear that it could be imposed by law across all sectors without significant costs. Perhaps the most useful outcome of the debate is that it has forced employers to ask a question they rarely considered before: not how long people work, but what they actually achieve in that time."
+          ],
+          "groups": [
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the views of the writer in the passage? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "In recent decades, working hours in developed countries have continued to fall at the same rate as in the past.",
+                  "answer": "No",
+                  "evidence": "Since the late twentieth century, however, that decline has slowed considerably in much of the developed world",
+                  "explanation": "'At the same rate' contradicts 'has slowed considerably'. Hours fell steadily for several decades, but the decline has since slowed."
+                },
+                {
+                  "prompt": "Much of the disagreement about the four-day week arises because people are thinking of different arrangements.",
+                  "answer": "Yes",
+                  "evidence": "Critics and supporters frequently talk past each other because they have different models in mind",
+                  "explanation": "'Disagreement' reflects 'talk past each other'; 'thinking of different arrangements' = 'have different models in mind'. The writer also says 'much confusion arises from treating them as one'."
+                },
+                {
+                  "prompt": "Most employees would prefer a compressed week to the arrangement promoted by campaigners.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer describes both arrangements in paragraph B but says nothing about which one employees prefer. Do not use your own opinion to answer."
+                },
+                {
+                  "prompt": "The positive results reported by recent trials should be regarded as unreliable.",
+                  "answer": "No",
+                  "evidence": "Such findings deserve to be taken seriously, but they should not be taken at face value.",
+                  "explanation": "The writer warns against taking the findings 'at face value' but says they 'deserve to be taken seriously' and are not 'wrong'. Dismissing them as unreliable goes further than the writer and contradicts this view."
+                },
+                {
+                  "prompt": "Shorter working weeks have generally been more successful in private companies than in public organisations.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer contrasts office work with jobs that depend on 'the presence of a person', not the private sector with the public sector. The Icelandic public-sector trials are mentioned, but no comparison of success is made, so this is a trap."
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–E. NB Not all of the people are used.",
+              "options": [
+                "A  Helen Ward",
+                "B  Daniel Okafor",
+                "C  Sarah Lindqvist",
+                "D  Anna Kowalski",
+                "E  Paul Mendes"
+              ],
+              "questions": [
+                {
+                  "prompt": "Making a shorter week compulsory could lead to job losses or higher prices.",
+                  "answer": "B  Daniel Okafor",
+                  "evidence": "warns that if the policy were made compulsory, businesses unable to raise productivity would either cut jobs or pass costs on to customers",
+                  "explanation": "'Compulsory' is used in the passage itself; 'job losses' = 'cut jobs'; 'higher prices' = 'pass costs on to customers'. Okafor accepts benefits for individual firms only."
+                },
+                {
+                  "prompt": "Objections to shorter working hours on economic grounds are nothing new.",
+                  "answer": "E  Paul Mendes",
+                  "evidence": "predictions of economic ruin have accompanied almost every reduction in working time",
+                  "explanation": "'Nothing new' reflects 'almost every reduction' and the example of the five-day week, which was 'once dismissed as unaffordable'. 'Objections on economic grounds' = 'predictions of economic ruin'."
+                },
+                {
+                  "prompt": "A four-day week may make work more intense for some people.",
+                  "answer": "C  Sarah Lindqvist",
+                  "evidence": "some employees in four-day schemes report feeling under greater pressure on the days they do work",
+                  "explanation": "'More intense' paraphrases 'under greater pressure', because 'tasks are compressed rather than removed'. Kowalski is a trap: she talks about who is offered a shorter week, not how it feels."
+                },
+                {
+                  "prompt": "The main advantage of a shorter week is that it helps employers to keep their workforce.",
+                  "answer": "A  Helen Ward",
+                  "evidence": "the most valuable effect of a shorter week is not on output at all but on retention",
+                  "explanation": "'The main advantage' = 'the most valuable effect'; 'keep their workforce' = 'retention' and 'keep experienced staff'."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary of paragraphs D and E below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "The firms that join trials tend to be small, run by enthusiasts and involved in office work whose ______ cannot easily be measured with precision.",
+                  "accept": [
+                    "output"
+                  ],
+                  "answer": "output",
+                  "evidence": "they are often small, managed by enthusiasts and engaged in office work whose output is hard to measure precisely.",
+                  "explanation": "'Cannot easily be measured with precision' paraphrases 'is hard to measure precisely'; 'run by enthusiasts' = 'managed by enthusiasts'. 'Productivity' is close in meaning but is not the word used in this sentence."
+                },
+                {
+                  "prompt": "Much of the information about productivity is provided by the firms themselves or collected through ______, and employees clearly want the scheme to be judged favourably.",
+                  "accept": [
+                    "surveys"
+                  ],
+                  "answer": "surveys",
+                  "evidence": "Much of the evidence on productivity comes from the firms' own assessments or from surveys of staff",
+                  "explanation": "'Provided by the firms themselves' = 'the firms' own assessments'; 'collected through surveys' = 'from surveys of staff'. 'Surveys of staff' is three words, so only 'surveys' fits the limit."
+                },
+                {
+                  "prompt": "A trial of only six months may record nothing more than a short-lived ______ of enthusiasm.",
+                  "accept": [
+                    "burst",
+                    "a burst"
+                  ],
+                  "answer": "burst",
+                  "evidence": "a trial lasting six months may capture a burst of enthusiasm rather than a lasting change.",
+                  "explanation": "A 'burst' is something sudden and short-lived, which matches 'short-lived' in the summary; it is contrasted with 'a lasting change'."
+                },
+                {
+                  "prompt": "In hospitals and similar settings, work cannot simply be ______, because the service largely consists of a person being there.",
+                  "accept": [
+                    "done faster"
+                  ],
+                  "answer": "done faster",
+                  "evidence": "work cannot simply be done faster, because what is being provided is, in large part, the presence of a person.",
+                  "explanation": "'A person being there' paraphrases 'the presence of a person'. 'More efficiently' is a trap: it appears in the next sentence about a nurse, and the passage says work in these sectors cannot be speeded up, not that it cannot be made efficient."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t06-p3-intelligence",
+          "stage": 3,
+          "title": "Measuring the Mind",
+          "topic": "Psychology and History of Science",
+          "skill": "Matching information, multiple choice and summary completion from the passage",
+          "paragraphs": [
+            "Few scientific instruments have been as influential, or as fiercely contested, as the intelligence test. Its supporters regard it as one of psychology's genuine achievements: a brief, standardised procedure whose results predict, with a consistency rare in the social sciences, outcomes ranging from school attainment to job performance. Its critics see a cautionary tale: a technique that lent scientific authority to prejudice and helped to justify some of the most discreditable policies of the twentieth century. Both views contain a measure of truth, and the history of the test is in large part a history of the gap between what it measures and what it has been taken to mean.",
+            "The ambition to quantify mental ability predates the modern test. In the late nineteenth century the English polymath Francis Galton, convinced that talent ran in families, set out to measure it directly. Visitors to his laboratory in London had their reaction times, grip strength and sensory acuity recorded, on the assumption that a quicker, more discriminating nervous system would underpin a superior intellect. The approach proved a dead end: such simple measures turned out to bear little relation to academic success. His legacy lay elsewhere: in the statistical methods he pioneered and in the conviction, central to his advocacy of eugenics, that intelligence was largely inherited.",
+            "The first test recognisable as a forerunner of today's was devised for a quite different purpose. In the early 1900s the French psychologist Alfred Binet, with his colleague Théodore Simon, was asked by the authorities to help identify children who were struggling in ordinary classrooms and might need additional support. Rather than measuring sensory capacities, Binet set children a graded series of practical problems involving memory, comprehension and reasoning, and expressed performance as a 'mental age': the age at which an average child could solve the same problems. Binet was notably cautious about his own creation. He regarded the scale as a practical tool for a specific educational purpose rather than a measure of some fixed quantity, and believed that children's performance could improve with appropriate teaching.",
+            "That caution did not survive the test's journey across the Atlantic. In the United States, psychologists adapted Binet's scale and adopted the 'intelligence quotient', obtained by dividing mental age by chronological age and multiplying by 100, a formula based on an idea of the German psychologist William Stern. Several of its leading American promoters, however, treated the score as a measure of innate, largely unchangeable capacity. During the First World War more than a million army recruits sat group tests, and the results, which appeared to show large group differences, were later cited in debates that contributed to restrictive immigration laws in the 1920s. Scores were also invoked to support compulsory sterilisation in several states. Later analysts pointed out that the army tests had favoured those familiar with American culture and the English language, so that apparent differences in innate ability partly reflected differences in schooling and experience.",
+            "Alongside these practical developments ran a theoretical dispute about what, if anything, the tests were measuring. In the early twentieth century the British psychologist Charles Spearman observed that people who did well on one kind of mental task tended to do well on others, and attributed this pattern to a single general factor, which he labelled g. The statistical regularity he identified has been replicated many times and is rarely disputed; its interpretation is another matter. Some researchers treat g as a real property of the brain, perhaps related to the efficiency of neural processing. Others see it as a statistical summary of separate but correlated abilities, much as an average income describes a population without corresponding to any one person. Theories of multiple intelligences, proposing largely independent capacities for music, movement and social understanding, among others, are popular with educators, though many psychologists consider their empirical support weak.",
+            "The most heated controversy has concerned the role of genes. Studies of twins and adopted children consistently indicate that differences in test scores within the populations studied are substantially heritable and, perhaps surprisingly, that heritability tends to increase from childhood to adulthood. Yet the concept is widely misunderstood. A heritability estimate describes the sources of variation within a particular population in a particular environment; it says nothing about how fixed a characteristic is in any individual, and it cannot by itself explain differences between groups. Height is highly heritable, yet average height in many countries has risen markedly over a few generations as nutrition has improved. A trait influenced by genes, in other words, is not necessarily unresponsive to circumstances.",
+            "Intelligence scores themselves illustrate the point strikingly. Because tests are periodically renormed so that the average score is reset to 100, it was some time before anyone noticed that the raw performance of successive generations had been rising, by roughly three points per decade in many countries over much of the twentieth century. This phenomenon, now generally named after the researcher James Flynn, who documented it extensively, is far too rapid to be explained by genetic change. Proposed causes include better nutrition, longer schooling, smaller families and a modern environment that increasingly demands abstract, hypothetical thinking. More recently, the rise appears to have stalled or reversed in some countries, for reasons that are equally uncertain.",
+            "Where does this leave the intelligence test? Most psychologists would accept that it measures something real and consequential, and that scores predict educational outcomes more reliably than many alternatives. Fewer would claim that it captures everything meant by intelligence in ordinary speech: creativity, practical wisdom and the capacity to understand one's own and others' emotions are largely absent from standard tests. The history of testing suggests that its most serious failures arose less from the instrument itself than from the conclusions drawn from it: that a score was destiny, or that group averages revealed natural hierarchies. A measure can be accurate without being complete, and useful without being the final word on a person's potential."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information? You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G",
+                "H"
+              ],
+              "questions": [
+                {
+                  "prompt": "a comparison used to show that a characteristic influenced by genes can still change",
+                  "answer": "F",
+                  "evidence": "Height is highly heritable, yet average height in many countries has risen markedly over a few generations as nutrition has improved.",
+                  "explanation": "Height is the comparison: it is 'highly heritable' (influenced by genes) yet has 'risen markedly' (changed). Paragraph G also discusses change, but it contains no comparison with another trait."
+                },
+                {
+                  "prompt": "a reason why a long-term rise in test performance was not noticed at first",
+                  "answer": "G",
+                  "evidence": "Because tests are periodically renormed so that the average score is reset to 100, it was some time before anyone noticed",
+                  "explanation": "'Not noticed at first' = 'it was some time before anyone noticed'; the reason is that the average is 'reset to 100', which hides rising raw scores."
+                },
+                {
+                  "prompt": "an early method that was abandoned because it did not predict how well people did in education",
+                  "answer": "B",
+                  "evidence": "The approach proved a dead end: such simple measures turned out to bear little relation to academic success.",
+                  "explanation": "'Abandoned' paraphrases 'proved a dead end'; 'did not predict how well people did in education' = 'bear little relation to academic success'."
+                },
+                {
+                  "prompt": "the original practical purpose for which an intelligence test was designed",
+                  "answer": "C",
+                  "evidence": "was asked by the authorities to help identify children who were struggling in ordinary classrooms and might need additional support.",
+                  "explanation": "Binet's test was 'devised for a quite different purpose': to identify children who needed extra help at school. Paragraph D describes later uses, not the original purpose."
+                },
+                {
+                  "prompt": "an explanation of how familiarity with a culture may have distorted test results",
+                  "answer": "D",
+                  "evidence": "the army tests had favoured those familiar with American culture and the English language",
+                  "explanation": "'Familiarity with a culture' = 'familiar with American culture'; 'distorted' reflects 'apparent differences in innate ability partly reflected differences in schooling and experience'."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "What does the writer suggest in paragraph A about the history of the intelligence test?",
+                  "options": [
+                    "It shows that the test has rarely predicted real-world outcomes.",
+                    "It has largely been shaped by the meanings attached to test results.",
+                    "It proves that critics of testing have exaggerated its dangers.",
+                    "It began with efforts to justify government policies."
+                  ],
+                  "answer": "It has largely been shaped by the meanings attached to test results.",
+                  "evidence": "the history of the test is in large part a history of the gap between what it measures and what it has been taken to mean.",
+                  "explanation": "The history is about the gap between what the test measures and 'what it has been taken to mean', i.e. how results were interpreted. The writer says 'both views contain a measure of truth', so neither side has been proved right or wrong."
+                },
+                {
+                  "prompt": "According to paragraph C, Binet regarded his scale as",
+                  "options": [
+                    "a way of measuring a capacity that remains constant throughout life.",
+                    "a more accurate version of Galton's sensory measurements.",
+                    "a tool suited to one particular, limited purpose.",
+                    "a replacement for teachers' judgements about their pupils."
+                  ],
+                  "answer": "a tool suited to one particular, limited purpose.",
+                  "evidence": "He regarded the scale as a practical tool for a specific educational purpose rather than a measure of some fixed quantity",
+                  "explanation": "'One particular, limited purpose' paraphrases 'a specific educational purpose'. Option A is the view of the American promoters in paragraph D, not Binet's view."
+                },
+                {
+                  "prompt": "What point does the writer make about g in paragraph E?",
+                  "options": [
+                    "The pattern on which it is based is accepted, but what it represents is not.",
+                    "Most researchers now agree that it is a physical feature of the brain.",
+                    "Later studies have failed to reproduce Spearman's original findings.",
+                    "It was proposed in response to theories of multiple intelligences."
+                  ],
+                  "answer": "The pattern on which it is based is accepted, but what it represents is not.",
+                  "evidence": "The statistical regularity he identified has been replicated many times and is rarely disputed; its interpretation is another matter.",
+                  "explanation": "'The pattern... is accepted' = 'rarely disputed'; 'what it represents is not' = 'its interpretation is another matter'. Option B is wrong because only 'some researchers' see g as a property of the brain."
+                },
+                {
+                  "prompt": "What is the writer's main conclusion in paragraph H?",
+                  "options": [
+                    "Intelligence tests should be replaced by broader measures of ability.",
+                    "Standard tests now include measures of creativity and emotional skill.",
+                    "Psychologists are divided over whether tests measure anything real.",
+                    "The worst problems of testing came from how its results were interpreted."
+                  ],
+                  "answer": "The worst problems of testing came from how its results were interpreted.",
+                  "evidence": "its most serious failures arose less from the instrument itself than from the conclusions drawn from it",
+                  "explanation": "'The worst problems' = 'its most serious failures'; 'how its results were interpreted' = 'the conclusions drawn from it'. Option A goes too far: the writer says the test is useful, though incomplete."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary of paragraphs F and G below. Choose ONE WORD ONLY from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Research on twins and on children who have been ______ suggests that variation in test scores is substantially influenced by genes.",
+                  "accept": [
+                    "adopted"
+                  ],
+                  "answer": "adopted",
+                  "evidence": "Studies of twins and adopted children consistently indicate that differences in test scores within the populations studied are substantially heritable",
+                  "explanation": "'Variation in test scores' = 'differences in test scores'; 'influenced by genes' = 'heritable'. The gap needs a past participle after 'have been', so 'adopted' fits."
+                },
+                {
+                  "prompt": "Unexpectedly, the influence of genes on these differences appears to grow as people move from childhood into ______.",
+                  "accept": [
+                    "adulthood"
+                  ],
+                  "answer": "adulthood",
+                  "evidence": "heritability tends to increase from childhood to adulthood.",
+                  "explanation": "'Unexpectedly' paraphrases 'perhaps surprisingly'; 'appears to grow' = 'tends to increase'."
+                },
+                {
+                  "prompt": "However, a heritability figure does not show how ______ a trait is in a particular person.",
+                  "accept": [
+                    "fixed"
+                  ],
+                  "answer": "fixed",
+                  "evidence": "it says nothing about how fixed a characteristic is in any individual",
+                  "explanation": "'Does not show' = 'says nothing about'; 'a trait' = 'a characteristic'; 'a particular person' = 'any individual'."
+                },
+                {
+                  "prompt": "Raw scores across generations rose far too quickly for the increase to be the result of ______ change.",
+                  "accept": [
+                    "genetic"
+                  ],
+                  "answer": "genetic",
+                  "evidence": "is far too rapid to be explained by genetic change.",
+                  "explanation": "'Far too quickly' = 'far too rapid'; 'to be the result of' = 'to be explained by'. This is why the rise cannot be due to genes."
+                },
+                {
+                  "prompt": "One suggested cause is that modern life increasingly requires abstract and ______ ways of thinking.",
+                  "accept": [
+                    "hypothetical"
+                  ],
+                  "answer": "hypothetical",
+                  "evidence": "a modern environment that increasingly demands abstract, hypothetical thinking.",
+                  "explanation": "'Modern life' = 'a modern environment'; 'requires' = 'demands'. 'Abstract' is already given, so the missing word is 'hypothetical'."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

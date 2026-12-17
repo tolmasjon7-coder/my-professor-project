@@ -4,8 +4,10 @@
 Usage:
   python3 tool/validate_content.py FILE.json [FILE.json ...]
   python3 tool/validate_content.py --all          # every file in assets/content
+  python3 tool/validate_content.py --dupes FILE   # words in FILE already used elsewhere
 
-The section (vocabulary / reading / writing) is taken from the parent folder.
+The section (vocabulary / reading / writing / tests) is taken from the parent
+folder.
 Prints a short report per file and exits with status 1 if there are errors.
 """
 import json
@@ -71,8 +73,8 @@ def check_vocab(data, r):
     for ti, t in enumerate(topics):
         tw = f"topic[{ti}] {t.get('id')}"
         need(r, t, tw, "id", "title", "titleUz", "category", "words")
-        if t.get("category") not in ("task1", "task2", "academic"):
-            r.err(tw, "category must be task1, task2 or academic")
+        if t.get("category") not in ("task1", "task2", "academic", "reading"):
+            r.err(tw, "category must be task1, task2, academic or reading")
         seen = set()
         per_stage = {1: 0, 2: 0, 3: 0}
         for wi, w in enumerate(t.get("words", [])):
@@ -108,6 +110,9 @@ def check_reading(data, r):
         r.err("root", "'passages' must be a non-empty list")
         return
     for pi, p in enumerate(passages):
+        if not isinstance(p, dict):
+            r.err(f"passage[{pi}]", "must be an object")
+            continue
         pw = f"passage[{pi}] {p.get('id')}"
         if not need(r, p, pw, "id", "stage", "title", "topic", "skill",
                     "paragraphs", "groups"):
@@ -178,6 +183,32 @@ def check_reading(data, r):
         r.info.append(f"{p['id']} (stage {p['stage']}): {words} words, {nq} questions, types {sorted(types)}")
 
 
+def check_tests(data, r):
+    tests = data.get("tests")
+    if not isinstance(tests, list) or not tests:
+        r.err("root", "'tests' must be a non-empty list")
+        return
+    for ti, t in enumerate(tests):
+        tw = f"test[{ti}] {t.get('id')}"
+        if not need(r, t, tw, "id", "title", "passages"):
+            continue
+        if len(t["passages"]) != 3:
+            r.err(tw, "a full test needs exactly 3 passages")
+        sub = Report(tw)
+        check_reading({"passages": t["passages"]}, sub)
+        r.errors += [f"{tw} {e}" for e in sub.errors]
+        r.warnings += [f"{tw} {w}" for w in sub.warnings]
+        r.info += [f"{tw} {i}" for i in sub.info]
+        nq = sum(len(g.get("questions", [])) for p in t["passages"]
+                 if isinstance(p, dict) for g in p.get("groups", []))
+        if nq != 40:
+            r.err(tw, f"a full test needs exactly 40 questions, found {nq}")
+        stages = [p.get("stage") for p in t["passages"] if isinstance(p, dict)]
+        if stages != [1, 2, 3]:
+            r.warn(tw, f"passages should rise in difficulty (stages 1, 2, 3), found {stages}")
+        r.info.append(f"{tw}: {nq} questions")
+
+
 def check_writing(data, r):
     lessons = data.get("lessons", [])
     exercises = data.get("exercises", [])
@@ -222,7 +253,12 @@ def check_writing(data, r):
         r.info.append(f"exercise {x['id']} (stage {x['stage']}, {x['task']}): {len(x['items'])} items")
 
 
-CHECKERS = {"vocabulary": check_vocab, "reading": check_reading, "writing": check_writing}
+CHECKERS = {
+    "vocabulary": check_vocab,
+    "reading": check_reading,
+    "writing": check_writing,
+    "tests": check_tests,
+}
 
 
 def collect_ids(paths):
@@ -234,8 +270,11 @@ def collect_ids(paths):
             data = json.loads(p.read_text(encoding="utf-8"))
         except Exception:
             continue
-        for key in ("passages", "lessons", "exercises"):
-            for item in data.get(key, []):
+        items = [x for key in ("passages", "lessons", "exercises", "tests")
+                 for x in data.get(key, [])]
+        items += [p for t in data.get("tests", []) for p in t.get("passages", [])]
+        for item in items:
+            if True:
                 i = item.get("id")
                 if i in seen:
                     errors.append(f"duplicate id {i!r} in {p.name} and {seen[i]}")
@@ -243,10 +282,48 @@ def collect_ids(paths):
     return errors
 
 
+def vocab_words(path):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return [(t["id"], w["word"].lower()) for t in data.get("topics", [])
+            for w in t.get("words", [])]
+
+
+def duplicate_words(paths):
+    """Errors for words that appear in more than one topic or file."""
+    seen = {}
+    errors = []
+    for p in paths:
+        if p.parent.name != "vocabulary":
+            continue
+        for topic, word in vocab_words(p):
+            if word in seen and seen[word] != (p.name, topic):
+                errors.append(f"duplicate word {word!r}: {p.name}/{topic} and "
+                              f"{seen[word][0]}/{seen[word][1]}")
+            seen.setdefault(word, (p.name, topic))
+    return errors
+
+
+def check_dupes(path):
+    """Prints words in `path` that other vocabulary files already contain."""
+    others = {}
+    for p in sorted((ROOT / "vocabulary").glob("*.json")):
+        if p.resolve() == path.resolve():
+            continue
+        for topic, word in vocab_words(p):
+            others.setdefault(word, f"{p.name}/{topic}")
+    clashes = [(t, w, others[w]) for t, w in vocab_words(path) if w in others]
+    for t, w, where in clashes:
+        print(f"DUPLICATE {t}/{w}  (already in {where})")
+    print(f"{len(clashes)} duplicate(s)")
+    return 1 if clashes else 0
+
+
 def main(argv):
     if not argv:
         print(__doc__)
         return 2
+    if len(argv) == 2 and argv[0] == "--dupes":
+        return check_dupes(pathlib.Path(argv[1]))
     if argv == ["--all"]:
         paths = sorted(ROOT.glob("*/*.json"))
     else:
@@ -276,7 +353,7 @@ def main(argv):
         print("  " + ("OK" if not r.errors else f"{len(r.errors)} error(s)"))
         failed |= bool(r.errors)
     if argv == ["--all"]:
-        for e in collect_ids(paths):
+        for e in collect_ids(paths) + duplicate_words(paths):
             print("ERROR " + e)
             failed = True
     return 1 if failed else 0

@@ -1,0 +1,464 @@
+{
+  "tests": [
+    {
+      "id": "t09",
+      "title": "Full Reading Test 9",
+      "passages": [
+        {
+          "id": "t09-p1-paper",
+          "stage": 1,
+          "title": "From Bark and Rags: A Short History of Paper",
+          "topic": "History and Technology",
+          "skill": "Matching headings, True / False / Not Given and sentence completion",
+          "paragraphs": [
+            "Paper is so familiar that it is easy to forget that it is a human invention with a long history. Before it existed, people wrote on tablets of clay, on strips of bamboo and on silk. Around the Mediterranean, the most common material was papyrus, made from a Nile reed. Thin slices of the plant's stem were laid side by side, a second layer was placed across them at right angles, and the sheet was pressed and dried. Although the word 'paper' comes from 'papyrus', the two are quite different, because papyrus is made by joining pieces of a plant together rather than by breaking plant material down into separate fibres. Parchment, made from animal skins, was more durable but expensive.",
+            "True paper first appeared in China. According to tradition, it was invented in the early second century CE by Cai Lun, an official at the imperial court. However, archaeologists have since uncovered fragments of paper that appear to be considerably older, which suggests that Cai Lun improved or promoted an existing technique rather than inventing it. Early Chinese papermakers used a wide range of raw materials, including the inner bark of the mulberry tree, hemp, old rags and worn-out fishing nets. At first, paper was used for wrapping and padding as much as for writing, but it gradually replaced bamboo and silk as the usual medium for documents and books.",
+            "The basic method that these early craftsmen developed has changed surprisingly little in principle. Plant material is soaked in water and beaten until the fibres separate, producing a watery pulp. A mould, consisting of a fine screen stretched across a frame, is dipped into a vat of this mixture and lifted out. As the water drains through the screen, the fibres settle and interlock to form a thin mat, which is then pressed and left to dry. Whether a sheet is made by hand or by an enormous modern machine, it is this interlocking of fibres that holds it together.",
+            "For several centuries the technique remained largely within East Asia, reaching Korea and then Japan. Its journey westwards is often linked to a battle fought in Central Asia in 751, after which, according to a well-known story, Chinese prisoners taught their captors how to make paper in Samarkand. Many historians treat this account with caution, pointing out that knowledge of paper may well have travelled along trade routes before that date. Nevertheless, Samarkand did become famous for its paper, and by the end of the eighth century the craft had been established in Baghdad. Because mulberry trees were scarce in the region, papermakers there relied mainly on linen rags. Plentiful paper supported a flourishing culture of books and scholarship.",
+            "Paper reached Europe through the Islamic world, with mills operating in Muslim Spain by the twelfth century. The industry then spread to Italy, where papermakers in the town of Fabriano introduced several important innovations. They used water-powered hammers to pound rags into pulp, coated their sheets with animal gelatine so that ink would not spread, and began to mark their paper with watermarks, designs that become visible when a sheet is held up to the light. Demand rose sharply after the invention of the printing press in the mid-fifteenth century, since every copy of a printed book required a large quantity of paper. Even so, important legal documents were still often written on parchment.",
+            "By the eighteenth century, the industry faced a serious problem: there were simply not enough rags, and some governments even restricted their export. Investigators experimented with alternatives ranging from straw to nettles. One French scientist observed that wasps build their nests from a paper-like substance made by chewing wood, and suggested that people might learn to do the same, although his idea was not put into practice for well over a century. A machine invented in France around 1800 and later developed in England could produce paper in a continuous roll rather than one sheet at a time. When methods of turning wood into pulp were perfected during the nineteenth century, the two developments together made paper cheaper than ever before.",
+            "Inexpensive paper made possible the mass-circulation newspapers, cheap novels and school textbooks that helped to spread literacy across industrialised societies. Yet there was a hidden cost. Much of the paper produced from wood pulp during this period was acidic, and over time it turns yellow and brittle, so that libraries now hold vast numbers of books that are slowly crumbling. Older rag paper, by contrast, has often survived in excellent condition for centuries. Today, acid-free paper is widely used for documents intended to last. Despite repeated predictions that computers would bring about a 'paperless office', the world continues to consume enormous quantities of this ancient material."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  Doubts about the traditional account of an invention",
+                "ii  A technique whose essentials have hardly altered",
+                "iii  A famous story about a journey west, and a more cautious view",
+                "iv  Italian improvements and a sudden rise in demand",
+                "v  Running short of a raw material and finding a way forward",
+                "vi  Wider reading, but at a price for the future",
+                "vii  Why paper was slow to win acceptance in Europe",
+                "viii  Rulers who tried to keep paper-making a secret",
+                "ix  Earlier writing surfaces and how they were made"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "i  Doubts about the traditional account of an invention",
+                  "evidence": "which suggests that Cai Lun improved or promoted an existing technique rather than inventing it",
+                  "explanation": "The paragraph gives the traditional story ('According to tradition... Cai Lun') and then questions it with older archaeological finds, so 'doubts about the traditional account' fits. Heading viii is a trap: no ruler tries to keep paper secret; Cai Lun is simply an official at court."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "ii  A technique whose essentials have hardly altered",
+                  "evidence": "The basic method that these early craftsmen developed has changed surprisingly little in principle.",
+                  "explanation": "'Essentials' paraphrases 'basic method... in principle' and 'hardly altered' paraphrases 'changed surprisingly little'. The rest of the paragraph describes the method, which is the same 'by hand or by an enormous modern machine'."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "iii  A famous story about a journey west, and a more cautious view",
+                  "evidence": "Many historians treat this account with caution",
+                  "explanation": "The 'well-known story' about Chinese prisoners in Samarkand is the 'famous story'; 'historians treat this account with caution' is the 'more cautious view'. The paragraph is about paper moving west to Samarkand and Baghdad."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "iv  Italian improvements and a sudden rise in demand",
+                  "evidence": "The industry then spread to Italy, where papermakers in the town of Fabriano introduced several important innovations.",
+                  "explanation": "'Italian improvements' = 'innovations' at Fabriano (hammers, gelatine, watermarks); 'a sudden rise in demand' = 'Demand rose sharply' after printing. Heading vii is a trap: parchment is mentioned only in the last sentence, so it is a detail, not the main idea."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "v  Running short of a raw material and finding a way forward",
+                  "evidence": "there were simply not enough rags",
+                  "explanation": "'Running short of a raw material' paraphrases 'not enough rags'. The 'way forward' is the paper machine and wood pulp, which together 'made paper cheaper than ever before'."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "vi  Wider reading, but at a price for the future",
+                  "evidence": "Yet there was a hidden cost.",
+                  "explanation": "'Wider reading' reflects cheap paper helping 'to spread literacy'; 'a price for the future' reflects the 'hidden cost': acidic paper that 'turns yellow and brittle', so books are now 'slowly crumbling'."
+                }
+              ]
+            },
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+              "questions": [
+                {
+                  "prompt": "Papyrus was made by breaking the stems of a reed down into separate fibres.",
+                  "answer": "False",
+                  "evidence": "papyrus is made by joining pieces of a plant together rather than by breaking plant material down into separate fibres",
+                  "explanation": "The passage says the opposite: papyrus is made by joining slices of the stem together, and breaking material into fibres is what makes true paper. Do not be misled by the similar words 'paper' and 'papyrus'."
+                },
+                {
+                  "prompt": "Some paper discovered by archaeologists seems to be older than the time of Cai Lun.",
+                  "answer": "True",
+                  "evidence": "archaeologists have since uncovered fragments of paper that appear to be considerably older",
+                  "explanation": "'Discovered' = 'uncovered' and 'seems to be older' = 'appear to be considerably older' (older than the early second century CE, when Cai Lun is said to have invented paper)."
+                },
+                {
+                  "prompt": "Paper produced in Samarkand was of a higher quality than paper produced in Baghdad.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage says Samarkand 'did become famous for its paper' and that paper was later made in Baghdad, but it never compares the quality of paper from the two cities. Being famous does not mean being better than another place."
+                },
+                {
+                  "prompt": "Most paper made from wood pulp in the nineteenth century has lasted better than earlier rag paper.",
+                  "answer": "False",
+                  "evidence": "Older rag paper, by contrast, has often survived in excellent condition for centuries.",
+                  "explanation": "Wood-pulp paper was 'acidic' and is 'slowly crumbling', while older rag paper 'has often survived in excellent condition'. So rag paper, not wood-pulp paper, has lasted better."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "The papermakers of Fabriano covered their sheets with ______ to prevent ink from spreading.",
+                  "answer": "animal gelatine",
+                  "evidence": "coated their sheets with animal gelatine so that ink would not spread",
+                  "explanation": "'Covered' = 'coated' and 'to prevent ink from spreading' = 'so that ink would not spread'. 'Watermarks' is wrong: they were designs seen against the light, not a coating.",
+                  "accept": [
+                    "animal gelatine",
+                    "gelatine"
+                  ]
+                },
+                {
+                  "prompt": "A French scientist pointed out that ______ make a paper-like material from wood that they have chewed.",
+                  "answer": "wasps",
+                  "evidence": "One French scientist observed that wasps build their nests from a paper-like substance made by chewing wood",
+                  "explanation": "'Pointed out' paraphrases 'observed'; 'wood that they have chewed' = 'made by chewing wood'. 'Nests' is what the wasps build, not who makes the material.",
+                  "accept": [
+                    "wasps"
+                  ]
+                },
+                {
+                  "prompt": "From around 1800, a machine allowed paper to be made in the form of a ______ instead of as separate sheets.",
+                  "answer": "continuous roll",
+                  "evidence": "could produce paper in a continuous roll rather than one sheet at a time",
+                  "explanation": "'Instead of as separate sheets' paraphrases 'rather than one sheet at a time'. Both words are needed: 'roll' alone loses the idea that the paper is produced without stopping.",
+                  "accept": [
+                    "continuous roll",
+                    "a continuous roll"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t09-p2-wind-energy",
+          "stage": 2,
+          "title": "Harnessing the Wind",
+          "topic": "Energy and Environment",
+          "skill": "Matching information, the writer's views (multiple choice) and summary completion",
+          "paragraphs": [
+            "People have been capturing the energy of moving air for well over a thousand years. Early windmills in Persia are thought to have been used mainly for grinding grain, and in later centuries the Dutch famously relied on wind-driven pumps to drain low-lying land. What is new is the scale and purpose of the modern enterprise. Wind turbines now generate a significant and growing share of the world's electricity, and in a handful of countries they meet a substantial proportion of national demand. Whether wind can become a pillar of low-carbon energy systems, however, depends on how successfully a number of stubborn practical problems can be overcome.",
+            "A modern turbine works on a straightforward principle. The wind turns a set of blades, usually three, which drive a generator housed at the top of a tall tower. The energy available, though, is extremely sensitive to wind speed: because the power in moving air rises with the cube of its speed, a site where the wind blows twice as fast offers roughly eight times as much energy. This is why location matters so much, and why turbines have grown ever taller. Higher up, the wind is generally stronger and less disturbed by buildings, trees and hills, and longer blades sweep a far larger area.",
+            "The environmental case for wind power is a strong one. Once a turbine has been built, it burns no fuel and releases no greenhouse gases or air pollutants as it operates. Manufacturing and installing it does involve emissions, particularly from the production of steel and concrete, but assessments of a turbine's whole life cycle generally conclude that the energy invested in building it is recovered within a year or so. Wind farms on land also occupy less space than is often imagined. The turbines must be spaced well apart so that they do not shelter one another from the wind, but the ground between them can usually still be used for grazing animals or growing crops.",
+            "Just as importantly, wind power has become much cheaper. Over recent decades, the cost of electricity from onshore wind has fallen considerably, thanks to larger turbines, better manufacturing and the experience of an expanding industry. In many parts of the world, a new onshore wind farm is now among the least expensive ways of generating electricity. It would be misleading, however, to compare costs only at the point of generation. Wind's real value depends on when it blows, and the extra costs of managing an unpredictable supply are not always included in the headline figures.",
+            "This variability is the most frequently cited objection to wind power. Electricity grids must match supply and demand at every moment, yet the output of a wind farm can rise and fall sharply within hours and may remain very low for days during calm, settled weather. Accurate forecasting allows grid operators to anticipate changes, and linking wind farms spread across a wide area helps, since the wind is rarely calm everywhere at once. Batteries can store surplus energy for short periods, while flexible power stations can be brought into use when the wind drops. Geography adds a further complication: the windiest sites are often remote, far from the cities that consume the most power, so new transmission lines are frequently required.",
+            "Turbines also pose risks to wildlife. Birds can be killed by collisions with rotating blades, and large birds of prey may be particularly vulnerable. In some regions, bats appear to be killed in even larger numbers, especially during migration. Careful siting can reduce these losses considerably. Some operators have also found that keeping turbines still on nights when wind speeds are low, which is when bats are most active, reduces deaths while sacrificing relatively little electricity. Such evidence deserves to be taken seriously, but it should also be kept in proportion: by most estimates, far more birds are killed by collisions with buildings and by domestic cats, and climate change itself poses a greater long-term threat to wildlife.",
+            "Perhaps the most difficult obstacle, however, is not technical but social. Proposals for new wind farms frequently meet fierce local resistance, often because residents object to the appearance of turbines on hillsides they value for their natural beauty. Opponents are sometimes dismissed as people who support clean energy in principle but not near their own homes, yet this characterisation is often unfair, since their attachment to the landscape is genuine. Experience in some countries, notably Denmark, suggests that attitudes can change when local people have a direct stake in a project, for example through community ownership. When the benefits stay in the area, turbines tend to be seen less as an imposition from outside.",
+            "One response to these constraints has been to move out to sea. Offshore, winds are stronger and more consistent, there is room for enormous turbines, and fewer people are affected by the view. Installing and maintaining equipment in harsh marine conditions is costly, however. A less visible problem arises at the end of a turbine's working life. Most of the structure can be recycled, but the blades are made from composite materials that are difficult to separate, and many have ended up in landfill. None of these challenges seems insurmountable, but together they suggest that the expansion of wind power will be neither as simple nor as rapid as its most enthusiastic supporters sometimes claim."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information? You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G",
+                "H"
+              ],
+              "questions": [
+                {
+                  "prompt": "a comparison between the danger that turbines pose to certain animals and other threats to the same creatures",
+                  "answer": "F",
+                  "evidence": "by most estimates, far more birds are killed by collisions with buildings and by domestic cats",
+                  "explanation": "Paragraph F compares bird deaths at turbines with deaths caused by 'buildings', 'domestic cats' and 'climate change'. 'Other threats to the same creatures' paraphrases these other causes of death."
+                },
+                {
+                  "prompt": "a reason why turbines on land must not be placed too close together",
+                  "answer": "C",
+                  "evidence": "The turbines must be spaced well apart so that they do not shelter one another from the wind",
+                  "explanation": "'Must not be placed too close together' paraphrases 'must be spaced well apart', and the reason is that they would otherwise 'shelter one another from the wind'."
+                },
+                {
+                  "prompt": "a mathematical relationship that explains why the choice of site matters so much",
+                  "answer": "B",
+                  "evidence": "because the power in moving air rises with the cube of its speed",
+                  "explanation": "The 'cube' rule (twice the wind speed gives roughly eight times the energy) is the mathematical relationship, and the paragraph says 'This is why location matters so much'."
+                },
+                {
+                  "prompt": "mention of a part of a turbine that is hard to recycle",
+                  "answer": "H",
+                  "evidence": "the blades are made from composite materials that are difficult to separate, and many have ended up in landfill",
+                  "explanation": "'A part of a turbine' = 'the blades'; 'hard to recycle' is shown by 'difficult to separate' and 'ended up in landfill', in contrast with 'Most of the structure can be recycled'."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "What point does the writer make about modern wind power in paragraph A?",
+                  "answer": "It differs from earlier uses of the wind in both its size and its function.",
+                  "evidence": "What is new is the scale and purpose of the modern enterprise.",
+                  "explanation": "'Size' = 'scale' and 'function' = 'purpose'. Turbines meet 'a substantial proportion' of demand only in 'a handful of countries', which is not the same as 'most'; nothing links them directly to Persian mills, and the problems are described as 'stubborn', not solved.",
+                  "options": [
+                    "It differs from earlier uses of the wind in both its size and its function.",
+                    "It already supplies most of the electricity used in several countries.",
+                    "It developed directly from Persian technology for grinding grain.",
+                    "Its main practical problems have now largely been solved."
+                  ]
+                },
+                {
+                  "prompt": "What does the writer say about the cost of wind power in paragraph D?",
+                  "answer": "Cost comparisons may ignore the expense of dealing with an irregular supply.",
+                  "evidence": "the extra costs of managing an unpredictable supply are not always included in the headline figures",
+                  "explanation": "'May ignore' = 'not always included'; 'an irregular supply' = 'an unpredictable supply'. The passage says wind is 'among the least expensive' in 'many parts of the world', not everywhere, and it gives no role to subsidies or offshore prices.",
+                  "options": [
+                    "Offshore wind has become cheaper than onshore wind in many regions.",
+                    "Cost comparisons may ignore the expense of dealing with an irregular supply.",
+                    "Costs have fallen mainly because governments have supported the industry.",
+                    "Wind is now the cheapest source of electricity in every part of the world."
+                  ]
+                },
+                {
+                  "prompt": "What is the writer's view of people who oppose local wind farms?",
+                  "answer": "Their concerns are more reasonable than is sometimes suggested.",
+                  "evidence": "yet this characterisation is often unfair, since their attachment to the landscape is genuine",
+                  "explanation": "The writer rejects the idea that opponents simply support clean energy 'but not near their own homes', calling this view 'often unfair' because their concerns are 'genuine'. The writer says attitudes 'can change' with community ownership, so the third option is wrong.",
+                  "options": [
+                    "Most of them support clean energy only in theory.",
+                    "Their objections are based more on cost than on appearance.",
+                    "They are unlikely to be persuaded by any local benefits.",
+                    "Their concerns are more reasonable than is sometimes suggested."
+                  ]
+                },
+                {
+                  "prompt": "Which of the following best summarises the writer's conclusion?",
+                  "answer": "Wind power will keep growing, but less easily and quickly than some people predict.",
+                  "evidence": "the expansion of wind power will be neither as simple nor as rapid as its most enthusiastic supporters sometimes claim",
+                  "explanation": "'Less easily and quickly' paraphrases 'neither as simple nor as rapid', and 'some people predict' = 'its most enthusiastic supporters sometimes claim'. The writer says the challenges are not 'insurmountable', so growth will not stop, and offshore wind brings its own costs.",
+                  "options": [
+                    "Moving turbines out to sea will solve most of the problems described.",
+                    "The difficulties described are likely to stop wind power from growing further.",
+                    "Wind power will keep growing, but less easily and quickly than some people predict.",
+                    "Recycling turbine blades has become the industry's most urgent problem."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary of paragraph E below. Choose ONE WORD ONLY from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "The amount of electricity a wind farm produces can stay very low for several days if the weather is ______.",
+                  "answer": "calm",
+                  "evidence": "may remain very low for days during calm, settled weather",
+                  "explanation": "'Stay very low for several days' paraphrases 'remain very low for days'. 'Settled' appears in the same phrase and is also accepted.",
+                  "accept": [
+                    "calm",
+                    "settled"
+                  ]
+                },
+                {
+                  "prompt": "Grid operators can predict changes in output with the help of accurate ______.",
+                  "answer": "forecasting",
+                  "evidence": "Accurate forecasting allows grid operators to anticipate changes",
+                  "explanation": "'Predict' paraphrases 'anticipate', and 'with the help of' reflects 'allows... to'. The gap needs a noun after 'accurate', so the answer is 'forecasting'.",
+                  "accept": [
+                    "forecasting"
+                  ]
+                },
+                {
+                  "prompt": "Problems are also reduced by connecting wind farms located across a broad ______, since the wind seldom stops blowing in every place at the same time.",
+                  "answer": "area",
+                  "evidence": "linking wind farms spread across a wide area helps, since the wind is rarely calm everywhere at once",
+                  "explanation": "'Connecting' = 'linking', 'broad' = 'wide' and 'seldom stops blowing in every place at the same time' = 'rarely calm everywhere at once'.",
+                  "accept": [
+                    "area"
+                  ]
+                },
+                {
+                  "prompt": "For short periods, extra electricity can be stored in ______.",
+                  "answer": "batteries",
+                  "evidence": "Batteries can store surplus energy for short periods",
+                  "explanation": "'Extra electricity' paraphrases 'surplus energy'. 'Power stations' do not store energy; they are 'brought into use when the wind drops'.",
+                  "accept": [
+                    "batteries"
+                  ]
+                },
+                {
+                  "prompt": "Because the best sites are often ______, new transmission lines must frequently be built to bring power to cities.",
+                  "answer": "remote",
+                  "evidence": "the windiest sites are often remote, far from the cities that consume the most power",
+                  "explanation": "'The best sites' paraphrases 'the windiest sites'. Only an adjective fits the gap, so 'remote' is the answer.",
+                  "accept": [
+                    "remote"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t09-p3-choice",
+          "stage": 3,
+          "title": "Spoilt for Choice?",
+          "topic": "Psychology",
+          "skill": "Matching features, the writer's claims (Yes / No / Not Given) and multiple choice",
+          "paragraphs": [
+            "It has become an article of faith in modern consumer societies that more choice is better than less. Choice is associated with freedom and with the efficiency of markets that respond to diverse tastes. Conventional economics offers a tidy argument for this: since a rational consumer can always ignore an option that does not appeal, adding alternatives can never leave anyone worse off. Within its own terms, the reasoning is impeccable. Its weakness lies in an assumption buried within it, namely that disregarding unwanted options costs nothing. Psychologists have spent decades testing whether that assumption is warranted.",
+            "The study most often credited with launching this line of inquiry took place not in a laboratory but in an upmarket grocery store. Shoppers passing a tasting stand encountered either a large selection of jams or a much smaller one. The extensive display attracted more passers-by, yet those who had faced the smaller assortment were considerably more likely to go on to buy a jar. Similar patterns were soon reported in other settings, and the notion of 'choice overload' spread far beyond academic journals, perhaps because it lent scientific respectability to a frustration that many people already felt when confronted with an aisle of nearly identical products. Some retailers are reported to have trimmed their product ranges in response.",
+            "Several mechanisms have been proposed to explain why abundance might be burdensome. The most obvious is cognitive: comparing many alternatives across many attributes is effortful and may lead people to postpone deciding altogether. Ruth Kellerman, however, contends that the more damaging effects are felt only once a decision has been made. Every rejected option, she points out, has some feature that the chosen one lacks, and the more alternatives there are, the more of these forgone attractions can be called to mind, so that the selected item seems diminished by comparison. A wide selection also inflates expectations, making a merely good outcome feel like a disappointment, and it shifts responsibility onto the chooser: when there were only two options, a poor result can be blamed on circumstances; when there were fifty, it is hard to escape the conclusion that one chose badly.",
+            "Not everyone is equally susceptible to these effects. Psychologists distinguish between 'maximisers', who seek the best possible option and feel compelled to examine every alternative, and 'satisficers', who settle for the first option that meets their standards. Questionnaire studies have repeatedly found that people with strong maximising tendencies report more regret and less satisfaction with their decisions, sometimes even when, by objective measures, they appear to have done better. Daniel Okafor argues that maximising should not be regarded simply as a fixed personality trait. In his view, environments that offer endless alternatives and constantly advertise the possibility of something better actively cultivate the habit, turning even relaxed decision-makers into anxious ones.",
+            "As the idea of choice overload gained popularity, however, its empirical foundations began to look less secure. Attempts to reproduce the original findings produced mixed results: some found the expected effect, others found none, and a few found that larger assortments increased purchases. When researchers pooled the results of many such studies, the average effect of assortment size turned out to be close to zero. For Tomas Lindqvist, this demonstrates that the original claim was stated far too broadly; the more productive question, he suggests, is not whether choice overload exists but under what conditions it arises. Helen Marsh draws a subtly different lesson. An average near zero, she observes, is entirely compatible with substantial effects pulling in opposite directions, so that the pooled figure conceals rather than resolves the phenomenon.",
+            "Subsequent work has gone some way towards identifying those conditions. Overload appears more likely when the options are complex and difficult to compare, when people have no clear prior preferences, and when they must decide under time pressure. Where people already know what they want, or where options are arranged into meaningful categories, a large selection seems to cause little difficulty and may well be welcomed. Priya Raman has questioned whether research of this kind reveals much about the decisions that matter most. Experiments involving jam, chocolates or pens, she notes, are cheap and easily controlled, but the anxieties provoked by choosing a medical treatment or a career may operate quite differently and cannot simply be inferred from behaviour at a supermarket shelf.",
+            "Nor should the costs of abundance obscure the value of choice itself. A large body of research links a sense of autonomy with motivation and well-being, and people who have choices withdrawn often react with resentment. Yet the meaning of choice is not universal. Some cross-cultural studies suggest that where identity is understood in terms of relationships rather than individual preference, having a decision made by a trusted person, such as a parent, is not necessarily experienced as a loss of freedom. People also misjudge which choices will satisfy them. Most prefer to keep their options open, yet those whose decisions can be reversed tend to be less content with the outcome than those who commit, apparently because a final decision prompts the mind to make peace with it.",
+            "What emerges is more nuanced than either the champions of unlimited choice or their critics once proposed. The crucial question is less how many options people have than how those options are structured: whether they are sorted into intelligible categories, and whether sensible defaults exist for those who do not wish to choose. Automatic enrolment in workplace pension schemes, which leaves employees free to opt out, is often cited as an example of a default that improves outcomes without removing freedom. Simon Clarke cautions, though, that arranging options on someone else's behalf confers influence on whoever does the arranging, whose interests may not coincide with those of the chooser. His warning seems well founded. Designing better choices is preferable to multiplying them indefinitely, but the designers deserve at least as much scrutiny as the choosers."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A–F. NB You may use any letter more than once, and not all the letters are used.",
+              "options": [
+                "A  Ruth Kellerman",
+                "B  Daniel Okafor",
+                "C  Tomas Lindqvist",
+                "D  Helen Marsh",
+                "E  Priya Raman",
+                "F  Simon Clarke"
+              ],
+              "questions": [
+                {
+                  "prompt": "Researchers should focus on establishing the circumstances in which a wide choice becomes a problem.",
+                  "answer": "C  Tomas Lindqvist",
+                  "evidence": "the more productive question, he suggests, is not whether choice overload exists but under what conditions it arises",
+                  "explanation": "'Establishing the circumstances' paraphrases 'under what conditions it arises'. Marsh (D) also responds to the pooled results, but she argues that the average hides opposing effects; she does not say what research should focus on."
+                },
+                {
+                  "prompt": "The habit of searching for the best possible option can be created by people's surroundings.",
+                  "answer": "B  Daniel Okafor",
+                  "evidence": "environments that offer endless alternatives and constantly advertise the possibility of something better actively cultivate the habit",
+                  "explanation": "'Surroundings' = 'environments' and 'created' = 'cultivate'; Okafor rejects the idea that maximising is only 'a fixed personality trait'. Clarke (F) also discusses how options are arranged, but his point is about who gains influence, not about habits."
+                },
+                {
+                  "prompt": "The most serious harm caused by abundant options is experienced after the decision rather than while it is being made.",
+                  "answer": "A  Ruth Kellerman",
+                  "evidence": "contends that the more damaging effects are felt only once a decision has been made",
+                  "explanation": "'Most serious harm' = 'more damaging effects'; 'after the decision' = 'once a decision has been made'. The difficulty of comparing options (the 'cognitive' effect) is mentioned before her view, as the explanation she considers less important."
+                },
+                {
+                  "prompt": "A finding of no overall effect may disguise real effects that work against each other.",
+                  "answer": "D  Helen Marsh",
+                  "evidence": "An average near zero, she observes, is entirely compatible with substantial effects pulling in opposite directions",
+                  "explanation": "'Real effects that work against each other' paraphrases 'substantial effects pulling in opposite directions', and 'disguise' = 'conceals'. Lindqvist (C) draws a different lesson from the same pooled results."
+                },
+                {
+                  "prompt": "Studies of everyday purchases may tell us little about choices that have major consequences.",
+                  "answer": "E  Priya Raman",
+                  "evidence": "Priya Raman has questioned whether research of this kind reveals much about the decisions that matter most.",
+                  "explanation": "'Everyday purchases' refers to experiments with 'jam, chocolates or pens'; 'choices that have major consequences' = 'the decisions that matter most', such as 'a medical treatment or a career'."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "The economic argument that extra options cannot harm consumers contains a logical contradiction.",
+                  "answer": "No",
+                  "evidence": "Within its own terms, the reasoning is impeccable.",
+                  "explanation": "The writer says the reasoning is 'impeccable' (perfect) within its own terms. The weakness is a hidden 'assumption' that ignoring options 'costs nothing', which is a doubtful premise, not a contradiction in the logic."
+                },
+                {
+                  "prompt": "Retailers who reduced their product ranges generally saw their profits rise as a result.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer says only that some retailers 'are reported to have trimmed their product ranges in response'. Nothing is said about what happened to their sales or profits afterwards."
+                },
+                {
+                  "prompt": "People who look for the best possible option may be less satisfied with their decisions even when they have achieved better results.",
+                  "answer": "Yes",
+                  "evidence": "report more regret and less satisfaction with their decisions, sometimes even when, by objective measures, they appear to have done better",
+                  "explanation": "'People who look for the best possible option' are 'maximisers'; 'achieved better results' = 'by objective measures, they appear to have done better'. 'May' matches the hedge 'sometimes'."
+                },
+                {
+                  "prompt": "Having a decision made by someone else is not experienced as a loss of freedom to the same degree in all cultures.",
+                  "answer": "Yes",
+                  "evidence": "having a decision made by a trusted person, such as a parent, is not necessarily experienced as a loss of freedom",
+                  "explanation": "The writer states that 'the meaning of choice is not universal' and that in some cultures a decision made by a trusted person is 'not necessarily experienced as a loss of freedom'. So the experience differs between cultures."
+                },
+                {
+                  "prompt": "Being able to change one's mind after choosing usually increases people's satisfaction with their choice.",
+                  "answer": "No",
+                  "evidence": "those whose decisions can be reversed tend to be less content with the outcome than those who commit",
+                  "explanation": "'Being able to change one's mind' = decisions that 'can be reversed'. The writer says such people are 'less content', which contradicts 'increases satisfaction'. People prefer reversible decisions, but this is a misjudgement."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "According to the writer, the idea of 'choice overload' became widely known partly because",
+                  "answer": "it seemed to give scientific support to a familiar everyday experience.",
+                  "evidence": "perhaps because it lent scientific respectability to a frustration that many people already felt",
+                  "explanation": "'Scientific support' paraphrases 'scientific respectability' and 'a familiar everyday experience' = 'a frustration that many people already felt'. The study was done outside a laboratory, but the writer never says it was the first to be; retailers reacted to the idea rather than promoting it.",
+                  "options": [
+                    "it was the first psychological study to take place outside a laboratory.",
+                    "it seemed to give scientific support to a familiar everyday experience.",
+                    "retailers publicised it to justify reducing their product ranges.",
+                    "every later study in other settings confirmed its results."
+                  ]
+                },
+                {
+                  "prompt": "According to paragraph C, why might people blame themselves for a poor result after choosing from many options?",
+                  "answer": "With so many alternatives, it is harder to put the outcome down to external factors.",
+                  "evidence": "when there were fifty, it is hard to escape the conclusion that one chose badly",
+                  "explanation": "With two options a bad result 'can be blamed on circumstances' (external factors); with fifty, the chooser concludes that 'one chose badly'. The first option is the opposite of the passage, where expectations are 'inflated', not too low.",
+                  "options": [
+                    "Their expectations were set too low before they made the choice.",
+                    "They delayed the decision until it was too late.",
+                    "With so many alternatives, it is harder to put the outcome down to external factors.",
+                    "They examined too few of the options that were available."
+                  ]
+                },
+                {
+                  "prompt": "Research suggests that a large selection is least likely to cause difficulty when",
+                  "answer": "people already have a clear idea of what they want.",
+                  "evidence": "Where people already know what they want, or where options are arranged into meaningful categories, a large selection seems to cause little difficulty",
+                  "explanation": "'Have a clear idea of what they want' paraphrases 'already know what they want'. Options that are hard to compare and time pressure make overload MORE likely; the price of the products is never mentioned as a condition.",
+                  "options": [
+                    "people already have a clear idea of what they want.",
+                    "the products on offer are relatively inexpensive.",
+                    "the options are difficult to compare with one another.",
+                    "a decision has to be made quickly."
+                  ]
+                },
+                {
+                  "prompt": "What is the writer's main point in the final paragraph?",
+                  "answer": "The organisation of options matters more than their number, but those who organise them need to be watched carefully.",
+                  "evidence": "Designing better choices is preferable to multiplying them indefinitely, but the designers deserve at least as much scrutiny as the choosers.",
+                  "explanation": "The writer says the question is 'less how many options people have than how those options are structured', and agrees with Clarke's warning: designers 'deserve at least as much scrutiny'. The writer praises defaults that leave people 'free to opt out', so they should not replace individual choice.",
+                  "options": [
+                    "Governments should limit the number of products that may be sold.",
+                    "Default options should replace individual decisions in most areas of life.",
+                    "Research on choice overload has been shown to be largely mistaken.",
+                    "The organisation of options matters more than their number, but those who organise them need to be watched carefully."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

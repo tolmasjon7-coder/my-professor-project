@@ -1,0 +1,427 @@
+{
+  "tests": [
+    {
+      "id": "t08",
+      "title": "Full Reading Test 8",
+      "passages": [
+        {
+          "id": "t08-p1-lighthouses",
+          "stage": 1,
+          "title": "Guiding Lights: The Development of the Lighthouse",
+          "topic": "History and Technology",
+          "skill": "Full test: T/F/NG, sentence completion and matching information",
+          "paragraphs": [
+            "For as long as people have travelled by sea, the most dangerous part of a voyage has usually been its end, since it is near the coast, where hidden rocks and sandbanks lie in wait, that most vessels have come to grief. Before charts were reliable, sailors approaching land at night depended on whatever lights they could see, and the earliest of these were simply fires lit on hilltops or beaches by local people. Such fires were far from dependable, and according to popular stories some were even used to lure ships onto the rocks so that their cargo could be stolen, although historians doubt that this happened as often as legend suggests.",
+            "The most celebrated lighthouse of the ancient world stood on the island of Pharos, beside the harbour of Alexandria in Egypt. Built in the third century BC, it was among the tallest structures of its time and was counted as one of the Seven Wonders of the World. A fire burned at its summit, and some later accounts claim that a polished metal mirror was used to project the light out to sea, although there is no firm evidence for this. The tower stood for well over a thousand years before a series of earthquakes reduced it to ruins. Its memory lives on in language: the words for 'lighthouse' in French, Italian and Spanish all derive from the name of the island. One Roman lighthouse in northern Spain has been restored and is still in use today.",
+            "For many centuries after the fall of Rome, however, progress was slow. Most lights continued to be open fires of wood or coal, burning in iron baskets on top of towers. They consumed enormous quantities of fuel, produced thick smoke that often hid the flame, and could easily be put out by heavy rain. Candles and simple oil lamps gave only a feeble glow that could not be seen from any great distance.",
+            "Building a tower that could survive on an exposed rock was itself a formidable challenge, as the Eddystone reef off south-west England illustrates. The first lighthouse there, made largely of wood, was swept away in a violent storm in the early eighteenth century, together with its designer. Its timber replacement stood for several decades until it was destroyed by fire. The third tower, completed in the 1750s by the engineer John Smeaton, was made of stone blocks cut so that they locked into one another and into the rock itself, and its shape was reportedly modelled on the trunk of an oak tree. The design proved so durable that the tower was eventually taken down only because the rock beneath it had begun to erode, and its upper part was rebuilt on land, where it still stands.",
+            "The light itself was transformed in the late eighteenth and early nineteenth centuries. A new kind of oil lamp, with a hollow circular wick and a glass chimney that drew air through the flame, burned far more brightly and cleanly than anything before it. The decisive breakthrough, though, came in the 1820s, when the French physicist Augustin Fresnel designed a new type of lens. A single thick lens large enough for a lighthouse would have been extremely heavy and would have absorbed much of the light passing through it. Fresnel's lens instead consisted of rings of glass prisms arranged around a central lens, which caught light that would otherwise have escaped and bent it into one powerful beam. Such lenses were soon adopted worldwide, and many remained in service for more than a century.",
+            "As lighthouses multiplied, a new difficulty emerged: a sailor who could see a light needed to know which one it was. By rotating the lens with clockwork machinery, or by placing screens around the lamp, engineers could produce a distinctive pattern of flashes and dark intervals, which sailors could identify using published lists. During the day, towers were recognised by their colours and painted bands. All of this depended on the keepers, who wound the clockwork, trimmed the wicks, polished the glass and kept watch through the night. On remote rock stations, keepers worked in shifts and might spend weeks at a time cut off from the mainland.",
+            "The twentieth century brought electric lamps, automatic switching and, eventually, remote monitoring, and one by one the keepers were withdrawn; in many countries, by the end of the century, few or no lighthouses were still staffed. Satellite navigation has since reduced ships' dependence on lights even further, and some have been switched off altogether. Yet many authorities continue to maintain them, since electronic systems can fail and a visible light requires no equipment to interpret. Meanwhile, many former keepers' cottages have found a new life as museums and holiday homes."
+          ],
+          "groups": [
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+              "questions": [
+                {
+                  "prompt": "The earliest lights that guided sailors were fires lit by people living near the coast.",
+                  "answer": "True",
+                  "evidence": "the earliest of these were simply fires lit on hilltops or beaches by local people",
+                  "explanation": "'Earliest lights that guided sailors' refers to 'the earliest of these' (the lights sailors could see), and 'people living near the coast' paraphrases 'local people' lighting fires 'on hilltops or beaches'."
+                },
+                {
+                  "prompt": "The lighthouse at Pharos was the first lighthouse ever built.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph B calls it 'the most celebrated lighthouse of the ancient world' and 'among the tallest structures of its time', but being the most famous is not the same as being the first. The passage never says which lighthouse came first."
+                },
+                {
+                  "prompt": "Historians have confirmed that a mirror was used to send the light of the Pharos lighthouse out to sea.",
+                  "answer": "False",
+                  "evidence": "although there is no firm evidence for this",
+                  "explanation": "Only 'some later accounts claim' that a mirror was used, and the passage adds that there is 'no firm evidence for this'. 'Confirmed' contradicts 'no firm evidence'."
+                },
+                {
+                  "prompt": "Burning coal on towers was more expensive than using oil lamps.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph C says coal and wood fires 'consumed enormous quantities of fuel' and that oil lamps gave 'a feeble glow', but it never compares the cost of the two. Do not assume that using a lot of fuel means it was more expensive."
+                },
+                {
+                  "prompt": "The man who designed the first lighthouse on the Eddystone reef lost his life when it was destroyed.",
+                  "answer": "True",
+                  "evidence": "was swept away in a violent storm in the early eighteenth century, together with its designer",
+                  "explanation": "If the tower was swept away 'together with its designer', the designer was killed with it, so 'lost his life' is a correct paraphrase."
+                },
+                {
+                  "prompt": "Smeaton's tower was taken down because its stonework had begun to wear away.",
+                  "answer": "False",
+                  "evidence": "the tower was eventually taken down only because the rock beneath it had begun to erode",
+                  "explanation": "It was the rock under the tower, not the tower's own stone blocks, that was eroding. The tower itself 'proved so durable' and part of it still stands, so the statement contradicts the passage."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "The flames of early tower fires were often hard to see because of the ______ that the fires gave off.",
+                  "answer": "smoke",
+                  "evidence": "produced thick smoke that often hid the flame",
+                  "explanation": "'Hard to see' paraphrases 'hid', and 'gave off' = 'produced'. 'Thick smoke' is also acceptable, as it is within the word limit.",
+                  "accept": [
+                    "smoke",
+                    "thick smoke"
+                  ]
+                },
+                {
+                  "prompt": "Smeaton is said to have based the shape of his tower on the ______ of an oak.",
+                  "answer": "trunk",
+                  "evidence": "its shape was reportedly modelled on the trunk of an oak tree",
+                  "explanation": "'Is said to have based ... on' paraphrases 'was reportedly modelled on'. The word needed is the part of the oak tree: 'trunk'.",
+                  "accept": [
+                    "trunk"
+                  ]
+                },
+                {
+                  "prompt": "Fresnel's lens used ______ arranged in rings to gather light into a single beam.",
+                  "answer": "glass prisms",
+                  "evidence": "Fresnel's lens instead consisted of rings of glass prisms arranged around a central lens",
+                  "explanation": "'Arranged in rings' paraphrases 'rings of ... arranged around a central lens', and 'gather light into a single beam' = 'bent it into one powerful beam'. 'Prisms' alone is also correct.",
+                  "accept": [
+                    "glass prisms",
+                    "prisms"
+                  ]
+                },
+                {
+                  "prompt": "At night, sailors could tell one light from another by checking its pattern of flashes in ______.",
+                  "answer": "published lists",
+                  "evidence": "which sailors could identify using published lists",
+                  "explanation": "'Tell one light from another' paraphrases 'identify', and the sailors did this 'using published lists'. 'A central lens' or 'clockwork machinery' produce the pattern but do not help sailors to identify it.",
+                  "accept": [
+                    "published lists"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "questions": [
+                {
+                  "prompt": "a suggestion that a popular account may be exaggerated",
+                  "answer": "A",
+                  "evidence": "although historians doubt that this happened as often as legend suggests",
+                  "explanation": "The 'popular account' is the story that fires were used 'to lure ships onto the rocks'. Historians doubting it happened 'as often as legend suggests' means the story may be exaggerated. In B the mirror story is also doubtful, but it concerns evidence, not frequency."
+                },
+                {
+                  "prompt": "an example of a word that comes from a place name",
+                  "answer": "B",
+                  "evidence": "the words for 'lighthouse' in French, Italian and Spanish all derive from the name of the island",
+                  "explanation": "'Comes from' paraphrases 'derive from', and 'a place name' is 'the name of the island' (Pharos)."
+                },
+                {
+                  "prompt": "a reason why lighthouses continue to be kept in working order",
+                  "answer": "G",
+                  "evidence": "since electronic systems can fail and a visible light requires no equipment to interpret",
+                  "explanation": "'Kept in working order' paraphrases 'continue to maintain them', and the reason is introduced by 'since': electronic systems can fail. Paragraph D also mentions a tower that 'still stands', but it is no longer a working light."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t08-p2-food-waste",
+          "stage": 2,
+          "title": "Too Good to Throw Away? Rethinking Food Waste",
+          "topic": "Food and Environment",
+          "skill": "Full test: matching headings, Yes/No/Not Given and multiple choice",
+          "paragraphs": [
+            "It is one of the more uncomfortable paradoxes of the modern world that hundreds of millions of people do not have enough to eat while a substantial proportion of all the food that is grown never reaches a human stomach. A figure that has been widely quoted for more than a decade suggests that roughly one third of the food produced for people is lost or thrown away, and although later estimates have used different methods and arrived at somewhat different totals, few experts doubt that the quantities involved are enormous. What is less widely appreciated is that waste is not a single problem with a single cause. It occurs at every stage between the field and the plate, and the stage at which it is most serious differs greatly from one part of the world to another.",
+            "Specialists now draw a distinction between food 'loss' and food 'waste'. Loss refers to food that disappears between harvest and the shop: grain eaten by insects and rodents in poorly sealed stores, fruit that bruises or rots on long journeys over bad roads, milk that sours for lack of refrigeration. Waste, by contrast, describes food that reaches retailers, restaurants or homes and is then discarded. In many low-income countries, loss is by far the greater concern, because farmers often lack the storage facilities, cooling equipment and transport networks that would keep their produce in good condition. In wealthier countries, where such infrastructure is largely taken for granted, a much larger share of the problem lies at the end of the chain.",
+            "Within that end of the chain, it is tempting to blame supermarkets, and they are certainly not blameless. Retailers have long imposed strict cosmetic standards, rejecting vegetables that are the wrong size, shape or colour even though they are perfectly edible, and multi-buy promotions can encourage shoppers to take home more than they need. Yet in many wealthy nations, measurements suggest that households, not shops, are the single largest source of waste. Food is bought on impulse and forgotten at the back of the fridge, portions are cooked too generously, and leftovers are scraped into the bin. Confusion over date labels adds to the problem: many consumers do not realise that a 'best before' date is a guide to quality rather than safety, and so discard food that could still be eaten without risk.",
+            "The consequences extend well beyond the kitchen. Every item of wasted food represents land that was cleared, water that was used for irrigation, fertiliser that was applied and fuel that was burned to harvest, process and transport it, all to no purpose. When food is sent to landfill, the damage is compounded: as it decomposes without oxygen, it releases methane, a greenhouse gas far more powerful in the short term than carbon dioxide. For this reason, reducing waste is increasingly presented not merely as a matter of thrift or morality but as one of the more practical ways of tackling climate change, and it is hard to disagree.",
+            "Policymakers often rank the possible responses in a hierarchy. At the top is prevention: not producing surplus food in the first place. Next comes redistribution, in which edible surplus is passed to charities and food banks, followed by its use as animal feed. Only when these options have been exhausted should food be composted or sent to anaerobic digestion plants, which convert it into fertiliser and biogas, with landfill the least desirable outcome of all. Some governments have turned parts of this hierarchy into law. France, for example, requires large supermarkets to donate unsold edible food rather than destroy it, while South Korea charges households for food waste according to the amount they throw away, a policy that is generally credited with encouraging people to waste less.",
+            "Redistribution schemes deserve credit for feeding people who would otherwise go hungry, and mobile applications that allow cafés and shops to sell unsold food cheaply at the end of the day have proved popular. It would be a mistake, however, to regard such initiatives as a solution in themselves. They deal with surplus once it exists rather than preventing it, and there is a risk that a reliable outlet for unwanted stock reduces the pressure on businesses to order more accurately. Charities, moreover, can only accept what they have the capacity to store and distribute, and much donated fresh produce has a short life.",
+            "In the end, the most effective interventions may be the least glamorous. In regions where loss is the main concern, relatively simple technologies, such as airtight storage bags for grain or low-cost evaporative coolers for vegetables, can make a considerable difference to farmers' incomes. In richer countries, clearer labelling, smaller pack sizes and better advice on storing food at home all have a part to play. None of these measures is likely to eliminate waste entirely, and some degree of loss is probably inevitable in any food system. But given what is at stake, there is little justification for treating the present scale of waste as an acceptable price of abundance."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  Practical steps that deserve more attention",
+                "ii  Why farmers in poorer regions grow too much",
+                "iii  Two different problems in different parts of the world",
+                "iv  The rising cost of food for wealthy consumers",
+                "v  The environmental toll of discarded food",
+                "vi  Looking beyond the most obvious culprit",
+                "vii  Useful schemes that cannot solve the problem alone",
+                "viii  Technologies that have failed to deliver",
+                "ix  A ranking of responses, some of them backed by law"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "iii  Two different problems in different parts of the world",
+                  "evidence": "Specialists now draw a distinction between food 'loss' and food 'waste'.",
+                  "explanation": "The paragraph separates 'loss' from 'waste' (= two different problems) and shows that loss matters most in 'low-income countries' while waste matters more in 'wealthier countries'. Heading ii is a trap: farmers in poorer countries lose food because of poor storage, not because they grow too much."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "vi  Looking beyond the most obvious culprit",
+                  "evidence": "Yet in many wealthy nations, measurements suggest that households, not shops, are the single largest source of waste.",
+                  "explanation": "'It is tempting to blame supermarkets' shows they are the obvious culprit, but the paragraph then turns to households as 'the single largest source of waste'."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "v  The environmental toll of discarded food",
+                  "evidence": "The consequences extend well beyond the kitchen.",
+                  "explanation": "The paragraph lists wasted land, water, fertiliser and fuel, and the methane released in landfill: these are environmental costs (= 'toll'). Climate change is mentioned as part of the same theme."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "ix  A ranking of responses, some of them backed by law",
+                  "evidence": "Some governments have turned parts of this hierarchy into law.",
+                  "explanation": "'Rank ... in a hierarchy' = 'a ranking of responses', and the examples of France and South Korea show parts of it being 'turned ... into law'."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "vii  Useful schemes that cannot solve the problem alone",
+                  "evidence": "It would be a mistake, however, to regard such initiatives as a solution in themselves.",
+                  "explanation": "The paragraph praises redistribution and apps (= useful schemes) but says they are not 'a solution in themselves' (= cannot solve the problem alone)."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "i  Practical steps that deserve more attention",
+                  "evidence": "In the end, the most effective interventions may be the least glamorous.",
+                  "explanation": "'The least glamorous' suggests these measures attract little attention, yet they 'may be the most effective'. Simple storage bags and coolers have not 'failed to deliver' (viii); the writer says they 'can make a considerable difference'."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "Supermarkets play no part in creating food waste.",
+                  "answer": "No",
+                  "evidence": "they are certainly not blameless",
+                  "explanation": "'Not blameless' means that supermarkets are partly to blame, and the writer gives examples (cosmetic standards, multi-buy promotions). This contradicts 'play no part'."
+                },
+                {
+                  "prompt": "Cutting food waste is a sensible way of responding to climate change.",
+                  "answer": "Yes",
+                  "evidence": "one of the more practical ways of tackling climate change, and it is hard to disagree",
+                  "explanation": "'Sensible' paraphrases 'practical', and 'responding to' = 'tackling'. By adding 'it is hard to disagree', the writer shows agreement with this view, so the answer is Yes, not just a reported opinion."
+                },
+                {
+                  "prompt": "Apps that sell unsold food cheaply prevent more waste than food banks do.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph F says such apps 'have proved popular' and mentions charities and food banks, but the writer never compares how much waste each one prevents."
+                },
+                {
+                  "prompt": "Businesses that can easily get rid of surplus stock may have less reason to plan their orders carefully.",
+                  "answer": "Yes",
+                  "evidence": "there is a risk that a reliable outlet for unwanted stock reduces the pressure on businesses to order more accurately",
+                  "explanation": "'Easily get rid of surplus stock' = 'a reliable outlet for unwanted stock'; 'less reason to plan their orders carefully' = 'reduces the pressure ... to order more accurately'. The writer presents this as a real risk."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "According to paragraph B, what is the main cause of food loss in many low-income countries?",
+                  "answer": "Produce cannot be properly stored, cooled or transported.",
+                  "evidence": "because farmers often lack the storage facilities, cooling equipment and transport networks that would keep their produce in good condition",
+                  "explanation": "The correct option paraphrases 'lack the storage facilities, cooling equipment and transport networks'. Appearance standards (C) belong to paragraph C and wealthy countries; households throwing food away (D) is 'waste', not 'loss'; overproduction (A) is never given as a cause.",
+                  "options": [
+                    "Farmers produce more food than local markets can absorb.",
+                    "Produce cannot be properly stored, cooled or transported.",
+                    "Buyers reject food that does not meet appearance standards.",
+                    "Households throw away food that is still safe to eat."
+                  ]
+                },
+                {
+                  "prompt": "What point does the writer make about 'best before' dates?",
+                  "answer": "Many people misunderstand what they indicate.",
+                  "evidence": "many consumers do not realise that a 'best before' date is a guide to quality rather than safety",
+                  "explanation": "'Many people misunderstand' paraphrases 'many consumers do not realise'. Option B states the very mistake the writer describes: the date is about quality, not safety. Options A and D are never mentioned.",
+                  "options": [
+                    "They are usually set earlier than necessary.",
+                    "They show the date after which food becomes unsafe.",
+                    "Many people misunderstand what they indicate.",
+                    "They should be replaced by a different kind of label."
+                  ]
+                },
+                {
+                  "prompt": "What does the writer conclude in the final paragraph?",
+                  "answer": "Modest measures can reduce waste, even if they cannot end it completely.",
+                  "evidence": "None of these measures is likely to eliminate waste entirely",
+                  "explanation": "The writer recommends simple, 'least glamorous' measures (= modest) but admits none is likely 'to eliminate waste entirely' (= end it completely). Option A contradicts this, and the writer does not blame consumers alone (C) or tell rich countries to focus on poorer ones (B).",
+                  "options": [
+                    "New technology will soon remove the problem of food loss.",
+                    "Wealthy countries should concentrate on helping poorer regions.",
+                    "Consumers are ultimately responsible for most food waste.",
+                    "Modest measures can reduce waste, even if they cannot end it completely."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t08-p3-cumulative-culture",
+          "stage": 3,
+          "title": "Standing on the Shoulders of Ancestors: The Puzzle of Cumulative Culture",
+          "topic": "Anthropology and Animal Behaviour",
+          "skill": "Full test: matching features, Yes/No/Not Given and summary completion",
+          "paragraphs": [
+            "No human being alive today could build a mobile phone from scratch, and very few could make a serviceable bow, a watertight boat or even a pair of shoes using only the raw materials found in nature. This is not a failure of individual intelligence. Rather, it reflects the fact that the technologies on which human societies depend are the product of countless small modifications, accumulated over many generations, each of which survived long enough for someone else to improve upon it. Anthropologists call this process cumulative cultural evolution, and it is often likened to a ratchet: innovations are added, and the mechanism that transmits them prevents the culture from slipping back. The result is a body of knowledge that vastly exceeds what any single mind could devise in a lifetime.",
+            "That other animals possess culture, in the minimal sense of behaviour that is acquired socially rather than genetically and maintained within a group, is no longer seriously disputed. Chimpanzee communities differ in the tools they use: some crack hard nuts with stone hammers and anvils, while others with access to the same nuts never do so, and excavations at nut-cracking sites have uncovered stone tools several thousand years old. Humpback whale songs have been observed to spread from one population to another across entire ocean basins. Yet persistence and spread are not the same as accumulation. A tradition may be faithfully maintained for millennia without ever becoming more complex, and what divides researchers is whether any non-human tradition has been built upon in the way that human technologies so plainly have.",
+            "A widely used, if demanding, criterion is that a behaviour counts as cumulative culture only if it could not plausibly have been invented by a single individual working alone. By this standard, the evidence for animals is meagre: even the most elaborate chimpanzee techniques, such as using a sequence of different tools to extract honey from a bees' nest, appear to lie within the reach of a gifted individual. The criterion has its critics. Tomas Lindqvist, a cognitive scientist, points out that it is almost impossible to apply even to humans, since we rarely know whether a given invention required several generations or merely one exceptional inventor. He adds that behaviour which looks simple to a human observer may conceal a long history of refinement that has left no trace.",
+            "Some of the most intriguing evidence comes from species far removed from ourselves. New Caledonian crows manufacture several kinds of tool, including hooked sticks and probes cut from the barbed edges of leaves, and regional differences in the design of these probes have been interpreted by some researchers as the outcome of gradual, socially transmitted modification. In a quite different line of work, an experiment with homing pigeons found that when birds in a flying pair were replaced one at a time, so that experienced individuals were continually paired with newcomers, the routes became progressively more efficient over successive 'generations'. Priya Raman, an animal behaviour specialist, regards such findings as evidence that the difference between humans and other species is one of degree rather than kind: the capacity for accumulation, she argues, exists in rudimentary form in many animals but rarely has the opportunity to express itself.",
+            "Why, then, has accumulation taken off so dramatically in our own lineage? One influential answer concerns the fidelity of transmission. Human children are prolific imitators. When an adult demonstrates how to open a transparent puzzle box, children frequently reproduce actions that are visibly unnecessary, whereas chimpanzees given the same demonstration tend to skip the redundant steps and go straight to the reward. This 'over-imitation' looks at first like a cognitive weakness, but Helen Marsh, a developmental psychologist, argues that it is precisely what makes cumulative culture possible: a learner who copies faithfully, without first deciding what matters, preserves details whose value may not be obvious, and so prevents useful refinements from being lost. Teaching and language, both of which appear to be rare or absent in other animals, are thought to strengthen this effect.",
+            "A second answer shifts attention from the individual mind to the population. Daniel Okafor, an anthropologist, maintains that the complexity a culture can sustain depends heavily on how many people share it and how well connected they are. In a large, interconnected population, a skill is likely to have many practitioners, so that if one dies without passing it on, others will preserve it; in a small, isolated group, rare skills may be lost through bad luck alone. Supporters of this view sometimes cite Tasmania, which was cut off from mainland Australia by rising seas at the end of the last ice age and whose inhabitants, it has been claimed, gradually abandoned certain technologies. That interpretation, however, remains contested, and laboratory studies of group size have produced mixed results.",
+            "A third position holds that the search for a single decisive factor is misguided. Ruth Calder, an evolutionary biologist, suggests that cumulative culture is best understood as a feedback loop: cultural innovations such as tool use and cooking altered the conditions in which our ancestors evolved, favouring individuals who were better at learning from others, who in turn generated still richer cultures. On this account, it makes little sense to ask whether cognition or demography came first, since each has repeatedly shaped the other.",
+            "Whatever its origins, cumulative culture has a humbling implication. If human achievements depend less on individual brilliance than on the collective transmission of knowledge, then our much-vaunted intelligence is, in an important sense, borrowed. Deprived of the accumulated expertise of their communities, modern humans are not obviously better equipped to survive than many other primates, as the fate of several well-supplied European expeditions that perished in places where local peoples lived successfully would seem to suggest. And if that inheritance can accumulate, it can presumably also be lost, a possibility that is perhaps worth bearing in mind."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A–E. You may use any letter more than once.",
+              "options": [
+                "A  Tomas Lindqvist",
+                "B  Priya Raman",
+                "C  Helen Marsh",
+                "D  Daniel Okafor",
+                "E  Ruth Calder"
+              ],
+              "questions": [
+                {
+                  "prompt": "A test used to judge animals would be equally hard to apply to our own species.",
+                  "answer": "A  Tomas Lindqvist",
+                  "evidence": "it is almost impossible to apply even to humans",
+                  "explanation": "'A test used to judge animals' is the criterion that a behaviour could not have been invented by one individual. Lindqvist says it is 'almost impossible to apply even to humans' (= our own species)."
+                },
+                {
+                  "prompt": "The more people who possess a skill, the less likely it is to be forgotten.",
+                  "answer": "D  Daniel Okafor",
+                  "evidence": "a skill is likely to have many practitioners, so that if one dies without passing it on, others will preserve it",
+                  "explanation": "'Many practitioners' = 'the more people who possess a skill', and 'others will preserve it' = 'less likely to be forgotten'. This is part of Okafor's argument about population size."
+                },
+                {
+                  "prompt": "Copying actions that appear pointless may help to protect useful knowledge.",
+                  "answer": "C  Helen Marsh",
+                  "evidence": "preserves details whose value may not be obvious, and so prevents useful refinements from being lost",
+                  "explanation": "'Actions that appear pointless' refers to over-imitation of 'visibly unnecessary' actions; 'protect useful knowledge' = 'prevents useful refinements from being lost'. Marsh argues this is what makes cumulative culture possible."
+                },
+                {
+                  "prompt": "A behaviour that seems basic may be the result of a long process of improvement that can no longer be detected.",
+                  "answer": "A  Tomas Lindqvist",
+                  "evidence": "behaviour which looks simple to a human observer may conceal a long history of refinement that has left no trace",
+                  "explanation": "'Seems basic' = 'looks simple'; 'a long process of improvement' = 'a long history of refinement'; 'can no longer be detected' = 'has left no trace'. 'He adds' shows this is Lindqvist's second point."
+                },
+                {
+                  "prompt": "Biological change and cultural change have each influenced the direction of the other.",
+                  "answer": "E  Ruth Calder",
+                  "evidence": "since each has repeatedly shaped the other",
+                  "explanation": "Calder describes a 'feedback loop' in which culture changed the conditions of evolution, which in turn produced richer culture. 'Each has repeatedly shaped the other' matches 'each influenced the other'."
+                },
+                {
+                  "prompt": "Other species may have the ability to build on earlier behaviour but seldom the right conditions to use it.",
+                  "answer": "B  Priya Raman",
+                  "evidence": "exists in rudimentary form in many animals but rarely has the opportunity to express itself",
+                  "explanation": "'Have the ability' = 'the capacity ... exists'; 'seldom the right conditions to use it' = 'rarely has the opportunity to express itself'. Raman sees the difference as 'one of degree rather than kind'."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "The fact that most people could not make simple equipment from natural materials shows that they lack intelligence.",
+                  "answer": "No",
+                  "evidence": "This is not a failure of individual intelligence.",
+                  "explanation": "The writer says directly that this inability is 'not a failure of individual intelligence' and explains it by the accumulated nature of technology, which contradicts the statement."
+                },
+                {
+                  "prompt": "There is now general agreement that some animals have culture in a limited sense.",
+                  "answer": "Yes",
+                  "evidence": "is no longer seriously disputed",
+                  "explanation": "'General agreement' paraphrases 'no longer seriously disputed', and 'in a limited sense' = 'in the minimal sense'."
+                },
+                {
+                  "prompt": "A tradition that has lasted for a very long time is likely to have become more complex.",
+                  "answer": "No",
+                  "evidence": "A tradition may be faithfully maintained for millennia without ever becoming more complex",
+                  "explanation": "The writer stresses that 'persistence and spread are not the same as accumulation': a tradition can last 'for millennia' without becoming more complex. The statement assumes the opposite. Do not be misled by the very old chimpanzee stone tools."
+                },
+                {
+                  "prompt": "The tools made by New Caledonian crows are more varied than those used by chimpanzees.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage says the crows make 'several kinds of tool' and describes chimpanzee tool sets, but the writer never compares the variety of the two species' tools."
+                },
+                {
+                  "prompt": "It is possible that knowledge built up over many generations could be lost.",
+                  "answer": "Yes",
+                  "evidence": "it can presumably also be lost",
+                  "explanation": "'Knowledge built up over many generations' refers to 'that inheritance' which 'can accumulate'. 'Presumably' shows the writer believes this is likely, and calls it 'worth bearing in mind'."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "One explanation of why humans accumulate culture focuses on the ______ with which information is passed from one person to another.",
+                  "answer": "fidelity",
+                  "evidence": "One influential answer concerns the fidelity of transmission.",
+                  "explanation": "'Information is passed from one person to another' paraphrases 'transmission'; the quality being described is its 'fidelity' (how accurately it is copied).",
+                  "accept": [
+                    "fidelity"
+                  ]
+                },
+                {
+                  "prompt": "When shown how to open a see-through box, chimpanzees usually leave out the ______ steps and head directly for the food.",
+                  "answer": "redundant",
+                  "evidence": "tend to skip the redundant steps and go straight to the reward",
+                  "explanation": "'See-through' = 'transparent'; 'leave out' = 'skip'; 'head directly for the food' = 'go straight to the reward'. The adjective needed is 'redundant'.",
+                  "accept": [
+                    "redundant"
+                  ]
+                },
+                {
+                  "prompt": "Another view holds that, in small and isolated groups, uncommon skills may disappear purely through ______.",
+                  "answer": "bad luck",
+                  "evidence": "rare skills may be lost through bad luck alone",
+                  "explanation": "'Uncommon skills' = 'rare skills'; 'disappear' = 'be lost'; 'purely' = 'alone'. The answer is 'bad luck'.",
+                  "accept": [
+                    "bad luck"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

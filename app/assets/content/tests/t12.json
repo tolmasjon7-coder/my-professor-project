@@ -1,0 +1,455 @@
+{
+  "tests": [
+    {
+      "id": "t12",
+      "title": "Full Reading Test 12",
+      "passages": [
+        {
+          "id": "t12-p1-volcanoes",
+          "stage": 1,
+          "title": "Listening to the Earth: How Volcanoes Are Watched",
+          "topic": "Earth Science",
+          "skill": "Full test: scanning for detail, locating information and sentence completion",
+          "paragraphs": [
+            "Volcanic eruptions cannot be stopped. Yet several hundred million people are thought to live within reach of an active volcano, and a large eruption can disrupt air travel thousands of kilometres away. The task of volcanologists, therefore, is not to prevent eruptions but to anticipate them. Scientists generally describe this work as forecasting rather than prediction. A prediction would state precisely when and how a volcano will erupt; a forecast, like a weather forecast, expresses the likelihood of different outcomes over a given period.",
+            "The most widely used tool in this work is the seismometer. Before an eruption, molten rock, or magma, forces its way upwards through the Earth's crust, cracking the surrounding rock and producing earthquakes. The great majority of these are far too small to be felt by people, but a network of sensitive instruments placed around a volcano can record them in large numbers. Scientists study both the number and the character of these earthquakes. Sharp, sudden signals generally indicate rock breaking, whereas a continuous vibration, known as tremor, is often interpreted as a sign that magma or gas is moving through underground channels. A rapid increase in activity, particularly if the earthquakes become shallower over time, may suggest that magma is approaching the surface.",
+            "A second clue comes from the shape of the ground itself. As magma accumulates in a chamber beneath a volcano, it can push the surface upwards and outwards. These movements are usually tiny, but tiltmeters, which measure changes in the slope of the ground, and satellite-based positioning stations can detect changes of only a few millimetres. Satellite radar offers a further method: by comparing images of the same area taken at different times, researchers can map deformation across an entire volcano, including remote volcanoes with no instruments on the ground. Occasionally the changes are dramatic. Before the 1980 eruption of Mount St Helens in the United States, a huge bulge grew on the volcano's northern side, at times expanding by more than a metre a day.",
+            "Gases provide a third line of evidence. Magma contains dissolved gases, much as a sealed bottle of fizzy drink contains dissolved carbon dioxide. As the magma rises, the pressure on it falls and these gases begin to escape, emerging through vents and cracks at the surface. Monitoring teams therefore measure the amount and type of gas released, especially sulphur dioxide and carbon dioxide. A change in the proportions of these gases can indicate that fresh magma has arrived from deeper levels. Measurements are made by instruments on the ground, from aircraft and, increasingly, from small drones that can fly through plumes too dangerous for people to approach. Satellites can also track large clouds of sulphur dioxide.",
+            "No single measurement is decisive. A volcano may produce swarms of earthquakes for months without erupting, or swell and then quietly subside. Scientists therefore combine all the available data and interpret them in the light of each volcano's past behaviour. Geologists examine the deposits left by earlier eruptions, such as layers of ash and solidified lava flows, to work out how often the volcano has erupted and how violent those eruptions were. Many observatories then issue alert levels, which tell local authorities how concerned scientists are. A separate system of colour codes is used to warn the aviation industry, because volcanic ash can seriously damage aircraft engines.",
+            "The value of this approach was demonstrated in 1991 at Mount Pinatubo in the Philippines. After the volcano showed signs of reawakening, scientists installed instruments and advised the authorities to clear the surrounding area. Tens of thousands of people were moved before one of the largest eruptions of the twentieth century, and it is widely accepted that thousands of lives were saved. Not every case has been so successful, however. Some eruptions are driven by steam rather than by fresh magma: underground water is suddenly heated and flashes into vapour, and such explosions may occur with very little warning. Equally problematic are false alarms. When an evacuation is ordered and no eruption follows, the economic disruption can be severe, and residents may be less willing to leave the next time they are told to do so.",
+            "Perhaps the greatest limitation is that many of the world's active volcanoes have little or no ground-based monitoring, particularly in less wealthy countries. Satellites help to fill this gap, and researchers are experimenting with computer programs trained to recognise patterns in monitoring data that might come before an eruption. Yet most volcanologists stress that technology is only part of the answer. A forecast is useful only if the people at risk understand it and trust those who issue it, and many experts believe that the way warnings are communicated matters as much as the science behind them."
+          ],
+          "groups": [
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+              "questions": [
+                {
+                  "prompt": "Most of the earthquakes caused by rising magma are strong enough to be noticed by people living nearby.",
+                  "answer": "False",
+                  "evidence": "The great majority of these are far too small to be felt by people",
+                  "explanation": "'Most' = 'the great majority' and 'noticed' = 'felt', but the passage says these earthquakes are 'far too small to be felt'. The statement says the opposite, so it is FALSE."
+                },
+                {
+                  "prompt": "Some instruments are able to record movements of the ground of just a few millimetres.",
+                  "answer": "True",
+                  "evidence": "can detect changes of only a few millimetres",
+                  "explanation": "'Record movements of the ground' paraphrases 'detect changes' in the ground's shape, and 'just a few millimetres' = 'only a few millimetres'. Tiltmeters and positioning stations can do this, so the statement is TRUE."
+                },
+                {
+                  "prompt": "Drones have now become the main method of collecting samples of volcanic gas.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph D says gas is measured from the ground, from aircraft and 'increasingly' from drones. 'Increasingly' tells us drones are used more than before, but the passage never says they are now the main method, so we cannot tell. This is NOT GIVEN, not TRUE."
+                },
+                {
+                  "prompt": "A large number of people were moved away from Mount Pinatubo before it erupted.",
+                  "answer": "True",
+                  "evidence": "Tens of thousands of people were moved before one of the largest eruptions of the twentieth century",
+                  "explanation": "'A large number of people' paraphrases 'tens of thousands of people', and 'moved away ... before it erupted' matches 'were moved before one of the largest eruptions'. The statement is TRUE."
+                },
+                {
+                  "prompt": "Eruptions driven by steam are usually less powerful than those caused by fresh magma.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage says steam-driven explosions 'may occur with very little warning', which is about how hard they are to forecast. It says nothing about how powerful they are compared with magma eruptions, so the answer is NOT GIVEN."
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Choose the correct letter, A–G. You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "questions": [
+                {
+                  "prompt": "a description of a visible change in a volcano's shape before one particular eruption",
+                  "answer": "C",
+                  "evidence": "Before the 1980 eruption of Mount St Helens in the United States, a huge bulge grew on the volcano's northern side",
+                  "explanation": "'A visible change in a volcano's shape' paraphrases 'a huge bulge grew', and 'one particular eruption' is the 1980 eruption of Mount St Helens. Paragraph F also names one eruption (Pinatubo) but does not describe a change in shape."
+                },
+                {
+                  "prompt": "a comparison with an everyday object to explain why gas escapes from rising magma",
+                  "answer": "D",
+                  "evidence": "Magma contains dissolved gases, much as a sealed bottle of fizzy drink contains dissolved carbon dioxide.",
+                  "explanation": "The 'everyday object' is 'a sealed bottle of fizzy drink'; the paragraph then explains that falling pressure lets the gases escape. Paragraph A also contains a comparison (with a weather forecast), but it explains the word 'forecast', not gas."
+                },
+                {
+                  "prompt": "a reason why people might ignore future warnings",
+                  "answer": "F",
+                  "evidence": "residents may be less willing to leave the next time they are told to do so",
+                  "explanation": "'Might ignore future warnings' paraphrases 'less willing to leave the next time they are told to do so'. The reason is a false alarm: an evacuation with no eruption."
+                },
+                {
+                  "prompt": "a reference to software that could help to identify signs of a coming eruption",
+                  "answer": "G",
+                  "evidence": "researchers are experimenting with computer programs trained to recognise patterns in monitoring data that might come before an eruption",
+                  "explanation": "'Software' = 'computer programs', 'identify signs' = 'recognise patterns', and 'a coming eruption' = 'might come before an eruption'. Satellites are mentioned in C, D and G, but only G mentions computer programs."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "A steady vibration called ______ may show that magma or gas is flowing below the surface.",
+                  "answer": "tremor",
+                  "accept": [
+                    "tremor"
+                  ],
+                  "evidence": "a continuous vibration, known as tremor, is often interpreted as a sign that magma or gas is moving through underground channels",
+                  "explanation": "'A steady vibration' = 'a continuous vibration', 'called' = 'known as' and 'flowing below the surface' = 'moving through underground channels'."
+                },
+                {
+                  "prompt": "If earthquakes grow ______ over time, magma may be getting closer to the surface.",
+                  "answer": "shallower",
+                  "accept": [
+                    "shallower"
+                  ],
+                  "evidence": "particularly if the earthquakes become shallower over time, may suggest that magma is approaching the surface",
+                  "explanation": "'Grow' = 'become', and 'getting closer to the surface' = 'approaching the surface'. The answer is the comparative adjective 'shallower', which fits after 'grow'."
+                },
+                {
+                  "prompt": "By studying the ______ of past eruptions, geologists can judge how frequently and how violently a volcano has erupted.",
+                  "answer": "deposits",
+                  "accept": [
+                    "deposits"
+                  ],
+                  "evidence": "Geologists examine the deposits left by earlier eruptions",
+                  "explanation": "'Studying' = 'examine', 'past eruptions' = 'earlier eruptions', and 'how frequently' = 'how often'. The gap needs a plural noun: 'deposits' (such as layers of ash and old lava flows). 'Ash' is only one example of a deposit."
+                },
+                {
+                  "prompt": "The aviation industry receives its own warnings because ash can cause serious harm to aircraft ______.",
+                  "answer": "engines",
+                  "accept": [
+                    "engines"
+                  ],
+                  "evidence": "because volcanic ash can seriously damage aircraft engines",
+                  "explanation": "'Cause serious harm to' paraphrases 'seriously damage'. The colour codes exist because ash can damage aircraft 'engines'."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t12-p2-screen-time",
+          "stage": 2,
+          "title": "Children and Screens: Why Clear Answers Are Hard to Find",
+          "topic": "Psychology and Society",
+          "skill": "Full test: main ideas, writer's purpose and summary completion",
+          "paragraphs": [
+            "Few aspects of modern parenting generate as much anxiety as the glowing screens that now fill family homes. Parents are told, sometimes in the same week, that smartphones are damaging a generation's mental health and that fears about technology are greatly exaggerated. Such contradictory messages are not new. Over the past two centuries, novels, comics, radio and television have each been accused of corrupting the young, and in retrospect many of those fears look overstated. That history does not prove that today's concerns are groundless, but it should make us wary of assuming that a technology is harmful simply because it is new and unfamiliar to the adults around it.",
+            "What, then, does the research actually show? A large number of studies have found that children and adolescents who spend more time on screens report somewhat lower wellbeing, on average, than those who spend less. However, when these studies are examined together, the associations tend to be small, accounting for only a modest share of the differences in wellbeing between one young person and another. Several analyses have also suggested that the relationship may not be a straight line: moderate use is sometimes linked to slightly better outcomes than no use at all, with problems concentrated mainly among the heaviest users. The evidence, in other words, points to a genuine pattern, but a weaker and more complicated one than headlines often imply.",
+            "Even where a link is found, interpreting it is far from straightforward. Most studies in this field are correlational: they observe that two things occur together but cannot show that one causes the other. It is plausible that heavy screen use makes some children unhappy, but it is equally plausible that children who are already anxious, lonely or unhappy turn to their devices for comfort or distraction. Other factors may also influence both. Family stress, low income or a lack of safe places to play could lead to more time indoors in front of a screen and, independently, to poorer wellbeing. Untangling these possibilities requires following the same children over many years, and even then firm conclusions about cause are difficult to reach.",
+            "A further difficulty lies in simply measuring how much time children spend on screens. Many studies have relied on questionnaires in which young people or their parents estimate daily use, and there is good reason to doubt the accuracy of such estimates. When researchers have compared these reports with data recorded automatically by phones, the two have often disagreed considerably, with some people overestimating their use and others underestimating it. Automatic tracking is more objective, but it brings problems of its own: children commonly move between phones, tablets, laptops and televisions, some of which belong to other family members, and recording all of this without intruding on family privacy is not easy.",
+            "Perhaps the most fundamental criticism concerns the concept of 'screen time' itself. The term places in a single category activities that have little in common: a video call with a grandparent, an hour of homework, an educational programme, an online game with friends and an evening spent scrolling through social media. It seems unlikely that all of these affect children in the same way. Studies of very young children illustrate the point. Toddlers tend to learn new words less effectively from a video than from a person speaking to them directly, yet this gap appears to narrow when an adult watches alongside the child and talks about what is on the screen. What a child does with a device, and with whom, may therefore matter more than the number of minutes recorded.",
+            "There is one area, however, in which the evidence is reasonably consistent. Using devices late in the evening, and keeping them in the bedroom overnight, has repeatedly been associated with later bedtimes and shorter or poorer sleep. Since sleep is known to be important for mood, attention and learning, this may be one route through which heavy use does harm. A related idea is that screens matter less for what they do than for what they displace: time spent online is time not spent sleeping, exercising or talking face to face. Partly in response to such findings, some professional bodies have moved away from recommending a fixed number of hours, placing greater emphasis instead on the type of content, the age of the child and agreed family routines.",
+            "Some of the obstacles to better research are unlikely to disappear. Technology changes faster than long-term studies can be completed, so the apps examined in a ten-year project may be obsolete by the time the results are published. Researchers also cannot ethically assign children at random to many hours of daily use in order to observe the consequences. Moreover, large datasets allow analysts to make many reasonable choices about which factors to include, and different choices can produce noticeably different conclusions from the same data. None of this means that parents should be unconcerned. It suggests, rather, that the most sensible response is neither panic nor indifference, but attention to what children are actually doing on their screens and to what those screens may be crowding out."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  Practical difficulties in recording children's device use",
+                "ii  A connection that could run in either direction",
+                "iii  A real but modest pattern",
+                "iv  Firmer evidence on one particular effect",
+                "v  A label that hides important differences",
+                "vi  Lasting barriers and a measured response",
+                "vii  How app designers keep young users engaged",
+                "viii  Long-term studies that have finally settled the question",
+                "ix  Why older forms of media did more harm than modern devices"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "iii  A real but modest pattern",
+                  "evidence": "The evidence, in other words, points to a genuine pattern, but a weaker and more complicated one than headlines often imply.",
+                  "explanation": "'Real' = 'genuine' and 'modest' reflects 'the associations tend to be small' and 'weaker ... than headlines often imply'. The paragraph summarises what studies have found, not why they are hard to interpret."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "ii  A connection that could run in either direction",
+                  "evidence": "it is equally plausible that children who are already anxious, lonely or unhappy turn to their devices for comfort or distraction",
+                  "explanation": "The paragraph explains that screens might cause unhappiness, or unhappiness might cause screen use: the link 'could run in either direction'. Heading viii is a trap: the paragraph says that even long-term studies find 'firm conclusions about cause are difficult to reach'."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "i  Practical difficulties in recording children's device use",
+                  "evidence": "A further difficulty lies in simply measuring how much time children spend on screens.",
+                  "explanation": "'Recording children's device use' paraphrases 'measuring how much time children spend on screens'. Both questionnaires and automatic tracking are shown to have practical problems."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "v  A label that hides important differences",
+                  "evidence": "The term places in a single category activities that have little in common",
+                  "explanation": "The 'label' is the term 'screen time', and 'hides important differences' paraphrases putting activities 'that have little in common' into 'a single category'. The toddler example supports this main idea."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "iv  Firmer evidence on one particular effect",
+                  "evidence": "There is one area, however, in which the evidence is reasonably consistent.",
+                  "explanation": "'Firmer evidence' = 'the evidence is reasonably consistent', and 'one particular effect' is the effect on sleep. The rest of the paragraph develops this point."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "vi  Lasting barriers and a measured response",
+                  "evidence": "Some of the obstacles to better research are unlikely to disappear.",
+                  "explanation": "'Lasting barriers' = 'obstacles ... unlikely to disappear', and 'a measured response' = 'neither panic nor indifference'. Apps are mentioned only as an example of fast change, so heading vii is wrong."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct answer.",
+              "questions": [
+                {
+                  "prompt": "Why does the writer mention novels, comics, radio and television in paragraph A?",
+                  "options": [
+                    "to show that earlier fears about new media were entirely without foundation",
+                    "to argue that screens are less harmful than the media that came before them",
+                    "to point out that worry about new forms of media is nothing new",
+                    "to explain why parents receive contradictory advice about technology"
+                  ],
+                  "answer": "to point out that worry about new forms of media is nothing new",
+                  "evidence": "Over the past two centuries, novels, comics, radio and television have each been accused of corrupting the young",
+                  "explanation": "The examples support the claim that 'Such contradictory messages are not new': each new medium has caused alarm. The first option is too strong, since the writer says this history 'does not prove that today's concerns are groundless'. The writer never compares the harm done by old and new media."
+                },
+                {
+                  "prompt": "According to paragraph D, what is one limitation of tracking screen use automatically?",
+                  "options": [
+                    "It tends to give higher figures than children's own estimates.",
+                    "It may fail to capture all the devices that a child uses.",
+                    "It is generally less reliable than questionnaires completed by parents.",
+                    "It is rejected by most families on grounds of privacy."
+                  ],
+                  "answer": "It may fail to capture all the devices that a child uses.",
+                  "evidence": "children commonly move between phones, tablets, laptops and televisions, some of which belong to other family members",
+                  "explanation": "Because children use several devices, some belonging to others, one device's records will not show everything. The writer says tracking is 'more objective', so the third option is wrong; privacy is a difficulty, but the writer does not say families reject tracking."
+                },
+                {
+                  "prompt": "What is the writer's main conclusion in paragraph G?",
+                  "options": [
+                    "Parents should set a strict daily limit on the hours their children spend on screens.",
+                    "Concern about children's use of screens is, on the whole, unjustified.",
+                    "Improved technology will soon allow researchers to settle the debate.",
+                    "The focus should be on the nature of children's screen activities and what they replace."
+                  ],
+                  "answer": "The focus should be on the nature of children's screen activities and what they replace.",
+                  "evidence": "attention to what children are actually doing on their screens and to what those screens may be crowding out",
+                  "explanation": "'The nature of children's screen activities' = 'what children are actually doing on their screens', and 'what they replace' = 'what those screens may be crowding out'. The writer rejects 'indifference', so the second option is wrong, and paragraph F says experts have moved away from fixed numbers of hours."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Very young children appear to pick up vocabulary less successfully from a ______ than from someone talking to them in person.",
+                  "answer": "video",
+                  "accept": [
+                    "video",
+                    "a video"
+                  ],
+                  "evidence": "Toddlers tend to learn new words less effectively from a video than from a person speaking to them directly",
+                  "explanation": "'Very young children' = 'toddlers', 'pick up vocabulary' = 'learn new words' and 'less successfully' = 'less effectively'. The comparison is between a 'video' and 'a person speaking to them directly'."
+                },
+                {
+                  "prompt": "This disadvantage seems to shrink if an ______ watches the programme too and talks about it with the child.",
+                  "answer": "adult",
+                  "accept": [
+                    "adult"
+                  ],
+                  "evidence": "this gap appears to narrow when an adult watches alongside the child and talks about what is on the screen",
+                  "explanation": "'Disadvantage' refers to the 'gap' in learning, and 'shrink' = 'narrow'. The article 'an' before the gap is a clue that the answer begins with a vowel: 'adult'."
+                },
+                {
+                  "prompt": "Using devices late at night and leaving them in the ______ overnight has frequently been linked to poorer sleep.",
+                  "answer": "bedroom",
+                  "accept": [
+                    "bedroom",
+                    "the bedroom"
+                  ],
+                  "evidence": "keeping them in the bedroom overnight, has repeatedly been associated with later bedtimes and shorter or poorer sleep",
+                  "explanation": "'Leaving them' = 'keeping them', and 'frequently been linked to' = 'repeatedly been associated with'. The place named is the 'bedroom'."
+                },
+                {
+                  "prompt": "Another possibility is that screens do harm mainly because of the activities they ______, such as sleep, exercise and face-to-face conversation.",
+                  "answer": "displace",
+                  "accept": [
+                    "displace"
+                  ],
+                  "evidence": "screens matter less for what they do than for what they displace",
+                  "explanation": "'Mainly because of the activities they displace' paraphrases 'matter less for what they do than for what they displace'; the passage explains that time online is 'time not spent sleeping, exercising or talking face to face'."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t12-p3-expertise",
+          "stage": 3,
+          "title": "The Making of an Expert: Practice, Talent and a Long-Running Dispute",
+          "topic": "Psychology",
+          "skill": "Full test: following an argument, matching views to researchers and identifying the writer's claims",
+          "paragraphs": [
+            "Why do some people become extraordinary chess players, violinists or surgeons while most remain merely competent? For a long time, the prevailing answer was that exceptional achievement reflected an inborn gift, transmitted through families. Over the past few decades, that assumption has been challenged with unusual vigour, and the resulting dispute has become one of the more instructive controversies in modern psychology. Its interest lies less in which side has prevailed than in what it reveals about the difficulty of separating causes that are, in practice, thoroughly entangled.",
+            "The challenge to the traditional view gathered momentum in the early 1990s, when a team of psychologists published a study of violin students at a music academy. The students whom their teachers judged to be the most accomplished reported having accumulated substantially more hours of solitary practice since childhood than their less highly rated peers. From this and related work emerged the concept of 'deliberate practice': activity specifically designed to improve performance, targeting particular weaknesses, demanding full concentration and accompanied by prompt feedback. Such practice, the researchers stressed, is effortful and not inherently enjoyable, which distinguishes it from merely playing or performing. In its strongest form, their argument implied that innate talent, with the possible exception of physical characteristics such as height, played little part in determining who reached the top.",
+            "Popular writers later distilled the idea into a so-called ten-thousand-hour rule, suggesting that roughly that quantity of practice was the price of mastery in almost any field. The original researchers objected that this misrepresented their findings: the figure had been an average for one group of musicians at one stage of their training, not a threshold, and the number of hours mattered far less than how they were spent. The underlying theory nonetheless offered a persuasive account of what practice changes. Classic experiments had shown that chess masters could reproduce the positions of pieces from a real game after only a brief glance, yet performed little better than novices when the same pieces were scattered at random. Expertise, on this account, consists largely of a vast store of meaningful patterns that allows experts to perceive situations differently rather than to possess superior memories in general.",
+            "The claim that practice could account for almost everything drew sustained criticism. During the 2010s, several research groups pooled the results of many earlier studies and concluded that, although deliberate practice was clearly related to performance, it explained only a portion of the differences between individuals, and the size of that portion varied considerably from one domain to another. It tended to be larger in activities with stable rules and predictable conditions, such as games and classical music, and smaller in less structured fields. Laura Bennett argues that these results leave most of the variation to be explained by other factors, and that it would be perverse to assume that inherited abilities are not among them. Daniel Price, a defender of the practice account, contends that many of the studies included in such analyses recorded any kind of practice rather than deliberate practice in the strict sense, and are therefore likely to have underestimated its true importance.",
+            "Evidence from genetics has complicated matters further. Twin studies have suggested, unsurprisingly, that abilities relevant to music and sport are partly heritable. More awkwardly for both camps, some of this research has indicated that the inclination to practise may itself be influenced by genes. If so, the tidy opposition between talent and effort begins to dissolve, since the effort a person invests may partly reflect the same inherited dispositions that talent is supposed to describe. Small initial advantages, Sarah Whitfield suggests, tend to attract encouragement, better teaching and more opportunities, which in turn motivate more practice; over time, a slight difference at the outset can be amplified into a substantial one, making it almost impossible to determine afterwards how much of the final gap was present from the start.",
+            "The role of general cognitive ability is similarly contested. Qualities such as working memory capacity appear to help beginners grasp a complex activity quickly, but whether their influence endures is disputed. Anna Kowalski maintains that general ability matters chiefly in the early stages of learning, after which accumulated knowledge becomes the dominant factor. James Harding disagrees, pointing to studies in which measures of cognitive ability continued to distinguish between players even at relatively advanced levels. The disagreement matters, because it bears on whether a slow start signals limited potential.",
+            "Questions of timing add a further dimension. In some domains an early start appears to confer advantages that are difficult to obtain later; absolute pitch, for instance, is found far more often among musicians who began training in early childhood. Yet early specialisation carries risks of its own. Clare Donovan, who studies young athletes, argues that children pushed to concentrate on a single sport from an early age are more vulnerable to injury and to losing interest altogether, and that many eventual elite performers spent their childhood sampling a variety of activities before committing to one. Her view is not universally shared, but it is a reminder that the quantity of practice is not the only consideration.",
+            "Where, then, does the debate stand? A growing number of researchers now favour models in which practice, inherited abilities, personality, opportunity and chance interact over many years, each shaping the others. This seems the most defensible position, but it should not be mistaken for a bland compromise. It implies that the familiar question of whether talent or practice matters more is poorly framed, rather like asking whether the length or the width of a rectangle contributes more to its area. Schemes that identify 'gifted' children at a very young age and channel resources towards them deserve considerable scepticism, given how unpredictable development is. At the same time, the comforting belief that anyone can reach the highest level in any field through sufficient effort finds little support in the evidence. Practice is indispensable; it is simply not the whole story."
+          ],
+          "groups": [
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct answer.",
+              "questions": [
+                {
+                  "prompt": "What did the study of violin students described in paragraph B find?",
+                  "options": [
+                    "The most accomplished students had started lessons at a younger age than the others.",
+                    "The most accomplished students had spent more time practising alone over the years.",
+                    "The teachers' judgements of the students were influenced by how much they practised.",
+                    "The most accomplished students found practice more enjoyable than performing."
+                  ],
+                  "answer": "The most accomplished students had spent more time practising alone over the years.",
+                  "evidence": "the students whom their teachers judged to be the most accomplished reported having accumulated substantially more hours of solitary practice since childhood than their less highly rated peers",
+                  "explanation": "'Practising alone' = 'solitary practice' and 'over the years' = 'accumulated ... since childhood'. The age at which lessons began is not given, and the passage says deliberate practice is 'not inherently enjoyable', so the last option is wrong."
+                },
+                {
+                  "prompt": "According to paragraph C, the researchers objected to the 'ten-thousand-hour rule' because",
+                  "options": [
+                    "the figure was based on an average rather than a minimum requirement.",
+                    "the figure was far too low for most fields of expertise.",
+                    "musicians require less practice than experts in other fields.",
+                    "the rule ignored the contribution of inherited ability."
+                  ],
+                  "answer": "the figure was based on an average rather than a minimum requirement.",
+                  "evidence": "the figure had been an average for one group of musicians at one stage of their training, not a threshold",
+                  "explanation": "'A minimum requirement' paraphrases 'a threshold'. The researchers' second objection was about quality ('how they were spent'), not that the number was too low, and they did not complain that talent was ignored."
+                },
+                {
+                  "prompt": "What do the chess experiments mentioned in paragraph C suggest?",
+                  "options": [
+                    "Chess masters have unusually good memories for information of all kinds.",
+                    "Novices can quickly learn to remember randomly arranged pieces.",
+                    "Practice improves the ability to concentrate for long periods.",
+                    "Experts' advantage depends on recognising familiar, meaningful arrangements."
+                  ],
+                  "answer": "Experts' advantage depends on recognising familiar, meaningful arrangements.",
+                  "evidence": "Expertise, on this account, consists largely of a vast store of meaningful patterns",
+                  "explanation": "Masters remembered real game positions but 'performed little better than novices' with random ones, so their skill lies in 'meaningful patterns'. The passage explicitly rejects the idea of 'superior memories in general', so the first option is wrong."
+                },
+                {
+                  "prompt": "What did the analyses of many earlier studies, described in paragraph D, conclude about deliberate practice?",
+                  "options": [
+                    "It explained almost all of the differences between performers in games and music.",
+                    "It had been measured accurately in the majority of the original studies.",
+                    "The share of performance differences it explained depended on the field.",
+                    "It had no clear link with performance in less structured fields."
+                  ],
+                  "answer": "The share of performance differences it explained depended on the field.",
+                  "evidence": "the size of that portion varied considerably from one domain to another",
+                  "explanation": "'Depended on the field' paraphrases 'varied considerably from one domain to another'. The share was larger in games and music, but only 'a portion', not 'almost all'; it was 'smaller' in less structured fields, not absent. Accuracy of measurement is Price's argument, and he claims the opposite."
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher. You may use any researcher more than once, and one researcher is not needed.",
+              "options": [
+                "Laura Bennett",
+                "Daniel Price",
+                "Sarah Whitfield",
+                "Anna Kowalski",
+                "James Harding",
+                "Clare Donovan"
+              ],
+              "questions": [
+                {
+                  "prompt": "Abilities such as memory and reasoning may continue to predict success among fairly skilled individuals.",
+                  "answer": "James Harding",
+                  "evidence": "measures of cognitive ability continued to distinguish between players even at relatively advanced levels",
+                  "explanation": "'Continue to predict success' = 'continued to distinguish between players', and 'fairly skilled' = 'at relatively advanced levels'. Kowalski is the trap: she argues the opposite, that general ability matters mainly for beginners."
+                },
+                {
+                  "prompt": "Some research may have given a misleading picture of the value of practice because of what it counted as practice.",
+                  "answer": "Daniel Price",
+                  "evidence": "recorded any kind of practice rather than deliberate practice in the strict sense, and are therefore likely to have underestimated its true importance",
+                  "explanation": "'Misleading picture' = 'underestimated its true importance', and 'what it counted as practice' refers to studies that 'recorded any kind of practice' rather than deliberate practice."
+                },
+                {
+                  "prompt": "Concentrating on one activity too early may make a young person more likely to give it up.",
+                  "answer": "Clare Donovan",
+                  "evidence": "children pushed to concentrate on a single sport from an early age are more vulnerable to injury and to losing interest altogether",
+                  "explanation": "'Give it up' paraphrases 'losing interest altogether', and 'concentrating on one activity too early' = 'concentrate on a single sport from an early age'."
+                },
+                {
+                  "prompt": "It is unreasonable to rule out inherited ability as one of the influences on performance.",
+                  "answer": "Laura Bennett",
+                  "evidence": "it would be perverse to assume that inherited abilities are not among them",
+                  "explanation": "'Unreasonable' = 'perverse' and 'rule out inherited ability' = 'assume that inherited abilities are not among' the other factors."
+                },
+                {
+                  "prompt": "A minor early advantage may grow larger because of the help and opportunities it brings.",
+                  "answer": "Sarah Whitfield",
+                  "evidence": "a slight difference at the outset can be amplified into a substantial one",
+                  "explanation": "'A minor early advantage' = 'a slight difference at the outset', 'grow larger' = 'be amplified', and 'help and opportunities' = 'encouragement, better teaching and more opportunities'."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "What makes the debate about expertise most worth studying is the question of which side has won.",
+                  "answer": "No",
+                  "evidence": "Its interest lies less in which side has prevailed than in what it reveals about the difficulty of separating causes",
+                  "explanation": "'Which side has won' = 'which side has prevailed'. The writer says the debate's interest lies 'less' in this than in what it shows about entangled causes, so the statement contradicts the writer."
+                },
+                {
+                  "prompt": "Most coaches of young athletes now advise against early specialisation in a single sport.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph G reports Donovan's view on early specialisation and says it 'is not universally shared', but the writer says nothing about what most coaches actually advise. It is tempting to answer Yes or No, but there is no information about coaches."
+                },
+                {
+                  "prompt": "The view that many factors interact over time is more than a simple compromise between two extremes.",
+                  "answer": "Yes",
+                  "evidence": "This seems the most defensible position, but it should not be mistaken for a bland compromise.",
+                  "explanation": "'More than a simple compromise' paraphrases 'should not be mistaken for a bland compromise'. The writer explains that the model changes the question itself, so the answer is Yes."
+                },
+                {
+                  "prompt": "Programmes that select very young children as gifted should be viewed with caution.",
+                  "answer": "Yes",
+                  "evidence": "Schemes that identify 'gifted' children at a very young age and channel resources towards them deserve considerable scepticism",
+                  "explanation": "'Programmes' = 'schemes', 'select ... as gifted' = 'identify gifted children', and 'viewed with caution' = 'deserve considerable scepticism'."
+                },
+                {
+                  "prompt": "With enough determination, almost anyone can reach the top of any field they choose.",
+                  "answer": "No",
+                  "evidence": "the comforting belief that anyone can reach the highest level in any field through sufficient effort finds little support in the evidence",
+                  "explanation": "'Enough determination' = 'sufficient effort' and 'the top' = 'the highest level'. The writer says this belief 'finds little support in the evidence', so the statement contradicts the writer."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

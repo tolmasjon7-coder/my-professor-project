@@ -31,19 +31,22 @@ class _WritingScreenState extends State<WritingScreen> {
       listenable: scope.progress,
       builder: (context, _) {
         final progress = scope.progress;
-        final stage = progress.stage;
-        final lessons =
-            scope.content.lessonsFor(stage).where((l) => _matches(l.task)).toList();
-        final exercises = scope.content
-            .exercisesFor(stage)
-            .where((x) => _matches(x.task))
-            .toList();
+        final lessons = {for (final s in Stage.values) s: <Lesson>[]};
+        for (final l in scope.content.lessons) {
+          if (_matches(l.task)) lessons[Stage.fromNumber(l.stage)]!.add(l);
+        }
+        final exercises = {for (final s in Stage.values) s: <Exercise>[]};
+        for (final x in scope.content.exercises) {
+          if (_matches(x.task)) exercises[Stage.fromNumber(x.stage)]!.add(x);
+        }
+        final allLessons = [for (final ls in lessons.values) ...ls];
+        final exerciseCount =
+            exercises.values.fold(0, (n, xs) => n + xs.length);
         final theme = Theme.of(context);
 
         return SectionPage(
           title: 'Writing',
-          subtitle: 'Task 1 & Task 2 · learn the language of Band '
-              '${stage == Stage.s3 ? '9' : '${stage.number + 6}+'}',
+          subtitle: 'Task 1 & Task 2 · learn the language of Band 6 to 9',
           children: [
             SegmentedButton<String>(
               showSelectedIcon: false,
@@ -127,48 +130,96 @@ class _WritingScreenState extends State<WritingScreen> {
                   ],
                 ),
               ),
-            SectionTitle('Lessons',
+            SectionTitle('Lessons & exercises',
                 subtitle:
-                    '${progress.lessonsDoneCount(lessons.map((l) => l.id))} / ${lessons.length} learned'),
-            if (lessons.isEmpty) const Text('No lessons for this filter yet.'),
-            for (final l in lessons)
-              _RowCard(
-                icon: progress.lessonDone(l.id)
-                    ? Icons.check_rounded
-                    : Icons.menu_book_rounded,
-                accent: progress.lessonDone(l.id)
-                    ? Accents.green
-                    : Accents.lilac,
-                title: l.title,
-                subtitle: l.summary,
-                tag: l.task,
-                onTap: () => Navigator.of(context).push(MaterialPageRoute(
-                    builder: (_) => LessonScreen(lesson: l))),
-              ),
-            SectionTitle('Exercises',
-                subtitle: '${plural(exercises.length, 'set')} · instant feedback'),
-            if (exercises.isEmpty)
-              const Text('No exercises for this filter yet.'),
-            for (final x in exercises)
-              _RowCard(
-                icon: progress.exerciseBest(x.id) != null
-                    ? Icons.check_rounded
-                    : Icons.task_alt_rounded,
-                accent: progress.exerciseBest(x.id) != null
-                    ? Accents.green
-                    : Accents.orange,
-                title: x.title,
-                subtitle: '${x.items.length} items'
-                    '${progress.exerciseBest(x.id) != null ? ' · best ${progress.exerciseBest(x.id)}/${x.items.length}' : ''}',
-                tag: x.task,
-                progress: progress.exerciseBest(x.id) == null || x.items.isEmpty
-                    ? null
-                    : progress.exerciseBest(x.id)! / x.items.length,
-                onTap: () => openExercise(context, x),
-              ),
+                    '${progress.lessonsDoneCount(allLessons.map((l) => l.id))} / '
+                    '${allLessons.length} lessons learned · '
+                    '${plural(exerciseCount, 'exercise set')} · instant feedback'),
+            if (allLessons.isEmpty && exerciseCount == 0)
+              const Text('No lessons or exercises for this filter yet.'),
+            for (final stage in Stage.values)
+              if (lessons[stage]!.isNotEmpty || exercises[stage]!.isNotEmpty)
+                ..._levelSection(context, stage, lessons[stage]!,
+                    exercises[stage]!),
           ],
         );
       },
+    );
+  }
+
+  List<Widget> _levelSection(BuildContext context, Stage stage,
+      List<Lesson> lessons, List<Exercise> exercises) {
+    final progress = AppScope.of(context).progress;
+    final learned = progress.lessonsDoneCount(lessons.map((l) => l.id));
+    return [
+      SectionTitle(
+        stage.long,
+        subtitle: [
+          if (lessons.isNotEmpty)
+            '$learned / ${plural(lessons.length, 'lesson')} learned',
+          if (exercises.isNotEmpty) plural(exercises.length, 'exercise set'),
+        ].join(' · '),
+      ),
+      if (lessons.isNotEmpty) const _SubLabel('Lessons', Icons.menu_book_rounded),
+      for (final l in lessons)
+        _RowCard(
+          icon: progress.lessonDone(l.id)
+              ? Icons.check_rounded
+              : Icons.menu_book_rounded,
+          accent: progress.lessonDone(l.id) ? Accents.green : Accents.lilac,
+          title: l.title,
+          subtitle: l.summary,
+          tag: l.task,
+          onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => LessonScreen(lesson: l))),
+        ),
+      if (exercises.isNotEmpty)
+        const _SubLabel('Exercises', Icons.task_alt_rounded),
+      for (final x in exercises)
+        _exerciseCard(context, x, progress.exerciseBest(x.id)),
+    ];
+  }
+
+  Widget _exerciseCard(BuildContext context, Exercise x, int? best) =>
+      _RowCard(
+        icon: best != null ? Icons.check_rounded : Icons.task_alt_rounded,
+        accent: best != null ? Accents.green : Accents.orange,
+        title: x.title,
+        subtitle: '${x.items.length} items'
+            '${best != null ? ' · best $best/${x.items.length}' : ''}',
+        tag: x.task,
+        progress: best == null || x.items.isEmpty ? null : best / x.items.length,
+        onTap: () => openExercise(context, x),
+      );
+}
+
+/// Small uppercase label between the lesson and exercise lists of a level.
+class _SubLabel extends StatelessWidget {
+  const _SubLabel(this.text, this.icon);
+
+  final String text;
+  final IconData icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final color = theme.colorScheme.onSurfaceVariant;
+    return Padding(
+      padding: const EdgeInsets.only(top: 6, bottom: 4, left: 4),
+      child: Row(
+        children: [
+          Icon(icon, size: 16, color: color),
+          const SizedBox(width: 6),
+          Text(
+            text.toUpperCase(),
+            style: theme.textTheme.labelMedium?.copyWith(
+              letterSpacing: 1.1,
+              fontWeight: FontWeight.w700,
+              color: color,
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -237,9 +288,9 @@ class _RowCard extends StatelessWidget {
   }
 }
 
-void openExercise(BuildContext context, Exercise x) {
+Future<void> openExercise(BuildContext context, Exercise x) {
   final progress = AppScope.of(context).progress;
-  Navigator.of(context).push(MaterialPageRoute(
+  return Navigator.of(context).push<void>(MaterialPageRoute(
     builder: (_) => ExerciseScreen(
       title: x.title,
       instructions: x.instructions,
@@ -253,13 +304,13 @@ void openExercise(BuildContext context, Exercise x) {
 }
 
 /// Opens every item from the mistake notebook as one practice set.
-void openMistakeNotebook(BuildContext context) {
+Future<void> openMistakeNotebook(BuildContext context) async {
   final scope = AppScope.of(context);
   final resolved = [
     for (final key in scope.progress.mistakeKeys) ?scope.content.mistake(key),
   ];
   if (resolved.isEmpty) return;
-  Navigator.of(context).push(MaterialPageRoute(
+  await Navigator.of(context).push<void>(MaterialPageRoute(
     builder: (_) => ExerciseScreen(
       title: 'Mistake notebook',
       instructions: 'These are items you answered wrongly before. Get them '

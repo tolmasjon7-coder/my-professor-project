@@ -1,0 +1,2556 @@
+{
+  "topics": [
+    {
+      "id": "work",
+      "title": "Work & Employment",
+      "titleUz": "Ish va bandlik",
+      "category": "task2",
+      "words": [
+        {
+          "word": "unemployment rate",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the percentage of people who want a job and are able to work but cannot find one",
+          "uz": "ishsizlik darajasi",
+          "collocations": [
+            "a high / low unemployment rate",
+            "the youth unemployment rate",
+            "the unemployment rate rose / fell",
+            "reduce the unemployment rate"
+          ],
+          "example": "Countries with a high youth unemployment rate often see their most talented graduates move abroad in search of work.",
+          "synonyms": [
+            "jobless rate",
+            "level of unemployment"
+          ]
+        },
+        {
+          "word": "minimum wage",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the lowest hourly pay that employers are legally allowed to give their workers",
+          "uz": "eng kam ish haqi (qonun bilan belgilangan)",
+          "collocations": [
+            "raise the minimum wage",
+            "a national minimum wage",
+            "earn the minimum wage",
+            "a minimum wage increase"
+          ],
+          "example": "Critics argue that raising the minimum wage too quickly may force small businesses to cut jobs.",
+          "synonyms": [
+            "wage floor",
+            "statutory minimum pay"
+          ]
+        },
+        {
+          "word": "flexible working",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "arrangements that allow employees to choose when, where or how many hours they work",
+          "uz": "moslashuvchan ish tartibi",
+          "collocations": [
+            "offer flexible working",
+            "request flexible working",
+            "flexible working arrangements",
+            "the right to flexible working"
+          ],
+          "example": "Firms that offer flexible working tend to find it easier to recruit and keep parents of young children.",
+          "synonyms": [
+            "flexitime",
+            "adaptable working hours"
+          ]
+        },
+        {
+          "word": "jobseeker",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who is actively looking for paid employment",
+          "uz": "ish izlovchi",
+          "collocations": [
+            "young jobseekers",
+            "support jobseekers",
+            "jobseekers' allowance",
+            "unemployed jobseekers"
+          ],
+          "example": "Online platforms have made it far easier for jobseekers to compare vacancies across different regions.",
+          "synonyms": [
+            "job hunter",
+            "applicant"
+          ]
+        },
+        {
+          "word": "career progression",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the process of moving to more senior and better-paid positions during your working life",
+          "uz": "kasbiy (martaba) o'sish",
+          "collocations": [
+            "opportunities for career progression",
+            "limited career progression",
+            "hinder career progression",
+            "clear career progression"
+          ],
+          "example": "A lack of opportunities for career progression is one of the main reasons that ambitious employees resign.",
+          "synonyms": [
+            "advancement",
+            "promotion prospects"
+          ]
+        },
+        {
+          "word": "on-the-job training",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "skills and knowledge that employees learn while actually doing their work, rather than in a classroom",
+          "uz": "ish joyida o'qitish",
+          "collocations": [
+            "provide on-the-job training",
+            "receive on-the-job training",
+            "structured on-the-job training",
+            "learn through on-the-job training"
+          ],
+          "example": "Apprenticeships combine classroom study with on-the-job training, so learners earn money while they gain experience.",
+          "synonyms": [
+            "workplace training",
+            "hands-on training"
+          ]
+        },
+        {
+          "word": "self-employed",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "working for yourself and earning money from your own business instead of being paid by an employer",
+          "uz": "o'zini o'zi band qilgan, mustaqil ishlaydigan",
+          "collocations": [
+            "self-employed workers",
+            "become self-employed",
+            "the self-employed",
+            "self-employed people"
+          ],
+          "example": "The number of self-employed workers has grown rapidly, partly because digital tools make it cheap to start a business.",
+          "synonyms": [
+            "freelance",
+            "independent"
+          ]
+        },
+        {
+          "word": "working conditions",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the physical environment, hours, pay and treatment that employees experience at work",
+          "uz": "mehnat sharoitlari",
+          "collocations": [
+            "improve working conditions",
+            "poor / harsh working conditions",
+            "safe working conditions",
+            "campaign for better working conditions"
+          ],
+          "example": "Despite recent reforms, working conditions in many garment factories remain unsafe and poorly regulated.",
+          "synonyms": [
+            "work environment",
+            "terms of employment"
+          ]
+        },
+        {
+          "word": "white-collar",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "relating to people who work in offices or do professional, administrative or managerial jobs",
+          "uz": "ofis (aqliy mehnat) xodimlariga oid",
+          "collocations": [
+            "white-collar workers",
+            "white-collar jobs",
+            "white-collar professions",
+            "a white-collar career"
+          ],
+          "example": "Advances in artificial intelligence now threaten many white-collar jobs that were once considered secure.",
+          "synonyms": [
+            "office-based",
+            "professional"
+          ]
+        },
+        {
+          "word": "labour market",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the supply of people available to work compared with the number of jobs available",
+          "uz": "mehnat bozori",
+          "collocations": [
+            "enter the labour market",
+            "a tight labour market",
+            "the graduate labour market",
+            "labour market conditions"
+          ],
+          "example": "Young people entering the labour market today are far more likely to change careers several times than their parents were.",
+          "synonyms": [
+            "job market",
+            "employment market"
+          ]
+        },
+        {
+          "word": "skills gap",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the difference between the skills employers need and the skills that workers actually have",
+          "uz": "ko'nikmalar tafovuti (talab qilinadigan va mavjud ko'nikmalar orasidagi farq)",
+          "collocations": [
+            "close / bridge the skills gap",
+            "a widening skills gap",
+            "address the skills gap",
+            "a digital skills gap"
+          ],
+          "example": "Governments and universities must work together to close the skills gap in engineering and computing.",
+          "synonyms": [
+            "skills shortage",
+            "skills mismatch"
+          ]
+        },
+        {
+          "word": "upskill",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to teach workers new or more advanced skills so that they can do their jobs better or move into new roles",
+          "uz": "malakasini oshirmoq",
+          "collocations": [
+            "upskill the workforce",
+            "upskill employees",
+            "the need to upskill",
+            "retrain and upskill"
+          ],
+          "example": "Companies that invest in upskilling their staff are better prepared for rapid technological change.",
+          "synonyms": [
+            "retrain",
+            "train up"
+          ]
+        },
+        {
+          "word": "wage stagnation",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a situation in which pay stays at roughly the same level for a long time while prices continue to rise",
+          "uz": "ish haqining turg'unligi (o'smay qolishi)",
+          "collocations": [
+            "a decade of wage stagnation",
+            "prolonged wage stagnation",
+            "combat wage stagnation",
+            "wage stagnation among low earners"
+          ],
+          "example": "Prolonged wage stagnation has meant that many families are no better off than they were ten years ago.",
+          "synonyms": [
+            "flat wages",
+            "pay freeze"
+          ]
+        },
+        {
+          "word": "glass ceiling",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "an invisible barrier that prevents women or minority groups from reaching the most senior positions",
+          "uz": "\"shisha shift\" (ayollar va ozchiliklarning yuqori lavozimga ko'tarilishiga ko'rinmas to'siq)",
+          "collocations": [
+            "break / shatter the glass ceiling",
+            "hit the glass ceiling",
+            "a glass ceiling for women",
+            "the glass ceiling in management"
+          ],
+          "example": "Although more women now enter law and finance, relatively few have broken through the glass ceiling to reach the boardroom.",
+          "synonyms": [
+            "invisible barrier",
+            "career barrier"
+          ]
+        },
+        {
+          "word": "trade union",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "an organisation of workers that protects their rights and negotiates pay and conditions with employers",
+          "uz": "kasaba uyushmasi",
+          "collocations": [
+            "join a trade union",
+            "trade union membership",
+            "trade union representatives",
+            "a powerful trade union"
+          ],
+          "example": "Trade union membership has fallen sharply in many industrialised countries since the 1980s.",
+          "synonyms": [
+            "labour union",
+            "workers' union"
+          ]
+        },
+        {
+          "word": "zero-hours contract",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "an employment agreement in which the employer does not guarantee the worker any minimum number of hours",
+          "uz": "minimal ish soatlari kafolatlanmagan mehnat shartnomasi",
+          "collocations": [
+            "on a zero-hours contract",
+            "ban zero-hours contracts",
+            "the use of zero-hours contracts",
+            "workers on zero-hours contracts"
+          ],
+          "example": "People on zero-hours contracts may struggle to plan their finances because their income changes from week to week.",
+          "synonyms": [
+            "casual contract",
+            "on-call contract"
+          ]
+        },
+        {
+          "word": "underemployment",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a situation in which people work fewer hours than they want or do jobs that do not use their qualifications",
+          "uz": "to'liq bo'lmagan bandlik (malakadan past yoki kam soatlik ishda ishlash)",
+          "collocations": [
+            "graduate underemployment",
+            "rising underemployment",
+            "the problem of underemployment",
+            "hidden underemployment"
+          ],
+          "example": "Official figures may hide the extent of underemployment among graduates working in low-skilled jobs.",
+          "synonyms": [
+            "partial employment",
+            "hidden unemployment"
+          ]
+        },
+        {
+          "word": "staff turnover",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the rate at which employees leave an organisation and have to be replaced",
+          "uz": "kadrlar qo'nimsizligi (xodimlarning tez-tez almashishi)",
+          "collocations": [
+            "high / low staff turnover",
+            "reduce staff turnover",
+            "the cost of staff turnover",
+            "staff turnover rates"
+          ],
+          "example": "High staff turnover is expensive because each new employee must be recruited and trained from scratch.",
+          "synonyms": [
+            "employee turnover",
+            "attrition rate"
+          ]
+        },
+        {
+          "word": "labour-intensive",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "needing a large number of workers or a great deal of human effort compared with machines or money",
+          "uz": "ko'p qo'l mehnati talab qiladigan",
+          "collocations": [
+            "labour-intensive industries",
+            "labour-intensive work",
+            "a labour-intensive process",
+            "highly labour-intensive"
+          ],
+          "example": "Labour-intensive industries such as textiles have tended to move to countries where wages are lower.",
+          "synonyms": [
+            "manual",
+            "work-intensive"
+          ]
+        },
+        {
+          "word": "industrial action",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "organised protest by workers, such as a strike, to put pressure on employers",
+          "uz": "mehnat noroziligi aksiyasi (ish tashlash)",
+          "collocations": [
+            "take industrial action",
+            "threaten industrial action",
+            "a wave of industrial action",
+            "vote for industrial action"
+          ],
+          "example": "Nurses voted to take industrial action after negotiations over pay and staffing levels broke down.",
+          "synonyms": [
+            "strike action",
+            "walkout"
+          ]
+        },
+        {
+          "word": "deskilling",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process by which work becomes simpler and requires less skill, often because of technology",
+          "uz": "ishning malaka talab qilmaydigan holga kelishi (malakasizlanish)",
+          "collocations": [
+            "the deskilling of work",
+            "the deskilling of labour",
+            "lead to deskilling",
+            "a process of deskilling"
+          ],
+          "example": "Some sociologists warn that automation may cause the deskilling of work rather than freeing employees for more creative tasks.",
+          "synonyms": [
+            "routinisation",
+            "loss of skills"
+          ]
+        },
+        {
+          "word": "casualisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the replacement of permanent, secure jobs with temporary or short-term work",
+          "uz": "doimiy ishlarning vaqtinchalik ishlarga aylanishi",
+          "collocations": [
+            "the casualisation of labour",
+            "the casualisation of the workforce",
+            "growing casualisation",
+            "resist casualisation"
+          ],
+          "example": "The casualisation of the workforce has shifted financial risk away from employers and onto individual workers.",
+          "synonyms": [
+            "informalisation",
+            "flexibilisation"
+          ]
+        },
+        {
+          "word": "alienation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a feeling of being disconnected from your work, colleagues or the results of what you produce",
+          "uz": "begonalashuv (ishdan, natijadan uzoqlashish hissi)",
+          "collocations": [
+            "a sense of alienation",
+            "worker alienation",
+            "alienation from work",
+            "feelings of alienation"
+          ],
+          "example": "Repetitive factory tasks can produce a deep sense of alienation, as workers rarely see the finished product.",
+          "synonyms": [
+            "estrangement",
+            "detachment"
+          ]
+        },
+        {
+          "word": "collective bargaining",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "negotiation between a group of employees, usually through a union, and their employer about pay and conditions",
+          "uz": "jamoaviy muzokaralar (kasaba uyushmasi va ish beruvchi o'rtasida)",
+          "collocations": [
+            "collective bargaining rights",
+            "engage in collective bargaining",
+            "collective bargaining agreements",
+            "the right to collective bargaining"
+          ],
+          "example": "Where collective bargaining is widespread, the gap between the highest and lowest earners tends to be narrower.",
+          "synonyms": [
+            "joint negotiation",
+            "wage negotiation"
+          ]
+        },
+        {
+          "word": "redeploy",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to move employees to a different job, role or place where they are more needed",
+          "uz": "boshqa ishga (lavozimga, joyga) o'tkazmoq",
+          "collocations": [
+            "redeploy staff",
+            "redeploy workers to",
+            "be redeployed elsewhere",
+            "redeploy resources"
+          ],
+          "example": "Rather than making employees redundant, the company redeployed them to its expanding customer-service division.",
+          "synonyms": [
+            "reassign",
+            "transfer"
+          ]
+        },
+        {
+          "word": "perfunctory",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "done quickly and only because it is required, without real care, effort or interest",
+          "uz": "yuzaki, rasmiyatchilik uchun qilingan",
+          "collocations": [
+            "a perfunctory manner",
+            "a perfunctory check",
+            "perfunctory training",
+            "in a perfunctory way"
+          ],
+          "example": "Employees who feel undervalued often complete their tasks in a perfunctory manner, which harms overall quality.",
+          "synonyms": [
+            "cursory",
+            "half-hearted"
+          ]
+        },
+        {
+          "word": "precariat",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a social class of people whose work and income are insecure and who have few employment rights",
+          "uz": "prekariat (barqaror ish va daromaddan mahrum ijtimoiy qatlam)",
+          "collocations": [
+            "the growing precariat",
+            "members of the precariat",
+            "the rise of the precariat",
+            "a new precariat"
+          ],
+          "example": "Gig workers are often described as part of a growing precariat who lack sick pay, pensions and job security.",
+          "synonyms": [
+            "insecure workforce",
+            "precarious workers"
+          ]
+        },
+        {
+          "word": "attrition",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a gradual reduction in the number of employees because people leave and are not replaced",
+          "uz": "(xodimlar sonining) asta-sekin kamayishi",
+          "collocations": [
+            "natural attrition",
+            "reduce staff through attrition",
+            "attrition rates",
+            "high attrition"
+          ],
+          "example": "The firm aims to cut costs through natural attrition rather than compulsory redundancies.",
+          "synonyms": [
+            "wastage",
+            "gradual reduction"
+          ]
+        },
+        {
+          "word": "conscientious",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "careful to do your work well and thoroughly because you feel responsible for it",
+          "uz": "vijdonli, mas'uliyatli (ishiga sidqidildan yondashadigan)",
+          "collocations": [
+            "a conscientious worker",
+            "highly conscientious",
+            "conscientious employees",
+            "conscientious and reliable"
+          ],
+          "example": "Conscientious employees who check their work carefully are less likely to make costly mistakes.",
+          "synonyms": [
+            "diligent",
+            "meticulous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crime",
+      "title": "Crime & Law",
+      "titleUz": "Jinoyat va qonun",
+      "category": "task2",
+      "words": [
+        {
+          "word": "violent crime",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "crime in which force is used or threatened against a person, such as assault or robbery",
+          "uz": "zo'ravonlik bilan bog'liq jinoyat",
+          "collocations": [
+            "a rise in violent crime",
+            "victims of violent crime",
+            "tackle violent crime",
+            "levels of violent crime"
+          ],
+          "example": "Although overall crime has fallen, some cities have recorded a worrying rise in violent crime among teenagers.",
+          "synonyms": [
+            "violent offences",
+            "assault"
+          ]
+        },
+        {
+          "word": "criminal record",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an official list of the crimes a person has been found guilty of",
+          "uz": "sudlanganlik haqidagi ma'lumot (jinoiy o'tmish)",
+          "collocations": [
+            "have a criminal record",
+            "a clean criminal record",
+            "a criminal record check",
+            "people with criminal records"
+          ],
+          "example": "Ex-prisoners with a criminal record often find it extremely difficult to secure stable employment.",
+          "synonyms": [
+            "police record",
+            "previous convictions"
+          ]
+        },
+        {
+          "word": "law-abiding",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "obeying the law and behaving in a way that is accepted by society",
+          "uz": "qonunga bo'ysunuvchi, qonunni hurmat qiladigan",
+          "collocations": [
+            "law-abiding citizens",
+            "a law-abiding life",
+            "the law-abiding majority",
+            "law-abiding members of society"
+          ],
+          "example": "Surveillance cameras may reassure law-abiding citizens, but they also raise serious questions about privacy.",
+          "synonyms": [
+            "honest",
+            "respectable"
+          ]
+        },
+        {
+          "word": "anti-social behaviour",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "actions such as vandalism, noise or harassment that harm or upset other people in a community",
+          "uz": "jamiyatga zid xatti-harakat (bezorilik)",
+          "collocations": [
+            "tackle anti-social behaviour",
+            "anti-social behaviour among young people",
+            "low-level anti-social behaviour",
+            "reports of anti-social behaviour"
+          ],
+          "example": "Youth clubs and sports facilities can reduce anti-social behaviour by giving teenagers something constructive to do.",
+          "synonyms": [
+            "disorderly conduct",
+            "nuisance behaviour"
+          ]
+        },
+        {
+          "word": "prison sentence",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the period of time that a court orders someone to spend in prison as a punishment",
+          "uz": "qamoq jazosi (muddati)",
+          "collocations": [
+            "serve a prison sentence",
+            "a lengthy prison sentence",
+            "receive a prison sentence",
+            "a short prison sentence"
+          ],
+          "example": "Research suggests that short prison sentences do little to change behaviour and may even increase reoffending.",
+          "synonyms": [
+            "jail term",
+            "term of imprisonment"
+          ]
+        },
+        {
+          "word": "convict",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to decide officially in a court of law that someone is guilty of a crime",
+          "uz": "aybdor deb topmoq, hukm qilmoq",
+          "collocations": [
+            "be convicted of",
+            "convict someone of a crime",
+            "wrongly convicted",
+            "convicted criminals"
+          ],
+          "example": "Individuals convicted of minor drug offences are sometimes offered treatment instead of punishment.",
+          "synonyms": [
+            "find guilty"
+          ]
+        },
+        {
+          "word": "crime prevention",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "actions and policies intended to stop crimes from happening in the first place",
+          "uz": "jinoyatning oldini olish",
+          "collocations": [
+            "crime prevention strategies",
+            "invest in crime prevention",
+            "effective crime prevention",
+            "crime prevention measures"
+          ],
+          "example": "Many experts believe that money spent on crime prevention is more cost-effective than building new prisons.",
+          "synonyms": [
+            "deterrence",
+            "crime reduction"
+          ]
+        },
+        {
+          "word": "victim",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who has been harmed, injured or killed as a result of a crime",
+          "uz": "jabrlanuvchi",
+          "collocations": [
+            "victims of crime",
+            "compensate victims",
+            "support for victims",
+            "the victim's family"
+          ],
+          "example": "Restorative programmes give victims the chance to explain to offenders how the crime has affected their lives.",
+          "synonyms": [
+            "injured party"
+          ]
+        },
+        {
+          "word": "offence",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an illegal act; a crime",
+          "uz": "huquqbuzarlik, jinoyat",
+          "collocations": [
+            "commit an offence",
+            "a criminal offence",
+            "a serious / minor offence",
+            "a first offence"
+          ],
+          "example": "In some countries, carrying a knife in public is a criminal offence that can lead to imprisonment.",
+          "synonyms": [
+            "crime",
+            "violation"
+          ]
+        },
+        {
+          "word": "mitigating circumstances",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "facts about a crime that make it seem less serious and may lead to a lighter punishment",
+          "uz": "jazoni yengillashtiruvchi holatlar",
+          "collocations": [
+            "take mitigating circumstances into account",
+            "there were mitigating circumstances",
+            "plead mitigating circumstances",
+            "in the absence of mitigating circumstances"
+          ],
+          "example": "Judges should be allowed to take mitigating circumstances into account, such as poverty or mental illness.",
+          "synonyms": [
+            "extenuating circumstances",
+            "grounds for leniency"
+          ]
+        },
+        {
+          "word": "electronic tagging",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a system in which offenders wear a device that allows authorities to monitor where they are",
+          "uz": "elektron kuzatuv bilaguzugi taqish",
+          "collocations": [
+            "the use of electronic tagging",
+            "electronic tagging of offenders",
+            "be released with electronic tagging",
+            "an alternative such as electronic tagging"
+          ],
+          "example": "Electronic tagging allows low-risk offenders to keep their jobs while still being closely monitored.",
+          "synonyms": [
+            "electronic monitoring",
+            "GPS tracking"
+          ]
+        },
+        {
+          "word": "parole",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "permission for a prisoner to leave prison before the end of their sentence, on condition that they behave well",
+          "uz": "shartli ravishda muddatidan oldin ozod qilish",
+          "collocations": [
+            "be released on parole",
+            "be eligible for parole",
+            "a parole board",
+            "break / violate parole"
+          ],
+          "example": "Prisoners who complete education programmes are often more likely to be released on parole.",
+          "synonyms": [
+            "early release",
+            "conditional release"
+          ]
+        },
+        {
+          "word": "probation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a punishment in which an offender stays out of prison but must obey certain rules and meet an officer regularly",
+          "uz": "shartli hukm (nazorat ostida jazo)",
+          "collocations": [
+            "be put on probation",
+            "a probation officer",
+            "the probation service",
+            "a period of probation"
+          ],
+          "example": "First-time offenders are frequently put on probation rather than sent to prison.",
+          "synonyms": [
+            "supervised release",
+            "community supervision"
+          ]
+        },
+        {
+          "word": "organised crime",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "serious illegal activity, such as drug or people trafficking, carried out by large, well-structured criminal groups",
+          "uz": "uyushgan jinoyatchilik",
+          "collocations": [
+            "combat organised crime",
+            "organised crime groups / networks",
+            "links to organised crime",
+            "international organised crime"
+          ],
+          "example": "Organised crime networks increasingly use cryptocurrencies to move money across borders without detection.",
+          "synonyms": [
+            "gangland crime",
+            "the criminal underworld"
+          ]
+        },
+        {
+          "word": "law and order",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a situation in which people obey the law and crime is controlled by the authorities",
+          "uz": "qonun va tartib (jamoat tartibi)",
+          "collocations": [
+            "maintain law and order",
+            "a breakdown of law and order",
+            "restore law and order",
+            "a tough stance on law and order"
+          ],
+          "example": "Politicians often promise to restore law and order, but tougher sentences alone rarely achieve this.",
+          "synonyms": [
+            "public order",
+            "public safety"
+          ]
+        },
+        {
+          "word": "forensic",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to the scientific methods used to investigate crimes and provide evidence in court",
+          "uz": "sud-ekspertizaga oid, kriminalistik",
+          "collocations": [
+            "forensic evidence",
+            "forensic science",
+            "forensic analysis",
+            "a forensic investigation"
+          ],
+          "example": "Advances in forensic science, particularly DNA analysis, have helped to overturn a number of wrongful convictions.",
+          "synonyms": [
+            "investigative"
+          ]
+        },
+        {
+          "word": "vandalism",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the deliberate damage or destruction of public or private property",
+          "uz": "vandalizm (mulkni qasddan buzish)",
+          "collocations": [
+            "acts of vandalism",
+            "reduce vandalism",
+            "widespread vandalism",
+            "vandalism and graffiti"
+          ],
+          "example": "Well-lit streets and regular maintenance have been shown to reduce vandalism in residential areas.",
+          "synonyms": [
+            "criminal damage",
+            "defacement"
+          ]
+        },
+        {
+          "word": "acquit",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to decide officially in a court that a person is not guilty of the crime they were accused of",
+          "uz": "oqlamoq (sudda aybsiz deb topmoq)",
+          "collocations": [
+            "be acquitted of",
+            "acquit the defendant",
+            "be acquitted on all charges",
+            "the jury acquitted"
+          ],
+          "example": "The defendant was acquitted of all charges because the prosecution could not prove his guilt beyond reasonable doubt.",
+          "synonyms": [
+            "clear",
+            "find not guilty"
+          ]
+        },
+        {
+          "word": "corporal punishment",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "physical punishment, such as hitting, given to someone as a penalty",
+          "uz": "jismoniy jazo",
+          "collocations": [
+            "ban corporal punishment",
+            "the use of corporal punishment",
+            "abolish corporal punishment",
+            "corporal punishment in schools"
+          ],
+          "example": "Most European countries have abolished corporal punishment, regarding it as a violation of human dignity.",
+          "synonyms": [
+            "physical punishment",
+            "flogging"
+          ]
+        },
+        {
+          "word": "culpability",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the degree to which a person is responsible for, and deserves blame for, a crime or wrongdoing",
+          "uz": "aybdorlik (darajasi)",
+          "collocations": [
+            "moral culpability",
+            "reduce / diminish culpability",
+            "the degree of culpability",
+            "establish culpability"
+          ],
+          "example": "Many legal systems recognise that children have reduced culpability because their judgement is not fully developed.",
+          "synonyms": [
+            "blameworthiness",
+            "guilt"
+          ]
+        },
+        {
+          "word": "exonerate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to officially show or state that someone is not guilty of a crime or not to blame for something",
+          "uz": "aybsizligini isbotlamoq, aybdan xalos qilmoq",
+          "collocations": [
+            "be fully exonerated",
+            "exonerate someone of / from",
+            "DNA evidence exonerated",
+            "exonerate the wrongly convicted"
+          ],
+          "example": "New DNA evidence exonerated several men who had spent decades in prison for crimes they did not commit.",
+          "synonyms": [
+            "vindicate",
+            "absolve"
+          ]
+        },
+        {
+          "word": "impunity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "freedom from punishment or harmful consequences for doing something wrong",
+          "uz": "jazosizlik",
+          "collocations": [
+            "act with impunity",
+            "a culture of impunity",
+            "end impunity",
+            "with near impunity"
+          ],
+          "example": "Where courts are corrupt, powerful individuals can break the law with impunity.",
+          "synonyms": [
+            "exemption from punishment",
+            "immunity"
+          ]
+        },
+        {
+          "word": "clemency",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "kindness or mercy shown by a person in authority, especially by reducing a punishment",
+          "uz": "avf, shafqat (jazoni yengillashtirish)",
+          "collocations": [
+            "grant clemency",
+            "appeal / plead for clemency",
+            "an act of clemency",
+            "executive clemency"
+          ],
+          "example": "The president granted clemency to hundreds of prisoners serving long sentences for non-violent offences.",
+          "synonyms": [
+            "mercy",
+            "leniency"
+          ]
+        },
+        {
+          "word": "penal reform",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "changes to the system of prisons and punishment, usually to make it more humane or effective",
+          "uz": "jazo (qamoqxona) tizimini isloh qilish",
+          "collocations": [
+            "campaign for penal reform",
+            "advocates of penal reform",
+            "a programme of penal reform",
+            "radical penal reform"
+          ],
+          "example": "Advocates of penal reform argue that prisons should focus on education rather than simply confining offenders.",
+          "synonyms": [
+            "prison reform",
+            "justice reform"
+          ]
+        },
+        {
+          "word": "due process",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the fair legal procedures that the state must follow before depriving someone of their rights or liberty",
+          "uz": "qonuniy tartib-taomil (adolatli sud jarayoni kafolatlari)",
+          "collocations": [
+            "the right to due process",
+            "due process of law",
+            "respect due process",
+            "deny someone due process"
+          ],
+          "example": "Detaining suspects for months without trial is a clear violation of the right to due process.",
+          "synonyms": [
+            "fair trial",
+            "legal safeguards"
+          ]
+        },
+        {
+          "word": "complicit",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "involved with others in a crime or wrongdoing, even if only by allowing it to happen",
+          "uz": "sherik, ishtirokchi (noqonuniy ishga aralashgan)",
+          "collocations": [
+            "complicit in",
+            "be deemed complicit",
+            "morally complicit",
+            "complicit silence"
+          ],
+          "example": "Banks that knowingly process illegal funds are complicit in the crimes they help to finance.",
+          "synonyms": [
+            "implicated",
+            "collusive"
+          ]
+        },
+        {
+          "word": "decriminalise",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to change the law so that an activity is no longer a crime, although it may still be regulated",
+          "uz": "jinoyat toifasidan chiqarmoq",
+          "collocations": [
+            "decriminalise drug use",
+            "calls to decriminalise",
+            "the decision to decriminalise",
+            "decriminalisation of possession"
+          ],
+          "example": "Portugal's decision to decriminalise drug possession has been linked to falling rates of addiction and overdose.",
+          "synonyms": [
+            "legalise",
+            "depenalise"
+          ]
+        },
+        {
+          "word": "criminogenic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "tending to cause crime or criminal behaviour",
+          "uz": "jinoyatchilikni keltirib chiqaruvchi",
+          "collocations": [
+            "a criminogenic environment",
+            "criminogenic factors",
+            "criminogenic needs",
+            "potentially criminogenic"
+          ],
+          "example": "Overcrowded prisons can be highly criminogenic, as inmates learn new criminal skills from one another.",
+          "synonyms": [
+            "crime-inducing",
+            "crime-producing"
+          ]
+        },
+        {
+          "word": "transgression",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "an act that breaks a law, rule or moral principle",
+          "uz": "qoidabuzarlik, huquqbuzarlik",
+          "collocations": [
+            "minor transgressions",
+            "punish transgressions",
+            "a serious transgression",
+            "past transgressions"
+          ],
+          "example": "Treating minor transgressions by teenagers as serious crimes may push them further into offending.",
+          "synonyms": [
+            "misdeed",
+            "infringement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "title": "Government & Society",
+      "titleUz": "Davlat va jamiyat",
+      "category": "task2",
+      "words": [
+        {
+          "word": "public spending",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the money that a government spends on services such as health, education and defence",
+          "uz": "davlat xarajatlari",
+          "collocations": [
+            "cut public spending",
+            "increase public spending",
+            "levels of public spending",
+            "public spending on healthcare"
+          ],
+          "example": "Higher public spending on preventive healthcare could reduce the long-term costs of treating chronic illness.",
+          "synonyms": [
+            "government expenditure",
+            "state spending"
+          ]
+        },
+        {
+          "word": "public services",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "services such as schools, hospitals and transport that are provided or funded by the government",
+          "uz": "davlat (jamoat) xizmatlari",
+          "collocations": [
+            "fund public services",
+            "access to public services",
+            "improve public services",
+            "pressure on public services"
+          ],
+          "example": "Rapid population growth has placed enormous pressure on public services in many expanding cities.",
+          "synonyms": [
+            "state services",
+            "public provision"
+          ]
+        },
+        {
+          "word": "enforce",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to make sure that people obey a law or rule, for example by punishing those who break it",
+          "uz": "(qonun yoki qoidaga) rioya qilinishini ta'minlamoq, majburan amalga oshirmoq",
+          "collocations": [
+            "enforce the law",
+            "strictly enforce",
+            "enforce regulations",
+            "difficult to enforce"
+          ],
+          "example": "Laws against littering are of little value unless local councils have the resources to enforce them.",
+          "synonyms": [
+            "apply",
+            "uphold"
+          ]
+        },
+        {
+          "word": "impose",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to officially introduce a rule, tax or punishment that people must accept",
+          "uz": "joriy qilmoq (majburiy tarzda), yuklamoq",
+          "collocations": [
+            "impose a tax on",
+            "impose restrictions on",
+            "impose a ban",
+            "impose penalties"
+          ],
+          "example": "Several governments have imposed a tax on sugary drinks in an effort to reduce childhood obesity.",
+          "synonyms": [
+            "introduce",
+            "levy"
+          ]
+        },
+        {
+          "word": "state-funded",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "paid for by the government using money from taxes",
+          "uz": "davlat tomonidan moliyalashtiriladigan",
+          "collocations": [
+            "state-funded schools",
+            "state-funded healthcare",
+            "a state-funded programme",
+            "fully state-funded"
+          ],
+          "example": "In some countries, state-funded universities charge no tuition fees at all.",
+          "synonyms": [
+            "publicly funded",
+            "government-funded"
+          ]
+        },
+        {
+          "word": "voter turnout",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the percentage of people entitled to vote who actually vote in an election",
+          "uz": "saylovchilar faolligi (saylovda qatnashish darajasi)",
+          "collocations": [
+            "low / high voter turnout",
+            "boost voter turnout",
+            "a decline in voter turnout",
+            "voter turnout among young people"
+          ],
+          "example": "Low voter turnout among young people means that their interests are often under-represented in government policy.",
+          "synonyms": [
+            "electoral participation",
+            "turnout"
+          ]
+        },
+        {
+          "word": "national debt",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the total amount of money that a country's government owes",
+          "uz": "davlat qarzi",
+          "collocations": [
+            "reduce the national debt",
+            "a growing national debt",
+            "service the national debt",
+            "the burden of national debt"
+          ],
+          "example": "Borrowing heavily to fund current spending may leave future generations with a crippling national debt.",
+          "synonyms": [
+            "public debt",
+            "government debt"
+          ]
+        },
+        {
+          "word": "local authority",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the organisation responsible for public services and administration in a particular town or region",
+          "uz": "mahalliy hokimiyat (mahalliy boshqaruv organi)",
+          "collocations": [
+            "local authority funding",
+            "run by the local authority",
+            "local authorities are responsible for",
+            "local authority housing"
+          ],
+          "example": "Local authorities are often better placed than central government to understand the needs of their communities.",
+          "synonyms": [
+            "local government",
+            "council"
+          ]
+        },
+        {
+          "word": "initiative",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a new plan or programme designed to solve a problem or achieve a goal",
+          "uz": "tashabbus",
+          "collocations": [
+            "a government initiative",
+            "launch an initiative",
+            "a new initiative to",
+            "a community initiative"
+          ],
+          "example": "The government launched an initiative to provide free school meals to children from low-income families.",
+          "synonyms": [
+            "scheme",
+            "programme"
+          ]
+        },
+        {
+          "word": "public sector",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the part of the economy that is owned, funded or run by the government, such as state schools and hospitals",
+          "uz": "davlat sektori",
+          "collocations": [
+            "work in the public sector",
+            "public sector workers",
+            "public sector pay",
+            "expand the public sector"
+          ],
+          "example": "Public sector pay has fallen behind private-sector salaries, making it harder to recruit teachers and nurses.",
+          "synonyms": [
+            "state sector",
+            "government sector"
+          ]
+        },
+        {
+          "word": "electorate",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "all the people in a country or area who have the right to vote",
+          "uz": "saylovchilar (saylov huquqiga ega barcha fuqarolar)",
+          "collocations": [
+            "the electorate",
+            "appeal to the electorate",
+            "a well-informed electorate",
+            "sections of the electorate"
+          ],
+          "example": "Politicians often avoid unpopular long-term policies because they fear losing the support of the electorate.",
+          "synonyms": [
+            "voters",
+            "constituency"
+          ]
+        },
+        {
+          "word": "means-tested",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "given only to people whose income and savings are below a certain level",
+          "uz": "daromadga qarab beriladigan",
+          "collocations": [
+            "means-tested benefits",
+            "a means-tested grant",
+            "means-tested support",
+            "strictly means-tested"
+          ],
+          "example": "Means-tested benefits target help at the poorest, but they can discourage people from earning more.",
+          "synonyms": [
+            "income-related",
+            "needs-based"
+          ]
+        },
+        {
+          "word": "budget deficit",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the amount by which a government's spending is greater than its income in a particular year",
+          "uz": "byudjet taqchilligi (defitsiti)",
+          "collocations": [
+            "reduce the budget deficit",
+            "run a budget deficit",
+            "a growing budget deficit",
+            "close the budget deficit"
+          ],
+          "example": "To reduce its budget deficit, the government raised taxes and froze public-sector pay.",
+          "synonyms": [
+            "fiscal deficit",
+            "shortfall"
+          ]
+        },
+        {
+          "word": "austerity",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a government policy of reducing public spending in order to lower debt",
+          "uz": "tejamkorlik siyosati (davlat xarajatlarini keskin qisqartirish)",
+          "collocations": [
+            "austerity measures",
+            "a period of austerity",
+            "impose austerity",
+            "years of austerity"
+          ],
+          "example": "Years of austerity led to the closure of many libraries, youth centres and community services.",
+          "synonyms": [
+            "spending cuts",
+            "belt-tightening"
+          ]
+        },
+        {
+          "word": "devolve",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to pass power or responsibility from central government to a regional or local level",
+          "uz": "(vakolatni) markazdan quyi (mahalliy) organlarga topshirmoq",
+          "collocations": [
+            "devolve power to",
+            "devolve responsibility for",
+            "devolved government",
+            "devolve decision-making"
+          ],
+          "example": "Devolving power to regional governments can make decisions more responsive to local needs.",
+          "synonyms": [
+            "delegate",
+            "decentralise"
+          ]
+        },
+        {
+          "word": "red tape",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "official rules and procedures that seem unnecessary and cause delay",
+          "uz": "qog'ozbozlik, ortiqcha byurokratik to'siqlar",
+          "collocations": [
+            "cut red tape",
+            "bureaucratic red tape",
+            "tied up in red tape",
+            "reduce red tape for businesses"
+          ],
+          "example": "Entrepreneurs frequently complain that excessive red tape makes it slow and costly to start a new company.",
+          "synonyms": [
+            "bureaucracy",
+            "officialdom"
+          ]
+        },
+        {
+          "word": "lobby",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to try to persuade politicians or officials to support a particular law or decision",
+          "uz": "lobbi qilmoq (o'z manfaati uchun siyosatchilarga ta'sir o'tkazmoq)",
+          "collocations": [
+            "lobby the government",
+            "lobby for / against",
+            "lobby hard",
+            "intense lobbying by"
+          ],
+          "example": "Large tobacco companies spent millions lobbying against stricter rules on advertising.",
+          "synonyms": [
+            "campaign",
+            "press for"
+          ]
+        },
+        {
+          "word": "rule of law",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the principle that everyone, including the government, must obey the law and is treated equally by it",
+          "uz": "qonun ustuvorligi",
+          "collocations": [
+            "uphold the rule of law",
+            "respect for the rule of law",
+            "undermine the rule of law",
+            "a commitment to the rule of law"
+          ],
+          "example": "Foreign investors are reluctant to enter countries where the rule of law is weak and contracts are not enforced.",
+          "synonyms": [
+            "legality",
+            "constitutionalism"
+          ]
+        },
+        {
+          "word": "mandate",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the authority to carry out a policy, given to a government by the people who voted for it",
+          "uz": "vakolat (saylovchilar bergan ishonch)",
+          "collocations": [
+            "a mandate for change",
+            "a clear / strong mandate",
+            "win a mandate",
+            "have a democratic mandate"
+          ],
+          "example": "After a landslide victory, the new government claimed a clear mandate for radical economic reform.",
+          "synonyms": [
+            "authority",
+            "endorsement"
+          ]
+        },
+        {
+          "word": "technocratic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to government by technical experts rather than by elected politicians",
+          "uz": "texnokratik (mutaxassislar boshqaruviga asoslangan)",
+          "collocations": [
+            "a technocratic government",
+            "a technocratic approach",
+            "technocratic solutions",
+            "technocratic expertise"
+          ],
+          "example": "A purely technocratic approach to policy may be efficient, but it risks ignoring the values and concerns of ordinary citizens.",
+          "synonyms": [
+            "expert-led"
+          ]
+        },
+        {
+          "word": "laissez-faire",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "based on the belief that governments should interfere as little as possible in the economy and people's lives",
+          "uz": "laissez-faire (davlatning iqtisodiyotga aralashmaslik siyosati)",
+          "collocations": [
+            "a laissez-faire approach",
+            "laissez-faire economics",
+            "laissez-faire capitalism",
+            "a laissez-faire attitude towards"
+          ],
+          "example": "Critics argue that a laissez-faire approach to regulation contributed directly to the 2008 financial crisis.",
+          "synonyms": [
+            "non-interventionist",
+            "hands-off"
+          ]
+        },
+        {
+          "word": "disenfranchised",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "deprived of the right to vote or feeling powerless and excluded from political decision-making",
+          "uz": "(ovoz berish yoki siyosiy) huquqidan mahrum, chetda qolgan",
+          "collocations": [
+            "feel disenfranchised",
+            "disenfranchised voters",
+            "disenfranchised communities",
+            "politically disenfranchised"
+          ],
+          "example": "When young people feel disenfranchised, they are more likely to turn to protest than to the ballot box.",
+          "synonyms": [
+            "excluded",
+            "voiceless"
+          ]
+        },
+        {
+          "word": "legitimacy",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the quality of being accepted as fair, lawful and having the right to exercise power",
+          "uz": "qonuniylik, legitimlik",
+          "collocations": [
+            "democratic legitimacy",
+            "lack legitimacy",
+            "undermine the legitimacy of",
+            "the legitimacy of the government"
+          ],
+          "example": "Widespread corruption can undermine the legitimacy of even a democratically elected government.",
+          "synonyms": [
+            "validity",
+            "lawfulness"
+          ]
+        },
+        {
+          "word": "populist",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "claiming to represent ordinary people against an elite, often with simple solutions to complex problems",
+          "uz": "populistik",
+          "collocations": [
+            "populist politicians",
+            "a populist movement",
+            "populist rhetoric",
+            "the rise of populist parties"
+          ],
+          "example": "Populist rhetoric often blames immigrants or foreign powers for complex economic problems.",
+          "synonyms": [
+            "demagogic",
+            "anti-establishment"
+          ]
+        },
+        {
+          "word": "statutory",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "required, permitted or controlled by law",
+          "uz": "qonun bilan belgilangan (majburiy)",
+          "collocations": [
+            "a statutory requirement",
+            "statutory rights",
+            "a statutory body",
+            "statutory obligations"
+          ],
+          "example": "Employers have a statutory obligation to provide a safe working environment for their staff.",
+          "synonyms": [
+            "legal",
+            "mandatory"
+          ]
+        },
+        {
+          "word": "social contract",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an unwritten agreement in which citizens accept some limits on their freedom in return for protection and services from the state",
+          "uz": "ijtimoiy shartnoma",
+          "collocations": [
+            "the social contract",
+            "renew the social contract",
+            "a breakdown in the social contract",
+            "the social contract between state and citizen"
+          ],
+          "example": "Paying taxes can be seen as part of the social contract, in which citizens contribute in return for public services.",
+          "synonyms": [
+            "civic compact"
+          ]
+        },
+        {
+          "word": "regressive",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of a tax) taking a larger share of income from poorer people than from richer people",
+          "uz": "regressiv (kam daromadlilarga og'irroq tushadigan)",
+          "collocations": [
+            "a regressive tax",
+            "highly regressive",
+            "regressive in effect",
+            "regressive taxation"
+          ],
+          "example": "Sales taxes on basic goods are regressive because low-income households spend a larger share of their income on them.",
+          "synonyms": [
+            "inequitable",
+            "disproportionate"
+          ]
+        },
+        {
+          "word": "cronyism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the unfair practice of giving jobs, contracts or other advantages to friends and political allies",
+          "uz": "tanish-bilishchilik (yaqinlarni lavozim va imtiyozlar bilan ta'minlash)",
+          "collocations": [
+            "accusations of cronyism",
+            "political cronyism",
+            "cronyism and corruption",
+            "rampant cronyism"
+          ],
+          "example": "Awarding public contracts without open competition can easily lead to accusations of cronyism.",
+          "synonyms": [
+            "favouritism",
+            "nepotism"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "globalisation",
+      "title": "Globalisation & Economy",
+      "titleUz": "Globallashuv va iqtisodiyot",
+      "category": "task2",
+      "words": [
+        {
+          "word": "international trade",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the buying and selling of goods and services between different countries",
+          "uz": "xalqaro savdo",
+          "collocations": [
+            "promote international trade",
+            "barriers to international trade",
+            "growth in international trade",
+            "rules governing international trade"
+          ],
+          "example": "The growth in international trade has given consumers access to a far wider range of affordable products.",
+          "synonyms": [
+            "global trade",
+            "foreign trade"
+          ]
+        },
+        {
+          "word": "supply chain",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the series of companies and processes involved in producing a product and delivering it to customers",
+          "uz": "ta'minot zanjiri",
+          "collocations": [
+            "global supply chains",
+            "disrupt supply chains",
+            "supply chain disruption",
+            "a complex supply chain"
+          ],
+          "example": "The pandemic exposed how fragile global supply chains can be when a single country stops producing key components.",
+          "synonyms": [
+            "supply network",
+            "production chain"
+          ]
+        },
+        {
+          "word": "emerging economy",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a country whose economy is growing quickly and becoming more industrialised",
+          "uz": "jadal rivojlanayotgan iqtisodiyot (mamlakat)",
+          "collocations": [
+            "fast-growing emerging economies",
+            "emerging economies such as",
+            "invest in emerging economies",
+            "the rise of emerging economies"
+          ],
+          "example": "Emerging economies such as India and Vietnam have attracted billions of dollars in manufacturing investment.",
+          "synonyms": [
+            "developing economy",
+            "emerging market"
+          ]
+        },
+        {
+          "word": "trade barrier",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a government rule, such as a tax or limit, that makes it harder to buy goods from other countries",
+          "uz": "savdo to'sig'i",
+          "collocations": [
+            "remove / lower trade barriers",
+            "impose trade barriers",
+            "non-tariff trade barriers",
+            "the reduction of trade barriers"
+          ],
+          "example": "The removal of trade barriers has allowed small firms to sell their products to customers on other continents.",
+          "synonyms": [
+            "trade restriction",
+            "import control"
+          ]
+        },
+        {
+          "word": "economic growth",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an increase in the amount of goods and services that a country produces over time",
+          "uz": "iqtisodiy o'sish",
+          "collocations": [
+            "drive / stimulate economic growth",
+            "rapid economic growth",
+            "sustained economic growth",
+            "a slowdown in economic growth"
+          ],
+          "example": "Opening up to foreign investment helped to drive rapid economic growth in several East Asian countries.",
+          "synonyms": [
+            "economic expansion"
+          ]
+        },
+        {
+          "word": "consumer goods",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "products such as clothes, food and electronics that people buy for their own use",
+          "uz": "iste'mol tovarlari",
+          "collocations": [
+            "cheap consumer goods",
+            "imported consumer goods",
+            "demand for consumer goods",
+            "a wide range of consumer goods"
+          ],
+          "example": "Globalisation has made cheap consumer goods widely available, but often at a hidden environmental cost.",
+          "synonyms": [
+            "consumer products",
+            "merchandise"
+          ]
+        },
+        {
+          "word": "job creation",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the process of providing new jobs, especially for people who are unemployed",
+          "uz": "ish o'rinlari yaratish",
+          "collocations": [
+            "boost job creation",
+            "a job creation scheme",
+            "job creation in manufacturing",
+            "lead to job creation"
+          ],
+          "example": "Supporters of free trade point to the job creation that follows when multinational firms open local factories.",
+          "synonyms": [
+            "employment generation",
+            "new jobs"
+          ]
+        },
+        {
+          "word": "export",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to sell and send goods or services to another country",
+          "uz": "eksport qilmoq (chet elga sotmoq)",
+          "collocations": [
+            "export goods to",
+            "export raw materials",
+            "a major exporter of",
+            "export-led growth"
+          ],
+          "example": "Countries that mainly export raw materials are highly vulnerable when global commodity prices fall.",
+          "synonyms": [
+            "sell abroad",
+            "ship overseas"
+          ]
+        },
+        {
+          "word": "global village",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the idea that the whole world has become like one small community because of modern communication",
+          "uz": "\"global qishloq\" (zamonaviy aloqa tufayli butun dunyoning bir jamoaga aylanishi)",
+          "collocations": [
+            "live in a global village",
+            "the concept of a global village",
+            "citizens of the global village",
+            "the world as a global village"
+          ],
+          "example": "The internet has turned the world into a global village in which news spreads across continents within seconds.",
+          "synonyms": [
+            "interconnected world",
+            "shrinking world"
+          ]
+        },
+        {
+          "word": "offshoring",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the practice of moving a company's production or services to another country where costs are lower",
+          "uz": "ishlab chiqarish (xizmatlar)ni arzonroq xorijiy mamlakatga ko'chirish",
+          "collocations": [
+            "the offshoring of jobs",
+            "offshoring of manufacturing",
+            "the trend towards offshoring",
+            "the effects of offshoring"
+          ],
+          "example": "The offshoring of manufacturing jobs has devastated some former industrial towns in Europe and North America.",
+          "synonyms": [
+            "relocation abroad",
+            "outsourcing overseas"
+          ]
+        },
+        {
+          "word": "trade deficit",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a situation in which a country spends more on imports than it earns from exports",
+          "uz": "savdo taqchilligi (defitsiti)",
+          "collocations": [
+            "run a trade deficit",
+            "a widening trade deficit",
+            "reduce the trade deficit",
+            "a trade deficit with"
+          ],
+          "example": "A country that runs a large trade deficit for many years may become heavily dependent on foreign borrowing.",
+          "synonyms": [
+            "trade imbalance",
+            "negative balance of trade"
+          ]
+        },
+        {
+          "word": "deregulation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the removal of government rules and controls on an industry or market",
+          "uz": "davlat nazorati va cheklovlarini olib tashlash (deregulyatsiya)",
+          "collocations": [
+            "financial deregulation",
+            "deregulation of markets",
+            "a policy of deregulation",
+            "the push for deregulation"
+          ],
+          "example": "Financial deregulation made it easier for capital to move across borders, but it also increased the risk of crises.",
+          "synonyms": [
+            "liberalisation",
+            "decontrol"
+          ]
+        },
+        {
+          "word": "trade liberalisation",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the reduction or removal of taxes and restrictions on trade between countries",
+          "uz": "savdoni erkinlashtirish",
+          "collocations": [
+            "pursue trade liberalisation",
+            "the benefits of trade liberalisation",
+            "rapid trade liberalisation",
+            "trade liberalisation agreements"
+          ],
+          "example": "Trade liberalisation can lower prices for consumers, but it may also expose local farmers to intense foreign competition.",
+          "synonyms": [
+            "opening of markets",
+            "free-trade reform"
+          ]
+        },
+        {
+          "word": "economies of scale",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the cost advantages that a business gains because it produces goods in very large quantities",
+          "uz": "ko'lam (miqyos) samarasi (katta hajmda ishlab chiqarish hisobiga xarajatning kamayishi)",
+          "collocations": [
+            "achieve economies of scale",
+            "benefit from economies of scale",
+            "significant economies of scale",
+            "exploit economies of scale"
+          ],
+          "example": "Global corporations benefit from economies of scale that make it almost impossible for small local firms to compete on price.",
+          "synonyms": [
+            "scale efficiencies",
+            "mass-production savings"
+          ]
+        },
+        {
+          "word": "comparative advantage",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a country's ability to produce a particular product more efficiently, relative to other goods, than other countries",
+          "uz": "qiyosiy ustunlik",
+          "collocations": [
+            "have a comparative advantage in",
+            "exploit a comparative advantage",
+            "the theory of comparative advantage",
+            "a comparative advantage over"
+          ],
+          "example": "According to the theory of comparative advantage, countries gain most by specialising in what they produce most efficiently.",
+          "synonyms": [
+            "competitive edge",
+            "relative advantage"
+          ]
+        },
+        {
+          "word": "sweatshop",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a factory where workers are paid very little and work long hours in poor and often unsafe conditions",
+          "uz": "terxona (kam haq to'lanadigan, og'ir sharoitli ustaxona)",
+          "collocations": [
+            "sweatshop labour",
+            "sweatshop conditions",
+            "work in a sweatshop",
+            "products made in sweatshops"
+          ],
+          "example": "Consumer campaigns have pressured fashion brands to stop using suppliers that rely on sweatshop labour.",
+          "synonyms": [
+            "exploitative factory"
+          ]
+        },
+        {
+          "word": "tax haven",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a country or territory with very low taxes, where companies and rich individuals keep money to avoid paying tax elsewhere",
+          "uz": "soliq jannati (offshor hudud)",
+          "collocations": [
+            "offshore tax havens",
+            "use a tax haven",
+            "shift profits to tax havens",
+            "crack down on tax havens"
+          ],
+          "example": "Multinationals that shift their profits to tax havens deprive governments of revenue needed for schools and hospitals.",
+          "synonyms": [
+            "offshore centre",
+            "tax shelter"
+          ]
+        },
+        {
+          "word": "neoliberal",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "supporting free markets, privatisation and a reduced role for the state in the economy",
+          "uz": "neoliberal (erkin bozor va davlatning kam aralashuvini yoqlovchi)",
+          "collocations": [
+            "neoliberal policies",
+            "neoliberal reforms",
+            "the neoliberal model",
+            "neoliberal globalisation"
+          ],
+          "example": "Neoliberal reforms in the 1990s opened many economies to foreign capital but also widened inequality.",
+          "synonyms": [
+            "free-market",
+            "market-oriented"
+          ]
+        },
+        {
+          "word": "glocalisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the adaptation of global products or ideas to suit local cultures and tastes",
+          "uz": "glokalizatsiya (global mahsulotni mahalliy madaniyatga moslashtirish)",
+          "collocations": [
+            "a strategy of glocalisation",
+            "an example of glocalisation",
+            "the process of glocalisation",
+            "glocalisation of brands"
+          ],
+          "example": "Fast-food chains offering regional dishes on their menus illustrate the process of glocalisation.",
+          "synonyms": [
+            "localisation",
+            "cultural adaptation"
+          ]
+        },
+        {
+          "word": "deindustrialisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the decline of manufacturing industry in a country or region",
+          "uz": "deindustrializatsiya (sanoatning tanazzulga uchrashi)",
+          "collocations": [
+            "rapid deindustrialisation",
+            "the effects of deindustrialisation",
+            "regions affected by deindustrialisation",
+            "a period of deindustrialisation"
+          ],
+          "example": "Deindustrialisation left many northern towns with high unemployment and few opportunities for young people.",
+          "synonyms": [
+            "industrial decline",
+            "manufacturing decline"
+          ]
+        },
+        {
+          "word": "capital flight",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the rapid movement of money out of a country, usually because investors fear economic or political instability",
+          "uz": "kapitalning mamlakatdan qochishi (chiqib ketishi)",
+          "collocations": [
+            "trigger capital flight",
+            "prevent capital flight",
+            "massive capital flight",
+            "capital flight from emerging markets"
+          ],
+          "example": "Political instability can trigger capital flight, leaving the national currency weak and investment scarce.",
+          "synonyms": [
+            "capital outflow",
+            "flight of capital"
+          ]
+        },
+        {
+          "word": "transnational",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "operating in or involving several countries, often beyond the control of any single state",
+          "uz": "transmilliy",
+          "collocations": [
+            "transnational corporations",
+            "transnational networks",
+            "transnational challenges",
+            "a transnational problem"
+          ],
+          "example": "Climate change and pandemics are transnational challenges that no government can solve alone.",
+          "synonyms": [
+            "cross-border",
+            "international"
+          ]
+        },
+        {
+          "word": "neo-colonialism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the use of economic, political or cultural pressure by powerful countries to control less powerful ones",
+          "uz": "neokolonializm (kuchli davlatlarning iqtisodiy-siyosiy hukmronligi)",
+          "collocations": [
+            "a form of neo-colonialism",
+            "accusations of neo-colonialism",
+            "economic neo-colonialism",
+            "criticised as neo-colonialism"
+          ],
+          "example": "Some economists regard loans with harsh repayment conditions as a form of neo-colonialism.",
+          "synonyms": [
+            "economic imperialism",
+            "neo-imperialism"
+          ]
+        },
+        {
+          "word": "financial contagion",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the spread of an economic crisis from one country or market to others",
+          "uz": "moliyaviy inqirozning boshqa mamlakatlarga yuqishi (tarqalishi)",
+          "collocations": [
+            "the risk of financial contagion",
+            "prevent financial contagion",
+            "financial contagion spread",
+            "a channel for financial contagion"
+          ],
+          "example": "The 1997 Asian crisis showed how quickly financial contagion can spread through interconnected markets.",
+          "synonyms": [
+            "spillover",
+            "domino effect"
+          ]
+        },
+        {
+          "word": "zero-sum",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "describing a situation in which one side's gain is exactly equal to another side's loss",
+          "uz": "nolli yig'indili (biri yutsa, boshqasi yutqazadigan)",
+          "collocations": [
+            "a zero-sum game",
+            "zero-sum thinking",
+            "not a zero-sum game",
+            "a zero-sum view of trade"
+          ],
+          "example": "Supporters of globalisation insist that trade is not a zero-sum game, since both partners can benefit.",
+          "synonyms": [
+            "win-lose"
+          ]
+        },
+        {
+          "word": "asymmetric",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "unequal, with one side having much more power, information or benefit than the other",
+          "uz": "nosimmetrik, notekis (bir tomon ustun bo'lgan)",
+          "collocations": [
+            "asymmetric power relations",
+            "asymmetric trade agreements",
+            "highly asymmetric",
+            "an asymmetric relationship"
+          ],
+          "example": "Trade agreements between wealthy and poor nations are often asymmetric, favouring the stronger negotiating partner.",
+          "synonyms": [
+            "unequal",
+            "lopsided"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tourism",
+      "title": "Tourism & Travel",
+      "titleUz": "Turizm va sayohat",
+      "category": "task2",
+      "words": [
+        {
+          "word": "tourist attraction",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a place or event that many visitors go to see because it is interesting or enjoyable",
+          "uz": "sayyohlarni jalb qiladigan joy (diqqatga sazovor joy)",
+          "collocations": [
+            "a major tourist attraction",
+            "popular tourist attractions",
+            "become a tourist attraction",
+            "visit tourist attractions"
+          ],
+          "example": "The ancient city of Samarkand has become one of Central Asia's most popular tourist attractions.",
+          "synonyms": [
+            "sight",
+            "place of interest"
+          ]
+        },
+        {
+          "word": "package holiday",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a holiday that is sold at one price and includes transport, accommodation and sometimes meals",
+          "uz": "tayyor sayohat paketi (yo'l, mehmonxona va ovqat birga sotiladigan)",
+          "collocations": [
+            "book a package holiday",
+            "cheap package holidays",
+            "the rise of the package holiday",
+            "go on a package holiday"
+          ],
+          "example": "The rise of cheap package holidays in the 1970s made foreign travel affordable for ordinary families.",
+          "synonyms": [
+            "package tour",
+            "all-inclusive trip"
+          ]
+        },
+        {
+          "word": "peak season",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the time of year when the largest number of tourists visit a place and prices are highest",
+          "uz": "mavsum avji (eng gavjum mavsum)",
+          "collocations": [
+            "during (the) peak season",
+            "peak season prices",
+            "outside peak season",
+            "the summer peak season"
+          ],
+          "example": "Hotel prices can double during the peak season, so many travellers prefer to visit in spring or autumn.",
+          "synonyms": [
+            "high season",
+            "busy season"
+          ]
+        },
+        {
+          "word": "local cuisine",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the traditional food and style of cooking of a particular area",
+          "uz": "mahalliy taomlar (oshxona)",
+          "collocations": [
+            "sample / try the local cuisine",
+            "authentic local cuisine",
+            "promote local cuisine",
+            "local cuisine and culture"
+          ],
+          "example": "Food tourism encourages visitors to sample the local cuisine, which supports small restaurants and farmers.",
+          "synonyms": [
+            "regional dishes",
+            "traditional food"
+          ]
+        },
+        {
+          "word": "budget airline",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an airline that offers cheap tickets by reducing services and extra comforts",
+          "uz": "arzon aviakompaniya (lowcoster)",
+          "collocations": [
+            "fly with a budget airline",
+            "the growth of budget airlines",
+            "budget airline routes",
+            "cheap budget airline tickets"
+          ],
+          "example": "The growth of budget airlines has made short city breaks affordable, but it has also increased aviation emissions.",
+          "synonyms": [
+            "low-cost carrier",
+            "no-frills airline"
+          ]
+        },
+        {
+          "word": "holidaymaker",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who is visiting a place on holiday",
+          "uz": "dam oluvchi (ta'tilda sayohat qilayotgan kishi)",
+          "collocations": [
+            "attract holidaymakers",
+            "foreign holidaymakers",
+            "crowds of holidaymakers",
+            "British holidaymakers"
+          ],
+          "example": "Coastal towns rely heavily on the money spent by holidaymakers during the summer months.",
+          "synonyms": [
+            "tourist",
+            "vacationer"
+          ]
+        },
+        {
+          "word": "off the beaten track",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "far away from the places that most tourists visit; remote and quiet",
+          "uz": "odatdagi sayyohlik yo'nalishlaridan chetda, kam boriladigan joyda",
+          "collocations": [
+            "travel off the beaten track",
+            "a village off the beaten track",
+            "get off the beaten track",
+            "destinations off the beaten track"
+          ],
+          "example": "Many younger travellers prefer to go off the beaten track rather than visit crowded, well-known resorts.",
+          "synonyms": [
+            "remote",
+            "out of the way"
+          ]
+        },
+        {
+          "word": "accommodation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a place where visitors can stay, such as a hotel, hostel or rented flat",
+          "uz": "turar joy (yashash joyi)",
+          "collocations": [
+            "tourist accommodation",
+            "affordable accommodation",
+            "provide accommodation",
+            "short-term rental accommodation"
+          ],
+          "example": "The spread of short-term rental accommodation has pushed up rents for local residents in many historic cities.",
+          "synonyms": [
+            "lodging",
+            "lodgings"
+          ]
+        },
+        {
+          "word": "tourism sector",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "all the businesses and activities connected with providing services for tourists",
+          "uz": "turizm sohasi (tarmog'i)",
+          "collocations": [
+            "the tourism sector",
+            "a thriving tourism sector",
+            "jobs in the tourism sector",
+            "develop the tourism sector"
+          ],
+          "example": "The government hopes that a thriving tourism sector will create jobs in rural areas.",
+          "synonyms": [
+            "tourism industry",
+            "travel industry"
+          ]
+        },
+        {
+          "word": "responsible tourism",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "travel that tries to limit harm to the environment and benefit local communities",
+          "uz": "mas'uliyatli turizm",
+          "collocations": [
+            "promote responsible tourism",
+            "principles of responsible tourism",
+            "a commitment to responsible tourism",
+            "responsible tourism practices"
+          ],
+          "example": "Responsible tourism encourages visitors to stay in locally owned guesthouses and respect local customs.",
+          "synonyms": [
+            "sustainable tourism",
+            "ethical travel"
+          ]
+        },
+        {
+          "word": "footfall",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the number of people who visit a place, such as a shop, attraction or town centre, in a given period",
+          "uz": "tashrif buyuruvchilar soni (oqimi)",
+          "collocations": [
+            "increase footfall",
+            "high footfall",
+            "a drop in footfall",
+            "footfall figures"
+          ],
+          "example": "Hosting international festivals can dramatically increase footfall in a city's historic centre.",
+          "synonyms": [
+            "visitor numbers",
+            "foot traffic"
+          ]
+        },
+        {
+          "word": "staycation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a holiday spent in your own country, or at home, instead of travelling abroad",
+          "uz": "o'z mamlakatida (yoki uyda) dam olish",
+          "collocations": [
+            "opt for a staycation",
+            "the rise of the staycation",
+            "a staycation boom",
+            "choose a staycation"
+          ],
+          "example": "Rising airfares have led many families to opt for a staycation, which has benefited domestic resorts.",
+          "synonyms": [
+            "domestic holiday",
+            "home holiday"
+          ]
+        },
+        {
+          "word": "long-haul",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "travelling or involving a very long distance, especially by plane",
+          "uz": "uzoq masofali (parvoz)",
+          "collocations": [
+            "long-haul flights",
+            "long-haul destinations",
+            "long-haul travel",
+            "long-haul tourists"
+          ],
+          "example": "A single long-haul flight can produce more carbon emissions than a year of driving for an average person.",
+          "synonyms": [
+            "long-distance",
+            "intercontinental"
+          ]
+        },
+        {
+          "word": "tourist trap",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a crowded place that attracts many tourists and charges them too much for poor-quality goods or services",
+          "uz": "sayyohlardan ortiqcha pul undiradigan gavjum joy",
+          "collocations": [
+            "a notorious tourist trap",
+            "avoid tourist traps",
+            "become a tourist trap",
+            "overpriced tourist traps"
+          ],
+          "example": "Once a quiet fishing village, the harbour has become an overpriced tourist trap full of souvenir shops.",
+          "synonyms": [
+            "rip-off",
+            "overpriced attraction"
+          ]
+        },
+        {
+          "word": "itinerary",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a detailed plan of a journey, showing the places to be visited and when",
+          "uz": "sayohat marshruti (rejasi)",
+          "collocations": [
+            "plan an itinerary",
+            "a detailed itinerary",
+            "a packed / busy itinerary",
+            "include something in the itinerary"
+          ],
+          "example": "Tour operators could spread visitors more evenly by including lesser-known towns in their itineraries.",
+          "synonyms": [
+            "travel plan",
+            "route"
+          ]
+        },
+        {
+          "word": "tourist tax",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a charge that visitors pay, usually per night of their stay, to fund local services",
+          "uz": "turistik soliq (sayyohlik yig'imi)",
+          "collocations": [
+            "introduce a tourist tax",
+            "impose a tourist tax",
+            "revenue from a tourist tax",
+            "a nightly tourist tax"
+          ],
+          "example": "Venice and Amsterdam have introduced a tourist tax to help pay for the cleaning and maintenance of public spaces.",
+          "synonyms": [
+            "visitor levy",
+            "city tax"
+          ]
+        },
+        {
+          "word": "wear and tear",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the damage that happens to something through normal and repeated use over time",
+          "uz": "eskirish, yeyilish (doimiy foydalanish natijasida)",
+          "collocations": [
+            "suffer wear and tear",
+            "normal wear and tear",
+            "the wear and tear caused by",
+            "reduce wear and tear on"
+          ],
+          "example": "Ancient monuments suffer considerable wear and tear from the millions of feet that walk through them every year.",
+          "synonyms": [
+            "deterioration",
+            "erosion"
+          ]
+        },
+        {
+          "word": "picturesque",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "(of a place) attractive and charming, especially in an old-fashioned or natural way",
+          "uz": "manzarali, go'zal",
+          "collocations": [
+            "a picturesque village",
+            "picturesque scenery",
+            "a picturesque setting",
+            "highly picturesque"
+          ],
+          "example": "Picturesque mountain villages have become so popular on social media that some now struggle with overcrowding.",
+          "synonyms": [
+            "scenic",
+            "charming"
+          ]
+        },
+        {
+          "word": "voluntourism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "travel in which tourists do voluntary work, often in developing countries, as part of their trip",
+          "uz": "volontyorlik turizmi (sayohat davomida ko'ngilli ish qilish)",
+          "collocations": [
+            "the voluntourism industry",
+            "the ethics of voluntourism",
+            "voluntourism projects",
+            "critics of voluntourism"
+          ],
+          "example": "Critics of voluntourism argue that short-term visitors may do more harm than good in orphanages and schools.",
+          "synonyms": [
+            "volunteer tourism",
+            "volunteer travel"
+          ]
+        },
+        {
+          "word": "tourist gaze",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the particular way tourists look at and judge places and people, often expecting them to match an idealised image",
+          "uz": "sayyoh nigohi (joylar va xalqqa sayyohning tayyor tasavvur orqali qarashi)",
+          "collocations": [
+            "the tourist gaze",
+            "shaped by the tourist gaze",
+            "under the tourist gaze",
+            "perform for the tourist gaze"
+          ],
+          "example": "Some indigenous communities feel pressure to perform traditions for the tourist gaze rather than for themselves.",
+          "synonyms": [
+            "visitor perspective",
+            "outsider's view"
+          ]
+        },
+        {
+          "word": "staged authenticity",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "cultural performances or places that are deliberately arranged to look traditional or genuine for tourists",
+          "uz": "sahnalashtirilgan haqiqiylik (sayyohlar uchun ataylab \"asl\" qilib ko'rsatilgan madaniyat)",
+          "collocations": [
+            "a form of staged authenticity",
+            "the concept of staged authenticity",
+            "examples of staged authenticity",
+            "offer staged authenticity"
+          ],
+          "example": "Traditional dances performed nightly in hotel lobbies are a clear example of staged authenticity.",
+          "synonyms": [
+            "manufactured tradition",
+            "contrived authenticity"
+          ]
+        },
+        {
+          "word": "Disneyfication",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process of turning a real place into a clean, simplified and commercial version designed to entertain tourists",
+          "uz": "disneylashtirish (haqiqiy joyni soxta, tijoriy ko'ngilochar ko'rinishga keltirish)",
+          "collocations": [
+            "the Disneyfication of",
+            "resist Disneyfication",
+            "a process of Disneyfication",
+            "cultural Disneyfication"
+          ],
+          "example": "Residents fear the Disneyfication of their old town as local shops are replaced by souvenir stalls and themed cafes.",
+          "synonyms": [
+            "sanitisation",
+            "commercialisation"
+          ]
+        },
+        {
+          "word": "ecologically fragile",
+          "pos": "adjective phrase",
+          "stage": 3,
+          "definition": "(of an environment) easily damaged by human activity and slow to recover",
+          "uz": "ekologik jihatdan nozik (zaif)",
+          "collocations": [
+            "ecologically fragile areas",
+            "ecologically fragile ecosystems",
+            "an ecologically fragile region",
+            "highly ecologically fragile"
+          ],
+          "example": "Visitor numbers should be strictly limited in ecologically fragile areas such as coral reefs and Antarctica.",
+          "synonyms": [
+            "environmentally sensitive",
+            "vulnerable"
+          ]
+        },
+        {
+          "word": "exoticise",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to present a people or culture as strange, mysterious and very different, often in a stereotyped way",
+          "uz": "ekzotik qilib (g'alati, sirli qilib) ko'rsatmoq",
+          "collocations": [
+            "exoticise local cultures",
+            "be exoticised by",
+            "tend to exoticise",
+            "exoticising images"
+          ],
+          "example": "Travel advertising often exoticises local cultures, reducing complex societies to colourful stereotypes.",
+          "synonyms": [
+            "romanticise",
+            "stereotype"
+          ]
+        },
+        {
+          "word": "enclave tourism",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "tourism in which visitors stay inside self-contained resorts and have little contact with the local community",
+          "uz": "anklav turizmi (sayyohlar yopiq kurort hududidan chiqmaydigan turizm)",
+          "collocations": [
+            "a form of enclave tourism",
+            "the rise of enclave tourism",
+            "all-inclusive enclave tourism",
+            "the effects of enclave tourism"
+          ],
+          "example": "Enclave tourism generates little income for local businesses because visitors rarely leave their all-inclusive resorts.",
+          "synonyms": [
+            "resort tourism",
+            "bubble tourism"
+          ]
+        },
+        {
+          "word": "dark tourism",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "travel to places associated with death, disaster or human suffering",
+          "uz": "\"qora turizm\" (o'lim, fojia va falokat bilan bog'liq joylarga sayohat)",
+          "collocations": [
+            "the ethics of dark tourism",
+            "a dark tourism destination",
+            "the growth of dark tourism",
+            "sites of dark tourism"
+          ],
+          "example": "Visits to former battlefields and disaster zones, known as dark tourism, raise difficult questions about respect for victims.",
+          "synonyms": [
+            "grief tourism",
+            "thanatourism"
+          ]
+        },
+        {
+          "word": "honeypot site",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a popular location that attracts very large numbers of visitors, putting pressure on the area",
+          "uz": "sayyohlar ommaviy to'planadigan mashhur joy",
+          "collocations": [
+            "a popular honeypot site",
+            "manage honeypot sites",
+            "pressure on honeypot sites",
+            "congestion at honeypot sites"
+          ],
+          "example": "National parks often concentrate facilities at a few honeypot sites to protect quieter areas from damage.",
+          "synonyms": [
+            "visitor hotspot",
+            "tourist magnet"
+          ]
+        },
+        {
+          "word": "hedonistic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "focused mainly on seeking pleasure and enjoyment",
+          "uz": "hedonistik (rohat-farog'atga berilgan)",
+          "collocations": [
+            "hedonistic tourism",
+            "a hedonistic lifestyle",
+            "hedonistic pursuits",
+            "purely hedonistic"
+          ],
+          "example": "Some resorts have tried to move away from hedonistic party tourism towards cultural and wellness holidays.",
+          "synonyms": [
+            "pleasure-seeking",
+            "self-indulgent"
+          ]
+        }
+      ]
+    }
+  ]
+}

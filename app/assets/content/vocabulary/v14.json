@@ -1,0 +1,2707 @@
+{
+  "topics": [
+    {
+      "id": "rd-medicine",
+      "title": "Medicine & the body",
+      "titleUz": "Tibbiyot va inson tanasi",
+      "category": "reading",
+      "words": [
+        {
+          "word": "diagnosis",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the process of identifying an illness or medical problem by examining the symptoms",
+          "uz": "tashxis (kasallikni aniqlash)",
+          "collocations": [
+            "an early diagnosis",
+            "make a diagnosis",
+            "receive a diagnosis",
+            "diagnosis and treatment"
+          ],
+          "example": "An early diagnosis greatly improves the chances that treatment for many types of cancer will succeed.",
+          "synonyms": [
+            "identification",
+            "detection"
+          ]
+        },
+        {
+          "word": "symptom",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a physical or mental change that shows a person may have a particular illness",
+          "uz": "alomat, (kasallik) belgisi",
+          "collocations": [
+            "develop symptoms",
+            "early symptoms",
+            "relieve the symptoms",
+            "a common symptom of"
+          ],
+          "example": "Fever and a persistent cough are common symptoms of a wide range of respiratory infections.",
+          "synonyms": [
+            "sign",
+            "indication"
+          ]
+        },
+        {
+          "word": "anatomy",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the scientific study of the structure of the body, or the structure of a particular body",
+          "uz": "anatomiya (tana tuzilishi)",
+          "collocations": [
+            "human anatomy",
+            "the anatomy of",
+            "comparative anatomy",
+            "study anatomy"
+          ],
+          "example": "Medical students have traditionally learnt human anatomy by dissecting bodies donated to science.",
+          "synonyms": [
+            "body structure"
+          ]
+        },
+        {
+          "word": "vaccine",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a substance, usually given by injection, that protects people against a particular disease",
+          "uz": "vaksina, emlash dorisi",
+          "collocations": [
+            "develop a vaccine",
+            "a vaccine against",
+            "administer a vaccine",
+            "vaccine trials"
+          ],
+          "example": "Smallpox was declared eradicated in 1980 after a worldwide campaign using a highly effective vaccine.",
+          "synonyms": [
+            "immunisation",
+            "inoculation"
+          ]
+        },
+        {
+          "word": "anaesthetic",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a drug that stops a person feeling pain, either in one part of the body or by making them unconscious",
+          "uz": "og'riqsizlantiruvchi dori, narkoz (anesteziya)",
+          "collocations": [
+            "a local anaesthetic",
+            "a general anaesthetic",
+            "under anaesthetic",
+            "administer an anaesthetic"
+          ],
+          "example": "Before anaesthetics were introduced in the 1840s, surgeons had to operate as quickly as possible on fully conscious patients.",
+          "synonyms": [
+            "painkiller",
+            "anaesthesia"
+          ]
+        },
+        {
+          "word": "organ",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a part of the body, such as the heart or liver, that has a particular function",
+          "uz": "(tana) a'zosi, organ",
+          "collocations": [
+            "vital organs",
+            "organ donation",
+            "organ failure",
+            "internal organs"
+          ],
+          "example": "The liver is the largest internal organ and plays a central role in removing toxins from the blood.",
+          "synonyms": [
+            "body part"
+          ]
+        },
+        {
+          "word": "clinical trial",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a carefully controlled test of a new drug or treatment on human volunteers",
+          "uz": "klinik sinov",
+          "collocations": [
+            "conduct a clinical trial",
+            "a large-scale clinical trial",
+            "take part in a clinical trial",
+            "the results of clinical trials"
+          ],
+          "example": "Before a new drug can be licensed, it must pass through several phases of clinical trials involving increasing numbers of volunteers.",
+          "synonyms": [
+            "medical trial",
+            "drug trial"
+          ]
+        },
+        {
+          "word": "contagious",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "(of a disease) able to spread from one person to another through contact or the air",
+          "uz": "yuqumli",
+          "collocations": [
+            "highly contagious",
+            "a contagious disease",
+            "remain contagious",
+            "the contagious period"
+          ],
+          "example": "Measles is one of the most contagious diseases known, spreading easily through the air in crowded places.",
+          "synonyms": [
+            "infectious",
+            "communicable"
+          ]
+        },
+        {
+          "word": "dose",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a measured amount of a medicine that is taken at one time",
+          "uz": "doza, (dori) miqdori",
+          "collocations": [
+            "a high dose",
+            "a single dose",
+            "the recommended dose",
+            "a second dose"
+          ],
+          "example": "Many vaccines require a second dose several weeks after the first in order to provide long-lasting protection.",
+          "synonyms": [
+            "dosage",
+            "measure"
+          ]
+        },
+        {
+          "word": "tissue",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a group of similar cells that together form a particular part of a plant or animal",
+          "uz": "to'qima",
+          "collocations": [
+            "muscle tissue",
+            "damaged tissue",
+            "tissue samples",
+            "living tissue"
+          ],
+          "example": "Doctors removed a small sample of tissue so that it could be examined under a microscope.",
+          "synonyms": [
+            "cellular material"
+          ]
+        },
+        {
+          "word": "antibiotic",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a medicine that kills bacteria or stops them from growing",
+          "uz": "antibiotik",
+          "collocations": [
+            "prescribe antibiotics",
+            "a course of antibiotics",
+            "resistant to antibiotics",
+            "antibiotic treatment"
+          ],
+          "example": "Antibiotics are useless against colds and flu, which are caused by viruses rather than bacteria.",
+          "synonyms": [
+            "antibacterial drug",
+            "antimicrobial"
+          ]
+        },
+        {
+          "word": "antibody",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a protein produced by the body to fight a particular virus, bacterium or other harmful substance",
+          "uz": "antitana (immunitet oqsili)",
+          "collocations": [
+            "produce antibodies",
+            "antibody levels",
+            "antibodies against",
+            "test for antibodies"
+          ],
+          "example": "A blood test can reveal whether a person has produced antibodies against a virus, showing that they were previously infected or vaccinated.",
+          "synonyms": [
+            "immunoglobulin"
+          ]
+        },
+        {
+          "word": "placebo",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a substance with no medical effect that is given to some people in a study so that their results can be compared with those taking a real drug",
+          "uz": "platsebo (ta'sirsiz, \"soxta\" dori)",
+          "collocations": [
+            "the placebo effect",
+            "receive a placebo",
+            "a placebo group",
+            "compared with a placebo"
+          ],
+          "example": "In the trial, half the patients received the new drug, while the other half were given a placebo.",
+          "synonyms": [
+            "dummy pill",
+            "sugar pill"
+          ]
+        },
+        {
+          "word": "respiratory",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to breathing or to the organs used for breathing, such as the lungs",
+          "uz": "nafas olish (tizimiga oid)",
+          "collocations": [
+            "respiratory infections",
+            "the respiratory system",
+            "respiratory disease",
+            "respiratory problems"
+          ],
+          "example": "Long-term exposure to air pollution has been linked to asthma and other respiratory diseases in children.",
+          "synonyms": [
+            "breathing-related",
+            "pulmonary"
+          ]
+        },
+        {
+          "word": "inflammation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a reaction of the body in which a part becomes red, swollen and painful, often because of injury or infection",
+          "uz": "yallig'lanish",
+          "collocations": [
+            "reduce inflammation",
+            "chronic inflammation",
+            "cause inflammation",
+            "inflammation of the joints"
+          ],
+          "example": "Ice is often applied to a sprained ankle to reduce swelling and inflammation during the first few days.",
+          "synonyms": [
+            "swelling",
+            "irritation"
+          ]
+        },
+        {
+          "word": "cardiovascular",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to the heart and the blood vessels",
+          "uz": "yurak-qon tomir (tizimiga oid)",
+          "collocations": [
+            "cardiovascular disease",
+            "the cardiovascular system",
+            "cardiovascular health",
+            "cardiovascular fitness"
+          ],
+          "example": "Regular aerobic exercise strengthens the heart and lowers the risk of cardiovascular disease.",
+          "synonyms": [
+            "circulatory",
+            "heart-related"
+          ]
+        },
+        {
+          "word": "hormone",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a chemical made in the body that travels in the blood and controls processes such as growth and mood",
+          "uz": "gormon",
+          "collocations": [
+            "hormone levels",
+            "growth hormone",
+            "stress hormones",
+            "release a hormone"
+          ],
+          "example": "Under pressure, the body releases stress hormones such as cortisol, which raise the level of sugar in the blood.",
+          "synonyms": [
+            "chemical messenger"
+          ]
+        },
+        {
+          "word": "transplant",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a medical operation in which a damaged organ is replaced with a healthy one from another person",
+          "uz": "transplantatsiya, a'zo ko'chirib o'tkazish",
+          "collocations": [
+            "a kidney transplant",
+            "an organ transplant",
+            "a transplant patient",
+            "undergo a transplant"
+          ],
+          "example": "Transplant patients usually need to take drugs for the rest of their lives to stop their immune system from rejecting the new organ.",
+          "synonyms": [
+            "graft",
+            "transplantation"
+          ]
+        },
+        {
+          "word": "relapse",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the return of an illness after a period of improvement",
+          "uz": "(kasallikning) qaytalanishi, qayta xuruj",
+          "collocations": [
+            "suffer a relapse",
+            "the risk of relapse",
+            "prevent relapse",
+            "relapse rates"
+          ],
+          "example": "Patients who stop taking their medication too early face a much higher risk of relapse.",
+          "synonyms": [
+            "recurrence",
+            "setback"
+          ]
+        },
+        {
+          "word": "neurological",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to the nerves, the brain and the spinal cord",
+          "uz": "nevrologik, asab tizimiga oid",
+          "collocations": [
+            "neurological disorders",
+            "neurological damage",
+            "neurological conditions",
+            "neurological symptoms"
+          ],
+          "example": "Parkinson's disease is a neurological disorder that gradually affects movement, causing tremors and stiffness.",
+          "synonyms": [
+            "neural",
+            "nervous"
+          ]
+        },
+        {
+          "word": "remission",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a period during which a serious illness, such as cancer, becomes less severe or its signs disappear",
+          "uz": "remissiya (kasallikning vaqtincha susayishi)",
+          "collocations": [
+            "in remission",
+            "go into remission",
+            "complete remission",
+            "long-term remission"
+          ],
+          "example": "After several months of treatment, her cancer went into remission, although doctors continued to monitor her closely.",
+          "synonyms": [
+            "recovery",
+            "abatement"
+          ]
+        },
+        {
+          "word": "carcinogenic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "likely to cause cancer",
+          "uz": "kanserogen, saraton keltirib chiqaruvchi",
+          "collocations": [
+            "carcinogenic substances",
+            "known to be carcinogenic",
+            "potentially carcinogenic",
+            "carcinogenic chemicals"
+          ],
+          "example": "Asbestos was widely used in buildings until it was shown to be carcinogenic when its fibres are breathed in.",
+          "synonyms": [
+            "cancer-causing"
+          ]
+        },
+        {
+          "word": "prognosis",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a doctor's judgement about how a disease is likely to develop and whether the patient will recover",
+          "uz": "prognoz (kasallik kechishi haqidagi bashorat)",
+          "collocations": [
+            "a good / poor prognosis",
+            "the long-term prognosis",
+            "improve the prognosis",
+            "the prognosis for patients"
+          ],
+          "example": "Thanks to improved treatment, the prognosis for children with the most common form of leukaemia is far better than it was fifty years ago.",
+          "synonyms": [
+            "outlook",
+            "forecast"
+          ]
+        },
+        {
+          "word": "congenital",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of a disease or physical condition) present from birth",
+          "uz": "tug'ma",
+          "collocations": [
+            "congenital heart defects",
+            "a congenital condition",
+            "congenital abnormalities",
+            "a congenital disorder"
+          ],
+          "example": "Some congenital heart defects can now be detected by ultrasound scans before a baby is born.",
+          "synonyms": [
+            "inborn",
+            "innate"
+          ]
+        },
+        {
+          "word": "degenerative",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of a disease) causing part of the body to become gradually weaker and work less well over time",
+          "uz": "degenerativ, asta-sekin yomonlashib boruvchi",
+          "collocations": [
+            "a degenerative disease",
+            "degenerative conditions",
+            "progressive and degenerative",
+            "degenerative changes"
+          ],
+          "example": "Alzheimer's is a degenerative disease in which nerve cells in the brain are gradually lost.",
+          "synonyms": [
+            "progressive",
+            "deteriorating"
+          ]
+        },
+        {
+          "word": "palliative",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relieving pain and other symptoms without curing the underlying illness",
+          "uz": "palliativ (og'riqni yengillatuvchi, lekin davolamaydigan)",
+          "collocations": [
+            "palliative care",
+            "palliative treatment",
+            "palliative medicine",
+            "purely palliative"
+          ],
+          "example": "Palliative care focuses on easing pain and improving quality of life for patients whose illness cannot be cured.",
+          "synonyms": [
+            "pain-relieving",
+            "soothing"
+          ]
+        },
+        {
+          "word": "homeostasis",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process by which the body keeps its internal conditions, such as temperature, stable",
+          "uz": "gomeostaz (organizm ichki muhitining barqarorligi)",
+          "collocations": [
+            "maintain homeostasis",
+            "disrupt homeostasis",
+            "a state of homeostasis",
+            "restore homeostasis"
+          ],
+          "example": "Sweating is one of the ways in which the body maintains homeostasis, keeping its core temperature at around 37°C.",
+          "synonyms": [
+            "equilibrium",
+            "internal balance"
+          ]
+        },
+        {
+          "word": "epidemiology",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the scientific study of how often diseases occur in different groups of people and why",
+          "uz": "epidemiologiya (kasalliklar tarqalishini o'rganuvchi fan)",
+          "collocations": [
+            "the epidemiology of",
+            "the field of epidemiology",
+            "epidemiological studies",
+            "epidemiological data"
+          ],
+          "example": "Early work in epidemiology established the link between smoking and lung cancer by comparing large groups of smokers and non-smokers.",
+          "synonyms": [
+            "population health science"
+          ]
+        },
+        {
+          "word": "benign",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of a tumour or growth) not cancerous and not likely to spread",
+          "uz": "xavfsiz, yaxshi sifatli (saraton bo'lmagan o'sma haqida)",
+          "collocations": [
+            "a benign tumour",
+            "a benign growth",
+            "turn out to be benign",
+            "largely benign"
+          ],
+          "example": "Fortunately, the biopsy showed that the lump was benign and would not spread to other parts of the body.",
+          "synonyms": [
+            "non-cancerous",
+            "harmless"
+          ]
+        },
+        {
+          "word": "aetiology",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the cause or set of causes of a disease, or the scientific study of these causes",
+          "uz": "etiologiya (kasallik sabablari)",
+          "collocations": [
+            "the aetiology of",
+            "of unknown aetiology",
+            "a complex aetiology",
+            "a viral aetiology"
+          ],
+          "example": "The aetiology of many autoimmune disorders remains unclear, although both genetic and environmental factors appear to be involved.",
+          "synonyms": [
+            "cause",
+            "origin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-language",
+      "title": "Language & linguistics",
+      "titleUz": "Til va tilshunoslik",
+      "category": "reading",
+      "words": [
+        {
+          "word": "dialect",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a form of a language spoken in a particular region or by a particular group, with some of its own words and grammar",
+          "uz": "sheva, dialekt",
+          "collocations": [
+            "a regional dialect",
+            "speak a dialect",
+            "local dialects",
+            "a dialect of"
+          ],
+          "example": "Linguists often find it difficult to say exactly where a dialect ends and a separate language begins.",
+          "synonyms": [
+            "variety",
+            "patois"
+          ]
+        },
+        {
+          "word": "bilingual",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "able to speak two languages equally or almost equally well",
+          "uz": "ikki tilli, ikki tilda erkin gapiradigan",
+          "collocations": [
+            "bilingual children",
+            "fully bilingual",
+            "bilingual education",
+            "grow up bilingual"
+          ],
+          "example": "Some studies suggest that children who grow up bilingual are better at switching between tasks, although the evidence is mixed.",
+          "synonyms": [
+            "fluent in two languages"
+          ]
+        },
+        {
+          "word": "accent",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a way of pronouncing a language that shows which country, region or social group a person comes from",
+          "uz": "talaffuz uslubi, aksent",
+          "collocations": [
+            "a strong / regional accent",
+            "speak with an accent",
+            "a foreign accent",
+            "lose an accent"
+          ],
+          "example": "Adults who learn a new language usually keep a noticeable accent, whereas young children tend to acquire native-like pronunciation.",
+          "synonyms": [
+            "pronunciation",
+            "manner of speaking"
+          ]
+        },
+        {
+          "word": "native speaker",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a person who has spoken a particular language since early childhood",
+          "uz": "(tilni) ona tili sifatida gapiruvchi, til sohibi",
+          "collocations": [
+            "a native speaker of",
+            "non-native speakers",
+            "native-speaker intuition",
+            "sound like a native speaker"
+          ],
+          "example": "Mandarin Chinese has more native speakers than any other language, although English is more widely spoken once second-language users are included.",
+          "synonyms": [
+            "first-language speaker"
+          ]
+        },
+        {
+          "word": "fluency",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the ability to speak or write a language easily, smoothly and accurately",
+          "uz": "(tilda) ravonlik, erkin gapira olish",
+          "collocations": [
+            "fluency in",
+            "achieve fluency",
+            "native-like fluency",
+            "fluency and accuracy"
+          ],
+          "example": "Achieving fluency in a second language typically takes years of regular exposure and practice.",
+          "synonyms": [
+            "proficiency",
+            "command"
+          ]
+        },
+        {
+          "word": "language acquisition",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the process by which people, especially young children, learn a language",
+          "uz": "tilni o'zlashtirish",
+          "collocations": [
+            "first language acquisition",
+            "second language acquisition",
+            "the process of language acquisition",
+            "theories of language acquisition"
+          ],
+          "example": "Children around the world appear to pass through similar stages of language acquisition, from babbling to single words and then short phrases.",
+          "synonyms": [
+            "language learning"
+          ]
+        },
+        {
+          "word": "pronunciation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the way in which a word or a language is spoken",
+          "uz": "talaffuz",
+          "collocations": [
+            "correct pronunciation",
+            "the pronunciation of",
+            "improve your pronunciation",
+            "differences in pronunciation"
+          ],
+          "example": "English spelling often gives little guide to pronunciation, as pairs of words such as 'though' and 'tough' show.",
+          "synonyms": [
+            "articulation",
+            "enunciation"
+          ]
+        },
+        {
+          "word": "sign language",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a language that uses hand movements, facial expressions and body position instead of spoken words",
+          "uz": "imo-ishora tili",
+          "collocations": [
+            "use sign language",
+            "British Sign Language",
+            "communicate in sign language",
+            "learn sign language"
+          ],
+          "example": "Sign languages are not simply sets of gestures; they have their own grammar and differ from one country to another.",
+          "synonyms": [
+            "signing"
+          ]
+        },
+        {
+          "word": "writing system",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a set of symbols, such as an alphabet, used to represent a language in written form",
+          "uz": "yozuv tizimi",
+          "collocations": [
+            "develop a writing system",
+            "an alphabetic writing system",
+            "the earliest writing systems",
+            "adopt a writing system"
+          ],
+          "example": "Over the past hundred years, Uzbek has been written in three different writing systems: Arabic, Latin and Cyrillic script.",
+          "synonyms": [
+            "script",
+            "alphabet"
+          ]
+        },
+        {
+          "word": "grammatical",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "relating to grammar, or following the rules of grammar",
+          "uz": "grammatik; grammatik jihatdan to'g'ri",
+          "collocations": [
+            "grammatical structures",
+            "grammatical errors",
+            "grammatical rules",
+            "grammatically correct"
+          ],
+          "example": "Every human language has grammatical rules, including those that have never been written down.",
+          "synonyms": [
+            "syntactic",
+            "correct"
+          ]
+        },
+        {
+          "word": "loanword",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a word taken from one language and used in another",
+          "uz": "o'zlashma so'z (boshqa tildan olingan so'z)",
+          "collocations": [
+            "a loanword from",
+            "Arabic loanwords",
+            "English loanwords",
+            "adopt loanwords"
+          ],
+          "example": "Uzbek contains many loanwords from Arabic and Persian, such as 'kitob' (book) and 'daraxt' (tree).",
+          "synonyms": [
+            "borrowing",
+            "borrowed word"
+          ]
+        },
+        {
+          "word": "syntax",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the rules for arranging words into phrases and sentences in a language",
+          "uz": "sintaksis (gap tuzilishi qoidalari)",
+          "collocations": [
+            "complex syntax",
+            "the rules of syntax",
+            "syntax and vocabulary",
+            "the syntax of"
+          ],
+          "example": "English syntax generally places the verb before the object, whereas in Uzbek the verb usually comes at the end of the sentence.",
+          "synonyms": [
+            "sentence structure",
+            "word order"
+          ]
+        },
+        {
+          "word": "linguist",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a person who studies languages and how they work",
+          "uz": "tilshunos",
+          "collocations": [
+            "a field linguist",
+            "linguists argue",
+            "a computational linguist",
+            "historical linguists"
+          ],
+          "example": "Historical linguists compare related languages in order to reconstruct the words their common ancestor probably used.",
+          "synonyms": [
+            "philologist",
+            "language scientist"
+          ]
+        },
+        {
+          "word": "vernacular",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the ordinary language spoken by people in a particular place, rather than a formal, literary or official language",
+          "uz": "xalq tili, mahalliy so'zlashuv tili",
+          "collocations": [
+            "in the vernacular",
+            "the local vernacular",
+            "vernacular literature",
+            "the vernacular of"
+          ],
+          "example": "When books began to be printed in the vernacular rather than in Latin, reading spread to a much wider section of European society.",
+          "synonyms": [
+            "everyday language",
+            "local language"
+          ]
+        },
+        {
+          "word": "lingua franca",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a language used for communication between people whose first languages are different",
+          "uz": "umumiy muloqot tili, vositachi til",
+          "collocations": [
+            "a global lingua franca",
+            "serve as a lingua franca",
+            "the lingua franca of",
+            "a regional lingua franca"
+          ],
+          "example": "English now serves as the lingua franca of international science, and most research papers are published in it.",
+          "synonyms": [
+            "common language",
+            "bridge language"
+          ]
+        },
+        {
+          "word": "monolingual",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "speaking or using only one language",
+          "uz": "bir tilli, faqat bitta tilda gapiradigan",
+          "collocations": [
+            "monolingual speakers",
+            "a monolingual society",
+            "largely monolingual",
+            "a monolingual dictionary"
+          ],
+          "example": "Contrary to popular belief, monolingual speakers are probably a minority of the world's population.",
+          "synonyms": [
+            "unilingual"
+          ]
+        },
+        {
+          "word": "etymology",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the origin and history of a word and of how its meaning has changed",
+          "uz": "etimologiya (so'zning kelib chiqishi)",
+          "collocations": [
+            "the etymology of",
+            "an uncertain etymology",
+            "folk etymology",
+            "trace the etymology"
+          ],
+          "example": "The etymology of 'salary' is usually traced to the Latin word for salt, although the popular story that Roman soldiers were paid in salt is disputed.",
+          "synonyms": [
+            "word origin",
+            "derivation"
+          ]
+        },
+        {
+          "word": "inflection",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a change in the form of a word, usually its ending, to show grammatical features such as tense or number",
+          "uz": "(so'zning) shakl o'zgarishi, qo'shimcha olishi",
+          "collocations": [
+            "verb inflections",
+            "rich inflection",
+            "grammatical inflection",
+            "inflectional endings"
+          ],
+          "example": "English has lost most of the inflections found in Old English and relies instead on word order to show meaning.",
+          "synonyms": [
+            "word ending",
+            "suffix"
+          ]
+        },
+        {
+          "word": "phonetic",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to the sounds of human speech",
+          "uz": "fonetik, nutq tovushlariga oid",
+          "collocations": [
+            "the phonetic alphabet",
+            "phonetic transcription",
+            "phonetic spelling",
+            "phonetic differences"
+          ],
+          "example": "Many dictionaries use a phonetic alphabet to show exactly how each word should be pronounced.",
+          "synonyms": [
+            "sound-based",
+            "phonic"
+          ]
+        },
+        {
+          "word": "connotation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "an idea or feeling that a word suggests in addition to its basic meaning",
+          "uz": "qo'shimcha ma'no, ma'no ottenkasi (konnotatsiya)",
+          "collocations": [
+            "negative connotations",
+            "positive connotations",
+            "carry connotations of",
+            "political connotations"
+          ],
+          "example": "The words 'slim' and 'skinny' have similar meanings, but 'skinny' often carries more negative connotations.",
+          "synonyms": [
+            "overtone",
+            "association"
+          ]
+        },
+        {
+          "word": "morphology",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the study of how words are formed from smaller units of meaning, or the structure of words in a language",
+          "uz": "morfologiya (so'z tuzilishi)",
+          "collocations": [
+            "the morphology of",
+            "complex morphology",
+            "a rich morphology",
+            "morphology and syntax"
+          ],
+          "example": "Turkic languages such as Uzbek have a rich morphology, building long words by adding a series of suffixes to a root.",
+          "synonyms": [
+            "word structure",
+            "word formation"
+          ]
+        },
+        {
+          "word": "semantics",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the study of meaning in language, or the meaning of a particular word or sentence",
+          "uz": "semantika (ma'no, ma'noshunoslik)",
+          "collocations": [
+            "lexical semantics",
+            "the semantics of",
+            "semantic change",
+            "a question of semantics"
+          ],
+          "example": "Disagreements about whether a virus is 'alive' are partly a matter of semantics, since they depend on how life is defined.",
+          "synonyms": [
+            "meaning",
+            "sense"
+          ]
+        },
+        {
+          "word": "pragmatics",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the study of how the context and situation affect the meaning of what people say",
+          "uz": "pragmatika (kontekstga bog'liq ma'no)",
+          "collocations": [
+            "the pragmatics of politeness",
+            "pragmatics and semantics",
+            "cross-cultural pragmatics",
+            "the study of pragmatics"
+          ],
+          "example": "Pragmatics explains why 'Can you pass the salt?' is understood as a polite request rather than a question about ability.",
+          "synonyms": [
+            "contextual meaning"
+          ]
+        },
+        {
+          "word": "orthography",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the system of spelling used in a language",
+          "uz": "imlo, orfografiya",
+          "collocations": [
+            "standard orthography",
+            "reform the orthography",
+            "a transparent orthography",
+            "English orthography"
+          ],
+          "example": "Finnish has a highly transparent orthography, so children can usually spell correctly any word they can say.",
+          "synonyms": [
+            "spelling system",
+            "spelling"
+          ]
+        },
+        {
+          "word": "lexicon",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "all the words of a language, or all the words that a particular person knows",
+          "uz": "leksika, lug'at boyligi",
+          "collocations": [
+            "the mental lexicon",
+            "enter the lexicon",
+            "the English lexicon",
+            "expand the lexicon"
+          ],
+          "example": "Words such as 'selfie' entered the lexicon remarkably quickly once social media became widespread.",
+          "synonyms": [
+            "vocabulary",
+            "word stock"
+          ]
+        },
+        {
+          "word": "phoneme",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "one of the smallest units of sound that can make one word different from another",
+          "uz": "fonema (ma'no farqlovchi eng kichik tovush birligi)",
+          "collocations": [
+            "distinguish phonemes",
+            "the phonemes of English",
+            "a set of phonemes",
+            "phonemic awareness"
+          ],
+          "example": "Japanese speakers often find the English phonemes 'r' and 'l' hard to tell apart because their own language does not separate them.",
+          "synonyms": [
+            "speech sound",
+            "sound unit"
+          ]
+        },
+        {
+          "word": "cognate",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a word that has the same origin as a word in another language",
+          "uz": "o'zakdosh so'z (qardosh tillardagi kelib chiqishi bir so'z)",
+          "collocations": [
+            "cognates in",
+            "a cognate of",
+            "false cognates",
+            "identify cognates"
+          ],
+          "example": "English 'night', German 'Nacht' and Latin 'nox' are cognates, all descending from a single ancestral word.",
+          "synonyms": [
+            "related word"
+          ]
+        },
+        {
+          "word": "pidgin",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a simplified language that develops when speakers of different languages need to communicate, and which nobody speaks as a first language",
+          "uz": "pijin (aralash, soddalashgan muloqot tili)",
+          "collocations": [
+            "a trade pidgin",
+            "a pidgin language",
+            "pidgin English",
+            "develop into a pidgin"
+          ],
+          "example": "A pidgin often emerges in ports and trading posts, combining a limited vocabulary from one language with very simple grammar.",
+          "synonyms": [
+            "contact language",
+            "trade language"
+          ]
+        },
+        {
+          "word": "creole",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a language that develops from a pidgin and becomes the first language of a community",
+          "uz": "kreol tili (pijindan rivojlanib, ona tiliga aylangan til)",
+          "collocations": [
+            "a creole language",
+            "a French-based creole",
+            "speakers of creole",
+            "a creole develops"
+          ],
+          "example": "When children grow up speaking a pidgin as their first language, it tends to expand into a fully developed creole with complex grammar.",
+          "synonyms": [
+            "creolised language"
+          ]
+        },
+        {
+          "word": "linguistic relativity",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the idea that the language a person speaks influences how they think about and perceive the world",
+          "uz": "lingvistik nisbiylik (til tafakkurga ta'sir qiladi degan g'oya)",
+          "collocations": [
+            "the theory of linguistic relativity",
+            "evidence for linguistic relativity",
+            "a weak version of linguistic relativity",
+            "linguistic relativity suggests"
+          ],
+          "example": "Supporters of linguistic relativity point to experiments showing that speakers of languages with more colour terms distinguish certain shades slightly faster.",
+          "synonyms": [
+            "the Sapir-Whorf hypothesis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-arts",
+      "title": "Art, design & architecture",
+      "titleUz": "San'at, dizayn va arxitektura",
+      "category": "reading",
+      "words": [
+        {
+          "word": "masterpiece",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an outstanding work of art, or the best piece of work that an artist has produced",
+          "uz": "shoh asar, durdona",
+          "collocations": [
+            "a masterpiece of",
+            "an architectural masterpiece",
+            "be regarded as a masterpiece",
+            "a literary masterpiece"
+          ],
+          "example": "The Registan in Samarkand is widely regarded as a masterpiece of Islamic architecture.",
+          "synonyms": [
+            "masterwork",
+            "work of genius"
+          ]
+        },
+        {
+          "word": "exhibition",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a public display of works of art or other objects",
+          "uz": "ko'rgazma",
+          "collocations": [
+            "hold / stage an exhibition",
+            "a touring exhibition",
+            "a major exhibition",
+            "exhibition space"
+          ],
+          "example": "The gallery staged a major exhibition of early photography, bringing together prints from collections around the world.",
+          "synonyms": [
+            "show",
+            "display"
+          ]
+        },
+        {
+          "word": "sculpture",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a work of art made by carving or shaping stone, wood, metal or clay, or the art of making such works",
+          "uz": "haykal; haykaltaroshlik",
+          "collocations": [
+            "a bronze sculpture",
+            "marble sculpture",
+            "public sculpture",
+            "a sculpture garden"
+          ],
+          "example": "Ancient Greek marble sculptures, now admired for their white surfaces, were originally painted in bright colours.",
+          "synonyms": [
+            "statue",
+            "carving"
+          ]
+        },
+        {
+          "word": "portrait",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a painting, drawing or photograph of a person, often showing only the head and shoulders",
+          "uz": "portret",
+          "collocations": [
+            "paint a portrait",
+            "a self-portrait",
+            "a portrait of",
+            "a portrait painter"
+          ],
+          "example": "Before photography became widespread, wealthy families commissioned portraits to record their status and appearance.",
+          "synonyms": [
+            "likeness",
+            "depiction"
+          ]
+        },
+        {
+          "word": "mosaic",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a picture or pattern made by fitting together small pieces of coloured stone, glass or tile",
+          "uz": "mozaika",
+          "collocations": [
+            "a Roman mosaic",
+            "mosaic floors",
+            "a glass mosaic",
+            "intricate mosaics"
+          ],
+          "example": "Archaeologists uncovered a Roman villa whose floors were decorated with intricate mosaics showing hunting scenes.",
+          "synonyms": [
+            "tilework",
+            "inlay"
+          ]
+        },
+        {
+          "word": "craftsmanship",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the skill with which something is made by hand, or the quality that results from this skill",
+          "uz": "hunarmandlik mahorati, ustalik",
+          "collocations": [
+            "fine craftsmanship",
+            "the quality of craftsmanship",
+            "traditional craftsmanship",
+            "a fine example of craftsmanship"
+          ],
+          "example": "The carved wooden doors and columns of Khiva are admired for the extraordinary craftsmanship of their geometric and floral patterns.",
+          "synonyms": [
+            "artistry",
+            "workmanship"
+          ]
+        },
+        {
+          "word": "commission",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to formally ask an artist, architect or writer to produce a particular piece of work, usually for payment",
+          "uz": "(san'at asari yoki loyihani) buyurtma bermoq",
+          "collocations": [
+            "commission a painting",
+            "commissioned by",
+            "commission an architect",
+            "specially commissioned"
+          ],
+          "example": "The city council commissioned a leading architect to design a new public library on the waterfront.",
+          "synonyms": [
+            "order",
+            "engage"
+          ]
+        },
+        {
+          "word": "restoration",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the work of repairing an old building or work of art so that it looks as it did originally",
+          "uz": "restavratsiya, qayta tiklash",
+          "collocations": [
+            "restoration work",
+            "undergo restoration",
+            "careful restoration",
+            "a restoration project"
+          ],
+          "example": "The cathedral reopened after years of restoration that removed centuries of soot from its stone walls.",
+          "synonyms": [
+            "renovation",
+            "repair"
+          ]
+        },
+        {
+          "word": "contemporary",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "belonging to the present time; also, living or happening at the same time as something else",
+          "uz": "zamonaviy; zamondosh",
+          "collocations": [
+            "contemporary art",
+            "contemporary architecture",
+            "contemporary accounts",
+            "contemporary artists"
+          ],
+          "example": "Contemporary accounts suggest that many critics were shocked when the first Impressionist paintings were exhibited.",
+          "synonyms": [
+            "modern",
+            "current"
+          ]
+        },
+        {
+          "word": "blueprint",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a detailed technical drawing of a building or machine; also, a plan for achieving something",
+          "uz": "chizma, texnik loyiha; reja",
+          "collocations": [
+            "a blueprint for",
+            "detailed blueprints",
+            "draw up a blueprint",
+            "architectural blueprints"
+          ],
+          "example": "The architect's original blueprints show that the tower was designed to be twice as tall as the version eventually built.",
+          "synonyms": [
+            "plan",
+            "design"
+          ]
+        },
+        {
+          "word": "aesthetic",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to beauty and to the enjoyment or study of beauty",
+          "uz": "estetik, go'zallikka oid",
+          "collocations": [
+            "aesthetic appeal",
+            "aesthetic value",
+            "aesthetic qualities",
+            "purely aesthetic"
+          ],
+          "example": "Modern architects try to balance aesthetic appeal with energy efficiency and cost.",
+          "synonyms": [
+            "artistic",
+            "visual"
+          ]
+        },
+        {
+          "word": "facade",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the front of a building, especially a large or impressive one",
+          "uz": "fasad, binoning old tomoni",
+          "collocations": [
+            "the front facade",
+            "an ornate facade",
+            "a glass facade",
+            "restore the facade"
+          ],
+          "example": "The museum's glass facade allows natural light to flood the galleries and reduces the need for artificial lighting.",
+          "synonyms": [
+            "frontage",
+            "exterior"
+          ]
+        },
+        {
+          "word": "ornate",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "decorated with a lot of complicated patterns or details",
+          "uz": "naqshinkor, serbezak",
+          "collocations": [
+            "ornate carvings",
+            "an ornate ceiling",
+            "highly ornate",
+            "ornate decoration"
+          ],
+          "example": "Baroque churches are known for their ornate interiors, filled with gilded carvings and painted ceilings.",
+          "synonyms": [
+            "elaborate",
+            "decorative"
+          ]
+        },
+        {
+          "word": "symmetry",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the quality of having two halves or parts that match each other exactly",
+          "uz": "simmetriya, mutanosiblik",
+          "collocations": [
+            "perfect symmetry",
+            "bilateral symmetry",
+            "a sense of symmetry",
+            "symmetry and proportion"
+          ],
+          "example": "The Taj Mahal is famous for its almost perfect symmetry, broken mainly by the position of Shah Jahan's tomb inside.",
+          "synonyms": [
+            "balance",
+            "regularity"
+          ]
+        },
+        {
+          "word": "minimalist",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "using very few, simple elements and avoiding decoration",
+          "uz": "minimalistik (oddiy, ortiqcha bezaksiz)",
+          "collocations": [
+            "minimalist design",
+            "a minimalist style",
+            "minimalist interiors",
+            "a minimalist approach"
+          ],
+          "example": "Minimalist design favours clean lines, open spaces and a limited range of materials.",
+          "synonyms": [
+            "pared-down",
+            "simple"
+          ]
+        },
+        {
+          "word": "motif",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a pattern, shape or idea that is repeated in a work of art or design",
+          "uz": "motiv, takrorlanuvchi naqsh",
+          "collocations": [
+            "a recurring motif",
+            "floral motifs",
+            "a central motif",
+            "a decorative motif"
+          ],
+          "example": "The pomegranate is a recurring motif in Central Asian embroidery, where it often symbolises fertility.",
+          "synonyms": [
+            "pattern",
+            "theme"
+          ]
+        },
+        {
+          "word": "patron",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a person who gives money and support to artists, writers or musicians",
+          "uz": "homiy (san'at homiysi)",
+          "collocations": [
+            "a wealthy patron",
+            "a patron of the arts",
+            "royal patrons",
+            "a generous patron"
+          ],
+          "example": "During the Renaissance, wealthy families such as the Medici acted as patrons of painters, sculptors and architects.",
+          "synonyms": [
+            "sponsor",
+            "benefactor"
+          ]
+        },
+        {
+          "word": "pigment",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a substance that gives colour to paint, ink or living tissue",
+          "uz": "pigment, bo'yoq moddasi",
+          "collocations": [
+            "natural pigments",
+            "mineral pigments",
+            "grind pigments",
+            "pigment in the skin"
+          ],
+          "example": "The blue pigment ultramarine was made from ground lapis lazuli and was at times more valuable than gold.",
+          "synonyms": [
+            "colouring",
+            "dye"
+          ]
+        },
+        {
+          "word": "artisan",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a person who makes things skilfully by hand",
+          "uz": "hunarmand, usta",
+          "collocations": [
+            "skilled artisans",
+            "local artisans",
+            "artisan workshops",
+            "traditional artisans"
+          ],
+          "example": "Skilled artisans in Rishtan have produced distinctive blue-glazed ceramics for centuries.",
+          "synonyms": [
+            "craftsman",
+            "craftsperson"
+          ]
+        },
+        {
+          "word": "fresco",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a painting made on a wall or ceiling while the plaster is still wet",
+          "uz": "freska (ho'l suvoqqa ishlangan devoriy rasm)",
+          "collocations": [
+            "a fresco of",
+            "ceiling frescoes",
+            "medieval frescoes",
+            "paint a fresco"
+          ],
+          "example": "Michelangelo painted the ceiling of the Sistine Chapel in fresco, applying pigment to fresh plaster one section at a time.",
+          "synonyms": [
+            "mural",
+            "wall painting"
+          ]
+        },
+        {
+          "word": "avant-garde",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of art, music or design) new, experimental and ahead of its time",
+          "uz": "avangard (yangi, tajribaviy san'at yo'nalishi)",
+          "collocations": [
+            "avant-garde artists",
+            "the avant-garde movement",
+            "avant-garde design",
+            "avant-garde ideas"
+          ],
+          "example": "Works that were dismissed as avant-garde experiments in the early twentieth century now hang in the world's major galleries.",
+          "synonyms": [
+            "experimental",
+            "innovative"
+          ]
+        },
+        {
+          "word": "juxtaposition",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the act of placing two contrasting things side by side, often to create a particular effect",
+          "uz": "yonma-yon qo'yish (qarama-qarshilikni ko'rsatish uchun)",
+          "collocations": [
+            "the juxtaposition of",
+            "a striking juxtaposition",
+            "an unexpected juxtaposition",
+            "a deliberate juxtaposition"
+          ],
+          "example": "The building's appeal lies in the juxtaposition of a restored medieval wall with a modern glass extension.",
+          "synonyms": [
+            "contrast",
+            "side-by-side placement"
+          ]
+        },
+        {
+          "word": "figurative",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of art) showing people, animals or objects in a recognisable way rather than in an abstract style",
+          "uz": "figurativ, tasviriy (narsalarni tanib bo'ladigan tarzda tasvirlovchi)",
+          "collocations": [
+            "figurative art",
+            "figurative painting",
+            "a figurative sculptor",
+            "a return to figurative work"
+          ],
+          "example": "After decades in which abstract work dominated, many young painters have returned to figurative art.",
+          "synonyms": [
+            "representational",
+            "realistic"
+          ]
+        },
+        {
+          "word": "patina",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a thin layer, often green or brown, that forms on the surface of metal, wood or stone as it ages",
+          "uz": "patina (vaqt o'tishi bilan metall yoki tosh yuzasida hosil bo'ladigan yupqa qatlam)",
+          "collocations": [
+            "a green patina",
+            "the patina of age",
+            "develop a patina",
+            "a patina of"
+          ],
+          "example": "The Statue of Liberty was originally the colour of bright copper, but it gradually developed the green patina it is famous for today.",
+          "synonyms": [
+            "sheen",
+            "film"
+          ]
+        },
+        {
+          "word": "pastiche",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a work of art that imitates the style of another artist or period",
+          "uz": "pastish (boshqa uslubga taqlid qilib yaratilgan asar)",
+          "collocations": [
+            "a pastiche of",
+            "mere pastiche",
+            "a skilful pastiche",
+            "a historical pastiche"
+          ],
+          "example": "Critics dismissed the new town hall as a pastiche of classical styles that added nothing original.",
+          "synonyms": [
+            "imitation",
+            "homage"
+          ]
+        },
+        {
+          "word": "connoisseur",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a person with expert knowledge of a subject such as art, food or wine, and the ability to judge quality",
+          "uz": "bilimdon, nozik did egasi",
+          "collocations": [
+            "a connoisseur of",
+            "art connoisseurs",
+            "a true connoisseur",
+            "the eye of a connoisseur"
+          ],
+          "example": "Even experienced connoisseurs have been fooled by skilful forgeries, which is why scientific analysis of paint is now routine.",
+          "synonyms": [
+            "expert",
+            "aficionado"
+          ]
+        },
+        {
+          "word": "austere",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "plain and simple, without decoration or comfort",
+          "uz": "sodda, bezaksiz, jiddiy (ko'rinishli)",
+          "collocations": [
+            "an austere style",
+            "an austere interior",
+            "austere beauty",
+            "deliberately austere"
+          ],
+          "example": "The monastery's austere stone cells reflect the monks' rejection of luxury.",
+          "synonyms": [
+            "plain",
+            "stark"
+          ]
+        },
+        {
+          "word": "utilitarian",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "designed to be useful and practical rather than attractive",
+          "uz": "amaliy, faqat foydaliligi uchun mo'ljallangan",
+          "collocations": [
+            "utilitarian design",
+            "purely utilitarian",
+            "utilitarian buildings",
+            "utilitarian objects"
+          ],
+          "example": "Many factories built in the nineteenth century were purely utilitarian, but some are now valued as industrial heritage.",
+          "synonyms": [
+            "functional",
+            "practical"
+          ]
+        },
+        {
+          "word": "embellishment",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a decorative detail added to something to make it more attractive",
+          "uz": "bezak, bezash",
+          "collocations": [
+            "decorative embellishment",
+            "without embellishment",
+            "elaborate embellishments",
+            "free of embellishment"
+          ],
+          "example": "Many modernist architects rejected ornamental embellishment, arguing that a building's form should follow its function.",
+          "synonyms": [
+            "ornamentation",
+            "adornment"
+          ]
+        },
+        {
+          "word": "eclectic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "made up of ideas, styles or objects taken from a wide range of different sources",
+          "uz": "eklektik, turli uslublar aralashmasidan iborat",
+          "collocations": [
+            "an eclectic mix",
+            "an eclectic style",
+            "an eclectic collection",
+            "deliberately eclectic"
+          ],
+          "example": "The palace's eclectic design combines Gothic windows, Moorish arches and a classical portico.",
+          "synonyms": [
+            "diverse",
+            "wide-ranging"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-engineering",
+      "title": "Physics & engineering",
+      "titleUz": "Fizika va muhandislik",
+      "category": "reading",
+      "words": [
+        {
+          "word": "friction",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the force that resists movement when one surface rubs against another",
+          "uz": "ishqalanish (kuchi)",
+          "collocations": [
+            "reduce friction",
+            "generate friction",
+            "friction between",
+            "the force of friction"
+          ],
+          "example": "Engineers apply lubricants to moving parts to reduce friction and stop the parts from overheating.",
+          "synonyms": [
+            "resistance",
+            "rubbing"
+          ]
+        },
+        {
+          "word": "acceleration",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the rate at which the speed of a moving object increases",
+          "uz": "tezlanish",
+          "collocations": [
+            "rapid acceleration",
+            "the acceleration of",
+            "acceleration due to gravity",
+            "constant acceleration"
+          ],
+          "example": "Near the Earth's surface, a falling object gains about 9.8 metres per second of speed every second, an acceleration that is the same for heavy and light objects if air resistance is ignored.",
+          "synonyms": [
+            "speeding up",
+            "increase in speed"
+          ]
+        },
+        {
+          "word": "velocity",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the speed at which something moves in a particular direction",
+          "uz": "tezlik (yo'nalishli tezlik)",
+          "collocations": [
+            "high velocity",
+            "constant velocity",
+            "escape velocity",
+            "the velocity of"
+          ],
+          "example": "A rocket must reach a velocity of roughly 11 kilometres per second to escape the Earth's gravity entirely.",
+          "synonyms": [
+            "speed",
+            "rate of motion"
+          ]
+        },
+        {
+          "word": "prototype",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the first version of a machine or product, made to test the design before it is produced in large numbers",
+          "uz": "prototip, dastlabki sinov namunasi",
+          "collocations": [
+            "build a prototype",
+            "a working prototype",
+            "test the prototype",
+            "an early prototype"
+          ],
+          "example": "The team built a working prototype of the water pump and tested it in several villages before starting mass production.",
+          "synonyms": [
+            "model",
+            "trial version"
+          ]
+        },
+        {
+          "word": "generator",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a machine that produces electricity",
+          "uz": "generator (elektr ishlab chiqaruvchi qurilma)",
+          "collocations": [
+            "an electric generator",
+            "a diesel generator",
+            "a backup generator",
+            "drive a generator"
+          ],
+          "example": "Hospitals keep backup generators so that vital equipment continues to run during a power cut.",
+          "synonyms": [
+            "dynamo",
+            "power unit"
+          ]
+        },
+        {
+          "word": "durable",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "able to last a long time without breaking or wearing out",
+          "uz": "chidamli, pishiq, uzoq xizmat qiladigan",
+          "collocations": [
+            "highly durable",
+            "durable materials",
+            "durable goods",
+            "more durable than"
+          ],
+          "example": "Roman concrete has proved remarkably durable, with some harbour structures surviving in seawater for around two thousand years.",
+          "synonyms": [
+            "hard-wearing",
+            "long-lasting"
+          ]
+        },
+        {
+          "word": "circuit",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a closed path through which an electric current flows",
+          "uz": "elektr zanjiri",
+          "collocations": [
+            "an electrical circuit",
+            "complete the circuit",
+            "a short circuit",
+            "an integrated circuit"
+          ],
+          "example": "When a switch is turned off, the circuit is broken and current can no longer flow to the lamp.",
+          "synonyms": [
+            "electrical loop"
+          ]
+        },
+        {
+          "word": "voltage",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the force that pushes an electric current around a circuit, measured in volts",
+          "uz": "(elektr) kuchlanish, voltaj",
+          "collocations": [
+            "high voltage",
+            "low voltage",
+            "a voltage drop",
+            "high-voltage power lines"
+          ],
+          "example": "Electricity is sent over long distances at very high voltage because this reduces the energy lost as heat in the cables.",
+          "synonyms": [
+            "potential difference",
+            "electrical potential"
+          ]
+        },
+        {
+          "word": "vibration",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a continuous, rapid shaking movement",
+          "uz": "tebranish, titrash",
+          "collocations": [
+            "reduce vibration",
+            "vibrations from",
+            "low-frequency vibration",
+            "detect vibrations"
+          ],
+          "example": "Modern seismometers are sensitive enough to detect vibrations from earthquakes on the other side of the world.",
+          "synonyms": [
+            "shaking",
+            "tremor"
+          ]
+        },
+        {
+          "word": "magnetic field",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the area around a magnet or an electric current in which a magnetic force can be felt",
+          "uz": "magnit maydoni",
+          "collocations": [
+            "the Earth's magnetic field",
+            "a strong magnetic field",
+            "generate a magnetic field",
+            "magnetic field lines"
+          ],
+          "example": "The Earth's magnetic field shields the planet from much of the charged particle radiation streaming from the Sun.",
+          "synonyms": [
+            "magnetic force field"
+          ]
+        },
+        {
+          "word": "kinetic energy",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the energy that an object has because it is moving",
+          "uz": "kinetik energiya (harakat energiyasi)",
+          "collocations": [
+            "convert kinetic energy",
+            "store kinetic energy",
+            "the kinetic energy of",
+            "lose kinetic energy"
+          ],
+          "example": "Wind turbines convert the kinetic energy of moving air into electricity.",
+          "synonyms": [
+            "energy of motion"
+          ]
+        },
+        {
+          "word": "thermal",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to heat or caused by heat",
+          "uz": "issiqlikka oid, termal",
+          "collocations": [
+            "thermal energy",
+            "thermal expansion",
+            "thermal imaging",
+            "thermal efficiency"
+          ],
+          "example": "Small gaps are left between sections of railway track to allow for thermal expansion on hot days.",
+          "synonyms": [
+            "heat-related"
+          ]
+        },
+        {
+          "word": "conductor",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a material that allows heat or electricity to pass through it",
+          "uz": "o'tkazgich",
+          "collocations": [
+            "a good conductor of",
+            "a poor conductor",
+            "an electrical conductor",
+            "a conductor of heat"
+          ],
+          "example": "Copper is widely used in wiring because it is an excellent conductor of electricity and is relatively cheap.",
+          "synonyms": [
+            "conducting material"
+          ]
+        },
+        {
+          "word": "aerodynamic",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "having a shape that lets air flow smoothly around it, so that there is less resistance",
+          "uz": "aerodinamik (havo qarshiligini kamaytiradigan shaklli)",
+          "collocations": [
+            "aerodynamic design",
+            "an aerodynamic shape",
+            "aerodynamic drag",
+            "more aerodynamic"
+          ],
+          "example": "The nose of one Japanese bullet train was given an aerodynamic shape inspired by the kingfisher's beak, reducing noise as it left tunnels.",
+          "synonyms": [
+            "streamlined",
+            "sleek"
+          ]
+        },
+        {
+          "word": "turbine",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a machine with blades that are turned by moving water, steam, gas or air in order to produce power",
+          "uz": "turbina",
+          "collocations": [
+            "wind turbines",
+            "a gas turbine",
+            "drive a turbine",
+            "a steam turbine"
+          ],
+          "example": "In most conventional power stations, high-pressure steam is used to drive a turbine connected to a generator.",
+          "synonyms": [
+            "rotor",
+            "engine"
+          ]
+        },
+        {
+          "word": "tensile strength",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the amount of pulling force a material can withstand before it breaks",
+          "uz": "cho'zilishga mustahkamlik",
+          "collocations": [
+            "high tensile strength",
+            "test the tensile strength",
+            "the tensile strength of",
+            "tensile strength and flexibility"
+          ],
+          "example": "Spider silk has a remarkable tensile strength, comparable to that of high-grade steel weight for weight.",
+          "synonyms": [
+            "breaking strength"
+          ]
+        },
+        {
+          "word": "load-bearing",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "(of a wall or other structure) supporting the weight of the parts of a building above it",
+          "uz": "yuk ko'taruvchi (devor, ustun)",
+          "collocations": [
+            "a load-bearing wall",
+            "a load-bearing structure",
+            "load-bearing capacity",
+            "load-bearing columns"
+          ],
+          "example": "Before steel frames were introduced, tall buildings needed extremely thick load-bearing walls at their base.",
+          "synonyms": [
+            "structural",
+            "weight-bearing"
+          ]
+        },
+        {
+          "word": "hydraulic",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "operated by the pressure of a liquid, such as oil or water, that is pushed through pipes",
+          "uz": "gidravlik (suyuqlik bosimi bilan ishlaydigan)",
+          "collocations": [
+            "hydraulic systems",
+            "hydraulic pressure",
+            "a hydraulic press",
+            "hydraulic brakes"
+          ],
+          "example": "Hydraulic brakes multiply the light push of a driver's foot into a force large enough to stop a heavy vehicle.",
+          "synonyms": [
+            "fluid-powered"
+          ]
+        },
+        {
+          "word": "alloy",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a metal made by mixing two or more metals, or a metal and another element",
+          "uz": "qotishma",
+          "collocations": [
+            "a light alloy",
+            "an alloy of",
+            "aluminium alloys",
+            "metal alloys"
+          ],
+          "example": "Bronze, an alloy of copper and tin, is harder than either metal alone, which made it valuable for early tools and weapons.",
+          "synonyms": [
+            "compound metal",
+            "blend"
+          ]
+        },
+        {
+          "word": "calibrate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to adjust a measuring instrument so that it gives accurate readings",
+          "uz": "kalibrlamoq (o'lchov asbobini aniq sozlamoq)",
+          "collocations": [
+            "calibrate instruments",
+            "carefully calibrated",
+            "calibrate against",
+            "regularly calibrated"
+          ],
+          "example": "Laboratory scales must be calibrated regularly against a standard weight to ensure that measurements remain accurate.",
+          "synonyms": [
+            "adjust",
+            "standardise"
+          ]
+        },
+        {
+          "word": "thermodynamics",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the branch of physics that deals with heat, energy and the relationships between them",
+          "uz": "termodinamika",
+          "collocations": [
+            "the laws of thermodynamics",
+            "the second law of thermodynamics",
+            "the principles of thermodynamics",
+            "thermodynamic efficiency"
+          ],
+          "example": "The laws of thermodynamics explain why no engine can convert all of the heat it receives into useful work.",
+          "synonyms": [
+            "heat physics"
+          ]
+        },
+        {
+          "word": "inertia",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the tendency of an object to stay still or keep moving in the same way unless a force acts on it; also, a lack of willingness to change",
+          "uz": "inersiya; sustkashlik, o'zgarishga moyil emaslik",
+          "collocations": [
+            "overcome inertia",
+            "institutional inertia",
+            "the inertia of",
+            "because of inertia"
+          ],
+          "example": "Passengers lurch forward when a bus brakes suddenly because inertia keeps their bodies moving.",
+          "synonyms": [
+            "resistance to change",
+            "inactivity"
+          ]
+        },
+        {
+          "word": "electromagnetic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to the interaction between electric currents and magnetic fields",
+          "uz": "elektromagnit",
+          "collocations": [
+            "electromagnetic radiation",
+            "electromagnetic waves",
+            "the electromagnetic spectrum",
+            "electromagnetic induction"
+          ],
+          "example": "Visible light occupies only a tiny part of the electromagnetic spectrum, which also includes radio waves and X-rays.",
+          "synonyms": [
+            "electrodynamic"
+          ]
+        },
+        {
+          "word": "amplitude",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the maximum distance that a wave or vibration moves from its central position",
+          "uz": "amplituda (tebranish kengligi)",
+          "collocations": [
+            "high / low amplitude",
+            "the amplitude of",
+            "an increase in amplitude",
+            "wave amplitude"
+          ],
+          "example": "The amplitude of a sound wave largely determines how loud it seems, while its frequency determines its pitch.",
+          "synonyms": [
+            "magnitude",
+            "extent"
+          ]
+        },
+        {
+          "word": "torque",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a force that causes an object to turn around a fixed point",
+          "uz": "aylantiruvchi moment, burovchi kuch",
+          "collocations": [
+            "generate torque",
+            "high torque",
+            "apply torque",
+            "torque output"
+          ],
+          "example": "Electric motors can deliver maximum torque from a standstill, which is why electric cars accelerate so quickly.",
+          "synonyms": [
+            "turning force",
+            "rotational force"
+          ]
+        },
+        {
+          "word": "semiconductor",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a material, such as silicon, that conducts electricity under some conditions but not others, used to make electronic components",
+          "uz": "yarimo'tkazgich",
+          "collocations": [
+            "semiconductor chips",
+            "the semiconductor industry",
+            "semiconductor materials",
+            "a global semiconductor shortage"
+          ],
+          "example": "Silicon is the most widely used semiconductor because its electrical properties can be precisely controlled by adding tiny amounts of other elements.",
+          "synonyms": [
+            "chip",
+            "microchip"
+          ]
+        },
+        {
+          "word": "entropy",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a measure of the disorder in a system, which naturally tends to increase over time",
+          "uz": "entropiya (tizimdagi tartibsizlik o'lchovi)",
+          "collocations": [
+            "an increase in entropy",
+            "high entropy",
+            "entropy increases",
+            "the concept of entropy"
+          ],
+          "example": "According to the second law of thermodynamics, the total entropy of an isolated system can never decrease.",
+          "synonyms": [
+            "disorder",
+            "randomness"
+          ]
+        },
+        {
+          "word": "dissipate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "(of energy, heat or a substance) to spread out gradually and be lost; to make this happen",
+          "uz": "tarqalib ketmoq, sochilib yo'qolmoq",
+          "collocations": [
+            "dissipate heat",
+            "energy is dissipated",
+            "dissipate quickly",
+            "gradually dissipate"
+          ],
+          "example": "Computer processors are fitted with metal heat sinks that help to dissipate the heat they generate.",
+          "synonyms": [
+            "disperse",
+            "scatter"
+          ]
+        },
+        {
+          "word": "metal fatigue",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "weakness in metal caused by repeated stress, which can eventually make it crack",
+          "uz": "metall charchashi (takroriy yuklama tufayli zaiflashish)",
+          "collocations": [
+            "suffer from metal fatigue",
+            "cracks caused by metal fatigue",
+            "signs of metal fatigue",
+            "metal fatigue failure"
+          ],
+          "example": "Investigators traced a series of crashes involving one of the first jet airliners to metal fatigue around openings in the cabin.",
+          "synonyms": [
+            "structural fatigue"
+          ]
+        },
+        {
+          "word": "resonance",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the strong vibration that occurs when an object is made to vibrate at its own natural frequency",
+          "uz": "rezonans",
+          "collocations": [
+            "cause resonance",
+            "the effects of resonance",
+            "acoustic resonance",
+            "resonant frequency"
+          ],
+          "example": "Soldiers are traditionally ordered to break step when crossing a bridge, since marching in rhythm could cause dangerous resonance.",
+          "synonyms": [
+            "reverberation",
+            "sympathetic vibration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-ocean",
+      "title": "Oceans & water",
+      "titleUz": "Okeanlar va suv",
+      "category": "reading",
+      "words": [
+        {
+          "word": "coastline",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the land along the edge of the sea, especially its shape as seen on a map",
+          "uz": "qirg'oq chizig'i, sohil",
+          "collocations": [
+            "a rugged coastline",
+            "along the coastline",
+            "a stretch of coastline",
+            "an eroding coastline"
+          ],
+          "example": "Rising seas and stronger storms are wearing away parts of the coastline faster than engineers can protect them.",
+          "synonyms": [
+            "shoreline",
+            "coast"
+          ]
+        },
+        {
+          "word": "tide",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the regular rise and fall in the level of the sea, caused mainly by the pull of the Moon",
+          "uz": "dengiz suvining ko'tarilishi va qaytishi (qalqish)",
+          "collocations": [
+            "high tide",
+            "low tide",
+            "the tide comes in",
+            "tidal energy"
+          ],
+          "example": "Most coasts experience two high tides and two low tides in a period of just under twenty-five hours.",
+          "synonyms": [
+            "ebb and flow"
+          ]
+        },
+        {
+          "word": "marine",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "relating to the sea or to the plants and animals that live in it",
+          "uz": "dengizga oid, dengiz (hayoti)",
+          "collocations": [
+            "marine life",
+            "marine ecosystems",
+            "a marine biologist",
+            "marine protected areas"
+          ],
+          "example": "Marine protected areas, where fishing is restricted, often show a rapid recovery in fish numbers.",
+          "synonyms": [
+            "oceanic",
+            "maritime"
+          ]
+        },
+        {
+          "word": "freshwater",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "(of water or living things) not salty; found in or living in rivers and lakes rather than the sea",
+          "uz": "chuchuk suv(li)",
+          "collocations": [
+            "freshwater lakes",
+            "freshwater supplies",
+            "freshwater fish",
+            "freshwater habitats"
+          ],
+          "example": "Only around 3% of the water on Earth is freshwater, and most of that is locked up in ice caps and glaciers.",
+          "synonyms": [
+            "fresh",
+            "non-saline"
+          ]
+        },
+        {
+          "word": "ocean current",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a continuous movement of seawater in a particular direction",
+          "uz": "okean oqimi",
+          "collocations": [
+            "warm ocean currents",
+            "ocean currents carry",
+            "powerful ocean currents",
+            "changes in ocean currents"
+          ],
+          "example": "The Gulf Stream, a warm ocean current, helps to give north-western Europe milder winters than other regions at the same latitude.",
+          "synonyms": [
+            "sea current",
+            "marine current"
+          ]
+        },
+        {
+          "word": "coral reef",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a ridge in warm, shallow seas built up from the skeletons of tiny animals called corals",
+          "uz": "marjon rifi",
+          "collocations": [
+            "coral reef ecosystems",
+            "protect coral reefs",
+            "a healthy coral reef",
+            "damage to coral reefs"
+          ],
+          "example": "Although coral reefs cover less than 1% of the ocean floor, they support roughly a quarter of all marine species.",
+          "synonyms": [
+            "reef"
+          ]
+        },
+        {
+          "word": "seabed",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the ground at the bottom of the sea",
+          "uz": "dengiz tubi",
+          "collocations": [
+            "on the seabed",
+            "map the seabed",
+            "seabed mining",
+            "explore the seabed"
+          ],
+          "example": "Only a fraction of the seabed has been mapped in high resolution, so the surface of Mars is in some ways better known than our own ocean floor.",
+          "synonyms": [
+            "sea floor",
+            "ocean floor"
+          ]
+        },
+        {
+          "word": "reservoir",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a large natural or artificial lake used to store water for a town or region",
+          "uz": "suv ombori",
+          "collocations": [
+            "a reservoir supplies",
+            "a water reservoir",
+            "reservoir levels",
+            "build a reservoir"
+          ],
+          "example": "After months without rain, reservoir levels fell so low that the city introduced strict limits on water use.",
+          "synonyms": [
+            "artificial lake",
+            "water store"
+          ]
+        },
+        {
+          "word": "floodplain",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an area of flat land next to a river that is covered with water when the river floods",
+          "uz": "qayir (daryo toshqini bosadigan tekislik)",
+          "collocations": [
+            "build on a floodplain",
+            "a fertile floodplain",
+            "river floodplains",
+            "development on floodplains"
+          ],
+          "example": "Building homes on floodplains puts them at risk, since these areas naturally store excess water when rivers overflow.",
+          "synonyms": [
+            "river flats",
+            "bottomland"
+          ]
+        },
+        {
+          "word": "lagoon",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an area of shallow sea water separated from the open sea by a strip of sand or a coral reef",
+          "uz": "laguna (qum tepalik yoki rif bilan dengizdan ajralgan sayoz suv havzasi)",
+          "collocations": [
+            "a coastal lagoon",
+            "a shallow lagoon",
+            "a tropical lagoon",
+            "the lagoon is cut off"
+          ],
+          "example": "Venice was built on a group of islands in a shallow lagoon, protected from the open sea by long, narrow sandbanks.",
+          "synonyms": [
+            "shallow inlet"
+          ]
+        },
+        {
+          "word": "desalination",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process of removing salt from seawater to make it suitable for drinking or farming",
+          "uz": "tuzsizlantirish (dengiz suvini chuchuklashtirish)",
+          "collocations": [
+            "desalination plants",
+            "large-scale desalination",
+            "the cost of desalination",
+            "desalination technology"
+          ],
+          "example": "Several Gulf states rely heavily on desalination plants for their drinking water, although the process uses large amounts of energy.",
+          "synonyms": [
+            "desalting"
+          ]
+        },
+        {
+          "word": "mangrove",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a tropical tree that grows in salty water along coasts, with roots that stand above the ground",
+          "uz": "mangrov (sho'r qirg'oq suvida o'sadigan tropik daraxt)",
+          "collocations": [
+            "mangrove forests",
+            "mangrove swamps",
+            "restore mangroves",
+            "mangrove roots"
+          ],
+          "example": "Mangrove forests protect coastal villages by absorbing much of the energy of storm waves.",
+          "synonyms": [
+            "coastal swamp tree"
+          ]
+        },
+        {
+          "word": "delta",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "an area of low, flat land where a river divides into several channels before flowing into the sea",
+          "uz": "delta (daryoning dengizga quyilishidagi tarmoqlangan qismi)",
+          "collocations": [
+            "a river delta",
+            "the Nile Delta",
+            "fertile deltas",
+            "the delta is shrinking"
+          ],
+          "example": "The Nile Delta, built from sediment deposited over thousands of years, is now shrinking partly because the Aswan High Dam traps much of the river's silt.",
+          "synonyms": [
+            "alluvial plain"
+          ]
+        },
+        {
+          "word": "estuary",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the wide part of a river where it flows into the sea and fresh water mixes with salt water",
+          "uz": "estuariy (daryoning dengizga quyilish og'zi)",
+          "collocations": [
+            "a river estuary",
+            "a tidal estuary",
+            "estuary habitats",
+            "the mouth of the estuary"
+          ],
+          "example": "Estuaries are among the most productive habitats on Earth, providing nursery areas for many young fish.",
+          "synonyms": [
+            "river mouth",
+            "inlet"
+          ]
+        },
+        {
+          "word": "plankton",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "very small plants and animals that drift in seas and lakes and are food for many larger creatures",
+          "uz": "plankton (suvda suzib yuruvchi mayda organizmlar)",
+          "collocations": [
+            "plankton blooms",
+            "feed on plankton",
+            "microscopic plankton",
+            "plankton populations"
+          ],
+          "example": "Blue whales, the largest animals that have ever lived, feed almost entirely on small shrimp-like plankton called krill.",
+          "synonyms": [
+            "drifting organisms"
+          ]
+        },
+        {
+          "word": "buoyancy",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the ability of an object to float in water or air; also, the upward force that a liquid or gas exerts",
+          "uz": "suzuvchanlik; suvning itarib chiqaruvchi kuchi",
+          "collocations": [
+            "neutral buoyancy",
+            "control buoyancy",
+            "a buoyancy aid",
+            "positive buoyancy"
+          ],
+          "example": "Many bony fish control their buoyancy with a gas-filled swim bladder, allowing them to stay at a chosen depth without effort.",
+          "synonyms": [
+            "floatability",
+            "lift"
+          ]
+        },
+        {
+          "word": "bycatch",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "fish and other sea animals that are caught by accident when people are fishing for a different species",
+          "uz": "tasodifiy ov (maqsad qilinmagan baliq va dengiz hayvonlari)",
+          "collocations": [
+            "reduce bycatch",
+            "dolphin bycatch",
+            "high levels of bycatch",
+            "discarded bycatch"
+          ],
+          "example": "Turtles, dolphins and seabirds are often killed as bycatch in nets intended for other species.",
+          "synonyms": [
+            "incidental catch"
+          ]
+        },
+        {
+          "word": "submerged",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "under the surface of water",
+          "uz": "suv ostida qolgan, cho'kkan",
+          "collocations": [
+            "partially submerged",
+            "completely submerged",
+            "submerged ruins",
+            "remain submerged"
+          ],
+          "example": "Divers have mapped the submerged ruins of ancient harbours that were swallowed by the sea after earthquakes.",
+          "synonyms": [
+            "underwater",
+            "sunken"
+          ]
+        },
+        {
+          "word": "run-off",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "rainwater or other liquid that flows off the land into rivers and seas, often carrying soil or chemicals with it",
+          "uz": "oqova suv (yerdan oqib tushadigan, ko'pincha ifloslangan suv)",
+          "collocations": [
+            "agricultural run-off",
+            "surface run-off",
+            "fertiliser run-off",
+            "storm run-off"
+          ],
+          "example": "Planting strips of vegetation along riverbanks can filter agricultural run-off before it reaches the water.",
+          "synonyms": [
+            "drainage",
+            "surface flow"
+          ]
+        },
+        {
+          "word": "algal bloom",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a rapid increase in the amount of algae in water, often caused by pollution from fertilisers",
+          "uz": "suvo'tlarning keskin ko'payishi (\"suv gullashi\")",
+          "collocations": [
+            "toxic algal blooms",
+            "trigger an algal bloom",
+            "harmful algal blooms",
+            "algal blooms deplete oxygen"
+          ],
+          "example": "Fertiliser washed off farmland can trigger algal blooms that block sunlight and use up the oxygen other aquatic life needs.",
+          "synonyms": [
+            "algae bloom",
+            "red tide"
+          ]
+        },
+        {
+          "word": "upwelling",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the movement of cold, nutrient-rich water from the deep ocean up towards the surface",
+          "uz": "chuqurdagi sovuq suvning yuzaga ko'tarilishi",
+          "collocations": [
+            "coastal upwelling",
+            "zones of upwelling",
+            "upwelling brings nutrients",
+            "areas of strong upwelling"
+          ],
+          "example": "The waters off Peru support one of the world's largest fisheries because upwelling brings nutrients from the deep to the surface.",
+          "synonyms": [
+            "vertical mixing"
+          ]
+        },
+        {
+          "word": "hydrological cycle",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the continuous movement of water between the oceans, the atmosphere and the land through evaporation, rain and rivers",
+          "uz": "suvning tabiatda aylanishi (gidrologik sikl)",
+          "collocations": [
+            "the global hydrological cycle",
+            "disrupt the hydrological cycle",
+            "changes in the hydrological cycle",
+            "an intensified hydrological cycle"
+          ],
+          "example": "A warmer atmosphere can hold more moisture, which is expected to intensify the hydrological cycle and make heavy rainfall more frequent.",
+          "synonyms": [
+            "water cycle"
+          ]
+        },
+        {
+          "word": "brackish",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of water) slightly salty, as in places where rivers meet the sea",
+          "uz": "sho'rtob, biroz sho'r (suv)",
+          "collocations": [
+            "brackish water",
+            "brackish lagoons",
+            "slightly brackish",
+            "brackish wetlands"
+          ],
+          "example": "Where rivers meet the sea, fish must cope with brackish water whose saltiness changes with every tide.",
+          "synonyms": [
+            "slightly salty",
+            "briny"
+          ]
+        },
+        {
+          "word": "littoral",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to the area along the shore of a sea or lake",
+          "uz": "qirg'oqbo'yi (zonasiga oid)",
+          "collocations": [
+            "the littoral zone",
+            "littoral habitats",
+            "littoral species",
+            "littoral waters"
+          ],
+          "example": "Organisms in the littoral zone must survive being covered by seawater at high tide and exposed to the air at low tide.",
+          "synonyms": [
+            "coastal",
+            "shoreline"
+          ]
+        },
+        {
+          "word": "bioluminescence",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "light produced by living things, such as some deep-sea fish and insects",
+          "uz": "biolyuminessensiya (tirik organizmlarning nur chiqarishi)",
+          "collocations": [
+            "produce bioluminescence",
+            "deep-sea bioluminescence",
+            "bioluminescent organisms",
+            "flashes of bioluminescence"
+          ],
+          "example": "In the deep ocean, where sunlight never reaches, many animals use bioluminescence to attract prey, find mates or confuse predators.",
+          "synonyms": [
+            "natural light emission"
+          ]
+        },
+        {
+          "word": "eutrophication",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process by which a lake or sea becomes so rich in nutrients that plants and algae grow too fast and oxygen levels fall",
+          "uz": "evtrofikatsiya (suvning ozuqa moddalariga haddan ortiq to'yinishi)",
+          "collocations": [
+            "cause eutrophication",
+            "the eutrophication of lakes",
+            "the risk of eutrophication",
+            "coastal eutrophication"
+          ],
+          "example": "Eutrophication caused by agricultural run-off has created oxygen-poor 'dead zones' in parts of the Gulf of Mexico and the Baltic Sea.",
+          "synonyms": [
+            "nutrient pollution",
+            "over-enrichment"
+          ]
+        },
+        {
+          "word": "hydrothermal vent",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an opening in the sea floor from which very hot, mineral-rich water flows",
+          "uz": "gidrotermal manba (okean tubidan issiq suv otilib chiqadigan yoriq)",
+          "collocations": [
+            "deep-sea hydrothermal vents",
+            "communities around hydrothermal vents",
+            "hydrothermal vent ecosystems",
+            "discover hydrothermal vents"
+          ],
+          "example": "The discovery of hydrothermal vents in the 1970s revealed entire ecosystems that depend on chemical energy rather than sunlight.",
+          "synonyms": [
+            "deep-sea vent",
+            "black smoker"
+          ]
+        },
+        {
+          "word": "inundate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to flood an area with water; also, to give someone so much of something that they cannot deal with it",
+          "uz": "suv bosmoq; (ko'p narsa bilan) ko'mib tashlamoq",
+          "collocations": [
+            "inundated with",
+            "be inundated by floodwater",
+            "low-lying land is inundated",
+            "regularly inundated"
+          ],
+          "example": "Large areas of low-lying Bangladesh are inundated almost every year during the monsoon season.",
+          "synonyms": [
+            "flood",
+            "swamp"
+          ]
+        },
+        {
+          "word": "impermeable",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "not allowing liquid or gas to pass through",
+          "uz": "suv (yoki gaz) o'tkazmaydigan",
+          "collocations": [
+            "an impermeable layer",
+            "impermeable rock",
+            "impermeable surfaces",
+            "largely impermeable"
+          ],
+          "example": "Because concrete and tarmac are impermeable, rainwater in cities runs quickly into drains instead of soaking into the ground.",
+          "synonyms": [
+            "watertight",
+            "impervious"
+          ]
+        },
+        {
+          "word": "turbid",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of water) cloudy or muddy because it contains particles of sand or soil",
+          "uz": "loyqa, tiniq bo'lmagan",
+          "collocations": [
+            "turbid water",
+            "highly turbid",
+            "turbid rivers",
+            "become turbid"
+          ],
+          "example": "After heavy rain the river becomes turbid as soil is washed in from the surrounding fields, reducing the light available to aquatic plants.",
+          "synonyms": [
+            "muddy",
+            "cloudy"
+          ]
+        }
+      ]
+    }
+  ]
+}

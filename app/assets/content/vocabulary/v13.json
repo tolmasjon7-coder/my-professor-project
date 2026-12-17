@@ -1,0 +1,2604 @@
+{
+  "topics": [
+    {
+      "id": "rd-biology",
+      "title": "Biology & ecology",
+      "titleUz": "Biologiya va ekologiya",
+      "category": "reading",
+      "words": [
+        {
+          "word": "habitat",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the natural place where a particular animal or plant normally lives and grows",
+          "uz": "yashash muhiti, tabiiy makon",
+          "collocations": [
+            "natural habitat",
+            "habitat destruction",
+            "a suitable habitat",
+            "restore a habitat"
+          ],
+          "example": "Wetlands provide a vital habitat for migrating birds, which rely on them to rest and feed.",
+          "synonyms": [
+            "natural environment",
+            "home"
+          ]
+        },
+        {
+          "word": "predator",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an animal that hunts, kills and eats other animals",
+          "uz": "yirtqich (boshqa hayvonlarni ovlaydigan hayvon)",
+          "collocations": [
+            "natural predator",
+            "top predator",
+            "escape from predators",
+            "predator species"
+          ],
+          "example": "With no natural predators on the island, the rabbit population grew rapidly.",
+          "synonyms": [
+            "hunter",
+            "carnivore"
+          ]
+        },
+        {
+          "word": "prey",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an animal that is hunted and eaten by another animal",
+          "uz": "o'lja, ov (yirtqich ovlaydigan hayvon)",
+          "collocations": [
+            "prey on",
+            "prey species",
+            "hunt for prey",
+            "easy prey"
+          ],
+          "example": "Owls locate their prey in darkness largely by sound rather than by sight.",
+          "synonyms": [
+            "quarry",
+            "victim"
+          ]
+        },
+        {
+          "word": "extinction",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the situation in which a type of animal or plant no longer exists anywhere",
+          "uz": "(turning) yo'qolib ketishi, qirilib bitishi",
+          "collocations": [
+            "face extinction",
+            "on the brink of extinction",
+            "mass extinction",
+            "be driven to extinction"
+          ],
+          "example": "The dodo was driven to extinction within a century of humans reaching Mauritius, largely by hunting and by the animals that sailors brought with them.",
+          "synonyms": [
+            "dying out",
+            "disappearance"
+          ]
+        },
+        {
+          "word": "organism",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a single living thing, such as an animal, a plant or a bacterium",
+          "uz": "organizm, tirik mavjudot",
+          "collocations": [
+            "living organisms",
+            "single-celled organisms",
+            "marine organisms",
+            "complex organisms"
+          ],
+          "example": "Single-celled organisms were the only form of life on Earth for well over a billion years.",
+          "synonyms": [
+            "life form",
+            "living thing"
+          ]
+        },
+        {
+          "word": "endangered",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "(of a type of animal or plant) at serious risk of disappearing completely",
+          "uz": "yo'qolib ketish xavfi ostidagi",
+          "collocations": [
+            "endangered species",
+            "critically endangered",
+            "listed as endangered",
+            "an endangered population"
+          ],
+          "example": "The species was listed as endangered after its numbers fell sharply because of illegal logging.",
+          "synonyms": [
+            "threatened",
+            "at risk"
+          ]
+        },
+        {
+          "word": "adaptation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a feature or type of behaviour that helps a living thing survive in its environment, or the process of developing it",
+          "uz": "moslashish, moslashuv",
+          "collocations": [
+            "an adaptation to",
+            "evolutionary adaptation",
+            "a remarkable adaptation",
+            "physical adaptations"
+          ],
+          "example": "The thick layer of fat beneath a seal's skin is an adaptation to life in icy water.",
+          "synonyms": [
+            "adjustment",
+            "modification"
+          ]
+        },
+        {
+          "word": "herbivore",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an animal that eats only plants",
+          "uz": "o'txo'r hayvon",
+          "collocations": [
+            "large herbivores",
+            "grazing herbivores",
+            "herbivores feed on",
+            "herbivore species"
+          ],
+          "example": "Large herbivores such as elephants shape the landscape by trampling vegetation and pushing over trees.",
+          "synonyms": [
+            "plant-eater",
+            "grazer"
+          ]
+        },
+        {
+          "word": "nutrient",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a substance that plants and animals need in order to live and grow",
+          "uz": "ozuqa moddasi",
+          "collocations": [
+            "essential nutrients",
+            "nutrient-rich soil",
+            "absorb nutrients",
+            "the nutrient cycle"
+          ],
+          "example": "Fallen leaves return nutrients to the soil as they break down on the forest floor.",
+          "synonyms": [
+            "nourishment",
+            "nutritive substance"
+          ]
+        },
+        {
+          "word": "pollinate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to carry pollen from one flower to another so that seeds and fruit can form",
+          "uz": "changlatmoq",
+          "collocations": [
+            "pollinate crops",
+            "pollinated by bees",
+            "pollinating insects",
+            "help to pollinate"
+          ],
+          "example": "A large share of the world's food crops depend, at least in part, on insects to pollinate them.",
+          "synonyms": [
+            "fertilise",
+            "cross-fertilise"
+          ]
+        },
+        {
+          "word": "camouflage",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "colours, patterns or shapes on an animal that make it hard to see against its surroundings",
+          "uz": "niqoblanish, kamuflyaj (atrofga moslashgan rang va shakl)",
+          "collocations": [
+            "natural camouflage",
+            "rely on camouflage",
+            "provide camouflage",
+            "effective camouflage"
+          ],
+          "example": "The stick insect relies on camouflage, resembling a twig so closely that predators rarely notice it.",
+          "synonyms": [
+            "disguise",
+            "concealment"
+          ]
+        },
+        {
+          "word": "nocturnal",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "active at night rather than during the day",
+          "uz": "tungi (kechasi faol bo'ladigan)",
+          "collocations": [
+            "nocturnal animals",
+            "nocturnal habits",
+            "largely nocturnal",
+            "nocturnal predators"
+          ],
+          "example": "Most bat species are nocturnal, and many emerge at dusk to feed on flying insects.",
+          "synonyms": [
+            "active at night"
+          ]
+        },
+        {
+          "word": "dormant",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "alive but not active or growing for a period of time",
+          "uz": "uyqu holatidagi, vaqtincha faol bo'lmagan",
+          "collocations": [
+            "lie dormant",
+            "remain dormant",
+            "dormant seeds",
+            "a dormant period"
+          ],
+          "example": "Some seeds can lie dormant in the soil for decades until conditions are right for them to germinate.",
+          "synonyms": [
+            "inactive",
+            "inert"
+          ]
+        },
+        {
+          "word": "invasive species",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a plant or animal brought to a new area, where it spreads quickly and harms native wildlife",
+          "uz": "invaziv (bosqinchi) tur, begona tur",
+          "collocations": [
+            "control invasive species",
+            "the spread of invasive species",
+            "introduce an invasive species",
+            "invasive species threaten"
+          ],
+          "example": "Invasive species often thrive in new regions because the predators and diseases that kept them in check at home are absent.",
+          "synonyms": [
+            "alien species",
+            "non-native species"
+          ]
+        },
+        {
+          "word": "biomass",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the total amount of living matter in a particular area; also plant material used as fuel",
+          "uz": "biomassa",
+          "collocations": [
+            "total biomass",
+            "plant biomass",
+            "biomass fuel",
+            "biomass energy"
+          ],
+          "example": "Measured by biomass, plants far outweigh all the animals on Earth combined.",
+          "synonyms": [
+            "organic matter",
+            "living matter"
+          ]
+        },
+        {
+          "word": "microorganism",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a living thing that is too small to be seen without a microscope, such as a bacterium",
+          "uz": "mikroorganizm",
+          "collocations": [
+            "harmful microorganisms",
+            "soil microorganisms",
+            "beneficial microorganisms",
+            "microorganisms break down"
+          ],
+          "example": "Microorganisms in the soil break down dead plant material and release nutrients that other plants can use.",
+          "synonyms": [
+            "microbe",
+            "germ"
+          ]
+        },
+        {
+          "word": "forage",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "(of an animal) to search widely for food",
+          "uz": "oziq izlamoq, yem qidirmoq",
+          "collocations": [
+            "forage for food",
+            "foraging behaviour",
+            "forage widely",
+            "foraging grounds"
+          ],
+          "example": "Honeybees may forage several kilometres from their hive when there is little nectar nearby.",
+          "synonyms": [
+            "search for food"
+          ]
+        },
+        {
+          "word": "decompose",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to be slowly broken down by natural processes after dying",
+          "uz": "chirimoq, parchalanmoq",
+          "collocations": [
+            "decompose naturally",
+            "slow to decompose",
+            "decomposing matter",
+            "decompose into"
+          ],
+          "example": "In cold, waterlogged peat bogs, dead plant material decomposes extremely slowly.",
+          "synonyms": [
+            "rot",
+            "decay"
+          ]
+        },
+        {
+          "word": "photosynthesis",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process by which green plants use the energy of sunlight to make food from carbon dioxide and water",
+          "uz": "fotosintez",
+          "collocations": [
+            "through photosynthesis",
+            "the rate of photosynthesis",
+            "carry out photosynthesis",
+            "photosynthesis releases oxygen"
+          ],
+          "example": "Through photosynthesis, plants convert carbon dioxide and water into sugars, releasing oxygen as a by-product.",
+          "synonyms": [
+            "carbon fixation"
+          ]
+        },
+        {
+          "word": "keystone species",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a species that has a much larger effect on its ecosystem than its numbers would suggest",
+          "uz": "tayanch tur (ekotizim muvozanatini saqlovchi asosiy tur)",
+          "collocations": [
+            "act as a keystone species",
+            "the loss of a keystone species",
+            "a keystone species in",
+            "identify keystone species"
+          ],
+          "example": "Sea otters are regarded as a keystone species because, by eating sea urchins, they prevent kelp forests from being destroyed.",
+          "synonyms": [
+            "key species",
+            "ecological linchpin"
+          ]
+        },
+        {
+          "word": "ecological niche",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the particular role a species plays, and the conditions it needs, within its ecosystem",
+          "uz": "ekologik nisha (turning ekotizimdagi o'rni)",
+          "collocations": [
+            "occupy an ecological niche",
+            "fill an ecological niche",
+            "a narrow ecological niche",
+            "compete for the same ecological niche"
+          ],
+          "example": "After the extinction of the large dinosaurs, mammals diversified rapidly to fill the ecological niches that had been left empty.",
+          "synonyms": [
+            "niche",
+            "ecological role"
+          ]
+        },
+        {
+          "word": "endemic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of a plant or animal) found naturally in only one particular area",
+          "uz": "endemik (faqat ma'lum hududda uchraydigan)",
+          "collocations": [
+            "endemic to",
+            "endemic species",
+            "endemic plants",
+            "highly endemic"
+          ],
+          "example": "Lemurs are endemic to Madagascar and are found nowhere else in the wild.",
+          "synonyms": [
+            "native",
+            "unique to a region"
+          ]
+        },
+        {
+          "word": "natural selection",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the process by which living things that are better suited to their environment survive and reproduce more, so that their features become more common",
+          "uz": "tabiiy tanlanish",
+          "collocations": [
+            "through natural selection",
+            "the theory of natural selection",
+            "be shaped by natural selection",
+            "natural selection favours"
+          ],
+          "example": "Over many generations, natural selection favoured moths whose colouring matched the soot-darkened trees of industrial England.",
+          "synonyms": [
+            "survival of the fittest",
+            "evolutionary selection"
+          ]
+        },
+        {
+          "word": "genome",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the complete set of genetic material in a living thing",
+          "uz": "genom (organizmning to'liq genetik materiali)",
+          "collocations": [
+            "the human genome",
+            "sequence a genome",
+            "genome sequencing",
+            "map the genome"
+          ],
+          "example": "Advances in technology have made it possible to sequence an entire genome in a matter of hours rather than years.",
+          "synonyms": [
+            "genetic code",
+            "DNA sequence"
+          ]
+        },
+        {
+          "word": "trophic level",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a position in a food chain, such as plant, plant-eater or predator",
+          "uz": "trofik daraja (oziq zanjiridagi bosqich)",
+          "collocations": [
+            "higher trophic levels",
+            "each trophic level",
+            "move up a trophic level",
+            "across trophic levels"
+          ],
+          "example": "Only a small fraction of energy, often estimated at around ten per cent, is passed from one trophic level to the next.",
+          "synonyms": [
+            "feeding level",
+            "level in the food chain"
+          ]
+        },
+        {
+          "word": "pathogen",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a bacterium, virus or other organism that causes disease",
+          "uz": "patogen, kasallik qo'zg'atuvchi",
+          "collocations": [
+            "a deadly pathogen",
+            "resistance to pathogens",
+            "airborne pathogens",
+            "pathogens spread"
+          ],
+          "example": "Amphibian populations around the world have been severely affected by a fungal pathogen that attacks their skin.",
+          "synonyms": [
+            "germ",
+            "disease-causing agent"
+          ]
+        },
+        {
+          "word": "ecological succession",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the gradual process by which the mix of species living in an area changes over time",
+          "uz": "ekologik suksessiya (tur jamoalarining asta-sekin almashinuvi)",
+          "collocations": [
+            "the process of ecological succession",
+            "the early stages of ecological succession",
+            "ecological succession occurs",
+            "allow ecological succession"
+          ],
+          "example": "After a volcanic eruption, ecological succession often begins with lichens and mosses colonising the bare rock.",
+          "synonyms": [
+            "succession",
+            "community change"
+          ]
+        },
+        {
+          "word": "metabolism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the chemical processes in a living thing that turn food into energy and new tissue",
+          "uz": "metabolizm, modda almashinuvi",
+          "collocations": [
+            "a fast metabolism",
+            "slow down the metabolism",
+            "basal metabolism",
+            "speed up the metabolism"
+          ],
+          "example": "Hummingbirds have an extraordinarily fast metabolism and must feed almost constantly during the day.",
+          "synonyms": [
+            "metabolic processes"
+          ]
+        },
+        {
+          "word": "dispersal",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the spreading of seeds, animals or plants over a wide area",
+          "uz": "tarqalish, yoyilish (urug' va hokazo)",
+          "collocations": [
+            "seed dispersal",
+            "the dispersal of seeds",
+            "aid dispersal",
+            "long-distance dispersal"
+          ],
+          "example": "Many fruit trees depend on birds for seed dispersal, as the seeds pass unharmed through the birds' digestive systems.",
+          "synonyms": [
+            "spread",
+            "distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-earth",
+      "title": "Earth science & climate",
+      "titleUz": "Yer haqidagi fanlar va iqlim",
+      "category": "reading",
+      "words": [
+        {
+          "word": "erosion",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the gradual wearing away of rock or soil by wind, water or ice",
+          "uz": "eroziya, yemirilish",
+          "collocations": [
+            "soil erosion",
+            "coastal erosion",
+            "prevent erosion",
+            "the erosion of"
+          ],
+          "example": "Planting grasses on sand dunes helps to reduce coastal erosion by holding the sand in place.",
+          "synonyms": [
+            "wearing away",
+            "degradation"
+          ]
+        },
+        {
+          "word": "sediment",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "sand, mud and small stones that are carried by water or wind and settle in a layer",
+          "uz": "cho'kindi, yotqiziq",
+          "collocations": [
+            "layers of sediment",
+            "sediment deposits",
+            "carry sediment",
+            "sediment builds up"
+          ],
+          "example": "Rivers carry vast quantities of sediment downstream and drop it where the water slows down.",
+          "synonyms": [
+            "silt",
+            "deposit"
+          ]
+        },
+        {
+          "word": "glacier",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a huge mass of ice that moves very slowly down a mountain or across land",
+          "uz": "muzlik",
+          "collocations": [
+            "a retreating glacier",
+            "glacier melt",
+            "glaciers shrink",
+            "mountain glaciers"
+          ],
+          "example": "Many mountain glaciers have retreated significantly over the past century as average temperatures have risen.",
+          "synonyms": [
+            "ice field",
+            "ice mass"
+          ]
+        },
+        {
+          "word": "groundwater",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "water held underground in the soil or in cracks and spaces in rock",
+          "uz": "yer osti suvi",
+          "collocations": [
+            "groundwater supplies",
+            "pump groundwater",
+            "groundwater levels",
+            "contaminate groundwater"
+          ],
+          "example": "In many dry regions, farmers pump groundwater faster than rainfall can replace it.",
+          "synonyms": [
+            "underground water",
+            "subterranean water"
+          ]
+        },
+        {
+          "word": "sea level",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the average height of the surface of the sea, used as a base for measuring the height of land",
+          "uz": "dengiz sathi",
+          "collocations": [
+            "rising sea levels",
+            "above sea level",
+            "a rise in sea level",
+            "sea levels could rise"
+          ],
+          "example": "Rising sea levels threaten low-lying coastal cities with more frequent and severe flooding.",
+          "synonyms": [
+            "mean sea level",
+            "ocean level"
+          ]
+        },
+        {
+          "word": "greenhouse gas",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a gas, such as carbon dioxide or methane, that traps heat in the atmosphere",
+          "uz": "issiqxona gazi",
+          "collocations": [
+            "greenhouse gas emissions",
+            "reduce greenhouse gases",
+            "a potent greenhouse gas",
+            "greenhouse gas concentrations"
+          ],
+          "example": "Methane is a far more potent greenhouse gas than carbon dioxide, although it stays in the atmosphere for a much shorter time.",
+          "synonyms": [
+            "heat-trapping gas"
+          ]
+        },
+        {
+          "word": "eruption",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the sudden explosion of lava, gas and ash from a volcano",
+          "uz": "otilish (vulqon otilishi)",
+          "collocations": [
+            "a volcanic eruption",
+            "a major eruption",
+            "predict an eruption",
+            "the eruption of"
+          ],
+          "example": "Ash and gas from a major volcanic eruption can block sunlight and lower global temperatures for a year or more.",
+          "synonyms": [
+            "outburst",
+            "explosion"
+          ]
+        },
+        {
+          "word": "temperate",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "(of a climate or region) without very hot or very cold extremes",
+          "uz": "mo''tadil (iqlim haqida)",
+          "collocations": [
+            "a temperate climate",
+            "temperate regions",
+            "temperate forests",
+            "the temperate zone"
+          ],
+          "example": "Many temperate forests lose their leaves in autumn, unlike tropical rainforests, which stay green all year.",
+          "synonyms": [
+            "mild",
+            "moderate"
+          ]
+        },
+        {
+          "word": "tectonic plate",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "one of the huge sections of rock that form the Earth's outer layer and move very slowly",
+          "uz": "tektonik plita",
+          "collocations": [
+            "tectonic plates collide",
+            "the movement of tectonic plates",
+            "a tectonic plate boundary",
+            "tectonic plates shift"
+          ],
+          "example": "Most major earthquakes occur along the boundaries where tectonic plates meet.",
+          "synonyms": [
+            "lithospheric plate",
+            "crustal plate"
+          ]
+        },
+        {
+          "word": "aquifer",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a layer of underground rock, sand or gravel that holds water",
+          "uz": "suvli qatlam, akvifer",
+          "collocations": [
+            "an underground aquifer",
+            "deplete an aquifer",
+            "recharge an aquifer",
+            "aquifer levels"
+          ],
+          "example": "Some aquifers, once drained, may take thousands of years to refill naturally.",
+          "synonyms": [
+            "water-bearing rock",
+            "groundwater reservoir"
+          ]
+        },
+        {
+          "word": "precipitation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "water that falls from the sky as rain, snow, sleet or hail",
+          "uz": "yog'ingarchilik, atmosfera yog'inlari",
+          "collocations": [
+            "annual precipitation",
+            "heavy precipitation",
+            "levels of precipitation",
+            "precipitation patterns"
+          ],
+          "example": "Deserts are defined less by heat than by very low levels of annual precipitation.",
+          "synonyms": [
+            "rainfall",
+            "downfall"
+          ]
+        },
+        {
+          "word": "weathering",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the breaking down of rock by rain, frost, heat and living things, without the pieces being carried away",
+          "uz": "nurash (tog' jinslarining joyida yemirilishi)",
+          "collocations": [
+            "chemical weathering",
+            "physical weathering",
+            "resistant to weathering",
+            "the effects of weathering"
+          ],
+          "example": "Repeated freezing and thawing of water in cracks is a powerful form of physical weathering.",
+          "synonyms": [
+            "disintegration",
+            "wear"
+          ]
+        },
+        {
+          "word": "permafrost",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "ground that stays frozen throughout the year",
+          "uz": "abadiy muzloq, doimiy muzlagan yer",
+          "collocations": [
+            "thawing permafrost",
+            "permafrost melts",
+            "layers of permafrost",
+            "Arctic permafrost"
+          ],
+          "example": "As Arctic permafrost thaws, it may release large amounts of stored carbon into the atmosphere.",
+          "synonyms": [
+            "frozen ground",
+            "permanently frozen soil"
+          ]
+        },
+        {
+          "word": "monsoon",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a seasonal wind in South Asia and nearby regions that brings heavy rain",
+          "uz": "musson (mavsumiy yomg'irli shamol)",
+          "collocations": [
+            "the monsoon season",
+            "monsoon rains",
+            "a failed monsoon",
+            "the arrival of the monsoon"
+          ],
+          "example": "Millions of farmers across South Asia depend on the summer monsoon to water their crops.",
+          "synonyms": [
+            "rainy season",
+            "seasonal rains"
+          ]
+        },
+        {
+          "word": "crust",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the hard, rocky outer layer of the Earth",
+          "uz": "yer po'stlog'i",
+          "collocations": [
+            "the Earth's crust",
+            "oceanic crust",
+            "continental crust",
+            "beneath the crust"
+          ],
+          "example": "Oceanic crust is generally thinner and much younger than the crust that forms the continents.",
+          "synonyms": [
+            "outer layer",
+            "shell"
+          ]
+        },
+        {
+          "word": "fossil record",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "all the fossils discovered so far, seen as evidence of life in the past",
+          "uz": "qazilma qoldiqlar majmui (paleontologik dalillar)",
+          "collocations": [
+            "gaps in the fossil record",
+            "the fossil record shows",
+            "appear in the fossil record",
+            "an incomplete fossil record"
+          ],
+          "example": "Gaps in the fossil record exist because only a tiny fraction of organisms are ever preserved as fossils.",
+          "synonyms": [
+            "fossil evidence",
+            "palaeontological record"
+          ]
+        },
+        {
+          "word": "deposit",
+          "pos": "verb, noun",
+          "stage": 2,
+          "definition": "(of a river, wind or ice) to leave a layer of sand, mud or rock somewhere; (noun) a layer of a substance in the ground",
+          "uz": "yotqizmoq, cho'ktirmoq; (ot) kon, qatlam",
+          "collocations": [
+            "deposit sediment",
+            "deposited by glaciers",
+            "mineral deposits",
+            "rich deposits of"
+          ],
+          "example": "When a river floods, it deposits fertile silt across the surrounding plain.",
+          "synonyms": [
+            "lay down",
+            "leave behind"
+          ]
+        },
+        {
+          "word": "magma",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "very hot liquid rock found below the Earth's surface",
+          "uz": "magma (yer ostidagi erigan tog' jinsi)",
+          "collocations": [
+            "molten magma",
+            "a magma chamber",
+            "magma rises",
+            "a body of magma"
+          ],
+          "example": "When magma reaches the Earth's surface, it is known as lava.",
+          "synonyms": [
+            "molten rock"
+          ]
+        },
+        {
+          "word": "strata",
+          "pos": "noun (plural of stratum)",
+          "stage": 3,
+          "definition": "layers of rock or soil lying one above another",
+          "uz": "qatlamlar (tog' jinsi qatlamlari)",
+          "collocations": [
+            "rock strata",
+            "sedimentary strata",
+            "older strata",
+            "the strata reveal"
+          ],
+          "example": "Geologists read the rock strata of a cliff face as a record of environmental change over millions of years.",
+          "synonyms": [
+            "layers",
+            "beds"
+          ]
+        },
+        {
+          "word": "seismic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to earthquakes or other vibrations of the Earth",
+          "uz": "seysmik, zilzilaga oid",
+          "collocations": [
+            "seismic activity",
+            "seismic waves",
+            "a seismic zone",
+            "seismic monitoring"
+          ],
+          "example": "Japan has some of the strictest building regulations in the world because of its high level of seismic activity.",
+          "synonyms": [
+            "earthquake-related",
+            "tectonic"
+          ]
+        },
+        {
+          "word": "albedo",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the proportion of sunlight that a surface reflects",
+          "uz": "albedo (sirtning quyosh nurini qaytarish darajasi)",
+          "collocations": [
+            "a high albedo",
+            "reduce the albedo",
+            "surface albedo",
+            "the albedo effect"
+          ],
+          "example": "Fresh snow has a very high albedo, reflecting most of the sunlight that falls on it back into space.",
+          "synonyms": [
+            "reflectivity"
+          ]
+        },
+        {
+          "word": "feedback loop",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a process in which the result of a change causes further change, either strengthening or weakening the original effect",
+          "uz": "qayta aloqa halqasi (o'zini kuchaytiruvchi yoki susaytiruvchi jarayon)",
+          "collocations": [
+            "a positive feedback loop",
+            "create a feedback loop",
+            "trigger a feedback loop",
+            "a self-reinforcing feedback loop"
+          ],
+          "example": "Melting sea ice creates a feedback loop: darker open water absorbs more heat, which causes yet more ice to melt.",
+          "synonyms": [
+            "self-reinforcing cycle",
+            "vicious circle"
+          ]
+        },
+        {
+          "word": "carbon sequestration",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the long-term capture and storage of carbon dioxide, either naturally or by technology",
+          "uz": "uglerodni yutib saqlash (sekvestratsiya)",
+          "collocations": [
+            "natural carbon sequestration",
+            "carbon sequestration in soils",
+            "promote carbon sequestration",
+            "carbon sequestration technology"
+          ],
+          "example": "Although they cover only a small fraction of the land surface, peatlands are thought to store more carbon than all the world's forests combined, which makes them vital for carbon sequestration.",
+          "synonyms": [
+            "carbon capture",
+            "carbon storage"
+          ]
+        },
+        {
+          "word": "alluvial",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "made of sand, mud and soil left behind by rivers",
+          "uz": "allyuvial (daryo yotqiziqlaridan hosil bo'lgan)",
+          "collocations": [
+            "alluvial soil",
+            "an alluvial plain",
+            "alluvial deposits",
+            "an alluvial fan"
+          ],
+          "example": "Early civilisations often developed on alluvial plains, where regular floods renewed the fertility of the soil.",
+          "synonyms": [
+            "river-deposited",
+            "sedimentary"
+          ]
+        },
+        {
+          "word": "salinity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the amount of salt contained in water or soil",
+          "uz": "sho'rlanish darajasi, tuzlilik",
+          "collocations": [
+            "soil salinity",
+            "high salinity",
+            "salinity levels",
+            "changes in salinity"
+          ],
+          "example": "Poor irrigation practices have raised soil salinity in parts of Central Asia, reducing crop yields.",
+          "synonyms": [
+            "saltiness",
+            "salt content"
+          ]
+        },
+        {
+          "word": "palaeoclimate",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the climate of a period in the distant past, studied through evidence such as ice, rock and fossils",
+          "uz": "paleoiqlim (qadimgi davrlar iqlimi)",
+          "collocations": [
+            "palaeoclimate records",
+            "reconstruct the palaeoclimate",
+            "palaeoclimate research",
+            "palaeoclimate data"
+          ],
+          "example": "Air bubbles trapped in ancient ice provide scientists with palaeoclimate data stretching back hundreds of thousands of years.",
+          "synonyms": [
+            "past climate",
+            "ancient climate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-psychology",
+      "title": "Psychology & behaviour",
+      "titleUz": "Psixologiya va xulq-atvor",
+      "category": "reading",
+      "words": [
+        {
+          "word": "perception",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the way you notice and understand something through your senses or your mind",
+          "uz": "idrok, qabul qilish; tasavvur",
+          "collocations": [
+            "the perception of",
+            "public perception",
+            "visual perception",
+            "shape perceptions"
+          ],
+          "example": "Research suggests that our perception of time can change with our mood, so that boring periods seem to pass more slowly.",
+          "synonyms": [
+            "awareness",
+            "impression"
+          ]
+        },
+        {
+          "word": "anxiety",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a feeling of worry or nervousness about what might happen",
+          "uz": "xavotir, tashvish",
+          "collocations": [
+            "suffer from anxiety",
+            "reduce anxiety",
+            "social anxiety",
+            "levels of anxiety"
+          ],
+          "example": "Moderate levels of anxiety can improve performance in tests, but high levels tend to impair it.",
+          "synonyms": [
+            "unease",
+            "apprehension"
+          ]
+        },
+        {
+          "word": "instinct",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a natural tendency to behave in a particular way without having to learn it",
+          "uz": "instinkt, tug'ma mayl",
+          "collocations": [
+            "survival instinct",
+            "by instinct",
+            "maternal instinct",
+            "follow your instincts"
+          ],
+          "example": "Newly hatched sea turtles head towards the sea by instinct, guided by the brighter horizon over the water.",
+          "synonyms": [
+            "natural tendency",
+            "intuition"
+          ]
+        },
+        {
+          "word": "stimulus",
+          "pos": "noun (plural stimuli)",
+          "stage": 1,
+          "definition": "something that causes a reaction in a person, animal or plant",
+          "uz": "stimul, qo'zg'atuvchi, turtki",
+          "collocations": [
+            "respond to a stimulus",
+            "external stimuli",
+            "visual stimuli",
+            "a powerful stimulus"
+          ],
+          "example": "In the experiment, participants pressed a button as quickly as possible whenever a visual stimulus appeared on the screen.",
+          "synonyms": [
+            "trigger",
+            "prompt"
+          ]
+        },
+        {
+          "word": "personality trait",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a quality that forms part of someone's typical character",
+          "uz": "shaxsiy xususiyat, xarakter belgisi",
+          "collocations": [
+            "a stable personality trait",
+            "inherited personality traits",
+            "measure personality traits",
+            "a dominant personality trait"
+          ],
+          "example": "Studies of twins suggest that many personality traits, such as shyness, are partly inherited.",
+          "synonyms": [
+            "characteristic",
+            "attribute"
+          ]
+        },
+        {
+          "word": "self-esteem",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the degree to which you value and respect yourself",
+          "uz": "o'zini qadrlash, o'ziga hurmat",
+          "collocations": [
+            "low self-esteem",
+            "boost self-esteem",
+            "high self-esteem",
+            "damage self-esteem"
+          ],
+          "example": "Constant comparison with others on social media may undermine young people's self-esteem.",
+          "synonyms": [
+            "self-worth",
+            "self-respect"
+          ]
+        },
+        {
+          "word": "short-term memory",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the part of the memory that holds small amounts of information for a brief time",
+          "uz": "qisqa muddatli xotira",
+          "collocations": [
+            "store in short-term memory",
+            "short-term memory capacity",
+            "impair short-term memory",
+            "short-term memory loss"
+          ],
+          "example": "Most people can hold only a handful of items in short-term memory at any one time.",
+          "synonyms": [
+            "working memory"
+          ]
+        },
+        {
+          "word": "subconscious",
+          "pos": "noun, adjective",
+          "stage": 1,
+          "definition": "the part of the mind that affects behaviour without a person being aware of it",
+          "uz": "ong osti; ong ostidagi",
+          "collocations": [
+            "the subconscious mind",
+            "at a subconscious level",
+            "a subconscious reaction",
+            "influence the subconscious"
+          ],
+          "example": "Advertisers often try to influence buyers at a subconscious level, through colour, music and imagery.",
+          "synonyms": [
+            "unconscious",
+            "subliminal"
+          ]
+        },
+        {
+          "word": "attention span",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the length of time a person can concentrate on one thing",
+          "uz": "diqqatni jamlay olish muddati",
+          "collocations": [
+            "a short attention span",
+            "a limited attention span",
+            "improve attention span",
+            "attention spans are shrinking"
+          ],
+          "example": "Teachers often break lessons into short tasks to suit the limited attention span of young children.",
+          "synonyms": [
+            "concentration",
+            "focus"
+          ]
+        },
+        {
+          "word": "impulse",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a sudden strong wish to do something without thinking about the results",
+          "uz": "to'satdan paydo bo'lgan istak, impuls",
+          "collocations": [
+            "act on impulse",
+            "resist the impulse",
+            "impulse buying",
+            "an impulse to"
+          ],
+          "example": "Shops place sweets near the checkout to encourage impulse buying.",
+          "synonyms": [
+            "urge",
+            "whim"
+          ]
+        },
+        {
+          "word": "cognition",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the mental processes of knowing, learning, thinking and understanding",
+          "uz": "bilish jarayoni, kognitsiya",
+          "collocations": [
+            "human cognition",
+            "impair cognition",
+            "social cognition",
+            "cognition and memory"
+          ],
+          "example": "Regular physical exercise appears to benefit cognition in older adults, particularly memory and attention.",
+          "synonyms": [
+            "thinking",
+            "mental processing"
+          ]
+        },
+        {
+          "word": "conformity",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "behaviour that follows the rules, attitudes or opinions of a group",
+          "uz": "ko'pchilikka moslashish, konformizm",
+          "collocations": [
+            "social conformity",
+            "pressure towards conformity",
+            "conformity to",
+            "a desire for conformity"
+          ],
+          "example": "Classic experiments on conformity showed that many people would give an obviously wrong answer rather than disagree with the rest of the group.",
+          "synonyms": [
+            "compliance",
+            "conventionality"
+          ]
+        },
+        {
+          "word": "cognitive bias",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a habit of thinking that leads people to make illogical or inaccurate judgements",
+          "uz": "kognitiv xatolik (fikrlashdagi tizimli og'ish)",
+          "collocations": [
+            "a common cognitive bias",
+            "be prone to cognitive biases",
+            "overcome cognitive bias",
+            "cognitive biases influence"
+          ],
+          "example": "Investors are as vulnerable to cognitive bias as anyone else, often holding on to failing shares in the hope that prices will recover.",
+          "synonyms": [
+            "mental bias",
+            "thinking error"
+          ]
+        },
+        {
+          "word": "empathy",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the ability to understand and share another person's feelings",
+          "uz": "hamdardlik, empatiya",
+          "collocations": [
+            "show empathy",
+            "a lack of empathy",
+            "empathy for",
+            "develop empathy"
+          ],
+          "example": "Reading fiction may help to develop empathy by encouraging readers to see the world through other people's eyes.",
+          "synonyms": [
+            "compassion",
+            "understanding"
+          ]
+        },
+        {
+          "word": "reinforcement",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process of encouraging a type of behaviour by rewarding it, or discouraging it by punishing it",
+          "uz": "mustahkamlash (xulqni rag'batlantirish orqali)",
+          "collocations": [
+            "positive reinforcement",
+            "negative reinforcement",
+            "through reinforcement",
+            "immediate reinforcement"
+          ],
+          "example": "Animal trainers rely heavily on positive reinforcement, rewarding the desired behaviour immediately with food.",
+          "synonyms": [
+            "reward",
+            "encouragement"
+          ]
+        },
+        {
+          "word": "introvert",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a quiet person who prefers spending time alone or with a few people to being in large groups",
+          "uz": "introvert, o'z ichiga yopiq odam",
+          "collocations": [
+            "a natural introvert",
+            "introverts and extroverts",
+            "introverted children",
+            "an introvert by nature"
+          ],
+          "example": "Open-plan offices can be particularly draining for introverts, who often work best in quiet surroundings.",
+          "synonyms": [
+            "reserved person",
+            "loner"
+          ]
+        },
+        {
+          "word": "recall",
+          "pos": "verb, noun",
+          "stage": 2,
+          "definition": "to bring a fact, event or piece of information back into your mind",
+          "uz": "eslamoq, yodga olmoq; eslash",
+          "collocations": [
+            "accurately recall",
+            "recall details",
+            "free recall",
+            "total recall"
+          ],
+          "example": "Participants were able to recall more words when the list was linked together in a story.",
+          "synonyms": [
+            "remember",
+            "retrieve"
+          ]
+        },
+        {
+          "word": "resilience",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the ability to recover quickly from difficulties or stress",
+          "uz": "chidamlilik, qiyinchiliklardan tez tiklanish qobiliyati",
+          "collocations": [
+            "emotional resilience",
+            "build resilience",
+            "show resilience",
+            "psychological resilience"
+          ],
+          "example": "Children who have at least one supportive adult in their lives tend to show greater resilience in the face of hardship.",
+          "synonyms": [
+            "toughness",
+            "adaptability"
+          ]
+        },
+        {
+          "word": "altruism",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "caring about others and helping them without expecting any reward",
+          "uz": "altruizm, beg'araz yordam, fidoyilik",
+          "collocations": [
+            "acts of altruism",
+            "reciprocal altruism",
+            "pure altruism",
+            "altruism towards"
+          ],
+          "example": "Biologists have long debated how altruism could evolve, since helping others may reduce an animal's own chances of survival.",
+          "synonyms": [
+            "selflessness",
+            "unselfishness"
+          ]
+        },
+        {
+          "word": "priming",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the effect by which seeing or hearing one thing unconsciously influences how a person responds to something later",
+          "uz": "prayming (oldingi taassurotning keyingi javobga ongsiz ta'siri)",
+          "collocations": [
+            "the priming effect",
+            "semantic priming",
+            "priming effects",
+            "be influenced by priming"
+          ],
+          "example": "Studies of priming show that people recognise the word 'nurse' more quickly if they have just seen the word 'doctor'.",
+          "synonyms": [
+            "unconscious cueing"
+          ]
+        },
+        {
+          "word": "cognitive dissonance",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the uncomfortable feeling of holding two conflicting beliefs, or of acting against one's own beliefs",
+          "uz": "kognitiv dissonans (ichki ziddiyat holati)",
+          "collocations": [
+            "experience cognitive dissonance",
+            "reduce cognitive dissonance",
+            "a state of cognitive dissonance",
+            "cognitive dissonance arises"
+          ],
+          "example": "Smokers who know the health risks may reduce cognitive dissonance by convincing themselves that the dangers are exaggerated.",
+          "synonyms": [
+            "inner conflict",
+            "psychological tension"
+          ]
+        },
+        {
+          "word": "bystander effect",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the tendency for people to be less likely to help someone in trouble when other people are present",
+          "uz": "guvohlar effekti (boshqalar bor joyda yordam berish ehtimolining kamayishi)",
+          "collocations": [
+            "explain the bystander effect",
+            "overcome the bystander effect",
+            "a classic example of the bystander effect",
+            "research on the bystander effect"
+          ],
+          "example": "The bystander effect suggests that a person who collapses in a crowded street may receive help more slowly than someone who collapses on a quiet road.",
+          "synonyms": [
+            "bystander apathy",
+            "diffusion of responsibility"
+          ]
+        },
+        {
+          "word": "neuroplasticity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the brain's ability to change and form new connections throughout life",
+          "uz": "neyroplastiklik (miyaning o'zgarish va moslashish qobiliyati)",
+          "collocations": [
+            "promote neuroplasticity",
+            "evidence of neuroplasticity",
+            "neuroplasticity allows",
+            "harness neuroplasticity"
+          ],
+          "example": "Thanks to neuroplasticity, patients who have suffered a stroke can sometimes regain lost skills through intensive rehabilitation.",
+          "synonyms": [
+            "brain plasticity",
+            "neural plasticity"
+          ]
+        },
+        {
+          "word": "introspection",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the careful examination of your own thoughts and feelings",
+          "uz": "o'z-o'zini tahlil qilish, introspeksiya",
+          "collocations": [
+            "a period of introspection",
+            "rely on introspection",
+            "a moment of introspection",
+            "deep introspection"
+          ],
+          "example": "Early psychologists relied heavily on introspection, asking trained observers to describe their own mental experiences.",
+          "synonyms": [
+            "self-examination",
+            "self-reflection"
+          ]
+        },
+        {
+          "word": "delayed gratification",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the choice to wait for a larger reward later instead of taking a smaller one immediately",
+          "uz": "zavqni kechiktirish (kattaroq mukofot uchun sabr qilish)",
+          "collocations": [
+            "a capacity for delayed gratification",
+            "practise delayed gratification",
+            "the ability to delay gratification",
+            "delayed gratification tasks"
+          ],
+          "example": "In well-known experiments, children were offered one sweet immediately or two if they could wait, a simple test of delayed gratification.",
+          "synonyms": [
+            "self-control",
+            "deferred reward"
+          ]
+        },
+        {
+          "word": "rationalise",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to find reasons that make your behaviour or a decision seem sensible, even when the real reasons are different",
+          "uz": "o'zini oqlamoq, (xatti-harakatiga) asos topmoq",
+          "collocations": [
+            "rationalise a decision",
+            "attempt to rationalise",
+            "rationalise behaviour",
+            "rationalise away"
+          ],
+          "example": "People tend to rationalise poor purchases after the event rather than admit that they have made a mistake.",
+          "synonyms": [
+            "justify",
+            "explain away"
+          ]
+        },
+        {
+          "word": "habituation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process by which a reaction to something becomes weaker because it happens again and again",
+          "uz": "ko'nikish, odatlanish",
+          "collocations": [
+            "the process of habituation",
+            "habituation to noise",
+            "rapid habituation",
+            "habituation occurs"
+          ],
+          "example": "Through habituation, people living near airports gradually stop noticing the noise of planes overhead.",
+          "synonyms": [
+            "acclimatisation",
+            "familiarisation"
+          ]
+        },
+        {
+          "word": "conditioning",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a process of learning in which behaviour is shaped by linking it with a reward, a punishment or a signal",
+          "uz": "shartli refleks hosil qilish, konditsionlash",
+          "collocations": [
+            "classical conditioning",
+            "operant conditioning",
+            "social conditioning",
+            "through conditioning"
+          ],
+          "example": "In classical conditioning experiments, dogs learned to salivate at a sound that had repeatedly been paired with food.",
+          "synonyms": [
+            "training",
+            "learned association"
+          ]
+        },
+        {
+          "word": "self-efficacy",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a person's belief in their own ability to succeed at a particular task",
+          "uz": "o'z kuchiga ishonch (vazifani uddalay olishiga)",
+          "collocations": [
+            "a sense of self-efficacy",
+            "high self-efficacy",
+            "boost self-efficacy",
+            "low self-efficacy"
+          ],
+          "example": "Students with strong self-efficacy tend to persist with difficult problems rather than give up.",
+          "synonyms": [
+            "self-belief",
+            "self-confidence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-history",
+      "title": "History & archaeology",
+      "titleUz": "Tarix va arxeologiya",
+      "category": "reading",
+      "words": [
+        {
+          "word": "civilisation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a well-organised society with its own culture, laws and way of life",
+          "uz": "sivilizatsiya, madaniyat",
+          "collocations": [
+            "ancient civilisations",
+            "the rise of civilisation",
+            "the cradle of civilisation",
+            "an advanced civilisation"
+          ],
+          "example": "Mesopotamia is often described as a cradle of civilisation because writing and cities developed there very early.",
+          "synonyms": [
+            "culture",
+            "society"
+          ]
+        },
+        {
+          "word": "empire",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a group of countries or territories ruled by a single government or ruler",
+          "uz": "imperiya, saltanat",
+          "collocations": [
+            "the collapse of an empire",
+            "build an empire",
+            "a vast empire",
+            "the decline of the empire"
+          ],
+          "example": "At its height, the Roman Empire stretched from Britain in the north-west to Egypt and Syria in the east.",
+          "synonyms": [
+            "realm",
+            "dominion"
+          ]
+        },
+        {
+          "word": "settlement",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a place where people come to live and build homes, especially where nobody lived before",
+          "uz": "aholi punkti, manzilgoh",
+          "collocations": [
+            "an early settlement",
+            "a permanent settlement",
+            "human settlement",
+            "establish a settlement"
+          ],
+          "example": "The shift from hunting to farming allowed people to build permanent settlements for the first time.",
+          "synonyms": [
+            "community",
+            "colony"
+          ]
+        },
+        {
+          "word": "ruins",
+          "pos": "noun (plural)",
+          "stage": 1,
+          "definition": "the parts of a building or town that remain after it has been badly damaged or destroyed",
+          "uz": "xarobalar, vayronalar",
+          "collocations": [
+            "ancient ruins",
+            "lie in ruins",
+            "the ruins of",
+            "explore the ruins"
+          ],
+          "example": "The ruins of the ancient city lay hidden beneath dense jungle until they were mapped from the air.",
+          "synonyms": [
+            "remains",
+            "remnants"
+          ]
+        },
+        {
+          "word": "era",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a period of history with particular features or events",
+          "uz": "davr, era",
+          "collocations": [
+            "a new era",
+            "the Victorian era",
+            "mark the end of an era",
+            "the modern era"
+          ],
+          "example": "The invention of the printing press marked the beginning of a new era in the spread of knowledge.",
+          "synonyms": [
+            "age",
+            "period"
+          ]
+        },
+        {
+          "word": "dynasty",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a series of rulers who all come from the same family",
+          "uz": "sulola",
+          "collocations": [
+            "a ruling dynasty",
+            "found a dynasty",
+            "the Ming dynasty",
+            "under the dynasty"
+          ],
+          "example": "The Timurid dynasty turned Samarkand into one of the most splendid cities of the medieval Islamic world.",
+          "synonyms": [
+            "royal house",
+            "line of rulers"
+          ]
+        },
+        {
+          "word": "excavation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the careful digging of a site in order to find objects from the past",
+          "uz": "qazishma, arxeologik qazish ishlari",
+          "collocations": [
+            "an archaeological excavation",
+            "carry out an excavation",
+            "an excavation site",
+            "during the excavation"
+          ],
+          "example": "Excavation of the site revealed the foundations of houses, along with pottery and stone tools.",
+          "synonyms": [
+            "dig",
+            "unearthing"
+          ]
+        },
+        {
+          "word": "archaeologist",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who studies the past by digging up and examining old objects and buildings",
+          "uz": "arxeolog",
+          "collocations": [
+            "a team of archaeologists",
+            "archaeologists discovered",
+            "archaeologists believe",
+            "a leading archaeologist"
+          ],
+          "example": "Archaeologists have uncovered the remains of a Bronze Age village buried beneath layers of river silt.",
+          "synonyms": [
+            "excavator",
+            "antiquarian"
+          ]
+        },
+        {
+          "word": "archive",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a collection of historical records, or the place where they are kept",
+          "uz": "arxiv",
+          "collocations": [
+            "the national archives",
+            "archive material",
+            "in the archives",
+            "historical archives"
+          ],
+          "example": "Historians spent years examining letters held in the national archives to reconstruct the events of the war.",
+          "synonyms": [
+            "records",
+            "register"
+          ]
+        },
+        {
+          "word": "conquest",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the act of taking control of a country or people by force",
+          "uz": "zabt etish, istilo",
+          "collocations": [
+            "military conquest",
+            "the conquest of",
+            "a period of conquest",
+            "wars of conquest"
+          ],
+          "example": "The Mongol conquests of the thirteenth century created the largest land empire the world had ever seen.",
+          "synonyms": [
+            "invasion",
+            "occupation"
+          ]
+        },
+        {
+          "word": "inscription",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "words carved or written on stone, metal or another hard surface",
+          "uz": "bitik, yozuv (toshga o'yilgan)",
+          "collocations": [
+            "an ancient inscription",
+            "bear an inscription",
+            "stone inscriptions",
+            "decipher an inscription"
+          ],
+          "example": "The stone bore the same inscription in three different scripts, which helped scholars to understand Egyptian hieroglyphs.",
+          "synonyms": [
+            "engraving",
+            "carving"
+          ]
+        },
+        {
+          "word": "nomadic",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "moving from place to place rather than living in one place",
+          "uz": "ko'chmanchi",
+          "collocations": [
+            "nomadic tribes",
+            "a nomadic lifestyle",
+            "nomadic herders",
+            "semi-nomadic"
+          ],
+          "example": "For centuries, nomadic herders moved their flocks across the steppes of Central Asia with the seasons.",
+          "synonyms": [
+            "itinerant",
+            "migratory"
+          ]
+        },
+        {
+          "word": "relic",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "an object, building or custom that survives from an earlier time",
+          "uz": "yodgorlik, qoldiq, relikt",
+          "collocations": [
+            "a relic of the past",
+            "ancient relics",
+            "a relic from",
+            "religious relics"
+          ],
+          "example": "The old stone walls are a relic of a time when the town needed protection from raiders.",
+          "synonyms": [
+            "remnant",
+            "vestige"
+          ]
+        },
+        {
+          "word": "medieval",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to the Middle Ages, roughly the period from the 5th to the 15th century",
+          "uz": "o'rta asrlarga oid",
+          "collocations": [
+            "medieval times",
+            "medieval architecture",
+            "the medieval period",
+            "medieval manuscripts"
+          ],
+          "example": "Medieval scholars in cities such as Baghdad preserved and expanded much of the scientific knowledge of ancient Greece.",
+          "synonyms": [
+            "of the Middle Ages"
+          ]
+        },
+        {
+          "word": "prehistoric",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "belonging to the time before people kept written records",
+          "uz": "tarixdan oldingi (yozuv paydo bo'lishidan avvalgi)",
+          "collocations": [
+            "prehistoric times",
+            "prehistoric cave paintings",
+            "prehistoric people",
+            "prehistoric remains"
+          ],
+          "example": "Prehistoric cave paintings show that people were creating art tens of thousands of years ago.",
+          "synonyms": [
+            "ancient",
+            "primeval"
+          ]
+        },
+        {
+          "word": "manuscript",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a book or document written by hand, especially before printing was invented",
+          "uz": "qo'lyozma",
+          "collocations": [
+            "an ancient manuscript",
+            "illuminated manuscripts",
+            "the original manuscript",
+            "a manuscript collection"
+          ],
+          "example": "Before the printing press, every copy of a book had to be produced as a handwritten manuscript, often taking months.",
+          "synonyms": [
+            "handwritten document",
+            "codex"
+          ]
+        },
+        {
+          "word": "chronicle",
+          "pos": "noun, verb",
+          "stage": 2,
+          "definition": "a written record of historical events in the order in which they happened",
+          "uz": "solnoma, yilnoma",
+          "collocations": [
+            "a medieval chronicle",
+            "chronicle the history of",
+            "according to the chronicle",
+            "a detailed chronicle"
+          ],
+          "example": "Monks kept chronicles recording major events such as wars, famines and the deaths of kings.",
+          "synonyms": [
+            "annals",
+            "account"
+          ]
+        },
+        {
+          "word": "trade route",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a path regularly used by merchants to transport goods from one region to another",
+          "uz": "savdo yo'li",
+          "collocations": [
+            "an ancient trade route",
+            "along the trade route",
+            "control trade routes",
+            "a major trade route"
+          ],
+          "example": "Cities such as Bukhara grew wealthy from their position on trade routes linking China with the Mediterranean.",
+          "synonyms": [
+            "commercial route",
+            "caravan route"
+          ]
+        },
+        {
+          "word": "hunter-gatherer",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a member of a society that lives by hunting animals and collecting wild plants",
+          "uz": "ovchi-teruvchi (ovchilik va terimchilik bilan yashovchi odam)",
+          "collocations": [
+            "hunter-gatherer societies",
+            "hunter-gatherer communities",
+            "a hunter-gatherer lifestyle",
+            "early hunter-gatherers"
+          ],
+          "example": "For most of human history, people lived as hunter-gatherers in small, mobile groups.",
+          "synonyms": [
+            "forager"
+          ]
+        },
+        {
+          "word": "decipher",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to succeed in reading or understanding writing that is difficult or in an unknown script",
+          "uz": "(qadimiy yozuvni) o'qimoq, sirini ochmoq",
+          "collocations": [
+            "decipher a script",
+            "decipher an inscription",
+            "attempt to decipher",
+            "yet to be deciphered"
+          ],
+          "example": "Some ancient scripts have yet to be deciphered, so the languages they record remain a mystery.",
+          "synonyms": [
+            "decode",
+            "interpret"
+          ]
+        },
+        {
+          "word": "radiocarbon dating",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a method of finding the age of material that was once alive by measuring a form of carbon in it",
+          "uz": "radiouglerod usulida yoshini aniqlash",
+          "collocations": [
+            "use radiocarbon dating",
+            "radiocarbon dating of",
+            "radiocarbon dating suggests",
+            "confirmed by radiocarbon dating"
+          ],
+          "example": "Radiocarbon dating can be used only on organic material, such as bone, wood or charcoal, up to around 50,000 years old.",
+          "synonyms": [
+            "carbon dating"
+          ]
+        },
+        {
+          "word": "antiquity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the ancient past, especially the period before the Middle Ages; also an object from that time",
+          "uz": "qadimiyat, qadim zamon; qadimiy buyum",
+          "collocations": [
+            "in antiquity",
+            "classical antiquity",
+            "since antiquity",
+            "of great antiquity"
+          ],
+          "example": "Silk was traded over long distances in antiquity, reaching the Roman world from China.",
+          "synonyms": [
+            "ancient times",
+            "the ancient past"
+          ]
+        },
+        {
+          "word": "feudal",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to the medieval system in which people worked land for a lord in return for his protection",
+          "uz": "feodal",
+          "collocations": [
+            "the feudal system",
+            "feudal society",
+            "feudal lords",
+            "feudal obligations"
+          ],
+          "example": "Under the feudal system, peasants farmed the lord's land and owed him labour in exchange for protection.",
+          "synonyms": [
+            "manorial",
+            "medieval"
+          ]
+        },
+        {
+          "word": "iconography",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the images and symbols used in art, or the study of what they mean",
+          "uz": "ikonografiya, tasviriy ramzlar tizimi",
+          "collocations": [
+            "religious iconography",
+            "political iconography",
+            "the iconography of",
+            "rich iconography"
+          ],
+          "example": "By studying the iconography on coins, historians can learn how rulers wished to be seen by their subjects.",
+          "synonyms": [
+            "symbolism",
+            "imagery"
+          ]
+        },
+        {
+          "word": "epoch",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a long period of time marked by particular events or features",
+          "uz": "davr, epoxa",
+          "collocations": [
+            "a new epoch",
+            "mark an epoch",
+            "a geological epoch",
+            "the beginning of an epoch"
+          ],
+          "example": "Some scientists argue that human impact on the planet justifies naming a new geological epoch, the Anthropocene.",
+          "synonyms": [
+            "era",
+            "age"
+          ]
+        },
+        {
+          "word": "primary source",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an original document or object from the period that is being studied",
+          "uz": "birlamchi manba",
+          "collocations": [
+            "rely on primary sources",
+            "a valuable primary source",
+            "primary source material",
+            "consult primary sources"
+          ],
+          "example": "Diaries and letters are valuable primary sources because they record events as people experienced them at the time.",
+          "synonyms": [
+            "original source",
+            "first-hand account"
+          ]
+        },
+        {
+          "word": "subjugate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to bring a people or country under your control by force",
+          "uz": "bo'ysundirmoq, qaram qilmoq",
+          "collocations": [
+            "subjugate a population",
+            "subjugated peoples",
+            "be subjugated by",
+            "attempt to subjugate"
+          ],
+          "example": "The empire subjugated neighbouring peoples and forced them to pay heavy tribute.",
+          "synonyms": [
+            "conquer",
+            "subdue"
+          ]
+        },
+        {
+          "word": "polity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "an organised society or state with its own system of government",
+          "uz": "siyosiy birlik, davlat tuzilmasi",
+          "collocations": [
+            "an independent polity",
+            "a centralised polity",
+            "small polities",
+            "an early polity"
+          ],
+          "example": "The region was divided into a number of small polities, each ruled by a local chief.",
+          "synonyms": [
+            "state",
+            "political entity"
+          ]
+        },
+        {
+          "word": "subsistence",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the state of having just enough food or money to stay alive",
+          "uz": "tirikchilik, (minimal darajada) kun ko'rish",
+          "collocations": [
+            "subsistence farming",
+            "a means of subsistence",
+            "at subsistence level",
+            "a subsistence economy"
+          ],
+          "example": "Most medieval peasants practised subsistence farming, growing only enough food to feed their own households.",
+          "synonyms": [
+            "survival",
+            "sustenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rd-economics",
+      "title": "Economics & business",
+      "titleUz": "Iqtisodiyot va biznes",
+      "category": "reading",
+      "words": [
+        {
+          "word": "inflation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a general rise in prices over time, which reduces what money can buy",
+          "uz": "inflyatsiya, narxlarning umumiy o'sishi",
+          "collocations": [
+            "high inflation",
+            "the rate of inflation",
+            "bring inflation under control",
+            "inflation rises"
+          ],
+          "example": "When inflation is high, savings lose value because the same amount of money buys fewer goods.",
+          "synonyms": [
+            "rising prices",
+            "price increases"
+          ]
+        },
+        {
+          "word": "recession",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a period when a country's economy shrinks and trade and employment fall",
+          "uz": "iqtisodiy tanazzul, retsessiya",
+          "collocations": [
+            "a deep recession",
+            "enter a recession",
+            "emerge from recession",
+            "during the recession"
+          ],
+          "example": "Unemployment usually rises during a recession, as firms cut costs and postpone investment.",
+          "synonyms": [
+            "downturn",
+            "slump"
+          ]
+        },
+        {
+          "word": "profit margin",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the difference between what something costs to produce and the price it is sold for, often given as a percentage",
+          "uz": "foyda marjasi (foyda ulushi)",
+          "collocations": [
+            "a narrow profit margin",
+            "increase profit margins",
+            "healthy profit margins",
+            "squeeze profit margins"
+          ],
+          "example": "Supermarkets typically operate on narrow profit margins, relying on high sales volumes to make money.",
+          "synonyms": [
+            "margin",
+            "mark-up"
+          ]
+        },
+        {
+          "word": "interest rate",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the percentage charged for borrowing money or paid on money saved",
+          "uz": "foiz stavkasi",
+          "collocations": [
+            "raise interest rates",
+            "low interest rates",
+            "cut interest rates",
+            "interest rates rise"
+          ],
+          "example": "Central banks often raise interest rates to slow borrowing and bring inflation under control.",
+          "synonyms": [
+            "borrowing rate",
+            "lending rate"
+          ]
+        },
+        {
+          "word": "dividend",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a share of a company's profits that is paid to its shareholders",
+          "uz": "dividend (aksiyadorlarga to'lanadigan foyda ulushi)",
+          "collocations": [
+            "pay a dividend",
+            "dividend payments",
+            "cut the dividend",
+            "an annual dividend"
+          ],
+          "example": "Mature companies tend to pay regular dividends, whereas young firms usually reinvest their profits in growth.",
+          "synonyms": [
+            "share of profits",
+            "payout"
+          ]
+        },
+        {
+          "word": "market share",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the percentage of total sales in a market that one company has",
+          "uz": "bozor ulushi",
+          "collocations": [
+            "gain market share",
+            "lose market share",
+            "a dominant market share",
+            "increase market share"
+          ],
+          "example": "Smaller firms gained market share by offering cheaper and more flexible alternatives to established brands.",
+          "synonyms": [
+            "share of the market",
+            "sales share"
+          ]
+        },
+        {
+          "word": "shareholder",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person or organisation that owns shares in a company",
+          "uz": "aksiyador, aksiya egasi",
+          "collocations": [
+            "a major shareholder",
+            "shareholder value",
+            "pay dividends to shareholders",
+            "shareholders vote"
+          ],
+          "example": "Shareholders voted against the takeover, arguing that the price offered undervalued the company.",
+          "synonyms": [
+            "stockholder",
+            "investor"
+          ]
+        },
+        {
+          "word": "start-up",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a newly established business, often one based on a new idea or technology",
+          "uz": "startap, yangi tashkil etilgan kompaniya",
+          "collocations": [
+            "a tech start-up",
+            "launch a start-up",
+            "start-up costs",
+            "a successful start-up"
+          ],
+          "example": "A large proportion of start-ups fail within their first few years, often because they run out of money.",
+          "synonyms": [
+            "new venture",
+            "new business"
+          ]
+        },
+        {
+          "word": "turnover",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the total value of the sales a business makes in a particular period; also the rate at which staff leave and are replaced",
+          "uz": "aylanma (savdo hajmi); xodimlar almashinuvi",
+          "collocations": [
+            "annual turnover",
+            "a turnover of",
+            "staff turnover",
+            "high turnover"
+          ],
+          "example": "The firm's annual turnover doubled within three years after it began selling online.",
+          "synonyms": [
+            "sales revenue",
+            "takings"
+          ]
+        },
+        {
+          "word": "consumer spending",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the total amount of money that households spend on goods and services",
+          "uz": "iste'molchilar xarajatlari",
+          "collocations": [
+            "a rise in consumer spending",
+            "boost consumer spending",
+            "consumer spending falls",
+            "weak consumer spending"
+          ],
+          "example": "Because consumer spending makes up a large share of the economy, a fall in confidence can quickly affect growth.",
+          "synonyms": [
+            "household spending",
+            "consumption"
+          ]
+        },
+        {
+          "word": "monopoly",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "complete control of a market by one company, so that there is no competition",
+          "uz": "monopoliya, yakka hukmronlik",
+          "collocations": [
+            "a virtual monopoly",
+            "hold a monopoly on",
+            "break up a monopoly",
+            "a state monopoly"
+          ],
+          "example": "Without competition, a company with a monopoly can raise prices with little fear of losing customers.",
+          "synonyms": [
+            "sole control",
+            "exclusive control"
+          ]
+        },
+        {
+          "word": "commodity",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a raw material or basic product that is bought and sold, such as oil, wheat or copper",
+          "uz": "tovar, xomashyo mahsuloti",
+          "collocations": [
+            "commodity prices",
+            "a valuable commodity",
+            "commodity markets",
+            "agricultural commodities"
+          ],
+          "example": "Countries that rely on exporting a single commodity are highly exposed to swings in world prices.",
+          "synonyms": [
+            "raw material",
+            "goods"
+          ]
+        },
+        {
+          "word": "privatisation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the sale of a state-owned company or service to private owners",
+          "uz": "xususiylashtirish",
+          "collocations": [
+            "the privatisation of",
+            "oppose privatisation",
+            "a wave of privatisation",
+            "a privatisation programme"
+          ],
+          "example": "Supporters of privatisation argue that private owners run industries more efficiently, while critics fear higher prices for consumers.",
+          "synonyms": [
+            "denationalisation",
+            "selling off"
+          ]
+        },
+        {
+          "word": "niche market",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a small, specialised group of customers for a particular type of product",
+          "uz": "tor (maxsus) bozor segmenti",
+          "collocations": [
+            "target a niche market",
+            "a lucrative niche market",
+            "cater to a niche market",
+            "a growing niche market"
+          ],
+          "example": "Small producers often survive by targeting a niche market, such as organic or handmade goods, that larger firms ignore.",
+          "synonyms": [
+            "specialist market",
+            "market segment"
+          ]
+        },
+        {
+          "word": "purchasing power",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the amount of goods and services that money or income can buy",
+          "uz": "xarid qobiliyati",
+          "collocations": [
+            "the purchasing power of",
+            "reduced purchasing power",
+            "purchasing power falls",
+            "consumer purchasing power"
+          ],
+          "example": "If wages rise more slowly than prices, workers' purchasing power gradually declines.",
+          "synonyms": [
+            "buying power",
+            "spending power"
+          ]
+        },
+        {
+          "word": "overheads",
+          "pos": "noun (plural)",
+          "stage": 2,
+          "definition": "the regular costs of running a business, such as rent, heating and electricity",
+          "uz": "qo'shimcha (doimiy) xarajatlar",
+          "collocations": [
+            "low overheads",
+            "cut overheads",
+            "high overheads",
+            "cover overheads"
+          ],
+          "example": "Online retailers can keep overheads low because they do not need to rent expensive high-street shops.",
+          "synonyms": [
+            "running costs",
+            "fixed costs"
+          ]
+        },
+        {
+          "word": "merger",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the joining of two or more companies to form one",
+          "uz": "qo'shilish (kompaniyalarning birlashishi)",
+          "collocations": [
+            "a proposed merger",
+            "mergers and acquisitions",
+            "approve a merger",
+            "a merger between"
+          ],
+          "example": "Regulators blocked the merger on the grounds that it would reduce competition and raise prices.",
+          "synonyms": [
+            "amalgamation",
+            "consolidation"
+          ]
+        },
+        {
+          "word": "stakeholder",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a person or group with an interest in a business or project, such as employees, customers or local residents",
+          "uz": "manfaatdor tomon",
+          "collocations": [
+            "key stakeholders",
+            "consult stakeholders",
+            "stakeholder engagement",
+            "all stakeholders involved"
+          ],
+          "example": "The planning committee consulted all stakeholders, including residents and local businesses, before approving the project.",
+          "synonyms": [
+            "interested party",
+            "participant"
+          ]
+        },
+        {
+          "word": "market forces",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the effects of supply and demand, which influence prices, wages and production without government control",
+          "uz": "bozor kuchlari (talab va taklif ta'siri)",
+          "collocations": [
+            "leave it to market forces",
+            "be driven by market forces",
+            "subject to market forces",
+            "market forces determine"
+          ],
+          "example": "Some economists argue that housing should not be left entirely to market forces, since rents may rise beyond what ordinary workers can afford.",
+          "synonyms": [
+            "supply and demand",
+            "the free market"
+          ]
+        },
+        {
+          "word": "gross domestic product",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the total value of the goods and services produced in a country in one year",
+          "uz": "yalpi ichki mahsulot (YaIM)",
+          "collocations": [
+            "gross domestic product per capita",
+            "growth in gross domestic product",
+            "measure gross domestic product",
+            "a share of gross domestic product"
+          ],
+          "example": "Gross domestic product is a useful measure of economic activity, but it says little about how income is distributed.",
+          "synonyms": [
+            "GDP",
+            "national output"
+          ]
+        },
+        {
+          "word": "liquidity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the ease with which an asset can be turned into cash; also the cash a business or bank has available",
+          "uz": "likvidlik (aktivni tez naqd pulga aylantirish imkoniyati)",
+          "collocations": [
+            "a liquidity crisis",
+            "provide liquidity",
+            "a lack of liquidity",
+            "maintain liquidity"
+          ],
+          "example": "During the crisis, central banks provided emergency liquidity to stop the banking system from collapsing.",
+          "synonyms": [
+            "cash availability",
+            "convertibility"
+          ]
+        },
+        {
+          "word": "deflation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a general fall in prices over time",
+          "uz": "deflyatsiya, narxlarning umumiy pasayishi",
+          "collocations": [
+            "a period of deflation",
+            "the risk of deflation",
+            "persistent deflation",
+            "fall into deflation"
+          ],
+          "example": "Although falling prices may sound attractive, prolonged deflation can harm an economy, as consumers delay purchases in the hope that goods will become cheaper.",
+          "synonyms": [
+            "falling prices",
+            "price decline"
+          ]
+        },
+        {
+          "word": "diminishing returns",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the point at which adding more of something produces smaller and smaller increases in output",
+          "uz": "kamayib boruvchi samara (qaytim)",
+          "collocations": [
+            "the law of diminishing returns",
+            "reach the point of diminishing returns",
+            "subject to diminishing returns",
+            "suffer from diminishing returns"
+          ],
+          "example": "Adding more fertiliser eventually brings diminishing returns, as each extra kilogram increases the harvest by less than the one before.",
+          "synonyms": [
+            "decreasing returns"
+          ]
+        },
+        {
+          "word": "insolvency",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the state of being unable to pay your debts",
+          "uz": "to'lovga qobiliyatsizlik, bankrotlik",
+          "collocations": [
+            "face insolvency",
+            "on the verge of insolvency",
+            "declare insolvency",
+            "corporate insolvency"
+          ],
+          "example": "Several airlines were pushed to the brink of insolvency when international travel came to a near standstill.",
+          "synonyms": [
+            "bankruptcy",
+            "financial failure"
+          ]
+        },
+        {
+          "word": "stagnation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a long period with little or no growth or development",
+          "uz": "turg'unlik, to'xtab qolish",
+          "collocations": [
+            "economic stagnation",
+            "wage stagnation",
+            "a period of stagnation",
+            "fall into stagnation"
+          ],
+          "example": "In some countries, long periods of wage stagnation have left many workers no better off in real terms than their parents were.",
+          "synonyms": [
+            "inertia",
+            "standstill"
+          ]
+        },
+        {
+          "word": "monetary policy",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the actions a central bank takes to control the supply of money and the level of interest rates",
+          "uz": "pul-kredit siyosati",
+          "collocations": [
+            "tighten monetary policy",
+            "loose monetary policy",
+            "monetary policy decisions",
+            "conduct monetary policy"
+          ],
+          "example": "Many central banks use monetary policy to keep inflation close to a stated target, often around two per cent.",
+          "synonyms": [
+            "central bank policy",
+            "interest-rate policy"
+          ]
+        },
+        {
+          "word": "oligopoly",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a market that is controlled by a small number of large companies",
+          "uz": "oligopoliya (bozorni bir necha yirik kompaniya nazorat qilishi)",
+          "collocations": [
+            "form an oligopoly",
+            "an oligopoly of",
+            "a global oligopoly",
+            "operate as an oligopoly"
+          ],
+          "example": "Because the industry is an oligopoly, a few firms can keep prices high without openly agreeing to do so.",
+          "synonyms": [
+            "market concentration"
+          ]
+        },
+        {
+          "word": "elasticity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the degree to which demand or supply changes when the price changes",
+          "uz": "elastiklik (talab yoki taklifning narxga sezgirligi)",
+          "collocations": [
+            "price elasticity",
+            "the elasticity of demand",
+            "low elasticity",
+            "high elasticity"
+          ],
+          "example": "Basic foods tend to have low price elasticity: people continue to buy them even when prices rise.",
+          "synonyms": [
+            "responsiveness",
+            "sensitivity"
+          ]
+        },
+        {
+          "word": "speculative bubble",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which the price of an asset rises far above its real value because buyers expect it to keep rising",
+          "uz": "spekulyativ pufak (asossiz narx o'sishi)",
+          "collocations": [
+            "a speculative bubble bursts",
+            "inflate a speculative bubble",
+            "a speculative bubble in",
+            "the collapse of a speculative bubble"
+          ],
+          "example": "The tulip craze in the Netherlands in the 1630s is often cited as one of the earliest examples of a speculative bubble.",
+          "synonyms": [
+            "asset bubble",
+            "market bubble"
+          ]
+        },
+        {
+          "word": "collateral",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "property or other assets that a borrower promises to give to a lender if a loan is not repaid",
+          "uz": "garov (kredit uchun)",
+          "collocations": [
+            "offer collateral",
+            "use as collateral",
+            "collateral for a loan",
+            "provide collateral"
+          ],
+          "example": "Many small farmers cannot borrow from banks because they have no land or property to offer as collateral.",
+          "synonyms": [
+            "security",
+            "guarantee"
+          ]
+        }
+      ]
+    }
+  ]
+}

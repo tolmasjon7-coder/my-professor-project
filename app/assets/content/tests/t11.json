@@ -1,0 +1,429 @@
+{
+  "tests": [
+    {
+      "id": "t11",
+      "title": "Full Reading Test 11",
+      "passages": [
+        {
+          "id": "t11-p1-qanats",
+          "stage": 1,
+          "title": "Rivers Beneath the Desert",
+          "topic": "History and Technology",
+          "skill": "Matching headings, True / False / Not Given and sentence completion",
+          "paragraphs": [
+            "In many of the world's driest regions, a traveller crossing open country may notice a curious line of mounds stretching towards the horizon, each one ringed with earth like a giant anthill. These are not natural features. Each mound marks the top of a vertical shaft leading down to a tunnel, and the tunnel is part of a qanat: an underground channel that carries water from a distant source to fields and settlements. Qanats are generally thought to have been developed on the Iranian plateau roughly three thousand years ago, and in parts of Iran some are still in use today.",
+            "The principle behind a qanat is simple, although its construction is not. Builders first locate groundwater, usually at the foot of hills or mountains, where water from rain and melting snow collects beneath the surface. Here they sink what is often called the 'mother well', which may be dozens of metres deep. Then, starting from the place where the water is to be used, they dig a tunnel back towards this well, with a slope so gentle that the water flows along it without wearing away the walls. Because the outlet is very slightly lower than the source, water travels the whole distance by gravity alone, sometimes for many kilometres, and no pumping of any kind is required.",
+            "The vertical shafts serve several purposes. During construction, they allow workers to haul excavated soil to the surface and let fresh air reach those digging below. Once the qanat is finished, the shafts provide access for cleaning and repairs, which are needed regularly because sediment builds up and sections of the tunnel can collapse. This work was traditionally carried out by specialist diggers, whose skills were often passed from father to son. It was demanding and dangerous: the tunnels were narrow, the air could be poor, and a sudden collapse could trap a worker underground.",
+            "For communities in hot, dry climates, the advantages of this design were considerable. Water in an open canal can lose a large share of its volume to evaporation before it reaches its destination, whereas water flowing underground is shielded from the sun and the wind. Moreover, a qanat cannot take more water than the aquifer naturally releases into it. The flow rises after wet years and falls during droughts, but the system does not exhaust the underground supply. In this sense it is a sustainable technology, and it allowed many villages to survive in the same location for centuries.",
+            "Since a qanat flows day and night, its water had to be divided fairly among the families who depended on it. Many communities developed detailed schedules in which each household received the entire flow for a fixed period. In earlier times this period was often measured with a simple device: a bowl with a small hole in its base, placed in a larger vessel of water, which slowly filled and sank. Rights to these time shares could be inherited, bought or sold, and disagreements were settled by local officials or councils. Water was also stored in pools so that it could be used when needed, and in some towns it was channelled beneath houses, where it helped to cool the rooms above.",
+            "The technology spread far beyond its probable birthplace. Similar systems are found across the Middle East and North Africa; in the Algerian Sahara they are known as foggaras, while in Oman a network of channels called aflaj still irrigates date palms. In Afghanistan, Pakistan and the Turpan region of western China, comparable tunnels are called karez. The idea also reached Spain, and Spanish settlers are thought to have taken it on to parts of the Americas. Whether all of these systems descend from a single invention, or whether some were developed independently, is still debated.",
+            "Today, however, many qanats have fallen into disuse. The arrival of motorised pumps and deep wells allowed farmers to draw groundwater far faster than before, and in many areas this has lowered the water table so much that traditional channels have run dry. The movement of young people from the countryside to cities has also left fewer hands available for the hard work of maintenance. Nevertheless, there is growing interest in restoring these systems. Governments and international organisations increasingly treat qanats as an important part of cultural heritage, and a group of Iranian examples has been added to UNESCO's World Heritage List. Supporters argue that, at a time when groundwater levels are falling in many dry regions, the qanat's built-in limit on extraction offers a lesson worth relearning."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+              "options": [
+                "i  Conserving both water and the source it comes from",
+                "ii  Disputes between neighbouring villages over water",
+                "iii  How water travels without mechanical power",
+                "iv  A technique adopted in many different regions",
+                "v  The greater efficiency of modern pumping methods",
+                "vi  Dividing a continuous supply among many users",
+                "vii  The functions of the shafts and the hazards of upkeep",
+                "viii  Uncertainty about where the qanat was first invented",
+                "ix  Neglect, and renewed efforts at preservation"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "iii  How water travels without mechanical power",
+                  "evidence": "water travels the whole distance by gravity alone, sometimes for many kilometres, and no pumping of any kind is required",
+                  "explanation": "Paragraph B explains how a qanat works: 'without mechanical power' paraphrases 'by gravity alone' and 'no pumping of any kind is required'. The gentle slope of the tunnel is what makes this possible."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "vii  The functions of the shafts and the hazards of upkeep",
+                  "evidence": "The vertical shafts serve several purposes.",
+                  "explanation": "'Functions of the shafts' = 'The vertical shafts serve several purposes'; 'hazards of upkeep' = cleaning and repairs that were 'demanding and dangerous'. The diggers are mentioned only as the people who did this risky work."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "i  Conserving both water and the source it comes from",
+                  "evidence": "the system does not exhaust the underground supply",
+                  "explanation": "Paragraph D gives two advantages: little water is lost to evaporation (conserving water) and the aquifer is not used up ('the source it comes from' = 'the underground supply'). Heading v is wrong: modern pumps are not mentioned here."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "vi  Dividing a continuous supply among many users",
+                  "evidence": "its water had to be divided fairly among the families who depended on it",
+                  "explanation": "'A continuous supply' paraphrases 'flows day and night'; 'dividing ... among many users' = 'divided fairly among the families'. Heading ii is a trap: disagreements are mentioned only briefly, and they were settled within a community, not between villages."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "iv  A technique adopted in many different regions",
+                  "evidence": "The technology spread far beyond its probable birthplace.",
+                  "explanation": "'Adopted in many different regions' paraphrases 'spread far beyond its probable birthplace', and the paragraph lists North Africa, Oman, Afghanistan, China, Spain and the Americas. Heading viii is tempting because of the last sentence, but that debate is only a minor point."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "ix  Neglect, and renewed efforts at preservation",
+                  "evidence": "many qanats have fallen into disuse",
+                  "explanation": "'Neglect' = 'fallen into disuse'; 'renewed efforts at preservation' = 'growing interest in restoring these systems'. Heading v is wrong: pumps are mentioned as a cause of decline, not praised for their efficiency."
+                }
+              ]
+            },
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+              "questions": [
+                {
+                  "prompt": "Qanat builders dig the main tunnel starting from the point where the groundwater is found.",
+                  "answer": "False",
+                  "evidence": "starting from the place where the water is to be used, they dig a tunnel back towards this well",
+                  "explanation": "The tunnel is dug from the place where the water will be used BACK towards the mother well, so the statement reverses the direction. The well is sunk first, but the tunnel does not start there."
+                },
+                {
+                  "prompt": "Qanat diggers were usually paid more than other workers in their communities.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph C says the work was skilled, 'demanding and dangerous', which might suggest high pay, but the passage says nothing about how much diggers earned."
+                },
+                {
+                  "prompt": "The amount of water a qanat delivers varies according to how much rain has fallen.",
+                  "answer": "True",
+                  "evidence": "The flow rises after wet years and falls during droughts",
+                  "explanation": "'Varies' paraphrases 'rises ... and falls'; 'how much rain has fallen' is expressed by 'wet years' and 'droughts'."
+                },
+                {
+                  "prompt": "A family's right to a share of qanat water could be passed on to its descendants.",
+                  "answer": "True",
+                  "evidence": "Rights to these time shares could be inherited, bought or sold",
+                  "explanation": "'Passed on to its descendants' is the meaning of 'inherited'. The statement does not need to mention buying or selling to be true."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Compared with an open canal, a qanat loses much less water through ______.",
+                  "answer": "evaporation",
+                  "accept": [
+                    "evaporation"
+                  ],
+                  "evidence": "Water in an open canal can lose a large share of its volume to evaporation",
+                  "explanation": "An open canal loses 'a large share of its volume to evaporation', whereas underground water is 'shielded from the sun and the wind', so a qanat loses much less in this way."
+                },
+                {
+                  "prompt": "In the past, the length of each household's turn was often timed with a perforated ______ that gradually sank.",
+                  "answer": "bowl",
+                  "accept": [
+                    "bowl",
+                    "a bowl"
+                  ],
+                  "evidence": "a bowl with a small hole in its base, placed in a larger vessel of water, which slowly filled and sank",
+                  "explanation": "'Perforated' means 'with a small hole'; 'gradually sank' = 'slowly filled and sank'. Do not write 'vessel': the vessel was the larger container the bowl was placed in."
+                },
+                {
+                  "prompt": "The heavy use of motorised pumps has lowered the ______ in many areas, leaving traditional channels dry.",
+                  "answer": "water table",
+                  "accept": [
+                    "water table"
+                  ],
+                  "evidence": "this has lowered the water table so much that traditional channels have run dry",
+                  "explanation": "'Leaving traditional channels dry' paraphrases 'traditional channels have run dry'. 'Groundwater' does not fit: it is what the pumps draw out, while the water table is the level that has fallen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t11-p2-sharing-economy",
+          "stage": 2,
+          "title": "The Sharing Economy: Promise and Reality",
+          "topic": "Business and Society",
+          "skill": "Locating information, identifying the writer's claims and multiple choice",
+          "paragraphs": [
+            "In the years around 2010, a new phrase began to appear in business magazines and conference programmes. The 'sharing economy', its champions claimed, would transform the way people consumed. Why should every household own a power drill that is used for a few minutes a year, or a car that sits idle for most of the day, when the internet could connect those who own things with those who need them only briefly? The vision was partly commercial and partly moral: by making better use of goods and spaces that already existed, society could reduce waste, save money and perhaps even rebuild a sense of community among neighbours.",
+            "The businesses that eventually came to dominate the field operate in a broadly similar way. A digital platform matches people offering a service, such as a ride across town or a room for the night, with customers who want it, and takes a percentage of each transaction. The platform itself typically owns no cars and no property. Its central difficulty is trust: until recently, few people would have climbed into a stranger's car or slept in a stranger's flat. The solution has been the two-way rating system, in which customers and providers score each other after every exchange, so that a record of past behaviour follows each user from one transaction to the next.",
+            "For consumers, the benefits have been real. In many cities, ordering a ride through an app is quicker and more predictable than hailing a traditional taxi, and the price is known in advance. Travellers can stay in residential districts that hotels have never reached, and some of their spending flows to local cafés and shops rather than to large chains. For providers, the attraction is flexibility. A student can drive for a few hours between lectures; a retired couple can let a spare room to supplement their pension. It is this freedom to choose when and how much to work that the platforms emphasise most strongly in their advertising.",
+            "Yet flexibility has come at a cost for many of those who supply the labour. Ride-hailing drivers have generally been classified as independent contractors rather than employees, which has meant that they are not entitled to protections such as sick pay, holiday pay or a guaranteed minimum wage. The companies maintain that this status is precisely what makes flexible working possible. Critics reply that drivers enjoy little genuine independence: fares are set by the platform, work is allocated by an algorithm, and a fall in a driver's average rating can lead to removal from the app with little explanation. In some countries, courts and legislators have concluded that at least some drivers should be treated as workers with basic rights, although the legal picture remains uneven.",
+            "Home-sharing has raised a different set of concerns. The original image was of hosts renting out a spare room, or their own flat while they were away. In popular tourist cities, however, a significant share of listings came to consist of entire homes let out all year round, sometimes by landlords managing dozens of properties. Residents' groups complain that this removes housing from the long-term rental market and alters the character of neighbourhoods. Economic research on rents has generally found the effect to be modest across a city as a whole but potentially significant in the most heavily affected districts. Many city authorities have responded by requiring hosts to register, or by limiting the number of nights per year for which a whole home may be rented.",
+            "The environmental case has also proved less straightforward than early advocates hoped. If ride-sharing persuaded people to give up their own cars, it could reduce the number of vehicles on the road. However, studies in a number of large cities have suggested that many app-based trips replace journeys that would otherwise have been made by bus, train, bicycle or on foot, and that drivers spend considerable time travelling empty between passengers. Under these conditions, the overall effect may be to increase traffic rather than reduce it.",
+            "Even the rating systems that made the model possible have attracted criticism. Because customers are reluctant to give low scores, ratings tend to cluster near the top of the scale, so that anything short of a perfect mark may be read as a complaint. There are also concerns that ratings can reflect customers' prejudices, and that providers, unlike customers, often cannot see how their scores affect the work they are offered. A mechanism designed to create trust between equals can thus become a means of controlling one side of the relationship.",
+            "None of this means that the sharing economy has been a failure. Millions of people use these services because they are convenient, and many providers value the opportunity to earn on their own terms. What the past decade and a half has shown, I would argue, is that the word 'sharing' was always something of a misnomer. Little is shared in the sense of being given freely; access is sold, and the platforms that organise the sale have become large and highly valued corporations. Recognising this does not require hostility to the technology. It simply means that these businesses should be judged, and regulated, in the same way as any other market, rather than by the generous standards that their friendly vocabulary once invited."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information? You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G",
+                "H"
+              ],
+              "questions": [
+                {
+                  "prompt": "the reason companies give for not treating their drivers as employees",
+                  "answer": "D",
+                  "evidence": "The companies maintain that this status is precisely what makes flexible working possible.",
+                  "explanation": "'The reason companies give' = 'The companies maintain'; 'not treating ... as employees' = being 'classified as independent contractors rather than employees'. Paragraph C mentions flexibility too, but as an attraction for providers, not as a justification for the companies' policy."
+                },
+                {
+                  "prompt": "an example of a household possession that is seldom used by its owner",
+                  "answer": "A",
+                  "evidence": "a power drill that is used for a few minutes a year",
+                  "explanation": "'Household possession' = 'every household own a power drill'; 'seldom used' paraphrases 'used for a few minutes a year'."
+                },
+                {
+                  "prompt": "a reference to steps taken by local governments to control one kind of accommodation",
+                  "answer": "E",
+                  "evidence": "Many city authorities have responded by requiring hosts to register, or by limiting the number of nights per year for which a whole home may be rented.",
+                  "explanation": "'Local governments' = 'city authorities'; 'steps taken ... to control' = 'requiring hosts to register' and 'limiting the number of nights'. The accommodation is the short-term rental of whole homes."
+                },
+                {
+                  "prompt": "a mention of people who use a platform to add to their income in retirement",
+                  "answer": "C",
+                  "evidence": "a retired couple can let a spare room to supplement their pension",
+                  "explanation": "'Add to their income in retirement' paraphrases 'supplement their pension'. Paragraph H mentions providers who 'earn on their own terms', but says nothing about retirement."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "The early promoters of the sharing economy were interested only in its financial potential.",
+                  "answer": "No",
+                  "evidence": "The vision was partly commercial and partly moral",
+                  "explanation": "'Only in its financial potential' contradicts 'partly commercial and partly moral'. The moral side was reducing waste and rebuilding community."
+                },
+                {
+                  "prompt": "In their marketing, platforms stress above all the freedom they give providers to set their own working hours.",
+                  "answer": "Yes",
+                  "evidence": "It is this freedom to choose when and how much to work that the platforms emphasise most strongly in their advertising.",
+                  "explanation": "'Marketing' = 'advertising'; 'stress above all' = 'emphasise most strongly'; 'set their own working hours' = 'choose when and how much to work'."
+                },
+                {
+                  "prompt": "Ride-hailing drivers typically earn less per hour than drivers of traditional taxis.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph D says drivers lack sick pay, holiday pay and a guaranteed minimum wage, and paragraph C compares apps with taxis from the customer's point of view, but the writer never compares the earnings of the two groups of drivers."
+                },
+                {
+                  "prompt": "Short-term rentals have had a similar effect on rents in all parts of a city.",
+                  "answer": "No",
+                  "evidence": "modest across a city as a whole but potentially significant in the most heavily affected districts",
+                  "explanation": "The writer reports a difference between the city as a whole ('modest') and certain districts ('potentially significant'), which contradicts 'a similar effect in all parts'."
+                },
+                {
+                  "prompt": "Limits on short-term letting have brought down rents in the cities that introduced them.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Paragraph E mentions both rents and the rules that cities introduced, but it does not say what happened to rents after the rules were adopted. Do not connect the two pieces of information yourself."
+                },
+                {
+                  "prompt": "The word 'sharing' has never accurately described the way these businesses operate.",
+                  "answer": "Yes",
+                  "evidence": "the word 'sharing' was always something of a misnomer",
+                  "explanation": "A 'misnomer' is an inaccurate name, and 'always' matches 'never accurately'. The writer explains that 'access is sold' rather than given freely."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "According to paragraph B, what problem did the two-way rating system help platforms to overcome?",
+                  "options": [
+                    "the difficulty of setting prices that suited both sides",
+                    "the cost of owning the vehicles and properties used",
+                    "people's unwillingness to rely on those they did not know",
+                    "competition from established taxi firms and hotels"
+                  ],
+                  "answer": "people's unwillingness to rely on those they did not know",
+                  "evidence": "Its central difficulty is trust: until recently, few people would have climbed into a stranger's car or slept in a stranger's flat.",
+                  "explanation": "The rating system was 'the solution' to the problem of 'trust' between strangers. The platforms own 'no cars and no property', so the cost of ownership was not the problem; prices and competition are not mentioned in paragraph B."
+                },
+                {
+                  "prompt": "What does the writer suggest about the environmental effect of ride-sharing apps?",
+                  "options": [
+                    "They have persuaded most regular users to sell their cars.",
+                    "Their impact cannot be judged without more data from the companies.",
+                    "Their benefits have been deliberately exaggerated by the platforms.",
+                    "They may be harmful if app trips replace greener ways of travelling."
+                  ],
+                  "answer": "They may be harmful if app trips replace greener ways of travelling.",
+                  "evidence": "many app-based trips replace journeys that would otherwise have been made by bus, train, bicycle or on foot",
+                  "explanation": "'Greener ways of travelling' summarises 'bus, train, bicycle or on foot', and 'may be harmful' reflects 'the overall effect may be to increase traffic'. Giving up cars is only a possibility ('If ...'), and nothing is said about missing data or deliberate exaggeration."
+                },
+                {
+                  "prompt": "What is the writer's main point about rating systems in paragraph G?",
+                  "options": [
+                    "A tool intended to build trust can give one side power over the other.",
+                    "Customers tend to give providers lower scores than they deserve.",
+                    "Providers can see exactly how their scores affect the work they get.",
+                    "They have become less important as the platforms have grown."
+                  ],
+                  "answer": "A tool intended to build trust can give one side power over the other.",
+                  "evidence": "A mechanism designed to create trust between equals can thus become a means of controlling one side of the relationship.",
+                  "explanation": "'A tool intended to build trust' = 'a mechanism designed to create trust'; 'power over' = 'a means of controlling'. B is the opposite (customers are 'reluctant to give low scores'), C contradicts 'often cannot see', and D is not mentioned."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t11-p3-free-will",
+          "stage": 3,
+          "title": "Does Neuroscience Disprove Free Will?",
+          "topic": "Psychology and Philosophy",
+          "skill": "Writer's claims (Yes / No / Not Given), matching features and summary completion",
+          "paragraphs": [
+            "Few philosophical questions have proved as durable as whether human beings genuinely choose their actions. For most of history the debate was conducted with arguments rather than instruments: if every event has a prior cause, philosophers asked, how can a decision be anything other than the inevitable product of what came before it? In recent decades, however, a number of commentators have claimed that the matter is no longer one for armchair speculation. Brain research, they suggest, has demonstrated experimentally that our sense of consciously deciding is an illusion: the brain settles on an action before we are aware of having chosen it, and conscious will merely arrives afterwards to take the credit.",
+            "The experiments most often cited in support of this claim date from the early 1980s. Participants were asked to flex a wrist or finger whenever they felt like doing so, and to note, by watching a spot moving rapidly around a clock face, the moment at which they first became aware of the urge to move. Electrodes on the scalp meanwhile recorded a gradual build-up of electrical activity, already known as the 'readiness potential', which precedes voluntary movements. The striking result was that this build-up began, on average, several hundred milliseconds before participants reported being aware of their intention. Later studies using brain scanners appeared to go further, reporting that patterns of activity could predict which of two buttons a person would press some seconds before that person reported deciding, although the predictions were only modestly more accurate than chance.",
+            "To the neuroscientist Helen Marsh, these findings are less revolutionary than they first appear. She points out that the tasks involved are about as remote from a meaningful decision as it is possible to get. Participants had already resolved, before the session began, to make a series of movements; all that remained was the trivial question of exactly when to make each one. Choices that matter, such as whether to accept a job or end a relationship, typically unfold over days of deliberation, and there is no obvious reason to assume that what holds for a spontaneous flick of the wrist also holds for them.",
+            "Others have questioned the measurements themselves. Reporting the instant at which one became aware of an urge requires participants to divide their attention between an inner sensation and an external clock, and the psychologist Daniel Okafor argues that such reports are bound to be imprecise and easily swayed by the design of the task. More fundamentally, a later line of research has proposed that the readiness potential may not reflect a decision at all. On this account, neural activity fluctuates continuously and somewhat randomly, and a movement occurs when these fluctuations happen to cross a certain threshold. Averaging many trials, each aligned to the moment of movement, would then create the appearance of a steady build-up even if nothing had been decided in advance. If this interpretation is correct, the signal that seemed to reveal an unconscious choice may be largely the signature of background noise.",
+            "The scientist who conducted the original experiments was himself reluctant to draw the most radical conclusion. He suggested that, even if the urge to act originates unconsciously, awareness arises early enough to allow a person to cancel the movement before it occurs. This notion of a conscious 'veto' has been examined in later experiments with mixed results, and it has been criticised on logical grounds, for it seems to imply that the decision to cancel somehow escapes the unconscious causes said to produce every other decision.",
+            "Perhaps the deepest difficulty, however, is philosophical rather than experimental. The philosopher Ruth Lindqvist observes that the experiments presuppose a particular picture of free will, one in which a free choice must be an event in an immaterial mind that occurs before, and independently of, any activity in the brain. Few contemporary philosophers defend such a picture. Many instead hold a 'compatibilist' view, according to which an action is free if it flows from the agent's own reasons, values and deliberation rather than from coercion or compulsion, whether or not those processes are themselves physically caused. From this standpoint, the discovery that decisions are preceded by neural activity is no more surprising than the discovery that thoughts are; it is exactly what one would expect if minds depend on brains. Whether such a conception of freedom is adequate remains fiercely contested, but it is not a question that any measurement of brain timing could settle.",
+            "The debate is not purely academic. Some studies reported that people who had first read passages arguing that free will is an illusion went on to behave less honestly in laboratory tasks, a finding taken to suggest that belief in free will might underpin moral conduct. Attempts to repeat these studies, however, have produced inconsistent results, and the effect, if it exists, may be smaller than initially claimed. In the legal sphere, the lawyer Samuel Hart has warned that courts could be tempted to treat brain evidence as proof that a defendant could not have acted otherwise, an inference he regards as scientifically unwarranted. He accepts that injury or disease affecting the brain can sometimes diminish responsibility, but insists that this must be established case by case rather than deduced from sweeping claims about brains in general.",
+            "What, then, does neuroscience actually show? It has demonstrated convincingly that conscious experience is intimately bound up with physical processes in the brain, and that some of these processes begin before we become aware of them. It has also cast doubt on the reliability of our introspective reports about when and why we act. These are significant findings. But the leap from them to the conclusion that free will is an illusion rests on contested assumptions about what free will would have to be, assumptions that the experiments themselves do nothing to establish. For now, the most defensible verdict may be that the laboratory has refined the question rather than answered it."
+          ],
+          "groups": [
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "Brain-scanning studies have been able to forecast people's simple choices with a high degree of reliability.",
+                  "answer": "No",
+                  "evidence": "the predictions were only modestly more accurate than chance",
+                  "explanation": "'Forecast' = 'predict', but 'a high degree of reliability' contradicts 'only modestly more accurate than chance'. The writer also signals doubt with 'appeared to go further'."
+                },
+                {
+                  "prompt": "Evidence about the timing of brain activity cannot determine whether the compatibilist account of freedom is adequate.",
+                  "answer": "Yes",
+                  "evidence": "it is not a question that any measurement of brain timing could settle",
+                  "explanation": "'Evidence about the timing of brain activity' = 'any measurement of brain timing'; 'cannot determine' = 'is not a question that ... could settle'. 'It' refers to whether the compatibilist conception of freedom 'is adequate'."
+                },
+                {
+                  "prompt": "Research has firmly established that doubting free will makes people less honest.",
+                  "answer": "No",
+                  "evidence": "Attempts to repeat these studies, however, have produced inconsistent results",
+                  "explanation": "Some studies did report this effect, which makes the statement tempting, but the writer says that repetitions were 'inconsistent' and that the effect may not exist ('if it exists'). This contradicts 'firmly established'."
+                },
+                {
+                  "prompt": "Some courts have already excused defendants on the grounds that their brains made their actions inevitable.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Hart only warns that courts 'could be tempted' to reason in this way. The writer gives no information about whether any court has actually done so, so the answer is Not Given rather than No."
+                },
+                {
+                  "prompt": "Neuroscience has convincingly shown that certain brain processes start before people are conscious of them.",
+                  "answer": "Yes",
+                  "evidence": "some of these processes begin before we become aware of them",
+                  "explanation": "The writer states that neuroscience 'has demonstrated convincingly' this point: 'start' = 'begin'; 'are conscious of' = 'become aware of'. What the writer rejects is only the further leap to 'free will is an illusion'."
+                }
+              ]
+            },
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–D. NB You may use any letter more than once.",
+              "options": [
+                "A  Helen Marsh",
+                "B  Daniel Okafor",
+                "C  Ruth Lindqvist",
+                "D  Samuel Hart"
+              ],
+              "questions": [
+                {
+                  "prompt": "Scientific evidence about the brain could be used in court to support a conclusion that it does not justify.",
+                  "answer": "D  Samuel Hart",
+                  "evidence": "an inference he regards as scientifically unwarranted",
+                  "explanation": "Hart warns that courts might treat brain evidence 'as proof that a defendant could not have acted otherwise'; 'does not justify' paraphrases 'scientifically unwarranted'."
+                },
+                {
+                  "prompt": "The decisions studied in the laboratory are very different from the important choices people make in life.",
+                  "answer": "A  Helen Marsh",
+                  "evidence": "the tasks involved are about as remote from a meaningful decision as it is possible to get",
+                  "explanation": "'Very different from' paraphrases 'about as remote from ... as it is possible to get'; 'important choices' = 'choices that matter', such as whether to accept a job."
+                },
+                {
+                  "prompt": "The experiments rest on a view of free will that few experts in the field now accept.",
+                  "answer": "C  Ruth Lindqvist",
+                  "evidence": "The philosopher Ruth Lindqvist observes that the experiments presuppose a particular picture of free will",
+                  "explanation": "'Rest on' = 'presuppose'; 'few experts ... now accept' = 'Few contemporary philosophers defend such a picture'. The picture is of a free choice as an event in an immaterial mind."
+                },
+                {
+                  "prompt": "The participants had made their basic decision before the experiment started.",
+                  "answer": "A  Helen Marsh",
+                  "evidence": "Participants had already resolved, before the session began, to make a series of movements",
+                  "explanation": "'Made their basic decision' = 'had already resolved'; 'before the experiment started' = 'before the session began'. Marsh uses this to argue that only the timing of each movement was left to choose."
+                },
+                {
+                  "prompt": "People's reports of when they became aware of an intention are unlikely to be exact.",
+                  "answer": "B  Daniel Okafor",
+                  "evidence": "such reports are bound to be imprecise",
+                  "explanation": "'Unlikely to be exact' paraphrases 'bound to be imprecise'. Be careful: the idea that the readiness potential may reflect random fluctuations comes from 'a later line of research', not from Okafor."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "In the original experiments, participants identified the moment they first felt an urge to move by following a spot as it travelled around a ______.",
+                  "answer": "clock face",
+                  "accept": [
+                    "clock face",
+                    "clock"
+                  ],
+                  "evidence": "by watching a spot moving rapidly around a clock face",
+                  "explanation": "'Following a spot as it travelled around' paraphrases 'watching a spot moving rapidly around'. The answer is what the spot moved around: a clock face."
+                },
+                {
+                  "prompt": "Electrodes detected a slow rise in electrical activity, termed the ______, which started several hundred milliseconds before participants reported their intention.",
+                  "answer": "readiness potential",
+                  "accept": [
+                    "readiness potential"
+                  ],
+                  "evidence": "a gradual build-up of electrical activity, already known as the 'readiness potential'",
+                  "explanation": "'Slow rise' = 'gradual build-up'; 'termed' = 'known as'. The answer uses exactly two words."
+                },
+                {
+                  "prompt": "A later account proposes that a movement happens when random ______ in neural activity cross a particular level, so that no decision need have been made in advance.",
+                  "answer": "fluctuations",
+                  "accept": [
+                    "fluctuations"
+                  ],
+                  "evidence": "a movement occurs when these fluctuations happen to cross a certain threshold",
+                  "explanation": "'A particular level' paraphrases 'a certain threshold'. Only a plural noun fits before 'in neural activity cross', so the answer is 'fluctuations', not 'noise'."
+                },
+                {
+                  "prompt": "The scientist behind the original studies suggested that awareness might still allow people to exercise a ______ over a movement that had begun unconsciously.",
+                  "answer": "veto",
+                  "accept": [
+                    "veto",
+                    "conscious veto"
+                  ],
+                  "evidence": "This notion of a conscious 'veto' has been examined in later experiments with mixed results",
+                  "explanation": "He proposed that awareness arises 'early enough to allow a person to cancel the movement'; this power to cancel is called a conscious 'veto'."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

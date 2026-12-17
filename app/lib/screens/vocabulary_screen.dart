@@ -22,14 +22,44 @@ class VocabularyScreen extends StatelessWidget {
       listenable: scope.progress,
       builder: (context, _) {
         final progress = scope.progress;
-        final stage = progress.stage;
-        final all = scope.content.wordsFor(stage);
-        final due = progress.dueWords(all);
+        final all = scope.content.allWords;
+        // Reviews that are due, then the course's new words up to today.
+        final course = scope.content.course;
+        final today = course.currentDay(progress).number;
+        final due = [
+          ..._dueEasiestFirst(
+              progress, [for (final w in all) if (!progress.isNew(w)) w]),
+          for (final w in course.wordsIntroducedBy(today))
+            if (progress.isNew(w)) w,
+        ];
+        final newDue = due.where(progress.isNew).length;
+
+        // One pass for the mastered counts, overall and per level.
+        var mastered = 0;
+        final levelTotal = {for (final s in Stage.values) s: 0};
+        final levelMastered = {for (final s in Stage.values) s: 0};
+        for (final w in all) {
+          final level = Stage.fromNumber(w.stage);
+          levelTotal[level] = levelTotal[level]! + 1;
+          if (progress.boxOf(w) >= 3) {
+            mastered++;
+            levelMastered[level] = levelMastered[level]! + 1;
+          }
+        }
 
         final theme = Theme.of(context);
-        final mastered = progress.masteredCount(all);
-        final starred = [
-          for (final k in progress.starredKeys) ?scope.content.wordByKey(k),
+        final starredKeys = progress.starredKeys;
+        final starred = <Word>[];
+        if (starredKeys.isNotEmpty) {
+          final byKey = {for (final w in all) w.key: w};
+          for (final k in starredKeys) {
+            final w = byKey[k];
+            if (w != null) starred.add(w);
+          }
+        }
+        final categories = [
+          for (final c in TopicCategory.values)
+            (category: c, topics: scope.content.topicsIn(c)),
         ];
 
         return SectionPage(
@@ -56,14 +86,21 @@ class VocabularyScreen extends StatelessWidget {
                               ),
                             ),
                             Row(
-                              crossAxisAlignment: CrossAxisAlignment.baseline,
-                              textBaseline: TextBaseline.alphabetic,
+                              crossAxisAlignment: CrossAxisAlignment.end,
                               children: [
-                                Text(
-                                  '${due.length}',
-                                  style: theme.textTheme.displaySmall?.copyWith(
-                                    color: Colors.white,
-                                    fontWeight: FontWeight.w800,
+                                Flexible(
+                                  flex: 2,
+                                  child: FittedBox(
+                                    fit: BoxFit.scaleDown,
+                                    alignment: Alignment.bottomLeft,
+                                    child: Text(
+                                      '${due.length}',
+                                      style: theme.textTheme.displaySmall
+                                          ?.copyWith(
+                                        color: Colors.white,
+                                        fontWeight: FontWeight.w800,
+                                      ),
+                                    ),
                                   ),
                                 ),
                                 const SizedBox(width: 8),
@@ -78,6 +115,14 @@ class VocabularyScreen extends StatelessWidget {
                                 ),
                               ],
                             ),
+                            if (due.isNotEmpty)
+                              Text(
+                                '${due.length - newDue} to review · '
+                                '$newDue new',
+                                style: theme.textTheme.bodySmall?.copyWith(
+                                  color: Colors.white60,
+                                ),
+                              ),
                           ],
                         ),
                       ),
@@ -90,7 +135,8 @@ class VocabularyScreen extends StatelessWidget {
                   const SizedBox(height: 6),
                   Text(
                     'Recall each word with flashcards, then use it in '
-                    'collocations and sentences in the quiz.',
+                    'collocations and sentences in the quiz. Reviews and '
+                    'easier words come first.',
                     style: theme.textTheme.bodySmall?.copyWith(
                       color: Colors.white70,
                     ),
@@ -127,11 +173,16 @@ class VocabularyScreen extends StatelessWidget {
                         ),
                         onPressed: all.length < 4
                             ? null
-                            : () => openQuiz(context, 'Mixed quiz', [
-                                ...due,
-                                ...(all.where((w) => !due.contains(w)).toList()
-                                  ..shuffle()),
-                              ]),
+                            : () {
+                                final dueSet = due.toSet();
+                                openQuiz(context, 'Mixed quiz', [
+                                  ...due,
+                                  ...(all
+                                      .where((w) => !dueSet.contains(w))
+                                      .toList()
+                                    ..shuffle()),
+                                ]);
+                              },
                         icon: const Icon(Icons.quiz_rounded),
                         label: const Text('Quiz (12)'),
                       ),
@@ -140,22 +191,42 @@ class VocabularyScreen extends StatelessWidget {
                 ],
               ),
             ),
+            if (all.isNotEmpty)
+              AppCard(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('Mastered by level',
+                        style: theme.textTheme.titleMedium),
+                    const SizedBox(height: 4),
+                    for (final (i, level) in Stage.values.indexed)
+                      if (levelTotal[level]! > 0)
+                        LabeledBar(
+                          label: level.long,
+                          done: levelMastered[level]!,
+                          total: levelTotal[level]!,
+                          color: [
+                            Accents.green.$1,
+                            Accents.blue.$1,
+                            Accents.lilac.$1,
+                          ][i],
+                        ),
+                  ],
+                ),
+              ),
             if (starred.isNotEmpty) _StarredCard(words: starred),
-            for (final category in TopicCategory.values)
-              if (scope.content.topicsIn(category).isNotEmpty) ...[
+            for (final (:category, :topics) in categories)
+              if (topics.isNotEmpty) ...[
                 SectionTitle(
                   category.title,
-                  subtitle: plural(
-                    scope.content.topicsIn(category).length,
-                    'topic',
-                  ),
+                  subtitle: '${plural(topics.length, 'topic')} · '
+                      '${plural(topics.fold(0, (n, t) => n + t.words.length), 'word')}',
                 ),
                 ResponsiveGrid(
                   minItemWidth: 280,
                   maxColumns: 3,
                   children: [
-                    for (final topic in scope.content.topicsIn(category))
-                      _TopicTile(topic: topic, stage: stage),
+                    for (final topic in topics) _TopicTile(topic: topic),
                   ],
                 ),
               ],
@@ -164,6 +235,25 @@ class VocabularyScreen extends StatelessWidget {
       },
     );
   }
+}
+
+/// Words that are due today: reviews of weak words first, then new words
+/// from the easiest level up. Ties keep the course order.
+List<Word> _dueEasiestFirst(ProgressStore progress, List<Word> words) {
+  final due = [
+    for (var i = 0; i < words.length; i++)
+      if (progress.isDue(words[i]))
+        (index: i, word: words[i], box: progress.boxOf(words[i])),
+  ];
+  int rank(int box) => box < 0 ? 1 << 20 : box; // new words after reviews
+  due.sort((a, b) {
+    final byBox = rank(a.box).compareTo(rank(b.box));
+    if (byBox != 0) return byBox;
+    final byLevel = a.word.stage.compareTo(b.word.stage);
+    if (byLevel != 0) return byLevel;
+    return a.index.compareTo(b.index);
+  });
+  return [for (final d in due) d.word];
 }
 
 class _Ring extends StatelessWidget {
@@ -216,10 +306,9 @@ class _Ring extends StatelessWidget {
 }
 
 class _TopicTile extends StatelessWidget {
-  const _TopicTile({required this.topic, required this.stage});
+  const _TopicTile({required this.topic});
 
   final Topic topic;
-  final Stage stage;
 
   static const _accents = [
     Accents.orange,
@@ -233,7 +322,7 @@ class _TopicTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final progress = AppScope.of(context).progress;
     final theme = Theme.of(context);
-    final words = topic.wordsFor(stage);
+    final words = topic.words;
     final mastered = progress.masteredCount(words);
     final accent = _accents[topic.title.length % _accents.length];
     return AppCard(
@@ -282,17 +371,16 @@ class _TopicTile extends StatelessWidget {
   }
 }
 
-void openFlashcards(BuildContext context, List<Word> words) => Navigator.of(
-  context,
-).push(MaterialPageRoute(builder: (_) => FlashcardsScreen(words: words)));
+Future<void> openFlashcards(BuildContext context, List<Word> words) =>
+    Navigator.of(context).push<void>(
+        MaterialPageRoute(builder: (_) => FlashcardsScreen(words: words)));
 
 /// Opens a memorisation quiz. Words listed first are asked first.
-void openQuiz(BuildContext context, String title, List<Word> words) {
+Future<void> openQuiz(BuildContext context, String title, List<Word> words,
+    {int count = 12}) {
   final scope = AppScope.of(context);
-  final pool = scope.content.wordsFor(scope.progress.stage);
-  final quiz = QuizGenerator(pool.length >= 4 ? pool : scope.content.allWords)
-      .build(words, count: 12);
-  Navigator.of(context).push(
+  final quiz = QuizGenerator(scope.content.allWords).build(words, count: count);
+  return Navigator.of(context).push<void>(
     MaterialPageRoute(
       builder: (_) => ExerciseScreen(
         title: title,
@@ -392,11 +480,33 @@ class TopicWordsScreen extends StatelessWidget {
       listenable: progress,
       builder: (context, _) {
         final theme = Theme.of(context);
-        final stage = progress.stage;
-        final words = topic.wordsFor(stage);
-        final mastered = words.where((w) => progress.boxOf(w) >= 3).length;
-        final fresh = words.where(progress.isNew).length;
+        final words = topic.words;
+        final due = _dueEasiestFirst(progress, words);
+        var mastered = 0;
+        var fresh = 0;
+        final byLevel = {for (final s in Stage.values) s: <Word>[]};
+        final levelMastered = {for (final s in Stage.values) s: 0};
+        for (final w in words) {
+          final level = Stage.fromNumber(w.stage);
+          byLevel[level]!.add(w);
+          if (progress.boxOf(w) >= 3) {
+            mastered++;
+            levelMastered[level] = levelMastered[level]! + 1;
+          } else if (progress.isNew(w)) {
+            fresh++;
+          }
+        }
         final learning = words.length - mastered - fresh;
+        final levels = [
+          for (final s in Stage.values)
+            if (byLevel[s]!.isNotEmpty) s,
+        ];
+        final levelRange = levels.isEmpty
+            ? null
+            : levels.length == 1
+            ? 'Band ${levels.first.short}'
+            : 'Band ${levels.first.short.split('–').first}–'
+                  '${levels.last.short.split('–').last}';
         Widget count(String label, int n, Color color) => Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
           decoration: BoxDecoration(
@@ -443,12 +553,16 @@ class TopicWordsScreen extends StatelessWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Tag(
-                                'Band ${stage.short}',
-                                color: AppColors.ink,
-                                background: Colors.white.withValues(alpha: 0.6),
-                              ),
-                              const SizedBox(height: 10),
+                              if (levelRange != null) ...[
+                                Tag(
+                                  levelRange,
+                                  color: AppColors.ink,
+                                  background: Colors.white.withValues(
+                                    alpha: 0.6,
+                                  ),
+                                ),
+                                const SizedBox(height: 10),
+                              ],
                               Text(
                                 topic.title,
                                 style: theme.textTheme.headlineSmall?.copyWith(
@@ -514,9 +628,16 @@ class TopicWordsScreen extends StatelessWidget {
                           ),
                           onPressed: words.isEmpty
                               ? null
-                              : () => openFlashcards(context, words),
+                              : () => openFlashcards(
+                                  context,
+                                  (due.isEmpty ? words : due).take(20).toList(),
+                                ),
                           icon: const Icon(Icons.style_rounded),
-                          label: const Text('Flashcards'),
+                          label: Text(
+                            due.isEmpty
+                                ? 'Flashcards'
+                                : 'Flashcards (${due.length > 20 ? 20 : due.length})',
+                          ),
                         ),
                         FilledButton.icon(
                           style: FilledButton.styleFrom(
@@ -538,13 +659,42 @@ class TopicWordsScreen extends StatelessWidget {
                   ],
                 ),
               ),
-              SectionTitle(
-                'Words',
-                subtitle: 'Tap a word for collocations and examples',
-              ),
               if (words.isEmpty)
-                const Text('No words for this stage in this topic yet.'),
-              for (final w in words) _WordRow(word: w),
+                const Padding(
+                  padding: EdgeInsets.only(top: 22),
+                  child: Text('No words in this topic yet.'),
+                )
+              else
+                Padding(
+                  padding: const EdgeInsets.only(top: 14, left: 4),
+                  child: Text(
+                    'Words are grouped by level, easiest first. Tap a word '
+                    'for collocations and examples.',
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: theme.colorScheme.onSurfaceVariant,
+                    ),
+                  ),
+                ),
+              for (final level in levels) ...[
+                SectionTitle(
+                  level.long,
+                  subtitle:
+                      '${plural(byLevel[level]!.length, 'word')} · '
+                      '${levelMastered[level]} mastered',
+                  trailing: byLevel[level]!.length < 2
+                      ? null
+                      : TextButton.icon(
+                          onPressed: () => openQuiz(
+                            context,
+                            '${topic.title} · Band ${level.short}',
+                            List.of(byLevel[level]!)..shuffle(),
+                          ),
+                          icon: const Icon(Icons.quiz_rounded, size: 18),
+                          label: const Text('Quiz'),
+                        ),
+                ),
+                for (final w in byLevel[level]!) _WordRow(word: w),
+              ],
             ],
           ),
         );

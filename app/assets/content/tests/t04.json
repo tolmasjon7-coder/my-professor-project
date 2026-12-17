@@ -1,0 +1,436 @@
+{
+  "tests": [
+    {
+      "id": "t04",
+      "title": "Full Reading Test 4",
+      "passages": [
+        {
+          "id": "t04-p1-bamboo",
+          "stage": 1,
+          "title": "Building with Bamboo",
+          "topic": "Architecture and Materials",
+          "skill": "Full test: matching information, True / False / Not Given and sentence completion",
+          "paragraphs": [
+            "For thousands of years, bamboo has been used to build houses, bridges, fences and boats across much of Asia and Latin America, and in parts of Africa. Yet in many other places it is regarded as a temporary or second-rate material, suitable for garden furniture or emergency shelters but not for serious construction. Some builders even dismiss it as 'poor man's timber'. Recently, however, a growing number of architects and engineers have argued that this reputation is undeserved and that bamboo could play a significant role in future buildings.",
+            "Bamboo's appeal begins with its biology. Although it can grow as tall as many trees, bamboo is, botanically, a grass. Each plant spreads through a network of underground stems called rhizomes, from which new shoots emerge every year. The shoots grow astonishingly fast: some species have been recorded adding several tens of centimetres in a single day, and a new stem, known as a culm, typically reaches its full height within one growing season. Unlike a tree trunk, however, a culm never grows thicker after it emerges. Over the next three to five years its walls gradually harden, and it is then that it is normally harvested. Crucially, cutting mature culms does not kill the plant, because the rhizomes remain alive in the soil and continue to send up new shoots.",
+            "The culm's structure explains its strength. It is a hollow tube divided at intervals by solid walls at the joints, or nodes, which help to stop it from buckling. Its fibres run along the length of the stem, so it performs particularly well in tension, that is, when it is being pulled. Relative to its weight, it compares favourably with many types of timber. Its lightness and flexibility are also valuable in earthquake zones, since a bamboo frame tends to bend rather than shatter, and if a lightweight bamboo house does collapse, it is far less likely to injure the people inside than a heavy masonry one. In Hong Kong, workers still erect bamboo scaffolding around high-rise buildings, partly because the poles are light and quick to assemble.",
+            "Nevertheless, bamboo has serious weaknesses. Its stems contain starch, which attracts insects, and untreated bamboo exposed to rain or damp ground may decay within a few years. Traditional builders had several remedies. Culms were often cut in the dry season, when their starch content is thought to be lower; they might then be soaked in water for several weeks to wash the starch out, or hung over fires to be dried and smoked. Today, stems are most commonly soaked in a solution of boron salts, which protect them against insects and fungi but have relatively low toxicity for people. Design matters as much as chemistry: a bamboo building needs a wide roof against rain and a raised base to keep it clear of damp ground.",
+            "A second set of problems concerns engineering. Modern construction depends on materials with predictable properties, such as steel. Bamboo is far less consistent. Diameter and wall thickness vary between stems and even along a single stem, which tapers and is rarely perfectly straight. Joining culms is also difficult, because nails and screws tend to split them along the fibres. Traditionally, builders tied poles together with rope; in some modern designs, the hollow section near a joint is filled with mortar before a bolt is inserted. Partly for these reasons, many countries have no building codes that cover bamboo, and without such rules, officials and insurers are often reluctant to approve bamboo structures.",
+            "One response has been to turn bamboo into a more uniform product. In laminated bamboo, culms are cut into thin strips, which are flattened, dried and glued together to form boards and beams of regular dimensions. Such engineered products are already widely used for flooring and wall panels, and they can be cut and fixed like conventional timber. However, their manufacture uses considerable energy, and the adhesives may contain chemicals that raise health concerns. When the finished boards are shipped long distances, some of bamboo's environmental advantage may be lost.",
+            "That advantage is itself debated. Because bamboo grows rapidly, it absorbs carbon dioxide quickly, and its dense roots can help to hold soil in place on steep slopes. Yet the benefit depends on management. If natural forests were cleared for bamboo plantations, the result could be harmful, and some species spread so aggressively that they become a nuisance when planted outside their native range. Few experts expect bamboo to replace steel and concrete on a large scale. Its greatest potential probably lies where it grows locally, and there, many argue, the hardest obstacle is not technical but cultural: persuading people that a material associated with poverty can be modern, durable and desirable."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "questions": [
+                {
+                  "prompt": "a reason why bamboo buildings may not receive official permission",
+                  "answer": "E",
+                  "evidence": "officials and insurers are often reluctant to approve bamboo structures",
+                  "explanation": "'May not receive official permission' paraphrases 'officials ... are often reluctant to approve'. The reason is the lack of 'building codes that cover bamboo'."
+                },
+                {
+                  "prompt": "an explanation of why a bamboo plant survives when its stems are cut down",
+                  "answer": "B",
+                  "evidence": "cutting mature culms does not kill the plant, because the rhizomes remain alive in the soil",
+                  "explanation": "'Survives' = 'does not kill the plant'; 'stems are cut down' = 'cutting mature culms'. The reason is that the underground rhizomes stay alive."
+                },
+                {
+                  "prompt": "a warning that bamboo cultivation could damage existing natural habitats",
+                  "answer": "G",
+                  "evidence": "If natural forests were cleared for bamboo plantations, the result could be harmful",
+                  "explanation": "'Damage existing natural habitats' paraphrases 'natural forests were cleared ... could be harmful'. Paragraph D also describes damage, but to bamboo itself (decay), not to nature."
+                },
+                {
+                  "prompt": "a description of a method for making bamboo components of a standard size",
+                  "answer": "F",
+                  "evidence": "glued together to form boards and beams of regular dimensions",
+                  "explanation": "'Components of a standard size' paraphrases 'boards and beams of regular dimensions'. Paragraph E describes the problem of irregular size; paragraph F describes the solution."
+                }
+              ]
+            },
+            {
+              "type": "tfng",
+              "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+              "questions": [
+                {
+                  "prompt": "A bamboo stem becomes wider during the years after it first appears.",
+                  "answer": "False",
+                  "evidence": "a culm never grows thicker after it emerges",
+                  "explanation": "'Becomes wider' = 'grows thicker'; 'first appears' = 'emerges'. The passage says this NEVER happens: in the following years only the walls harden."
+                },
+                {
+                  "prompt": "In Hong Kong, bamboo scaffolding costs less to put up than metal scaffolding.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The passage gives two reasons why bamboo scaffolding survives: the poles are 'light and quick to assemble'. Cost is never mentioned, and metal scaffolding is not compared, so this is Not Given."
+                },
+                {
+                  "prompt": "In the past, bamboo was sometimes harvested at a time of year when it was believed to contain less starch.",
+                  "answer": "True",
+                  "evidence": "Culms were often cut in the dry season, when their starch content is thought to be lower",
+                  "explanation": "'Harvested' = 'cut'; 'a time of year' = 'the dry season'; 'believed to contain less starch' = 'starch content is thought to be lower'."
+                },
+                {
+                  "prompt": "Smoking bamboo over a fire gave better protection than soaking it in water.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "Both traditional methods are listed ('soaked in water' and 'hung over fires to be dried and smoked'), but the passage never says which one worked better. A comparison that is not in the text = Not Given."
+                },
+                {
+                  "prompt": "The substances most widely used to treat bamboo today are considered fairly safe for humans.",
+                  "answer": "True",
+                  "evidence": "Today, stems are most commonly soaked in a solution of boron salts, which protect them against insects and fungi but have relatively low toxicity for people.",
+                  "explanation": "'Most widely used ... today' = 'today ... most commonly'; 'fairly safe for humans' paraphrases 'relatively low toxicity for people'."
+                }
+              ]
+            },
+            {
+              "type": "gap",
+              "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+              "questions": [
+                {
+                  "prompt": "Since its fibres run lengthways, bamboo is especially strong in ______, when a pulling force is applied to it.",
+                  "answer": "tension",
+                  "evidence": "so it performs particularly well in tension, that is, when it is being pulled",
+                  "explanation": "'Especially strong' paraphrases 'performs particularly well'; 'a pulling force' explains the technical word 'tension'.",
+                  "accept": [
+                    "tension"
+                  ]
+                },
+                {
+                  "prompt": "If a bamboo house falls down in an earthquake, the people inside are less likely to be hurt than they would be in a ______ house.",
+                  "answer": "heavy masonry",
+                  "evidence": "it is far less likely to injure the people inside than a heavy masonry one",
+                  "explanation": "'Falls down' = 'does collapse'; 'be hurt' = 'injure'. 'One' in the passage replaces 'house'. 'Masonry' alone is also acceptable.",
+                  "accept": [
+                    "heavy masonry",
+                    "masonry"
+                  ]
+                },
+                {
+                  "prompt": "To keep it away from moisture in the soil, a bamboo building should stand on a ______.",
+                  "answer": "raised base",
+                  "evidence": "a raised base to keep it clear of damp ground",
+                  "explanation": "'Moisture in the soil' paraphrases 'damp ground'. 'Wide roof' is wrong: the roof protects against rain, not ground moisture.",
+                  "accept": [
+                    "raised base"
+                  ]
+                },
+                {
+                  "prompt": "In some modern joints, ______ is put inside the hollow part of the stem before a bolt is added.",
+                  "answer": "mortar",
+                  "evidence": "the hollow section near a joint is filled with mortar before a bolt is inserted",
+                  "explanation": "'Put inside the hollow part' paraphrases 'the hollow section ... is filled with'; 'added' = 'inserted'. 'Rope' was the traditional method, not the modern one.",
+                  "accept": [
+                    "mortar"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t04-p2-animal-sleep",
+          "stage": 2,
+          "title": "Why Do Animals Sleep?",
+          "topic": "Biology",
+          "skill": "Full test: matching headings, the writer's claims and multiple choice",
+          "paragraphs": [
+            "At first sight, sleep looks like a dangerous evolutionary mistake. For hours at a time, a sleeping animal cannot feed, find a mate or watch for predators, and it is far more vulnerable to attack than when awake. If sleep offered no substantial benefit, one might expect natural selection to have eliminated it long ago. Instead, it appears to be close to universal among animals, and it seems reasonable to conclude that it must serve some purpose important enough to outweigh its obvious risks. Identifying that purpose, however, has proved surprisingly difficult.",
+            "The first challenge is simply deciding what counts as sleep. In mammals and birds, sleep can be identified by characteristic patterns of electrical activity in the brain, but most animals have nervous systems too small or too differently organised for such recordings to be meaningful, so researchers rely instead on behaviour. An animal is generally considered to be asleep if it adopts a typical posture or resting place, becomes less responsive to its surroundings, and can be woken fairly quickly, which distinguishes sleep from states such as coma or hibernation. A further test is whether the animal makes up for lost rest, sleeping longer or more deeply after being kept awake. Using these criteria, scientists have identified sleep-like states in fish, insects, worms and even certain jellyfish, which have no brain at all. Some have taken this as a sign that sleep originated before brains did, although it would be premature to treat that conclusion as settled.",
+            "The amount of sleep animals take varies enormously. Some bats spend around twenty hours a day asleep, whereas giraffes and wild elephants appear to manage on only a few hours. Part of the explanation seems to lie in diet and danger. Large plant-eaters must spend much of the day feeding on vegetation that provides relatively little energy, and since they live in the open, long periods of unconsciousness would leave them exposed. Hunters and animals with secure sleeping places can often afford to sleep for longer. Yet these are only rough tendencies. Studies of captive animals add a further complication, since animals in zoos and laboratories, with regular food and no predators, may sleep considerably more than their wild relatives. Such studies remain valuable, but their results need to be interpreted with care.",
+            "Some species have found ingenious ways of reducing the risks of sleep. Dolphins, which must rise to the surface regularly to breathe, rest one half of the brain at a time while the other half stays awake. Certain seals show a similar pattern when they sleep in water, but sleep with both halves of the brain on land. Many birds are also capable of half-brain sleep. When ducks rest in a row, those at the ends are more likely to keep the outer eye open, facing away from the group, which suggests that they can adjust their sleep according to the level of danger. Some seabirds that spend weeks over the ocean appear to take very brief naps while flying.",
+            "For many years, the most popular explanation of sleep focused on energy. During sleep, body temperature and metabolic rate fall, and an animal that is inactive at times when food is hard to find may conserve valuable resources. This theory has much to recommend it, but it does not seem sufficient on its own. The energy saved by sleeping, rather than simply resting quietly while awake, appears to be fairly modest, and it is difficult to see why saving energy would require an animal to become so unaware of its surroundings.",
+            "Increasingly, therefore, attention has turned to the brain itself. Experiments on mice suggest that the flow of fluid through the brain increases during sleep, helping to clear away waste products that build up during waking hours. Other research indicates that sleep plays a role in memory: patterns of brain activity recorded while an animal learns a task appear to be replayed during later sleep, perhaps strengthening what has been learned. According to one influential hypothesis, sleep also allows connections between nerve cells, which tend to grow stronger throughout the day, to be scaled back, saving energy and making room for new learning. These ideas share the suggestion that certain kinds of maintenance can only be carried out efficiently when the brain is, so to speak, offline.",
+            "Whatever its function, sleep seems difficult to do without entirely. In laboratory experiments, rats and fruit flies deprived of sleep for long periods have died, although exactly why remains debated. On the other hand, some animals reduce their sleep dramatically for limited periods. Migrating birds may sleep far less than usual during their journeys, and during the short Arctic breeding season, the males of some shorebirds stay active for most of the day while competing for mates. Such cases suggest that the need for sleep can be postponed or reduced when the rewards of staying awake are high enough, but not that it can be abandoned.",
+            "It may be, then, that the search for a single function of sleep is misguided. Sleep might have begun as a simple period of inactivity that helped early animals save energy, and then acquired further roles as nervous systems became more complex. If so, different species may sleep for partly different reasons, and the question of why animals sleep may have not one answer but several."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "The passage has eight paragraphs, A–H. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs.",
+              "options": [
+                "i  How scientists decide whether an animal is asleep",
+                "ii  A need that can be delayed but not escaped",
+                "iii  Wide variation between species and some partial explanations",
+                "iv  Staying partly alert during sleep",
+                "v  Why predators need less sleep than their prey",
+                "vi  A long-favoured theory that leaves questions unanswered",
+                "vii  Cleaning and reorganisation inside the sleeping brain",
+                "viii  Proof that sleep evolved before the brain",
+                "ix  The drawbacks of studying animals in captivity"
+              ],
+              "questions": [
+                {
+                  "prompt": "Paragraph B",
+                  "answer": "i  How scientists decide whether an animal is asleep",
+                  "evidence": "The first challenge is simply deciding what counts as sleep.",
+                  "explanation": "The paragraph lists the behavioural tests (posture, reduced response, quick waking, making up lost rest). Heading viii is a trap: jellyfish are only one detail, and the writer says the conclusion is 'premature', so 'proof' is wrong."
+                },
+                {
+                  "prompt": "Paragraph C",
+                  "answer": "iii  Wide variation between species and some partial explanations",
+                  "evidence": "The amount of sleep animals take varies enormously.",
+                  "explanation": "'Wide variation between species' = 'varies enormously'; 'partial explanations' = 'part of the explanation seems to lie in diet and danger' and 'only rough tendencies'. Heading v reverses the idea: hunters can sleep LONGER. Captive animals (ix) are only one detail."
+                },
+                {
+                  "prompt": "Paragraph D",
+                  "answer": "iv  Staying partly alert during sleep",
+                  "evidence": "rest one half of the brain at a time while the other half stays awake",
+                  "explanation": "Dolphins, seals and birds all rest one half of the brain while the other stays awake, and ducks keep 'the outer eye open'. This is 'staying partly alert'."
+                },
+                {
+                  "prompt": "Paragraph E",
+                  "answer": "vi  A long-favoured theory that leaves questions unanswered",
+                  "evidence": "This theory has much to recommend it, but it does not seem sufficient on its own.",
+                  "explanation": "'Long-favoured' paraphrases 'for many years, the most popular explanation'; 'leaves questions unanswered' reflects 'does not seem sufficient on its own' and 'it is difficult to see why'."
+                },
+                {
+                  "prompt": "Paragraph F",
+                  "answer": "vii  Cleaning and reorganisation inside the sleeping brain",
+                  "evidence": "helping to clear away waste products that build up during waking hours",
+                  "explanation": "'Cleaning' = 'clear away waste products'; 'reorganisation' covers memory replay and connections being 'scaled back'. All these happen in the brain during sleep."
+                },
+                {
+                  "prompt": "Paragraph G",
+                  "answer": "ii  A need that can be delayed but not escaped",
+                  "evidence": "the need for sleep can be postponed or reduced when the rewards of staying awake are high enough, but not that it can be abandoned",
+                  "explanation": "'Delayed' = 'postponed'; 'not escaped' = 'not ... abandoned'. Deprived rats and flies died, yet migrating birds and shorebirds cut sleep for a time."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "The advantages of sleep are probably greater than the dangers it involves.",
+                  "answer": "Yes",
+                  "evidence": "it seems reasonable to conclude that it must serve some purpose important enough to outweigh its obvious risks",
+                  "explanation": "'Advantages ... greater than the dangers' paraphrases 'purpose important enough to outweigh its obvious risks'. 'Probably' matches the writer's 'it seems reasonable to conclude'."
+                },
+                {
+                  "prompt": "The behaviour of certain jellyfish has demonstrated that sleep is older than the brain.",
+                  "answer": "No",
+                  "evidence": "although it would be premature to treat that conclusion as settled",
+                  "explanation": "Some people have taken jellyfish sleep 'as a sign' that sleep came before brains, but the writer says this conclusion is not 'settled'. 'Demonstrated' is too strong, so it contradicts the writer."
+                },
+                {
+                  "prompt": "Most scientists now reject the idea that sleep helps animals to save energy.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer says the energy theory 'has much to recommend it' but is not 'sufficient on its own', and that attention has 'turned to the brain'. Nothing is said about what MOST scientists now believe or whether they reject the theory."
+                },
+                {
+                  "prompt": "Researchers should not expect to find one explanation of sleep that applies equally to every species.",
+                  "answer": "Yes",
+                  "evidence": "different species may sleep for partly different reasons",
+                  "explanation": "The writer calls the search for 'a single function' 'misguided' and suggests the question may have 'not one answer but several'."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "According to paragraph B, what distinguishes sleep from coma and hibernation?",
+                  "answer": "A sleeping animal can be roused relatively quickly.",
+                  "evidence": "can be woken fairly quickly, which distinguishes sleep from states such as coma or hibernation",
+                  "explanation": "'Roused relatively quickly' = 'woken fairly quickly'. The other options are also signs of sleep in the paragraph, but only quick waking is said to separate it from coma and hibernation.",
+                  "options": [
+                    "Sleep involves a reduced response to the surroundings.",
+                    "A sleeping animal can be roused relatively quickly.",
+                    "Sleep produces distinctive patterns of brain activity.",
+                    "A sleeping animal adopts a typical posture."
+                  ]
+                },
+                {
+                  "prompt": "What does the writer say about research on animals in zoos and laboratories?",
+                  "answer": "It may give an exaggerated idea of how much animals sleep.",
+                  "evidence": "may sleep considerably more than their wild relatives",
+                  "explanation": "If captive animals sleep 'considerably more' than wild ones, studies of them may exaggerate natural sleep time. The first option is wrong: 'such studies remain valuable'.",
+                  "options": [
+                    "It is too unreliable to be of any use.",
+                    "It shows that predators sleep longer than prey.",
+                    "It has mostly been carried out on bats.",
+                    "It may give an exaggerated idea of how much animals sleep."
+                  ]
+                },
+                {
+                  "prompt": "The writer mentions ducks resting in a row in order to show that",
+                  "answer": "birds can change the way they sleep in response to risk.",
+                  "evidence": "which suggests that they can adjust their sleep according to the level of danger",
+                  "explanation": "'Change the way they sleep' = 'adjust their sleep'; 'in response to risk' = 'according to the level of danger'. The passage never compares sleeping in groups with sleeping alone, and ducks keep only ONE eye open.",
+                  "options": [
+                    "birds can change the way they sleep in response to risk.",
+                    "birds sleep more safely in groups than alone.",
+                    "ducks sleep with both eyes open when in danger.",
+                    "only a few bird species are capable of half-brain sleep."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t04-p3-nature-nurture",
+          "stage": 3,
+          "title": "Nature, Nurture and the Limits of Twin Research",
+          "topic": "Psychology and Genetics",
+          "skill": "Full test: matching features, the writer's claims and multiple choice",
+          "paragraphs": [
+            "Few questions in the human sciences have been argued over for as long, or with as much feeling, as the relative importance of heredity and upbringing. Framing the issue as a contest between two opposing forces, however, is misleading, since no trait can develop without both genes and an environment. The more useful question is how differences between people arise, and for more than a century the principal tools for addressing it have been studies of twins and of adopted children.",
+            "The logic of the classical twin study is elegant. Identical twins develop from a single fertilised egg and therefore share virtually all of their DNA, whereas non-identical twins, like ordinary siblings, share on average about half of the genetic variants that differ from person to person. If both kinds of twin are raised in the same household, any additional resemblance between identical twins may be attributed to their greater genetic similarity. From such comparisons, researchers estimate a trait's heritability: the proportion of the variation in that trait, within a particular population, that is associated with genetic differences. Across countless studies, almost every psychological characteristic measured, from cognitive ability to personality, turns out to be at least moderately heritable.",
+            "Adoption studies approach the same problem from a different angle. An adopted child inherits genes from the birth parents but is raised by the adoptive family, so it is possible to ask which of the two the child comes to resemble. A few studies have examined identical twins separated early in life, and these have attracted considerable public attention because of the striking similarities some separated pairs display. One of the more unexpected conclusions of this research concerns the shared environment: those aspects of family life, such as income or style of upbringing, that siblings have in common. For many personality traits measured in adulthood, the shared environment appears to account for surprisingly little of the variation, so adoptive siblings raised together are often little more alike than strangers. This does not show that parents are unimportant, but it suggests that their influence may work differently for each child.",
+            "Each method, however, rests on assumptions that have been vigorously disputed. The twin method depends on the 'equal environments assumption': that identical twins are not treated more alike than non-identical twins in ways that affect the trait in question. The psychologist Margaret Hale, a persistent critic, considers this implausible, since identical twins are frequently dressed alike, confused with one another and expected to behave similarly, so that part of their resemblance may reflect how others respond to their appearance. Her opponent Peter Lindqvist points to twins whose parents were mistaken about whether they were identical: in his reading, the twins' similarity follows their actual genetic relationship rather than what their families believed. Adoption studies have problems of their own. Because adoptive parents are screened carefully, adoptive homes tend to be more stable and better resourced than homes in general, and this restricted range may lead researchers to underestimate how much family circumstances matter.",
+            "Even where the data are sound, heritability is widely misunderstood. As the geneticist Anna Kowalski emphasises, it describes variation within a population, not the make-up of an individual; it is meaningless to claim that a certain percentage of a particular person's intelligence comes from genes. Nor is heritability a fixed property of a trait. If everyone grew up in very similar conditions, nearly all the remaining differences between people would be genetic, and heritability would be high; where environments vary widely, it will tend to be lower. Above all, a highly heritable trait is not necessarily unchangeable. Height is strongly heritable within populations, yet average height rose markedly in many countries during the twentieth century as diet and health care improved.",
+            "Genes and environments are also intertwined in ways that standard models handle poorly. Children are not passive recipients of their surroundings: they elicit different responses from adults and, as they grow older, increasingly choose their own experiences. The developmental psychologist David Mensah suggests that a child with an inherited inclination towards reading may seek out books and conversation, so that an apparently environmental advantage partly carries a genetic influence. Twin studies count such effects as genetic, which is accurate in one sense but obscures how the influence operates. Genes and environments may also interact. Some studies have reported that the heritability of cognitive ability is lower among children from poorer families, perhaps because deprivation prevents genetic potential from being expressed, but this pattern has not been found consistently across countries.",
+            "It is now possible to examine DNA directly. Large genomic studies have identified thousands of variants linked to psychological traits, but each has only a tiny effect, and scores that combine them predict considerably less of the variation than twin studies imply. Explanations for this 'missing heritability' differ. The statistical geneticist Laura Brennan expects much of the gap to close as methods improve, because current techniques miss rare variants and other kinds of genetic difference. Hale, unsurprisingly, takes the discrepancy as evidence that twin estimates were inflated from the start. A further complication has emerged from studies comparing siblings: part of what DNA-based scores predict seems to operate through the family environment, as parents' genes shape the homes they create, a phenomenon sometimes called genetic nurture.",
+            "What, then, can such research tell us? It has established beyond reasonable doubt that genetic differences contribute to differences in behaviour, and it has challenged the comfortable assumption that children simply become what their parents make them. What it cannot do is explain how a trait develops in a particular person, or reveal how far a trait might change under conditions that have never been tried. Asking whether someone's character owes more to nature or to nurture is rather like asking whether the area of a field depends more on its length or its width. Heritability figures are real, but they describe populations, not destinies."
+          ],
+          "groups": [
+            {
+              "type": "match",
+              "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A–E. NB You may use any letter more than once.",
+              "options": [
+                "A  Margaret Hale",
+                "B  Peter Lindqvist",
+                "C  Anna Kowalski",
+                "D  David Mensah",
+                "E  Laura Brennan"
+              ],
+              "questions": [
+                {
+                  "prompt": "The way other people react to the appearance of identical twins may help to explain their similarity.",
+                  "answer": "A  Margaret Hale",
+                  "evidence": "part of their resemblance may reflect how others respond to their appearance",
+                  "explanation": "'React to the appearance' = 'respond to their appearance'; 'help to explain their similarity' = 'part of their resemblance may reflect'. This is Hale's criticism of the equal environments assumption."
+                },
+                {
+                  "prompt": "An advantage that seems to come from a child's surroundings may partly reflect the child's inherited tendencies.",
+                  "answer": "D  David Mensah",
+                  "evidence": "an apparently environmental advantage partly carries a genetic influence",
+                  "explanation": "'Seems to come from a child's surroundings' = 'apparently environmental'; 'inherited tendencies' = 'inherited inclination' and 'genetic influence'. Mensah's example is a child who seeks out books."
+                },
+                {
+                  "prompt": "Heritability figures cannot sensibly be applied to a single person.",
+                  "answer": "C  Anna Kowalski",
+                  "evidence": "it describes variation within a population, not the make-up of an individual",
+                  "explanation": "'A single person' = 'an individual'; 'cannot sensibly be applied' paraphrases 'it is meaningless to claim'. Note that the writer agrees in paragraph H ('they describe populations'), but the view is attributed to Kowalski."
+                },
+                {
+                  "prompt": "How alike twins are depends on their true genetic relationship rather than on what their parents think it is.",
+                  "answer": "B  Peter Lindqvist",
+                  "evidence": "the twins' similarity follows their actual genetic relationship rather than what their families believed",
+                  "explanation": "'True genetic relationship' = 'actual genetic relationship'; 'what their parents think' = 'what their families believed'. Lindqvist uses this to defend the twin method against Hale."
+                },
+                {
+                  "prompt": "Better research techniques will probably narrow the difference between two types of estimate.",
+                  "answer": "E  Laura Brennan",
+                  "evidence": "expects much of the gap to close as methods improve",
+                  "explanation": "'Narrow the difference' = 'the gap to close'; 'better research techniques' = 'as methods improve'. The two estimates are DNA-based scores and twin studies."
+                },
+                {
+                  "prompt": "Evidence from DNA studies confirms a long-held suspicion that twin-based figures were too high.",
+                  "answer": "A  Margaret Hale",
+                  "evidence": "Hale, unsurprisingly, takes the discrepancy as evidence that twin estimates were inflated from the start",
+                  "explanation": "'Too high' = 'inflated'; 'long-held suspicion' reflects 'unsurprisingly' and 'from the start', since Hale is 'a persistent critic' of twin studies. Brennan explains the same gap differently, so E is wrong."
+                }
+              ]
+            },
+            {
+              "type": "ynng",
+              "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+              "questions": [
+                {
+                  "prompt": "It is a mistake to present heredity and upbringing as rival influences.",
+                  "answer": "Yes",
+                  "evidence": "Framing the issue as a contest between two opposing forces, however, is misleading",
+                  "explanation": "'Rival influences' paraphrases 'a contest between two opposing forces'; 'a mistake' = 'misleading'. The writer gives the reason: no trait develops 'without both genes and an environment'."
+                },
+                {
+                  "prompt": "Studies of separated identical twins have contributed more to scientific knowledge than other adoption studies.",
+                  "answer": "Not Given",
+                  "evidence": "",
+                  "explanation": "The writer says these studies attracted 'considerable public attention', but public interest is not the same as scientific value. Their contribution is never compared with that of other adoption studies."
+                },
+                {
+                  "prompt": "Research on the shared environment indicates that parents have little influence on their children.",
+                  "answer": "No",
+                  "evidence": "This does not show that parents are unimportant",
+                  "explanation": "The shared environment explains 'surprisingly little' variation, but the writer explicitly rejects the conclusion that parents do not matter, suggesting instead that their influence 'may work differently for each child'."
+                },
+                {
+                  "prompt": "Lower heritability of cognitive ability among poorer children has been found wherever researchers have looked for it.",
+                  "answer": "No",
+                  "evidence": "but this pattern has not been found consistently across countries",
+                  "explanation": "'Wherever researchers have looked' contradicts 'not been found consistently across countries'. Some studies report the pattern, but not all."
+                },
+                {
+                  "prompt": "Twin and adoption research has cast doubt on the idea that children's characters are simply the product of how their parents raise them.",
+                  "answer": "Yes",
+                  "evidence": "it has challenged the comfortable assumption that children simply become what their parents make them",
+                  "explanation": "'Cast doubt on' = 'challenged'; 'simply the product of how their parents raise them' paraphrases 'simply become what their parents make them'."
+                }
+              ]
+            },
+            {
+              "type": "mcq",
+              "instructions": "Choose the correct letter, A, B, C or D.",
+              "questions": [
+                {
+                  "prompt": "In paragraph B, the writer defines heritability as",
+                  "answer": "the extent to which differences within a group are linked to genetic differences.",
+                  "evidence": "the proportion of the variation in that trait, within a particular population, that is associated with genetic differences",
+                  "explanation": "'Differences within a group' = 'variation ... within a particular population'; 'linked to' = 'associated with'. The first option is the common misunderstanding that paragraph E rejects: heritability says nothing about one person.",
+                  "options": [
+                    "the proportion of a person's characteristics that comes from their parents.",
+                    "the likelihood that a trait will be passed from one generation to the next.",
+                    "the extent to which differences within a group are linked to genetic differences.",
+                    "the number of genes that contribute to a particular trait."
+                  ]
+                },
+                {
+                  "prompt": "According to the writer, why might adoption studies underestimate the influence of the family?",
+                  "answer": "Adoptive homes vary less than homes in the population as a whole.",
+                  "evidence": "this restricted range may lead researchers to underestimate how much family circumstances matter",
+                  "explanation": "Because adoptive parents are 'screened carefully', their homes are more stable and better resourced than 'homes in general': a 'restricted range'. Less variation in environments makes family effects harder to detect. The other options are not mentioned.",
+                  "options": [
+                    "Adopted children often remain in contact with their birth parents.",
+                    "Adoptive parents treat adopted and biological children differently.",
+                    "Children are usually adopted too late for family life to affect them.",
+                    "Adoptive homes vary less than homes in the population as a whole."
+                  ]
+                },
+                {
+                  "prompt": "Why does the writer mention changes in average height?",
+                  "answer": "To show that a strongly heritable trait can still be affected by the environment.",
+                  "evidence": "Height is strongly heritable within populations, yet average height rose markedly in many countries during the twentieth century as diet and health care improved.",
+                  "explanation": "The example supports the claim that 'a highly heritable trait is not necessarily unchangeable': height is 'strongly heritable', yet better 'diet and health care' raised it. The writer does not compare height with psychological traits or say the estimates are unreliable.",
+                  "options": [
+                    "To show that a strongly heritable trait can still be affected by the environment.",
+                    "To show that height is less heritable than psychological traits.",
+                    "To argue that diet matters more than genes in determining height.",
+                    "To suggest that heritability estimates for height are unreliable."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

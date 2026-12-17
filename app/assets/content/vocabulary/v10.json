@@ -1,0 +1,2426 @@
+{
+  "topics": [
+    {
+      "id": "ac-reporting",
+      "title": "Reporting & citing",
+      "titleUz": "Manbaga tayanish va iqtibos",
+      "category": "academic",
+      "words": [
+        {
+          "word": "according to",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "used to show that information or an opinion comes from a particular source, not from the writer",
+          "uz": "... ga ko'ra, ... ning ma'lumotiga ko'ra",
+          "collocations": [
+            "according to recent research",
+            "according to official figures",
+            "according to the report"
+          ],
+          "example": "According to recent government figures, the number of students studying abroad has doubled in a decade.",
+          "synonyms": [
+            "as reported by",
+            "in the view of"
+          ]
+        },
+        {
+          "word": "claim",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to say that something is true, although there may be no proof and others may disagree",
+          "uz": "da'vo qilmoq (isbotsiz ta'kidlamoq)",
+          "collocations": [
+            "claim that + clause",
+            "some experts claim",
+            "is claimed to + verb"
+          ],
+          "example": "Some nutritionists claim that skipping breakfast has little effect on concentration at school.",
+          "synonyms": [
+            "allege",
+            "maintain"
+          ]
+        },
+        {
+          "word": "point out",
+          "pos": "phrasal verb",
+          "stage": 1,
+          "definition": "to draw attention to a fact, often one that others may have missed or that weakens their view",
+          "uz": "ta'kidlab o'tmoq, e'tiborni qaratmoq",
+          "collocations": [
+            "point out that + clause",
+            "as critics point out",
+            "rightly point out"
+          ],
+          "example": "Economists point out that cheaper flights have made tourism accessible to far more households.",
+          "synonyms": [
+            "note",
+            "observe"
+          ]
+        },
+        {
+          "word": "acknowledge",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to accept or admit that something is true or important, often a point against one's own view",
+          "uz": "tan olmoq, e'tirof etmoq",
+          "collocations": [
+            "acknowledge that + clause",
+            "it is widely acknowledged that",
+            "acknowledge the limitations of"
+          ],
+          "example": "Even supporters of nuclear power acknowledge that the problem of radioactive waste has not been solved.",
+          "synonyms": [
+            "admit",
+            "recognise"
+          ]
+        },
+        {
+          "word": "argue",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to give reasons in order to show that an opinion is correct",
+          "uz": "dalillar bilan isbotlashga harakat qilmoq, (fikrni) ilgari surmoq",
+          "collocations": [
+            "argue that + clause",
+            "argue for / against",
+            "strongly argue"
+          ],
+          "example": "Many educators argue that creativity should be valued as highly as academic achievement.",
+          "synonyms": [
+            "contend",
+            "reason"
+          ]
+        },
+        {
+          "word": "maintain",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to keep stating firmly that something is true, especially when others doubt it",
+          "uz": "qat'iy turib ta'kidlamoq, o'z fikrida turib olmoq",
+          "collocations": [
+            "maintain that + clause",
+            "continue to maintain",
+            "has always maintained"
+          ],
+          "example": "The company maintains that its new factory will cause no damage to the local river.",
+          "synonyms": [
+            "insist",
+            "hold"
+          ]
+        },
+        {
+          "word": "assert",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to state something confidently and forcefully as a fact",
+          "uz": "qat'iy ishonch bilan ta'kidlamoq",
+          "collocations": [
+            "assert that + clause",
+            "confidently assert",
+            "assert the importance of"
+          ],
+          "example": "The author asserts that public libraries remain essential in the digital age.",
+          "synonyms": [
+            "declare",
+            "affirm"
+          ]
+        },
+        {
+          "word": "emphasise",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to give special importance or attention to a point so that it stands out",
+          "uz": "alohida ta'kidlamoq, urg'u bermoq",
+          "collocations": [
+            "emphasise the need for",
+            "emphasise that + clause",
+            "it is important to emphasise"
+          ],
+          "example": "The report emphasises the need for earlier intervention in cases of childhood obesity.",
+          "synonyms": [
+            "stress",
+            "highlight"
+          ]
+        },
+        {
+          "word": "note",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to mention a fact briefly, often one that is relevant to the discussion",
+          "uz": "qayd etmoq, eslatib o'tmoq",
+          "collocations": [
+            "as X notes",
+            "it is worth noting that",
+            "note that + clause"
+          ],
+          "example": "As several historians have noted, the printing press transformed the spread of ideas across Europe.",
+          "synonyms": [
+            "remark",
+            "observe"
+          ]
+        },
+        {
+          "word": "it has been argued that",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "an impersonal way of introducing a view held by others without naming who holds it",
+          "uz": "... deb ta'kidlangan, ... degan fikr bildirilgan",
+          "collocations": [
+            "It has been argued that + clause",
+            "it has been argued that this approach",
+            "it has been argued that, in practice,"
+          ],
+          "example": "It has been argued that compulsory voting would make governments more representative of the population.",
+          "synonyms": [
+            "some have argued that",
+            "it has been suggested that"
+          ]
+        },
+        {
+          "word": "dispute",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to say that a fact, claim or figure is not true or not correct",
+          "uz": "e'tiroz bildirmoq, shubha ostiga olmoq",
+          "collocations": [
+            "dispute the claim that",
+            "hotly disputed",
+            "few would dispute that"
+          ],
+          "example": "Few scientists would dispute that regular exercise reduces the risk of heart disease.",
+          "synonyms": [
+            "contest",
+            "challenge"
+          ]
+        },
+        {
+          "word": "call into question",
+          "pos": "verb phrase",
+          "stage": 2,
+          "definition": "to make people doubt whether something is true, reliable or right",
+          "uz": "shubha ostiga qo'ymoq",
+          "collocations": [
+            "call into question the reliability of",
+            "call into question the value of",
+            "be called into question"
+          ],
+          "example": "The new findings call into question the long-held belief that fat is the main cause of heart disease.",
+          "synonyms": [
+            "cast doubt on",
+            "challenge"
+          ]
+        },
+        {
+          "word": "underscore",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to show or state very clearly how important or serious something is",
+          "uz": "alohida ta'kidlamoq, yaqqol ko'rsatib bermoq",
+          "collocations": [
+            "underscore the importance of",
+            "underscore the need for",
+            "further underscore"
+          ],
+          "example": "Recent floods underscore the need for better urban drainage systems.",
+          "synonyms": [
+            "highlight",
+            "underline"
+          ]
+        },
+        {
+          "word": "allege",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to claim that someone has done something wrong or illegal, without offering proof",
+          "uz": "(isbotsiz) ayblamoq, da'vo qilmoq",
+          "collocations": [
+            "allege that + clause",
+            "it is alleged that",
+            "alleged misconduct"
+          ],
+          "example": "Campaigners allege that the factory has been releasing untreated waste into the river for years.",
+          "synonyms": [
+            "claim",
+            "accuse"
+          ]
+        },
+        {
+          "word": "cite",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to mention something as evidence or an example to support an argument",
+          "uz": "(dalil yoki misol sifatida) keltirmoq, iqtibos qilmoq",
+          "collocations": [
+            "cite evidence",
+            "cite X as an example of",
+            "frequently cited"
+          ],
+          "example": "Supporters of the four-day week often cite improved productivity as its main benefit.",
+          "synonyms": [
+            "quote",
+            "refer to"
+          ]
+        },
+        {
+          "word": "reiterate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to say something again, usually to make it clearer or more forceful",
+          "uz": "takrorlab aytmoq, qayta ta'kidlamoq",
+          "collocations": [
+            "reiterate the point that",
+            "reiterate one's commitment to",
+            "repeatedly reiterate"
+          ],
+          "example": "The minister reiterated her commitment to reducing class sizes in primary schools.",
+          "synonyms": [
+            "restate",
+            "repeat"
+          ]
+        },
+        {
+          "word": "observe",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make a comment or remark based on something one has noticed or studied",
+          "uz": "kuzatish asosida qayd etmoq, ta'kidlamoq",
+          "collocations": [
+            "as X observes",
+            "it has been observed that",
+            "astutely observe"
+          ],
+          "example": "As one sociologist has observed, people now spend more time with screens than with their families.",
+          "synonyms": [
+            "remark",
+            "note"
+          ]
+        },
+        {
+          "word": "in the words of",
+          "pos": "prepositional phrase",
+          "stage": 2,
+          "definition": "used to introduce a direct quotation or a close report of what someone said",
+          "uz": "... ning so'zlari bilan aytganda",
+          "collocations": [
+            "in the words of one researcher",
+            "in the words of the report",
+            "in the words of its authors"
+          ],
+          "example": "In the words of the report's authors, the rise in youth unemployment is 'a warning that cannot be ignored'.",
+          "synonyms": [
+            "to quote",
+            "as X put it"
+          ]
+        },
+        {
+          "word": "challenge",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to question whether a statement, idea or belief is true or right",
+          "uz": "e'tiroz bildirmoq, shubha ostiga qo'ymoq",
+          "collocations": [
+            "challenge the view that",
+            "challenge the assumption that",
+            "seriously challenge"
+          ],
+          "example": "Recent studies challenge the assumption that older people cannot learn new digital skills.",
+          "synonyms": [
+            "question",
+            "contest"
+          ]
+        },
+        {
+          "word": "dismiss",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to treat an idea or opinion as not worth serious consideration",
+          "uz": "rad etmoq, jiddiy qabul qilmaslik",
+          "collocations": [
+            "dismiss the idea that",
+            "dismiss X as + noun/adjective",
+            "be too readily dismissed"
+          ],
+          "example": "Early critics dismissed the internet as a passing fashion with little practical value.",
+          "synonyms": [
+            "reject",
+            "discount"
+          ]
+        },
+        {
+          "word": "purport",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to claim to be or to do something, especially when this may not be true; usually 'purport to + verb'",
+          "uz": "... ekanligini da'vo qilmoq (ko'pincha asossiz)",
+          "collocations": [
+            "purport to show",
+            "purport to be",
+            "studies purporting to prove"
+          ],
+          "example": "Many online courses purport to make learners fluent in a month, but few deliver on this promise.",
+          "synonyms": [
+            "claim",
+            "profess"
+          ]
+        },
+        {
+          "word": "postulate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to suggest that something is true as a starting point for a theory, without proof",
+          "uz": "taxmin sifatida ilgari surmoq, faraz qilmoq",
+          "collocations": [
+            "postulate that + clause",
+            "first postulated by",
+            "postulate a link between"
+          ],
+          "example": "Some astronomers have postulated that water may once have flowed on the surface of Mars.",
+          "synonyms": [
+            "hypothesise",
+            "posit"
+          ]
+        },
+        {
+          "word": "allude to",
+          "pos": "verb phrase",
+          "stage": 3,
+          "definition": "to mention something indirectly rather than stating it openly",
+          "uz": "bilvosita ishora qilmoq",
+          "collocations": [
+            "allude to the fact that",
+            "briefly allude to",
+            "as alluded to earlier"
+          ],
+          "example": "The report only alludes to the financial pressures that led to the hospital's closure.",
+          "synonyms": [
+            "refer to",
+            "hint at"
+          ]
+        },
+        {
+          "word": "espouse",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to adopt and actively support a belief, cause or way of life",
+          "uz": "(g'oya yoki qarashni) qo'llab-quvvatlamoq, tarafdori bo'lmoq",
+          "collocations": [
+            "espouse the view that",
+            "espouse a cause",
+            "widely espoused"
+          ],
+          "example": "Policymakers who espouse free-market principles often oppose high taxes on business.",
+          "synonyms": [
+            "embrace",
+            "champion"
+          ]
+        },
+        {
+          "word": "take issue with",
+          "pos": "verb phrase",
+          "stage": 3,
+          "definition": "to disagree with something and argue against it",
+          "uz": "... ga qarshi chiqmoq, e'tiroz bildirmoq",
+          "collocations": [
+            "take issue with the claim that",
+            "take issue with this view",
+            "takes issue with the methodology"
+          ],
+          "example": "Many teachers take issue with the claim that homework improves learning in young children.",
+          "synonyms": [
+            "dispute",
+            "challenge"
+          ]
+        },
+        {
+          "word": "echo",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to repeat or agree with an opinion or finding that someone else has already expressed",
+          "uz": "(fikrni) takrorlamoq, hamohang bo'lmoq",
+          "collocations": [
+            "echo the findings of",
+            "echo the view that",
+            "echo earlier concerns"
+          ],
+          "example": "These results echo the findings of earlier research into sleep and memory.",
+          "synonyms": [
+            "mirror",
+            "reflect"
+          ]
+        },
+        {
+          "word": "concur",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to agree with a person or opinion; formal",
+          "uz": "rozi bo'lmoq, fikriga qo'shilmoq",
+          "collocations": [
+            "concur with the view that",
+            "most experts concur",
+            "concur that + clause"
+          ],
+          "example": "Most climate scientists concur that human activity is the main driver of recent warming.",
+          "synonyms": [
+            "agree",
+            "share the view"
+          ]
+        },
+        {
+          "word": "rebut",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to argue that a claim or criticism is false, giving evidence or reasons",
+          "uz": "(dalil bilan) rad etmoq",
+          "collocations": [
+            "rebut the claim that",
+            "rebut criticism",
+            "convincingly rebut"
+          ],
+          "example": "The authors rebut the claim that their sample was too small to produce reliable results.",
+          "synonyms": [
+            "counter",
+            "disprove"
+          ]
+        },
+        {
+          "word": "draw on",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "to use information, experience or research as a source for one's own work",
+          "uz": "... ga tayanmoq, ... dan foydalanmoq (manba sifatida)",
+          "collocations": [
+            "draw on data from",
+            "drawing on previous research",
+            "draw on personal experience"
+          ],
+          "example": "Drawing on data from twelve countries, the study compares attitudes towards recycling.",
+          "synonyms": [
+            "use",
+            "rely on"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-research",
+      "title": "Describing research",
+      "titleUz": "Tadqiqotni tasvirlash",
+      "category": "academic",
+      "words": [
+        {
+          "word": "sample",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a small group of people or things chosen from a larger population so that the whole can be studied",
+          "uz": "tanlanma (tadqiqot uchun tanlangan guruh)",
+          "collocations": [
+            "a random sample",
+            "a sample of + number + people",
+            "a nationally representative sample"
+          ],
+          "example": "The researchers interviewed a random sample of 2,000 adults about their reading habits.",
+          "synonyms": [
+            "cross-section",
+            "selection"
+          ]
+        },
+        {
+          "word": "participant",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who takes part in a study, experiment or survey",
+          "uz": "ishtirokchi (tadqiqotda qatnashuvchi)",
+          "collocations": [
+            "participants were asked to",
+            "recruit participants",
+            "half of the participants"
+          ],
+          "example": "Participants were asked to record everything they ate for a period of two weeks.",
+          "synonyms": [
+            "subject",
+            "volunteer"
+          ]
+        },
+        {
+          "word": "survey",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a set of questions asked to many people in order to find out their opinions or behaviour",
+          "uz": "so'rovnoma, so'rov",
+          "collocations": [
+            "carry out a survey",
+            "a nationwide survey",
+            "survey data",
+            "a survey of + group"
+          ],
+          "example": "A nationwide survey found that most commuters would cycle if roads were safer.",
+          "synonyms": [
+            "poll",
+            "questionnaire"
+          ]
+        },
+        {
+          "word": "data",
+          "pos": "noun (usually plural in academic use)",
+          "stage": 1,
+          "definition": "facts and figures collected for analysis; in formal writing often used with a plural verb",
+          "uz": "ma'lumotlar (raqamli dalillar)",
+          "collocations": [
+            "collect data",
+            "analyse the data",
+            "the data suggest that",
+            "reliable data on"
+          ],
+          "example": "The data suggest that online shopping grew most rapidly among older consumers.",
+          "synonyms": [
+            "information",
+            "statistics"
+          ]
+        },
+        {
+          "word": "correlation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a connection between two things in which one changes when the other does",
+          "uz": "o'zaro bog'liqlik, korrelyatsiya",
+          "collocations": [
+            "a strong correlation between",
+            "a positive / negative correlation",
+            "find a correlation"
+          ],
+          "example": "There is a strong correlation between the amount of time children spend outdoors and their eyesight.",
+          "synonyms": [
+            "association",
+            "link"
+          ]
+        },
+        {
+          "word": "experiment",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a carefully controlled test carried out to discover something or to check an idea",
+          "uz": "tajriba, eksperiment",
+          "collocations": [
+            "carry out an experiment",
+            "a laboratory experiment",
+            "the results of the experiment"
+          ],
+          "example": "In one experiment, students who took handwritten notes remembered more than those who typed.",
+          "synonyms": [
+            "trial",
+            "test"
+          ]
+        },
+        {
+          "word": "respondent",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who answers the questions in a survey or questionnaire",
+          "uz": "respondent (so'rovnomaga javob beruvchi)",
+          "collocations": [
+            "the majority of respondents",
+            "respondents were asked",
+            "over half of respondents"
+          ],
+          "example": "Over half of the respondents said they would pay more for locally produced food.",
+          "synonyms": [
+            "interviewee",
+            "participant"
+          ]
+        },
+        {
+          "word": "empirical evidence",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "information gained from observation or experiment rather than from theory or opinion",
+          "uz": "tajribaviy (amaliy kuzatuvga asoslangan) dalil",
+          "collocations": [
+            "there is little empirical evidence that",
+            "a growing body of empirical evidence",
+            "empirical evidence to support"
+          ],
+          "example": "There is little empirical evidence that violent video games make players more aggressive in real life.",
+          "synonyms": [
+            "hard evidence",
+            "observational data"
+          ]
+        },
+        {
+          "word": "longitudinal",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "describes a study that follows the same people or things over a long period of time",
+          "uz": "uzoq muddatli (bir guruhni yillar davomida kuzatuvchi)",
+          "collocations": [
+            "a longitudinal study",
+            "longitudinal data",
+            "a 20-year longitudinal survey"
+          ],
+          "example": "A longitudinal study that followed children into adulthood linked early reading to higher lifetime earnings.",
+          "synonyms": [
+            "long-term"
+          ]
+        },
+        {
+          "word": "statistically significant",
+          "pos": "adjective phrase",
+          "stage": 2,
+          "definition": "describes a result that is unlikely to have happened by chance alone",
+          "uz": "statistik jihatdan ahamiyatli",
+          "collocations": [
+            "a statistically significant difference",
+            "statistically significant results",
+            "not statistically significant"
+          ],
+          "example": "The researchers found no statistically significant difference between the two teaching methods.",
+          "synonyms": [
+            "meaningful",
+            "non-random"
+          ]
+        },
+        {
+          "word": "causal link",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a connection in which one thing is shown to directly cause another",
+          "uz": "sabab-oqibat bog'liqligi",
+          "collocations": [
+            "establish a causal link between",
+            "no clear causal link",
+            "a direct causal link"
+          ],
+          "example": "Although the two trends are related, scientists have not established a causal link between them.",
+          "synonyms": [
+            "causal relationship",
+            "cause-and-effect relationship"
+          ]
+        },
+        {
+          "word": "case study",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a detailed study of one person, group, place or event in order to understand a wider issue",
+          "uz": "keys-tadqiqot (aniq bir holatni chuqur o'rganish)",
+          "collocations": [
+            "a detailed case study of",
+            "use X as a case study",
+            "case study research"
+          ],
+          "example": "The book uses Singapore as a case study of how planning can reduce traffic congestion.",
+          "synonyms": [
+            "in-depth study",
+            "example"
+          ]
+        },
+        {
+          "word": "quantitative",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to amounts and numbers that can be measured",
+          "uz": "miqdoriy (raqamlar bilan o'lchanadigan)",
+          "collocations": [
+            "quantitative data",
+            "quantitative research",
+            "quantitative analysis"
+          ],
+          "example": "The project combined quantitative data from questionnaires with in-depth interviews.",
+          "synonyms": [
+            "numerical",
+            "statistical"
+          ]
+        },
+        {
+          "word": "qualitative",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to qualities, opinions and experiences rather than numbers",
+          "uz": "sifatiy (fikr va tajribaga asoslangan)",
+          "collocations": [
+            "qualitative research",
+            "qualitative data",
+            "a qualitative approach"
+          ],
+          "example": "Qualitative research can reveal why patients stop taking their medication, not just how many do so.",
+          "synonyms": [
+            "descriptive",
+            "interpretive"
+          ]
+        },
+        {
+          "word": "preliminary",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "coming before the main or final stage, so not yet complete or confirmed",
+          "uz": "dastlabki, boshlang'ich",
+          "collocations": [
+            "preliminary findings",
+            "preliminary results suggest",
+            "at a preliminary stage"
+          ],
+          "example": "Preliminary results suggest that the new vaccine is both safe and effective.",
+          "synonyms": [
+            "initial",
+            "early"
+          ]
+        },
+        {
+          "word": "robust",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "describes evidence or results that are strong and reliable because they hold true when tested in different ways",
+          "uz": "ishonchli, mustahkam (dalil haqida)",
+          "collocations": [
+            "robust evidence",
+            "robust findings",
+            "a robust methodology"
+          ],
+          "example": "There is robust evidence that early childhood education improves later outcomes.",
+          "synonyms": [
+            "sound",
+            "reliable"
+          ]
+        },
+        {
+          "word": "generalisable",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "describes findings that can be applied to people or situations beyond those studied",
+          "uz": "umumlashtirsa bo'ladigan, kengroq qo'llasa bo'ladigan",
+          "collocations": [
+            "generalisable to the wider population",
+            "not easily generalisable",
+            "generalisable findings"
+          ],
+          "example": "Because all the participants were university students, the results may not be generalisable to older adults.",
+          "synonyms": [
+            "applicable",
+            "transferable"
+          ]
+        },
+        {
+          "word": "anecdotal",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "based on personal stories or individual cases rather than systematic research",
+          "uz": "shaxsiy hikoyalarga asoslangan (ilmiy tekshirilmagan)",
+          "collocations": [
+            "anecdotal evidence",
+            "largely anecdotal",
+            "anecdotal reports"
+          ],
+          "example": "Claims that the diet cures headaches are based largely on anecdotal evidence.",
+          "synonyms": [
+            "unscientific",
+            "informal"
+          ]
+        },
+        {
+          "word": "spurious",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "appearing to be true or connected but actually false or the result of coincidence",
+          "uz": "soxta, yolg'on (aslida mavjud bo'lmagan)",
+          "collocations": [
+            "a spurious correlation",
+            "spurious claims",
+            "spurious accuracy"
+          ],
+          "example": "Without careful analysis, researchers risk reporting a spurious correlation as a genuine effect.",
+          "synonyms": [
+            "false",
+            "misleading"
+          ]
+        },
+        {
+          "word": "meta-analysis",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a study that combines and analyses the results of many earlier studies on the same question",
+          "uz": "meta-tahlil (ko'plab tadqiqotlar natijasini umumlashtirish)",
+          "collocations": [
+            "a meta-analysis of + number + studies",
+            "conduct a meta-analysis",
+            "a recent meta-analysis found"
+          ],
+          "example": "A meta-analysis of over forty studies concluded that mindfulness modestly reduces stress.",
+          "synonyms": [
+            "systematic review",
+            "pooled analysis"
+          ]
+        },
+        {
+          "word": "substantiate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to provide evidence that proves a claim or statement is true",
+          "uz": "dalil bilan tasdiqlamoq, asoslamoq",
+          "collocations": [
+            "substantiate a claim",
+            "fail to substantiate",
+            "evidence to substantiate"
+          ],
+          "example": "The company was unable to substantiate its claim that the product was environmentally friendly.",
+          "synonyms": [
+            "prove",
+            "verify"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-contrast",
+      "title": "Contrast & concession",
+      "titleUz": "Qarama-qarshilik va yon berish",
+      "category": "academic",
+      "words": [
+        {
+          "word": "however",
+          "pos": "linking adverb",
+          "stage": 1,
+          "definition": "introduces a statement that contrasts with or limits what was said before; usually followed by a comma",
+          "uz": "biroq, ammo",
+          "collocations": [
+            "However, + clause",
+            "; however,",
+            "this, however, does not mean"
+          ],
+          "example": "Electric cars produce no exhaust fumes. However, the electricity they use is not always generated cleanly.",
+          "synonyms": [
+            "nevertheless",
+            "but"
+          ]
+        },
+        {
+          "word": "although",
+          "pos": "conjunction",
+          "stage": 1,
+          "definition": "introduces a fact that makes the main clause seem surprising; followed by a full clause",
+          "uz": "garchi ... bo'lsa-da",
+          "collocations": [
+            "Although + clause, + main clause",
+            "although it is true that",
+            "although many people believe"
+          ],
+          "example": "Although online courses are convenient, many learners struggle without face-to-face support.",
+          "synonyms": [
+            "though",
+            "even though"
+          ]
+        },
+        {
+          "word": "despite",
+          "pos": "preposition",
+          "stage": 1,
+          "definition": "shows that something happens even though something else might have prevented it; followed by a noun or -ing form, not a clause",
+          "uz": "... ga qaramay",
+          "collocations": [
+            "despite the fact that",
+            "despite + -ing",
+            "despite growing concern"
+          ],
+          "example": "Despite spending more on healthcare, some wealthy nations have lower life expectancy than poorer ones.",
+          "synonyms": [
+            "in spite of",
+            "regardless of"
+          ]
+        },
+        {
+          "word": "in spite of",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "means the same as 'despite'; followed by a noun or -ing form",
+          "uz": "... ga qaramasdan",
+          "collocations": [
+            "in spite of + noun",
+            "in spite of the fact that",
+            "in spite of efforts to"
+          ],
+          "example": "In spite of government campaigns, smoking rates among teenagers have risen in some areas.",
+          "synonyms": [
+            "despite",
+            "notwithstanding"
+          ]
+        },
+        {
+          "word": "on the other hand",
+          "pos": "linking phrase",
+          "stage": 1,
+          "definition": "introduces a different or opposite point when comparing two sides of an issue",
+          "uz": "boshqa tomondan",
+          "collocations": [
+            "On the other hand, + clause",
+            "on the one hand ... on the other hand",
+            "on the other hand, critics argue"
+          ],
+          "example": "Living in a city offers better job opportunities. On the other hand, housing costs are often much higher.",
+          "synonyms": [
+            "by contrast",
+            "conversely"
+          ]
+        },
+        {
+          "word": "while",
+          "pos": "conjunction",
+          "stage": 1,
+          "definition": "used to contrast two facts in one sentence, or to accept one point before making another",
+          "uz": "... bo'lsa-da, ... holda (qarama-qarshilik uchun)",
+          "collocations": [
+            "While + clause, + main clause",
+            "while it is true that",
+            "while some argue that"
+          ],
+          "example": "While some people enjoy working from home, others miss the social contact of the office.",
+          "synonyms": [
+            "whereas",
+            "although"
+          ]
+        },
+        {
+          "word": "even though",
+          "pos": "conjunction",
+          "stage": 1,
+          "definition": "a stronger form of 'although', stressing that the fact is surprising",
+          "uz": "hatto ... bo'lsa ham",
+          "collocations": [
+            "even though + clause",
+            "even though it is widely known that",
+            "even though most people"
+          ],
+          "example": "Many people still drive short distances even though walking would be quicker and healthier.",
+          "synonyms": [
+            "although",
+            "despite the fact that"
+          ]
+        },
+        {
+          "word": "nonetheless",
+          "pos": "linking adverb",
+          "stage": 1,
+          "definition": "means 'in spite of what has just been said'; often at the start of a sentence or after 'but'",
+          "uz": "shunday bo'lsa-da, baribir",
+          "collocations": [
+            "Nonetheless, + clause",
+            "but nonetheless",
+            "is nonetheless important"
+          ],
+          "example": "The scheme was expensive to set up. Nonetheless, it saved the city money within five years.",
+          "synonyms": [
+            "nevertheless",
+            "even so"
+          ]
+        },
+        {
+          "word": "unlike",
+          "pos": "preposition",
+          "stage": 1,
+          "definition": "used to show how one thing is different from another; followed by a noun",
+          "uz": "... dan farqli o'laroq",
+          "collocations": [
+            "unlike + noun",
+            "unlike previous generations",
+            "unlike in the past"
+          ],
+          "example": "Unlike previous generations, young people today can access information instantly.",
+          "synonyms": [
+            "in contrast to",
+            "as opposed to"
+          ]
+        },
+        {
+          "word": "on the contrary",
+          "pos": "linking phrase",
+          "stage": 1,
+          "definition": "used to reject a statement completely and say that the opposite is true",
+          "uz": "aksincha",
+          "collocations": [
+            "On the contrary, + clause",
+            "on the contrary, it can",
+            "on the contrary, evidence suggests"
+          ],
+          "example": "Tourism does not always harm local cultures. On the contrary, it can help to revive traditional crafts.",
+          "synonyms": [
+            "quite the opposite",
+            "in fact"
+          ]
+        },
+        {
+          "word": "albeit",
+          "pos": "conjunction",
+          "stage": 2,
+          "definition": "means 'although', but is followed by an adjective, adverb or short phrase rather than a full clause",
+          "uz": "garchi ... bo'lsa-da (qisqa iboralar bilan)",
+          "collocations": [
+            "albeit + adjective",
+            "albeit slowly",
+            "albeit at a slower rate",
+            "albeit on a smaller scale"
+          ],
+          "example": "Unemployment has fallen, albeit at a slower rate than the government had predicted.",
+          "synonyms": [
+            "although",
+            "though"
+          ]
+        },
+        {
+          "word": "even so",
+          "pos": "linking phrase",
+          "stage": 2,
+          "definition": "introduces a point that is true despite what has just been said",
+          "uz": "shunday bo'lsa ham",
+          "collocations": [
+            "Even so, + clause",
+            "but even so",
+            "even so, many experts believe"
+          ],
+          "example": "The new law has reduced pollution in city centres. Even so, air quality remains poor near major roads.",
+          "synonyms": [
+            "nevertheless",
+            "all the same"
+          ]
+        },
+        {
+          "word": "granted",
+          "pos": "adverb / conjunction",
+          "stage": 2,
+          "definition": "used to admit that a point is true before arguing that it does not change the main conclusion",
+          "uz": "to'g'ri, tan olish kerak (yon berib)",
+          "collocations": [
+            "Granted, + clause",
+            "granted that + clause",
+            "granted, ... but"
+          ],
+          "example": "Granted, nuclear power produces very little carbon dioxide, but the risks of an accident cannot be ignored.",
+          "synonyms": [
+            "admittedly",
+            "it is true that"
+          ]
+        },
+        {
+          "word": "that said",
+          "pos": "linking phrase",
+          "stage": 2,
+          "definition": "introduces a point that balances or slightly contradicts what has just been stated",
+          "uz": "shunday bo'lsa-da, shu bilan birga",
+          "collocations": [
+            "That said, + clause",
+            "that said, it is important to",
+            "that said, there are exceptions"
+          ],
+          "example": "Social media can spread misinformation quickly. That said, it has also helped people to organise during emergencies.",
+          "synonyms": [
+            "having said that",
+            "even so"
+          ]
+        },
+        {
+          "word": "regardless of",
+          "pos": "prepositional phrase",
+          "stage": 2,
+          "definition": "without being affected or influenced by something; followed by a noun or a wh-clause",
+          "uz": "... dan qat'i nazar",
+          "collocations": [
+            "regardless of age",
+            "regardless of income",
+            "regardless of whether + clause"
+          ],
+          "example": "Every child should have access to high-quality education, regardless of their family's income.",
+          "synonyms": [
+            "irrespective of",
+            "notwithstanding"
+          ]
+        },
+        {
+          "word": "contrary to",
+          "pos": "prepositional phrase",
+          "stage": 2,
+          "definition": "used to say that something is the opposite of what is believed, expected or stated",
+          "uz": "... ga zid ravishda, ... ning aksicha",
+          "collocations": [
+            "contrary to popular belief",
+            "contrary to expectations",
+            "contrary to what many assume"
+          ],
+          "example": "Contrary to popular belief, children raised with two languages do not fall behind their peers in language development.",
+          "synonyms": [
+            "in contrast to",
+            "against"
+          ]
+        },
+        {
+          "word": "it is true that",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "used to accept part of an opposing argument before introducing a stronger counterpoint, often with 'but' or 'however'",
+          "uz": "... ekanligi rost (lekin ...)",
+          "collocations": [
+            "It is true that ..., but",
+            "while it is true that",
+            "it is true that some + plural noun"
+          ],
+          "example": "It is true that robots can replace some manual jobs, but they also create demand for new technical skills.",
+          "synonyms": [
+            "admittedly",
+            "granted"
+          ]
+        },
+        {
+          "word": "whilst",
+          "pos": "conjunction",
+          "stage": 2,
+          "definition": "a more formal British form of 'while', used to contrast two facts",
+          "uz": "... bo'lsa-da, ... holda (rasmiy uslubda)",
+          "collocations": [
+            "Whilst + clause, + main clause",
+            "whilst it is clear that",
+            "whilst acknowledging that"
+          ],
+          "example": "Whilst renewable energy is becoming cheaper, storing it remains a major challenge.",
+          "synonyms": [
+            "while",
+            "although"
+          ]
+        },
+        {
+          "word": "at the same time",
+          "pos": "linking phrase",
+          "stage": 2,
+          "definition": "introduces a second point that must be considered alongside, and partly against, the first",
+          "uz": "shu bilan birga, ayni paytda",
+          "collocations": [
+            "At the same time, + clause",
+            "but at the same time",
+            "at the same time, it must be recognised that"
+          ],
+          "example": "Tourism brings much-needed income to remote regions. At the same time, it can place great strain on local resources.",
+          "synonyms": [
+            "nevertheless",
+            "equally"
+          ]
+        },
+        {
+          "word": "no matter how",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "used to say that something is always true, whatever the degree of the quality mentioned",
+          "uz": "qanchalik ... bo'lmasin",
+          "collocations": [
+            "no matter how + adjective",
+            "no matter how hard + subject + try",
+            "no matter how much"
+          ],
+          "example": "No matter how strict the laws are, they will fail if they are not enforced.",
+          "synonyms": [
+            "however + adjective",
+            "regardless of how"
+          ]
+        },
+        {
+          "word": "be that as it may",
+          "pos": "linking phrase",
+          "stage": 3,
+          "definition": "a formal way of accepting that a point may be true while insisting it does not change one's argument",
+          "uz": "shunday bo'lgan taqdirda ham, nima bo'lganda ham",
+          "collocations": [
+            "Be that as it may, + clause",
+            "be that as it may, the fact remains",
+            "but be that as it may"
+          ],
+          "example": "Advertising does fund many free online services. Be that as it may, children should not be its target.",
+          "synonyms": [
+            "nevertheless",
+            "even so"
+          ]
+        },
+        {
+          "word": "much as",
+          "pos": "conjunction",
+          "stage": 3,
+          "definition": "means 'although', usually when admitting a strong feeling or fact before a contrasting point",
+          "uz": "... qanchalik ... bo'lmasin, garchi",
+          "collocations": [
+            "Much as + clause, + main clause",
+            "much as one may wish",
+            "much as it is tempting to"
+          ],
+          "example": "Much as online learning offers flexibility, it cannot fully replace the experience of a real classroom.",
+          "synonyms": [
+            "although",
+            "while"
+          ]
+        },
+        {
+          "word": "all the same",
+          "pos": "linking phrase",
+          "stage": 3,
+          "definition": "means 'in spite of this'; often at the start or end of a sentence",
+          "uz": "baribir, shunga qaramay",
+          "collocations": [
+            "All the same, + clause",
+            "but all the same",
+            "+ clause, all the same"
+          ],
+          "example": "The risks of space travel are enormous. All the same, many scientists believe exploration is worth pursuing.",
+          "synonyms": [
+            "nonetheless",
+            "even so"
+          ]
+        },
+        {
+          "word": "for all",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "means 'despite', used before a noun to say that something good did not have the expected result",
+          "uz": "... ga qaramay (... bo'lishiga qaramasdan)",
+          "collocations": [
+            "for all its advantages",
+            "for all the money spent on",
+            "for all their efforts"
+          ],
+          "example": "For all its economic benefits, the new motorway has divided several historic villages.",
+          "synonyms": [
+            "despite",
+            "in spite of"
+          ]
+        },
+        {
+          "word": "the fact remains that",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "used to insist that an important truth has not changed, whatever else has been said",
+          "uz": "haqiqat shuki, baribir ... ekanligi o'zgarmaydi",
+          "collocations": [
+            "The fact remains that + clause",
+            "but the fact remains that",
+            "however ..., the fact remains that"
+          ],
+          "example": "Recycling rates have improved. The fact remains that most packaging still ends up in landfill.",
+          "synonyms": [
+            "nevertheless",
+            "it is still the case that"
+          ]
+        },
+        {
+          "word": "paradoxically",
+          "pos": "adverb",
+          "stage": 3,
+          "definition": "used to show that a situation is surprising because it seems to contradict itself",
+          "uz": "paradoks tarzda, g'alati tomoni shundaki",
+          "collocations": [
+            "Paradoxically, + clause",
+            "paradoxically, the more ... the less",
+            "somewhat paradoxically"
+          ],
+          "example": "Paradoxically, the more choices consumers are given, the less satisfied they often feel.",
+          "synonyms": [
+            "surprisingly",
+            "ironically"
+          ]
+        },
+        {
+          "word": "while it is undeniable that",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "a formal way of conceding that a point is certainly true before presenting a contrasting view",
+          "uz": "... ekanligini inkor etib bo'lmasa-da",
+          "collocations": [
+            "While it is undeniable that + clause, + main clause",
+            "while it is undeniable that technology has",
+            "while it is undeniable that some benefits exist"
+          ],
+          "example": "While it is undeniable that technology has made communication easier, it has also reduced face-to-face interaction.",
+          "synonyms": [
+            "although it is clearly true that",
+            "granted that"
+          ]
+        },
+        {
+          "word": "in the face of",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "means 'despite having to deal with' a difficulty or opposition; followed by a noun",
+          "uz": "... ga qaramay, ... qarshisida",
+          "collocations": [
+            "in the face of opposition",
+            "in the face of overwhelming evidence",
+            "in the face of rising costs"
+          ],
+          "example": "The government pressed ahead with the reforms in the face of strong public opposition.",
+          "synonyms": [
+            "despite",
+            "when confronted with"
+          ]
+        },
+        {
+          "word": "counterintuitively",
+          "pos": "adverb",
+          "stage": 3,
+          "definition": "used to introduce a result that is the opposite of what common sense would predict",
+          "uz": "kutilganning aksicha, mantiqqa zid ko'ringan holda",
+          "collocations": [
+            "Counterintuitively, + clause",
+            "somewhat counterintuitively",
+            "counterintuitively, research shows that"
+          ],
+          "example": "Counterintuitively, building new roads can actually increase traffic congestion over time.",
+          "synonyms": [
+            "unexpectedly",
+            "paradoxically"
+          ]
+        },
+        {
+          "word": "irrespective of",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "a more formal way of saying 'regardless of'; followed by a noun or a wh-clause",
+          "uz": "... dan qat'i nazar (rasmiy)",
+          "collocations": [
+            "irrespective of age",
+            "irrespective of background",
+            "irrespective of whether + clause"
+          ],
+          "example": "Access to clean water should be guaranteed to all citizens, irrespective of where they live.",
+          "synonyms": [
+            "regardless of",
+            "without regard to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-generalising",
+      "title": "Quantity & generalising",
+      "titleUz": "Miqdor va umumlashtirish",
+      "category": "academic",
+      "words": [
+        {
+          "word": "by and large",
+          "pos": "linking phrase",
+          "stage": 1,
+          "definition": "means 'in general, when everything is considered', while accepting that there are exceptions",
+          "uz": "umuman olganda, asosan",
+          "collocations": [
+            "By and large, + clause",
+            "by and large, people tend to",
+            "is, by and large, + adjective"
+          ],
+          "example": "By and large, people who live near green spaces report higher levels of well-being.",
+          "synonyms": [
+            "on the whole",
+            "generally"
+          ]
+        },
+        {
+          "word": "on the whole",
+          "pos": "linking phrase",
+          "stage": 1,
+          "definition": "used to give a general judgement after considering all the evidence",
+          "uz": "umuman olganda, yaxlit holda",
+          "collocations": [
+            "On the whole, + clause",
+            "on the whole, the evidence suggests",
+            "is, on the whole, positive"
+          ],
+          "example": "On the whole, the scheme has been successful in reducing waste.",
+          "synonyms": [
+            "by and large",
+            "overall"
+          ]
+        },
+        {
+          "word": "in general",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "used to say that something is usually true, or to talk about a group as a whole",
+          "uz": "umuman, odatda",
+          "collocations": [
+            "In general, + clause",
+            "people in general",
+            "society in general"
+          ],
+          "example": "In general, older drivers have fewer accidents than younger ones.",
+          "synonyms": [
+            "generally",
+            "as a rule"
+          ]
+        },
+        {
+          "word": "as a rule",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "used to say what normally or usually happens",
+          "uz": "odatda, qoida tariqasida",
+          "collocations": [
+            "As a rule, + clause",
+            "as a rule, + subject + tend to",
+            "as a rule of thumb"
+          ],
+          "example": "As a rule, students who attend classes regularly achieve better grades.",
+          "synonyms": [
+            "usually",
+            "normally"
+          ]
+        },
+        {
+          "word": "for the most part",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "means 'mostly' or 'in most cases', but not completely",
+          "uz": "asosan, ko'p hollarda",
+          "collocations": [
+            "for the most part, + clause",
+            "is, for the most part, + adjective",
+            "remain, for the most part, unchanged"
+          ],
+          "example": "The new rules have, for the most part, been welcomed by local businesses.",
+          "synonyms": [
+            "mostly",
+            "largely"
+          ]
+        },
+        {
+          "word": "a growing number of",
+          "pos": "quantifier phrase",
+          "stage": 1,
+          "definition": "an increasing number of people or things; followed by a plural noun and a plural verb",
+          "uz": "tobora ko'payib borayotgan ...",
+          "collocations": [
+            "a growing number of people",
+            "a growing number of studies",
+            "a growing number of countries are"
+          ],
+          "example": "A growing number of employers are offering flexible working hours.",
+          "synonyms": [
+            "an increasing number of",
+            "more and more"
+          ]
+        },
+        {
+          "word": "the bulk of",
+          "pos": "quantifier phrase",
+          "stage": 1,
+          "definition": "the largest part or most of something",
+          "uz": "... ning asosiy qismi, ko'p qismi",
+          "collocations": [
+            "the bulk of the population",
+            "the bulk of the funding",
+            "the bulk of the evidence"
+          ],
+          "example": "The bulk of the funding goes to hospitals rather than to preventive care.",
+          "synonyms": [
+            "the majority of",
+            "most of"
+          ]
+        },
+        {
+          "word": "to some extent",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "means 'partly but not completely'; useful for giving a balanced, cautious opinion",
+          "uz": "ma'lum darajada, qisman",
+          "collocations": [
+            "agree to some extent",
+            "to some extent, + clause",
+            "is to some extent responsible for"
+          ],
+          "example": "Parents are, to some extent, responsible for the amount of time their children spend online.",
+          "synonyms": [
+            "partly",
+            "to a certain degree"
+          ]
+        },
+        {
+          "word": "numerous",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "existing in large numbers; a more formal way of saying 'many'",
+          "uz": "ko'plab, son-sanoqsiz",
+          "collocations": [
+            "numerous studies",
+            "on numerous occasions",
+            "numerous examples of"
+          ],
+          "example": "Numerous studies have linked air pollution to respiratory illness in children.",
+          "synonyms": [
+            "many",
+            "countless"
+          ]
+        },
+        {
+          "word": "relatively few",
+          "pos": "quantifier phrase",
+          "stage": 1,
+          "definition": "a small number when compared with what might be expected or with another group",
+          "uz": "nisbatan kam, uncha ko'p bo'lmagan",
+          "collocations": [
+            "relatively few people",
+            "relatively few studies",
+            "only relatively few"
+          ],
+          "example": "Relatively few students choose to study engineering, despite the high demand for engineers.",
+          "synonyms": [
+            "comparatively few",
+            "a small number of"
+          ]
+        },
+        {
+          "word": "the overwhelming majority",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "almost all of a group; stronger than 'the majority'",
+          "uz": "mutlaq ko'pchilik",
+          "collocations": [
+            "the overwhelming majority of people",
+            "the overwhelming majority of respondents",
+            "supported by the overwhelming majority"
+          ],
+          "example": "The overwhelming majority of scientists agree that the climate is changing.",
+          "synonyms": [
+            "almost all",
+            "the great majority"
+          ]
+        },
+        {
+          "word": "predominantly",
+          "pos": "adverb",
+          "stage": 2,
+          "definition": "mainly or mostly; describes the largest part of a group or quality",
+          "uz": "asosan, ko'pincha",
+          "collocations": [
+            "predominantly rural",
+            "predominantly male / female",
+            "a predominantly young population"
+          ],
+          "example": "The region remains predominantly rural, with most people working in agriculture.",
+          "synonyms": [
+            "mainly",
+            "chiefly"
+          ]
+        },
+        {
+          "word": "a substantial proportion of",
+          "pos": "quantifier phrase",
+          "stage": 2,
+          "definition": "a large part or percentage of a group or total",
+          "uz": "... ning salmoqli qismi",
+          "collocations": [
+            "a substantial proportion of the population",
+            "a substantial proportion of income",
+            "account for a substantial proportion of"
+          ],
+          "example": "A substantial proportion of household income is now spent on housing.",
+          "synonyms": [
+            "a considerable share of",
+            "a large percentage of"
+          ]
+        },
+        {
+          "word": "a handful of",
+          "pos": "quantifier phrase",
+          "stage": 2,
+          "definition": "a very small number of people or things",
+          "uz": "bir hovuch, sanoqli",
+          "collocations": [
+            "only a handful of",
+            "a handful of countries",
+            "a handful of companies dominate"
+          ],
+          "example": "Only a handful of countries produce most of the world's rice.",
+          "synonyms": [
+            "a small number of",
+            "a few"
+          ]
+        },
+        {
+          "word": "virtually all",
+          "pos": "quantifier phrase",
+          "stage": 2,
+          "definition": "almost all, with very few or no exceptions",
+          "uz": "deyarli barcha",
+          "collocations": [
+            "virtually all households",
+            "virtually all experts",
+            "in virtually all cases"
+          ],
+          "example": "Virtually all households in the city now have access to high-speed internet.",
+          "synonyms": [
+            "almost all",
+            "nearly every"
+          ]
+        },
+        {
+          "word": "widespread",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "existing or happening in many places or among many people",
+          "uz": "keng tarqalgan",
+          "collocations": [
+            "widespread concern",
+            "widespread use of",
+            "widespread support for"
+          ],
+          "example": "There is widespread concern about the effect of social media on teenagers' mental health.",
+          "synonyms": [
+            "prevalent",
+            "common"
+          ]
+        },
+        {
+          "word": "to a lesser extent",
+          "pos": "prepositional phrase",
+          "stage": 2,
+          "definition": "used to show that something also applies, but less strongly than the thing just mentioned",
+          "uz": "kamroq darajada",
+          "collocations": [
+            "and, to a lesser extent, + noun",
+            "to a lesser extent, + clause",
+            "affects X and, to a lesser extent, Y"
+          ],
+          "example": "The policy mainly benefits young families and, to a lesser extent, pensioners.",
+          "synonyms": [
+            "less so",
+            "to a smaller degree"
+          ]
+        },
+        {
+          "word": "across the board",
+          "pos": "prepositional phrase",
+          "stage": 2,
+          "definition": "affecting everyone or everything in a group or organisation equally",
+          "uz": "barcha sohalarda / hammaga birdek",
+          "collocations": [
+            "cuts across the board",
+            "an across-the-board increase",
+            "apply across the board"
+          ],
+          "example": "The government has introduced spending cuts across the board, from education to defence.",
+          "synonyms": [
+            "universally",
+            "throughout"
+          ]
+        },
+        {
+          "word": "in the main",
+          "pos": "prepositional phrase",
+          "stage": 2,
+          "definition": "a formal way of saying 'mostly' or 'generally'",
+          "uz": "asosan, ko'p jihatdan",
+          "collocations": [
+            "in the main, + clause",
+            "are, in the main, + adjective",
+            "consisted, in the main, of"
+          ],
+          "example": "Visitors to the museum are, in the main, school groups and retired people.",
+          "synonyms": [
+            "mostly",
+            "on the whole"
+          ]
+        },
+        {
+          "word": "the norm",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "what is usual, typical or expected in a society or group",
+          "uz": "odatiy hol, me'yor",
+          "collocations": [
+            "become the norm",
+            "the exception rather than the norm",
+            "deviate from the norm"
+          ],
+          "example": "Working from home, once unusual, has become the norm in many industries.",
+          "synonyms": [
+            "standard",
+            "convention"
+          ]
+        },
+        {
+          "word": "invariably",
+          "pos": "adverb",
+          "stage": 3,
+          "definition": "always, in every case, without any change",
+          "uz": "har doim, o'zgarmas tarzda",
+          "collocations": [
+            "almost invariably",
+            "invariably lead to",
+            "is invariably + adjective"
+          ],
+          "example": "Sudden rises in fuel prices almost invariably lead to higher food prices.",
+          "synonyms": [
+            "always",
+            "without fail"
+          ]
+        },
+        {
+          "word": "sweeping generalisation",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a statement that wrongly claims something is true of all members of a group",
+          "uz": "haddan tashqari keng (asossiz) umumlashtirish",
+          "collocations": [
+            "make a sweeping generalisation",
+            "avoid sweeping generalisations",
+            "a sweeping generalisation about"
+          ],
+          "example": "To say that all teenagers are addicted to their phones is a sweeping generalisation.",
+          "synonyms": [
+            "overgeneralisation",
+            "blanket statement"
+          ]
+        },
+        {
+          "word": "the exception rather than the rule",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "describes something that happens only rarely and is not typical",
+          "uz": "qoidadan ko'ra istisno (kamdan-kam holat)",
+          "collocations": [
+            "remain the exception rather than the rule",
+            "is the exception rather than the rule",
+            "still the exception rather than the rule"
+          ],
+          "example": "Companies that offer generous parental leave are still the exception rather than the rule.",
+          "synonyms": [
+            "rare",
+            "atypical"
+          ]
+        },
+        {
+          "word": "all but",
+          "pos": "adverb phrase",
+          "stage": 3,
+          "definition": "means 'almost completely'; followed by a verb, adjective or past participle",
+          "uz": "deyarli butunlay",
+          "collocations": [
+            "all but disappeared",
+            "all but impossible",
+            "all but eliminated"
+          ],
+          "example": "In many countries, polio has been all but eliminated thanks to vaccination.",
+          "synonyms": [
+            "almost",
+            "virtually"
+          ]
+        },
+        {
+          "word": "a disproportionate number of",
+          "pos": "quantifier phrase",
+          "stage": 3,
+          "definition": "too large a number compared with the size of the group or with what would be fair",
+          "uz": "nomutanosib ravishda ko'p ...",
+          "collocations": [
+            "a disproportionate number of young people",
+            "affect a disproportionate number of",
+            "a disproportionate number of cases"
+          ],
+          "example": "A disproportionate number of road accidents involve drivers under the age of twenty-five.",
+          "synonyms": [
+            "an unduly large number of"
+          ]
+        },
+        {
+          "word": "a preponderance of",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which one type of thing is much more common than others",
+          "uz": "... ning ustunligi, ko'pchilikni tashkil etishi",
+          "collocations": [
+            "a preponderance of evidence",
+            "a preponderance of men / women",
+            "a preponderance of older voters"
+          ],
+          "example": "A preponderance of evidence now links a diet high in sugar to heart disease.",
+          "synonyms": [
+            "predominance",
+            "majority"
+          ]
+        },
+        {
+          "word": "to varying degrees",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "means that something affects different people or things, but not equally",
+          "uz": "turli darajada",
+          "collocations": [
+            "affect X to varying degrees",
+            "to varying degrees of success",
+            "all, to varying degrees, + verb"
+          ],
+          "example": "All the countries in the region have, to varying degrees, been affected by the drought.",
+          "synonyms": [
+            "to different extents",
+            "unevenly"
+          ]
+        },
+        {
+          "word": "with few exceptions",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "used to say that a generalisation is true of almost every case",
+          "uz": "kamdan-kam istisnolar bilan, deyarli hammasida",
+          "collocations": [
+            "With few exceptions, + clause",
+            "with few exceptions, most + plural noun",
+            "with few exceptions, all + plural noun"
+          ],
+          "example": "With few exceptions, the world's fastest-growing cities are in Africa and Asia.",
+          "synonyms": [
+            "almost without exception",
+            "nearly always"
+          ]
+        },
+        {
+          "word": "near-universal",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "true of or shared by almost everyone or everything",
+          "uz": "deyarli umumiy, deyarli hammaga xos",
+          "collocations": [
+            "near-universal access to",
+            "near-universal agreement",
+            "near-universal literacy"
+          ],
+          "example": "Most developed countries have achieved near-universal access to primary education.",
+          "synonyms": [
+            "almost universal",
+            "near-total"
+          ]
+        },
+        {
+          "word": "more often than not",
+          "pos": "adverb phrase",
+          "stage": 3,
+          "definition": "means 'usually' or 'in more than half of cases'",
+          "uz": "ko'pincha, aksariyat hollarda",
+          "collocations": [
+            "More often than not, + clause",
+            "+ clause, more often than not",
+            "is, more often than not, + adjective"
+          ],
+          "example": "More often than not, the cheapest option turns out to be the most expensive in the long run.",
+          "synonyms": [
+            "usually",
+            "frequently"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-precise-verbs",
+      "title": "Precise verbs",
+      "titleUz": "Aniq fe'llar",
+      "category": "academic",
+      "words": [
+        {
+          "word": "obtain",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to get something, especially through effort or an official process; more formal than 'get'",
+          "uz": "olmoq, qo'lga kiritmoq (rasmiy)",
+          "collocations": [
+            "obtain permission",
+            "obtain information",
+            "obtain a qualification",
+            "difficult to obtain"
+          ],
+          "example": "International students must obtain a visa before they can begin their studies.",
+          "synonyms": [
+            "acquire",
+            "secure"
+          ]
+        },
+        {
+          "word": "enhance",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to improve the quality, value or strength of something that is already good",
+          "uz": "yaxshilamoq, oshirmoq (sifatini)",
+          "collocations": [
+            "enhance the quality of",
+            "enhance performance",
+            "greatly enhance"
+          ],
+          "example": "Learning a musical instrument can enhance children's memory and concentration.",
+          "synonyms": [
+            "improve",
+            "boost"
+          ]
+        },
+        {
+          "word": "ensure",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to make certain that something happens or is the case",
+          "uz": "ta'minlamoq, kafolatlamoq",
+          "collocations": [
+            "ensure that + clause",
+            "ensure access to",
+            "in order to ensure"
+          ],
+          "example": "Governments must ensure that all children have access to clean drinking water.",
+          "synonyms": [
+            "guarantee",
+            "make certain"
+          ]
+        },
+        {
+          "word": "assess",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to judge the quality, size, value or importance of something carefully",
+          "uz": "baholamoq",
+          "collocations": [
+            "assess the impact of",
+            "assess the risks",
+            "carefully assess"
+          ],
+          "example": "Scientists are still trying to assess the long-term impact of microplastics on human health.",
+          "synonyms": [
+            "evaluate",
+            "gauge"
+          ]
+        },
+        {
+          "word": "implement",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to put a plan, decision or law into action",
+          "uz": "amalga oshirmoq, joriy etmoq",
+          "collocations": [
+            "implement a policy",
+            "implement changes",
+            "successfully implement"
+          ],
+          "example": "The city implemented a congestion charge to reduce traffic in the centre.",
+          "synonyms": [
+            "carry out",
+            "execute"
+          ]
+        },
+        {
+          "word": "promote",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to help something develop, grow or become more widely accepted",
+          "uz": "rivojlantirmoq, targ'ib qilmoq",
+          "collocations": [
+            "promote healthy eating",
+            "promote economic growth",
+            "actively promote"
+          ],
+          "example": "Schools should actively promote physical activity to tackle childhood obesity.",
+          "synonyms": [
+            "encourage",
+            "advance"
+          ]
+        },
+        {
+          "word": "enable",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to make it possible for someone to do something; usually 'enable + person + to + verb'",
+          "uz": "imkon bermoq, imkoniyat yaratmoq",
+          "collocations": [
+            "enable people to",
+            "enable access to",
+            "enable + object + to + verb"
+          ],
+          "example": "Online banking enables customers to manage their money at any time of day.",
+          "synonyms": [
+            "allow",
+            "empower"
+          ]
+        },
+        {
+          "word": "address",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to start dealing with a problem or issue seriously",
+          "uz": "(muammoni) hal etishga kirishmoq",
+          "collocations": [
+            "address the issue of",
+            "address the problem",
+            "address the root causes of"
+          ],
+          "example": "Building more prisons does little to address the root causes of crime.",
+          "synonyms": [
+            "tackle",
+            "deal with"
+          ]
+        },
+        {
+          "word": "eliminate",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to remove something completely, especially something unwanted",
+          "uz": "butunlay yo'q qilmoq, bartaraf etmoq",
+          "collocations": [
+            "eliminate the need for",
+            "eliminate poverty",
+            "eliminate waste"
+          ],
+          "example": "Digital tickets eliminate the need for paper and reduce queues at stations.",
+          "synonyms": [
+            "remove",
+            "eradicate"
+          ]
+        },
+        {
+          "word": "restrict",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to put a limit on the size, amount or range of something, or on what people can do",
+          "uz": "cheklamoq",
+          "collocations": [
+            "restrict access to",
+            "restrict the use of",
+            "severely restrict"
+          ],
+          "example": "Several countries now restrict the use of mobile phones in schools.",
+          "synonyms": [
+            "limit",
+            "control"
+          ]
+        },
+        {
+          "word": "undermine",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to gradually weaken something, such as confidence, authority or an effort",
+          "uz": "asta-sekin zaiflashtirmoq, putur yetkazmoq",
+          "collocations": [
+            "undermine confidence in",
+            "undermine efforts to",
+            "seriously undermine"
+          ],
+          "example": "Repeated scandals have undermined public confidence in the banking system.",
+          "synonyms": [
+            "weaken",
+            "subvert"
+          ]
+        },
+        {
+          "word": "facilitate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make an action or process easier or more likely to happen",
+          "uz": "osonlashtirmoq, yengillashtirmoq",
+          "collocations": [
+            "facilitate learning",
+            "facilitate communication",
+            "facilitate access to"
+          ],
+          "example": "Good public transport facilitates access to jobs for people on low incomes.",
+          "synonyms": [
+            "ease",
+            "enable"
+          ]
+        },
+        {
+          "word": "bolster",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to support or strengthen something so that it becomes more successful or confident",
+          "uz": "mustahkamlamoq, quvvatlamoq",
+          "collocations": [
+            "bolster the economy",
+            "bolster confidence",
+            "bolster support for"
+          ],
+          "example": "Lower interest rates were introduced to bolster the economy during the recession.",
+          "synonyms": [
+            "strengthen",
+            "reinforce"
+          ]
+        },
+        {
+          "word": "hinder",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make it more difficult for something to happen or develop",
+          "uz": "to'sqinlik qilmoq, xalal bermoq",
+          "collocations": [
+            "hinder progress",
+            "hinder development",
+            "seriously hinder"
+          ],
+          "example": "Poor internet connections continue to hinder economic development in rural areas.",
+          "synonyms": [
+            "hamper",
+            "obstruct"
+          ]
+        },
+        {
+          "word": "jeopardise",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to put something valuable at risk of being damaged or lost",
+          "uz": "xavf ostiga qo'ymoq",
+          "collocations": [
+            "jeopardise the future of",
+            "jeopardise one's health",
+            "jeopardise safety"
+          ],
+          "example": "Cutting funding for research could jeopardise the country's future competitiveness.",
+          "synonyms": [
+            "endanger",
+            "threaten"
+          ]
+        },
+        {
+          "word": "perpetuate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make a situation, belief or problem continue for a long time, usually a bad one",
+          "uz": "davom ettirmoq, abadiylashtirmoq (salbiy holatni)",
+          "collocations": [
+            "perpetuate stereotypes",
+            "perpetuate inequality",
+            "perpetuate the cycle of poverty"
+          ],
+          "example": "Some advertisements perpetuate outdated stereotypes about men and women.",
+          "synonyms": [
+            "prolong",
+            "maintain"
+          ]
+        },
+        {
+          "word": "reinforce",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make an idea, feeling or behaviour stronger, or to add support to it",
+          "uz": "mustahkamlamoq, kuchaytirmoq",
+          "collocations": [
+            "reinforce the idea that",
+            "reinforce existing inequalities",
+            "reinforce learning"
+          ],
+          "example": "Regular testing can reinforce learning by helping students recall information.",
+          "synonyms": [
+            "strengthen",
+            "consolidate"
+          ]
+        },
+        {
+          "word": "diminish",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to become or make something smaller, weaker or less important",
+          "uz": "kamaymoq, kamaytirmoq, susaytirmoq",
+          "collocations": [
+            "diminish the importance of",
+            "diminishing returns",
+            "greatly diminish"
+          ],
+          "example": "The importance of handwriting has diminished as people rely more on keyboards.",
+          "synonyms": [
+            "decrease",
+            "lessen"
+          ]
+        },
+        {
+          "word": "compel",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to force someone to do something by law, rule or pressure; usually 'compel + person + to + verb'",
+          "uz": "majbur qilmoq",
+          "collocations": [
+            "compel + object + to + verb",
+            "be compelled to",
+            "feel compelled to"
+          ],
+          "example": "New laws compel large companies to publish the gap between men's and women's pay.",
+          "synonyms": [
+            "force",
+            "oblige"
+          ]
+        },
+        {
+          "word": "prioritise",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to decide that something is more important than other things and deal with it first",
+          "uz": "ustuvor deb bilmoq, birinchi o'ringa qo'ymoq",
+          "collocations": [
+            "prioritise the needs of",
+            "prioritise spending on",
+            "should be prioritised"
+          ],
+          "example": "Governments should prioritise spending on public health over military projects.",
+          "synonyms": [
+            "put first",
+            "give precedence to"
+          ]
+        },
+        {
+          "word": "impede",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to slow down or block the progress of something",
+          "uz": "to'sqinlik qilmoq, sekinlashtirmoq",
+          "collocations": [
+            "impede progress",
+            "impede the flow of",
+            "severely impede"
+          ],
+          "example": "Excessive bureaucracy can impede the growth of small businesses.",
+          "synonyms": [
+            "obstruct",
+            "hamper"
+          ]
+        },
+        {
+          "word": "galvanise",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to shock or excite people into taking action",
+          "uz": "harakatga undamoq, ruhlantirib safarbar qilmoq",
+          "collocations": [
+            "galvanise public opinion",
+            "galvanise support for",
+            "galvanise + object + into action"
+          ],
+          "example": "The images of the oil spill galvanised public support for stricter environmental laws.",
+          "synonyms": [
+            "spur",
+            "mobilise"
+          ]
+        },
+        {
+          "word": "entrench",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to establish an attitude, habit or inequality so firmly that it is very difficult to change",
+          "uz": "chuqur o'rnashtirmoq, mustahkam qaror toptirmoq",
+          "collocations": [
+            "deeply entrenched",
+            "entrench inequality",
+            "entrenched attitudes"
+          ],
+          "example": "Unequal access to good schools can entrench social divisions for generations.",
+          "synonyms": [
+            "embed",
+            "establish"
+          ]
+        },
+        {
+          "word": "stifle",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to prevent something such as creativity, growth or debate from developing",
+          "uz": "bo'g'moq, rivojlanishiga yo'l qo'ymaslik",
+          "collocations": [
+            "stifle creativity",
+            "stifle innovation",
+            "stifle debate"
+          ],
+          "example": "An exam-focused curriculum may stifle creativity and independent thought.",
+          "synonyms": [
+            "suppress",
+            "inhibit"
+          ]
+        },
+        {
+          "word": "circumvent",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to find a way of avoiding a rule, law or difficulty, often in a clever or dishonest way",
+          "uz": "chetlab o'tmoq (qonun yoki qoidani)",
+          "collocations": [
+            "circumvent the law",
+            "circumvent restrictions",
+            "attempt to circumvent"
+          ],
+          "example": "Some firms use complex accounting methods to circumvent tax regulations.",
+          "synonyms": [
+            "bypass",
+            "evade"
+          ]
+        },
+        {
+          "word": "augment",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to increase the size, value or amount of something by adding to it",
+          "uz": "ko'paytirmoq, to'ldirib oshirmoq",
+          "collocations": [
+            "augment one's income",
+            "augment existing resources",
+            "be augmented by"
+          ],
+          "example": "Many retired people take part-time jobs to augment their pensions.",
+          "synonyms": [
+            "supplement",
+            "increase"
+          ]
+        },
+        {
+          "word": "supplant",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to take the place of something older or less effective",
+          "uz": "o'rnini egallamoq, siqib chiqarmoq",
+          "collocations": [
+            "supplant traditional methods",
+            "be supplanted by",
+            "gradually supplant"
+          ],
+          "example": "Streaming services have largely supplanted the rental of physical films.",
+          "synonyms": [
+            "replace",
+            "supersede"
+          ]
+        },
+        {
+          "word": "obviate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to remove a need or difficulty, so that something is no longer necessary",
+          "uz": "zaruratini yo'qotmoq, oldini olmoq",
+          "collocations": [
+            "obviate the need for",
+            "obviate the risk of",
+            "largely obviate"
+          ],
+          "example": "Automatic payment systems obviate the need for staff to handle cash.",
+          "synonyms": [
+            "remove",
+            "preclude"
+          ]
+        },
+        {
+          "word": "preclude",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to prevent something from happening or make it impossible",
+          "uz": "imkonsiz qilmoq, yo'l qo'ymaslik",
+          "collocations": [
+            "preclude the possibility of",
+            "preclude + object + from + -ing",
+            "do not preclude"
+          ],
+          "example": "A lack of qualifications should not preclude older workers from retraining.",
+          "synonyms": [
+            "rule out",
+            "prevent"
+          ]
+        },
+        {
+          "word": "redress",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to correct something that is unfair or wrong",
+          "uz": "(adolatsizlikni) tuzatmoq, bartaraf etmoq",
+          "collocations": [
+            "redress the balance",
+            "redress inequalities",
+            "seek to redress"
+          ],
+          "example": "Targeted scholarships can help to redress inequalities in access to higher education.",
+          "synonyms": [
+            "rectify",
+            "remedy"
+          ]
+        }
+      ]
+    }
+  ]
+}
