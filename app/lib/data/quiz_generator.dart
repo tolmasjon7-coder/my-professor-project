@@ -22,6 +22,22 @@ class QuizGenerator {
 
   static const blank = '______';
 
+  /// The word plus its British/American spelling variants (-ise/-ize,
+  /// -yse/-yze, -elled/-eled…), so either spelling counts.
+  static List<String> spellings(String word) {
+    final out = {word};
+    for (final (a, b) in const [
+      ('ize', 'ise'), ('ization', 'isation'), ('yze', 'yse'),
+      ('emorrh', 'aemorrh'), ('eled', 'elled'), ('eling', 'elling'),
+    ]) {
+      for (final v in List.of(out)) {
+        if (v.contains(a)) out.add(v.replaceAll(a, b));
+        if (v.contains(b)) out.add(v.replaceAll(b, a));
+      }
+    }
+    return out.toList();
+  }
+
   /// Replaces the word (or an inflected form of it) in [text] with a blank.
   /// Returns null if the word cannot be found.
   static String? blankOut(String word, String text) {
@@ -66,9 +82,8 @@ class QuizGenerator {
   }
 
   QuizItem _make(Word w, int kind) {
-    final explanation =
-        '${w.word} (${w.pos}): ${w.definition}.\n'
-        'Collocations: ${w.collocations.join(' · ')}';
+    final explanation = '${w.word} (${w.pos}): ${w.definition}.'
+        '${w.collocations.isEmpty ? '' : '\nCollocations: ${w.collocations.join(' · ')}'}';
     switch (kind) {
       case 0:
         final gap = blankOut(w.word, w.example);
@@ -137,7 +152,7 @@ class QuizGenerator {
                 '${w.word.contains(' ') ? '${w.word.split(' ').length} words' : '${w.word.length} letters'}',
             options: const [],
             answer: w.word,
-            accept: [w.word],
+            accept: spellings(w.word),
             explanation: explanation,
           ),
         );

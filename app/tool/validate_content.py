@@ -183,15 +183,19 @@ def check_vocab(data, r):
     for ti, t in enumerate(topics):
         tw = f"topic[{ti}] {t.get('id')}"
         need(r, t, tw, "id", "title", "titleUz", "category", "words")
-        if t.get("category") not in ("task1", "task2", "academic", "reading"):
-            r.err(tw, "category must be task1, task2, academic or reading")
+        if t.get("category") not in ("task1", "task2", "academic", "reading", "advanced"):
+            r.err(tw, "category must be task1, task2, academic, reading or advanced")
         seen = set()
         per_stage = {1: 0, 2: 0, 3: 0}
         for wi, w in enumerate(t.get("words", [])):
             ww = f"{tw} word[{wi}] {w.get('word')}"
             if not need(r, w, ww, "word", "pos", "stage", "definition", "uz",
-                        "collocations", "example", "synonyms"):
+                        "collocations", "example"):
                 continue
+            # Technical nouns may have no true synonym: an empty list is
+            # allowed (the quiz then asks by definition), a missing one is not.
+            if not isinstance(w.get("synonyms"), list):
+                r.err(ww, "'synonyms' must be a list (it may be empty)")
             key = w["word"].lower()
             if key in seen:
                 r.err(ww, "duplicate word in topic")
@@ -341,20 +345,40 @@ def check_writing(data, r):
             for ei, e in enumerate(s.get("examples", [])):
                 need(r, e, f"{sw} example[{ei}]", "text")
         r.info.append(f"lesson {l['id']} (stage {l['stage']}, {l['task']}): {len(l['sections'])} sections")
+    check_exercises(exercises, r, ("Task 1", "Task 2", "Both"))
+
+
+def uses_chunk(text, alternatives):
+    """True when text contains one of the alternatives as whole words."""
+    t = " " + re.sub(r"[^a-z0-9']+", " ", text.lower().replace("’", "'")) + " "
+    return any(" " + re.sub(r"[^a-z0-9']+", " ", a.lower()).strip() + " " in t for a in alternatives)
+
+
+def check_exercises(exercises, r, tasks):
     for xi, x in enumerate(exercises):
         xw = f"exercise[{xi}] {x.get('id')}"
         if not need(r, x, xw, "id", "stage", "task", "title", "instructions", "items"):
             continue
         if x["stage"] not in (1, 2, 3):
             r.err(xw, "stage must be 1, 2 or 3")
-        if x["task"] not in ("Task 1", "Task 2", "Both"):
-            r.err(xw, "task must be 'Task 1', 'Task 2' or 'Both'")
+        if x["task"] not in tasks:
+            r.err(xw, "task must be one of " + ", ".join(tasks))
         for ii, it in enumerate(x["items"]):
             iw = f"{xw} item[{ii}]"
             if not need(r, it, iw, "prompt", "answer", "explanation"):
                 continue
             o = it.get("options")
-            if o:
+            if it.get("kind") == "rewrite":
+                groups = it.get("mustUse")
+                if not groups or not all(isinstance(g, list) and g and all(isinstance(a, str) and a.strip() for a in g) for g in groups):
+                    r.err(iw, "rewrite needs 'mustUse': a list of non-empty lists of phrases")
+                elif not all(uses_chunk(it["answer"], g) for g in groups):
+                    r.err(iw, "the model answer does not use every 'mustUse' group")
+                if o:
+                    r.err(iw, "rewrite items have no options")
+            elif it.get("kind") not in (None, "rewrite"):
+                r.err(iw, "unknown kind")
+            elif o:
                 if len(o) < 2 or len(set(o)) != len(o) or it["answer"] not in o:
                     r.err(iw, "options must be unique and include the answer")
             elif not it.get("accept"):
@@ -364,7 +388,15 @@ def check_writing(data, r):
         r.info.append(f"exercise {x['id']} (stage {x['stage']}, {x['task']}): {len(x['items'])} items")
 
 
+def check_reading_skills(data, r):
+    exercises = data.get("exercises", [])
+    if not exercises:
+        r.err("root", "file needs 'exercises'")
+    check_exercises(exercises, r, ("Reading",))
+
+
 CHECKERS = {
+    "reading_skills": check_reading_skills,
     "vocabulary": check_vocab,
     "reading": check_reading,
     "writing": check_writing,

@@ -4,6 +4,7 @@ import 'package:flutter/gestures.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
+import '../data/mistake_reasons.dart';
 import '../data/progress_store.dart';
 import '../data/test_session.dart';
 import '../models/content.dart';
@@ -1202,6 +1203,11 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
                             '${String.fromCharCode(65 + paragraph)})'),
                       ),
                     ),
+                  if (!correct)
+                    _ReasonPicker(
+                      questionKey: '${widget.passage.id}#$i',
+                      questionType: g.label,
+                    ),
                 ],
               ),
             ),
@@ -1213,6 +1219,80 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
 }
 
 // ---- Small widgets ------------------------------------------------------------
+
+/// Asks the learner why a question was missed, so the Progress page can show
+/// where marks are really being lost.
+class _ReasonPicker extends StatelessWidget {
+  const _ReasonPicker({required this.questionKey, required this.questionType});
+
+  final String questionKey;
+  final String questionType;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final progress = AppScope.of(context).progress;
+    return ListenableBuilder(
+      listenable: progress,
+      builder: (context, _) => _build(context, theme, progress),
+    );
+  }
+
+  Widget _build(BuildContext context, ThemeData theme, ProgressStore progress) {
+    final chosen = progress.mistakeReason(questionKey);
+    return Padding(
+      padding: const EdgeInsets.only(top: 12),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(chosen == null ? 'Why did you miss it?' : 'Why you missed it',
+              style: theme.textTheme.labelLarge
+                  ?.copyWith(fontWeight: FontWeight.w700)),
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 6,
+            runSpacing: 6,
+            children: [
+              for (final r in MistakeReason.values)
+                ChoiceChip(
+                  label: Text(r.label),
+                  selected: chosen == r,
+                  showCheckmark: false,
+                  selectedColor: AppColors.accentSoft,
+                  backgroundColor: theme.colorScheme.surface,
+                  labelStyle: theme.textTheme.bodySmall?.copyWith(
+                    fontWeight:
+                        chosen == r ? FontWeight.w700 : FontWeight.w500,
+                    color: chosen == r ? AppColors.ink : null,
+                  ),
+                  side: BorderSide(
+                      color:
+                          chosen == r ? AppColors.accent : AppColors.line),
+                  onSelected: (_) =>
+                      progress.setMistakeReason(questionKey, r, questionType),
+                ),
+            ],
+          ),
+          if (chosen != null) ...[
+            const SizedBox(height: 8),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Icon(Icons.tips_and_updates_rounded,
+                    size: 18, color: AppColors.accent),
+                const SizedBox(width: 6),
+                Expanded(
+                    child: Text(chosen.advice,
+                        style: theme.textTheme.bodySmall
+                            ?.copyWith(height: 1.4))),
+              ],
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
 
 class _TimerPill extends StatelessWidget {
   const _TimerPill({required this.text, required this.over, required this.done});

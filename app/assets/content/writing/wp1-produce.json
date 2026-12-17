@@ -1,0 +1,1223 @@
+{
+  "exercises": [
+    {
+      "id": "wp1-t1-change-verbs-adverbs",
+      "stage": 1,
+      "task": "Task 1",
+      "title": "Write it: verbs and adverbs of change",
+      "instructions": "Type the missing word or phrase from memory, then rewrite each Band 6 sentence using the focus given.",
+      "items": [
+        {
+          "prompt": "Car ownership rose s______ (= quickly and by a large amount) between 1990 and 2000.",
+          "answer": "sharply",
+          "accept": [
+            "sharply"
+          ],
+          "explanation": "'Rise sharply' is the standard collocation for a big, fast increase. Band 6 writers say 'went up a lot' or 'rose very much', which sound vague and informal."
+        },
+        {
+          "prompt": "The population grew s______ (= at an even rate, year after year) until 1950.",
+          "answer": "steadily",
+          "accept": [
+            "steadily"
+          ],
+          "explanation": "'Steadily' describes continuous, regular change. Note the spelling: steady becomes steadily (y changes to i). The adjective form is 'a steady rise'."
+        },
+        {
+          "prompt": "Prices fell s______ (= by a very small amount), by less than 1 per cent.",
+          "answer": "slightly",
+          "accept": [
+            "slightly"
+          ],
+          "explanation": "Use 'slightly' (or 'marginally') for very small changes. Choose the adverb that matches the size of the change: slightly < gradually < significantly < sharply."
+        },
+        {
+          "prompt": "Change the verb + adverb into an adjective + noun. 'Unemployment fell dramatically in 2009.' becomes: 2009 saw a ______ in unemployment. (two words)",
+          "answer": "dramatic fall",
+          "accept": [
+            "dramatic fall",
+            "dramatic drop",
+            "dramatic decline",
+            "dramatic decrease"
+          ],
+          "explanation": "The adverb 'dramatically' becomes the adjective 'dramatic' (never 'dramatical') before a noun of change. Switching between 'fell dramatically' and 'a dramatic fall' gives you grammatical range."
+        },
+        {
+          "prompt": "After a decade of growth, the number of visitors p______ (= reached its highest point) at 3.2 million in 2019.",
+          "answer": "peaked",
+          "accept": [
+            "peaked"
+          ],
+          "explanation": "'Peak at + figure' marks the highest point: 'peaked at 3.2 million'. You can also write 'reached a peak of 3.2 million'. Note the prepositions: peak AT, a peak OF."
+        },
+        {
+          "prompt": "Sales rose sharply until 2015 and then l______ o______ (= stopped rising and stayed at about the same level) at around 50,000.",
+          "answer": "levelled off",
+          "accept": [
+            "levelled off",
+            "leveled off"
+          ],
+          "explanation": "'Level off' describes the end of a rise or fall, when the line becomes flat. British spelling doubles the l (levelled); American spelling has one l (leveled)."
+        },
+        {
+          "prompt": "Rainfall f______ (= went up and down irregularly) throughout the year, with no clear upward or downward trend.",
+          "answer": "fluctuated",
+          "accept": [
+            "fluctuated"
+          ],
+          "explanation": "'Fluctuate' is the precise verb for a line that moves up and down; the noun is 'a fluctuation'. Band 6 writers often write 'changed a lot', which hides the pattern."
+        },
+        {
+          "prompt": "Share prices p______ (= fell very quickly and suddenly) by 40% in a single week.",
+          "answer": "plummeted",
+          "accept": [
+            "plummeted",
+            "plunged"
+          ],
+          "explanation": "'Plummet' and 'plunge' mean a very rapid fall, so they need no adverb ('plummeted sharply' repeats the idea). Use them only for really dramatic drops; the upward equivalents are 'soar' and 'surge'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite at Band 7–8, using a precise verb + adverb of change: The number of cyclists went up a lot between 2010 and 2020.",
+          "mustUse": [
+            [
+              "rose",
+              "risen",
+              "rise",
+              "rises",
+              "rising",
+              "increased",
+              "increase",
+              "increases",
+              "increasing",
+              "grew",
+              "grown",
+              "grow",
+              "grows",
+              "growing",
+              "climbed",
+              "climb",
+              "climbing",
+              "soared",
+              "soar",
+              "soaring",
+              "surged",
+              "surge",
+              "surging"
+            ],
+            [
+              "sharply",
+              "dramatically",
+              "significantly",
+              "considerably",
+              "substantially",
+              "rapidly",
+              "markedly",
+              "steeply"
+            ]
+          ],
+          "answer": "The number of cyclists rose sharply between 2010 and 2020.",
+          "explanation": "Replace the phrasal verb 'go up' and the vague 'a lot' with a precise verb (rise, increase, grow, climb) and an adverb of degree (sharply, significantly, considerably)."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using an adjective + noun of change followed by 'in' (e.g. 'There was a gradual … in …'): Exports went down slowly from 2005 to 2015.",
+          "mustUse": [
+            [
+              "gradual",
+              "slow",
+              "steady"
+            ],
+            [
+              "fall in",
+              "decline in",
+              "decrease in",
+              "drop in",
+              "reduction in"
+            ]
+          ],
+          "answer": "There was a gradual decline in exports from 2005 to 2015.",
+          "explanation": "The noun phrase 'a gradual decline in + topic' is a key Task 1 pattern. The preposition after nouns of change is 'in' (a decline in exports), not 'of', which is a very common error."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite at Band 8 with the year as the subject ('2015 saw …'): In 2015 the number of passengers increased sharply.",
+          "mustUse": [
+            [
+              "2015 saw",
+              "2015 witnessed"
+            ],
+            [
+              "sharp rise",
+              "sharp increase",
+              "sharp growth",
+              "steep rise",
+              "steep increase",
+              "dramatic rise",
+              "dramatic increase",
+              "rapid rise",
+              "rapid increase",
+              "significant rise",
+              "significant increase"
+            ]
+          ],
+          "answer": "2015 saw a sharp rise in the number of passengers.",
+          "explanation": "'[Time] saw + adjective + noun' is a natural academic structure that varies your sentence openings. Keep the adjective form: 'a sharp rise', not 'a sharply rise'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Join the two sentences, using 'peaked at' and 'before' + an -ing verb of falling: Unemployment went up to 12% in 2010. Then it went down very fast to 5%.",
+          "mustUse": [
+            [
+              "peaked at"
+            ],
+            [
+              "before falling",
+              "before plummeting",
+              "before plunging",
+              "before dropping",
+              "before declining",
+              "before decreasing",
+              "before it fell",
+              "before it plummeted",
+              "before it plunged",
+              "before it dropped",
+              "before it declined"
+            ]
+          ],
+          "answer": "Unemployment peaked at 12% in 2010 before plummeting to 5%.",
+          "explanation": "'Peaked at X before falling / plummeting to Y' describes a high point and the change that followed in one controlled sentence, instead of two short sentences joined by 'then'."
+        }
+      ]
+    },
+    {
+      "id": "wp1-t1-compare-proportion",
+      "stage": 1,
+      "task": "Task 1",
+      "title": "Write it: comparisons, proportions and approximations",
+      "instructions": "Type the missing word or phrase from memory, then rewrite each Band 6 sentence using the focus given.",
+      "items": [
+        {
+          "prompt": "Coal a______ f______ (= made up) 40% of the country's electricity in 2000.",
+          "answer": "accounted for",
+          "accept": [
+            "accounted for"
+          ],
+          "explanation": "'Account for + share' is the key verb of proportion in pie charts and tables. It always takes 'for'. Alternatives: made up, constituted, represented."
+        },
+        {
+          "prompt": "(67%) Around ______ of the land was used for farming. (a fraction)",
+          "answer": "two-thirds",
+          "accept": [
+            "two-thirds",
+            "two thirds"
+          ],
+          "explanation": "Fractions vary your language: about 67% is two-thirds, 33% a third, 25% a quarter, 75% three-quarters, 20% a fifth. Band 6 writers repeat percentages in every sentence."
+        },
+        {
+          "prompt": "(84%) The v______ m______ (= almost all) of employees worked full-time.",
+          "answer": "vast majority",
+          "accept": [
+            "vast majority"
+          ],
+          "explanation": "'The vast majority' is used for roughly 80% or more; 'a majority' means more than half; 'a small minority' means a small percentage."
+        },
+        {
+          "prompt": "(Germany: 6 million cars; France: 3 million) Germany produced t______ as many cars as France.",
+          "answer": "twice",
+          "accept": [
+            "twice"
+          ],
+          "explanation": "For a multiple of two, use 'twice as many / as much as', not 'two times'. From three upwards: 'three times as many as'. 'Many' is for countable nouns, 'much' for uncountable ones."
+        },
+        {
+          "prompt": "(49.6%) J______ u______ half of the respondents chose public transport.",
+          "answer": "just under",
+          "accept": [
+            "just under"
+          ],
+          "explanation": "'Just under' means slightly below a figure; 'just over' means slightly above it. Approximations like this are more natural than writing 49.6% in every sentence."
+        },
+        {
+          "prompt": "(The share fell from 30% to 20%.) This was a drop of ten p______ p______, not ten per cent.",
+          "answer": "percentage points",
+          "accept": [
+            "percentage points"
+          ],
+          "explanation": "The difference between two percentages is measured in percentage points. A fall from 30% to 20% is ten percentage points but a third (about 33%) in relative terms."
+        },
+        {
+          "prompt": "Car use in rural areas was 60%, w______ in cities it was only 25%. (a conjunction of contrast)",
+          "answer": "whereas",
+          "accept": [
+            "whereas",
+            "while",
+            "whilst"
+          ],
+          "explanation": "'Whereas' and 'while' contrast two facts inside one sentence, after a comma. 'However' and 'in contrast' link two separate sentences."
+        },
+        {
+          "prompt": "(Men 49%, women 51%) The figures for men and women were almost i______ (= the same).",
+          "answer": "identical",
+          "accept": [
+            "identical"
+          ],
+          "explanation": "'Almost identical', 'similar to' and 'roughly equal' express similarity. Band 6 writers often only report differences and miss similarities, which are also key features."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'account for' or 'make up' with a fraction instead of the percentage: Wind power was 25% of the total energy produced.",
+          "mustUse": [
+            [
+              "accounted for",
+              "accounts for",
+              "account for",
+              "made up",
+              "makes up",
+              "constituted",
+              "represented"
+            ],
+            [
+              "a quarter",
+              "one quarter"
+            ]
+          ],
+          "answer": "Wind power accounted for a quarter of the total energy produced.",
+          "explanation": "'Was 25%' is correct but basic. A verb of proportion (account for, make up) plus a fraction shows lexical range and avoids repeating the figure."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite as one sentence using a multiple ('… times as much … as'): City A used 300 litres of water per person and City B used 100 litres.",
+          "mustUse": [
+            [
+              "three times",
+              "threefold",
+              "triple",
+              "treble"
+            ]
+          ],
+          "answer": "City A used three times as much water per person as City B.",
+          "explanation": "Instead of listing two numbers, state the relationship between them. Use 'as much as' with uncountable nouns (water) and 'as many as' with countable nouns (cars)."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'by far' + a superlative: Spain had more tourists than all the other countries, and the difference was very big.",
+          "mustUse": [
+            [
+              "by far the most",
+              "by far the highest",
+              "by far the largest",
+              "by far the greatest",
+              "by far the biggest"
+            ]
+          ],
+          "answer": "Spain had by far the highest number of tourists of all the countries shown.",
+          "explanation": "'By far' before a superlative shows a very large gap between first place and the rest. Band 6 writers use a long clause ('and the difference was very big') to say the same thing."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Join the two sentences using 'compared with' and 'the proportion of': In 2010, women made up 22% of parliament. In 2020, the figure was 35%.",
+          "mustUse": [
+            [
+              "compared with",
+              "compared to"
+            ],
+            [
+              "the proportion of",
+              "the percentage of",
+              "the share of"
+            ]
+          ],
+          "answer": "The proportion of women in parliament rose to 35% in 2020, compared with 22% in 2010.",
+          "explanation": "'Compared with' adds the second figure to the end of the sentence, so one sentence carries the whole comparison. British English prefers 'compared with' in data descriptions; 'compared to' is also accepted."
+        }
+      ]
+    },
+    {
+      "id": "wp1-t1-intro-overview",
+      "stage": 1,
+      "task": "Task 1",
+      "title": "Write it: introductions, overviews and data sentences",
+      "instructions": "Type the missing word or phrase from memory, then rewrite each Band 6 sentence using the focus given.",
+      "items": [
+        {
+          "prompt": "Replace 'shows' in the introduction with a verb beginning with 'i': The line graph i______ how many tourists visited three cities.",
+          "answer": "illustrates",
+          "accept": [
+            "illustrates"
+          ],
+          "explanation": "Paraphrase the reporting verb: shows becomes illustrates, compares, gives information about or provides data on. Copying 'shows' from the question does not demonstrate your own language."
+        },
+        {
+          "prompt": "Paraphrase 'the number of people who' in three words: The bar chart compares ______ travel by train in five countries.",
+          "answer": "how many people",
+          "accept": [
+            "how many people"
+          ],
+          "explanation": "'The number of people who travel' becomes 'how many people travel'. This changes the grammar as well as the words, which is the safest way to paraphrase."
+        },
+        {
+          "prompt": "Replace 'the percentage of' with a three-word phrase beginning with 'the p': The pie charts compare ______ household waste that was recycled.",
+          "answer": "the proportion of",
+          "accept": [
+            "the proportion of"
+          ],
+          "explanation": "'The proportion of' is the most useful synonym for 'the percentage of'. Keep the meaning exact: do not change a percentage into a number."
+        },
+        {
+          "prompt": "Type the one-word signal that begins an overview, so the examiner finds it at once: ______, laptops became far more common, whereas desktops declined.",
+          "answer": "Overall",
+          "accept": [
+            "Overall",
+            "Overall,"
+          ],
+          "explanation": "Start the overview with 'Overall,' (or 'In general,'). Band 6 answers often have no clear overview, which limits Task Achievement."
+        },
+        {
+          "prompt": "Type the missing word (careful with the form): The line graph compares electricity production over the 20-______ period from 1990 to 2010.",
+          "answer": "year",
+          "accept": [
+            "year"
+          ],
+          "explanation": "In a compound adjective before a noun, the noun stays singular: a 20-year period, a five-year plan, a ten-year-old child. 'A 20-years period' is a common error."
+        },
+        {
+          "prompt": "Salaries and research made up 45% and 28% of the budget r______ (= in the order mentioned).",
+          "answer": "respectively",
+          "accept": [
+            "respectively"
+          ],
+          "explanation": "'Respectively' matches two lists in order: salaries 45%, research 28%. It lets you report two figures in one sentence without repeating the verb."
+        },
+        {
+          "prompt": "The figure s______ (= was) at 45% in 1990.",
+          "answer": "stood",
+          "accept": [
+            "stood"
+          ],
+          "explanation": "'Stand at + figure' (stood at) is a precise way to give a value at one point in time. Band 6 writers repeat 'was' for every figure."
+        },
+        {
+          "prompt": "The Science Museum rose and the History Museum fell; the f______ became the most popular attraction. (= the first one mentioned)",
+          "answer": "former",
+          "accept": [
+            "former"
+          ],
+          "explanation": "'The former' refers to the first of two things, 'the latter' to the second. These reference words improve Coherence and Cohesion by avoiding repetition."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite this introduction at Band 8: paraphrase the verb, use 'the proportion of' and change the time expression: The graph shows the percentage of people who used the internet in four countries from 2000 to 2020.",
+          "mustUse": [
+            [
+              "illustrates",
+              "compares",
+              "gives information about",
+              "provides data on",
+              "provides information about",
+              "presents",
+              "depicts"
+            ],
+            [
+              "the proportion of",
+              "what proportion of"
+            ],
+            [
+              "between 2000 and 2020",
+              "20-year period",
+              "two decades",
+              "two-decade period",
+              "over the period from 2000 to 2020"
+            ]
+          ],
+          "answer": "The line graph illustrates the proportion of people in four countries who used the internet between 2000 and 2020.",
+          "explanation": "A strong introduction changes the verb, the noun phrase and the time expression, and names the visual precisely (line graph, bar chart), while keeping the meaning exactly the same."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "(Line graph: visits to the Science Museum rose; visits to the History Museum fell.) Rewrite this vague overview so it names both trends, using 'Overall,' and 'whereas' (or 'while'): Overall, the graph shows many changes in the number of visitors.",
+          "mustUse": [
+            [
+              "overall"
+            ],
+            [
+              "whereas",
+              "while",
+              "whilst"
+            ]
+          ],
+          "answer": "Overall, visits to the Science Museum increased, whereas those to the History Museum declined.",
+          "explanation": "'Many changes' tells the examiner nothing. An overview must state the main trends, and 'whereas' lets you show two opposite trends in one sentence."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite as one Band 8 sentence using 'more than five times': Newspaper reading was 12% for 18–29-year-olds and 63% for the over-65s.",
+          "mustUse": [
+            [
+              "more than five times",
+              "over five times",
+              "more than fivefold",
+              "over fivefold"
+            ]
+          ],
+          "answer": "The figure for the over-65s (63%) was more than five times that for 18–29-year-olds (12%).",
+          "explanation": "Calculating the relationship (63 is just over five times 12) and stating it is a Band 8 skill. Use 'that for' to avoid repeating 'the figure'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Join the two sentences with a participle clause beginning with 'making': Laptop ownership almost doubled to 78%. This made laptops the most widely owned device.",
+          "mustUse": [
+            [
+              "making"
+            ]
+          ],
+          "answer": "Laptop ownership almost doubled to 78%, making laptops the most widely owned device.",
+          "explanation": "', making …' adds the result of a change without starting a new sentence with 'This'. Participle clauses show grammatical range in Task 1 body paragraphs."
+        }
+      ]
+    },
+    {
+      "id": "wp1-t2-env-health",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Write it: environment and health collocations",
+      "instructions": "Type the missing word from memory, then rewrite each Band 6 sentence using the topic collocations given.",
+      "items": [
+        {
+          "prompt": "Governments must cut carbon e______ (= gases released into the air) to tackle climate change.",
+          "answer": "emissions",
+          "accept": [
+            "emissions"
+          ],
+          "explanation": "'Carbon emissions' is the standard collocation; we 'cut' or 'reduce' emissions. Use the plural form in this phrase."
+        },
+        {
+          "prompt": "Intensive farming has severely d______ (= reduced until very little remains) the soil in many regions.",
+          "answer": "depleted",
+          "accept": [
+            "depleted"
+          ],
+          "explanation": "'Deplete' is used for resources that become much smaller: deplete natural resources, depleted fish stocks. It is more formal and precise than 'use up'."
+        },
+        {
+          "prompt": "Many countries are trying to reduce their d______ on fossil fuels (= heavy need for).",
+          "answer": "dependence",
+          "accept": [
+            "dependence",
+            "dependency"
+          ],
+          "explanation": "'Dependence on' (or 'reliance on') always takes 'on'. Band 6 writers often write 'dependence from' or 'depend of', which are errors."
+        },
+        {
+          "prompt": "Plastic waste p______ a serious threat to marine life.",
+          "answer": "poses",
+          "accept": [
+            "poses"
+          ],
+          "explanation": "We 'pose a threat / risk / challenge to' something. 'Make a threat' means to threaten someone verbally, and 'gives a threat' is a translation error."
+        },
+        {
+          "prompt": "The loss of b______ (= the variety of plants and animals in an area) is one of the most serious consequences of deforestation.",
+          "answer": "biodiversity",
+          "accept": [
+            "biodiversity"
+          ],
+          "explanation": "'Biodiversity' is the precise topic word; collocations include loss of biodiversity, protect biodiversity and a threat to biodiversity. It is uncountable: no 'a' and no plural."
+        },
+        {
+          "prompt": "Office workers who sit all day often lead a s______ (= involving little physical activity) lifestyle.",
+          "answer": "sedentary",
+          "accept": [
+            "sedentary"
+          ],
+          "explanation": "'A sedentary lifestyle' is the academic way to say 'people don't move much'. Note the verb: we 'lead' a lifestyle."
+        },
+        {
+          "prompt": "Replace 'is a very big problem': Childhood obesity has reached e______ proportions in many developed countries.",
+          "answer": "epidemic",
+          "accept": [
+            "epidemic"
+          ],
+          "explanation": "'Reach epidemic proportions' means to become extremely widespread. It is a precise, formal alternative to 'a very big problem'."
+        },
+        {
+          "prompt": "Type the correct form of SUSTAIN: Cities need a more ______ approach to energy and transport.",
+          "answer": "sustainable",
+          "accept": [
+            "sustainable"
+          ],
+          "explanation": "The adjective is 'sustainable' (sustainable development, sustainable energy sources); the noun is 'sustainability'. Before a noun you need the adjective."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite at Band 7–8 using 'renewable energy' and 'fossil fuels' with suitable verbs (e.g. switch to, phase out): Countries should use clean energy and stop using coal and oil.",
+          "mustUse": [
+            [
+              "renewable energy",
+              "renewables",
+              "renewable sources"
+            ],
+            [
+              "fossil fuels",
+              "fossil fuel"
+            ]
+          ],
+          "answer": "Countries should switch to renewable energy and phase out fossil fuels.",
+          "explanation": "Topic words such as 'renewable energy' and 'fossil fuels' replace general words like 'clean energy' and 'coal and oil'. Verbs such as 'switch to' and 'phase out' make the collocations natural."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'pose a threat to' and 'public health': Air pollution is very bad for people's health.",
+          "mustUse": [
+            [
+              "poses",
+              "pose",
+              "posed",
+              "posing"
+            ],
+            [
+              "threat to"
+            ],
+            [
+              "public health"
+            ]
+          ],
+          "answer": "Air pollution poses a serious threat to public health.",
+          "explanation": "'Is very bad for people's health' is Band 6. 'Poses a serious threat to public health' uses a strong collocation and a precise topic phrase."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite in academic style using 'excessive screen time', 'sedentary' and 'obesity': Children who look at screens a lot don't move and can get fat.",
+          "mustUse": [
+            [
+              "excessive screen time"
+            ],
+            [
+              "sedentary"
+            ],
+            [
+              "obesity",
+              "obese"
+            ]
+          ],
+          "answer": "Excessive screen time encourages a sedentary lifestyle among children, increasing their risk of obesity.",
+          "explanation": "Replace informal words ('a lot', 'don't move', 'get fat') with topic collocations. A participle clause (', increasing their risk of …') adds the result neatly."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using a nominalisation ('The rise in life expectancy …') and 'an ageing population': People live longer now, so there are more old people who need care.",
+          "mustUse": [
+            [
+              "rise in life expectancy",
+              "increase in life expectancy",
+              "growth in life expectancy",
+              "rising life expectancy",
+              "higher life expectancy",
+              "longer life expectancy",
+              "improvement in life expectancy",
+              "improvements in life expectancy"
+            ],
+            [
+              "ageing population",
+              "aging population"
+            ]
+          ],
+          "answer": "The rise in life expectancy has created an ageing population, many of whom require long-term care.",
+          "explanation": "Turning 'people live longer' into the noun phrase 'the rise in life expectancy' makes the sentence more academic. British spelling is 'ageing'; American is 'aging'."
+        }
+      ]
+    },
+    {
+      "id": "wp1-t2-edu-tech-work",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Write it: education, technology and work collocations",
+      "instructions": "Type the missing word from memory, then rewrite each Band 6 sentence using the topic collocations given.",
+      "items": [
+        {
+          "prompt": "Students a______ (= gain) knowledge more effectively when they take an active part in lessons.",
+          "answer": "acquire",
+          "accept": [
+            "acquire"
+          ],
+          "explanation": "'Acquire knowledge / skills / a language' is the academic collocation. Band 6 writers say 'get knowledge', which sounds informal."
+        },
+        {
+          "prompt": "Many colleges now offer v______ training (= practical training for a particular job), such as courses in plumbing or nursing.",
+          "answer": "vocational",
+          "accept": [
+            "vocational"
+          ],
+          "explanation": "'Vocational training / courses / qualifications' prepare people for a specific job, in contrast to academic study."
+        },
+        {
+          "prompt": "Rote learning does little to develop c______ t______ skills (= the ability to analyse and judge ideas).",
+          "answer": "critical thinking",
+          "accept": [
+            "critical thinking"
+          ],
+          "explanation": "'Critical thinking skills' is a key education collocation; we 'develop' or 'encourage' critical thinking."
+        },
+        {
+          "prompt": "There is a growing r______ on technology in everyday life (= dependence).",
+          "answer": "reliance",
+          "accept": [
+            "reliance"
+          ],
+          "explanation": "'Reliance on' (growing reliance on, heavy reliance on) is the noun of 'rely on'. Keep the preposition 'on' with both the verb and the noun."
+        },
+        {
+          "prompt": "Social media has accelerated the spread of m______ (= false or misleading information).",
+          "answer": "misinformation",
+          "accept": [
+            "misinformation"
+          ],
+          "explanation": "'The spread of misinformation' is the standard phrase; we 'spread' or 'combat' misinformation. It is uncountable: no plural."
+        },
+        {
+          "prompt": "Flexible working hours can b______ (= increase strongly) productivity.",
+          "answer": "boost",
+          "accept": [
+            "boost"
+          ],
+          "explanation": "'Boost productivity' is a strong, natural collocation. Band 6 writers often write 'make productivity higher'."
+        },
+        {
+          "prompt": "Thousands of factory workers were made r______ (= lost their jobs because they were no longer needed) when the plant closed.",
+          "answer": "redundant",
+          "accept": [
+            "redundant"
+          ],
+          "explanation": "'Be made redundant' is the formal British expression for losing your job because it no longer exists. It is more precise than 'lose their work'."
+        },
+        {
+          "prompt": "Type the missing preposition: Online courses give adults access ______ higher education.",
+          "answer": "to",
+          "accept": [
+            "to"
+          ],
+          "explanation": "'Access to' is fixed: access to education, access to information. A common error is 'access for' or 'access of'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'abolish' and 'tuition fees': The government should stop making students pay money to study at university.",
+          "mustUse": [
+            [
+              "abolish",
+              "abolishing",
+              "abolished",
+              "abolition of"
+            ],
+            [
+              "tuition fees"
+            ]
+          ],
+          "answer": "The government should abolish university tuition fees.",
+          "explanation": "'Abolish tuition fees' expresses in three words what Band 6 writers say in nine. Precise collocations make your argument shorter and clearer."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using the noun 'automation' and the phrase 'be made redundant': Because of machines, many factory workers will lose their jobs.",
+          "mustUse": [
+            [
+              "automation"
+            ],
+            [
+              "made redundant"
+            ]
+          ],
+          "answer": "As a result of automation, many factory workers are likely to be made redundant.",
+          "explanation": "'Automation' is the precise topic word for machines replacing workers. Adding 'are likely to' is also a hedge, because the future is not certain."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite at Band 7–8 using 'remote working' and 'work-life balance': Working from home is good because people have more time for their family.",
+          "mustUse": [
+            [
+              "remote working",
+              "working remotely",
+              "remote work"
+            ],
+            [
+              "work-life balance"
+            ]
+          ],
+          "answer": "Remote working can help employees achieve a healthier work-life balance.",
+          "explanation": "Topic collocations ('remote working', 'achieve a work-life balance') replace the general word 'good' and explain exactly what the benefit is."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'equip … with' and 'transferable skills': Schools should teach young people skills that they can use in many different jobs.",
+          "mustUse": [
+            [
+              "equip",
+              "equips",
+              "equipping",
+              "equipped"
+            ],
+            [
+              "transferable skills"
+            ]
+          ],
+          "answer": "Schools should equip young people with transferable skills.",
+          "explanation": "'Transferable skills' are skills that can be used in many jobs. 'Equip someone with skills' is a natural collocation that avoids repeating 'teach'."
+        }
+      ]
+    },
+    {
+      "id": "wp1-t2-crime-government",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Write it: crime, government and policy collocations",
+      "instructions": "Type the missing word from memory, then rewrite each Band 6 sentence using the collocations given.",
+      "items": [
+        {
+          "prompt": "Long prison sentences do not always act as an effective d______ (= something that discourages people from committing crime).",
+          "answer": "deterrent",
+          "accept": [
+            "deterrent"
+          ],
+          "explanation": "'Act as a deterrent' and 'a deterrent to crime' are key collocations. The verb is 'deter' (deter people from committing crime)."
+        },
+        {
+          "prompt": "Many experts argue that prisons should focus on the r______ of offenders (= helping them return to a normal life).",
+          "answer": "rehabilitation",
+          "accept": [
+            "rehabilitation"
+          ],
+          "explanation": "'The rehabilitation of offenders' is the standard phrase; the verb is 'rehabilitate'. It is the usual counter-argument to punishment."
+        },
+        {
+          "prompt": "Young o______ (= people who have broken the law) are often sentenced to community service instead of prison.",
+          "answer": "offenders",
+          "accept": [
+            "offenders"
+          ],
+          "explanation": "'Offenders' is more precise than 'criminals' or 'bad people': young offenders, repeat offenders, first-time offenders."
+        },
+        {
+          "prompt": "The government should a______ (= officially give for a particular purpose) more funds to rural schools.",
+          "answer": "allocate",
+          "accept": [
+            "allocate"
+          ],
+          "explanation": "'Allocate funds / resources to' is the formal collocation for deciding how money is used. Band 6 writers often write 'give more money to'."
+        },
+        {
+          "prompt": "Parliament i______ (= brought in) legislation to ban smoking in public places.",
+          "answer": "introduced",
+          "accept": [
+            "introduced"
+          ],
+          "explanation": "We 'introduce' or 'pass' legislation. 'Legislation' is uncountable: say 'a law' or 'legislation', never 'a legislation' or 'legislations'."
+        },
+        {
+          "prompt": "A tax system in which the rich pay a higher rate is known as p______ taxation.",
+          "answer": "progressive",
+          "accept": [
+            "progressive"
+          ],
+          "explanation": "'Progressive taxation' means the tax rate rises with income. It is a useful phrase for essays about funding public services."
+        },
+        {
+          "prompt": "Decisions about building new roads should be made in the public i______.",
+          "answer": "interest",
+          "accept": [
+            "interest"
+          ],
+          "explanation": "'In the public interest' means for the benefit of society as a whole. Note the preposition: IN the public interest."
+        },
+        {
+          "prompt": "Type the missing preposition: Many governments have imposed a tax ______ sugary drinks.",
+          "answer": "on",
+          "accept": [
+            "on"
+          ],
+          "explanation": "'Impose a tax on' (and 'impose restrictions on', 'a ban on') takes 'on'. Using 'for' here is a frequent error."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'invest' and 'infrastructure': The government should spend money on building roads, bridges and railways.",
+          "mustUse": [
+            [
+              "invest",
+              "investing",
+              "invested",
+              "investment"
+            ],
+            [
+              "infrastructure"
+            ]
+          ],
+          "answer": "The government should invest more heavily in transport infrastructure.",
+          "explanation": "'Infrastructure' sums up roads, bridges and railways in one precise word, and 'invest in' is more formal than 'spend money on'. 'Infrastructure' is uncountable."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'commit', 'petty crime' and 'community service': Instead of prison, people who do small crimes should help the community.",
+          "mustUse": [
+            [
+              "commit",
+              "commits",
+              "committed",
+              "committing"
+            ],
+            [
+              "petty crime",
+              "petty crimes",
+              "minor crimes",
+              "minor offences",
+              "petty offences"
+            ],
+            [
+              "community service"
+            ]
+          ],
+          "answer": "Instead of imprisonment, people who commit petty crimes should be sentenced to community service.",
+          "explanation": "We 'commit' a crime; 'do a crime' is a common translation error. 'Petty crime' and 'community service' are the precise terms for small crimes and unpaid work as a punishment."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'regulate' and an adverb such as 'strictly' or 'tightly': The government should control the gambling industry more.",
+          "mustUse": [
+            [
+              "regulate",
+              "regulated",
+              "regulating",
+              "regulation"
+            ],
+            [
+              "strictly",
+              "tightly"
+            ]
+          ],
+          "answer": "The government should regulate the gambling industry more strictly.",
+          "explanation": "'Regulate strictly / tightly' is the precise collocation for official control of an industry. 'Control more' is vague."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "(Statement: 'Prison is not the best way to reduce crime.') Rewrite as a clear Band 8 thesis using 'largely agree' (or 'broadly / strongly agree') and 'reoffending': I agree because prison doesn't stop people doing crimes again.",
+          "mustUse": [
+            [
+              "largely agree",
+              "broadly agree",
+              "strongly agree",
+              "completely agree",
+              "fully agree",
+              "entirely agree"
+            ],
+            [
+              "reoffending",
+              "re-offending",
+              "reoffend",
+              "re-offend"
+            ]
+          ],
+          "answer": "I largely agree with this view, since imprisonment often does little to reduce reoffending.",
+          "explanation": "A precise statement of how far you agree, plus a topic word ('reoffending' = committing crime again), makes your position clear. Avoid contractions such as 'doesn't' in essays."
+        }
+      ]
+    },
+    {
+      "id": "wp1-both-linking",
+      "stage": 1,
+      "task": "Both",
+      "title": "Write it: linking words, contrast and cause and effect",
+      "instructions": "Type the missing linking word or phrase from memory, then rewrite each Band 6 sentence using the linker given.",
+      "items": [
+        {
+          "prompt": "Type a one-word linker beginning with 'A': ______ online learning is flexible, many students miss face-to-face contact.",
+          "answer": "Although",
+          "accept": [
+            "Although"
+          ],
+          "explanation": "'Although' + a full clause introduces a contrast inside one sentence. Do not add 'but' as well: 'Although …, but …' is a common error."
+        },
+        {
+          "prompt": "D______ the high cost, many families choose private schools.",
+          "answer": "Despite",
+          "accept": [
+            "Despite"
+          ],
+          "explanation": "'Despite' is followed by a noun or -ing form (despite the cost, despite being expensive), never by 'of' and never by a full clause."
+        },
+        {
+          "prompt": "Type the three missing words: Despite ______ smoking was banned, many people continued to smoke indoors.",
+          "answer": "the fact that",
+          "accept": [
+            "the fact that"
+          ],
+          "explanation": "Before a full clause (subject + verb), 'despite' needs 'the fact that'. 'Despite smoking was banned' is incorrect."
+        },
+        {
+          "prompt": "Public transport is cheap. H______, it is often overcrowded.",
+          "answer": "However",
+          "accept": [
+            "However",
+            "However,"
+          ],
+          "explanation": "'However' links two separate sentences and is followed by a comma. It cannot join two clauses with only a comma: 'It is cheap, however it is crowded' is a comma splice."
+        },
+        {
+          "prompt": "Regular exercise improves physical health. M______, it can reduce stress and anxiety. (= adding a further point)",
+          "answer": "Moreover",
+          "accept": [
+            "Moreover",
+            "Moreover,"
+          ],
+          "explanation": "'Moreover' and 'Furthermore' add a further, often stronger, point in formal writing. Use them only when you really add a new point, not at the start of every sentence."
+        },
+        {
+          "prompt": "Many graduates cannot find work. C______ (= as a result), some governments have introduced job schemes for young people.",
+          "answer": "Consequently",
+          "accept": [
+            "Consequently",
+            "Consequently,"
+          ],
+          "explanation": "'Consequently' and 'As a result' introduce an effect in a new sentence. 'So' is acceptable but less formal at the start of a sentence."
+        },
+        {
+          "prompt": "Many people move to cities in search of work, w______ leads to overcrowding. (refers back to the whole idea)",
+          "answer": "which",
+          "accept": [
+            "which"
+          ],
+          "explanation": "', which' can refer to the whole previous clause and adds a consequence smoothly. This avoids a new sentence starting 'This is why …'."
+        },
+        {
+          "prompt": "Many flights were cancelled d______ t______ (= because of) the storm.",
+          "answer": "due to",
+          "accept": [
+            "due to"
+          ],
+          "explanation": "'Due to' (or 'owing to', 'because of') is followed by a noun phrase. Before a full clause use 'because': because the weather was bad."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite as one sentence using 'whereas' (or 'while') to contrast: Some people prefer to live in cities. Other people choose the countryside.",
+          "mustUse": [
+            [
+              "whereas",
+              "while",
+              "whilst"
+            ]
+          ],
+          "answer": "Some people prefer to live in cities, whereas others choose the countryside.",
+          "explanation": "'Whereas' joins two contrasting facts into one complex sentence. 'Others' replaces 'other people' to avoid repetition."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Correct this comma splice using 'Although' at the start (or '; however,' in the middle): Technology saves time, it also creates new problems.",
+          "mustUse": [
+            [
+              "although",
+              "though",
+              "however"
+            ]
+          ],
+          "answer": "Although technology saves time, it also creates new problems.",
+          "explanation": "Two full sentences cannot be joined with only a comma. Use a subordinating conjunction (Although …,) or a semicolon with 'however'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'Despite' (or 'In spite of') + a noun phrase or -ing form: Although the city is crowded, it offers many opportunities.",
+          "mustUse": [
+            [
+              "despite",
+              "in spite of"
+            ]
+          ],
+          "answer": "Despite being crowded, the city offers many opportunities.",
+          "explanation": "After 'despite' you need a noun phrase or an -ing form ('despite being crowded', 'despite its crowded streets'), not a clause such as 'the city is crowded'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with a cause-and-effect verb such as 'lead to', 'result in' or 'contribute to' instead of 'so', and use the noun 'pollution': Many people drive to work, so the air in cities is dirty.",
+          "mustUse": [
+            [
+              "leads to",
+              "lead to",
+              "led to",
+              "leading to",
+              "results in",
+              "result in",
+              "resulted in",
+              "resulting in",
+              "contributes to",
+              "contribute to",
+              "contributed to",
+              "contributing to"
+            ],
+            [
+              "pollution",
+              "poor air quality"
+            ]
+          ],
+          "answer": "The large number of people who drive to work leads to high levels of air pollution in cities.",
+          "explanation": "Cause-and-effect verbs ('leads to', 'results in', 'contributes to') show the relationship more precisely than 'so', and 'air pollution' replaces the informal 'dirty air'."
+        }
+      ]
+    },
+    {
+      "id": "wp1-both-upgrade-hedging",
+      "stage": 1,
+      "task": "Both",
+      "title": "Write it: academic upgrades, hedging and accuracy",
+      "instructions": "Type the missing word from memory, then rewrite each Band 6 sentence at Band 7–8 using the focus given.",
+      "items": [
+        {
+          "prompt": "Replace 'a lot of' (type the missing word): A s______ number of people now work from home.",
+          "answer": "significant",
+          "accept": [
+            "significant",
+            "substantial",
+            "sizeable",
+            "sizable"
+          ],
+          "explanation": "'A significant / substantial number of' is the academic replacement for 'a lot of' with countable nouns. With uncountable nouns use 'a significant amount of'."
+        },
+        {
+          "prompt": "Replace 'bad for': Junk food is d______ t______ children's health.",
+          "answer": "detrimental to",
+          "accept": [
+            "detrimental to"
+          ],
+          "explanation": "'Detrimental to' means harmful to. Note the preposition 'to'. The opposite is 'beneficial to', which replaces 'good for'."
+        },
+        {
+          "prompt": "Replace 'do something about': Governments must t______ (= deal with firmly) homelessness.",
+          "answer": "tackle",
+          "accept": [
+            "tackle"
+          ],
+          "explanation": "'Tackle a problem' (or 'address an issue') is precise and formal. 'Do something about' is vague and conversational."
+        },
+        {
+          "prompt": "Add a hedge with a modal verb beginning with 'm' (= it is possible, not certain): Social media ______ contribute to anxiety among teenagers.",
+          "answer": "may",
+          "accept": [
+            "may",
+            "might"
+          ],
+          "explanation": "Hedging with 'may' or 'might' stops you overgeneralising. Band 6 writers make absolute claims ('Social media causes anxiety') that are easy to disprove."
+        },
+        {
+          "prompt": "Hedge with a verb (= usually, generally): Young people t______ to spend more time online than older adults.",
+          "answer": "tend",
+          "accept": [
+            "tend"
+          ],
+          "explanation": "'Tend to + verb' describes a general pattern without claiming it is always true. Note the plural verb with 'young people': they tend to."
+        },
+        {
+          "prompt": "Type the adjective form of PREVENT: ______ measures, such as vaccination, save money in the long term.",
+          "answer": "Preventive",
+          "accept": [
+            "Preventive",
+            "Preventative"
+          ],
+          "explanation": "'Preventive measures' (also 'preventative measures') is a key health collocation. Before a noun you need the adjective, not 'prevention measures'."
+        },
+        {
+          "prompt": "Type the correct word (not 'less'): ______ people use public transport than ten years ago.",
+          "answer": "Fewer",
+          "accept": [
+            "Fewer"
+          ],
+          "explanation": "Use 'fewer' with countable plural nouns (fewer people, fewer cars) and 'less' with uncountable nouns (less traffic, less money)."
+        },
+        {
+          "prompt": "Type the missing preposition: There has been a sharp increase ______ crime in the last decade.",
+          "answer": "in",
+          "accept": [
+            "in"
+          ],
+          "explanation": "After nouns of change (an increase, a rise, a decline, a reduction) use 'in' for the thing that changes. 'An increase of crime' is a very common error; 'of' is used with the amount: an increase of 10%."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite at Band 7–8, replacing 'a lot of' and 'very important': A lot of people think that exercise is very important for health.",
+          "mustUse": [
+            [
+              "a significant number of",
+              "a substantial number of",
+              "a large number of",
+              "a considerable number of",
+              "a sizeable number of",
+              "numerous",
+              "the majority of",
+              "a majority of"
+            ],
+            [
+              "essential",
+              "vital",
+              "crucial",
+              "fundamental",
+              "indispensable",
+              "of great importance",
+              "of vital importance"
+            ]
+          ],
+          "answer": "A significant number of people believe that regular exercise is essential for good health.",
+          "explanation": "Replace 'a lot of' with a quantity phrase and 'very important' with a strong adjective (essential, vital, crucial). Strong adjectives like these do not need 'very'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Add hedging so the claim is not too absolute (use, for example, 'may', 'can', 'tend to' or 'is likely to'): Video games make children violent.",
+          "mustUse": [
+            [
+              "may",
+              "might",
+              "can",
+              "could",
+              "tend to",
+              "tends to",
+              "is likely to",
+              "are likely to",
+              "it could be argued",
+              "it can be argued"
+            ]
+          ],
+          "answer": "Playing violent video games may make some children more aggressive.",
+          "explanation": "An absolute claim about all children is easy to challenge. A hedge ('may'), a limiting word ('some children') and a precise word ('aggressive') make the claim academic and defensible."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using a nominalisation as the subject ('The increase in …' or 'The rise in …') and 'has led to' (or 'has resulted in'): Because the number of cars increased, cities became more polluted.",
+          "mustUse": [
+            [
+              "the increase in",
+              "the rise in",
+              "the growth in",
+              "the growth of",
+              "an increase in",
+              "a rise in"
+            ],
+            [
+              "led to",
+              "resulted in",
+              "contributed to",
+              "caused"
+            ]
+          ],
+          "answer": "The increase in car ownership has led to higher levels of pollution in cities.",
+          "explanation": "Nominalisation turns a clause ('the number of cars increased') into a noun phrase ('the increase in car ownership'), which is typical of academic style and lets the verb show cause and effect."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite in formal academic style: no 'you', no contractions, and 'secure' or 'obtain' instead of 'get': You can't get a good job if you don't have a degree.",
+          "mustUse": [
+            [
+              "secure",
+              "securing",
+              "obtain",
+              "obtaining"
+            ]
+          ],
+          "answer": "Without a degree, it is often difficult to secure well-paid employment.",
+          "explanation": "Academic essays avoid 'you' and contractions. 'Secure / obtain employment' replaces 'get a job', 'well-paid' replaces the vague 'good', and 'often difficult' hedges the claim."
+        }
+      ]
+    }
+  ]
+}

@@ -29,7 +29,8 @@ enum TopicCategory {
   task2('Essay topics', 'Task 2 mavzulari'),
   task1('Task 1 language', 'Grafik va jarayonlar tili'),
   academic('Academic language', 'Akademik ifodalar'),
-  reading('Reading topics', 'Reading mavzulari');
+  reading('Reading topics', 'Reading mavzulari'),
+  advanced('Advanced words 7,000–10,000', 'Yuqori daraja so\'zlari');
 
   const TopicCategory(this.title, this.titleUz);
 
@@ -477,6 +478,7 @@ class ExerciseItem {
     required this.answer,
     required this.accept,
     required this.explanation,
+    this.mustUse = const [],
   });
 
   factory ExerciseItem.fromJson(Map<String, dynamic> j) => ExerciseItem(
@@ -485,6 +487,9 @@ class ExerciseItem {
         answer: j['answer'] as String,
         accept: j['accept'] == null ? [j['answer'] as String] : _strings(j['accept']),
         explanation: j['explanation'] as String,
+        mustUse: j['kind'] == 'rewrite'
+            ? [for (final g in j['mustUse'] as List) _strings(g)]
+            : const [],
       );
 
   final String prompt;
@@ -493,10 +498,30 @@ class ExerciseItem {
   final List<String> accept;
   final String explanation;
 
+  /// For a rewrite item: groups of phrases; the learner's sentence must use
+  /// one phrase from every group. [answer] is then the model sentence.
+  final List<List<String>> mustUse;
+
   bool get isChoice => options.isNotEmpty;
+
+  /// The learner rewrites a whole sentence.
+  bool get isRewrite => mustUse.isNotEmpty;
+
+  static String _words(String s) => ' ${s.toLowerCase().replaceAll('’', "'").replaceAll(RegExp(r"[^a-z0-9']+"), ' ').trim()} ';
+
+  /// For each [mustUse] group, the phrase the learner used (null if none).
+  List<String?> usedPhrases(String given) {
+    final g = _words(given);
+    return [
+      for (final group in mustUse)
+        group.cast<String?>().firstWhere(
+            (p) => g.contains(_words(p!)), orElse: () => null),
+    ];
+  }
 
   bool isCorrect(String? given) {
     if (given == null) return false;
+    if (isRewrite) return usedPhrases(given).every((p) => p != null);
     String n(String s) => s.trim().toLowerCase().replaceAll('’', "'")
         .replaceAll(RegExp(r'\s+'), ' ').replaceAll(RegExp(r'[.!]$'), '');
     final g = n(given);

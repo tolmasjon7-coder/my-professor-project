@@ -1,0 +1,1236 @@
+{
+  "exercises": [
+    {
+      "id": "wp2-t1-trends-degree",
+      "stage": 2,
+      "task": "Task 1",
+      "title": "Write it: precise verbs and adverbs of change",
+      "instructions": "Type the missing word or phrase from memory, then rewrite the last four sentences at Band 8 using the target language.",
+      "items": [
+        {
+          "prompt": "Smartphone sales s______ (= rose suddenly and very fast) to a record high of 1.5 billion units in 2015.",
+          "answer": "surged",
+          "accept": [
+            "surged",
+            "soared",
+            "skyrocketed",
+            "shot up"
+          ],
+          "explanation": "'Surge' and 'soar' describe a sudden, very large rise. Follow them with 'to' + the new level or 'by' + the size of the change."
+        },
+        {
+          "prompt": "Visitor numbers p______ (= fell suddenly and very steeply) by 60% in 2020, when borders were closed.",
+          "answer": "plummeted",
+          "accept": [
+            "plummeted",
+            "plunged"
+          ],
+          "explanation": "'Plummet' and 'plunge' are the strongest verbs for a fall; use them only for a dramatic drop. 'By 60%' gives the size of the change."
+        },
+        {
+          "prompt": "After 2018, the unemployment rate levelled off and reached a p______ (noun, = a period of no change after a rise) at around 6%.",
+          "answer": "plateau",
+          "accept": [
+            "plateau"
+          ],
+          "explanation": "Use the noun in 'reach a plateau' or the verb in 'plateau at around 6%'. The plural is 'plateaus' or 'plateaux'."
+        },
+        {
+          "prompt": "Passenger numbers r______ (= recovered strongly after a fall) to pre-2020 levels by 2023.",
+          "answer": "rebounded",
+          "accept": [
+            "rebounded",
+            "recovered"
+          ],
+          "explanation": "'Rebound' means to recover after a fall; it is followed by 'to' + the level reached."
+        },
+        {
+          "prompt": "Growth was slow until 2010 but a______ (= became faster) sharply after that, reaching 9% by 2015.",
+          "answer": "accelerated",
+          "accept": [
+            "accelerated"
+          ],
+          "explanation": "'Growth accelerated' shows a change in the speed of a trend, which 'rose' alone cannot show."
+        },
+        {
+          "prompt": "Type the adjective form of 'pronounce' meaning 'very noticeable': The rise was more ______ among women than among men.",
+          "answer": "pronounced",
+          "accept": [
+            "pronounced"
+          ],
+          "explanation": "'A pronounced increase' or 'more pronounced among' compares how strong a trend is in two groups."
+        },
+        {
+          "prompt": "Upgrade 'a tiny bit': Prices in 2020 were m______ (adverb, = only very slightly) higher than in 2019.",
+          "answer": "marginally",
+          "accept": [
+            "marginally"
+          ],
+          "explanation": "'Marginally higher / lower' describes a very small difference; it is more precise and formal than 'a bit'."
+        },
+        {
+          "prompt": "The figure fell to its lowest point, a t______ (noun, = the low point between two rises) of 2.1 million, in 2009, before recovering.",
+          "answer": "trough",
+          "accept": [
+            "trough"
+          ],
+          "explanation": "A 'trough' is the opposite of a 'peak': 'reach a trough of 2.1 million'. Note 'of' before the figure after a noun."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite at Band 8 with a precise verb and an adverb of degree: The price of solar panels went down a lot between 2010 and 2020.",
+          "mustUse": [
+            [
+              "fell",
+              "dropped",
+              "declined",
+              "decreased",
+              "plummeted",
+              "plunged"
+            ],
+            [
+              "dramatically",
+              "sharply",
+              "considerably",
+              "substantially",
+              "significantly",
+              "steeply",
+              "markedly"
+            ]
+          ],
+          "answer": "The price of solar panels fell dramatically between 2010 and 2020.",
+          "explanation": "Replace the phrasal 'went down a lot' with a single verb of change plus an adverb that shows the degree."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'There was' + adjective + noun: Car ownership increased slowly but steadily from 1990 to 2010.",
+          "mustUse": [
+            [
+              "there was"
+            ],
+            [
+              "steady",
+              "gradual",
+              "sustained",
+              "slow but steady"
+            ],
+            [
+              "increase",
+              "rise",
+              "growth"
+            ]
+          ],
+          "answer": "There was a steady increase in car ownership from 1990 to 2010.",
+          "explanation": "Turning 'increased steadily' into 'a steady increase in' varies your structures: the adverb becomes an adjective and the verb a noun followed by 'in'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'peak' and the correct preposition: The number of tourists went up to its highest point, 8 million, in 2018.",
+          "mustUse": [
+            [
+              "peaked at",
+              "reached a peak of",
+              "peaking at",
+              "reaching a peak of"
+            ]
+          ],
+          "answer": "The number of tourists peaked at 8 million in 2018.",
+          "explanation": "Use 'peak at' with the verb and 'a peak of' with the noun. Both say 'highest point' in two words."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with a verb meaning 'stopped changing' and approximation language: After 2015 the rate stayed the same at about 20%.",
+          "mustUse": [
+            [
+              "stabilised",
+              "stabilized",
+              "levelled off",
+              "leveled off",
+              "plateaued",
+              "remained stable",
+              "remained steady"
+            ],
+            [
+              "at around",
+              "at about",
+              "at approximately",
+              "at roughly"
+            ]
+          ],
+          "answer": "After 2015, the rate stabilised at around 20%.",
+          "explanation": "'Stabilise at' or 'level off at' replaces 'stayed the same'; 'around 20%' reports the level honestly when it is not exact."
+        }
+      ]
+    },
+    {
+      "id": "wp2-t1-compare-proportion",
+      "stage": 2,
+      "task": "Task 1",
+      "title": "Write it: comparisons, proportions and approximation",
+      "instructions": "Type the missing word or phrase from memory, then rewrite the last four sentences at Band 8 using the target language.",
+      "items": [
+        {
+          "prompt": "In 2010, wind power s______ (= went above) coal for the first time as the main source of electricity.",
+          "answer": "surpassed",
+          "accept": [
+            "surpassed"
+          ],
+          "explanation": "'Surpass' means 'become greater than'. It takes a direct object, so no preposition follows it."
+        },
+        {
+          "prompt": "In 2020, demand for water far o______ (= was much greater than) the available supply.",
+          "answer": "outstripped",
+          "accept": [
+            "outstripped",
+            "outpaced"
+          ],
+          "explanation": "'Outstrip' compares two figures in one verb; 'far' strengthens it: 'demand far outstripped supply'."
+        },
+        {
+          "prompt": "Men and women earned $40 and $32 an hour r______ (= in the same order as just mentioned).",
+          "answer": "respectively",
+          "accept": [
+            "respectively"
+          ],
+          "explanation": "'Respectively' lets you give two figures in one sentence; the order of the numbers must match the order of the groups."
+        },
+        {
+          "prompt": "Rural incomes continued to ______ (2 words, l... b..., = stay lower than) urban incomes throughout the period.",
+          "answer": "lag behind",
+          "accept": [
+            "lag behind"
+          ],
+          "explanation": "'Lag behind' means to remain lower or slower than something else; it is followed directly by the noun."
+        },
+        {
+          "prompt": "Upgrade 'most of': The v______ m______ of households (about 90%) owned a television.",
+          "answer": "vast majority",
+          "accept": [
+            "vast majority"
+          ],
+          "explanation": "'The vast majority of' is for very high proportions (roughly 80% or more). For about 55-65%, say 'a majority' or 'well over half'."
+        },
+        {
+          "prompt": "The figure was 48%. Write two words meaning 'slightly less than': The figure was j______ u______ half.",
+          "answer": "just under",
+          "accept": [
+            "just under"
+          ],
+          "explanation": "'Just under' (or 'slightly below', 'nearly', 'almost') describes a figure a little below a round number, so you do not repeat the exact percentage."
+        },
+        {
+          "prompt": "The figure was 63%. Write two words meaning 'clearly more than': w______ o______ half of respondents used public transport.",
+          "answer": "well over",
+          "accept": [
+            "well over"
+          ],
+          "explanation": "'Well over' signals a clear gap above a round figure; 'just over' would suit 51-53%."
+        },
+        {
+          "prompt": "Type the preposition: Coal accounted ______ 40% of electricity generation in 2015.",
+          "answer": "for",
+          "accept": [
+            "for"
+          ],
+          "explanation": "'Account for' + percentage shows a share of a total. Alternatives: 'made up', 'constituted' (no preposition)."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite as one sentence using 'in stark contrast to': Spending on healthcare rose. Spending on defence fell.",
+          "mustUse": [
+            [
+              "in stark contrast to",
+              "in stark contrast with"
+            ],
+            [
+              "fell",
+              "declined",
+              "decreased",
+              "dropped"
+            ]
+          ],
+          "answer": "Spending on healthcare rose, in stark contrast to spending on defence, which fell.",
+          "explanation": "'In stark contrast to' links two opposite trends in one sentence; a relative clause ('which fell') completes the comparison."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using a fraction instead of the exact percentage: 26% of adults in the survey were smokers.",
+          "mustUse": [
+            [
+              "just over a quarter",
+              "slightly over a quarter",
+              "slightly more than a quarter",
+              "a little over a quarter",
+              "a little more than a quarter",
+              "just over one quarter",
+              "just over one in four",
+              "slightly more than one in four"
+            ]
+          ],
+          "answer": "Just over a quarter of adults in the survey were smokers.",
+          "explanation": "Converting percentages into fractions (a quarter, a third, two-thirds) with 'just over / under' varies your data language."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'twice' and 'respectively': France produced 60 tonnes of cheese and Spain produced 30 tonnes.",
+          "mustUse": [
+            [
+              "twice as much",
+              "twice the amount",
+              "twice the quantity"
+            ],
+            [
+              "respectively"
+            ]
+          ],
+          "answer": "France produced twice as much cheese as Spain, at 60 and 30 tonnes respectively.",
+          "explanation": "Use 'twice as much ... as' for uncountable nouns (cheese, money) and 'twice as many ... as' for countable nouns. 'Respectively' then adds the figures."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with 'the gap between' and a precise verb: The difference between the incomes of men and women got smaller over the period.",
+          "mustUse": [
+            [
+              "the gap between"
+            ],
+            [
+              "narrowed",
+              "has narrowed",
+              "shrank",
+              "closed",
+              "decreased"
+            ]
+          ],
+          "answer": "The gap between men's and women's incomes narrowed over the period.",
+          "explanation": "'The gap between X and Y widened / narrowed' is a precise comparison collocation; 'got smaller' is informal."
+        }
+      ]
+    },
+    {
+      "id": "wp2-t1-process-maps",
+      "stage": 2,
+      "task": "Task 1",
+      "title": "Write it: processes, maps and overviews",
+      "instructions": "Type the missing word or phrase from memory, then rewrite the last four sentences at Band 8 using the target language.",
+      "items": [
+        {
+          "prompt": "The clay is ______ (2 words, f... i..., = put into a machine) a crusher.",
+          "answer": "fed into",
+          "accept": [
+            "fed into"
+          ],
+          "explanation": "'Is fed into' is the standard passive for putting material into a machine; 'fed' is the past participle of 'feed'."
+        },
+        {
+          "prompt": "The bricks are dried for 48 hours ______ (2 words, p... t..., = before) packaging.",
+          "answer": "prior to",
+          "accept": [
+            "prior to"
+          ],
+          "explanation": "'Prior to' is a formal alternative to 'before' and is followed by a noun or an -ing form: prior to packaging."
+        },
+        {
+          "prompt": "Once the mixture has been heated, the r______ (= produced by the previous step) liquid is poured into moulds.",
+          "answer": "resulting",
+          "accept": [
+            "resulting"
+          ],
+          "explanation": "'The resulting + noun' links a stage to the one before it without repeating the whole description."
+        },
+        {
+          "prompt": "Finally, the packed boxes are d______ (= sent off) to retailers.",
+          "answer": "dispatched",
+          "accept": [
+            "dispatched",
+            "despatched",
+            "delivered",
+            "distributed"
+          ],
+          "explanation": "'Is dispatched to' is a precise verb for the last stage of a process; 'are sent' is acceptable but less precise."
+        },
+        {
+          "prompt": "A new hotel was e______ (= built; a formal verb for a tall structure) on the site of the old cinema.",
+          "answer": "erected",
+          "accept": [
+            "erected"
+          ],
+          "explanation": "'Was erected' is used for buildings, towers and monuments; 'on the site of' shows what was there before."
+        },
+        {
+          "prompt": "The old houses were demolished to ______ (2 words, m... w..., = create space) for a car park.",
+          "answer": "make way",
+          "accept": [
+            "make way"
+          ],
+          "explanation": "'Be demolished / cleared to make way for' explains why something was removed on a map."
+        },
+        {
+          "prompt": "The hospital was r______ (= moved to a new place) to the outskirts of the town.",
+          "answer": "relocated",
+          "accept": [
+            "relocated"
+          ],
+          "explanation": "'Was relocated to' describes a facility that moved; 'on the outskirts of' means at the edge of a town."
+        },
+        {
+          "prompt": "Overall, it is e______ (= clear) that coal dominated electricity production throughout the period.",
+          "answer": "evident",
+          "accept": [
+            "evident"
+          ],
+          "explanation": "'It is evident / apparent that' introduces an overview with a confident, formal tone."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite in the passive with a participle clause (After being ... / Once ...): They wash the potatoes and then they cut them into thin slices.",
+          "mustUse": [
+            [
+              "after being washed",
+              "once washed",
+              "having been washed",
+              "once they have been washed",
+              "after they have been washed",
+              "once they are washed",
+              "after they are washed"
+            ],
+            [
+              "are cut",
+              "are then cut",
+              "are sliced",
+              "are then sliced"
+            ]
+          ],
+          "answer": "After being washed, the potatoes are cut into thin slices.",
+          "explanation": "Processes use the passive because the agent is unimportant. A participle clause joins two stages in one sentence."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite as one sentence using ', after which': The juice is boiled. Then it is cooled.",
+          "mustUse": [
+            [
+              "after which"
+            ],
+            [
+              "is cooled",
+              "is left to cool",
+              "is allowed to cool"
+            ]
+          ],
+          "answer": "The juice is boiled, after which it is cooled.",
+          "explanation": "', after which' joins two stages without 'then'; keep the passive in both clauses."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with a precise passive verb and a purpose phrase: They took away the trees in the west and built a golf course.",
+          "mustUse": [
+            [
+              "were cleared",
+              "was cleared",
+              "were cut down",
+              "were felled"
+            ],
+            [
+              "to make way for",
+              "to make room for"
+            ]
+          ],
+          "answer": "The trees in the west were cleared to make way for a golf course.",
+          "explanation": "Map changes use the past simple passive. 'Cleared' or 'cut down' is precise for trees; 'to make way for' shows the reason."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite as an overview sentence starting 'Overall, the most striking feature is': Online sales grew much more than shop sales.",
+          "mustUse": [
+            [
+              "overall"
+            ],
+            [
+              "the most striking feature"
+            ]
+          ],
+          "answer": "Overall, the most striking feature is the rapid growth of online sales, which far outstripped that of in-store sales.",
+          "explanation": "An overview names the key trend without figures. A noun phrase ('the rapid growth of') after 'the most striking feature is' sounds natural and concise."
+        }
+      ]
+    },
+    {
+      "id": "wp2-t2-cause-effect",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Write it: cause and effect",
+      "instructions": "Type the missing word or phrase from memory, then rewrite the last four sentences at Band 8 using the target language.",
+      "items": [
+        {
+          "prompt": "Many health problems ______ (2 words, s... f..., = originate in) a lack of exercise.",
+          "answer": "stem from",
+          "accept": [
+            "stem from"
+          ],
+          "explanation": "'X stems from Y' means Y is the cause of X. The cause comes after the verb."
+        },
+        {
+          "prompt": "The new motorway has ______ (3 words, g... r... t..., = caused) concerns about air quality.",
+          "answer": "given rise to",
+          "accept": [
+            "given rise to"
+          ],
+          "explanation": "'Give rise to' + noun means 'cause'. Here it is the present perfect: has given rise to."
+        },
+        {
+          "prompt": "The fall in crime is largely ______ (2 words, a... t..., adjective + preposition, = caused by) better street lighting.",
+          "answer": "attributable to",
+          "accept": [
+            "attributable to"
+          ],
+          "explanation": "'Be (largely / directly) attributable to' puts the effect first and the cause after 'to'."
+        },
+        {
+          "prompt": "Factory closures can have a k______-o______ effect (= an indirect result) on local shops.",
+          "answer": "knock-on",
+          "accept": [
+            "knock-on",
+            "knock on"
+          ],
+          "explanation": "'Have a knock-on effect on' describes a chain of consequences: the closure affects workers, who then spend less in shops."
+        },
+        {
+          "prompt": "Cheap flights have f______ (= strongly increased) demand for foreign holidays.",
+          "answer": "fuelled",
+          "accept": [
+            "fuelled",
+            "fueled"
+          ],
+          "explanation": "'Fuel demand / concerns' means to make something grow stronger. British spelling doubles the l: fuelled."
+        },
+        {
+          "prompt": "Rising rents could e______ (= make worse) existing inequalities.",
+          "answer": "exacerbate",
+          "accept": [
+            "exacerbate"
+          ],
+          "explanation": "'Exacerbate' is used with problems (inequalities, congestion, symptoms). It is more precise than 'make worse'."
+        },
+        {
+          "prompt": "Free public transport would reduce car use, which would, ______ (2 words, i... t..., = as a further result), cut emissions.",
+          "answer": "in turn",
+          "accept": [
+            "in turn"
+          ],
+          "explanation": "'In turn' shows the second link in a chain of effects: A causes B, which in turn causes C."
+        },
+        {
+          "prompt": "Governments must address the ______ (2 words, r... c..., = the most basic reasons) of crime, such as poverty, not just its symptoms.",
+          "answer": "root causes",
+          "accept": [
+            "root causes"
+          ],
+          "explanation": "'Address / tackle the root causes of' contrasts deep causes with surface symptoms."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'stem from' or 'be attributable to' and a noun phrase: Many traffic accidents happen because drivers use mobile phones.",
+          "mustUse": [
+            [
+              "stem from",
+              "stems from",
+              "stemmed from",
+              "attributable to"
+            ],
+            [
+              "use of mobile phones",
+              "mobile phone use",
+              "mobile phone usage",
+              "use of phones",
+              "phone use",
+              "using mobile phones",
+              "using their phones",
+              "using phones",
+              "use of smartphones",
+              "smartphone use"
+            ]
+          ],
+          "answer": "Many traffic accidents stem from drivers' use of mobile phones.",
+          "explanation": "A cause verb with a noun phrase ('drivers' use of mobile phones') replaces 'happen because' and makes the sentence more academic."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite as one sentence with ', thereby + -ing' to show the result: Many cities are building cycle lanes. This reduces the number of cars on the road.",
+          "mustUse": [
+            [
+              "thereby reducing",
+              "thereby cutting",
+              "thereby lowering",
+              "thereby decreasing"
+            ]
+          ],
+          "answer": "Many cities are building cycle lanes, thereby reducing the number of cars on the road.",
+          "explanation": "', thereby + -ing' adds a result to the main clause and removes the vague 'This'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with 'trigger' or 'give rise to': The factory closure made a lot of people angry and they protested.",
+          "mustUse": [
+            [
+              "triggered",
+              "has triggered",
+              "gave rise to",
+              "has given rise to",
+              "sparked",
+              "provoked"
+            ],
+            [
+              "protests",
+              "protest"
+            ]
+          ],
+          "answer": "The factory closure triggered widespread protests.",
+          "explanation": "'Trigger' means to cause something suddenly. One precise verb + noun ('triggered widespread protests') replaces a whole clause."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with a hedging modal and a precise verb instead of 'make worse': Building more roads will make traffic problems worse.",
+          "mustUse": [
+            [
+              "may",
+              "might",
+              "could",
+              "can",
+              "is likely to"
+            ],
+            [
+              "exacerbate",
+              "aggravate",
+              "worsen",
+              "compound"
+            ]
+          ],
+          "answer": "Building more roads may exacerbate traffic problems.",
+          "explanation": "'Will make worse' is too certain and too plain. A modal hedges the prediction and 'exacerbate' names the effect precisely."
+        }
+      ]
+    },
+    {
+      "id": "wp2-t2-argument-concession",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Write it: arguing, conceding and refuting",
+      "instructions": "Type the missing word or phrase from memory, then rewrite the last four sentences at Band 8 using the target language.",
+      "items": [
+        {
+          "prompt": "P______ (= supporters) of nuclear power argue that it is a reliable, low-carbon source of energy.",
+          "answer": "Proponents",
+          "accept": [
+            "proponents"
+          ],
+          "explanation": "'Proponents of + noun' presents a view without saying it is yours; its opposite is 'opponents' or 'critics'."
+        },
+        {
+          "prompt": "Some economists c______ (= firmly argue) that tariffs protect local jobs.",
+          "answer": "contend",
+          "accept": [
+            "contend",
+            "claim"
+          ],
+          "explanation": "'Contend that' + clause reports a strong argument. Use it for others' views before you respond to them."
+        },
+        {
+          "prompt": "In my view, the benefits of tourism far o______ (= are greater than) its drawbacks.",
+          "answer": "outweigh",
+          "accept": [
+            "outweigh"
+          ],
+          "explanation": "'The benefits outweigh the drawbacks' states a clear position in an advantages/disadvantages essay; 'far' adds strength."
+        },
+        {
+          "prompt": "There is a co______ (10 letters, = very convincing) case for investing in public transport.",
+          "answer": "compelling",
+          "accept": [
+            "compelling",
+            "convincing"
+          ],
+          "explanation": "'There is a compelling case for + noun / -ing' signals a strong argument in your thesis or topic sentence."
+        },
+        {
+          "prompt": "A______ (concession adverb, = it is true that), online learning is cheaper, but it cannot fully replace face-to-face contact.",
+          "answer": "Admittedly",
+          "accept": [
+            "admittedly"
+          ],
+          "explanation": "'Admittedly, ... but ...' accepts part of the other side before you return to your own argument."
+        },
+        {
+          "prompt": "The scheme has reduced congestion, a______ (= although only) slowly.",
+          "answer": "albeit",
+          "accept": [
+            "albeit"
+          ],
+          "explanation": "'Albeit' + adjective or adverb adds a limitation without a full clause: 'albeit slowly', 'albeit at a high cost'."
+        },
+        {
+          "prompt": "______ (2 words, C... t..., = opposite to) popular belief, older workers are often as productive as younger ones.",
+          "answer": "Contrary to",
+          "accept": [
+            "contrary to"
+          ],
+          "explanation": "'Contrary to popular belief / expectations' introduces a fact that challenges a common view."
+        },
+        {
+          "prompt": "Several studies have r______ (= proved wrong) the claim that video games cause violence.",
+          "answer": "refuted",
+          "accept": [
+            "refuted",
+            "rebutted"
+          ],
+          "explanation": "'Refute the claim that' means to prove it false. Do not use it if you only disagree; then use 'challenge' or 'dispute'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite as one concessive sentence with 'Although' or 'While': Tourism creates jobs. It damages fragile ecosystems.",
+          "mustUse": [
+            [
+              "although",
+              "while",
+              "whilst",
+              "even though"
+            ],
+            [
+              "damage",
+              "damages",
+              "degrade",
+              "degrades",
+              "harm",
+              "harms",
+              "destroy",
+              "destroys",
+              "threaten",
+              "threatens",
+              "endanger",
+              "endangers"
+            ]
+          ],
+          "answer": "Although tourism creates jobs, it can also damage fragile ecosystems.",
+          "explanation": "A concessive clause puts the point you accept first and your main point in the main clause."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with an impersonal reporting structure and a precise noun for 'university': A lot of people think that university should be free.",
+          "mustUse": [
+            [
+              "it is widely held that",
+              "it is widely believed that",
+              "it is commonly believed that",
+              "it is commonly held that",
+              "it is often argued that",
+              "it is widely argued that",
+              "it is generally believed that",
+              "it is widely thought that",
+              "it is sometimes argued that"
+            ],
+            [
+              "higher education",
+              "tertiary education",
+              "university education"
+            ]
+          ],
+          "answer": "It is widely held that higher education should be free of charge.",
+          "explanation": "'It is widely held / believed that' reports a common view formally and avoids 'a lot of people think'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite the second sentence starting 'That said,' and replace 'too much' with a formal adjective: Homework helps pupils practise. But too much homework causes stress.",
+          "mustUse": [
+            [
+              "that said"
+            ],
+            [
+              "excessive"
+            ]
+          ],
+          "answer": "Homework helps pupils consolidate what they have learnt. That said, excessive homework can cause considerable stress.",
+          "explanation": "'That said,' turns from a point you accept to a limitation. 'Excessive' is the formal word for 'too much'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'Proponents of' and 'there is little evidence': Some people say more prisons will reduce crime, but this is wrong.",
+          "mustUse": [
+            [
+              "proponents of"
+            ],
+            [
+              "there is little evidence",
+              "there is little empirical evidence",
+              "there is scant evidence"
+            ]
+          ],
+          "answer": "Proponents of building more prisons argue that this would reduce crime, but there is little evidence to support this claim.",
+          "explanation": "Present the opposing view neutrally, then refute it with evidence language, not with 'this is wrong'."
+        }
+      ]
+    },
+    {
+      "id": "wp2-t2-topic-collocations",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Write it: topic collocations for Band 8",
+      "instructions": "Type the missing word or phrase from memory, then rewrite the last four sentences at Band 8 using the target language.",
+      "items": [
+        {
+          "prompt": "Governments must take urgent action to c______ (4 letters, = restrain, limit) carbon emissions.",
+          "answer": "curb",
+          "accept": [
+            "curb"
+          ],
+          "explanation": "'Curb emissions / pollution / urban sprawl' means to keep something harmful under control."
+        },
+        {
+          "prompt": "Providing free laptops to poorer pupils could help b______ (= close) the digital divide.",
+          "answer": "bridge",
+          "accept": [
+            "bridge"
+          ],
+          "explanation": "You 'bridge' (or 'narrow') a divide or a gap; you do not 'solve' it."
+        },
+        {
+          "prompt": "Parents should i______ (= fix firmly in the mind) values such as honesty in their children.",
+          "answer": "instil",
+          "accept": [
+            "instil",
+            "instill"
+          ],
+          "explanation": "'Instil values / discipline in children'. British spelling: instil; American: instill."
+        },
+        {
+          "prompt": "Team sports can f______ (= encourage the development of) a sense of responsibility in young people.",
+          "answer": "foster",
+          "accept": [
+            "foster"
+          ],
+          "explanation": "'Foster' collocates with positive qualities: foster creativity, foster a sense of community."
+        },
+        {
+          "prompt": "A sudden i______ (= arrival of large numbers) of tourists can overwhelm small coastal towns.",
+          "answer": "influx",
+          "accept": [
+            "influx"
+          ],
+          "explanation": "'An influx of + people' (tourists, migrants, job seekers) is more precise than 'many people coming'."
+        },
+        {
+          "prompt": "Uncontrolled urban s______ (= the spread of a city into the countryside) is swallowing farmland on the edge of many cities.",
+          "answer": "sprawl",
+          "accept": [
+            "sprawl"
+          ],
+          "explanation": "'Urban sprawl' is the standard term for unplanned city growth outwards; collocates with 'curb' and 'uncontrolled'."
+        },
+        {
+          "prompt": "Governments must s______ (= find) a balance between economic growth and environmental protection.",
+          "answer": "strike",
+          "accept": [
+            "strike"
+          ],
+          "explanation": "The fixed collocation is 'strike a balance between X and Y'."
+        },
+        {
+          "prompt": "Offenders who receive a c______ (= prison) sentence are, in many cases, more likely to reoffend.",
+          "answer": "custodial",
+          "accept": [
+            "custodial"
+          ],
+          "explanation": "'A custodial sentence' means time in prison; its opposite is a 'non-custodial' sentence such as community service."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with 'an influx of' and the collocation with 'strain': Tourists coming in large numbers put pressure on water supplies.",
+          "mustUse": [
+            [
+              "influx of tourists",
+              "influx of visitors"
+            ],
+            [
+              "strain on"
+            ]
+          ],
+          "answer": "The influx of tourists places considerable strain on local water supplies.",
+          "explanation": "'Place / put (a) strain on' + resources is a key Task 2 collocation; 'influx of' turns a clause into a noun phrase."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with 'mitigate' and 'the effects of' (or 'the impact of'): Planting trees can make the bad results of flooding less serious.",
+          "mustUse": [
+            [
+              "mitigate",
+              "mitigates",
+              "mitigated",
+              "mitigating"
+            ],
+            [
+              "the effects of",
+              "the impact of"
+            ]
+          ],
+          "answer": "Planting trees can mitigate the effects of flooding.",
+          "explanation": "'Mitigate' means 'make less severe' and collocates with 'the effects / impact / risk of'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with 'punitive' and a form of 'deter': Harsh punishments do not always stop people from committing crimes.",
+          "mustUse": [
+            [
+              "punitive"
+            ],
+            [
+              "deter",
+              "deters",
+              "deterred",
+              "deterrent"
+            ]
+          ],
+          "answer": "Punitive measures do not always deter people from committing crimes.",
+          "explanation": "'Deter someone from + -ing' is the precise verb for 'stop someone doing'. 'Punitive measures' replaces 'harsh punishments'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with a precise verb and 'the gap between' (or 'the disparity between'): Globalisation has made the difference between rich and poor countries bigger.",
+          "mustUse": [
+            [
+              "widened",
+              "widen",
+              "widens",
+              "widening"
+            ],
+            [
+              "the gap between",
+              "the disparity between",
+              "the divide between"
+            ]
+          ],
+          "answer": "Globalisation has widened the gap between rich and poor nations.",
+          "explanation": "'Widen / narrow the gap between' is the natural collocation; 'made the difference bigger' is vague."
+        }
+      ]
+    },
+    {
+      "id": "wp2-both-hedging-verbs",
+      "stage": 2,
+      "task": "Both",
+      "title": "Write it: hedging and precise academic verbs",
+      "instructions": "Type the missing word or phrase from memory, then rewrite the last four sentences at Band 8 using the target language.",
+      "items": [
+        {
+          "prompt": "Hedge the claim with one verb: Older workers t______ to be less comfortable with new technology than younger staff.",
+          "answer": "tend",
+          "accept": [
+            "tend"
+          ],
+          "explanation": "'Tend to + verb' turns an absolute claim into a general tendency, which examiners reward as accurate."
+        },
+        {
+          "prompt": "The policy a______ (= seems) to have reduced youth unemployment.",
+          "answer": "appears",
+          "accept": [
+            "appears"
+          ],
+          "explanation": "'Appear to have + past participle' hedges a claim about a past result."
+        },
+        {
+          "prompt": "______ (3 words, I... a... l..., = very probably), house prices will continue to rise.",
+          "answer": "In all likelihood",
+          "accept": [
+            "in all likelihood"
+          ],
+          "explanation": "'In all likelihood' signals strong probability but not certainty; it is more formal than 'probably'."
+        },
+        {
+          "prompt": "There is a d______ (= some, but not complete amount) of truth in this argument.",
+          "answer": "degree",
+          "accept": [
+            "degree"
+          ],
+          "explanation": "'There is a degree of truth in' concedes part of an argument without accepting all of it."
+        },
+        {
+          "prompt": "Online platforms can f______ (= make easier) communication between teachers and parents.",
+          "answer": "facilitate",
+          "accept": [
+            "facilitate"
+          ],
+          "explanation": "'Facilitate' + noun means 'make easier'. Do not write 'facilitate to'."
+        },
+        {
+          "prompt": "A lack of funding may h______ (= slow down, obstruct) scientific progress.",
+          "answer": "hinder",
+          "accept": [
+            "hinder",
+            "hamper"
+          ],
+          "explanation": "'Hinder / hamper progress' are precise alternatives to 'stop' or 'be bad for'."
+        },
+        {
+          "prompt": "Smoking can seriously j______ (= put at risk) a person's health.",
+          "answer": "jeopardise",
+          "accept": [
+            "jeopardise",
+            "jeopardize"
+          ],
+          "explanation": "'Jeopardise' means to put something valuable at risk: jeopardise one's health / the future of. American spelling: jeopardize."
+        },
+        {
+          "prompt": "Gender stereotypes in advertising may p______ (= cause something bad to continue) inequality.",
+          "answer": "perpetuate",
+          "accept": [
+            "perpetuate"
+          ],
+          "explanation": "'Perpetuate' collocates with negative things that continue: perpetuate stereotypes, inequality or poverty."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Soften this overgeneralisation with a quantifier and a tendency verb: Young people never read books now.",
+          "mustUse": [
+            [
+              "many",
+              "most",
+              "a large proportion of",
+              "a growing number of",
+              "a significant proportion of",
+              "a substantial proportion of"
+            ],
+            [
+              "tend to",
+              "appear to",
+              "seem to"
+            ]
+          ],
+          "answer": "Many young people today tend to read fewer printed books than previous generations did.",
+          "explanation": "Replace absolute words ('never', 'all') with quantifiers and tendency verbs so the claim is accurate and defensible."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with an introductory hedging phrase and a modal verb: Video games make children violent.",
+          "mustUse": [
+            [
+              "there is some evidence that",
+              "there is evidence that",
+              "it could be argued that",
+              "it seems likely that",
+              "it is possible that",
+              "it appears that"
+            ],
+            [
+              "may",
+              "might",
+              "could",
+              "can"
+            ]
+          ],
+          "answer": "There is some evidence that violent video games may increase aggressive behaviour in children.",
+          "explanation": "An introductory phrase plus a modal makes a strong causal claim cautious. Narrowing 'violent' to 'aggressive behaviour' adds precision."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with a precise verb instead of 'helps ... grow' and a modal: Investment in public transport helps the economy grow.",
+          "mustUse": [
+            [
+              "bolster",
+              "bolsters",
+              "stimulate",
+              "stimulates",
+              "boost",
+              "boosts"
+            ],
+            [
+              "can",
+              "could",
+              "may",
+              "is likely to"
+            ]
+          ],
+          "answer": "Investment in public transport can bolster the economy.",
+          "explanation": "'Bolster / stimulate / boost the economy' replaces 'help ... grow'; the modal keeps the claim measured."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Remove the over-hedging: use ONE hedge ('is likely to') and a precise noun phrase for 'some families': It might perhaps be possible that this policy could possibly help some families.",
+          "mustUse": [
+            [
+              "is likely to"
+            ],
+            [
+              "low-income families",
+              "low income families",
+              "poorer families",
+              "families on low incomes",
+              "disadvantaged families",
+              "less affluent families"
+            ]
+          ],
+          "answer": "This policy is likely to help low-income families in particular.",
+          "explanation": "Too many hedges make you sound unsure. One hedge plus a specific group gives a clear, careful claim."
+        }
+      ]
+    },
+    {
+      "id": "wp2-both-nominalisation-cohesion",
+      "stage": 2,
+      "task": "Both",
+      "title": "Write it: nominalisation and cohesion",
+      "instructions": "Type the missing word or phrase from memory, then rewrite the last four sentences at Band 8 using the target language.",
+      "items": [
+        {
+          "prompt": "Type the noun form of 'urbanise': The rapid ______ of Asia has created new challenges.",
+          "answer": "urbanisation",
+          "accept": [
+            "urbanisation",
+            "urbanization"
+          ],
+          "explanation": "Verbs ending in -ise form nouns in -isation: urbanise - urbanisation. American spelling uses z."
+        },
+        {
+          "prompt": "Type the noun form of 'depend': There is a growing ______ on imported energy.",
+          "answer": "dependence",
+          "accept": [
+            "dependence",
+            "dependency"
+          ],
+          "explanation": "'Dependence on' (not 'of') is the noun after 'a growing'. 'Dependency' is also used, especially for countries and drugs."
+        },
+        {
+          "prompt": "Type the noun form of 'rely': Our ______ on private cars has increased over the last few decades.",
+          "answer": "reliance",
+          "accept": [
+            "reliance"
+          ],
+          "explanation": "'Rely on' becomes 'reliance on'. The preposition stays the same after the noun."
+        },
+        {
+          "prompt": "Type the noun form of 'introduce': The ______ of a sugar tax reduced the consumption of soft drinks.",
+          "answer": "introduction",
+          "accept": [
+            "introduction"
+          ],
+          "explanation": "'The introduction of + policy' as a subject lets you describe an action and its effect in one sentence."
+        },
+        {
+          "prompt": "Type the noun form of 'deteriorate': The ______ of air quality in large cities is a growing concern.",
+          "answer": "deterioration",
+          "accept": [
+            "deterioration"
+          ],
+          "explanation": "'Deteriorate' becomes 'deterioration in / of'. A noun subject sounds more academic than 'air quality is getting worse'."
+        },
+        {
+          "prompt": "Governments could tax sugary drinks and ban junk-food adverts. ______ (2 words, S... m..., = these actions) would help reduce childhood obesity.",
+          "answer": "Such measures",
+          "accept": [
+            "such measures"
+          ],
+          "explanation": "'Such measures' summarises the previous sentence and links it to the next idea without repeating it."
+        },
+        {
+          "prompt": "Older adults often prefer printed newspapers. C______ (= showing the opposite relationship), younger readers rely mainly on social media for news.",
+          "answer": "Conversely",
+          "accept": [
+            "conversely"
+          ],
+          "explanation": "'Conversely' introduces the reverse of what was just said; it is more precise than 'on the other hand'."
+        },
+        {
+          "prompt": "The government aims to become carbon neutral by 2050. ______ (3 words, T... t... e..., = in order to achieve this aim), it has banned new petrol cars from 2035.",
+          "answer": "To this end",
+          "accept": [
+            "to this end"
+          ],
+          "explanation": "'To this end' links a goal to the action taken to reach it."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with a noun phrase as the subject (nominalisation): Because the population is ageing quickly, more money is spent on healthcare.",
+          "mustUse": [
+            [
+              "the rapid ageing of the population",
+              "the rapid aging of the population",
+              "rapid population ageing",
+              "rapid population aging",
+              "the ageing of the population",
+              "the aging of the population",
+              "population ageing",
+              "population aging",
+              "an ageing population",
+              "an aging population"
+            ],
+            [
+              "led to",
+              "has led to",
+              "leads to",
+              "resulted in",
+              "has resulted in",
+              "results in",
+              "driven up",
+              "drives up",
+              "pushed up",
+              "has increased",
+              "increased",
+              "contributed to",
+              "given rise to",
+              "fuelled",
+              "fueled"
+            ]
+          ],
+          "answer": "The rapid ageing of the population has led to higher spending on healthcare.",
+          "explanation": "Turning the clause 'the population is ageing' into a noun phrase lets a single cause verb ('has led to') carry the logic."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite with two noun phrases (nominalisation): When cities expand, farmland disappears.",
+          "mustUse": [
+            [
+              "the expansion of cities",
+              "urban expansion",
+              "the expansion of urban areas",
+              "the growth of cities",
+              "urban growth",
+              "urban sprawl"
+            ],
+            [
+              "loss of farmland",
+              "loss of agricultural land",
+              "loss of arable land",
+              "disappearance of farmland"
+            ]
+          ],
+          "answer": "The expansion of cities leads to the loss of farmland.",
+          "explanation": "Verbs become nouns: expand - expansion, disappear - loss / disappearance. Join them with a cause verb such as 'leads to'."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite the second sentence starting with a summary noun ('This trend', 'This shift'): More people are working from home. This means city-centre coffee shops have fewer customers.",
+          "mustUse": [
+            [
+              "this trend",
+              "this shift",
+              "this development",
+              "this change"
+            ]
+          ],
+          "answer": "More people are working from home. This trend has left many city-centre coffee shops with fewer customers.",
+          "explanation": "'This' + a summary noun tells the reader exactly what 'this' refers to, which is a Band 8 cohesion feature."
+        },
+        {
+          "kind": "rewrite",
+          "prompt": "Rewrite using 'the latter' and 'better suited to': Both online and classroom learning have merits, but classroom learning is better for young children.",
+          "mustUse": [
+            [
+              "the latter"
+            ],
+            [
+              "better suited to",
+              "more suitable for"
+            ]
+          ],
+          "answer": "Both online and classroom learning have their merits, but the latter remains better suited to young children.",
+          "explanation": "'The former' and 'the latter' refer back to two items just mentioned and avoid repeating a long noun phrase."
+        }
+      ]
+    }
+  ]
+}

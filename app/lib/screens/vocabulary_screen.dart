@@ -29,8 +29,10 @@ class VocabularyScreen extends StatelessWidget {
         final course = scope.content.course;
         final today = course.currentDay(progress).number;
         final due = [
-          ..._dueEasiestFirst(
-              progress, [for (final w in all) if (!progress.isNew(w)) w]),
+          ..._dueEasiestFirst(progress, [
+            for (final w in [...all, ...progress.myWords])
+              if (!progress.isNew(w)) w,
+          ]),
           for (final w in course.wordsIntroducedBy(today))
             if (progress.isNew(w)) w,
         ];
@@ -218,6 +220,13 @@ class VocabularyScreen extends StatelessWidget {
                 ),
               ),
             if (starred.isNotEmpty) _StarredCard(words: starred),
+            if (progress.myWords.isNotEmpty)
+              _StarredCard(
+                words: progress.myWords,
+                title: 'From your size test',
+                subtitle: 'words you missed in the vocabulary size test',
+                icon: Icons.track_changes_rounded,
+              ),
             for (final (:category, :topics) in categories)
               if (topics.isNotEmpty) ...[
                 SectionTitle(
@@ -399,9 +408,17 @@ Future<void> openQuiz(BuildContext context, String title, List<Word> words,
 }
 
 class _StarredCard extends StatelessWidget {
-  const _StarredCard({required this.words});
+  const _StarredCard({
+    required this.words,
+    this.title = 'Starred words',
+    this.subtitle = 'you saved to practise',
+    this.icon = Icons.star_rounded,
+  });
 
   final List<Word> words;
+  final String title;
+  final String subtitle;
+  final IconData icon;
 
   @override
   Widget build(BuildContext context) {
@@ -412,8 +429,8 @@ class _StarredCard extends StatelessWidget {
         children: [
           Row(
             children: [
-              const IconBubble(
-                icon: Icons.star_rounded,
+              IconBubble(
+                icon: icon,
                 color: Color(0xFFE6A100),
                 background: Color(0xFFFFF3CF),
               ),
@@ -422,9 +439,9 @@ class _StarredCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('Starred words', style: theme.textTheme.titleMedium),
+                    Text(title, style: theme.textTheme.titleMedium),
                     Text(
-                      '${plural(words.length, 'word')} you saved to practise',
+                      '${plural(words.length, 'word')} $subtitle',
                       style: theme.textTheme.bodySmall?.copyWith(
                         color: theme.colorScheme.onSurfaceVariant,
                       ),
@@ -448,7 +465,7 @@ class _StarredCard extends StatelessWidget {
               OutlinedButton.icon(
                 onPressed: () => openQuiz(
                   context,
-                  'Starred words',
+                  title,
                   List.of(words)..shuffle(),
                 ),
                 icon: const Icon(Icons.quiz_rounded),

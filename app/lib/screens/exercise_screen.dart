@@ -254,10 +254,18 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
             enabled: !_answered,
             autocorrect: false,
             style: theme.textTheme.titleMedium,
-            textInputAction: TextInputAction.done,
+            minLines: item.isRewrite ? 3 : 1,
+            maxLines: item.isRewrite ? 6 : 1,
+            textInputAction: item.isRewrite
+                ? TextInputAction.newline
+                : TextInputAction.done,
             decoration: InputDecoration(
-              hintText: 'Type your answer',
-              prefixIcon: const Icon(Icons.edit_rounded),
+              hintText: item.isRewrite
+                  ? 'Write the whole improved sentence'
+                  : 'Type your answer',
+              prefixIcon: item.isRewrite
+                  ? null
+                  : const Icon(Icons.edit_rounded),
               filled: true,
               fillColor: _answered
                   ? (item.isCorrect(_given)
@@ -267,7 +275,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
               contentPadding:
                   const EdgeInsets.symmetric(horizontal: 18, vertical: 18),
             ),
-            onSubmitted: _submit,
+            onSubmitted: item.isRewrite ? null : _submit,
           ),
           const SizedBox(height: 12),
           if (!_answered)
@@ -318,7 +326,9 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                     const BorderRadius.vertical(top: Radius.circular(28)),
                 boxShadow: softShadow(context, strength: 1.4),
               ),
-              child: Center(
+              child: Align(
+                alignment: Alignment.topCenter,
+                heightFactor: 1,
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(maxWidth: 760),
                   child: Padding(
@@ -350,7 +360,13 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                                     const SizedBox(width: 10),
                                     Expanded(
                                       child: Text(
-                                        correct ? 'Correct!' : 'Not quite',
+                                        item.isRewrite
+                                            ? (correct
+                                                ? 'Great rewrite!'
+                                                : 'Almost there')
+                                            : correct
+                                                ? 'Correct!'
+                                                : 'Not quite',
                                         style: theme.textTheme.titleLarge
                                             ?.copyWith(
                                                 color: color,
@@ -361,7 +377,19 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                                       XpBadge(widget.xpPerCorrect),
                                   ],
                                 ),
-                                if (!correct) ...[
+                                if (item.isRewrite) ...[
+                                  const SizedBox(height: 10),
+                                  _RewriteCheck(
+                                      item: item, given: _given ?? ''),
+                                  const SizedBox(height: 10),
+                                  Text('Model answer:',
+                                      style: theme.textTheme.labelLarge
+                                          ?.copyWith(color: color)),
+                                  Text(item.answer,
+                                      style: theme.textTheme.titleMedium
+                                          ?.copyWith(
+                                              fontWeight: FontWeight.w700)),
+                                ] else if (!correct) ...[
                                   const SizedBox(height: 10),
                                   Text('Correct answer:',
                                       style: theme.textTheme.labelLarge
@@ -909,6 +937,51 @@ class _OptionCard extends StatelessWidget {
           ],
         ],
       ),
+    );
+  }
+}
+
+
+/// For a rewrite item: which required phrases the learner used.
+class _RewriteCheck extends StatelessWidget {
+  const _RewriteCheck({required this.item, required this.given});
+
+  final ExerciseItem item;
+  final String given;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final used = item.usedPhrases(given);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        for (final (i, group) in item.mustUse.indexed)
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 3),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(
+                  used[i] != null
+                      ? Icons.check_circle_rounded
+                      : Icons.radio_button_unchecked_rounded,
+                  size: 20,
+                  color: used[i] != null ? AppColors.success : AppColors.error,
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    used[i] != null
+                        ? 'You used “${used[i]}”'
+                        : 'Use one of: ${group.take(5).join(', ')}',
+                    style: theme.textTheme.bodyMedium,
+                  ),
+                ),
+              ],
+            ),
+          ),
+      ],
     );
   }
 }

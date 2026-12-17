@@ -164,11 +164,15 @@ class Course {
           if (d.block == block) d,
       ];
 
-  /// Writing exercise ids on the study days of [block].
+  /// Writing exercise ids on the study days of [block] (Reading skills
+  /// drills, whose ids start with "rs-", are not counted for the gate).
   List<String> exercisesOfBlock(int block) => [
         for (final d in daysOfBlock(block))
           for (final s in d.steps)
-            if (s.kind == StepKind.exercise && s.id != null) s.id!,
+            if (s.kind == StepKind.exercise &&
+                s.id != null &&
+                !s.id!.startsWith('rs-'))
+              s.id!,
       ];
 
   factory Course.build(ContentRepository content) {
@@ -181,6 +185,16 @@ class Course {
           pos++;
         }
         out[pos] = items[j];
+      }
+      return out;
+    }
+
+    // Spread items over [slots] days, several on one day when needed.
+    Map<int, List<T>> spreadMany<T>(List<T> items, int slots) {
+      final out = <int, List<T>>{};
+      for (var j = 0; j < items.length; j++) {
+        final pos = (j * slots / items.length).floor();
+        (out[pos] ??= []).add(items[j]);
       }
       return out;
     }
@@ -202,7 +216,11 @@ class Course {
     // Words of one level: chunks of 10 from each topic in turn, so every day
     // mixes academic, Task 1, essay and reading vocabulary.
     List<Word> wordsOfStage(int stage) {
-      final topics = [...content.topics]..sort((a, b) =>
+      // Advanced (7,000–10,000) words are an extra track outside the course.
+      final topics = [
+        for (final t in content.topics)
+          if (t.category != TopicCategory.advanced) t,
+      ]..sort((a, b) =>
           categoryOrder.indexOf(a.category).compareTo(
               categoryOrder.indexOf(b.category)));
       final queues = [
@@ -257,7 +275,10 @@ class Course {
 
       final passageAt = spread(passages, studyDaysPerStage);
       final lessonAt = spread(lessons, studyDaysPerStage);
-      final exerciseAt = spread(exercises, studyDaysPerStage);
+      final exerciseAt = spreadMany(exercises, studyDaysPerStage);
+      final drillAt = spreadMany([
+        for (final x in content.readingSkills) if (x.stage == stage) x,
+      ], studyDaysPerStage);
 
       var k = 0; // study-day index within the stage
       final firstDay = (stage - 1) * 2 * daysPerBlock + 1;
@@ -324,7 +345,11 @@ class Course {
           introducedOn[w.key] = n;
         }
         final lesson = lessonAt[k];
-        final exercise = exerciseAt[k];
+        final dayExercises = [
+          ...?exerciseAt[k],
+          ...?drillAt[k],
+        ];
+        final exercise = exerciseAt[k]?.first;
         final passage = passageAt[k];
         final steps = <CourseStep>[
           if (newWords.isNotEmpty)
@@ -343,14 +368,14 @@ class Course {
               minutes: 8,
               id: lesson.id,
             ),
-          if (exercise != null)
+          for (final x in dayExercises)
             CourseStep(
               kind: StepKind.exercise,
-              title: exercise.title,
-              subtitle: '${exercise.items.length} questions · '
-                  'instant feedback',
-              minutes: (exercise.items.length * 0.6).ceil(),
-              id: exercise.id,
+              title: x.title,
+              subtitle: '${x.task == 'Reading' ? 'Reading skills' : x.task} · '
+                  '${x.items.length} questions · instant feedback',
+              minutes: (x.items.length * 0.6).ceil(),
+              id: x.id,
             ),
           if (passage != null)
             CourseStep(

@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/content.dart';
+import 'mistake_reasons.dart';
 import 'size_test.dart';
 
 /// How well a flashcard was recalled.
@@ -75,6 +76,14 @@ class ProgressStore extends ChangeNotifier {
       for (final g in _prefs.getStringList('gatesPassed') ?? const <String>[])
         int.parse(g),
     };
+    _reasons = _decodeMap(_prefs.getString('mistakeReasons'));
+    final myRaw = _prefs.getString('myWords');
+    _myWords = myRaw == null
+        ? []
+        : [
+            for (final m in jsonDecode(myRaw) as List)
+              Map<String, dynamic>.from(m as Map)
+          ];
     final sizeRaw = _prefs.getString('sizeTests');
     _sizeTests = sizeRaw == null
         ? []
@@ -404,6 +413,103 @@ class ProgressStore extends ChangeNotifier {
     await _addXp(xpGate);
     notifyListeners();
   }
+
+  // ---- Reading mistake analysis ---------------------------------------------
+
+  /// `passageId#question` → `reason|question type label`.
+  late Map<String, dynamic> _reasons;
+
+  MistakeReason? mistakeReason(String questionKey) {
+    final v = _reasons[questionKey] as String?;
+    if (v == null) return null;
+    final name = v.split('|').first;
+    for (final r in MistakeReason.values) {
+      if (r.name == name) return r;
+    }
+    return null;
+  }
+
+  Future<void> setMistakeReason(
+      String questionKey, MistakeReason reason, String questionType) async {
+    _reasons[questionKey] = '${reason.name}|$questionType';
+    await _prefs.setString('mistakeReasons', jsonEncode(_reasons));
+    notifyListeners();
+  }
+
+  /// How often each reason was chosen, most frequent first.
+  List<(MistakeReason, int)> mistakeReasonCounts() {
+    final counts = <MistakeReason, int>{};
+    for (final key in _reasons.keys) {
+      final r = mistakeReason(key);
+      if (r != null) counts[r] = (counts[r] ?? 0) + 1;
+    }
+    return [for (final e in counts.entries) (e.key, e.value)]
+      ..sort((a, b) => b.$2.compareTo(a.$2));
+  }
+
+  /// Question types with the most tagged mistakes, most frequent first.
+  List<(String, int)> mistakeTypeCounts() {
+    final counts = <String, int>{};
+    for (final v in _reasons.values) {
+      final parts = (v as String).split('|');
+      if (parts.length > 1) counts[parts[1]] = (counts[parts[1]] ?? 0) + 1;
+    }
+    return [for (final e in counts.entries) (e.key, e.value)]
+      ..sort((a, b) => b.$2.compareTo(a.$2));
+  }
+
+  // ---- Words saved from the size test --------------------------------------
+
+  static const myWordsTopic = 'my-words';
+  late List<Map<String, dynamic>> _myWords;
+
+  bool hasMyWord(String word) =>
+      _myWords.any((m) => m['word'] == word);
+
+  /// Saves words (with their meaning and test sentence) to study with
+  /// flashcards. Returns how many were new.
+  Future<int> addMyWords(
+      Iterable<({String word, String pos, String meaning, String sentence})>
+          words) async {
+    var added = 0;
+    for (final w in words) {
+      if (hasMyWord(w.word)) continue;
+      _myWords.add({
+        'word': w.word,
+        'pos': w.pos,
+        'meaning': w.meaning,
+        'sentence': w.sentence,
+      });
+      added++;
+    }
+    if (added > 0) {
+      await _prefs.setString('myWords', jsonEncode(_myWords));
+      notifyListeners();
+    }
+    return added;
+  }
+
+  Future<void> removeMyWord(String word) async {
+    _myWords.removeWhere((m) => m['word'] == word);
+    await _prefs.setString('myWords', jsonEncode(_myWords));
+    notifyListeners();
+  }
+
+  /// The saved words as study cards, oldest first.
+  List<Word> get myWords => [
+        for (final m in _myWords)
+          Word(
+            word: m['word'] as String,
+            pos: m['pos'] as String,
+            stage: 3,
+            definition: m['meaning'] as String,
+            uz: '',
+            collocations: const [],
+            example: m['sentence'] as String,
+            synonyms: const [],
+            topicId: myWordsTopic,
+          ),
+      ];
 
   // ---- Vocabulary size test -------------------------------------------------
 

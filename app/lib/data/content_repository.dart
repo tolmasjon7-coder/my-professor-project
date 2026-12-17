@@ -16,6 +16,7 @@ class ContentRepository {
     required this.lessons,
     required this.exercises,
     this.tests = const [],
+    this.readingSkills = const [],
   });
 
   final List<Topic> topics;
@@ -23,6 +24,10 @@ class ContentRepository {
   final List<Lesson> lessons;
   final List<Exercise> exercises;
   final List<ReadingTest> tests;
+
+  /// Exam-technique drills for Reading (paraphrase, True/False/Not Given).
+  /// Not part of the day-by-day course.
+  final List<Exercise> readingSkills;
 
   /// The Band 6 → 9 day-by-day course built from this content.
   late final Course course = Course.build(this);
@@ -43,6 +48,7 @@ class ContentRepository {
       reading: await folder('reading'),
       writing: await folder('writing'),
       tests: await folder('tests'),
+      readingSkills: await folder('reading_skills'),
     );
   }
 
@@ -51,6 +57,7 @@ class ContentRepository {
     required List<Map<String, dynamic>> reading,
     required List<Map<String, dynamic>> writing,
     List<Map<String, dynamic>> tests = const [],
+    List<Map<String, dynamic>> readingSkills = const [],
   }) {
     final topics = <String, Topic>{};
     for (final file in vocabulary) {
@@ -90,6 +97,11 @@ class ContentRepository {
       lessons: lessons,
       exercises: exercises,
       tests: fullTests,
+      readingSkills: [
+        for (final file in readingSkills)
+          for (final x in (file['exercises'] as List? ?? const []))
+            Exercise.fromJson(x as Map<String, dynamic>),
+      ]..sort((a, b) => a.stage.compareTo(b.stage)),
     );
   }
 
@@ -116,7 +128,7 @@ class ContentRepository {
     if (hash < 0) return null;
     final id = key.substring(0, hash);
     final index = int.tryParse(key.substring(hash + 1));
-    for (final x in exercises) {
+    for (final x in [...exercises, ...readingSkills]) {
       if (x.id == id && index != null && index < x.items.length) {
         return (x, index);
       }
@@ -139,7 +151,7 @@ class ContentRepository {
   }
 
   Exercise? exerciseById(String id) {
-    for (final x in exercises) {
+    for (final x in [...exercises, ...readingSkills]) {
       if (x.id == id) return x;
     }
     return null;

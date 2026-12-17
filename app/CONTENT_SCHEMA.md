@@ -79,7 +79,10 @@ The validator must print `OK` with no errors before a file is committed.
   IELTS Writing. Each collocation **must contain the word** (or a form of it).
 - `example`: one natural, IELTS-Academic-style sentence that **contains the
   word** (or a form of it, e.g. "depleted" for "deplete").
-- `synonyms`: 2 (or 1 if there is no good second) near-synonyms.
+- `synonyms`: 2 (or 1 if there is no good second) near-synonyms. Leave the list
+  empty for technical nouns with no true synonym; never use a category name
+  ("metallic element") or a scientific code name, as quiz questions ask
+  "which word is closest in meaning to …".
 - Stage reflects difficulty and band value: stage 1 = solid Band 7 words,
   stage 2 = precise Band 8 words, stage 3 = sophisticated Band 9 words.
 - No duplicate `word` within a topic.
@@ -294,6 +297,38 @@ Learners do not submit essays.
   question, Task 1 data language (trends, comparisons, approximations,
   proportions), process passives and sequencers, map language, article and
   preposition accuracy, academic tone (informal → formal).
+
+### Production ("write it yourself") items
+
+Typed items (no `options`) make the learner produce the word or collocation
+from memory. Give a hint in the prompt (first letter, meaning in brackets, or
+the Band 6 phrase to replace) and list every acceptable answer in `accept`.
+
+A **rewrite** item asks for a whole improved sentence:
+
+```json
+{
+  "kind": "rewrite",
+  "prompt": "Rewrite at Band 8, using a precise verb + adverb of change: The number of cars went up a lot between 2000 and 2010.",
+  "mustUse": [["rose", "increased", "climbed", "grew"], ["sharply", "dramatically", "significantly", "considerably", "substantially"]],
+  "answer": "The number of cars rose sharply between 2000 and 2010.",
+  "explanation": "Replace 'went up a lot' with a precise verb and adverb of degree."
+}
+```
+
+- `mustUse`: groups of phrases; the learner's sentence must contain one phrase
+  from every group (whole words, case ignored). List the natural inflected forms
+  too ("rose", "has risen").
+- `answer` is the model sentence and must itself satisfy every group.
+
+## Reading skills drills: `assets/content/reading_skills/*.json`
+
+Short drills for exam technique (paraphrase recognition, True/False/Not Given
+logic, and so on). Same shape as Writing `exercises`, with `"task": "Reading"`:
+
+```json
+{"exercises": [{"id": "rs-para-1", "stage": 1, "task": "Reading", "title": "...", "instructions": "...", "items": [ ... ]}]}
+```
 
 ## Full Reading tests: `assets/content/tests/*.json`
 

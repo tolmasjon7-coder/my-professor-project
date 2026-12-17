@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
+import '../data/content_repository.dart';
 import '../data/course.dart';
 import '../data/progress_store.dart';
 import '../models/content.dart';
@@ -8,6 +9,7 @@ import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/goal.dart';
 import 'size_test_screen.dart';
+import 'writing_screen.dart';
 
 class ProgressScreen extends StatelessWidget {
   const ProgressScreen({super.key});
@@ -125,6 +127,9 @@ class ProgressScreen extends StatelessWidget {
                   ],
                 ),
               ),
+            const SectionTitle('Why you lose marks',
+                subtitle: 'From the reasons you chose for wrong answers'),
+            _MistakeAnalysisCard(progress: progress, content: content),
             const SectionTitle('Practice passages'),
             if (scored.isEmpty)
               AppCard(
@@ -420,6 +425,132 @@ class _GateCard extends StatelessWidget {
                 ],
               ),
             ),
+        ],
+      ),
+    );
+  }
+}
+
+class _MistakeAnalysisCard extends StatelessWidget {
+  const _MistakeAnalysisCard({required this.progress, required this.content});
+
+  final ProgressStore progress;
+  final ContentRepository content;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final reasons = progress.mistakeReasonCounts();
+    if (reasons.isEmpty) {
+      return AppCard(
+        child: Row(
+          children: [
+            const IconBubble(icon: Icons.manage_search_rounded),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Text(
+                  'After you check a Reading passage or test, tap a reason '
+                  'under each wrong answer ("Didn\'t recognise the '
+                  'paraphrase", "Mixed up False and Not Given"…). Your '
+                  'pattern of mistakes will appear here.',
+                  style: theme.textTheme.bodyMedium),
+            ),
+          ],
+        ),
+      );
+    }
+    final total = reasons.fold<int>(0, (a, b) => a + b.$2);
+    final top = reasons.first.$1;
+    final types = progress.mistakeTypeCounts().take(3).toList();
+    final drill = top.drill == null || content.readingSkills.isEmpty
+        ? null
+        : content.readingSkills.firstWhere(
+            (x) =>
+                x.id.startsWith('rs-${top.drill}') &&
+                (progress.exerciseBest(x.id) ?? 0) < 100,
+            orElse: () => content.readingSkills.firstWhere(
+                (x) => x.id.startsWith('rs-${top.drill}'),
+                orElse: () => content.readingSkills.first),
+          );
+
+    return AppCard(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text('$total tagged mistakes', style: theme.textTheme.titleMedium),
+          const SizedBox(height: 12),
+          for (final (r, n) in reasons)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Expanded(
+                          child: Text(r.label,
+                              style: theme.textTheme.bodyMedium?.copyWith(
+                                  fontWeight: r == top
+                                      ? FontWeight.w700
+                                      : FontWeight.w500))),
+                      Text('$n', style: theme.textTheme.labelLarge),
+                    ],
+                  ),
+                  const SizedBox(height: 4),
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(6),
+                    child: LinearProgressIndicator(
+                      value: n / total,
+                      minHeight: 8,
+                      color: r == top ? AppColors.accent : AppColors.inkSoft,
+                      backgroundColor: theme.colorScheme.surfaceContainerHighest,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          if (types.isNotEmpty) ...[
+            const SizedBox(height: 4),
+            Text('Most missed question types',
+                style: theme.textTheme.labelLarge),
+            const SizedBox(height: 6),
+            Wrap(
+              spacing: 6,
+              runSpacing: 6,
+              children: [
+                for (final (t, n) in types) Tag('$t · $n'),
+              ],
+            ),
+          ],
+          const SizedBox(height: 14),
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: AppColors.accentSoft,
+              borderRadius: BorderRadius.circular(16),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('Focus next: ${top.label.toLowerCase()}',
+                    style: theme.textTheme.titleSmall
+                        ?.copyWith(color: AppColors.accentInk)),
+                const SizedBox(height: 6),
+                Text(top.advice,
+                    style: theme.textTheme.bodyMedium
+                        ?.copyWith(color: AppColors.accentInk)),
+                if (drill != null) ...[
+                  const SizedBox(height: 10),
+                  FilledButton.icon(
+                    onPressed: () => openExercise(context, drill),
+                    icon: const Icon(Icons.play_arrow_rounded),
+                    label: Text('Practise: ${drill.title}'),
+                  ),
+                ],
+              ],
+            ),
+          ),
         ],
       ),
     );

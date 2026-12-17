@@ -1,0 +1,1228 @@
+{
+  "exercises": [
+    {
+      "id": "rs-para-s1-synonyms",
+      "stage": 1,
+      "task": "Reading",
+      "title": "Paraphrase: synonyms and word class",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"Tourist numbers on the island grew steadily after a new airport opened in the north.\"\nWhich words in the passage mean the same as 'a rise in the number of visitors'?",
+          "options": [
+            "a new airport opened",
+            "steadily after",
+            "tourist numbers on the island grew",
+            "in the north"
+          ],
+          "answer": "tourist numbers on the island grew",
+          "explanation": "'a rise in the number of visitors' = 'tourist numbers ... grew': noun 'rise' ↔ verb 'grew', 'visitors' ↔ 'tourist'. The other phrases describe the cause, place or time, not the increase."
+        },
+        {
+          "prompt": "Passage: \"Children who read for pleasure tend to develop a wider vocabulary than those who read only for school.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Children read for pleasure because they already have a wide vocabulary.",
+            "Children who read at school develop a wider vocabulary.",
+            "Schools should encourage children to read for pleasure.",
+            "Reading for enjoyment is linked to knowing more words."
+          ],
+          "answer": "Reading for enjoyment is linked to knowing more words.",
+          "explanation": "'for pleasure' = 'for enjoyment', 'a wider vocabulary' = 'knowing more words', 'tend to' = 'is linked to'. The school option reuses 'school' and 'wider vocabulary' but gives the advantage to the wrong group; the 'because' option reverses cause and effect; the 'should' option adds advice the sentence never gives."
+        },
+        {
+          "prompt": "Passage: \"The museum's decision to waive entry fees led to a dramatic increase in the number of families visiting at weekends.\"\nWhich word fits the gap in the summary?\nSummary: After the museum stopped ______ visitors for entry, many more families came at weekends.",
+          "options": [
+            "warning",
+            "charging",
+            "counting",
+            "welcoming"
+          ],
+          "answer": "charging",
+          "explanation": "'waive entry fees' = 'stopped charging for entry'; 'a dramatic increase in the number of families' = 'many more families'. Nothing in the sentence is about welcoming, counting or warning visitors."
+        },
+        {
+          "prompt": "Passage: \"Many early settlers abandoned their farms because the soil was too poor to support crops.\"\nFind ONE word in the sentence that means 'left permanently'.",
+          "answer": "abandoned",
+          "accept": [
+            "abandoned",
+            "abandon"
+          ],
+          "explanation": "'abandoned' = 'left permanently' (and did not return). Note the second paraphrase: 'too poor to support crops' = 'nothing would grow well'."
+        },
+        {
+          "prompt": "Passage: \"Regular physical activity has been shown to improve concentration among secondary school pupils.\"\nWhich words in the passage mean the same as 'the ability to focus'?",
+          "options": [
+            "concentration",
+            "has been shown",
+            "secondary school pupils",
+            "physical activity"
+          ],
+          "answer": "concentration",
+          "explanation": "'the ability to focus' (a noun phrase) = 'concentration' (one noun). Also: 'regular physical activity' = 'exercising often', 'pupils' = 'students'."
+        },
+        {
+          "prompt": "Passage: \"The bridge was designed to withstand strong earthquakes, but it was never tested under real conditions.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Although the bridge was built to resist earthquakes, its strength was never checked in an actual earthquake.",
+            "The bridge was not designed to survive earthquakes.",
+            "The bridge was damaged by a strong earthquake during testing.",
+            "Engineers tested the bridge under real conditions before it opened."
+          ],
+          "answer": "Although the bridge was built to resist earthquakes, its strength was never checked in an actual earthquake.",
+          "explanation": "'withstand' = 'resist', 'never tested under real conditions' = 'never checked in an actual earthquake'. The 'damaged' option invents an event; 'tested ... under real conditions' copies the passage's words but drops 'never'; 'not designed' contradicts 'designed to withstand'."
+        },
+        {
+          "prompt": "Passage: \"Bees play a vital role in agriculture, as many fruit and vegetable crops depend on them for pollination.\"\nWhich word fits the gap in the summary?\nSummary: Bees are ______ to farming because numerous crops rely on them to be pollinated.",
+          "options": [
+            "unknown",
+            "harmful",
+            "essential",
+            "attracted"
+          ],
+          "answer": "essential",
+          "explanation": "'play a vital role in agriculture' = 'are essential to farming': noun phrase 'vital role' ↔ adjective 'essential', 'agriculture' ↔ 'farming'. Also 'depend on' = 'rely on', 'many' = 'numerous'."
+        },
+        {
+          "prompt": "Passage: \"The invention of the printing press made books far cheaper to produce.\"\nWhich words in the passage mean the same as 'when the printing press was invented'?",
+          "options": [
+            "to produce",
+            "made books",
+            "The invention of the printing press",
+            "far cheaper"
+          ],
+          "answer": "The invention of the printing press",
+          "explanation": "Verb 'was invented' ↔ noun 'invention'. IELTS often changes the word class: the question uses a clause, the passage a noun phrase. 'far cheaper to produce' = 'cost much less to make'."
+        },
+        {
+          "prompt": "Passage: \"Most of the participants found the new teaching method more enjoyable than the traditional one.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "The new teaching method was more traditional than expected.",
+            "All of the participants found the traditional method enjoyable.",
+            "Most participants learned more with the new teaching method.",
+            "The majority of those taking part enjoyed the new way of teaching more than the old one."
+          ],
+          "answer": "The majority of those taking part enjoyed the new way of teaching more than the old one.",
+          "explanation": "'Most of the participants' = 'the majority of those taking part', 'method' = 'way', 'traditional' = 'old'. 'All' changes 'most'; 'learned more' changes enjoyment into learning, which is not stated; the last option reuses 'traditional' with a new meaning."
+        },
+        {
+          "prompt": "Passage: \"Scientists are attempting to identify the genes responsible for the plant's resistance to drought.\"\nFind ONE word in the sentence that means 'trying'.",
+          "answer": "attempting",
+          "accept": [
+            "attempting",
+            "attempt"
+          ],
+          "explanation": "'are attempting to' = 'are trying to'. Other paraphrases here: 'identify' = 'find', 'resistance to drought' = 'ability to survive dry periods'."
+        },
+        {
+          "prompt": "Passage: \"Urban gardens can reduce local temperatures and provide habitats for insects and birds.\"\nWhich word fits the gap in the summary?\nSummary: City gardens help to ______ neighbourhoods and offer a home to wildlife.",
+          "options": [
+            "clean",
+            "heat",
+            "cool",
+            "build"
+          ],
+          "answer": "cool",
+          "explanation": "'reduce local temperatures' (verb + noun) = 'cool neighbourhoods' (one verb). 'urban' = 'city', 'habitats for insects and birds' = 'a home to wildlife'. 'heat' is the opposite; cleaning is not mentioned."
+        },
+        {
+          "prompt": "Passage: \"Ancient Egyptians used papyrus, a reed that grew along the Nile, to make a kind of paper.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "The Nile was named after a kind of reed.",
+            "A plant found beside the Nile was turned into a writing material by the ancient Egyptians.",
+            "The ancient Egyptians grew papyrus along the Nile in order to sell it.",
+            "Paper was first made along the Nile by modern Egyptians."
+          ],
+          "answer": "A plant found beside the Nile was turned into a writing material by the ancient Egyptians.",
+          "explanation": "'a reed' = 'a plant', 'grew along the Nile' = 'found beside the Nile', 'a kind of paper' = 'a writing material'. The other options reuse 'grew', 'Nile' and 'reed' but add selling, 'modern' Egyptians and a name the sentence never mentions."
+        }
+      ]
+    },
+    {
+      "id": "rs-para-s1-numbers",
+      "stage": 1,
+      "task": "Reading",
+      "title": "Paraphrase: numbers and comparisons",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"In the survey, roughly half of the students said they studied late at night.\"\nWhich words in the passage mean the same as 'about 50 per cent'?",
+          "options": [
+            "the students",
+            "roughly half",
+            "late at night",
+            "In the survey"
+          ],
+          "answer": "roughly half",
+          "explanation": "'about 50 per cent' = 'roughly half': a percentage ↔ a fraction, 'about' ↔ 'roughly'. IELTS often gives a figure in one form and the passage in another."
+        },
+        {
+          "prompt": "Passage: \"The population of the town doubled between 1950 and 1980.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "By 1980 the town had twice as many inhabitants as in 1950.",
+            "The town's population rose by 50 per cent between 1950 and 1980.",
+            "In 1980 the population was half what it had been in 1950.",
+            "The town was twice as large in 1950 as in 1980."
+          ],
+          "answer": "By 1980 the town had twice as many inhabitants as in 1950.",
+          "explanation": "'doubled' = 'twice as many', 'population' = 'inhabitants'. A 50 per cent rise is not doubling (that is 100 per cent); the 'half' option and the last option reverse the direction of change."
+        },
+        {
+          "prompt": "Passage: \"Only a small minority of the plant species in the region are found nowhere else.\"\nWhich word fits the gap in the summary?\nSummary: Few of the region's plant species are ______ to it.",
+          "options": [
+            "common",
+            "useful",
+            "visible",
+            "unique"
+          ],
+          "answer": "unique",
+          "explanation": "'found nowhere else' = 'unique to it'; 'only a small minority' = 'few'. 'common' means the opposite, and usefulness or visibility is not mentioned."
+        },
+        {
+          "prompt": "Passage: \"Car ownership in the city has declined slightly over the past decade.\"\nFind ONE word in the sentence that means 'fallen'.",
+          "answer": "declined",
+          "accept": [
+            "declined",
+            "decline"
+          ],
+          "explanation": "'has declined' = 'has fallen'. Also 'slightly' = 'a little', 'the past decade' = 'the last ten years', 'car ownership' = 'the number of people who own cars'."
+        },
+        {
+          "prompt": "Passage: \"Electric bicycles are considerably more expensive than ordinary bicycles, but far cheaper to run than cars.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Cars are cheaper to run than electric bicycles.",
+            "Electric bicycles are cheaper than ordinary bicycles.",
+            "E-bikes cost much more to buy than standard bikes, yet much less to use than cars.",
+            "Electric bicycles cost almost as much as cars."
+          ],
+          "answer": "E-bikes cost much more to buy than standard bikes, yet much less to use than cars.",
+          "explanation": "'considerably more expensive' = 'cost much more', 'ordinary' = 'standard', 'far cheaper to run' = 'much less to use'. The second and third options reverse one of the comparisons; the last compares the price of e-bikes and cars, which the sentence does not do."
+        },
+        {
+          "prompt": "Passage: \"The number of applicants for teaching courses fell to its lowest level in twenty years.\"\nWhich words in the passage mean the same as 'a twenty-year low'?",
+          "options": [
+            "fell to its lowest level in twenty years",
+            "teaching courses",
+            "The number of applicants",
+            "for teaching"
+          ],
+          "answer": "fell to its lowest level in twenty years",
+          "explanation": "'a twenty-year low' (noun phrase) = 'fell to its lowest level in twenty years' (verb phrase). 'applicants' = 'people applying'."
+        },
+        {
+          "prompt": "Passage: \"In the company studied, women now make up almost two in five engineers, compared with fewer than one in ten a generation ago.\"\nWhich word fits the gap in the summary?\nSummary: The ______ of female engineers at the company has risen sharply over one generation.",
+          "options": [
+            "salary",
+            "training",
+            "proportion",
+            "shortage"
+          ],
+          "answer": "proportion",
+          "explanation": "'make up almost two in five' (about 40 per cent) and 'fewer than one in ten' are both proportions, so the summary's 'proportion ... has risen' paraphrases the change from under 10 per cent to almost 40 per cent. Pay, training and shortages are not mentioned."
+        },
+        {
+          "prompt": "Passage: \"Fewer than one in four households in the village had access to clean water in 1990.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "In 1990 less than 25 per cent of the village's homes could obtain clean water.",
+            "In 1990 the village had four sources of clean water.",
+            "Most households in the village had clean water in 1990.",
+            "In 1990 one in four households in the village had no clean water."
+          ],
+          "answer": "In 1990 less than 25 per cent of the village's homes could obtain clean water.",
+          "explanation": "'fewer than one in four' = 'less than 25 per cent', 'households' = 'homes', 'had access to' = 'could obtain'. The 'no clean water' option is a trap: it says 25 per cent lacked water, but in fact more than 75 per cent did. 'Most households had clean water' contradicts the sentence."
+        },
+        {
+          "prompt": "Passage: \"The new reactor produces roughly twice as much energy as its predecessor.\"\nFind ONE word in the sentence that means 'approximately'.",
+          "answer": "roughly",
+          "accept": [
+            "roughly"
+          ],
+          "explanation": "'roughly' = 'approximately' / 'about'. Also: 'twice as much' = 'double', 'its predecessor' = 'the earlier model'."
+        },
+        {
+          "prompt": "Passage: \"Sales of printed newspapers have fallen sharply, while the readership of online news has more than tripled.\"\nWhich words in the passage mean the same as 'the number of people reading news on the internet'?",
+          "options": [
+            "fallen sharply",
+            "the readership of online news",
+            "sales of printed newspapers",
+            "more than tripled"
+          ],
+          "answer": "the readership of online news",
+          "explanation": "'the number of people reading' = 'readership' (one noun), 'on the internet' = 'online'. 'Sales of printed newspapers' is about paper copies, not internet readers."
+        },
+        {
+          "prompt": "Passage: \"The new train line has cut the journey time between the two cities from three hours to ninety minutes.\"\nWhich word fits the gap in the summary?\nSummary: Thanks to the new line, travelling between the cities now takes ______ as long as before.",
+          "options": [
+            "twice",
+            "a third",
+            "half",
+            "three times"
+          ],
+          "answer": "half",
+          "explanation": "Ninety minutes is half of three hours, so 'cut ... from three hours to ninety minutes' = 'takes half as long'. 'A third' would be one hour; 'twice' and 'three times' mean longer, not shorter."
+        },
+        {
+          "prompt": "Passage: \"In the region studied, the average age at which people first marry rose steadily over the period, from the early twenties to the late twenties.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Most people in the region married in their early twenties throughout the period.",
+            "People in the region gradually began to marry later in life.",
+            "The average age of the region's population rose steadily.",
+            "The number of marriages in the region rose steadily."
+          ],
+          "answer": "People in the region gradually began to marry later in life.",
+          "explanation": "'the average age at which people first marry rose steadily' = 'people gradually began to marry later'. The last two options copy 'rose steadily' and 'average age' but change what rose (the number of marriages, the age of the whole population) — a typical word-matching trap."
+        }
+      ]
+    },
+    {
+      "id": "rs-para-s1-cause",
+      "stage": 1,
+      "task": "Reading",
+      "title": "Paraphrase: cause and effect",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"Heavy rainfall in the hills caused the river to flood the town below.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "The town was flooded as a result of heavy rain in the hills.",
+            "The flood in the town caused heavy rainfall in the hills.",
+            "Heavy rain fell in the town, but the river did not flood.",
+            "The river flooded the hills after heavy rainfall in the town."
+          ],
+          "answer": "The town was flooded as a result of heavy rain in the hills.",
+          "explanation": "'X caused Y' = 'Y happened as a result of X' (active ↔ passive). The second option reverses cause and effect; the other two use the same words but swap the places or deny the flood."
+        },
+        {
+          "prompt": "Passage: \"Owing to a shortage of skilled workers, the construction of the new hospital was delayed by two years.\"\nWhich words in the passage mean the same as 'because there were not enough trained staff'?",
+          "options": [
+            "the new hospital",
+            "was delayed by two years",
+            "the construction of the new hospital",
+            "Owing to a shortage of skilled workers"
+          ],
+          "answer": "Owing to a shortage of skilled workers",
+          "explanation": "'because' = 'owing to', 'not enough' = 'a shortage of' (clause ↔ noun), 'trained staff' = 'skilled workers'. The delay is the effect, not the cause."
+        },
+        {
+          "prompt": "Passage: \"Deforestation leads to soil erosion, since tree roots no longer hold the earth in place.\"\nWhich word fits the gap in the summary?\nSummary: When forests are cleared, soil is washed away because there are no roots to ______ it.",
+          "options": [
+            "cover",
+            "anchor",
+            "feed",
+            "heat"
+          ],
+          "answer": "anchor",
+          "explanation": "'hold the earth in place' = 'anchor it'. Note the word-class change: noun 'deforestation' ↔ clause 'forests are cleared', noun 'erosion' ↔ 'soil is washed away'. Roots do not feed, heat or cover the soil here."
+        },
+        {
+          "prompt": "Passage: \"The spread of smartphones has triggered a sharp decline in sales of digital cameras.\"\nFind ONE word in the sentence that means 'caused to start suddenly'.",
+          "answer": "triggered",
+          "accept": [
+            "triggered",
+            "trigger"
+          ],
+          "explanation": "'triggered' = 'caused something to start suddenly'. It is a cause–effect verb like 'led to', 'brought about' and 'resulted in'. 'a sharp decline in sales' = 'sales fell steeply'."
+        },
+        {
+          "prompt": "Passage: \"Students who slept less than six hours before the exam tended to perform worse than their classmates.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Classmates who slept more than six hours all passed the exam.",
+            "A lack of sleep before the exam was associated with lower scores.",
+            "Students slept less than six hours because the exam was difficult.",
+            "Students who performed badly in the exam slept less afterwards."
+          ],
+          "answer": "A lack of sleep before the exam was associated with lower scores.",
+          "explanation": "'slept less than six hours' = 'a lack of sleep', 'tended to perform worse' = 'was associated with lower scores'. The second option reverses the order of events; the third invents a cause; 'all passed' is far stronger than 'tended to'."
+        },
+        {
+          "prompt": "Passage: \"The decline of the local fishing industry was largely the result of overfishing by large foreign fleets.\"\nWhich words in the passage mean the same as 'mainly caused by'?",
+          "options": [
+            "largely the result of",
+            "the local fishing industry",
+            "The decline of",
+            "large foreign fleets"
+          ],
+          "answer": "largely the result of",
+          "explanation": "'mainly' = 'largely', 'caused by' = 'the result of'. Recognise cause–effect language in both directions: 'X caused Y' = 'Y was the result of X'."
+        },
+        {
+          "prompt": "Passage: \"Because the glass was cooled too quickly, tiny cracks formed on its surface.\"\nWhich word fits the gap in the summary?\nSummary: Rapid cooling ______ small cracks to appear in the glass.",
+          "options": [
+            "stopped",
+            "delayed",
+            "caused",
+            "prevented"
+          ],
+          "answer": "caused",
+          "explanation": "Clause 'because the glass was cooled too quickly' ↔ noun phrase 'rapid cooling' as the subject; 'tiny cracks formed' = 'caused small cracks to appear'. The cracks did form, so 'prevented', 'stopped' and 'delayed' are wrong."
+        },
+        {
+          "prompt": "Passage: \"The introduction of a congestion charge has reduced traffic in the city centre, although air quality has improved only slightly.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Since drivers have had to pay to enter the city centre, there are fewer vehicles there, but the air is only a little cleaner.",
+            "Air quality in the city centre has improved dramatically because of the congestion charge.",
+            "Traffic has increased in the city centre despite the congestion charge.",
+            "The congestion charge was introduced because air quality had improved."
+          ],
+          "answer": "Since drivers have had to pay to enter the city centre, there are fewer vehicles there, but the air is only a little cleaner.",
+          "explanation": "'introduction of a congestion charge' = 'drivers have had to pay', 'reduced traffic' = 'fewer vehicles', 'improved only slightly' = 'only a little cleaner'. 'Dramatically' contradicts 'only slightly'; 'increased' contradicts 'reduced'; the last option reverses cause and effect."
+        },
+        {
+          "prompt": "Passage: \"Poor diet is a major contributor to heart disease in later life.\"\nFind ONE word in the sentence that means 'something that helps to cause'.",
+          "answer": "contributor",
+          "accept": [
+            "contributor",
+            "contributors"
+          ],
+          "explanation": "'a major contributor to' = 'one of the main causes of'. 'in later life' = 'in old age'."
+        },
+        {
+          "prompt": "Passage: \"As a consequence of the drought, wheat prices rose by almost a third.\"\nWhich words in the passage mean the same as 'because there had been no rain for a long time'?",
+          "options": [
+            "rose by almost a third",
+            "As a consequence of the drought",
+            "wheat prices",
+            "almost a third"
+          ],
+          "answer": "As a consequence of the drought",
+          "explanation": "'because' = 'as a consequence of', 'no rain for a long time' = 'drought' (a whole clause ↔ one noun). The price rise is the effect."
+        },
+        {
+          "prompt": "Passage: \"The bacteria became resistant to the drug, so doctors had to find alternative treatments.\"\nWhich word fits the gap in the summary?\nSummary: The drug stopped working against the bacteria, ______ doctors to look for other treatments.",
+          "options": [
+            "allowing",
+            "preventing",
+            "forcing",
+            "helping"
+          ],
+          "answer": "forcing",
+          "explanation": "'had to' = 'were forced to', so 'forcing doctors to look for' is the paraphrase. 'became resistant to the drug' = 'the drug stopped working'; 'alternative' = 'other'. 'Allowing' means permission, not necessity."
+        },
+        {
+          "prompt": "Passage: \"The invention of refrigeration allowed food to be transported over long distances without spoiling.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Thanks to refrigeration, food could be carried far without going bad.",
+            "Refrigeration made food spoil more quickly on long journeys.",
+            "Food transported over long distances was used to invent refrigeration.",
+            "Refrigeration was invented because food spoiled on long journeys."
+          ],
+          "answer": "Thanks to refrigeration, food could be carried far without going bad.",
+          "explanation": "'allowed' = 'thanks to', 'transported over long distances' = 'carried far', 'spoiling' = 'going bad'. The second option invents a reason for the invention (not stated); the others reverse or contradict the effect."
+        }
+      ]
+    },
+    {
+      "id": "rs-para-s2-summary",
+      "stage": 2,
+      "task": "Reading",
+      "title": "Paraphrase: matching a summary",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"Although the theory was initially dismissed by most geologists, it gained widespread acceptance once new evidence emerged from the ocean floor.\"\nWhich word fits the gap in the summary?\nSummary: The theory was at first ______ by the scientific community but was later accepted.",
+          "options": [
+            "proposed",
+            "praised",
+            "tested",
+            "rejected"
+          ],
+          "answer": "rejected",
+          "explanation": "'initially dismissed' = 'at first rejected', 'most geologists' = 'the scientific community', 'gained widespread acceptance' = 'was later accepted'. 'Praised' is the opposite; 'proposed' and 'tested' miss the contrast signalled by 'but'."
+        },
+        {
+          "prompt": "Passage: \"Infants appear to recognise their mother's voice within days of birth, which suggests that some learning takes place in the womb.\"\nWhich word fits the gap in the summary?\nSummary: The fact that newborns quickly identify their mother's voice implies that learning may begin ______ birth.",
+          "options": [
+            "without",
+            "at",
+            "after",
+            "before"
+          ],
+          "answer": "before",
+          "explanation": "'in the womb' = 'before birth'. Also 'infants' = 'newborns', 'recognise' = 'identify', 'suggests' = 'implies', and 'some learning takes place' = 'learning may begin'. 'After' is the word-matching trap from 'within days of birth'."
+        },
+        {
+          "prompt": "Passage: \"The city's population has grown far more rapidly than its public transport network, leaving many commuters reliant on private cars.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Public transport has expanded faster than the city's population.",
+            "Because transport provision has not kept pace with population growth, numerous commuters depend on cars.",
+            "The city's network of private car parks has grown rapidly.",
+            "Many commuters prefer private cars to public transport."
+          ],
+          "answer": "Because transport provision has not kept pace with population growth, numerous commuters depend on cars.",
+          "explanation": "'grown far more rapidly than its public transport network' = 'transport has not kept pace with population growth'; 'reliant on' = 'depend on'. 'Prefer' changes necessity into choice; the second option reverses the comparison; the last one reuses 'grown rapidly' for something not mentioned."
+        },
+        {
+          "prompt": "Passage: \"The archaeologists concluded that the settlement had been abandoned suddenly, as cooking pots were found still containing food.\"\nWhich words in the passage mean the same as 'deserted without warning'?",
+          "options": [
+            "the archaeologists concluded",
+            "cooking pots were found",
+            "still containing food",
+            "abandoned suddenly"
+          ],
+          "answer": "abandoned suddenly",
+          "explanation": "'deserted' = 'abandoned', 'without warning' = 'suddenly'. The cooking pots are the evidence for the conclusion, not the conclusion itself."
+        },
+        {
+          "prompt": "Passage: \"Critics argue that standardised testing narrows the curriculum, because teachers devote more time to exam preparation than to broader learning.\"\nWhich word fits the gap in the summary?\nSummary: Opponents claim that standardised tests cause teachers to ______ subjects and skills that are not examined.",
+          "options": [
+            "assess",
+            "neglect",
+            "enjoy",
+            "prioritise"
+          ],
+          "answer": "neglect",
+          "explanation": "'narrows the curriculum' and 'devote more time to exam preparation than to broader learning' = teachers 'neglect' what is not examined. 'Critics argue' = 'opponents claim'. 'Prioritise' is the opposite: they prioritise exam content."
+        },
+        {
+          "prompt": "Passage: \"The drug proved effective in laboratory trials, but its side effects made it unsuitable for widespread use.\"\nFind ONE word in the sentence that means 'not appropriate'.",
+          "answer": "unsuitable",
+          "accept": [
+            "unsuitable"
+          ],
+          "explanation": "'unsuitable for widespread use' = 'not appropriate for general use'. Also 'proved effective' = 'worked', 'laboratory trials' = 'tests in the lab'."
+        },
+        {
+          "prompt": "Passage: \"Few historians now accept the view that the empire collapsed solely because of foreign invasion.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Most historians believe that foreign invasion played no part in the empire's collapse.",
+            "Historians now accept that the empire collapsed because of foreign invasion.",
+            "Few historians have studied the collapse of the empire.",
+            "Most historians today believe that the fall of the empire had more than one cause."
+          ],
+          "answer": "Most historians today believe that the fall of the empire had more than one cause.",
+          "explanation": "'Few accept that it collapsed solely because of invasion' = most think there was 'more than one cause'. 'Played no part' goes too far — invasion may still be one cause; the third option copies the words but drops 'few' and 'solely'; the last changes 'accept' into 'have studied'."
+        },
+        {
+          "prompt": "Passage: \"Volunteers who kept a daily gratitude journal reported feeling more optimistic after eight weeks than those who did not.\"\nWhich word fits the gap in the summary?\nSummary: Recording things they were thankful for each day appeared to make participants more ______ about the future.",
+          "options": [
+            "informed",
+            "hopeful",
+            "grateful",
+            "anxious"
+          ],
+          "answer": "hopeful",
+          "explanation": "'optimistic' = 'hopeful about the future'; 'kept a daily gratitude journal' = 'recording things they were thankful for each day'. 'Grateful' is the word-matching trap: it echoes 'gratitude', but the result reported was optimism."
+        },
+        {
+          "prompt": "Passage: \"Many coastal wetlands have been drained to make way for housing and farmland.\"\nWhich words in the passage mean the same as 'to create space for'?",
+          "options": [
+            "coastal wetlands",
+            "have been drained",
+            "housing and farmland",
+            "to make way for"
+          ],
+          "answer": "to make way for",
+          "explanation": "'to make way for' = 'to create space for'. Also 'drained' = 'the water was removed', 'coastal wetlands' = 'marshes near the sea'."
+        },
+        {
+          "prompt": "Passage: \"The committee postponed its decision until further data became available.\"\nFind ONE word in the sentence that means 'delayed until a later time'.",
+          "answer": "postponed",
+          "accept": [
+            "postponed",
+            "postpone"
+          ],
+          "explanation": "'postponed' = 'delayed until later'. 'further data' = 'more information', 'became available' = 'could be obtained'."
+        },
+        {
+          "prompt": "Passage: \"Unlike earlier models, the latest wind turbines can generate electricity even when wind speeds are relatively low.\"\nWhich word fits the gap in the summary?\nSummary: A key ______ of modern turbines is that they still produce power in light winds.",
+          "options": [
+            "drawback",
+            "advantage",
+            "component",
+            "cost"
+          ],
+          "answer": "advantage",
+          "explanation": "'Unlike earlier models ... can' signals an improvement, so the summary needs 'advantage'. 'latest' = 'modern', 'generate electricity' = 'produce power', 'wind speeds are relatively low' = 'light winds'."
+        },
+        {
+          "prompt": "Passage: \"Children raised in bilingual homes do not necessarily learn to speak later than other children, contrary to a common belief.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Children raised in bilingual homes learn to speak later than other children.",
+            "Children in bilingual homes always learn to speak earlier than other children.",
+            "It is commonly believed that bilingual children learn to speak earlier.",
+            "Contrary to popular opinion, growing up with two languages does not inevitably delay a child's speech."
+          ],
+          "answer": "Contrary to popular opinion, growing up with two languages does not inevitably delay a child's speech.",
+          "explanation": "'not necessarily' = 'not inevitably', 'raised in bilingual homes' = 'growing up with two languages', 'a common belief' = 'popular opinion'. The last option copies the passage but drops 'not necessarily'; 'always ... earlier' is too strong; the common belief is that they speak later, not earlier."
+        }
+      ]
+    },
+    {
+      "id": "rs-para-s2-passive",
+      "stage": 2,
+      "task": "Reading",
+      "title": "Paraphrase: active and passive, who does what",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"The vaccine was developed by a small team of researchers working with very limited funding.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "A small research team with little money created the vaccine.",
+            "A small team of researchers was given funding to test an existing vaccine.",
+            "The researchers developed the vaccine in order to obtain more funding.",
+            "A large team received generous funding to develop the vaccine."
+          ],
+          "answer": "A small research team with little money created the vaccine.",
+          "explanation": "Passive 'was developed by a small team' ↔ active 'a small research team created'; 'very limited funding' = 'little money'. The other options change the task (testing), the size and funding of the team, or add a purpose that is not stated."
+        },
+        {
+          "prompt": "Passage: \"Thousands of documents were destroyed when fire swept through the archive in the nineteenth century.\"\nWhich words in the passage mean the same as 'a blaze spread rapidly across the building where records were kept'?",
+          "options": [
+            "in the nineteenth century",
+            "fire swept through the archive",
+            "were destroyed when",
+            "Thousands of documents were destroyed"
+          ],
+          "answer": "fire swept through the archive",
+          "explanation": "'a blaze' = 'fire', 'spread rapidly across' = 'swept through', 'the building where records were kept' = 'the archive'. The destruction of documents is the result, not the fire's movement."
+        },
+        {
+          "prompt": "Passage: \"Traditional crafts are being kept alive by a new generation of artisans who sell their work online.\"\nWhich word fits the gap in the summary?\nSummary: Young craftspeople who use the internet are ______ traditional crafts.",
+          "options": [
+            "preserving",
+            "abandoning",
+            "replacing",
+            "inventing"
+          ],
+          "answer": "preserving",
+          "explanation": "Passive 'crafts are being kept alive by artisans' ↔ active 'craftspeople are preserving crafts'. 'a new generation' = 'young', 'online' = 'use the internet'. The crafts are traditional, so they are not being invented or replaced."
+        },
+        {
+          "prompt": "Passage: \"The species was assumed to be extinct until a small population was discovered in a remote valley.\"\nFind ONE word in the sentence that means 'no longer existing'.",
+          "answer": "extinct",
+          "accept": [
+            "extinct"
+          ],
+          "explanation": "'extinct' = 'no longer existing'. 'was assumed to be' = 'people thought it was' (passive reporting verb), 'remote' = 'isolated', 'discovered' = 'found'."
+        },
+        {
+          "prompt": "Passage: \"Farmers in the region have been encouraged by the government to plant drought-resistant crops.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "The authorities have urged local farmers to grow crops that can survive dry conditions.",
+            "The government has planted drought-resistant crops in the region.",
+            "Farmers have been forced by law to stop growing crops during droughts.",
+            "Farmers in the region have encouraged the government to plant drought-resistant crops."
+          ],
+          "answer": "The authorities have urged local farmers to grow crops that can survive dry conditions.",
+          "explanation": "Passive 'farmers have been encouraged by the government' ↔ active 'the authorities have urged farmers'; 'drought-resistant' = 'can survive dry conditions'. The second option swaps who encourages whom; the third changes who plants; 'forced by law' is much stronger than 'encouraged'."
+        },
+        {
+          "prompt": "Passage: \"It is widely believed among economists that the policy contributed to rising inflation.\"\nWhich words in the passage mean the same as 'many experts think'?",
+          "options": [
+            "contributed to",
+            "rising inflation",
+            "the policy contributed",
+            "It is widely believed among economists"
+          ],
+          "answer": "It is widely believed among economists",
+          "explanation": "Impersonal passive 'it is widely believed among economists' = active 'many experts think'. Watch for this pattern: 'it is thought / said / claimed that' reports what people believe, not a proven fact."
+        },
+        {
+          "prompt": "Passage: \"Patients' recovery times were significantly shortened by the use of the new surgical technique.\"\nWhich word fits the gap in the summary?\nSummary: The new technique enabled patients to recover much more ______.",
+          "options": [
+            "completely",
+            "slowly",
+            "quickly",
+            "safely"
+          ],
+          "answer": "quickly",
+          "explanation": "Passive noun phrase 'recovery times were significantly shortened' ↔ active verb + adverb 'recover much more quickly'. 'Completely' and 'safely' may sound positive but the sentence is only about time."
+        },
+        {
+          "prompt": "Passage: \"Bird migration routes have been mapped in detail thanks to tiny tracking devices attached to the birds.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "The migration routes of birds have been shown in detailed maps for centuries.",
+            "Small trackers fitted to birds have allowed scientists to record their migration paths precisely.",
+            "Birds use tiny devices to map their own migration routes.",
+            "Tracking devices have changed the routes that birds take when they migrate."
+          ],
+          "answer": "Small trackers fitted to birds have allowed scientists to record their migration paths precisely.",
+          "explanation": "Passive 'routes have been mapped in detail thanks to devices' ↔ active 'trackers have allowed scientists to record paths precisely'; 'attached to' = 'fitted to'. The birds are not the ones mapping, the devices record rather than change the routes, and 'for centuries' contradicts modern tracking technology."
+        },
+        {
+          "prompt": "Passage: \"The manuscript, which had been lost for centuries, was eventually identified by a librarian sorting through a private collection.\"\nWhich words in the passage mean the same as 'missing for hundreds of years'?",
+          "options": [
+            "a private collection",
+            "a librarian",
+            "which had been lost for centuries",
+            "was eventually identified"
+          ],
+          "answer": "which had been lost for centuries",
+          "explanation": "'missing' = 'lost', 'for hundreds of years' = 'for centuries'. 'was eventually identified' paraphrases a different idea: 'was finally recognised'."
+        },
+        {
+          "prompt": "Passage: \"Much of the city's architecture was influenced by styles imported from abroad.\"\nFind ONE word in the sentence that means 'brought in from another country'.",
+          "answer": "imported",
+          "accept": [
+            "imported",
+            "import"
+          ],
+          "explanation": "'imported from abroad' = 'brought in from other countries'. Passive 'was influenced by foreign styles' ↔ active 'foreign styles shaped the city's architecture'."
+        },
+        {
+          "prompt": "Passage: \"Noise from shipping is thought to interfere with the way whales communicate.\"\nWhich word fits the gap in the summary?\nSummary: Scientists suspect that whale communication is ______ by noise from ships.",
+          "options": [
+            "recorded",
+            "caused",
+            "disrupted",
+            "improved"
+          ],
+          "answer": "disrupted",
+          "explanation": "Active 'noise interferes with the way whales communicate' ↔ passive 'whale communication is disrupted by noise'; 'is thought to' = 'scientists suspect'. 'Improved' is the opposite and 'recorded' or 'caused' change the meaning."
+        },
+        {
+          "prompt": "Passage: \"The rules were relaxed after complaints were received from small businesses.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Small businesses relaxed the rules after receiving complaints.",
+            "Small businesses received complaints because the rules were relaxed.",
+            "Small firms complained, and as a result the regulations were made less strict.",
+            "The rules were made stricter after small businesses complained."
+          ],
+          "answer": "Small firms complained, and as a result the regulations were made less strict.",
+          "explanation": "Passive 'complaints were received from small businesses' ↔ active 'small firms complained'; 'relaxed' = 'made less strict'. The second and last options swap who complained and who acted; 'stricter' is the opposite of 'relaxed'."
+        }
+      ]
+    },
+    {
+      "id": "rs-para-s2-hedging",
+      "stage": 2,
+      "task": "Reading",
+      "title": "Paraphrase: certainty, frequency and quantity",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"The findings suggest that moderate exercise may reduce the risk of depression.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "According to the results, moderate physical activity could lower the chance of developing depression.",
+            "Moderate exercise increases the risk of depression.",
+            "The findings prove that exercise cures depression.",
+            "People with depression rarely take moderate exercise."
+          ],
+          "answer": "According to the results, moderate physical activity could lower the chance of developing depression.",
+          "explanation": "'suggest ... may' (tentative) = 'could'; 'reduce the risk' = 'lower the chance'. 'Prove' and 'cures' are far too certain; 'increases' is the opposite; the last option reverses the relationship and adds a frequency."
+        },
+        {
+          "prompt": "Passage: \"Such storms occur only rarely in this part of the world.\"\nWhich words in the passage mean the same as 'are uncommon'?",
+          "options": [
+            "in this part",
+            "occur only rarely",
+            "this part of the world",
+            "Such storms"
+          ],
+          "answer": "occur only rarely",
+          "explanation": "'are uncommon' (adjective) = 'occur only rarely' (verb + adverb). Frequency words are often paraphrased: rarely = seldom = infrequent = uncommon."
+        },
+        {
+          "prompt": "Passage: \"Virtually all of the respondents agreed that the scheme had been worthwhile.\"\nWhich word fits the gap in the summary?\nSummary: The scheme was considered valuable by ______ everyone who took part in the survey.",
+          "options": [
+            "not",
+            "almost",
+            "only",
+            "hardly"
+          ],
+          "answer": "almost",
+          "explanation": "'virtually all' = 'almost everyone'; 'worthwhile' = 'valuable'; 'respondents' = 'everyone who took part in the survey'. 'Hardly everyone' and 'not everyone' change the meaning to a much smaller number."
+        },
+        {
+          "prompt": "Passage: \"It is conceivable that life once existed on Mars, but there is no firm evidence of this.\"\nFind ONE word in the sentence that means 'possible (could be imagined as true)'.",
+          "answer": "conceivable",
+          "accept": [
+            "conceivable"
+          ],
+          "explanation": "'It is conceivable that' = 'it is possible that'. 'no firm evidence' = 'nothing proves it'. A sentence like this is a common source of NOT GIVEN or FALSE answers if a statement says life 'did' exist."
+        },
+        {
+          "prompt": "Passage: \"The majority of the town's residents work in tourism, although a significant minority are employed in agriculture.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Most local people have jobs in tourism, but a considerable number work in farming.",
+            "A significant minority of tourists visit the town's farms.",
+            "Most residents work in agriculture, while some work in tourism.",
+            "Tourism and agriculture employ equal numbers of residents."
+          ],
+          "answer": "Most local people have jobs in tourism, but a considerable number work in farming.",
+          "explanation": "'the majority' = 'most', 'a significant minority' = 'a considerable number' (but fewer than half), 'agriculture' = 'farming'. 'Equal numbers' contradicts majority/minority; the third option swaps the two sectors; the last turns residents into tourists."
+        },
+        {
+          "prompt": "Passage: \"The link between screen time and poor sleep is by no means proven, although several studies point in that direction.\"\nWhich words in the passage mean the same as 'certainly not established'?",
+          "options": [
+            "point in that direction",
+            "by no means proven",
+            "several studies",
+            "screen time and poor sleep"
+          ],
+          "answer": "by no means proven",
+          "explanation": "'certainly not' = 'by no means', 'established' = 'proven'. 'point in that direction' means the studies suggest a link, which is weaker than proof."
+        },
+        {
+          "prompt": "Passage: \"Earthquakes of this magnitude strike the region roughly once a century.\"\nWhich word fits the gap in the summary?\nSummary: Such powerful earthquakes are ______ in the region, happening about every hundred years.",
+          "options": [
+            "common",
+            "infrequent",
+            "unknown",
+            "recent"
+          ],
+          "answer": "infrequent",
+          "explanation": "'roughly once a century' = 'about every hundred years', which means they are 'infrequent'. 'of this magnitude' = 'such powerful'. 'Common' is the opposite; 'unknown' contradicts 'strike the region'."
+        },
+        {
+          "prompt": "Passage: \"Not every species of bat relies on echolocation to find food.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Every species of bat relies on echolocation.",
+            "No species of bat uses echolocation to find food.",
+            "Bats rely on echolocation only when food is scarce.",
+            "Some types of bat locate their food without using echolocation."
+          ],
+          "answer": "Some types of bat locate their food without using echolocation.",
+          "explanation": "'Not every species ... relies on' = 'some types ... without using'. 'No species' is far too strong (not every ≠ none); 'every species' is the opposite; scarcity of food is not mentioned."
+        },
+        {
+          "prompt": "Passage: \"The results were broadly consistent with earlier research, with only minor differences.\"\nFind ONE word in the sentence that means 'generally / on the whole'.",
+          "answer": "broadly",
+          "accept": [
+            "broadly"
+          ],
+          "explanation": "'broadly consistent with' = 'generally in agreement with'. 'earlier research' = 'previous studies', 'minor differences' = 'small variations'."
+        },
+        {
+          "prompt": "Passage: \"Language loss is seldom the result of a single event; it usually unfolds over several generations.\"\nWhich words in the passage mean the same as 'develops gradually'?",
+          "options": [
+            "Language loss",
+            "unfolds over several generations",
+            "seldom the result",
+            "a single event"
+          ],
+          "answer": "unfolds over several generations",
+          "explanation": "'develops gradually' = 'unfolds over several generations'. 'seldom the result of a single event' = 'rarely happens suddenly', which is a different, negative way of expressing the same idea."
+        },
+        {
+          "prompt": "Passage: \"Researchers remain divided over whether the decline in bee populations is primarily due to pesticides.\"\nWhich word fits the gap in the summary?\nSummary: There is no ______ among scientists about the main cause of falling bee numbers.",
+          "options": [
+            "evidence",
+            "disagreement",
+            "research",
+            "consensus"
+          ],
+          "answer": "consensus",
+          "explanation": "'remain divided' = 'there is no consensus'; 'primarily due to' = 'the main cause'; 'decline in bee populations' = 'falling bee numbers'. 'No disagreement' would mean they agree — the opposite; the sentence says nothing about a lack of evidence or research."
+        },
+        {
+          "prompt": "Passage: \"Cases of the disease, once common throughout the country, are now confined to a few isolated areas.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "The disease was once found only in isolated areas.",
+            "The disease is now common in a few isolated areas and is spreading throughout the country.",
+            "The disease has disappeared entirely from the country.",
+            "The disease used to be widespread nationally but is now limited to a small number of remote places."
+          ],
+          "answer": "The disease used to be widespread nationally but is now limited to a small number of remote places.",
+          "explanation": "'once common throughout the country' = 'used to be widespread nationally', 'confined to' = 'limited to', 'isolated' = 'remote'. 'Spreading' contradicts 'confined'; 'disappeared entirely' ignores the few remaining areas; the last option moves 'isolated areas' into the past."
+        }
+      ]
+    },
+    {
+      "id": "rs-para-s3-abstract",
+      "stage": 3,
+      "task": "Reading",
+      "title": "Paraphrase: abstract nouns and word class",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"The proliferation of low-cost sensors has transformed the way in which ecologists monitor remote habitats.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Ecologists have transformed remote habitats by installing low-cost sensors.",
+            "Because inexpensive sensors have become so widespread, ecologists now track distant environments very differently.",
+            "Low-cost sensors have made remote habitats easier for tourists to visit.",
+            "The cost of sensors has risen as ecologists monitor more remote habitats."
+          ],
+          "answer": "Because inexpensive sensors have become so widespread, ecologists now track distant environments very differently.",
+          "explanation": "Noun 'proliferation' ↔ clause 'have become so widespread'; 'transformed the way ... monitor' = 'track ... very differently'; 'remote habitats' = 'distant environments'. The second option changes what was transformed (the habitats, not the method); the others invent a price rise and tourists."
+        },
+        {
+          "prompt": "Passage: \"The reluctance of farmers to adopt the new irrigation system stemmed largely from its high initial cost.\"\nWhich words in the passage mean the same as 'farmers were unwilling to'?",
+          "options": [
+            "The reluctance of farmers to",
+            "stemmed largely from",
+            "adopt the new irrigation system",
+            "its high initial cost"
+          ],
+          "answer": "The reluctance of farmers to",
+          "explanation": "Adjective 'unwilling' ↔ abstract noun 'reluctance'. Also 'stemmed largely from' = 'was mainly caused by', 'high initial cost' = 'expensive to set up'."
+        },
+        {
+          "prompt": "Passage: \"Whether the reforms will endure depends less on their design than on the willingness of future governments to fund them.\"\nWhich word fits the gap in the summary?\nSummary: The ______ of the reforms will be determined mainly by continued financial support rather than by how well they were designed.",
+          "options": [
+            "popularity",
+            "origin",
+            "purpose",
+            "survival"
+          ],
+          "answer": "survival",
+          "explanation": "Verb 'endure' ↔ noun 'survival'; 'depends less on X than on Y' = 'determined mainly by Y rather than X'; 'willingness ... to fund them' = 'continued financial support'. Popularity, purpose and origin are not discussed."
+        },
+        {
+          "prompt": "Passage: \"The scarcity of written records makes it difficult to reconstruct daily life in the period.\"\nFind ONE word in the sentence that means 'the fact that there are very few'.",
+          "answer": "scarcity",
+          "accept": [
+            "scarcity"
+          ],
+          "explanation": "'the scarcity of written records' (abstract noun) = 'there are very few written records' (clause). 'reconstruct daily life' = 'understand how ordinary people lived'."
+        },
+        {
+          "prompt": "Passage: \"The persistence of the myth, despite repeated scientific refutation, says much about how readily people accept appealing stories.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Scientists have repeatedly accepted the myth because it is an appealing story.",
+            "People readily accept scientific refutations when they are presented appealingly.",
+            "The myth has persisted because it has never been scientifically tested.",
+            "That the myth has survived even after being disproved many times reveals how easily people believe attractive narratives."
+          ],
+          "answer": "That the myth has survived even after being disproved many times reveals how easily people believe attractive narratives.",
+          "explanation": "Noun 'persistence' ↔ clause 'the myth has survived'; noun 'refutation' ↔ passive verb 'being disproved'; 'readily' = 'easily', 'appealing stories' = 'attractive narratives'. The second option makes scientists the believers; 'never tested' contradicts 'repeated refutation'; the last reverses what people accept."
+        },
+        {
+          "prompt": "Passage: \"The emergence of agriculture brought about a marked shift in the size and structure of human communities.\"\nWhich words in the passage mean the same as 'when farming first appeared'?",
+          "options": [
+            "the size and structure",
+            "human communities",
+            "The emergence of agriculture",
+            "brought about a marked shift"
+          ],
+          "answer": "The emergence of agriculture",
+          "explanation": "Clause 'when farming first appeared' ↔ noun phrase 'the emergence of agriculture'. 'brought about a marked shift' = 'caused a clear change' is the effect."
+        },
+        {
+          "prompt": "Passage: \"Initial optimism about the technology gave way to scepticism as its limitations became apparent.\"\nWhich word fits the gap in the summary?\nSummary: Early ______ about the technology faded once its shortcomings were recognised.",
+          "options": [
+            "investment",
+            "doubts",
+            "enthusiasm",
+            "research"
+          ],
+          "answer": "enthusiasm",
+          "explanation": "'Initial optimism' = 'early enthusiasm'; 'gave way to scepticism' = 'faded'; 'limitations became apparent' = 'shortcomings were recognised'. 'Doubts' is the trap: scepticism is what replaced the early feeling, it did not fade."
+        },
+        {
+          "prompt": "Passage: \"Rising sea temperatures have been accompanied by a northward shift in the distribution of several fish species.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "As the ocean has warmed, a number of fish species have come to be found further north.",
+            "Rising sea temperatures have reduced the number of fish species in the north.",
+            "Fish species that once lived in the north have moved south as the sea warmed.",
+            "Several fish species have caused sea temperatures to rise in the north."
+          ],
+          "answer": "As the ocean has warmed, a number of fish species have come to be found further north.",
+          "explanation": "'Rising sea temperatures' = 'the ocean has warmed'; abstract 'a northward shift in the distribution' ↔ 'have come to be found further north'. The second option reverses cause and effect; the third invents a fall in numbers; the last reverses the direction."
+        },
+        {
+          "prompt": "Passage: \"The novelty of the approach lies in its reliance on volunteers rather than trained staff.\"\nFind ONE word in the sentence that means 'dependence'.",
+          "answer": "reliance",
+          "accept": [
+            "reliance"
+          ],
+          "explanation": "'reliance on' = 'dependence on'. 'The novelty of the approach lies in' = 'what is new about the method is'."
+        },
+        {
+          "prompt": "Passage: \"The durability of Roman concrete has long puzzled engineers, since many structures remain intact after nearly two thousand years.\"\nWhich words in the passage mean the same as 'how long-lasting Roman concrete is'?",
+          "options": [
+            "remain intact",
+            "after nearly two thousand years",
+            "The durability of Roman concrete",
+            "has long puzzled engineers"
+          ],
+          "answer": "The durability of Roman concrete",
+          "explanation": "Clause 'how long-lasting it is' ↔ abstract noun 'durability'. 'remain intact' = 'are still undamaged' is evidence of durability, and 'has long puzzled engineers' = 'engineers have not been able to explain'."
+        },
+        {
+          "prompt": "Passage: \"Public resistance to the scheme diminished considerably once its benefits became visible.\"\nWhich word fits the gap in the summary?\nSummary: People became far less ______ to the plan when they could see its advantages.",
+          "options": [
+            "opposed",
+            "committed",
+            "indifferent",
+            "attracted"
+          ],
+          "answer": "opposed",
+          "explanation": "Noun 'resistance' ↔ adjective 'opposed'; 'diminished considerably' = 'became far less'; 'benefits became visible' = 'could see its advantages'. 'Committed' and 'attracted' would make the sentence mean the opposite."
+        },
+        {
+          "prompt": "Passage: \"The feasibility of storing carbon underground on a large scale has yet to be demonstrated.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Carbon has been stored underground on a large scale for many years.",
+            "It has not been shown that carbon can practically be stored underground in large quantities.",
+            "Large-scale underground carbon storage has been shown to be impossible.",
+            "Scientists have demonstrated how to store carbon on a small scale."
+          ],
+          "answer": "It has not been shown that carbon can practically be stored underground in large quantities.",
+          "explanation": "'has yet to be demonstrated' = 'has not been shown'; noun 'feasibility' ↔ 'can practically be'. 'Not yet shown to be possible' is different from 'shown to be impossible'; the third option contradicts the sentence; small-scale storage is not mentioned."
+        }
+      ]
+    },
+    {
+      "id": "rs-para-s3-negatives",
+      "stage": 3,
+      "task": "Reading",
+      "title": "Paraphrase: negatives, contrast and limitation",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"It was not until the late nineteenth century that the role of microbes in disease was widely accepted.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "By the late nineteenth century, the role of microbes in disease was no longer accepted.",
+            "Microbes were first discovered in the late nineteenth century.",
+            "The role of microbes in disease was widely accepted well before the late nineteenth century.",
+            "Acceptance of microbes as a cause of illness became widespread only in the late 1800s."
+          ],
+          "answer": "Acceptance of microbes as a cause of illness became widespread only in the late 1800s.",
+          "explanation": "'It was not until X that Y' = 'Y happened only in X'; 'late nineteenth century' = 'late 1800s'; 'widely accepted' = 'acceptance became widespread' (verb ↔ noun). The discovery of microbes is not mentioned; the other two options contradict 'not until'."
+        },
+        {
+          "prompt": "Passage: \"The drug is by no means a cure, but it does slow the progression of the disease in many patients.\"\nWhich words in the passage mean the same as 'it certainly cannot eliminate the illness'?",
+          "options": [
+            "in many patients",
+            "it does slow the progression",
+            "of the disease",
+            "The drug is by no means a cure"
+          ],
+          "answer": "The drug is by no means a cure",
+          "explanation": "'certainly cannot' = 'by no means', 'eliminate the illness' = 'a cure'. 'slow the progression' is the drug's limited benefit, not its limitation."
+        },
+        {
+          "prompt": "Passage: \"Far from reducing congestion, the new ring road appears to have attracted additional traffic to the area.\"\nWhich word fits the gap in the summary?\nSummary: Contrary to expectations, the ring road seems to have ______ the volume of traffic in the area.",
+          "options": [
+            "stabilised",
+            "reduced",
+            "increased",
+            "measured"
+          ],
+          "answer": "increased",
+          "explanation": "'Far from reducing' signals the opposite outcome: 'attracted additional traffic' = 'increased the volume of traffic'; 'appears to' = 'seems to'. 'Reduced' is the word-matching trap taken from 'reducing'."
+        },
+        {
+          "prompt": "Passage: \"The theory, though elegant, has rarely been tested under field conditions.\"\nFind ONE word in the sentence that means 'not often'.",
+          "answer": "rarely",
+          "accept": [
+            "rarely"
+          ],
+          "explanation": "'rarely' = 'not often' / 'seldom'. 'under field conditions' = 'in the real world, outside the laboratory'; 'though elegant' = 'although it is attractive in its simplicity'."
+        },
+        {
+          "prompt": "Passage: \"Hardly any of the original forest survives, yet the area remains rich in bird species.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "The original forest is rich in bird species that cannot survive elsewhere.",
+            "Although almost all of the original woodland has disappeared, the area still has a wide variety of birds.",
+            "The bird species in the area have hardly survived the loss of the forest.",
+            "Most of the original forest survives, and so do many bird species."
+          ],
+          "answer": "Although almost all of the original woodland has disappeared, the area still has a wide variety of birds.",
+          "explanation": "'Hardly any ... survives' = 'almost all ... has disappeared' (negative ↔ positive); 'yet' = 'although'; 'rich in bird species' = 'a wide variety of birds'. The second option ignores 'hardly'; the third moves 'hardly' to the birds; the last invents birds that cannot live elsewhere."
+        },
+        {
+          "prompt": "Passage: \"The scheme was not without its critics, who argued that it favoured wealthier districts.\"\nWhich words in the passage mean the same as 'some people objected to the scheme'?",
+          "options": [
+            "it favoured wealthier districts",
+            "who argued that",
+            "The scheme was not without its critics",
+            "wealthier districts"
+          ],
+          "answer": "The scheme was not without its critics",
+          "explanation": "Double negative 'not without its critics' = 'it had some critics' = 'some people objected'. 'it favoured wealthier districts' is the reason for the objection, not the objection itself."
+        },
+        {
+          "prompt": "Passage: \"Despite decades of research, no reliable method of predicting earthquakes has yet been developed.\"\nWhich word fits the gap in the summary?\nSummary: Scientists have still not found a ______ way to forecast earthquakes, even after many years of study.",
+          "options": [
+            "costly",
+            "dependable",
+            "simple",
+            "new"
+          ],
+          "answer": "dependable",
+          "explanation": "'no reliable method ... has yet been developed' = 'have still not found a dependable way'; 'predicting' = 'forecast'; 'despite decades of research' = 'even after many years of study'. The sentence says nothing about methods being new, simple or costly."
+        },
+        {
+          "prompt": "Passage: \"Few, if any, of the early settlers could read or write.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Literacy was extremely rare, and possibly non-existent, among the first settlers.",
+            "The early settlers could read but could not write.",
+            "A few of the early settlers could read and write.",
+            "Most of the early settlers learned to read and write."
+          ],
+          "answer": "Literacy was extremely rare, and possibly non-existent, among the first settlers.",
+          "explanation": "'Few, if any' = 'very few, perhaps none' = 'extremely rare, possibly non-existent'; 'could read or write' = 'literacy'. Careful: 'a few' (some) is not the same as 'few' (almost none). The other options contradict the sentence."
+        },
+        {
+          "prompt": "Passage: \"The evidence for the claim remains inconclusive, so it should be treated with caution.\"\nFind ONE word in the sentence that means 'not leading to a definite result'.",
+          "answer": "inconclusive",
+          "accept": [
+            "inconclusive"
+          ],
+          "explanation": "'inconclusive' = 'does not prove anything definitely'. 'should be treated with caution' = 'should not be fully trusted yet'."
+        },
+        {
+          "prompt": "Passage: \"Only a fraction of the data collected by the satellite has so far been analysed.\"\nWhich words in the passage mean the same as 'a small part of'?",
+          "options": [
+            "has so far been",
+            "collected by",
+            "Only a fraction of",
+            "the satellite"
+          ],
+          "answer": "Only a fraction of",
+          "explanation": "'a small part of' = 'only a fraction of'. Together with 'has so far been analysed', this means most of the data has NOT yet been studied — a positive sentence that hides a negative meaning."
+        },
+        {
+          "prompt": "Passage: \"The museum's collection is impressive, but its displays do little to explain the historical context of the objects.\"\nWhich word fits the gap in the summary?\nSummary: Although the collection is remarkable, visitors are given ______ background information about the exhibits.",
+          "options": [
+            "excellent",
+            "detailed",
+            "no",
+            "insufficient"
+          ],
+          "answer": "insufficient",
+          "explanation": "'do little to explain' = 'insufficient' explanation; 'historical context' = 'background information'; 'impressive' = 'remarkable'. 'No' is too strong: 'little' means not enough, not none. 'Detailed' and 'excellent' are the opposite."
+        },
+        {
+          "prompt": "Passage: \"Neither increased funding nor smaller classes alone accounts for the improvement in results.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Increased funding alone explains the improvement in results.",
+            "Results have not improved despite increased funding and smaller classes.",
+            "Smaller classes, but not increased funding, explain the improvement in results.",
+            "The better results cannot be explained by extra money or reduced class sizes on their own."
+          ],
+          "answer": "The better results cannot be explained by extra money or reduced class sizes on their own.",
+          "explanation": "'Neither X nor Y alone accounts for' = 'cannot be explained by X or Y on their own'; 'increased funding' = 'extra money'. The second and last options make one factor a sufficient explanation; the third denies that results improved."
+        }
+      ]
+    },
+    {
+      "id": "rs-para-s3-figures",
+      "stage": 3,
+      "task": "Reading",
+      "title": "Paraphrase: figures, proportions and trends",
+      "instructions": "Read each passage sentence, then choose the option with the same meaning or type ONE word from the sentence.",
+      "items": [
+        {
+          "prompt": "Passage: \"In the survey, the proportion of respondents who used public libraries fell from almost two-thirds to just over a third over the decade.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Library use among respondents almost halved, falling to under a third.",
+            "The number of public libraries fell by a third over the decade.",
+            "Two-thirds of respondents stopped using libraries during the decade.",
+            "Over ten years, library use among those surveyed dropped from roughly 65 per cent to slightly above 33 per cent."
+          ],
+          "answer": "Over ten years, library use among those surveyed dropped from roughly 65 per cent to slightly above 33 per cent.",
+          "explanation": "'almost two-thirds' ≈ 65 per cent, 'just over a third' = 'slightly above 33 per cent', 'the decade' = 'ten years'. The second option counts libraries, not users; 'under a third' contradicts 'just over a third'; the last confuses a starting share with the number who stopped."
+        },
+        {
+          "prompt": "Passage: \"Energy consumption per household has remained broadly stable, even though the total number of households has risen considerably.\"\nWhich words in the passage mean the same as 'the average home uses about the same amount of power as before'?",
+          "options": [
+            "Energy consumption per household has remained broadly stable",
+            "even though",
+            "has risen considerably",
+            "the total number of households has risen considerably"
+          ],
+          "answer": "Energy consumption per household has remained broadly stable",
+          "explanation": "'the average home' = 'per household', 'uses ... power' = 'energy consumption' (verb ↔ noun), 'about the same as before' = 'remained broadly stable'. The rise is in the number of households, not in use per home."
+        },
+        {
+          "prompt": "Passage: \"The incidence of the infection among children under five was roughly double that among older children.\"\nWhich word fits the gap in the summary?\nSummary: Children under five were about twice as ______ to be infected as older children.",
+          "options": [
+            "slow",
+            "likely",
+            "unlikely",
+            "eager"
+          ],
+          "answer": "likely",
+          "explanation": "'incidence ... roughly double' (a noun of frequency) = 'about twice as likely to be infected' (adjective). 'Unlikely' reverses the comparison."
+        },
+        {
+          "prompt": "Passage: \"Exports of the mineral account for approximately one-fifth of the country's national income.\"\nFind ONE word in the sentence that means 'goods sold to other countries'.",
+          "answer": "exports",
+          "accept": [
+            "exports",
+            "export"
+          ],
+          "explanation": "'exports' = 'goods sold abroad'. 'account for approximately one-fifth' = 'make up about 20 per cent'."
+        },
+        {
+          "prompt": "Passage: \"Only one in ten of the seedlings survived beyond the first winter, a far lower rate than in the previous trial.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Ninety per cent of the young plants died during their first winter, and survival was much poorer than in the earlier experiment.",
+            "The previous trial had a survival rate of only one in ten.",
+            "Ten of the seedlings survived the first winter, more than in the previous trial.",
+            "One in ten seedlings died in the first winter, a lower rate than before."
+          ],
+          "answer": "Ninety per cent of the young plants died during their first winter, and survival was much poorer than in the earlier experiment.",
+          "explanation": "'only one in ten ... survived' = 'ninety per cent ... died' (positive ↔ negative figure); 'seedlings' = 'young plants'; 'a far lower rate than in the previous trial' = 'much poorer than in the earlier experiment'. 'Ten seedlings' is a number, not a rate; 'one in ten died' reverses the figure; the last option moves the rate to the wrong trial."
+        },
+        {
+          "prompt": "Passage: \"In the region studied, the gap between the incomes of the richest and poorest households has widened steadily since the 1990s.\"\nWhich words in the passage mean the same as 'the difference in earnings'?",
+          "options": [
+            "the richest and poorest households",
+            "has widened steadily",
+            "the gap between the incomes",
+            "since the 1990s"
+          ],
+          "answer": "the gap between the incomes",
+          "explanation": "'difference' = 'gap', 'earnings' = 'incomes'. Note the trend paraphrase too: 'has widened steadily' = 'has grown gradually larger', i.e. inequality has increased."
+        },
+        {
+          "prompt": "Passage: \"Whereas at the start of the century most of the country's population lived in the countryside, by its end the figure had fallen to below a quarter.\"\nWhich word fits the gap in the summary?\nSummary: Over the century, the share of people living in rural areas dropped from a majority to ______ 25 per cent.",
+          "options": [
+            "exactly",
+            "more than",
+            "around",
+            "less than"
+          ],
+          "answer": "less than",
+          "explanation": "'below a quarter' = 'less than 25 per cent'; 'most' = 'a majority'; 'in the countryside' = 'in rural areas'. 'Around' and 'exactly' are too vague or too precise; 'more than' contradicts 'below'."
+        },
+        {
+          "prompt": "Passage: \"Average life expectancy in the region rose by roughly a decade over the period, while infant mortality fell by more than half.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "People in the region came to live about ten years longer on average, and the death rate among babies was more than halved.",
+            "Life expectancy rose by more than half, while infant mortality fell by about a decade.",
+            "Over a decade, life expectancy rose and infant mortality fell by exactly half.",
+            "Infant mortality in the region rose by about ten per cent."
+          ],
+          "answer": "People in the region came to live about ten years longer on average, and the death rate among babies was more than halved.",
+          "explanation": "'rose by roughly a decade' = 'about ten years longer'; 'infant mortality' = 'the death rate among babies'; 'fell by more than half' = 'was more than halved'. The third option swaps the two figures; the last turns 'a decade' into the time period and changes 'more than half' to 'exactly half'."
+        },
+        {
+          "prompt": "Passage: \"The cost of solar panels has plummeted over the past fifteen years, making solar power competitive with fossil fuels in many markets.\"\nFind ONE word in the sentence that means 'fallen very quickly and by a large amount'.",
+          "answer": "plummeted",
+          "accept": [
+            "plummeted",
+            "plummet"
+          ],
+          "explanation": "'plummeted' = 'fell dramatically and fast' (stronger than 'fell' or 'declined'). 'competitive with' = 'able to compete on price with'."
+        },
+        {
+          "prompt": "Passage: \"In the faculty surveyed, undergraduates outnumbered postgraduates by about three to one.\"\nWhich words in the passage mean the same as 'were more numerous than'?",
+          "options": [
+            "postgraduates",
+            "In the faculty surveyed",
+            "outnumbered",
+            "by about three to one"
+          ],
+          "answer": "outnumbered",
+          "explanation": "'were more numerous than' = 'outnumbered' (one verb). 'by about three to one' = 'there were roughly three times as many'; a question might express this as 'about 75 per cent of students were undergraduates'."
+        },
+        {
+          "prompt": "Passage: \"Water usage peaked in the mid-1990s and has declined gradually ever since, although it remains above its 1970 level.\"\nWhich word fits the gap in the summary?\nSummary: Although water use has ______ steadily from its highest point, it has not yet returned to the level recorded in 1970.",
+          "options": [
+            "increased",
+            "peaked",
+            "remained",
+            "decreased"
+          ],
+          "answer": "decreased",
+          "explanation": "'peaked' = 'its highest point'; 'has declined gradually' = 'has decreased steadily'; 'remains above its 1970 level' = 'has not yet returned to the 1970 level'. 'Peaked' is the word-matching trap: the peak was the starting point of the fall."
+        },
+        {
+          "prompt": "Passage: \"Women accounted for a mere fifth of the applicants, yet they made up almost half of those who were eventually hired.\"\nWhich statement says the same as the passage sentence?",
+          "options": [
+            "Half of the women who applied were eventually hired.",
+            "A fifth of the people hired were women, although half of the applicants were female.",
+            "Although only about 20 per cent of the candidates were female, women were close to 50 per cent of the people given jobs.",
+            "Women made up almost half of the applicants but only a fifth of those hired."
+          ],
+          "answer": "Although only about 20 per cent of the candidates were female, women were close to 50 per cent of the people given jobs.",
+          "explanation": "'a mere fifth' = 'only about 20 per cent', 'applicants' = 'candidates', 'almost half of those ... hired' = 'close to 50 per cent of the people given jobs'. The last two options swap the figures; 'half of the women who applied' is a different calculation that the sentence does not give."
+        }
+      ]
+    }
+  ]
+}

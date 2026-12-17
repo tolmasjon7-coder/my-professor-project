@@ -44,6 +44,7 @@ ContentRepository _content() => ContentRepository.fromJson(
       reading: _folder('reading'),
       writing: _folder('writing'),
       tests: _folder('tests'),
+      readingSkills: _folder('reading_skills'),
     );
 
 void main() {
@@ -295,7 +296,8 @@ void main() {
       expect(ids(StepKind.lesson)..sort(),
           [for (final l in content.lessons) l.id]..sort());
       expect(ids(StepKind.exercise)..sort(),
-          [for (final x in content.exercises) x.id]..sort());
+          [for (final x in [...content.exercises, ...content.readingSkills]) x.id]
+            ..sort());
       expect(ids(StepKind.passage)..sort(),
           [for (final p in content.passages) p.id]..sort());
     });
@@ -317,11 +319,32 @@ void main() {
       }
       final keys = [for (final w in course.courseWords) w.key];
       expect(keys.toSet(), hasLength(keys.length));
-      expect(keys, hasLength(content.allWords.length),
-          reason: 'every word is taught in the course');
+      expect(
+          keys,
+          hasLength(content.allWords
+              .where((w) => !w.topicId.startsWith('adv-'))
+              .length),
+          reason: 'every word except the advanced track is in the course');
       final targets = [for (final g in course.gates) g.wordsMin];
       for (var i = 1; i < targets.length; i++) {
         expect(targets[i], greaterThan(targets[i - 1]));
+      }
+    });
+
+    test('Reading drills are in the course and study days stay manageable',
+        () {
+      expect(content.readingSkills, hasLength(18));
+      var longest = 0;
+      for (final d in course.days) {
+        if (d.kind != DayKind.study) continue;
+        final minutes = d.steps.fold<int>(0, (a, s) => a + s.minutes);
+        if (minutes > longest) longest = minutes;
+      }
+      expect(longest, lessThanOrEqualTo(75));
+      // Reading drills don't count towards the Writing gate.
+      for (var b = 0; b < course.gates.length; b++) {
+        expect(course.exercisesOfBlock(b).where((id) => id.startsWith('rs-')),
+            isEmpty);
       }
     });
 

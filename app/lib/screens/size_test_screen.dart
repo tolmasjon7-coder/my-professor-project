@@ -495,7 +495,10 @@ class SizeTestResultView extends StatelessWidget {
                 Text(
                   'Learn next: words from the ${bandRange(frontier)} level. '
                   'This is the first level where you know less than 80% of '
-                  'the words.',
+                  'the words.'
+                  '${frontier >= 7 && frontier <= 10 ? ' The Words page has '
+                      'a set of "Advanced words 7,000–10,000" for exactly '
+                      'this level.' : ''}',
                   style: theme.textTheme.bodyMedium,
                 ),
               ],
@@ -553,6 +556,8 @@ class SizeTestResultView extends StatelessWidget {
                       TextSpan(text: q.item.answer),
                     ])),
                   ),
+                const SizedBox(height: 10),
+                _AddMissedButton(missed: missed),
               ],
             ),
           ),
@@ -568,6 +573,58 @@ class SizeTestResultView extends StatelessWidget {
           ),
         ),
       ],
+    );
+  }
+}
+
+/// Saves the missed words to the "From your size test" flashcard deck.
+class _AddMissedButton extends StatelessWidget {
+  const _AddMissedButton({required this.missed});
+
+  final List<SizeTestQuestion> missed;
+
+  @override
+  Widget build(BuildContext context) {
+    final progress = AppScope.of(context).progress;
+    return ListenableBuilder(
+      listenable: progress,
+      builder: (context, _) {
+        final left =
+            missed.where((q) => !progress.hasMyWord(q.item.word)).length;
+        if (left == 0) {
+          return const Row(
+            children: [
+              Icon(Icons.check_circle_rounded,
+                  color: AppColors.success, size: 20),
+              SizedBox(width: 8),
+              Expanded(
+                child: Text('Added to "From your size test" on the Words '
+                    'page. Review them with flashcards.'),
+              ),
+            ],
+          );
+        }
+        return FilledButton.icon(
+          onPressed: () async {
+            final n = await progress.addMyWords([
+              for (final q in missed)
+                (
+                  word: q.item.word,
+                  pos: q.item.pos,
+                  meaning: q.item.answer,
+                  sentence: q.item.sentence,
+                ),
+            ]);
+            if (context.mounted) {
+              ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                  content: Text('${plural(n, 'word')} added to your '
+                      'flashcards')));
+            }
+          },
+          icon: const Icon(Icons.library_add_rounded),
+          label: Text('Add ${plural(left, 'word')} to my flashcards'),
+        );
+      },
     );
   }
 }

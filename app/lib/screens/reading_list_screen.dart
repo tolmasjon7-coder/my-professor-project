@@ -5,6 +5,7 @@ import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import 'reading_practice_screen.dart';
+import 'writing_screen.dart';
 
 /// All practice passages, grouped by level from Band 6–7 to Band 8–9.
 class ReadingListScreen extends StatelessWidget {
@@ -64,6 +65,22 @@ class ReadingListScreen extends StatelessWidget {
                   'from Band 6–7 to Band 8–9',
               tips: _generalTips,
             ),
+            if (scope.content.readingSkills.isNotEmpty) ...[
+              SectionTitle(
+                'Exam skills',
+                subtitle: 'Short drills on paraphrase and True / False / '
+                    'Not Given logic, the skills most marks depend on',
+              ),
+              ResponsiveGrid(
+                minItemWidth: 300,
+                maxColumns: 3,
+                children: [
+                  for (final x in scope.content.readingSkills)
+                    _SkillCard(
+                        exercise: x, best: progress.exerciseBest(x.id)),
+                ],
+              ),
+            ],
             if (total == 0) const Text('No passages yet.'),
             for (final entry in byLevel.entries)
               if (entry.value.isNotEmpty) ...[
@@ -215,6 +232,65 @@ class _PassageCard extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+
+class _SkillCard extends StatelessWidget {
+  const _SkillCard({required this.exercise, required this.best});
+
+  final Exercise exercise;
+  final int? best;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final x = exercise;
+    final paraphrase = x.id.contains('para');
+    final accent = best != null
+        ? Accents.green
+        : paraphrase
+            ? Accents.blue
+            : Accents.lilac;
+    return AppCard(
+      onTap: () => openExercise(context, x),
+      child: Row(children: [
+        IconBubble(
+          icon: best != null
+              ? Icons.check_rounded
+              : paraphrase
+                  ? Icons.swap_horiz_rounded
+                  : Icons.rule_rounded,
+          color: accent.$1,
+          background: accent.$2,
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(x.title, style: theme.textTheme.titleSmall),
+              const SizedBox(height: 2),
+              Text(
+                'Band ${Stage.fromNumber(x.stage).short} · '
+                '${x.items.length} items'
+                '${best != null ? ' · best $best/${x.items.length}' : ''}',
+                style: theme.textTheme.bodySmall
+                    ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+              ),
+              if (best != null && x.items.isNotEmpty) ...[
+                const SizedBox(height: 6),
+                LinearProgressIndicator(
+                  value: best! / x.items.length,
+                  color: accent.$1,
+                  backgroundColor: accent.$1.withValues(alpha: 0.15),
+                ),
+              ],
+            ],
+          ),
+        ),
+      ]),
     );
   }
 }

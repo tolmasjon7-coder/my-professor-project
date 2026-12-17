@@ -1,0 +1,1165 @@
+{
+  "exercises": [
+    {
+      "id": "rs-tfng-s1-false-or-ng",
+      "stage": 1,
+      "task": "Reading",
+      "title": "T/F/NG: False or Not Given?",
+      "instructions": "Decide whether the statement is True, False or Not Given according to the passage extract.",
+      "items": [
+        {
+          "prompt": "Passage: The library's new reading room opened in the spring and is available to students only during weekday afternoons.\nStatement: Students can use the reading room at weekends.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Only during weekday afternoons' rules out weekends, so the passage directly contradicts the statement → False. The word 'only' is what makes this False rather than Not Given."
+        },
+        {
+          "prompt": "Passage: Honeybees collect nectar from a wide range of flowering plants, and the flavour of honey varies according to the flowers they visit.\nStatement: Honey made from clover nectar is the most popular type.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage mentions flavour, but says nothing about clover or about which honey is most popular. There is no information to agree or disagree with → Not Given. Trap: the topic (honey, flowers) matches, but the specific claim is never made."
+        },
+        {
+          "prompt": "Passage: The bridge was originally built of timber, but it was rebuilt in stone after floods had damaged it several times.\nStatement: The first version of the bridge was made of wood.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Originally built of timber' = 'the first version was made of wood'. 'Originally' → 'first version', 'timber' → 'wood'. The statement is a paraphrase → True."
+        },
+        {
+          "prompt": "Passage: Many desert plants store water in thick stems, which allows them to survive long periods without rain.\nStatement: Desert plants with thick stems need regular rainfall to survive.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "The passage says thick stems let them 'survive long periods without rain'. 'Need regular rainfall' says the opposite → False."
+        },
+        {
+          "prompt": "Passage: The museum's collection includes more than two thousand ceramic objects, many of which were given by local families.\nStatement: The museum plans to display all of its ceramic objects next year.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage describes the size and origin of the collection only. Nothing is said about future plans or displays → Not Given. Don't use your own guess about what museums usually do."
+        },
+        {
+          "prompt": "Passage: All 300 participants in the study were adults aged between 20 and 65.\nStatement: Some of the participants were teenagers.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'All … were adults aged between 20 and 65' means nobody was under 20, so no participant could be a teenager. The passage contradicts the statement → False (not Not Given: the age range gives a clear answer)."
+        },
+        {
+          "prompt": "Passage: The city's first tram line opened in the late nineteenth century and was pulled by horses.\nStatement: The tram line was popular with local residents.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "We learn when the line opened and how it was powered, but nothing about how residents felt about it → Not Given. Popularity is a new idea that the passage never addresses."
+        },
+        {
+          "prompt": "Passage: Sea otters use stones to break open the shells of clams and sea urchins.\nStatement: Sea otters use tools to help them feed.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "A stone used to break shells is a tool, and breaking open clams is part of feeding. 'Use stones to break open shells' → 'use tools to help them feed' → True. IELTS statements are usually more general paraphrases like this."
+        },
+        {
+          "prompt": "Passage: Although the region receives heavy rain in winter, its summers are usually hot and dry.\nStatement: The region has wet summers.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "The passage says summers are 'usually hot and dry'; 'wet summers' contradicts 'dry' → False. Trap: 'heavy rain' appears in the passage, but it refers to winter."
+        },
+        {
+          "prompt": "Passage: The researchers measured noise levels at twenty schools near the airport.\nStatement: Noise levels at the schools were higher than the legal limit.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage tells us noise was measured, not what the results were or whether any legal limit exists → Not Given. A statement that adds a result the passage does not report is a typical Not Given."
+        },
+        {
+          "prompt": "Passage: The festival, which began as a small gathering of local musicians, now attracts visitors from across the country.\nStatement: The festival has grown since it began.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Began as a small gathering' + 'now attracts visitors from across the country' = it has grown → True. The idea is spread over two parts of the sentence; you need both."
+        },
+        {
+          "prompt": "Passage: Glass recycling reduces the amount of raw material needed to make new bottles.\nStatement: Recycling glass means less raw material is required for new bottles.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Reduces the amount … needed' = 'less … is required'. Same meaning in different words → True."
+        }
+      ]
+    },
+    {
+      "id": "rs-tfng-s1-qualifiers",
+      "stage": 1,
+      "task": "Reading",
+      "title": "T/F/NG: qualifiers (all, some, only)",
+      "instructions": "Decide whether the statement is True, False or Not Given according to the passage extract.",
+      "items": [
+        {
+          "prompt": "Passage: Only some species of bat use echolocation to find insects; others rely mainly on sight and smell to locate food.\nStatement: All bats find their food by echolocation.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "The passage says 'only some species' and that 'others rely mainly on sight and smell'. The statement says 'all' → False. Some ≠ all."
+        },
+        {
+          "prompt": "Passage: Most of the students surveyed said they preferred studying in the morning.\nStatement: A majority of the students surveyed preferred morning study.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Most' = 'a majority' (more than half). The quantity words match → True."
+        },
+        {
+          "prompt": "Passage: The plant flowers only once in its lifetime, after which it dies.\nStatement: The plant dies after it has flowered.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'After which it dies' = it dies after flowering → True. Check the order of events as well as the words."
+        },
+        {
+          "prompt": "Passage: Several of the town's older buildings were damaged in the storm.\nStatement: The storm damaged the town hall.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "'Several older buildings' were damaged, but the town hall is not mentioned, and we don't even know if it is an older building → Not Given. A general group does not tell you about one particular member."
+        },
+        {
+          "prompt": "Passage: Not all volcanoes form at the boundaries of tectonic plates; some appear in the middle of plates, above hot spots in the mantle.\nStatement: Every volcano is located at a plate boundary.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Not all volcanoes form at the boundaries' directly contradicts 'every volcano is located at a plate boundary' → False."
+        },
+        {
+          "prompt": "Passage: Patients usually receive the vaccine in two doses, although a single dose is sometimes used for older adults.\nStatement: The vaccine is always given in two doses.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Usually' plus 'a single dose is sometimes used' shows there are exceptions. 'Always' contradicts this → False. Watch frequency words: always / usually / sometimes / never."
+        },
+        {
+          "prompt": "Passage: Only a few of the region's lakes freeze completely in winter.\nStatement: Some of the region's lakes freeze completely in winter.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Only a few' is a small number, but it is still more than none, so 'some' lakes do freeze → True. Trap: 'only' sounds negative, but it doesn't mean 'none'."
+        },
+        {
+          "prompt": "Passage: The scheme is open to all residents over the age of 65.\nStatement: Residents aged 70 are eligible for the scheme.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "70 is over 65, and 'all residents over 65' can join → True. Apply the general rule to the specific case."
+        },
+        {
+          "prompt": "Passage: Many early photographs have faded because of exposure to light.\nStatement: Most early photographs were stored in dark conditions.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage says many photographs faded because of light; it says nothing about how most photographs were stored → Not Given. Also note: 'many' ≠ 'most'."
+        },
+        {
+          "prompt": "Passage: Only farmers who had attended the training course were given the new seeds.\nStatement: Every farmer who attended the course received the new seeds.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "'Only farmers who attended were given seeds' means no non-attenders got seeds. It does not say that every attender got them → Not Given. Trap: 'only A got B' is not the same as 'all A got B'."
+        },
+        {
+          "prompt": "Passage: A few of the participants reported mild headaches, but none experienced serious side effects.\nStatement: Some participants experienced serious side effects.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'None experienced serious side effects' contradicts 'some … experienced serious side effects' → False. Trap: the headaches were 'mild', not serious."
+        },
+        {
+          "prompt": "Passage: Most migrating birds travel at night.\nStatement: Migrating birds that travel at night are less likely to be caught by predators.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage states when most birds travel but gives no reason and says nothing about predators → Not Given. Don't supply a reason from your own knowledge."
+        }
+      ]
+    },
+    {
+      "id": "rs-tfng-s1-numbers",
+      "stage": 1,
+      "task": "Reading",
+      "title": "T/F/NG: numbers, dates and comparisons",
+      "instructions": "Decide whether the statement is True, False or Not Given according to the passage extract.",
+      "items": [
+        {
+          "prompt": "Passage: The survey of 1,200 households found that fewer than half owned a car.\nStatement: More than 50% of households in the survey owned a car.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Fewer than half' means under 50%. 'More than 50%' contradicts it → False."
+        },
+        {
+          "prompt": "Passage: The company was founded in 1965 and moved to its current site twenty years later.\nStatement: The company moved to its current site in 1985.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "1965 + twenty years = 1985 → True. In IELTS you often have to do simple arithmetic with dates."
+        },
+        {
+          "prompt": "Passage: The eastern valley receives roughly twice as much rain as the western valley.\nStatement: The western valley is drier than the eastern valley.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "If the east gets twice as much rain, the west gets less, so it is drier → True. The comparison has been reversed but the meaning is the same."
+        },
+        {
+          "prompt": "Passage: Visitor numbers at the park rose steadily throughout the 1990s.\nStatement: The park had more visitors in 2005 than in 1995.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage only covers the 1990s. We know nothing about 2005, so numbers could have risen or fallen later → Not Given. Check that the time period in the statement is covered by the passage."
+        },
+        {
+          "prompt": "Passage: The new engine uses about 30 per cent less fuel than the older model.\nStatement: The older model is more fuel-efficient than the new engine.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "The new engine uses less fuel, so it is the more efficient one. The statement says the opposite → False. Trap: a reversed comparison."
+        },
+        {
+          "prompt": "Passage: The first written rules of the game appeared in the mid-nineteenth century.\nStatement: The game was first played in the nineteenth century.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage dates the first written rules, not the first time the game was played; it may have been played long before → Not Given. Trap: 'first written rules' ≠ 'first played'."
+        },
+        {
+          "prompt": "Passage: Of the three sites studied, the coastal site had the highest number of bird species.\nStatement: The coastal site had more bird species than either of the other two sites.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'The highest number' of three sites = more than each of the other two → True. A superlative paraphrased as a comparative."
+        },
+        {
+          "prompt": "Passage: Production of the fabric began in the town in the early 1700s and continued for nearly two centuries.\nStatement: The town stopped producing the fabric before 1800.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "Early 1700s + nearly two centuries = the late 1800s. So production was still continuing in 1800 → False."
+        },
+        {
+          "prompt": "Passage: The population of the island has doubled since the airport opened.\nStatement: The island's population doubled because of the new airport.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "'Since' gives a time (after the airport opened), not a reason. The passage does not say the airport caused the growth → Not Given. Trap: time order ≠ cause."
+        },
+        {
+          "prompt": "Passage: The temperature inside the cave stays between 10°C and 12°C throughout the year.\nStatement: The temperature in the cave sometimes rises above 15°C.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "If it 'stays between 10°C and 12°C throughout the year', it never goes above 12°C, so it cannot rise above 15°C → False."
+        },
+        {
+          "prompt": "Passage: The museum receives over 500,000 visitors a year, making it the most visited attraction in the region.\nStatement: No other attraction in the region receives as many visitors as the museum.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'The most visited attraction in the region' = no other attraction has as many visitors → True."
+        },
+        {
+          "prompt": "Passage: Wages in the industry increased by 4 per cent last year.\nStatement: Wages in the industry increased faster than prices last year.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "We know wages rose by 4%, but the passage gives no figure for prices, so no comparison is possible → Not Given. A comparison needs information about both sides."
+        }
+      ]
+    },
+    {
+      "id": "rs-tfng-s2-cause",
+      "stage": 2,
+      "task": "Reading",
+      "title": "T/F/NG: cause or correlation?",
+      "instructions": "Decide whether the statement is True, False or Not Given according to the passage extract.",
+      "items": [
+        {
+          "prompt": "Passage: Areas with more green space tend to report lower levels of stress among residents, although researchers stress that this link does not prove that parks reduce stress.\nStatement: It has been proved that green space lowers stress.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "The passage explicitly says the link 'does not prove that parks reduce stress'. The statement claims it 'has been proved' → False."
+        },
+        {
+          "prompt": "Passage: The decline in the frog population was caused by a fungal disease that spread through the wetlands in the 1990s.\nStatement: A disease was responsible for the fall in frog numbers.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Was caused by a fungal disease' = 'a disease was responsible'; 'decline in the population' = 'fall in numbers' → True. Here the passage clearly states a cause."
+        },
+        {
+          "prompt": "Passage: Children who eat breakfast regularly tend to perform better at school.\nStatement: Eating breakfast improves children's performance at school.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage reports a correlation ('tend to perform better') but does not say breakfast is the cause; another factor could explain both. It does not deny a cause either → Not Given. Trap: correlation presented as cause."
+        },
+        {
+          "prompt": "Passage: Crop yields rose sharply in the decade after the irrigation canal was built, but the improvement was mainly due to new seed varieties introduced at the same time.\nStatement: The canal was the main reason for the rise in crop yields.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Mainly due to new seed varieties' identifies a different main cause, which contradicts the canal being the main reason → False. Trap: the rise came after the canal, but 'after' is not 'because of'."
+        },
+        {
+          "prompt": "Passage: Rising sea temperatures have led to widespread coral bleaching.\nStatement: Warmer seas are a cause of coral bleaching.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Have led to' is cause language: rising temperatures → bleaching. 'Warmer seas are a cause' → True."
+        },
+        {
+          "prompt": "Passage: Sales of umbrellas and hot drinks both increase in wet weather.\nStatement: Higher sales of hot drinks lead to higher umbrella sales.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage links both sales to wet weather; it says nothing about one causing the other → Not Given. Trap: two things that rise together may share a third cause (here, the weather)."
+        },
+        {
+          "prompt": "Passage: The introduction of a congestion charge was followed by a fall in city-centre traffic; officials attribute most of this fall to the charge itself.\nStatement: Officials believe the charge was largely responsible for the reduction in traffic.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Attribute most of this fall to the charge' = believe it was 'largely responsible' → True. Note that the statement correctly says officials 'believe' it, not that it is proven."
+        },
+        {
+          "prompt": "Passage: People who own dogs are, on average, more physically active than those who do not.\nStatement: Dog owners live longer than people without dogs.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage compares activity levels, not lifespan. Even if activity might help health, the passage does not say so → Not Given. Don't take an extra logical step the writer did not take."
+        },
+        {
+          "prompt": "Passage: The factory's closure coincided with a rise in unemployment in the town, but the rise had started two years earlier, when several smaller firms shut down.\nStatement: Unemployment in the town only began to rise when the factory closed.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "The rise 'had started two years earlier', so it did not begin with the factory closure → False. 'Coincided with' only means 'happened at the same time'."
+        },
+        {
+          "prompt": "Passage: Because the soil on the island is thin and poor in nutrients, few large trees can grow there.\nStatement: The island's poor soil limits the growth of large trees.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Because' marks the cause: poor soil → few large trees. 'Limits the growth' is a fair paraphrase → True."
+        },
+        {
+          "prompt": "Passage: Cities with more cycle lanes generally have more cyclists.\nStatement: Building cycle lanes is the most effective way to increase cycling.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage gives a correlation only and compares no methods; 'the most effective way' is never discussed → Not Given. Two traps: cause from correlation, and an added superlative."
+        },
+        {
+          "prompt": "Passage: It was once assumed that the birds' decline was caused by hunting, but it is now known that the loss of their nesting sites was the main cause.\nStatement: Hunting is now thought to be the main cause of the birds' decline.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "Hunting was the old assumption ('once assumed'); the current view is that loss of nesting sites is the main cause. 'Now thought … hunting' contradicts this → False. Trap: old belief vs. current knowledge."
+        }
+      ]
+    },
+    {
+      "id": "rs-tfng-s2-writer-view",
+      "stage": 2,
+      "task": "Reading",
+      "title": "Y/N/NG: the writer's view vs. others' views",
+      "instructions": "Decide whether the statement agrees with the writer's views or claims (Yes), contradicts them (No), or whether it is impossible to say what the writer thinks (Not Given).",
+      "items": [
+        {
+          "prompt": "Passage: Some critics argue that online learning will eventually replace universities. In my view, this is unlikely, since much of what students value happens outside the lecture hall.\nStatement: The writer believes online learning will replace universities.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "No",
+          "explanation": "The critics hold this view; the writer says 'In my view, this is unlikely' → No. Always separate what others argue from what the writer thinks."
+        },
+        {
+          "prompt": "Passage: Many economists claim that a four-day working week would raise productivity. Whether or not this is true, the idea deserves a serious trial.\nStatement: The writer agrees that a four-day week would raise productivity.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The economists make the claim. The writer says 'whether or not this is true', which deliberately avoids taking a position on productivity → Not Given. The writer supports a trial, not the claim."
+        },
+        {
+          "prompt": "Passage: It is often said that cities are bad for wildlife, yet urban parks and gardens can support a surprising variety of species.\nStatement: The writer thinks urban areas can be valuable habitats for wildlife.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Yes",
+          "explanation": "'It is often said' introduces the common view; 'yet' introduces the writer's own view: parks and gardens support 'a surprising variety of species' → Yes."
+        },
+        {
+          "prompt": "Passage: Supporters of the new dam say it will provide cheap electricity for decades. I am less concerned with its cost than with its impact on the communities who will lose their land.\nStatement: The writer thinks the dam will not provide cheap electricity.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The writer changes the subject to the dam's effect on communities and never says whether the electricity will be cheap → Not Given. Trap: a writer who is critical of something has not necessarily rejected every claim about it."
+        },
+        {
+          "prompt": "Passage: Critics have dismissed the novel as sentimental, but I would argue that its emotional power is precisely what makes it worth reading.\nStatement: The writer considers the novel's emotional quality to be a strength.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Yes",
+          "explanation": "'Its emotional power is precisely what makes it worth reading' = the writer sees it as a strength → Yes. The critics' negative view is not the writer's."
+        },
+        {
+          "prompt": "Passage: Planners have long insisted that wider roads ease congestion. The evidence, however, suggests the opposite: new road space tends to fill quickly with additional traffic.\nStatement: The writer accepts the planners' view that wider roads reduce congestion.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "No",
+          "explanation": "'However, … suggests the opposite' shows the writer rejects the planners' view → No. Signal words like 'however' and 'yet' often mark the writer's own position."
+        },
+        {
+          "prompt": "Passage: A number of commentators blame social media for falling attention spans. The research on this question is still in its early stages.\nStatement: The writer thinks social media is responsible for shorter attention spans.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The commentators blame social media; the writer only says the research is at an early stage, without agreeing or disagreeing → Not Given."
+        },
+        {
+          "prompt": "Passage: Museums are sometimes accused of being elitist. This criticism seems to me largely unfair: most now offer free entry and actively reach out to schools.\nStatement: The writer mostly disagrees with the accusation that museums are elitist.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Yes",
+          "explanation": "'Seems to me largely unfair' = the writer mostly disagrees with the criticism → Yes. Note that 'largely' matches 'mostly'."
+        },
+        {
+          "prompt": "Passage: Although it is popularly believed that left-handed people are more creative, I have found no convincing evidence for this.\nStatement: The writer believes left-handed people are more creative.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "No",
+          "explanation": "The belief is 'popular', and the writer explicitly distances themselves from it: 'I have found no convincing evidence' → No. The writer does not hold this belief."
+        },
+        {
+          "prompt": "Passage: Opponents of the tax say it will hurt small businesses most. They may be right, but the government has offered no alternative way to fund the new hospitals.\nStatement: The writer is certain that the tax will harm small businesses.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "No",
+          "explanation": "'They may be right' expresses possibility, not certainty. The statement's 'certain' contradicts the writer's hedged position → No. Trap: degree of certainty."
+        },
+        {
+          "prompt": "Passage: Historians disagree about why the empire collapsed. The explanation I find most persuasive is a gradual weakening of its trade networks.\nStatement: The writer believes the decline of trade was a factor in the empire's collapse.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Yes",
+          "explanation": "'The explanation I find most persuasive is … weakening of its trade networks' → the writer believes trade decline played a part → Yes."
+        },
+        {
+          "prompt": "Passage: Several scientists have warned that the species could become extinct within decades; conservation groups are now calling for its habitat to be protected.\nStatement: The writer believes the species will become extinct.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The warning comes from scientists, and the call for protection from conservation groups. The writer only reports these views and gives no opinion → Not Given. Also, 'could become extinct' ≠ 'will'."
+        }
+      ]
+    },
+    {
+      "id": "rs-tfng-s2-mixed",
+      "stage": 2,
+      "task": "Reading",
+      "title": "T/F/NG: mixed review",
+      "instructions": "Decide whether the statement is True, False or Not Given according to the passage extract.",
+      "items": [
+        {
+          "prompt": "Passage: The observatory was built on the mountain because the air there is unusually dry and clear.\nStatement: The mountain's clear air was the reason for choosing the site.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Because the air there is unusually dry and clear' gives the reason for the location → True."
+        },
+        {
+          "prompt": "Passage: Initially, the scheme attracted few applicants, but numbers increased considerably once the application process was simplified.\nStatement: The scheme was popular from the start.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Initially, the scheme attracted few applicants' contradicts 'popular from the start' → False. 'Initially' = 'at the start'."
+        },
+        {
+          "prompt": "Passage: Researchers have identified more than forty genes associated with height.\nStatement: Height is determined mainly by genes rather than diet.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage links genes with height but says nothing about how important they are compared with diet → Not Given. 'Associated with' does not mean 'mainly determined by'."
+        },
+        {
+          "prompt": "Passage: The ship's cargo, consisting mostly of porcelain, was recovered almost intact.\nStatement: Most of the cargo was damaged when it was recovered.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Recovered almost intact' means very little was damaged; 'most of the cargo was damaged' contradicts this → False."
+        },
+        {
+          "prompt": "Passage: Unlike most of its relatives, this species of spider does not build a web; it hunts by ambushing its prey.\nStatement: This spider catches its prey without using a web.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Does not build a web' and 'hunts by ambushing its prey' → it catches prey without a web → True."
+        },
+        {
+          "prompt": "Passage: The language was spoken by tens of thousands of people in the nineteenth century, but today fewer than a hundred fluent speakers remain.\nStatement: The language has fewer fluent speakers today than in the nineteenth century.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "Tens of thousands then, fewer than a hundred now → the number has fallen → True."
+        },
+        {
+          "prompt": "Passage: The policy was introduced in three regions in 2018 and extended to the rest of the country two years later.\nStatement: The policy was more successful in the first three regions than elsewhere.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage gives only the timing of the policy, not its results anywhere → Not Given. Trap: the statement mentions 'the first three regions', so it looks connected, but success is never discussed."
+        },
+        {
+          "prompt": "Passage: The author's later novels sold far fewer copies than her first, which was an immediate success.\nStatement: Critics preferred the author's later novels.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage is about sales, not critics' opinions. Low sales do not tell us what critics thought → Not Given."
+        },
+        {
+          "prompt": "Passage: Wind farms are generally built in exposed locations, such as hilltops and coastal areas, where wind speeds are highest.\nStatement: Wind farms are usually located in sheltered valleys.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Exposed locations' is the opposite of 'sheltered', and 'generally' = 'usually' → False."
+        },
+        {
+          "prompt": "Passage: The team tested the drug on mice; trials in humans have not yet begun.\nStatement: The drug has been shown to be safe for humans.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "Human trials 'have not yet begun', so the drug cannot have been shown to be safe in humans. The passage contradicts the statement → False. Trap: success in mice ≠ success in humans."
+        },
+        {
+          "prompt": "Passage: The bridge took seven years to complete, two years longer than planned.\nStatement: The bridge was originally expected to take five years to build.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "Seven years was 'two years longer than planned', so the plan was 7 − 2 = 5 years → True."
+        },
+        {
+          "prompt": "Passage: Many of the town's residents commute to the nearby city for work.\nStatement: Most residents of the town work in the nearby city.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "'Many' can be a large number without being more than half, so we cannot tell whether 'most' is right → Not Given. Many ≠ most."
+        }
+      ]
+    },
+    {
+      "id": "rs-tfng-s3-hedged-claims",
+      "stage": 3,
+      "task": "Reading",
+      "title": "Y/N/NG: hedged claims",
+      "instructions": "Decide whether the statement agrees with the writer's views or claims (Yes), contradicts them (No), or whether it is impossible to say what the writer thinks (Not Given).",
+      "items": [
+        {
+          "prompt": "Passage: The evidence that early humans used fire for cooking is suggestive rather than conclusive, and I would be wary of building large theories upon it.\nStatement: The writer regards the evidence for early cooking as conclusive.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "No",
+          "explanation": "'Suggestive rather than conclusive' directly rejects 'conclusive' → No. 'Rather than' signals what the writer does not think."
+        },
+        {
+          "prompt": "Passage: It would be premature to conclude that the policy has failed; its effects on employment may take several years to emerge.\nStatement: The writer suggests that the policy's impact on jobs may not yet be visible.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Yes",
+          "explanation": "'Its effects on employment may take several years to emerge' = its impact on jobs may not be visible yet → Yes. The statement keeps the hedge ('may'), so it matches."
+        },
+        {
+          "prompt": "Passage: The new method appears to reduce errors, at least in the small trials conducted so far.\nStatement: The writer claims the new method will reduce errors when used on a large scale.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The writer limits the claim to 'the small trials conducted so far' and hedges with 'appears'. Nothing is said about large-scale use, either for or against → Not Given. Trap: the scope of a claim; a hedge is not a denial."
+        },
+        {
+          "prompt": "Passage: While the theory accounts for most of the observations, it struggles to explain why the effect is weaker in colder climates.\nStatement: The writer believes the theory explains all the observations.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "No",
+          "explanation": "'Most of the observations' plus 'it struggles to explain …' shows at least one observation is not explained. 'All' contradicts this → No."
+        },
+        {
+          "prompt": "Passage: There is some reason to think that the drought contributed to the city's abandonment, though it was almost certainly not the only factor.\nStatement: The writer suggests that the drought may have played a part in the abandonment of the city.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Yes",
+          "explanation": "'Some reason to think that the drought contributed' = it 'may have played a part'. The statement matches the writer's level of caution → Yes. If the statement had said 'the drought was the main cause', the answer would change."
+        },
+        {
+          "prompt": "Passage: The claim that bilingual children develop better problem-solving skills has been repeated so often that it is easy to forget how mixed the evidence actually is.\nStatement: The writer believes bilingual children have weaker problem-solving skills.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The writer questions the evidence for an advantage ('how mixed the evidence actually is'), but never says bilingual children are worse → Not Given. Trap: doubting a claim is not the same as asserting its opposite."
+        },
+        {
+          "prompt": "Passage: Few would dispute that the reforms improved access to education, but their effect on the quality of teaching is far harder to judge.\nStatement: The writer thinks it is clear that the reforms improved the quality of teaching.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "No",
+          "explanation": "The writer says the effect on quality is 'far harder to judge', which contradicts 'it is clear' → No. Trap: the statement takes the certainty about access and applies it to quality."
+        },
+        {
+          "prompt": "Passage: The painting is usually attributed to a single artist, although I suspect that his assistants completed much of the background.\nStatement: The writer doubts that the whole painting is the work of one person.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Yes",
+          "explanation": "'I suspect that his assistants completed much of the background' = the writer doubts one artist painted all of it → Yes. 'Suspect' and 'doubt' are both tentative, so the degree of certainty matches."
+        },
+        {
+          "prompt": "Passage: Wolves may help forests recover by keeping deer numbers down, but the scale of this effect is still debated by ecologists.\nStatement: The writer states that ecologists agree wolves have a large effect on forest recovery.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "No",
+          "explanation": "'Still debated by ecologists' contradicts 'ecologists agree'; the writer also hedges with 'may' → No."
+        },
+        {
+          "prompt": "Passage: Urban farming is unlikely to feed entire cities, but it may have educational and social benefits that are harder to measure.\nStatement: The writer believes urban farming produces healthier food than conventional agriculture.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The writer discusses quantity of food and educational and social benefits, not the healthiness of the food → Not Given. Trap: a generally positive tone does not mean the writer supports every positive claim."
+        },
+        {
+          "prompt": "Passage: The decline in reading for pleasure among teenagers is often blamed on smartphones, and while this explanation is plausible, it has rarely been tested directly.\nStatement: The writer thinks smartphones are the only cause of the decline in teenage reading.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The writer calls the explanation 'plausible' but untested, and says nothing about other possible causes, so we cannot tell whether the writer sees smartphones as the only cause → Not Given. Trap: 'plausible' ≠ 'the only cause'."
+        },
+        {
+          "prompt": "Passage: The archive's records are incomplete for the years before 1850, so any estimate of the town's population at that time must be treated with caution.\nStatement: The writer suggests that population figures for the town before 1850 may not be reliable.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": "Yes",
+          "explanation": "'Must be treated with caution' because the records are 'incomplete' = the figures 'may not be reliable' → Yes."
+        }
+      ]
+    },
+    {
+      "id": "rs-tfng-s3-scope",
+      "stage": 3,
+      "task": "Reading",
+      "title": "T/F/NG: scope and implied meaning",
+      "instructions": "Decide whether the statement is True, False or Not Given according to the passage extract.",
+      "items": [
+        {
+          "prompt": "Passage: Until the 1950s, the disease was thought to be spread through contaminated water; it was later shown to be transmitted by insects.\nStatement: The disease is transmitted through contaminated water.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "Water was the old belief ('was thought … until the 1950s'); it was 'later shown' to be insects. The statement presents the old belief as fact → False."
+        },
+        {
+          "prompt": "Passage: The technique, previously confined to specialist laboratories, is now used in many hospitals.\nStatement: The technique is no longer used only in specialist laboratories.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Previously confined to specialist laboratories' + 'now used in many hospitals' = no longer only in laboratories → True. 'Confined to' means 'only in'."
+        },
+        {
+          "prompt": "Passage: Among the species surveyed in northern Europe, the population of this butterfly showed the steepest decline.\nStatement: This butterfly has declined more steeply than any other butterfly in the world.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The superlative applies only to 'the species surveyed in northern Europe'. We know nothing about butterflies elsewhere → Not Given. Trap: the statement widens the scope."
+        },
+        {
+          "prompt": "Passage: The canal, once the main route for transporting coal from the mines, fell out of use when the railway arrived.\nStatement: The canal is still used to transport coal.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Once the main route' and 'fell out of use' show it is no longer used → False."
+        },
+        {
+          "prompt": "Passage: The two languages share a large number of words, but this is largely the result of borrowing rather than common origin.\nStatement: Most of the words shared by the two languages come from a common ancestral language.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Largely the result of borrowing rather than common origin' means most shared words were borrowed. 'Most … come from a common ancestral language' contradicts this → False."
+        },
+        {
+          "prompt": "Passage: Not until the invention of the telescope could astronomers observe the moons of other planets.\nStatement: Before the telescope, astronomers were unable to see the moons of other planets.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Not until X could they Y' means they could not do Y before X → True. Learn to read this inverted structure: the meaning is negative before the event."
+        },
+        {
+          "prompt": "Passage: The ruling only applies to companies with more than 250 employees.\nStatement: Businesses with 50 staff are exempt from the ruling.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "A firm with 50 staff is well below 250, and the ruling 'only applies' to firms with more than 250. So it does not apply to them, which means they are exempt → True. 'Only' makes the limit exclusive."
+        },
+        {
+          "prompt": "Passage: The earliest surviving map of the region dates from the twelfth century.\nStatement: No maps of the region were made before the twelfth century.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "'Earliest surviving' means the oldest one that still exists. Older maps may have been made and lost → Not Given. Trap: 'surviving' limits the claim."
+        },
+        {
+          "prompt": "Passage: The researchers' model predicted the flood correctly, but they acknowledge that its success in this case may have been partly due to chance.\nStatement: The researchers believe luck may have contributed to the model's accurate prediction.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Acknowledge that its success … may have been partly due to chance' = they believe luck may have contributed → True. The hedges match ('may', 'partly' ~ 'contributed')."
+        },
+        {
+          "prompt": "Passage: The bird is now rarely seen in the lowlands, where it was once common.\nStatement: The bird has disappeared entirely from the lowlands.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Rarely seen' means it is still occasionally seen, so it has not 'disappeared entirely' → False. Rarely ≠ never."
+        },
+        {
+          "prompt": "Passage: The festival has been held every year since 1972, except during two years of severe flooding.\nStatement: Attendance at the festival has risen every year since 1972.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage tells us how often the festival was held, not how many people came → Not Given. Trap: 'every year since 1972' is repeated from the passage, but the topic (attendance) is new."
+        },
+        {
+          "prompt": "Passage: The material is lighter than steel and, according to its manufacturers, just as strong.\nStatement: Independent tests have confirmed that the material is as strong as steel.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The strength claim comes from 'its manufacturers'. The passage says nothing about independent tests, either confirming or rejecting it → Not Given. Trap: a claim reported as someone's opinion is not a confirmed fact."
+        }
+      ]
+    },
+    {
+      "id": "rs-tfng-s3-mixed",
+      "stage": 3,
+      "task": "Reading",
+      "title": "T/F/NG: mixed review",
+      "instructions": "Decide whether the statement is True, False or Not Given according to the passage extract.",
+      "items": [
+        {
+          "prompt": "Passage: Although the vaccine was developed in the 1950s, it was not widely available in rural areas until two decades later.\nStatement: Rural communities had access to the vaccine as soon as it was developed.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Not widely available in rural areas until two decades later' contradicts 'as soon as it was developed' → False."
+        },
+        {
+          "prompt": "Passage: The tower is often described as the oldest building in the city, but parts of the nearby church are thought to be older.\nStatement: There is some doubt about whether the tower is the oldest building in the city.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "The common description is challenged: 'parts of the nearby church are thought to be older'. So there is doubt → True. The statement is hedged ('some doubt') to match the passage's 'thought to be'."
+        },
+        {
+          "prompt": "Passage: Of the patients who received the treatment, roughly a third showed improvement, a figure only slightly higher than in the group given a placebo.\nStatement: The treatment was much more effective than the placebo.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Only slightly higher' contradicts 'much more effective' → False. Trap: degree words (slightly / much / considerably)."
+        },
+        {
+          "prompt": "Passage: The earthquake caused relatively little damage, largely because building regulations had been strengthened after an earlier disaster.\nStatement: Stricter building rules helped to limit the damage caused by the earthquake.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Largely because building regulations had been strengthened' = stricter rules helped limit the damage → True. 'Strengthened regulations' → 'stricter rules'."
+        },
+        {
+          "prompt": "Passage: The species was first described by scientists in 1880, from specimens collected on the island's southern coast.\nStatement: The species was unknown to the island's inhabitants before 1880.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "1880 is when scientists first described it. Local people may have known it long before; the passage does not say → Not Given. Trap: 'first described by scientists' ≠ 'first known to anyone'."
+        },
+        {
+          "prompt": "Passage: Attempts to reintroduce the beaver have succeeded in some river valleys, while in others the animals failed to establish themselves.\nStatement: The reintroduction of beavers has had mixed results.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "Success in some valleys and failure in others = mixed results → True. The statement summarises the whole sentence."
+        },
+        {
+          "prompt": "Passage: The decline in the bee population is unlikely to have a single cause; pesticides, disease and habitat loss are all thought to play a role.\nStatement: Pesticides are the main cause of the decline in bees.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "The passage lists pesticides as one of several factors but does not rank them. 'Not a single cause' does not rule out one cause being the main one → Not Given. Trap: 'not the only cause' ≠ 'not the main cause'."
+        },
+        {
+          "prompt": "Passage: Contrary to popular belief, the city's famous canals were built primarily for drainage rather than for transport.\nStatement: Transport was the main purpose of the city's canals.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Primarily for drainage rather than for transport' contradicts 'transport was the main purpose' → False. 'Contrary to popular belief' warns you that the common idea is wrong."
+        },
+        {
+          "prompt": "Passage: The method is cheaper than the alternatives, though not necessarily faster.\nStatement: The method is slower than the alternatives.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "'Not necessarily faster' means it may or may not be faster; it does not say the method is slower → Not Given. Trap: 'not necessarily X' ≠ 'the opposite of X'."
+        },
+        {
+          "prompt": "Passage: By the time the report was published, most of its recommendations had already been adopted.\nStatement: Some of the report's recommendations were put into practice before it was published.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "True",
+          "explanation": "'Most … had already been adopted' by publication means at least some were put into practice before it → True. If most is true, some must also be true."
+        },
+        {
+          "prompt": "Passage: The glacier has retreated by several hundred metres over the past century, a trend that scientists link to rising temperatures in the region.\nStatement: The glacier began to retreat because of human activity.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "Not Given",
+          "explanation": "Scientists link the retreat to rising temperatures, but the passage does not say what caused the temperatures to rise, or when the retreat began → Not Given. Don't add a cause from your own knowledge."
+        },
+        {
+          "prompt": "Passage: Early versions of the device were too heavy to be carried easily; it was only after lighter batteries became available that portable models were produced.\nStatement: Portable models of the device existed before lighter batteries were developed.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": "False",
+          "explanation": "'Only after lighter batteries became available' were portable models produced, so they did not exist before → False. 'Only after' fixes the order of events."
+        }
+      ]
+    }
+  ]
+}
