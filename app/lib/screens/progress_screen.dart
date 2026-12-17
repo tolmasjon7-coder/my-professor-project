@@ -7,6 +7,7 @@ import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/goal.dart';
+import 'size_test_screen.dart';
 
 class ProgressScreen extends StatelessWidget {
   const ProgressScreen({super.key});
@@ -34,6 +35,7 @@ class ProgressScreen extends StatelessWidget {
           subtitle: 'Your activity and results',
           children: [
             const DailyGoalCard(),
+            const SizeTestCard(),
             _WeekCard(week: week, goal: progress.dailyGoal),
             ResponsiveGrid(
               minItemWidth: 160,

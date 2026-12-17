@@ -1,0 +1,3079 @@
+{
+ "source": "Word families ranked by frequency with the open wordfreq data (CC BY-SA 4.0) and WordNet; items written for this app.",
+ "bands": [
+  {
+   "band": 1,
+   "items": [
+    {
+     "word": "build",
+     "pos": "verb",
+     "sentence": "They will build it here.",
+     "answer": "make by joining parts together",
+     "distractors": [
+      "sell for a good price",
+      "look for everywhere",
+      "carry to another place"
+     ]
+    },
+    {
+     "word": "parent",
+     "pos": "noun",
+     "sentence": "She spoke to a parent.",
+     "answer": "a mother or father",
+     "distractors": [
+      "a person who teaches children",
+      "a doctor for young people",
+      "a person who lives nearby"
+     ]
+    },
+    {
+     "word": "explain",
+     "pos": "verb",
+     "sentence": "Please explain it again.",
+     "answer": "make clear by talking",
+     "distractors": [
+      "write down quickly",
+      "read out loud",
+      "say no to"
+     ]
+    },
+    {
+     "word": "compete",
+     "pos": "verb",
+     "sentence": "They often compete.",
+     "answer": "try to win against others",
+     "distractors": [
+      "help each other",
+      "talk about money",
+      "move to new places"
+     ]
+    },
+    {
+     "word": "reduce",
+     "pos": "verb",
+     "sentence": "We must reduce it.",
+     "answer": "make smaller or less",
+     "distractors": [
+      "make stronger",
+      "keep safe",
+      "share with others"
+     ]
+    },
+    {
+     "word": "risk",
+     "pos": "noun",
+     "sentence": "There is a risk.",
+     "answer": "a chance that something bad happens",
+     "distractors": [
+      "a reason to feel happy",
+      "a short rest from work",
+      "a place to keep money"
+     ]
+    },
+    {
+     "word": "park",
+     "pos": "noun",
+     "sentence": "We met in the park.",
+     "answer": "a public area of grass and trees",
+     "distractors": [
+      "a large shop that sells food",
+      "a room for reading and studying",
+      "a building for watching films"
+     ]
+    },
+    {
+     "word": "trade",
+     "pos": "noun",
+     "sentence": "The trade has grown.",
+     "answer": "buying and selling of goods",
+     "distractors": [
+      "number of people living there",
+      "fear of something bad",
+      "group of armed soldiers"
+     ]
+    },
+    {
+     "word": "usual",
+     "pos": "adjective",
+     "sentence": "That is the usual time.",
+     "answer": "normal or most common",
+     "distractors": [
+      "wrong or too late",
+      "very short",
+      "most important"
+     ]
+    },
+    {
+     "word": "evident",
+     "pos": "adjective",
+     "sentence": "It was evident.",
+     "answer": "easy to see or understand",
+     "distractors": [
+      "hard to believe",
+      "kept secret",
+      "very expensive"
+     ]
+    },
+    {
+     "word": "reside",
+     "pos": "verb",
+     "sentence": "They reside there.",
+     "answer": "have their home",
+     "distractors": [
+      "work for no money",
+      "go on holiday",
+      "hide from others"
+     ]
+    },
+    {
+     "word": "campaign",
+     "pos": "noun",
+     "sentence": "The campaign was successful.",
+     "answer": "planned actions to reach a goal",
+     "distractors": [
+      "a meal for many guests",
+      "a long trip by sea",
+      "a game played with a ball"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 2,
+   "items": [
+    {
+     "word": "intend",
+     "pos": "verb",
+     "sentence": "She intends to stay.",
+     "answer": "has a plan",
+     "distractors": [
+      "is afraid",
+      "is not allowed",
+      "has no time"
+     ]
+    },
+    {
+     "word": "purchase",
+     "pos": "verb",
+     "sentence": "He purchased it yesterday.",
+     "answer": "paid money for",
+     "distractors": [
+      "fixed quickly",
+      "lost somewhere",
+      "cleaned carefully"
+     ]
+    },
+    {
+     "word": "indicate",
+     "pos": "verb",
+     "sentence": "The results indicate this.",
+     "answer": "show or point to",
+     "distractors": [
+      "hide or cover",
+      "change or damage",
+      "repeat again and again"
+     ]
+    },
+    {
+     "word": "celebrate",
+     "pos": "verb",
+     "sentence": "They celebrated last night.",
+     "answer": "had a party for a special reason",
+     "distractors": [
+      "stayed at home and slept",
+      "argued loudly with each other",
+      "worked late at the office"
+     ]
+    },
+    {
+     "word": "estimate",
+     "pos": "verb",
+     "sentence": "They estimated the weight.",
+     "answer": "guessed the amount of",
+     "distractors": [
+      "complained about",
+      "carefully wrote down",
+      "were surprised by"
+     ]
+    },
+    {
+     "word": "negotiate",
+     "pos": "verb",
+     "sentence": "They negotiated for weeks.",
+     "answer": "talked to reach an agreement",
+     "distractors": [
+      "travelled by train",
+      "waited in silence",
+      "fought with weapons"
+     ]
+    },
+    {
+     "word": "youth",
+     "pos": "noun",
+     "sentence": "He spoke about his youth.",
+     "answer": "the time when he was young",
+     "distractors": [
+      "his plans for the future",
+      "his job in the city",
+      "the time when he was ill"
+     ]
+    },
+    {
+     "word": "prize",
+     "pos": "noun",
+     "sentence": "She got a prize.",
+     "answer": "something given to a winner",
+     "distractors": [
+      "a small cut on the hand",
+      "a bad mark at school",
+      "a letter from the bank"
+     ]
+    },
+    {
+     "word": "captain",
+     "pos": "noun",
+     "sentence": "Ask the captain.",
+     "answer": "the person in charge of a ship",
+     "distractors": [
+      "the person who cooks food",
+      "the person who cleans rooms",
+      "the person who sells tickets"
+     ]
+    },
+    {
+     "word": "motive",
+     "pos": "noun",
+     "sentence": "Nobody knew his motive.",
+     "answer": "reason for doing something",
+     "distractors": [
+      "home address",
+      "place of birth",
+      "family name"
+     ]
+    },
+    {
+     "word": "aspect",
+     "pos": "noun",
+     "sentence": "Consider every aspect.",
+     "answer": "part or side of something",
+     "distractors": [
+      "person in the room",
+      "price you must pay",
+      "rule you must obey"
+     ]
+    },
+    {
+     "word": "pray",
+     "pos": "verb",
+     "sentence": "They pray every morning.",
+     "answer": "speak to God",
+     "distractors": [
+      "run in the park",
+      "read the news",
+      "wash their clothes"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 3,
+   "items": [
+    {
+     "word": "blind",
+     "pos": "adjective",
+     "sentence": "Her grandfather is blind.",
+     "answer": "not able to see",
+     "distractors": [
+      "not able to hear",
+      "not able to walk",
+      "not able to speak"
+     ]
+    },
+    {
+     "word": "stretch",
+     "pos": "verb",
+     "sentence": "She stretched slowly.",
+     "answer": "pushed her arms and legs out",
+     "distractors": [
+      "turned her head around",
+      "closed her eyes tightly",
+      "moved her feet quickly"
+     ]
+    },
+    {
+     "word": "depth",
+     "pos": "noun",
+     "sentence": "Measure the depth.",
+     "answer": "distance from top to bottom",
+     "distractors": [
+      "weight of the object",
+      "speed of the water",
+      "age of the tree"
+     ]
+    },
+    {
+     "word": "deputy",
+     "pos": "noun",
+     "sentence": "She spoke to the deputy.",
+     "answer": "person second in charge",
+     "distractors": [
+      "person who builds houses",
+      "person who drives a taxi",
+      "person who sells newspapers"
+     ]
+    },
+    {
+     "word": "thick",
+     "pos": "adjective",
+     "sentence": "The walls are thick.",
+     "answer": "wide from front to back",
+     "distractors": [
+      "very clean and bright",
+      "built a long time ago",
+      "covered with pictures"
+     ]
+    },
+    {
+     "word": "injure",
+     "pos": "verb",
+     "sentence": "He was injured.",
+     "answer": "hurt in his body",
+     "distractors": [
+      "sent away from home",
+      "given a new job",
+      "asked many questions"
+     ]
+    },
+    {
+     "word": "punch",
+     "pos": "verb",
+     "sentence": "She punched him.",
+     "answer": "hit with a closed hand",
+     "distractors": [
+      "called on the phone",
+      "smiled at warmly",
+      "laughed at loudly"
+     ]
+    },
+    {
+     "word": "acknowledge",
+     "pos": "verb",
+     "sentence": "He acknowledged the mistake.",
+     "answer": "accepted as true",
+     "distractors": [
+      "tried to hide",
+      "did not notice",
+      "blamed someone else for"
+     ]
+    },
+    {
+     "word": "dense",
+     "pos": "adjective",
+     "sentence": "The forest was dense.",
+     "answer": "full of things close together",
+     "distractors": [
+      "very old and dry",
+      "burnt by fire",
+      "quiet and peaceful"
+     ]
+    },
+    {
+     "word": "horror",
+     "pos": "noun",
+     "sentence": "They watched in horror.",
+     "answer": "great fear and shock",
+     "distractors": [
+      "great pleasure",
+      "complete silence",
+      "calm interest"
+     ]
+    },
+    {
+     "word": "insist",
+     "pos": "verb",
+     "sentence": "She insisted.",
+     "answer": "said strongly that it must happen",
+     "distractors": [
+      "left without saying goodbye",
+      "started to cry quietly",
+      "agreed with everyone"
+     ]
+    },
+    {
+     "word": "resign",
+     "pos": "verb",
+     "sentence": "The manager resigned.",
+     "answer": "gave up the job",
+     "distractors": [
+      "got more money",
+      "made a mistake",
+      "went on holiday"
+     ]
+    },
+    {
+     "word": "bonus",
+     "pos": "noun",
+     "sentence": "Everyone got a bonus.",
+     "answer": "extra money for good work",
+     "distractors": [
+      "a written warning",
+      "a new uniform",
+      "a short test"
+     ]
+    },
+    {
+     "word": "dispute",
+     "pos": "noun",
+     "sentence": "There was a dispute.",
+     "answer": "a serious disagreement",
+     "distractors": [
+      "a big party",
+      "a long silence",
+      "a heavy storm"
+     ]
+    },
+    {
+     "word": "rival",
+     "pos": "noun",
+     "sentence": "He met his rival.",
+     "answer": "person he competes against",
+     "distractors": [
+      "person he is married to",
+      "person he works for",
+      "person he teaches"
+     ]
+    },
+    {
+     "word": "conscious",
+     "pos": "adjective",
+     "sentence": "The patient is conscious.",
+     "answer": "awake and able to think",
+     "distractors": [
+      "very weak and tired",
+      "ready to go home",
+      "in great pain"
+     ]
+    },
+    {
+     "word": "neighbour",
+     "pos": "noun",
+     "sentence": "Her neighbour called.",
+     "answer": "person who lives next to her",
+     "distractors": [
+      "person who works with her",
+      "person who taught her",
+      "person who sold her food"
+     ]
+    },
+    {
+     "word": "ugly",
+     "pos": "adjective",
+     "sentence": "The building is ugly.",
+     "answer": "not nice to look at",
+     "distractors": [
+      "very tall",
+      "very old",
+      "full of people"
+     ]
+    },
+    {
+     "word": "refugee",
+     "pos": "noun",
+     "sentence": "He met a refugee.",
+     "answer": "person who left home to escape danger",
+     "distractors": [
+      "person who works on a farm",
+      "person who writes for newspapers",
+      "person who repairs cars"
+     ]
+    },
+    {
+     "word": "funeral",
+     "pos": "noun",
+     "sentence": "They went to the funeral.",
+     "answer": "meeting held after someone dies",
+     "distractors": [
+      "game between two schools",
+      "show of new paintings",
+      "meeting of business leaders"
+     ]
+    },
+    {
+     "word": "confront",
+     "pos": "verb",
+     "sentence": "She confronted him.",
+     "answer": "spoke to him directly about a problem",
+     "distractors": [
+      "sent him a gift",
+      "ran away from him",
+      "helped him with work"
+     ]
+    },
+    {
+     "word": "distract",
+     "pos": "verb",
+     "sentence": "The noise distracted her.",
+     "answer": "took her attention away",
+     "distractors": [
+      "woke her up",
+      "made her feel ill",
+      "made her laugh"
+     ]
+    },
+    {
+     "word": "verify",
+     "pos": "verb",
+     "sentence": "Please verify the address.",
+     "answer": "check that it is correct",
+     "distractors": [
+      "forget about",
+      "send to us",
+      "read aloud"
+     ]
+    },
+    {
+     "word": "cave",
+     "pos": "noun",
+     "sentence": "They found a cave.",
+     "answer": "a large hole in a hill",
+     "distractors": [
+      "an old wooden boat",
+      "a field of wild flowers",
+      "a path through trees"
+     ]
+    },
+    {
+     "word": "heritage",
+     "pos": "noun",
+     "sentence": "Protect our heritage.",
+     "answer": "history and traditions we share",
+     "distractors": [
+      "money in the bank",
+      "children and young people",
+      "roads and bridges"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 4,
+   "items": [
+    {
+     "word": "lung",
+     "pos": "noun",
+     "sentence": "His lung was damaged.",
+     "answer": "body part used for breathing",
+     "distractors": [
+      "bone in the arm",
+      "muscle in the back",
+      "part of the ear"
+     ]
+    },
+    {
+     "word": "agenda",
+     "pos": "noun",
+     "sentence": "Look at the agenda.",
+     "answer": "list of things to discuss",
+     "distractors": [
+      "map of the city",
+      "bill for the meal",
+      "photo of the team"
+     ]
+    },
+    {
+     "word": "overwhelm",
+     "pos": "verb",
+     "sentence": "The news overwhelmed her.",
+     "answer": "affected her too strongly",
+     "distractors": [
+      "made her bored",
+      "was kept from her",
+      "made her laugh"
+     ]
+    },
+    {
+     "word": "harmony",
+     "pos": "noun",
+     "sentence": "They lived in harmony.",
+     "answer": "peace and agreement",
+     "distractors": [
+      "a large city",
+      "fear and danger",
+      "hunger and need"
+     ]
+    },
+    {
+     "word": "wisdom",
+     "pos": "noun",
+     "sentence": "She is known for her wisdom.",
+     "answer": "good sense from experience",
+     "distractors": [
+      "great beauty",
+      "loud voice",
+      "great wealth"
+     ]
+    },
+    {
+     "word": "clerk",
+     "pos": "noun",
+     "sentence": "Ask the clerk.",
+     "answer": "person who does office work",
+     "distractors": [
+      "person who fixes cars",
+      "person who grows food",
+      "person who drives buses"
+     ]
+    },
+    {
+     "word": "cheek",
+     "pos": "noun",
+     "sentence": "She touched his cheek.",
+     "answer": "side of the face",
+     "distractors": [
+      "top of the head",
+      "back of the neck",
+      "inside of the hand"
+     ]
+    },
+    {
+     "word": "merchant",
+     "pos": "noun",
+     "sentence": "He was a merchant.",
+     "answer": "person who buys and sells goods",
+     "distractors": [
+      "person who builds ships",
+      "person who catches fish",
+      "person who writes songs"
+     ]
+    },
+    {
+     "word": "fatal",
+     "pos": "adjective",
+     "sentence": "The accident was fatal.",
+     "answer": "causing someone to die",
+     "distractors": [
+      "caused by bad weather",
+      "not anyone's fault",
+      "seen by many people"
+     ]
+    },
+    {
+     "word": "transparent",
+     "pos": "adjective",
+     "sentence": "The bag is transparent.",
+     "answer": "easy to see through",
+     "distractors": [
+      "made of paper",
+      "very easy to fold",
+      "very strong"
+     ]
+    },
+    {
+     "word": "weave",
+     "pos": "verb",
+     "sentence": "She weaves at home.",
+     "answer": "makes cloth by crossing threads",
+     "distractors": [
+      "cooks food for sale",
+      "teaches small children",
+      "grows vegetables"
+     ]
+    },
+    {
+     "word": "brutal",
+     "pos": "adjective",
+     "sentence": "It was a brutal attack.",
+     "answer": "very cruel and violent",
+     "distractors": [
+      "carefully planned",
+      "easily stopped",
+      "not very serious"
+     ]
+    },
+    {
+     "word": "blanket",
+     "pos": "noun",
+     "sentence": "Bring a blanket.",
+     "answer": "large warm cover for a bed",
+     "distractors": [
+      "large bag for travel",
+      "small box for food",
+      "long stick for walking"
+     ]
+    },
+    {
+     "word": "pulse",
+     "pos": "noun",
+     "sentence": "The nurse checked his pulse.",
+     "answer": "beat of the heart",
+     "distractors": [
+      "weight of the body",
+      "heat of the body",
+      "colour of the skin"
+     ]
+    },
+    {
+     "word": "cabin",
+     "pos": "noun",
+     "sentence": "They stayed in a cabin.",
+     "answer": "small wooden house",
+     "distractors": [
+      "large modern hotel",
+      "hospital for children",
+      "big apartment building"
+     ]
+    },
+    {
+     "word": "convey",
+     "pos": "verb",
+     "sentence": "Words cannot convey her feelings.",
+     "answer": "show or express",
+     "distractors": [
+      "change or improve",
+      "hide or protect",
+      "end or stop"
+     ]
+    },
+    {
+     "word": "devastate",
+     "pos": "verb",
+     "sentence": "The storm devastated the town.",
+     "answer": "damaged very badly",
+     "distractors": [
+      "came close to",
+      "missed completely",
+      "brought rain to"
+     ]
+    },
+    {
+     "word": "clash",
+     "pos": "verb",
+     "sentence": "The two groups clashed.",
+     "answer": "fought or argued",
+     "distractors": [
+      "joined together",
+      "moved away",
+      "met for dinner"
+     ]
+    },
+    {
+     "word": "fare",
+     "pos": "noun",
+     "sentence": "The fare has increased.",
+     "answer": "money paid for a journey",
+     "distractors": [
+      "number of students",
+      "speed of the trains",
+      "amount of rain"
+     ]
+    },
+    {
+     "word": "thief",
+     "pos": "noun",
+     "sentence": "They saw the thief.",
+     "answer": "person who steals",
+     "distractors": [
+      "person who sings",
+      "person who cooks",
+      "person who teaches"
+     ]
+    },
+    {
+     "word": "adjacent",
+     "pos": "adjective",
+     "sentence": "The rooms are adjacent.",
+     "answer": "next to each other",
+     "distractors": [
+      "very large and bright",
+      "empty and cold",
+      "painted the same colour"
+     ]
+    },
+    {
+     "word": "collar",
+     "pos": "noun",
+     "sentence": "His collar was dirty.",
+     "answer": "part of a shirt around the neck",
+     "distractors": [
+      "bottom of his shoe",
+      "front of his car",
+      "top of his hat"
+     ]
+    },
+    {
+     "word": "herb",
+     "pos": "noun",
+     "sentence": "Add a herb.",
+     "answer": "plant used to give food taste",
+     "distractors": [
+      "small piece of meat",
+      "kind of hard cheese",
+      "drop of lemon juice"
+     ]
+    },
+    {
+     "word": "sketch",
+     "pos": "verb",
+     "sentence": "She sketched the house.",
+     "answer": "made a quick drawing of",
+     "distractors": [
+      "cleaned carefully",
+      "sold for money",
+      "walked around"
+     ]
+    },
+    {
+     "word": "fade",
+     "pos": "verb",
+     "sentence": "The colours faded.",
+     "answer": "became less bright",
+     "distractors": [
+      "became mixed together",
+      "were painted again",
+      "looked very new"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 5,
+   "items": [
+    {
+     "word": "casualty",
+     "pos": "noun",
+     "sentence": "They reported one casualty.",
+     "answer": "person hurt or killed",
+     "distractors": [
+      "person who saw what happened",
+      "person who ran away",
+      "person who gave money"
+     ]
+    },
+    {
+     "word": "fraction",
+     "pos": "noun",
+     "sentence": "He received a fraction of the money.",
+     "answer": "a small part",
+     "distractors": [
+      "a large extra amount",
+      "a written promise",
+      "a careful record"
+     ]
+    },
+    {
+     "word": "shallow",
+     "pos": "adjective",
+     "sentence": "The water is shallow.",
+     "answer": "not deep",
+     "distractors": [
+      "very cold",
+      "not clean",
+      "moving fast"
+     ]
+    },
+    {
+     "word": "profound",
+     "pos": "adjective",
+     "sentence": "It had a profound effect.",
+     "answer": "very great",
+     "distractors": [
+      "very short",
+      "very pleasant",
+      "very strange"
+     ]
+    },
+    {
+     "word": "fabulous",
+     "pos": "adjective",
+     "sentence": "It was a fabulous party.",
+     "answer": "extremely good",
+     "distractors": [
+      "very noisy",
+      "rather sad",
+      "too expensive"
+     ]
+    },
+    {
+     "word": "detain",
+     "pos": "verb",
+     "sentence": "The driver was detained.",
+     "answer": "kept and not allowed to leave",
+     "distractors": [
+      "followed by someone secretly",
+      "given a written warning",
+      "praised in front of others"
+     ]
+    },
+    {
+     "word": "frighten",
+     "pos": "verb",
+     "sentence": "It frightened her.",
+     "answer": "made her afraid",
+     "distractors": [
+      "made her tired",
+      "made her laugh",
+      "made her angry"
+     ]
+    },
+    {
+     "word": "nationwide",
+     "pos": "adjective",
+     "sentence": "The search was nationwide.",
+     "answer": "across the whole country",
+     "distractors": [
+      "very careful and slow",
+      "done only at night",
+      "done by one person"
+     ]
+    },
+    {
+     "word": "cement",
+     "pos": "noun",
+     "sentence": "They bought some cement.",
+     "answer": "grey powder used in building",
+     "distractors": [
+      "dry food for animals",
+      "thin paper for windows",
+      "strong liquid for cleaning"
+     ]
+    },
+    {
+     "word": "texture",
+     "pos": "noun",
+     "sentence": "I like the texture.",
+     "answer": "way it feels when touched",
+     "distractors": [
+      "way it smells when cooked",
+      "sound it makes when used",
+      "shape it has from above"
+     ]
+    },
+    {
+     "word": "ashamed",
+     "pos": "adjective",
+     "sentence": "He felt ashamed.",
+     "answer": "bad about something he did wrong",
+     "distractors": [
+      "pleased with his own success",
+      "tired after working all day",
+      "afraid of being left alone"
+     ]
+    },
+    {
+     "word": "awaken",
+     "pos": "verb",
+     "sentence": "It awakened him.",
+     "answer": "made him stop sleeping",
+     "distractors": [
+      "made him feel sick",
+      "made him lose his way",
+      "made him leave home"
+     ]
+    },
+    {
+     "word": "shortage",
+     "pos": "noun",
+     "sentence": "There is a shortage of water.",
+     "answer": "a lack",
+     "distractors": [
+      "a waste",
+      "a high price",
+      "a careful sharing"
+     ]
+    },
+    {
+     "word": "peel",
+     "pos": "verb",
+     "sentence": "She peeled the orange.",
+     "answer": "took the skin off",
+     "distractors": [
+      "cut in half",
+      "pressed the juice from",
+      "put in a bag"
+     ]
+    },
+    {
+     "word": "furious",
+     "pos": "adjective",
+     "sentence": "He was furious.",
+     "answer": "very angry",
+     "distractors": [
+      "very tired",
+      "very hungry",
+      "very surprised"
+     ]
+    },
+    {
+     "word": "heir",
+     "pos": "noun",
+     "sentence": "He is the heir.",
+     "answer": "person who will get the family money",
+     "distractors": [
+      "person who looks after the house",
+      "person who owes the bank money",
+      "oldest member of the family"
+     ]
+    },
+    {
+     "word": "wagon",
+     "pos": "noun",
+     "sentence": "They loaded the wagon.",
+     "answer": "box on wheels pulled by animals",
+     "distractors": [
+      "small boat with a sail",
+      "large bag made of cloth",
+      "big basket for carrying fruit"
+     ]
+    },
+    {
+     "word": "intake",
+     "pos": "noun",
+     "sentence": "Reduce your salt intake.",
+     "answer": "amount you eat or drink",
+     "distractors": [
+      "amount you throw away",
+      "amount you keep at home",
+      "amount you buy each month"
+     ]
+    },
+    {
+     "word": "enrich",
+     "pos": "verb",
+     "sentence": "Travel enriched her life.",
+     "answer": "made better",
+     "distractors": [
+      "made shorter",
+      "made harder",
+      "made quieter"
+     ]
+    },
+    {
+     "word": "shove",
+     "pos": "verb",
+     "sentence": "He shoved me.",
+     "answer": "pushed hard",
+     "distractors": [
+      "shouted at",
+      "laughed at",
+      "waved at"
+     ]
+    },
+    {
+     "word": "knit",
+     "pos": "verb",
+     "sentence": "She knits in the evenings.",
+     "answer": "makes clothes from wool",
+     "distractors": [
+      "paints small pictures",
+      "sings in a group",
+      "writes long letters"
+     ]
+    },
+    {
+     "word": "harmful",
+     "pos": "adjective",
+     "sentence": "It is harmful.",
+     "answer": "causing damage",
+     "distractors": [
+      "very common",
+      "easy to use",
+      "not expensive"
+     ]
+    },
+    {
+     "word": "refuge",
+     "pos": "noun",
+     "sentence": "They found refuge in the church.",
+     "answer": "a safe place",
+     "distractors": [
+      "a good job",
+      "an old friend",
+      "hidden money"
+     ]
+    },
+    {
+     "word": "obstruct",
+     "pos": "verb",
+     "sentence": "The new building obstructs the view.",
+     "answer": "blocks",
+     "distractors": [
+      "improves",
+      "is part of",
+      "is shown in"
+     ]
+    },
+    {
+     "word": "masterpiece",
+     "pos": "noun",
+     "sentence": "It is his masterpiece.",
+     "answer": "his best work",
+     "distractors": [
+      "his first home",
+      "his biggest mistake",
+      "his only car"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 6,
+   "items": [
+    {
+     "word": "literacy",
+     "pos": "noun",
+     "sentence": "Literacy is improving there.",
+     "answer": "the ability to read and write",
+     "distractors": [
+      "the ability to find work",
+      "the number of births",
+      "the quality of the roads"
+     ]
+    },
+    {
+     "word": "peanut",
+     "pos": "noun",
+     "sentence": "He ate a peanut.",
+     "answer": "a kind of small nut",
+     "distractors": [
+      "a kind of small fish",
+      "a kind of sweet bread",
+      "a kind of green fruit"
+     ]
+    },
+    {
+     "word": "pointless",
+     "pos": "adjective",
+     "sentence": "The meeting was pointless.",
+     "answer": "without any purpose",
+     "distractors": [
+      "full of arguments",
+      "very well planned",
+      "held in secret"
+     ]
+    },
+    {
+     "word": "hardy",
+     "pos": "adjective",
+     "sentence": "These plants are hardy.",
+     "answer": "able to grow in bad weather",
+     "distractors": [
+      "easy to cut and cook",
+      "dangerous to eat",
+      "very expensive to buy"
+     ]
+    },
+    {
+     "word": "foil",
+     "pos": "noun",
+     "sentence": "Wrap it in foil.",
+     "answer": "very thin metal",
+     "distractors": [
+      "thick brown paper",
+      "soft cotton cloth",
+      "dry green leaves"
+     ]
+    },
+    {
+     "word": "encompass",
+     "pos": "verb",
+     "sentence": "The study encompasses many topics.",
+     "answer": "includes",
+     "distractors": [
+      "avoids",
+      "explains clearly",
+      "argues against"
+     ]
+    },
+    {
+     "word": "dough",
+     "pos": "noun",
+     "sentence": "She made the dough.",
+     "answer": "soft mix used to make bread",
+     "distractors": [
+      "thick soup with meat",
+      "sweet cold drink",
+      "strong sauce for fish"
+     ]
+    },
+    {
+     "word": "converge",
+     "pos": "verb",
+     "sentence": "The roads converge here.",
+     "answer": "come together",
+     "distractors": [
+      "end suddenly",
+      "go up a hill",
+      "become very busy"
+     ]
+    },
+    {
+     "word": "crust",
+     "pos": "noun",
+     "sentence": "I don't eat the crust.",
+     "answer": "the hard outside part",
+     "distractors": [
+      "the soft middle part",
+      "the sweet sauce on top",
+      "the small seeds inside"
+     ]
+    },
+    {
+     "word": "indefinite",
+     "pos": "adjective",
+     "sentence": "The delay is indefinite.",
+     "answer": "without a fixed end",
+     "distractors": [
+      "caused by the weather",
+      "shorter than expected",
+      "the fault of the driver"
+     ]
+    },
+    {
+     "word": "inadequate",
+     "pos": "adjective",
+     "sentence": "The supply was inadequate.",
+     "answer": "not enough",
+     "distractors": [
+      "too expensive",
+      "very fresh",
+      "kept secret"
+     ]
+    },
+    {
+     "word": "empathy",
+     "pos": "noun",
+     "sentence": "She showed great empathy.",
+     "answer": "understanding of others' feelings",
+     "distractors": [
+      "skill with numbers",
+      "courage in danger",
+      "speed in her work"
+     ]
+    },
+    {
+     "word": "unpleasant",
+     "pos": "adjective",
+     "sentence": "It was unpleasant.",
+     "answer": "not nice",
+     "distractors": [
+      "not finished",
+      "not true",
+      "not allowed"
+     ]
+    },
+    {
+     "word": "hose",
+     "pos": "noun",
+     "sentence": "Bring the hose.",
+     "answer": "a long tube for water",
+     "distractors": [
+      "a heavy tool for digging",
+      "a large bag for rubbish",
+      "a wooden box for tools"
+     ]
+    },
+    {
+     "word": "grin",
+     "pos": "verb",
+     "sentence": "She grinned at him.",
+     "answer": "smiled widely",
+     "distractors": [
+      "shouted loudly",
+      "looked angrily",
+      "waved quickly"
+     ]
+    },
+    {
+     "word": "whine",
+     "pos": "verb",
+     "sentence": "The child whined all day.",
+     "answer": "complained in a high voice",
+     "distractors": [
+      "played happily outside",
+      "sat quietly reading",
+      "ran around the garden"
+     ]
+    },
+    {
+     "word": "hallway",
+     "pos": "noun",
+     "sentence": "Wait in the hallway.",
+     "answer": "area just inside the front door",
+     "distractors": [
+      "room where food is cooked",
+      "small garden at the back",
+      "space under the roof"
+     ]
+    },
+    {
+     "word": "hypocrisy",
+     "pos": "noun",
+     "sentence": "I hate his hypocrisy.",
+     "answer": "saying one thing and doing another",
+     "distractors": [
+      "always arriving late",
+      "talking too much",
+      "being unkind to animals"
+     ]
+    },
+    {
+     "word": "condense",
+     "pos": "verb",
+     "sentence": "He condensed the report.",
+     "answer": "made shorter",
+     "distractors": [
+      "made public",
+      "checked carefully",
+      "printed in colour"
+     ]
+    },
+    {
+     "word": "unrelated",
+     "pos": "adjective",
+     "sentence": "The two events were unrelated.",
+     "answer": "not connected",
+     "distractors": [
+      "very recent",
+      "carefully planned",
+      "widely reported"
+     ]
+    },
+    {
+     "word": "imaginary",
+     "pos": "adjective",
+     "sentence": "She has an imaginary friend.",
+     "answer": "not real",
+     "distractors": [
+      "very old",
+      "very rich",
+      "foreign"
+     ]
+    },
+    {
+     "word": "blush",
+     "pos": "verb",
+     "sentence": "She blushed.",
+     "answer": "went red in the face",
+     "distractors": [
+      "began to cry",
+      "turned away quickly",
+      "felt very cold"
+     ]
+    },
+    {
+     "word": "tweak",
+     "pos": "verb",
+     "sentence": "He tweaked the design.",
+     "answer": "made small changes to",
+     "distractors": [
+      "threw away",
+      "took the credit for",
+      "argued strongly against"
+     ]
+    },
+    {
+     "word": "ambush",
+     "pos": "verb",
+     "sentence": "They ambushed the soldiers.",
+     "answer": "attacked from a hidden place",
+     "distractors": [
+      "welcomed with a meal",
+      "trained for a long time",
+      "carried across the river"
+     ]
+    },
+    {
+     "word": "pollen",
+     "pos": "noun",
+     "sentence": "There is a lot of pollen.",
+     "answer": "fine powder from flowers",
+     "distractors": [
+      "smoke from cars",
+      "dust from old books",
+      "salt from the sea"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 7,
+   "items": [
+    {
+     "word": "gravel",
+     "pos": "noun",
+     "sentence": "The path was covered with gravel.",
+     "answer": "small loose stones",
+     "distractors": [
+      "short green grass",
+      "flat wooden boards",
+      "thick dark mud"
+     ]
+    },
+    {
+     "word": "sponge",
+     "pos": "noun",
+     "sentence": "She picked up the sponge.",
+     "answer": "a soft thing that holds water",
+     "distractors": [
+      "a small sharp knife",
+      "a heavy metal pan",
+      "a long piece of string"
+     ]
+    },
+    {
+     "word": "famine",
+     "pos": "noun",
+     "sentence": "Many people died during the famine.",
+     "answer": "a time when there is no food",
+     "distractors": [
+      "a time of heavy rain",
+      "a long and cruel war",
+      "a time of very cold weather"
+     ]
+    },
+    {
+     "word": "typhoon",
+     "pos": "noun",
+     "sentence": "The typhoon reached the coast.",
+     "answer": "a very strong storm with wind",
+     "distractors": [
+      "a large fishing boat",
+      "a group of foreign soldiers",
+      "a big wave of sickness"
+     ]
+    },
+    {
+     "word": "yarn",
+     "pos": "noun",
+     "sentence": "She bought some yarn.",
+     "answer": "long thread used to make clothes",
+     "distractors": [
+      "dried fruit for cooking",
+      "cheap paper for writing",
+      "soap for washing hair"
+     ]
+    },
+    {
+     "word": "terminology",
+     "pos": "noun",
+     "sentence": "The terminology was hard to learn.",
+     "answer": "the special words of a subject",
+     "distractors": [
+      "the rules of a game",
+      "the history of a country",
+      "the way a machine works"
+     ]
+    },
+    {
+     "word": "efficacy",
+     "pos": "noun",
+     "sentence": "They tested its efficacy.",
+     "answer": "how well it works",
+     "distractors": [
+      "how much it costs",
+      "how heavy it is",
+      "how old it is"
+     ]
+    },
+    {
+     "word": "petrol",
+     "pos": "noun",
+     "sentence": "We need more petrol.",
+     "answer": "liquid used to make cars go",
+     "distractors": [
+      "flour used to make bread",
+      "wood used to build houses",
+      "salt used to keep meat"
+     ]
+    },
+    {
+     "word": "overhaul",
+     "pos": "verb",
+     "sentence": "They overhauled the engine.",
+     "answer": "checked and repaired all parts of",
+     "distractors": [
+      "took away the key to",
+      "bought a cheaper copy of",
+      "turned off the power to"
+     ]
+    },
+    {
+     "word": "unload",
+     "pos": "verb",
+     "sentence": "They unloaded the truck.",
+     "answer": "took things out of",
+     "distractors": [
+      "washed the outside of",
+      "drove very fast in",
+      "put new wheels on"
+     ]
+    },
+    {
+     "word": "graze",
+     "pos": "verb",
+     "sentence": "The cows were grazing.",
+     "answer": "eating grass in a field",
+     "distractors": [
+      "making a loud noise",
+      "lying down to rest",
+      "running away in fear"
+     ]
+    },
+    {
+     "word": "incite",
+     "pos": "verb",
+     "sentence": "He incited them.",
+     "answer": "made them want to fight",
+     "distractors": [
+      "took photographs of them",
+      "made them wait outside",
+      "sent them back home"
+     ]
+    },
+    {
+     "word": "dazzle",
+     "pos": "verb",
+     "sentence": "The lights dazzled us.",
+     "answer": "blinded us for a moment",
+     "distractors": [
+      "kept us awake all night",
+      "showed us the way home",
+      "made us feel sick"
+     ]
+    },
+    {
+     "word": "clog",
+     "pos": "verb",
+     "sentence": "Leaves clogged the pipe.",
+     "answer": "filled and blocked",
+     "distractors": [
+      "broke a hole in",
+      "made a noise in",
+      "fell on top of"
+     ]
+    },
+    {
+     "word": "quantify",
+     "pos": "verb",
+     "sentence": "It is hard to quantify.",
+     "answer": "express as a number",
+     "distractors": [
+      "explain in simple words",
+      "keep completely secret",
+      "remember very clearly"
+     ]
+    },
+    {
+     "word": "tickle",
+     "pos": "verb",
+     "sentence": "He tickled her.",
+     "answer": "touched her lightly to make her laugh",
+     "distractors": [
+      "shouted at her angrily",
+      "carried her on his back",
+      "gave her a small gift"
+     ]
+    },
+    {
+     "word": "bluff",
+     "pos": "verb",
+     "sentence": "He was only bluffing.",
+     "answer": "trying to trick people by pretending",
+     "distractors": [
+      "resting for a short time",
+      "looking for his keys",
+      "waiting for the bus"
+     ]
+    },
+    {
+     "word": "unpaid",
+     "pos": "adjective",
+     "sentence": "Her work was unpaid.",
+     "answer": "done without getting money",
+     "distractors": [
+      "done late at night",
+      "very hard and dangerous",
+      "done away from home"
+     ]
+    },
+    {
+     "word": "incapable",
+     "pos": "adjective",
+     "sentence": "He is incapable of lying.",
+     "answer": "not able",
+     "distractors": [
+      "very afraid",
+      "very tired",
+      "very proud"
+     ]
+    },
+    {
+     "word": "dizzy",
+     "pos": "adjective",
+     "sentence": "She felt dizzy.",
+     "answer": "as if the room was turning",
+     "distractors": [
+      "very angry with someone",
+      "happy and full of energy",
+      "cold all over her body"
+     ]
+    },
+    {
+     "word": "vile",
+     "pos": "adjective",
+     "sentence": "What a vile smell.",
+     "answer": "very unpleasant",
+     "distractors": [
+      "very weak",
+      "very sweet",
+      "quite unusual"
+     ]
+    },
+    {
+     "word": "slippery",
+     "pos": "adjective",
+     "sentence": "The floor was slippery.",
+     "answer": "so smooth that people fall",
+     "distractors": [
+      "covered in thick dust",
+      "too cold to sit on",
+      "made of old wood"
+     ]
+    },
+    {
+     "word": "covert",
+     "pos": "adjective",
+     "sentence": "They made covert plans.",
+     "answer": "secret and hidden",
+     "distractors": [
+      "large and expensive",
+      "careful and slow",
+      "quick and simple"
+     ]
+    },
+    {
+     "word": "perennial",
+     "pos": "adjective",
+     "sentence": "The problem is perennial.",
+     "answer": "lasting for many years",
+     "distractors": [
+      "easy to solve",
+      "found only in cities",
+      "caused by money"
+     ]
+    },
+    {
+     "word": "accustom",
+     "pos": "adjective",
+     "sentence": "She grew accustomed to it.",
+     "answer": "used to",
+     "distractors": [
+      "tired of",
+      "afraid of",
+      "angry about"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 8,
+   "items": [
+    {
+     "word": "statesman",
+     "pos": "noun",
+     "sentence": "He was a great statesman.",
+     "answer": "a wise leader of a country",
+     "distractors": [
+      "a famous writer of songs",
+      "a skilled builder of ships",
+      "a man who taught children"
+     ]
+    },
+    {
+     "word": "anthology",
+     "pos": "noun",
+     "sentence": "She bought an anthology.",
+     "answer": "a book of works by many writers",
+     "distractors": [
+      "a map of the whole world",
+      "a book about one person's life",
+      "a guide for travelling abroad"
+     ]
+    },
+    {
+     "word": "rationale",
+     "pos": "noun",
+     "sentence": "They explained the rationale for the change.",
+     "answer": "the reason",
+     "distractors": [
+      "the total cost",
+      "the exact date",
+      "the person responsible"
+     ]
+    },
+    {
+     "word": "paramedic",
+     "pos": "noun",
+     "sentence": "A paramedic arrived.",
+     "answer": "someone who treats injured people before hospital",
+     "distractors": [
+      "someone who repairs broken machines",
+      "someone who brings letters",
+      "someone who guards a building"
+     ]
+    },
+    {
+     "word": "misconception",
+     "pos": "noun",
+     "sentence": "That is a common misconception.",
+     "answer": "a wrong belief",
+     "distractors": [
+      "a useful habit",
+      "a polite greeting",
+      "a cheap meal"
+     ]
+    },
+    {
+     "word": "loophole",
+     "pos": "noun",
+     "sentence": "They found a loophole.",
+     "answer": "a way around a rule",
+     "distractors": [
+      "a lost key to the house",
+      "a cheaper place to live",
+      "a new friend at work"
+     ]
+    },
+    {
+     "word": "breadth",
+     "pos": "noun",
+     "sentence": "Measure its breadth.",
+     "answer": "how wide it is",
+     "distractors": [
+      "how deep it is",
+      "how heavy it is",
+      "how old it is"
+     ]
+    },
+    {
+     "word": "pendant",
+     "pos": "noun",
+     "sentence": "She wore a silver pendant.",
+     "answer": "a jewel hanging from a chain",
+     "distractors": [
+      "a ring for a finger",
+      "a small cup for drinking",
+      "a kind of hair clip"
+     ]
+    },
+    {
+     "word": "slander",
+     "pos": "noun",
+     "sentence": "He was accused of slander.",
+     "answer": "saying false things that hurt someone",
+     "distractors": [
+      "taking money that is not his",
+      "driving a car too fast",
+      "breaking into a house"
+     ]
+    },
+    {
+     "word": "fidelity",
+     "pos": "noun",
+     "sentence": "Fidelity is important to them.",
+     "answer": "staying loyal to someone",
+     "distractors": [
+      "having lots of money",
+      "being healthy and strong",
+      "working hard every day"
+     ]
+    },
+    {
+     "word": "gorge",
+     "pos": "noun",
+     "sentence": "They walked through the gorge.",
+     "answer": "a deep narrow valley",
+     "distractors": [
+      "a thick dark forest",
+      "a busy market area",
+      "a long stone tunnel"
+     ]
+    },
+    {
+     "word": "redirect",
+     "pos": "verb",
+     "sentence": "The letter was redirected.",
+     "answer": "sent to a different address",
+     "distractors": [
+      "opened by mistake",
+      "written again by hand",
+      "lost in the post"
+     ]
+    },
+    {
+     "word": "revamp",
+     "pos": "verb",
+     "sentence": "They revamped the website.",
+     "answer": "changed and improved",
+     "distractors": [
+      "closed down",
+      "copied secretly",
+      "paid a lot for"
+     ]
+    },
+    {
+     "word": "ramble",
+     "pos": "verb",
+     "sentence": "He rambled on about his job.",
+     "answer": "talked too long and unclearly",
+     "distractors": [
+      "was very angry",
+      "kept quiet",
+      "wrote a short note"
+     ]
+    },
+    {
+     "word": "overrate",
+     "pos": "verb",
+     "sentence": "The film is overrated.",
+     "answer": "thought better than it really is",
+     "distractors": [
+      "too short to enjoy",
+      "seen by very few people",
+      "made with little money"
+     ]
+    },
+    {
+     "word": "reaffirm",
+     "pos": "verb",
+     "sentence": "She reaffirmed her support.",
+     "answer": "said again clearly",
+     "distractors": [
+      "took back",
+      "kept secret",
+      "slowly lost"
+     ]
+    },
+    {
+     "word": "squirt",
+     "pos": "verb",
+     "sentence": "Water squirted from the hole.",
+     "answer": "shot out in a thin stream",
+     "distractors": [
+      "came slowly drop by drop",
+      "was carefully poured",
+      "slowly turned into ice"
+     ]
+    },
+    {
+     "word": "redistribute",
+     "pos": "verb",
+     "sentence": "The money was redistributed.",
+     "answer": "shared out in a new way",
+     "distractors": [
+      "spent too quickly",
+      "hidden away",
+      "kept by the bank"
+     ]
+    },
+    {
+     "word": "discreet",
+     "pos": "adjective",
+     "sentence": "Please be discreet.",
+     "answer": "careful not to tell others",
+     "distractors": [
+      "quick and on time",
+      "kind and generous",
+      "brave and strong"
+     ]
+    },
+    {
+     "word": "clumsy",
+     "pos": "adjective",
+     "sentence": "He is clumsy.",
+     "answer": "likely to drop or break things",
+     "distractors": [
+      "likely to forget names",
+      "afraid of meeting people",
+      "too proud to ask"
+     ]
+    },
+    {
+     "word": "shameless",
+     "pos": "adjective",
+     "sentence": "He is completely shameless.",
+     "answer": "not embarrassed by bad behaviour",
+     "distractors": [
+      "unable to keep money",
+      "always tired and slow",
+      "very afraid of people"
+     ]
+    },
+    {
+     "word": "eloquent",
+     "pos": "adjective",
+     "sentence": "She gave an eloquent speech.",
+     "answer": "using words well and powerfully",
+     "distractors": [
+      "very long and boring",
+      "short and badly prepared",
+      "spoken very quietly"
+     ]
+    },
+    {
+     "word": "morbid",
+     "pos": "adjective",
+     "sentence": "His jokes are morbid.",
+     "answer": "about death and dark things",
+     "distractors": [
+      "about food and cooking",
+      "very silly and childish",
+      "hard to hear"
+     ]
+    },
+    {
+     "word": "meek",
+     "pos": "adjective",
+     "sentence": "She was meek.",
+     "answer": "quiet and gentle, never arguing",
+     "distractors": [
+      "tall and very thin",
+      "clever and quick",
+      "rich and famous"
+     ]
+    },
+    {
+     "word": "spooky",
+     "pos": "adjective",
+     "sentence": "The house looked spooky.",
+     "answer": "strange and frightening",
+     "distractors": [
+      "clean and bright",
+      "small and cheap",
+      "new and modern"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 9,
+   "items": [
+    {
+     "word": "mania",
+     "pos": "noun",
+     "sentence": "There was a mania for football.",
+     "answer": "a very great excitement",
+     "distractors": [
+      "a strong dislike",
+      "a lack of money",
+      "a set of rules"
+     ]
+    },
+    {
+     "word": "disbelief",
+     "pos": "noun",
+     "sentence": "Her face showed disbelief.",
+     "answer": "the feeling that something cannot be true",
+     "distractors": [
+      "the feeling of being very tired",
+      "the feeling of deep sadness",
+      "the feeling of strong hunger"
+     ]
+    },
+    {
+     "word": "witchcraft",
+     "pos": "noun",
+     "sentence": "They were accused of witchcraft.",
+     "answer": "using magic to do harm",
+     "distractors": [
+      "stealing from the church",
+      "lying to the king",
+      "starting a fire on purpose"
+     ]
+    },
+    {
+     "word": "paranoia",
+     "pos": "noun",
+     "sentence": "His paranoia grew worse.",
+     "answer": "a belief that others want to harm him",
+     "distractors": [
+      "a pain in the back",
+      "a need to sleep all day",
+      "a fear of being in high places"
+     ]
+    },
+    {
+     "word": "tabloid",
+     "pos": "noun",
+     "sentence": "She reads a tabloid every day.",
+     "answer": "a newspaper with short, exciting stories",
+     "distractors": [
+      "a book of prayers",
+      "a letter from a friend",
+      "a magazine about cars"
+     ]
+    },
+    {
+     "word": "caricature",
+     "pos": "noun",
+     "sentence": "He drew a caricature.",
+     "answer": "a funny drawing of a person",
+     "distractors": [
+      "a careful plan of a building",
+      "a quick map of the streets",
+      "a drawing of flowers and fruit"
+     ]
+    },
+    {
+     "word": "tulip",
+     "pos": "noun",
+     "sentence": "She planted some tulips.",
+     "answer": "spring flowers shaped like cups",
+     "distractors": [
+      "tall fruit trees",
+      "small green vegetables",
+      "climbing plants with sharp points"
+     ]
+    },
+    {
+     "word": "introvert",
+     "pos": "noun",
+     "sentence": "He is an introvert.",
+     "answer": "a quiet person who likes being alone",
+     "distractors": [
+      "a person who talks a lot",
+      "a person who works at night",
+      "a person from another country"
+     ]
+    },
+    {
+     "word": "jest",
+     "pos": "noun",
+     "sentence": "He said it in jest.",
+     "answer": "a joking way",
+     "distractors": [
+      "an angry way",
+      "a quiet voice",
+      "a foreign language"
+     ]
+    },
+    {
+     "word": "publicize",
+     "pos": "verb",
+     "sentence": "They publicized the event.",
+     "answer": "told many people about",
+     "distractors": [
+      "paid money for",
+      "stopped going to",
+      "complained loudly about"
+     ]
+    },
+    {
+     "word": "plunder",
+     "pos": "verb",
+     "sentence": "They plundered the town.",
+     "answer": "violently stole things from",
+     "distractors": [
+      "built new houses in",
+      "made a map of",
+      "moved away from"
+     ]
+    },
+    {
+     "word": "embellish",
+     "pos": "verb",
+     "sentence": "He embellished the story.",
+     "answer": "added extra details to",
+     "distractors": [
+      "cut parts out of",
+      "told nobody about",
+      "read aloud"
+     ]
+    },
+    {
+     "word": "stoop",
+     "pos": "verb",
+     "sentence": "She stooped near the door.",
+     "answer": "bent her body forward and down",
+     "distractors": [
+      "stood very still",
+      "called out loudly",
+      "turned round quickly"
+     ]
+    },
+    {
+     "word": "amputate",
+     "pos": "verb",
+     "sentence": "They had to amputate his leg.",
+     "answer": "cut off",
+     "distractors": [
+      "look closely at",
+      "put a hard cover on",
+      "rub oil into"
+     ]
+    },
+    {
+     "word": "unplug",
+     "pos": "verb",
+     "sentence": "Please unplug the computer.",
+     "answer": "pull the electric wire out of",
+     "distractors": [
+      "clean the outside of",
+      "carefully pick up",
+      "put a cover over"
+     ]
+    },
+    {
+     "word": "gallop",
+     "pos": "verb",
+     "sentence": "They galloped across the field.",
+     "answer": "ran very fast",
+     "distractors": [
+      "walked slowly",
+      "crawled on hands and knees",
+      "rolled over and over"
+     ]
+    },
+    {
+     "word": "decipher",
+     "pos": "verb",
+     "sentence": "Nobody could decipher the letter.",
+     "answer": "work out the meaning of",
+     "distractors": [
+      "find the owner of",
+      "remember the words of",
+      "pay to send"
+     ]
+    },
+    {
+     "word": "ominous",
+     "pos": "adjective",
+     "sentence": "The sky looked ominous.",
+     "answer": "like a sign of coming trouble",
+     "distractors": [
+      "clean and bright",
+      "full of colour",
+      "very far away"
+     ]
+    },
+    {
+     "word": "audible",
+     "pos": "adjective",
+     "sentence": "Her voice was barely audible.",
+     "answer": "able to be heard",
+     "distractors": [
+      "able to be seen",
+      "easy to remember",
+      "full of anger"
+     ]
+    },
+    {
+     "word": "cocky",
+     "pos": "adjective",
+     "sentence": "He seemed rather cocky.",
+     "answer": "too sure of himself",
+     "distractors": [
+      "very shy and quiet",
+      "tired and unwell",
+      "angry with everyone"
+     ]
+    },
+    {
+     "word": "impulsive",
+     "pos": "adjective",
+     "sentence": "She is very impulsive.",
+     "answer": "quick to act without thinking",
+     "distractors": [
+      "careful with money",
+      "kind to animals",
+      "slow to make friends"
+     ]
+    },
+    {
+     "word": "devout",
+     "pos": "adjective",
+     "sentence": "Her parents were devout.",
+     "answer": "very serious about religion",
+     "distractors": [
+      "very rich and powerful",
+      "strict with their children",
+      "poor but happy"
+     ]
+    },
+    {
+     "word": "merciful",
+     "pos": "adjective",
+     "sentence": "The judge was merciful.",
+     "answer": "kind and willing to forgive",
+     "distractors": [
+      "very strict and cold",
+      "slow to decide",
+      "new to the job"
+     ]
+    },
+    {
+     "word": "archaic",
+     "pos": "adjective",
+     "sentence": "That word is archaic.",
+     "answer": "very old and no longer used",
+     "distractors": [
+      "rude and not polite",
+      "very difficult to say",
+      "borrowed from French"
+     ]
+    },
+    {
+     "word": "poignant",
+     "pos": "adjective",
+     "sentence": "It was a poignant moment.",
+     "answer": "causing strong, sad feelings",
+     "distractors": [
+      "full of laughter",
+      "full of danger",
+      "boring and slow"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 10,
+   "items": [
+    {
+     "word": "cede",
+     "pos": "verb",
+     "sentence": "They ceded the land.",
+     "answer": "gave up control of",
+     "distractors": [
+      "bought back",
+      "made a map of",
+      "planted trees on"
+     ]
+    },
+    {
+     "word": "enquire",
+     "pos": "verb",
+     "sentence": "She enquired about the price.",
+     "answer": "asked a question",
+     "distractors": [
+      "complained angrily",
+      "forgot completely",
+      "made a joke"
+     ]
+    },
+    {
+     "word": "materialize",
+     "pos": "verb",
+     "sentence": "The money never materialized.",
+     "answer": "really appeared",
+     "distractors": [
+      "ran out",
+      "got stolen",
+      "lost value"
+     ]
+    },
+    {
+     "word": "debilitate",
+     "pos": "verb",
+     "sentence": "The illness can debilitate people.",
+     "answer": "make very weak",
+     "distractors": [
+      "make very angry",
+      "make very hungry",
+      "make very cold"
+     ]
+    },
+    {
+     "word": "implore",
+     "pos": "verb",
+     "sentence": "She implored him to stay.",
+     "answer": "very strongly asked",
+     "distractors": [
+      "strictly ordered",
+      "kindly allowed",
+      "secretly paid"
+     ]
+    },
+    {
+     "word": "jolt",
+     "pos": "verb",
+     "sentence": "The bus jolted forward.",
+     "answer": "moved suddenly and roughly",
+     "distractors": [
+      "moved very smoothly",
+      "moved without a driver",
+      "moved with lights flashing"
+     ]
+    },
+    {
+     "word": "spoof",
+     "pos": "noun",
+     "sentence": "They made a spoof of the film.",
+     "answer": "a funny copy",
+     "distractors": [
+      "a careful study",
+      "a secret recording",
+      "an advertising poster"
+     ]
+    },
+    {
+     "word": "cosy",
+     "pos": "adjective",
+     "sentence": "The room felt cosy.",
+     "answer": "warm and comfortable",
+     "distractors": [
+      "cold and empty",
+      "dark and frightening",
+      "too bright"
+     ]
+    },
+    {
+     "word": "pitiful",
+     "pos": "adjective",
+     "sentence": "It was a pitiful sight.",
+     "answer": "making you feel sorry",
+     "distractors": [
+      "making you laugh",
+      "very beautiful to see",
+      "very hard to find"
+     ]
+    },
+    {
+     "word": "unrestricted",
+     "pos": "adjective",
+     "sentence": "Visitors have unrestricted access.",
+     "answer": "free and without limits",
+     "distractors": [
+      "slow and difficult",
+      "short and expensive",
+      "dangerous and narrow"
+     ]
+    },
+    {
+     "word": "speechless",
+     "pos": "adjective",
+     "sentence": "She was left speechless.",
+     "answer": "unable to say anything",
+     "distractors": [
+      "without any money",
+      "alone in the house",
+      "very hungry"
+     ]
+    },
+    {
+     "word": "strenuous",
+     "pos": "adjective",
+     "sentence": "Avoid strenuous exercise.",
+     "answer": "needing a lot of effort",
+     "distractors": [
+      "done in water",
+      "done in a group",
+      "done very early"
+     ]
+    },
+    {
+     "word": "bony",
+     "pos": "adjective",
+     "sentence": "He had bony hands.",
+     "answer": "very thin",
+     "distractors": [
+      "very soft",
+      "very dirty",
+      "very warm"
+     ]
+    },
+    {
+     "word": "extant",
+     "pos": "adjective",
+     "sentence": "Only two copies are extant.",
+     "answer": "still existing",
+     "distractors": [
+      "fully finished",
+      "kept secret",
+      "for sale"
+     ]
+    },
+    {
+     "word": "insidious",
+     "pos": "adjective",
+     "sentence": "It is an insidious disease.",
+     "answer": "slowly and secretly causing harm",
+     "distractors": [
+      "easy to cure",
+      "spread by insects",
+      "found only in children"
+     ]
+    },
+    {
+     "word": "nomad",
+     "pos": "noun",
+     "sentence": "He lived as a nomad.",
+     "answer": "a person who moves from place to place",
+     "distractors": [
+      "a person who works in a factory",
+      "a person who serves in the army",
+      "a person who teaches young children at school"
+     ]
+    },
+    {
+     "word": "wrongdoing",
+     "pos": "noun",
+     "sentence": "He denied any wrongdoing.",
+     "answer": "acting against the law",
+     "distractors": [
+      "interest in the job",
+      "knowledge of the plan",
+      "need for help"
+     ]
+    },
+    {
+     "word": "tentacle",
+     "pos": "noun",
+     "sentence": "It reached out a tentacle.",
+     "answer": "a long soft arm of a sea animal",
+     "distractors": [
+      "a long thin tool",
+      "a wing covered in feathers",
+      "a branch of a tree"
+     ]
+    },
+    {
+     "word": "melodrama",
+     "pos": "noun",
+     "sentence": "They watched a melodrama.",
+     "answer": "a story with too much strong feeling",
+     "distractors": [
+      "a film about real wild animals",
+      "a show with funny songs and dances",
+      "a long news report"
+     ]
+    },
+    {
+     "word": "delirium",
+     "pos": "noun",
+     "sentence": "The patient fell into delirium.",
+     "answer": "a confused state with strange ideas",
+     "distractors": [
+      "a deep, peaceful sleep",
+      "a state of great hunger",
+      "a long period of silence"
+     ]
+    },
+    {
+     "word": "mirage",
+     "pos": "noun",
+     "sentence": "They saw a mirage.",
+     "answer": "something seen that is not really there",
+     "distractors": [
+      "a strong storm with heavy rain",
+      "a tall building made of glass",
+      "a group of flying birds"
+     ]
+    },
+    {
+     "word": "hermit",
+     "pos": "noun",
+     "sentence": "He became a hermit.",
+     "answer": "a person who lives alone, away from others",
+     "distractors": [
+      "a person who sells fish at the market",
+      "a person who leads the army",
+      "a person who writes songs"
+     ]
+    },
+    {
+     "word": "aristocrat",
+     "pos": "noun",
+     "sentence": "She was an aristocrat.",
+     "answer": "a person from a high social class",
+     "distractors": [
+      "a person who looks after the sick",
+      "a person who builds ships",
+      "a person from a poor family"
+     ]
+    },
+    {
+     "word": "hammock",
+     "pos": "noun",
+     "sentence": "He slept in a hammock.",
+     "answer": "a hanging bed of cloth or net",
+     "distractors": [
+      "a small tent for one person",
+      "a narrow boat on the river",
+      "a small room under the roof"
+     ]
+    },
+    {
+     "word": "plethora",
+     "pos": "noun",
+     "sentence": "There is a plethora of choices.",
+     "answer": "a very large number",
+     "distractors": [
+      "a careful list",
+      "a strange mixture",
+      "a small number"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 11,
+   "items": [
+    {
+     "word": "frivolous",
+     "pos": "adjective",
+     "sentence": "Their questions were frivolous.",
+     "answer": "silly and not serious",
+     "distractors": [
+      "hard to understand",
+      "asked very politely",
+      "full of anger"
+     ]
+    },
+    {
+     "word": "grandeur",
+     "pos": "noun",
+     "sentence": "Visitors talked about its grandeur.",
+     "answer": "great and impressive beauty",
+     "distractors": [
+      "plain and simple design",
+      "long and painful history",
+      "high cost of entry"
+     ]
+    },
+    {
+     "word": "squander",
+     "pos": "verb",
+     "sentence": "He squandered his money.",
+     "answer": "wasted without care",
+     "distractors": [
+      "saved for later",
+      "counted again",
+      "lent to friends"
+     ]
+    },
+    {
+     "word": "saucer",
+     "pos": "noun",
+     "sentence": "Put it on the saucer.",
+     "answer": "a small plate under a cup",
+     "distractors": [
+      "a low shelf by the door",
+      "a flat box for letters",
+      "a cloth on the table"
+     ]
+    },
+    {
+     "word": "unwitting",
+     "pos": "adjective",
+     "sentence": "He was an unwitting helper.",
+     "answer": "not knowing what was happening",
+     "distractors": [
+      "paid very little money",
+      "very quick and clever",
+      "working without any rest"
+     ]
+    },
+    {
+     "word": "bask",
+     "pos": "verb",
+     "sentence": "The cats basked outside.",
+     "answer": "lay enjoying the warm sun",
+     "distractors": [
+      "fought each other noisily",
+      "looked for food",
+      "dug small holes"
+     ]
+    },
+    {
+     "word": "barter",
+     "pos": "verb",
+     "sentence": "The villagers often bartered.",
+     "answer": "traded goods without using money",
+     "distractors": [
+      "sang songs for money",
+      "argued about the rules",
+      "worked without being paid"
+     ]
+    },
+    {
+     "word": "encamp",
+     "pos": "verb",
+     "sentence": "The army encamped nearby.",
+     "answer": "set up tents and stayed",
+     "distractors": [
+      "fought a short battle",
+      "refused to obey orders",
+      "dug for water"
+     ]
+    },
+    {
+     "word": "resourceful",
+     "pos": "adjective",
+     "sentence": "She is very resourceful.",
+     "answer": "good at finding ways to solve problems",
+     "distractors": [
+      "owning a lot of land",
+      "unwilling to help other people",
+      "often late for work"
+     ]
+    },
+    {
+     "word": "agitation",
+     "pos": "noun",
+     "sentence": "His agitation was clear.",
+     "answer": "worried and nervous state",
+     "distractors": [
+      "deep sense of pride",
+      "strong wish to sleep",
+      "need for more money"
+     ]
+    },
+    {
+     "word": "shrewd",
+     "pos": "adjective",
+     "sentence": "It was a shrewd decision.",
+     "answer": "clever and practical",
+     "distractors": [
+      "quick and careless",
+      "kind and generous",
+      "strange and surprising"
+     ]
+    },
+    {
+     "word": "cask",
+     "pos": "noun",
+     "sentence": "They opened the cask.",
+     "answer": "a wooden container for wine",
+     "distractors": [
+      "a small metal box for money",
+      "a heavy door to the cellar",
+      "a letter from the king"
+     ]
+    },
+    {
+     "word": "bailiff",
+     "pos": "noun",
+     "sentence": "The bailiff arrived at noon.",
+     "answer": "an officer who works for a court",
+     "distractors": [
+      "a man who looks after horses",
+      "a person who sells fish",
+      "a doctor who visits homes"
+     ]
+    },
+    {
+     "word": "decommission",
+     "pos": "verb",
+     "sentence": "They decommissioned the ship.",
+     "answer": "officially stopped using",
+     "distractors": [
+      "sold to another country",
+      "repaired after an accident",
+      "named after a leader"
+     ]
+    },
+    {
+     "word": "emigrant",
+     "pos": "noun",
+     "sentence": "Her grandfather was an emigrant.",
+     "answer": "someone who moved abroad to live",
+     "distractors": [
+      "someone who worked on farms",
+      "someone who fought for money",
+      "someone who repaired old buildings"
+     ]
+    },
+    {
+     "word": "gouge",
+     "pos": "verb",
+     "sentence": "Something gouged the table.",
+     "answer": "made a deep cut in",
+     "distractors": [
+      "made very shiny",
+      "covered with cloth",
+      "lifted from the floor"
+     ]
+    },
+    {
+     "word": "holler",
+     "pos": "verb",
+     "sentence": "He hollered at them.",
+     "answer": "shouted loudly",
+     "distractors": [
+      "smiled kindly",
+      "looked closely",
+      "threw stones"
+     ]
+    },
+    {
+     "word": "propensity",
+     "pos": "noun",
+     "sentence": "She has a propensity to worry.",
+     "answer": "a natural habit",
+     "distractors": [
+      "a secret plan",
+      "a strong dislike",
+      "no good reason"
+     ]
+    },
+    {
+     "word": "vertigo",
+     "pos": "noun",
+     "sentence": "He suffers from vertigo.",
+     "answer": "a feeling that everything is turning",
+     "distractors": [
+      "pain in his back",
+      "a weak heart",
+      "trouble sleeping at night"
+     ]
+    },
+    {
+     "word": "fortitude",
+     "pos": "noun",
+     "sentence": "She showed great fortitude.",
+     "answer": "courage when facing pain or trouble",
+     "distractors": [
+      "skill with her hands",
+      "love for her family",
+      "anger at the decision"
+     ]
+    },
+    {
+     "word": "loner",
+     "pos": "noun",
+     "sentence": "Her brother was a loner.",
+     "answer": "a person who avoids other people",
+     "distractors": [
+      "a person who lends money",
+      "a person who tells lies",
+      "a person who works at night"
+     ]
+    },
+    {
+     "word": "heirloom",
+     "pos": "noun",
+     "sentence": "This ring is an heirloom.",
+     "answer": "something passed down in a family",
+     "distractors": [
+      "something bought very cheaply",
+      "something found on a beach",
+      "something made by machine"
+     ]
+    },
+    {
+     "word": "inexplicable",
+     "pos": "adjective",
+     "sentence": "His behaviour was inexplicable.",
+     "answer": "impossible to understand",
+     "distractors": [
+      "easy to forgive",
+      "very rude",
+      "hard to notice"
+     ]
+    },
+    {
+     "word": "indoctrinate",
+     "pos": "verb",
+     "sentence": "They indoctrinated the young soldiers.",
+     "answer": "taught to accept ideas without question",
+     "distractors": [
+      "gave free medical care to",
+      "sent to another town",
+      "punished for being late"
+     ]
+    },
+    {
+     "word": "magpie",
+     "pos": "noun",
+     "sentence": "A magpie was in the garden.",
+     "answer": "a black and white bird",
+     "distractors": [
+      "a small brown mouse",
+      "a large grey snake",
+      "a fat green frog"
+     ]
+    }
+   ]
+  },
+  {
+   "band": 12,
+   "items": [
+    {
+     "word": "plankton",
+     "pos": "noun",
+     "sentence": "They studied the plankton.",
+     "answer": "tiny living things in the sea",
+     "distractors": [
+      "rocks at the bottom of the sea",
+      "old ships under the water",
+      "large fish with long teeth"
+     ]
+    },
+    {
+     "word": "shamble",
+     "pos": "verb",
+     "sentence": "He shambled into the room.",
+     "answer": "walked slowly dragging his feet",
+     "distractors": [
+      "rushed in a hurry",
+      "danced happily",
+      "marched proudly"
+     ]
+    },
+    {
+     "word": "detest",
+     "pos": "verb",
+     "sentence": "She detests cold weather.",
+     "answer": "hates very much",
+     "distractors": [
+      "is used to",
+      "often talks about",
+      "is afraid of"
+     ]
+    },
+    {
+     "word": "snip",
+     "pos": "verb",
+     "sentence": "She snipped the thread.",
+     "answer": "cut quickly with scissors",
+     "distractors": [
+      "tied into knots",
+      "pulled very hard",
+      "made wet again"
+     ]
+    },
+    {
+     "word": "leek",
+     "pos": "noun",
+     "sentence": "He bought a leek.",
+     "answer": "a long green and white vegetable",
+     "distractors": [
+      "a small sweet orange fruit",
+      "a flat silver sea fish",
+      "a dark brown loaf"
+     ]
+    },
+    {
+     "word": "deformity",
+     "pos": "noun",
+     "sentence": "He was born with a deformity.",
+     "answer": "a body part with a wrong shape",
+     "distractors": [
+      "a great gift for music",
+      "a famous family name",
+      "a large amount of money"
+     ]
+    },
+    {
+     "word": "indistinct",
+     "pos": "adjective",
+     "sentence": "The voices were indistinct.",
+     "answer": "not clear or easy to hear",
+     "distractors": [
+      "very loud and angry",
+      "high and pleasant",
+      "speaking another language"
+     ]
+    },
+    {
+     "word": "mobster",
+     "pos": "noun",
+     "sentence": "Her uncle was a mobster.",
+     "answer": "a member of a criminal group",
+     "distractors": [
+      "a person who cleans floors",
+      "a leader of a sports team",
+      "a seller of fresh fish"
+     ]
+    },
+    {
+     "word": "tundra",
+     "pos": "noun",
+     "sentence": "They crossed the tundra.",
+     "answer": "a cold flat area without trees",
+     "distractors": [
+      "a hot sandy desert",
+      "a wide fast river",
+      "a thick wet forest"
+     ]
+    },
+    {
+     "word": "credence",
+     "pos": "noun",
+     "sentence": "Nobody gave credence to the story.",
+     "answer": "belief that it was true",
+     "distractors": [
+      "a name and a title",
+      "space in the newspaper",
+      "a happy ending"
+     ]
+    },
+    {
+     "word": "visor",
+     "pos": "noun",
+     "sentence": "He lowered his visor.",
+     "answer": "the front part of his helmet",
+     "distractors": [
+      "the heavy bag on his back",
+      "the flag of his country",
+      "his long sharp weapon"
+     ]
+    },
+    {
+     "word": "ghastly",
+     "pos": "adjective",
+     "sentence": "It was a ghastly mistake.",
+     "answer": "very bad and shocking",
+     "distractors": [
+      "small and unimportant",
+      "easy to correct",
+      "done on purpose"
+     ]
+    },
+    {
+     "word": "dainty",
+     "pos": "adjective",
+     "sentence": "She wore dainty shoes.",
+     "answer": "small and pretty",
+     "distractors": [
+      "old and dirty",
+      "heavy and strong",
+      "cheap and plain"
+     ]
+    },
+    {
+     "word": "rile",
+     "pos": "verb",
+     "sentence": "His comments riled her.",
+     "answer": "made her angry",
+     "distractors": [
+      "made her laugh",
+      "made her sleepy",
+      "made her feel sorry"
+     ]
+    },
+    {
+     "word": "tiara",
+     "pos": "noun",
+     "sentence": "She wore a tiara.",
+     "answer": "a small crown worn by women",
+     "distractors": [
+      "a long silk scarf",
+      "a thin gold ring",
+      "a dress for dancing"
+     ]
+    },
+    {
+     "word": "palatable",
+     "pos": "adjective",
+     "sentence": "The food was palatable.",
+     "answer": "pleasant enough to eat",
+     "distractors": [
+      "too hot to eat",
+      "cooked very quickly",
+      "grown on local farms"
+     ]
+    },
+    {
+     "word": "egalitarian",
+     "pos": "adjective",
+     "sentence": "They wanted an egalitarian society.",
+     "answer": "fair and equal for all",
+     "distractors": [
+      "ruled by a strong leader",
+      "rich and modern",
+      "based on religion"
+     ]
+    },
+    {
+     "word": "slaughterhouse",
+     "pos": "noun",
+     "sentence": "He worked at the slaughterhouse.",
+     "answer": "a place where animals are killed for meat",
+     "distractors": [
+      "a place where bread is baked",
+      "a place where cars are repaired",
+      "a place where letters are sorted"
+     ]
+    },
+    {
+     "word": "rampart",
+     "pos": "noun",
+     "sentence": "They climbed the rampart.",
+     "answer": "a thick wall around a castle",
+     "distractors": [
+      "a narrow bridge across a river",
+      "a tall tree in a forest",
+      "a long rope ladder"
+     ]
+    },
+    {
+     "word": "blare",
+     "pos": "verb",
+     "sentence": "The old radio blared.",
+     "answer": "made a very loud noise",
+     "distractors": [
+      "stopped working suddenly",
+      "fell to the floor",
+      "gave off a soft light"
+     ]
+    },
+    {
+     "word": "curd",
+     "pos": "noun",
+     "sentence": "She ate the curds.",
+     "answer": "soft white food made from milk",
+     "distractors": [
+      "small sweet red fruits",
+      "thin dry pieces of bread",
+      "seeds from a tall plant"
+     ]
+    },
+    {
+     "word": "meager",
+     "pos": "adjective",
+     "sentence": "Their meals were meager.",
+     "answer": "small and not enough",
+     "distractors": [
+      "rich and tasty",
+      "eaten very late",
+      "always eaten outside"
+     ]
+    },
+    {
+     "word": "multilingual",
+     "pos": "adjective",
+     "sentence": "Her assistant is multilingual.",
+     "answer": "able to speak several languages",
+     "distractors": [
+      "able to play several instruments",
+      "able to work very fast",
+      "able to write with both hands"
+     ]
+    },
+    {
+     "word": "crumple",
+     "pos": "verb",
+     "sentence": "He crumpled the letter.",
+     "answer": "pressed into a messy ball",
+     "distractors": [
+      "read again slowly",
+      "signed with his name",
+      "sent to a friend"
+     ]
+    },
+    {
+     "word": "whimper",
+     "pos": "verb",
+     "sentence": "The little child whimpered.",
+     "answer": "made small weak crying sounds",
+     "distractors": [
+      "jumped up and down",
+      "ran in circles",
+      "slept very deeply"
+     ]
+    }
+   ]
+  }
+ ]
+}

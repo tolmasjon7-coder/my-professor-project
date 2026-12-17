@@ -10,6 +10,7 @@ import '../data/pronunciation_audio.dart';
 import '../data/quiz_generator.dart';
 import 'exercise_screen.dart';
 import 'flashcards_screen.dart';
+import 'size_test_screen.dart';
 import '../widgets/fx.dart';
 import '../zoom.dart';
 
@@ -192,6 +193,7 @@ class VocabularyScreen extends StatelessWidget {
                 ],
               ),
             ),
+            const SizeTestCard(),
             if (all.isNotEmpty)
               AppCard(
                 child: Column(

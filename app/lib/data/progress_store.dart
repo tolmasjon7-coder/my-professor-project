@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/content.dart';
+import 'size_test.dart';
 
 /// How well a flashcard was recalled.
 enum ReviewGrade {
@@ -74,6 +75,13 @@ class ProgressStore extends ChangeNotifier {
       for (final g in _prefs.getStringList('gatesPassed') ?? const <String>[])
         int.parse(g),
     };
+    final sizeRaw = _prefs.getString('sizeTests');
+    _sizeTests = sizeRaw == null
+        ? []
+        : [
+            for (final r in jsonDecode(sizeRaw) as List)
+              SizeTestResult.fromJson(r as Map<String, dynamic>),
+          ];
     final raw = _prefs.getString('testAttempts');
     _testAttempts = raw == null
         ? []
@@ -110,6 +118,7 @@ class ProgressStore extends ChangeNotifier {
   static const xpLesson = 30;
   static const xpTestBonus = 50;
   static const xpGate = 200;
+  static const xpSizeTest = 50;
 
   static Future<ProgressStore> load() async =>
       ProgressStore._(await SharedPreferences.getInstance());
@@ -393,6 +402,25 @@ class ProgressStore extends ChangeNotifier {
     await _prefs.setStringList(
         'gatesPassed', [for (final g in _gatesPassed) '$g']);
     await _addXp(xpGate);
+    notifyListeners();
+  }
+
+  // ---- Vocabulary size test -------------------------------------------------
+
+  late List<SizeTestResult> _sizeTests;
+
+  /// Finished vocabulary size tests, oldest first.
+  List<SizeTestResult> get sizeTests => List.unmodifiable(_sizeTests);
+
+  SizeTestResult? get lastSizeTest =>
+      _sizeTests.isEmpty ? null : _sizeTests.last;
+
+  Future<void> saveSizeTest(SizeTestResult result) async {
+    _sizeTests.add(result);
+    await _prefs.setString(
+        'sizeTests', jsonEncode([for (final r in _sizeTests) r.toJson()]));
+    await _addXp(xpSizeTest);
+    await _markActive();
     notifyListeners();
   }
 
