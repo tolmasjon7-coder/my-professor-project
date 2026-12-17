@@ -1,0 +1,392 @@
+{
+  "topics": [
+    {
+      "id": "environment",
+      "title": "Environment",
+      "titleUz": "Atrof-muhit",
+      "words": [
+        {
+          "word": "deplete",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to reduce the amount of something until very little of it remains",
+          "uz": "kamaytirib tugatmoq, sarflab qo'ymoq",
+          "collocations": ["deplete natural resources", "severely depleted", "deplete the ozone layer"],
+          "example": "Intensive farming has severely depleted the soil in many regions.",
+          "synonyms": ["exhaust", "use up"]
+        },
+        {
+          "word": "sustainable",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "able to continue for a long time without damaging the environment",
+          "uz": "barqaror (tabiatga zarar yetkazmaydigan)",
+          "collocations": ["sustainable development", "environmentally sustainable", "sustainable energy sources"],
+          "example": "Governments should invest more in sustainable energy sources such as wind and solar power.",
+          "synonyms": ["renewable", "viable"]
+        },
+        {
+          "word": "emission",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "gas or another substance that is sent out into the air",
+          "uz": "(gaz) chiqarish, chiqindi gaz",
+          "collocations": ["carbon emissions", "cut / reduce emissions", "emission targets"],
+          "example": "Many countries have pledged to cut carbon emissions significantly within the next decade.",
+          "synonyms": ["discharge", "release"]
+        },
+        {
+          "word": "mitigate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make something harmful or unpleasant less severe",
+          "uz": "(zararni) yumshatmoq, kamaytirmoq",
+          "collocations": ["mitigate the effects of", "mitigate the risk", "help to mitigate"],
+          "example": "Planting trees in cities can help to mitigate the effects of extreme heat.",
+          "synonyms": ["alleviate", "lessen"]
+        },
+        {
+          "word": "irreversible",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "impossible to change back to the previous condition",
+          "uz": "qaytarib bo'lmaydigan",
+          "collocations": ["irreversible damage", "irreversible decline", "largely irreversible"],
+          "example": "Scientists warn that some of the damage to coral reefs may already be irreversible.",
+          "synonyms": ["permanent", "irreparable"]
+        },
+        {
+          "word": "exacerbate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make a problem or bad situation worse",
+          "uz": "kuchaytirmoq, yanada yomonlashtirmoq",
+          "collocations": ["exacerbate the problem", "further exacerbate", "be exacerbated by"],
+          "example": "Rapid urbanisation has exacerbated air pollution in many developing cities.",
+          "synonyms": ["aggravate", "worsen"]
+        },
+        {
+          "word": "precipitate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to make something bad happen suddenly or sooner than expected",
+          "uz": "(yomon voqeani) tezlashtirmoq, birdan keltirib chiqarmoq",
+          "collocations": ["precipitate a crisis", "precipitate a collapse", "precipitate a decline"],
+          "example": "A single severe drought can precipitate a collapse in local food supplies.",
+          "synonyms": ["trigger", "bring on"]
+        },
+        {
+          "word": "ameliorate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to make a bad or difficult situation better",
+          "uz": "yaxshilamoq, yengillashtirmoq",
+          "collocations": ["ameliorate the impact of", "ameliorate conditions", "do little to ameliorate"],
+          "example": "Targeted subsidies could ameliorate the impact of higher fuel prices on poorer households.",
+          "synonyms": ["improve", "alleviate"]
+        },
+        {
+          "word": "proliferation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a rapid increase in the number or amount of something",
+          "uz": "tez ko'payish, keng tarqalish",
+          "collocations": ["the proliferation of", "rapid proliferation", "nuclear proliferation"],
+          "example": "The proliferation of single-use plastics has placed enormous strain on marine ecosystems.",
+          "synonyms": ["spread", "expansion"]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "titleUz": "Ta'lim",
+      "words": [
+        {
+          "word": "curriculum",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the subjects that are included in a course of study at a school or college",
+          "uz": "o'quv dasturi",
+          "collocations": ["the national curriculum", "a broad curriculum", "part of the curriculum"],
+          "example": "Financial literacy should be part of the national curriculum.",
+          "synonyms": ["syllabus", "programme of study"]
+        },
+        {
+          "word": "compulsory",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "required by a law or a rule",
+          "uz": "majburiy",
+          "collocations": ["compulsory education", "a compulsory subject", "make something compulsory"],
+          "example": "In many countries, education is compulsory until the age of sixteen.",
+          "synonyms": ["mandatory", "obligatory"]
+        },
+        {
+          "word": "acquire",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to gain knowledge or a skill through your own effort",
+          "uz": "egallamoq, o'zlashtirmoq",
+          "collocations": ["acquire knowledge", "acquire new skills", "acquire a language"],
+          "example": "Children tend to acquire a second language more easily than adults.",
+          "synonyms": ["gain", "develop"]
+        },
+        {
+          "word": "foster",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to encourage something to develop",
+          "uz": "rivojlantirmoq, shakllanishiga yordam bermoq",
+          "collocations": ["foster creativity", "foster a sense of responsibility", "foster independence"],
+          "example": "Group projects can foster a sense of responsibility among students.",
+          "synonyms": ["encourage", "promote"]
+        },
+        {
+          "word": "rote learning",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "learning by repeating something many times, without really understanding it",
+          "uz": "tushunmasdan yodlash",
+          "collocations": ["rely on rote learning", "rote memorisation", "learn something by rote"],
+          "example": "Critics argue that exam-focused systems rely too heavily on rote learning.",
+          "synonyms": ["memorisation", "drilling"]
+        },
+        {
+          "word": "tertiary",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to education at college or university level",
+          "uz": "oliy (ta'lim)",
+          "collocations": ["tertiary education", "tertiary institutions", "access to tertiary education"],
+          "example": "The government plans to expand access to tertiary education in rural areas.",
+          "synonyms": ["higher (education)", "university-level"]
+        },
+        {
+          "word": "pedagogy",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the methods and theory of teaching",
+          "uz": "pedagogika, o'qitish uslubi",
+          "collocations": ["modern pedagogy", "a shift in pedagogy", "pedagogical approach"],
+          "example": "Advances in pedagogy have shifted the focus of lessons from teachers to learners.",
+          "synonyms": ["teaching methodology", "instruction"]
+        },
+        {
+          "word": "cultivate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to develop a skill, quality or attitude through deliberate effort",
+          "uz": "tarbiyalamoq, shakllantirmoq",
+          "collocations": ["cultivate critical thinking", "cultivate a habit", "carefully cultivated"],
+          "example": "Universities should cultivate critical thinking rather than simply transmit information.",
+          "synonyms": ["nurture", "develop"]
+        },
+        {
+          "word": "attainment",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the level of success someone reaches, especially in education",
+          "uz": "(ta'limdagi) erishilgan natija, yutuq",
+          "collocations": ["educational attainment", "the attainment gap", "levels of attainment"],
+          "example": "There is a persistent attainment gap between students from wealthy and disadvantaged backgrounds.",
+          "synonyms": ["achievement", "accomplishment"]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Technology",
+      "titleUz": "Texnologiya",
+      "words": [
+        {
+          "word": "innovation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a new idea, method or product, or the process of creating one",
+          "uz": "innovatsiya, yangilik",
+          "collocations": ["technological innovation", "drive innovation", "encourage innovation"],
+          "example": "Competition between companies often drives innovation.",
+          "synonyms": ["invention", "advance"]
+        },
+        {
+          "word": "automation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the use of machines or computers to do work that people used to do",
+          "uz": "avtomatlashtirish",
+          "collocations": ["increased automation", "the automation of jobs", "automation of routine tasks"],
+          "example": "The automation of routine tasks may lead to job losses in manufacturing.",
+          "synonyms": ["mechanisation", "computerisation"]
+        },
+        {
+          "word": "reliance",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the state of depending on someone or something",
+          "uz": "tayanish, qaramlik",
+          "collocations": ["growing reliance on", "heavy reliance on", "reduce our reliance on"],
+          "example": "Our growing reliance on smartphones has changed the way we communicate.",
+          "synonyms": ["dependence", "dependency"]
+        },
+        {
+          "word": "obsolete",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "no longer used because something newer and better exists",
+          "uz": "eskirgan, foydalanishdan chiqqan",
+          "collocations": ["become obsolete", "render something obsolete", "largely obsolete"],
+          "example": "Many traditional skills have been rendered obsolete by digital technology.",
+          "synonyms": ["outdated", "outmoded"]
+        },
+        {
+          "word": "intrusive",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "affecting someone's private life in a way that is not welcome",
+          "uz": "shaxsiy hayotga suqilib kiradigan, bezovta qiluvchi",
+          "collocations": ["intrusive surveillance", "intrusive advertising", "increasingly intrusive"],
+          "example": "Some people find targeted online advertising increasingly intrusive.",
+          "synonyms": ["invasive", "prying"]
+        },
+        {
+          "word": "unprecedented",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "never having happened or existed before",
+          "uz": "misli ko'rilmagan, avval bo'lmagan",
+          "collocations": ["on an unprecedented scale", "unprecedented levels of", "unprecedented access to"],
+          "example": "The internet has given ordinary people unprecedented access to information.",
+          "synonyms": ["unparalleled", "unheard of"]
+        },
+        {
+          "word": "ubiquitous",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "seeming to be everywhere at the same time",
+          "uz": "hamma joyda uchraydigan",
+          "collocations": ["become ubiquitous", "a ubiquitous presence", "now ubiquitous"],
+          "example": "Smartphones have become ubiquitous, even among young children.",
+          "synonyms": ["omnipresent", "pervasive"]
+        },
+        {
+          "word": "disruptive",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "causing major change to an industry or the way things are usually done",
+          "uz": "(sohani) tubdan o'zgartiruvchi",
+          "collocations": ["disruptive technology", "disruptive innovation", "highly disruptive"],
+          "example": "Streaming services proved to be a disruptive technology for the film industry.",
+          "synonyms": ["transformative", "revolutionary"]
+        },
+        {
+          "word": "paradigm shift",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a fundamental change in the usual way of thinking about or doing something",
+          "uz": "yondashuvning tubdan o'zgarishi",
+          "collocations": ["represent a paradigm shift", "mark a paradigm shift", "a fundamental paradigm shift"],
+          "example": "Remote working represents a paradigm shift in how companies organise their staff.",
+          "synonyms": ["sea change", "revolution"]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "titleUz": "Sog'liq",
+      "words": [
+        {
+          "word": "sedentary",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "involving a lot of sitting and very little physical activity",
+          "uz": "kam harakatli, o'tirib o'tkaziladigan",
+          "collocations": ["a sedentary lifestyle", "a sedentary job", "increasingly sedentary"],
+          "example": "A sedentary lifestyle is a major risk factor for heart disease.",
+          "synonyms": ["inactive", "desk-bound"]
+        },
+        {
+          "word": "obesity",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the condition of being extremely overweight in a way that is dangerous to health",
+          "uz": "semizlik",
+          "collocations": ["childhood obesity", "obesity rates", "tackle obesity"],
+          "example": "Rising obesity rates have put pressure on public health systems.",
+          "synonyms": ["excess weight", "overweight"]
+        },
+        {
+          "word": "well-being",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the state of being healthy, comfortable and happy",
+          "uz": "farovonlik, (ruhiy va jismoniy) salomatlik",
+          "collocations": ["mental well-being", "physical and emotional well-being", "promote well-being"],
+          "example": "Regular exercise benefits both physical and mental well-being.",
+          "synonyms": ["welfare", "health"]
+        },
+        {
+          "word": "detrimental",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "causing harm or damage",
+          "uz": "zararli, salbiy ta'sir qiluvchi",
+          "collocations": ["have a detrimental effect on", "detrimental to health", "potentially detrimental"],
+          "example": "Lack of sleep can have a detrimental effect on concentration.",
+          "synonyms": ["harmful", "damaging"]
+        },
+        {
+          "word": "preventive",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "intended to stop something bad, such as illness, before it happens",
+          "uz": "profilaktik, oldini oluvchi",
+          "collocations": ["preventive measures", "preventive healthcare", "preventive medicine"],
+          "example": "Investing in preventive healthcare is usually cheaper than treating disease later.",
+          "synonyms": ["precautionary", "protective"]
+        },
+        {
+          "word": "susceptible",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "easily affected, influenced or harmed by something",
+          "uz": "moyil, (kasallikka) chalinuvchan",
+          "collocations": ["susceptible to infection", "particularly susceptible", "more susceptible to"],
+          "example": "Elderly people are particularly susceptible to respiratory infections.",
+          "synonyms": ["vulnerable", "prone"]
+        },
+        {
+          "word": "debilitating",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "making someone physically or mentally very weak",
+          "uz": "holdan toydiruvchi, zaiflashtiruvchi",
+          "collocations": ["a debilitating illness", "a debilitating condition", "potentially debilitating"],
+          "example": "Chronic pain can be a debilitating condition that affects every aspect of daily life.",
+          "synonyms": ["incapacitating", "crippling"]
+        },
+        {
+          "word": "prevalence",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "how common something is in a particular place or group at a particular time",
+          "uz": "tarqalganlik darajasi",
+          "collocations": ["the prevalence of", "a high prevalence of", "increasing prevalence"],
+          "example": "The prevalence of diabetes has risen sharply in recent decades.",
+          "synonyms": ["frequency", "incidence"]
+        },
+        {
+          "word": "holistic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "dealing with the whole of something rather than with its separate parts",
+          "uz": "yaxlit, kompleks",
+          "collocations": ["a holistic approach", "a holistic view", "more holistic"],
+          "example": "A holistic approach to health considers diet, sleep and stress as well as medical treatment.",
+          "synonyms": ["comprehensive", "integrated"]
+        }
+      ]
+    }
+  ]
+}

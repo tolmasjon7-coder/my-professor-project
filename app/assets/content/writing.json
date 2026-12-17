@@ -1,0 +1,198 @@
+{
+  "criteria": [
+    {
+      "id": "tr",
+      "name": "Task Response",
+      "uz": "Savolga to'liq javob berish",
+      "checks": {
+        "1": [
+          "I answered ALL parts of the question.",
+          "My position is clear in the introduction AND the conclusion.",
+          "Each body paragraph has one main idea that is explained and supported with an example."
+        ],
+        "2": [
+          "My position is clear and consistent from start to finish.",
+          "Every main idea is extended: claim → explanation → specific example or consequence.",
+          "I have no general or irrelevant sentences."
+        ],
+        "3": [
+          "My ideas are fully developed, well-supported and precisely relevant to the exact wording of the question.",
+          "I deal with complexity: I recognise conditions, limits or exceptions to my argument.",
+          "A reader could not misunderstand my position at any point."
+        ]
+      }
+    },
+    {
+      "id": "cc",
+      "name": "Coherence & Cohesion",
+      "uz": "Izchillik va bog'lanish",
+      "checks": {
+        "1": [
+          "I have 4–5 paragraphs, each with a clear central topic.",
+          "I use linking words correctly, but not at the start of every sentence.",
+          "I use pronouns (this, these, such) to avoid repeating nouns."
+        ],
+        "2": [
+          "Ideas progress logically inside each paragraph, not only between paragraphs.",
+          "My linking is varied and natural; I avoid mechanical lists (Firstly, Secondly, Thirdly).",
+          "Referencing (this trend, such policies) is always clear."
+        ],
+        "3": [
+          "Cohesion is so natural that the reader does not notice it.",
+          "Paragraphing is skilful: every paragraph has a purpose in the overall argument.",
+          "I have no unnecessary linking words."
+        ]
+      }
+    },
+    {
+      "id": "lr",
+      "name": "Lexical Resource",
+      "uz": "So'z boyligi",
+      "checks": {
+        "1": [
+          "I used several less common words and collocations from the topic.",
+          "I paraphrased the question instead of copying it.",
+          "My spelling and word forms (noun / verb / adjective) are mostly correct."
+        ],
+        "2": [
+          "I used topic-specific collocations naturally (e.g. 'mitigate the effects of', 'foster independence').",
+          "My word choice is precise; I avoid vague words like 'thing', 'good', 'bad', 'big'.",
+          "I made only occasional errors in word choice or collocation."
+        ],
+        "3": [
+          "My vocabulary is wide, precise and completely natural.",
+          "I use less common items with full awareness of style and collocation.",
+          "Errors are extremely rare and only minor slips."
+        ]
+      }
+    },
+    {
+      "id": "gra",
+      "name": "Grammatical Range & Accuracy",
+      "uz": "Grammatik xilma-xillik va aniqlik",
+      "checks": {
+        "1": [
+          "I used a mix of simple and complex sentences (because, although, which, if).",
+          "Most of my sentences have no errors.",
+          "My punctuation (commas, full stops) is controlled."
+        ],
+        "2": [
+          "I used a wide range of structures: conditionals, relative clauses, passives, participle clauses.",
+          "The majority of my sentences are error-free.",
+          "I can use hedging (may, tend to, it could be argued that)."
+        ],
+        "3": [
+          "I used a full range of structures with complete flexibility (inversion, cleft sentences, nominalisation).",
+          "Almost all sentences are completely error-free.",
+          "My grammar never makes the reader slow down."
+        ]
+      }
+    }
+  ],
+  "stageTips": {
+    "1": [
+      "Aim for 260–290 words. Fewer than 250 words loses marks.",
+      "Plan for 5 minutes before writing: position + 2 main ideas + 1 example each.",
+      "Learn 10–15 collocations per topic and use 3–4 of them in every essay.",
+      "Check your essay for your 3 most common grammar mistakes before finishing."
+    ],
+    "2": [
+      "Develop every idea: Claim → Because → For example → As a result.",
+      "Replace general words with precise ones (problem → shortage / burden / threat).",
+      "Use hedging to sound academic: 'This is likely to...', 'It could be argued that...'.",
+      "Write the conclusion so that it answers the question directly, in new words."
+    ],
+    "3": [
+      "Address the exact wording of the question, including any limits ('always', 'only', 'to what extent').",
+      "Show complexity: acknowledge exceptions and conditions, then explain your judgement.",
+      "Use advanced structures only when they sound natural: inversion, cleft sentences, nominalisation.",
+      "Re-read for tiny errors: articles, plurals, prepositions. At Band 9, every slip counts."
+    ]
+  },
+  "prompts": [
+    {
+      "id": "w1-cities",
+      "stage": 1,
+      "type": "Opinion (agree / disagree)",
+      "topic": "environment",
+      "prompt": "Some people believe that governments should spend more money on creating parks and green spaces in cities, rather than on building new roads. To what extent do you agree or disagree?",
+      "plan": [
+        "Introduction: paraphrase the question + give your clear position.",
+        "Body 1: main reason for your view + explanation + example.",
+        "Body 2: second reason (or the opposite view and why it is weaker).",
+        "Conclusion: restate your position in new words."
+      ],
+      "usefulWords": ["mitigate the effects of", "sustainable development", "well-being", "reliance on cars"]
+    },
+    {
+      "id": "w1-education",
+      "stage": 1,
+      "type": "Discussion (both views + opinion)",
+      "topic": "education",
+      "prompt": "Some people think that schools should teach practical skills such as cooking and managing money, while others believe that academic subjects are more important. Discuss both views and give your own opinion.",
+      "plan": [
+        "Introduction: paraphrase + say you will discuss both + your opinion.",
+        "Body 1: why some prefer practical skills (reason + example).",
+        "Body 2: why others prefer academic subjects (reason + example).",
+        "Conclusion: summarise both views and state your opinion clearly."
+      ],
+      "usefulWords": ["curriculum", "compulsory", "acquire skills", "financial literacy"]
+    },
+    {
+      "id": "w2-technology",
+      "stage": 2,
+      "type": "Advantages / Disadvantages",
+      "topic": "technology",
+      "prompt": "In many workplaces, routine tasks are increasingly being carried out by machines and computer programs. Do the advantages of this development outweigh the disadvantages?",
+      "plan": [
+        "Introduction: paraphrase + clear answer (advantages outweigh / do not outweigh).",
+        "Body 1: the weaker side, fully developed.",
+        "Body 2: the stronger side, with more detail, to show why it outweighs.",
+        "Conclusion: weigh both sides and confirm your judgement."
+      ],
+      "usefulWords": ["automation of routine tasks", "render obsolete", "productivity", "retraining"]
+    },
+    {
+      "id": "w2-health",
+      "stage": 2,
+      "type": "Problem / Solution",
+      "topic": "health",
+      "prompt": "In many countries, an increasing number of people are leading sedentary lives. What are the causes of this, and what measures could be taken to address the problem?",
+      "plan": [
+        "Introduction: paraphrase + outline causes and solutions.",
+        "Body 1: two causes, each explained with a consequence.",
+        "Body 2: two solutions that match the causes, with who should act.",
+        "Conclusion: summarise and give a final judgement on the most effective measure."
+      ],
+      "usefulWords": ["sedentary lifestyle", "detrimental effect on", "preventive measures", "tackle obesity"]
+    },
+    {
+      "id": "w3-languages",
+      "stage": 3,
+      "type": "Opinion (to what extent)",
+      "topic": "education",
+      "prompt": "As English becomes increasingly dominant as a global language, some argue that it is pointless to invest public money in preserving minority languages. To what extent do you agree or disagree?",
+      "plan": [
+        "Introduction: precise paraphrase + nuanced position (e.g. disagree, with one condition).",
+        "Body 1: strongest argument for your position, with depth and a specific example.",
+        "Body 2: acknowledge the opposing argument and show its limits.",
+        "Conclusion: a balanced but decisive final judgement."
+      ],
+      "usefulWords": ["cultural heritage", "linguistic diversity", "precarious", "autonomy", "cultivate"]
+    },
+    {
+      "id": "w3-progress",
+      "stage": 3,
+      "type": "Two-part question",
+      "topic": "technology",
+      "prompt": "Technological change is happening faster than at any time in history. Why is this the case? Is this a positive or negative development for society as a whole?",
+      "plan": [
+        "Introduction: paraphrase + brief answer to BOTH questions.",
+        "Body 1: reasons for accelerating change (developed, not listed).",
+        "Body 2: your evaluation, with acknowledgement of complexity.",
+        "Conclusion: answer both questions again in precise, new language."
+      ],
+      "usefulWords": ["unprecedented", "disruptive innovation", "paradigm shift", "ubiquitous"]
+    }
+  ]
+}
