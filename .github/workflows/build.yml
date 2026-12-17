@@ -1,7 +1,8 @@
 name: Build app
 
-# Builds the Android APK and the Windows program on every push.
-# Download them from the run's "Artifacts" section on GitHub.
+# Builds the Android APK and the Windows program on every push and
+# publishes them on the repository's Releases page as "latest", so they can be
+# downloaded directly (also from a phone).
 on:
   push:
   workflow_dispatch:
@@ -17,7 +18,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
@@ -31,8 +32,8 @@ jobs:
     needs: test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "17"
@@ -44,7 +45,7 @@ jobs:
       - run: flutter pub get
       - run: flutter build apk --release
       - run: mv build/app/outputs/flutter-apk/app-release.apk build/english-with-me.apk
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: english-with-me-android
           path: app/build/english-with-me.apk
@@ -53,7 +54,7 @@ jobs:
     needs: test
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
@@ -61,7 +62,35 @@ jobs:
           cache: true
       - run: flutter pub get
       - run: flutter build windows --release
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: english-with-me-windows
           path: app/build/windows/x64/runner/Release/
+
+  publish:
+    needs: [android, windows]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          path: dist
+      - name: Package files
+        run: |
+          mv dist/english-with-me-android/english-with-me.apk english-with-me.apk
+          (cd dist/english-with-me-windows && zip -qr ../../english-with-me-windows.zip .)
+      - name: Publish the "latest" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest english-with-me.apk english-with-me-windows.zip \
+            --target "${{ github.sha }}" \
+            --title "English with me (latest build)" \
+            --notes "Android: download english-with-me.apk and install it on the phone. Windows: download english-with-me-windows.zip, unzip it and run english_with_me.exe." \
+            --prerelease
