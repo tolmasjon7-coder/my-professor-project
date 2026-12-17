@@ -39,7 +39,7 @@ class ProgressScreen extends StatelessWidget {
               leading: const Icon(Icons.local_fire_department),
               title: Text('${progress.streak}-day streak'),
               subtitle: const Text(
-                  'Har kuni ozgina mashq qilish eng yaxshi natija beradi'),
+                  'A little practice every day gives the best results.'),
             ),
           ),
           if (quizPct != null)

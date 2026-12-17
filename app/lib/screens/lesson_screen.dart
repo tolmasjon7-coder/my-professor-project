@@ -29,10 +29,6 @@ class LessonScreen extends StatelessWidget {
             Tag('Stage ${Stage.fromNumber(lesson.stage).short}'),
           ]),
           const SizedBox(height: 8),
-          Text(lesson.titleUz,
-              style: theme.textTheme.bodyMedium
-                  ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
-          const SizedBox(height: 8),
           Text(lesson.summary, style: theme.textTheme.titleMedium),
           for (final s in lesson.sections) _section(context, s),
           const SizedBox(height: 16),
@@ -72,18 +68,6 @@ class LessonScreen extends StatelessWidget {
         if (s.text != null)
           SelectableText(s.text!,
               style: theme.textTheme.bodyLarge?.copyWith(height: 1.5)),
-        if (s.uz != null) ...[
-          const SizedBox(height: 8),
-          Container(
-            width: double.infinity,
-            padding: const EdgeInsets.all(12),
-            decoration: BoxDecoration(
-              color: theme.colorScheme.secondaryContainer.withValues(alpha: 0.5),
-              borderRadius: BorderRadius.circular(10),
-            ),
-            child: Text('🇺🇿 ${s.uz!}'),
-          ),
-        ],
         if (s.bullets.isNotEmpty) ...[
           const SizedBox(height: 8),
           Bullets(s.bullets, icon: Icons.arrow_right),

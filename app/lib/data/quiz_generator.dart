@@ -43,7 +43,9 @@ class QuizGenerator {
   List<String> _options(Word target) {
     final others = pool
         .where((w) =>
-            w.word.toLowerCase() != target.word.toLowerCase())
+            w.word.toLowerCase() != target.word.toLowerCase() &&
+            !target.synonyms
+                .any((s) => s.toLowerCase() == w.word.toLowerCase()))
         .toList()
       ..shuffle(_rnd);
     // Prefer distractors with the same part of speech.
@@ -59,7 +61,7 @@ class QuizGenerator {
 
   QuizItem _make(Word w, int kind) {
     final explanation =
-        '${w.word} (${w.pos}): ${w.definition}. — ${w.uz}\n'
+        '${w.word} (${w.pos}): ${w.definition}.\n'
         'Collocations: ${w.collocations.join(' · ')}';
     switch (kind) {
       case 0:
@@ -111,7 +113,9 @@ class QuizGenerator {
         return QuizItem(
           w,
           ExerciseItem(
-            prompt: 'O\'zbekcha: “${w.uz}”\nChoose the English word.',
+            prompt: w.synonyms.isEmpty
+                ? 'Which word means:\n“${w.definition}”?'
+                : 'Which word is closest in meaning to “${w.synonyms.join('” / “')}”?',
             options: _options(w),
             answer: w.word,
             accept: [w.word],
@@ -123,7 +127,8 @@ class QuizGenerator {
           w,
           ExerciseItem(
             prompt: 'Type the word (${w.pos}):\n“${w.definition}”\n'
-                '🇺🇿 ${w.uz}\nFirst letter: ${w.word[0]}',
+                'First letter: ${w.word[0]} · '
+                '${w.word.contains(' ') ? '${w.word.split(' ').length} words' : '${w.word.length} letters'}',
             options: const [],
             answer: w.word,
             accept: [w.word],

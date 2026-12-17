@@ -1,6 +1,6 @@
 # English with me
 
-IELTS **Academic** **Reading** va **Writing** bo'yicha B2 darajadan Band 9 gacha bosqichma-bosqich o'rgatadigan dastur.
+IELTS **Academic** **Reading** va **Writing** bo'yicha B2 darajadan Band 9 gacha bosqichma-bosqich o'rgatadigan dastur. Dastur interfeysi va barcha mashqlar to'liq ingliz tilida.
 Android telefon va Windows kompyuterda ishlaydi (Flutter, bitta kod).
 
 ## Bosqichlar
@@ -15,7 +15,7 @@ Android telefon va Windows kompyuterda ishlaydi (Flutter, bitta kod).
 
 - **Reading:** IELTS Academic uslubidagi matnlar va barcha savol turlari: True/False/Not Given, Yes/No/Not Given, Matching Headings, Matching Information, Matching Features, Sentence Endings, Summary Completion, Sentence Completion, Multiple Choice. Har bir matnga 20 daqiqalik taymer beriladi. Javobni tekshirgach dalil matnda belgilanadi, paraphrase tushuntiriladi va taxminiy band ko'rsatiladi.
 - **Writing:** essay topshirilmaydi, dastur yozishni o'rgatadi. Task 1 va Task 2 darslari band ladder misollari bilan (bir fikr Band 6, 7, 8 va 9 darajada) beriladi. Collocation, so'z shakllari, linking, hedging, xatolarni tuzatish va "yuqori band variantini tanlash" bo'yicha mashqlar darhol tekshiriladi.
-- **Vocabulary & Collocations:** Task 2 mavzulari, Task 1 tili (trendlar, taqqoslash, jarayon, xarita) va akademik ifodalar. Har bir so'zda ta'rif, o'zbekcha ma'no, collocationlar, misol va sinonimlar bor. Spaced repetition kartochkalari va 5 xil quiz (gapni to'ldirish, collocation, ma'no, o'zbekcha → inglizcha, yozib berish) bilan yodlanadi.
+- **Vocabulary & Collocations:** Task 2 mavzulari, Task 1 tili (trendlar, taqqoslash, jarayon, xarita) va akademik ifodalar. Har bir so'zda inglizcha ta'rif, collocationlar, misol va sinonimlar bor. Spaced repetition kartochkalari va 5 xil quiz (gapni to'ldirish, collocation, ma'no, sinonim, yozib berish) bilan yodlanadi.
 - **Progress:** streak, o'zlashtirilgan so'zlar, Reading natijalari, o'rganilgan darslar va mashqlar.
 
 ## Kontent

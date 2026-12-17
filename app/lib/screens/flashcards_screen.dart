@@ -57,8 +57,8 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
         ),
         const SizedBox(height: 8),
         const Text(
-          'Bilmagan so\'zlaringiz ertaga yana chiqadi. Bilganlaringiz esa '
-          'tobora uzoqroq oraliqda takrorlanadi.',
+          'Words you did not know will come back tomorrow. Words you knew '
+          'will return after longer and longer intervals.',
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 24),
@@ -92,7 +92,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
                       Tag(w.pos),
                       const SizedBox(height: 24),
                       Text(
-                        'Ma\'nosini, 2 ta collocationni va misol gapni eslang.',
+                        'Recall its meaning, two collocations and an example sentence.',
                         textAlign: TextAlign.center,
                         style: theme.textTheme.bodyMedium,
                       ),

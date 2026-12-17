@@ -98,8 +98,8 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
         const SizedBox(height: 8),
         Text(
           pct >= 80
-              ? 'Excellent! Bu mavzuni yaxshi o\'zlashtirdingiz.'
-              : 'Xatolarni ko\'rib chiqing va mashqni qayta bajaring.',
+              ? 'Excellent! You have mastered this set.'
+              : 'Review your mistakes below and try the set again.',
           textAlign: TextAlign.center,
         ),
         if (_wrong.isNotEmpty) ...[

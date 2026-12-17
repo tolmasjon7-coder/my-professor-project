@@ -44,12 +44,12 @@ class HomeScreen extends StatelessWidget {
                   style: theme.textTheme.headlineSmall),
               const SizedBox(height: 4),
               Text(
-                'B2 darajadan Band 9 gacha bosqichma-bosqich.',
+                'Step by step from B2 to Band 9.',
                 style: theme.textTheme.bodyMedium
                     ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
               ),
               const SectionTitle('Your stage',
-                  subtitle: 'Hozirgi bandingizga mos bosqichni tanlang'),
+                  subtitle: 'Choose the stage that matches your current band'),
               SegmentedButton<Stage>(
                 segments: [
                   for (final s in Stage.values)

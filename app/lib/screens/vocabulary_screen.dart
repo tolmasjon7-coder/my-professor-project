@@ -42,8 +42,8 @@ class VocabularyScreen extends StatelessWidget {
                       ),
                       const SizedBox(height: 4),
                       Text(
-                        '1) Kartochkalar bilan so\'zni eslang. 2) Quiz bilan '
-                        'collocation va gaplarda ishlatishni mashq qiling.',
+                        '1) Recall each word with flashcards. 2) Use the quiz to '
+                        'practise it in collocations and sentences.',
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
                       const SizedBox(height: 12),
@@ -76,13 +76,13 @@ class VocabularyScreen extends StatelessWidget {
               ),
               for (final category in TopicCategory.values)
                 if (scope.content.topicsIn(category).isNotEmpty) ...[
-                  SectionTitle(category.title, subtitle: category.titleUz),
+                  SectionTitle(category.title),
                   for (final topic in scope.content.topicsIn(category))
                     Card(
                       child: ListTile(
                         title: Text(topic.title),
                         subtitle: Text(
-                            '${topic.titleUz} · ${topic.wordsFor(stage).length} words · '
+                            '${topic.wordsFor(stage).length} words · '
                             '${progress.masteredCount(topic.wordsFor(stage))} mastered'),
                         trailing: const Icon(Icons.chevron_right),
                         onTap: () => Navigator.of(context).push(
@@ -175,7 +175,8 @@ class TopicWordsScreen extends StatelessWidget {
                   color: progress.boxOf(w) >= 3 ? Colors.amber : null,
                 ),
                 title: Text(w.word),
-                subtitle: Text('${w.pos} · ${w.uz}'),
+                subtitle: Text('${w.pos} · ${w.definition}',
+                    maxLines: 1, overflow: TextOverflow.ellipsis),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute(builder: (_) => WordDetailScreen(word: w)),
@@ -237,9 +238,6 @@ class WordDetails extends StatelessWidget {
         const SizedBox(height: 8),
         Text(word.definition, style: theme.textTheme.bodyLarge),
         const SizedBox(height: 4),
-        Text('🇺🇿 ${word.uz}',
-            style: theme.textTheme.bodyMedium
-                ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
         const SectionTitle('Collocations'),
         Wrap(
           spacing: 8,
@@ -254,7 +252,7 @@ class WordDetails extends StatelessWidget {
         Text(word.synonyms.join(', ')),
         if (showDictionaries) ...[
           const SectionTitle('Read more',
-              subtitle: 'To\'liq maqola rasmiy lug\'atlarda'),
+              subtitle: 'Full entries in official dictionaries'),
           Wrap(
             spacing: 8,
             runSpacing: 8,

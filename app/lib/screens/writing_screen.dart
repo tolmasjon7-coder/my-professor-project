@@ -47,11 +47,6 @@ class _WritingScreenState extends State<WritingScreen> {
                 'vocabulary and collocations, and build sentences.',
                 style: theme.textTheme.bodyLarge,
               ),
-              Text(
-                'Yuqori band uchun qanday yozishni darslar va mashqlar orqali o\'rganing.',
-                style: theme.textTheme.bodyMedium
-                    ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
-              ),
               const SizedBox(height: 12),
               SegmentedButton<String>(
                 segments: const [
@@ -89,7 +84,8 @@ class _WritingScreenState extends State<WritingScreen> {
                       color: progress.lessonDone(l.id) ? Colors.green : null,
                     ),
                     title: Text(l.title),
-                    subtitle: Text('${l.task} · ${l.titleUz}'),
+                    subtitle: Text('${l.task} · ${l.summary}',
+                        maxLines: 2, overflow: TextOverflow.ellipsis),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => Navigator.of(context).push(MaterialPageRoute(
                         builder: (_) => LessonScreen(lesson: l))),

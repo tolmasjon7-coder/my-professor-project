@@ -623,7 +623,7 @@
             "Although the city is crowded, it offers many opportunities."
           ],
           "answer": "Although the city is crowded, it offers many opportunities.",
-          "explanation": "Do not use 'although' and 'but' in the same sentence (Uzbek 'Garchi..., lekin...' pattern). 'Despite' needs a noun, not a clause."
+          "explanation": "Do not use 'although' and 'but' in the same sentence. 'Despite' needs a noun, not a clause."
         },
         {
           "prompt": "Some argue that homework is essential; ______, others believe it causes unnecessary stress.",

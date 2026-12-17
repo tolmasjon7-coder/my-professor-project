@@ -203,7 +203,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
                   style: theme.textTheme.titleLarge),
               Text('Time: ${formatDuration(_stopwatch.elapsed)} · '
                   'Estimated band ≈ ${band.toStringAsFixed(1)}'),
-              Text('(Taxminiy: 40 savolga o\'girilgan natija)',
+              Text('(Estimate: your score scaled to a 40-question test)',
                   style: theme.textTheme.bodySmall),
             ],
           ),
