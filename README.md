@@ -19,7 +19,7 @@ Android telefon va Windows kompyuterda ishlaydi (Flutter, bitta kod).
 
 Dastur bitta uzluksiz, kunma-kun kursdan iborat: **84 kun (12 hafta)**, kuniga taxminan 40 daqiqa. Kontent osondan qiyinga qarab tizilgan.
 
-- **O'qish kunlari:** yangi so'zlar (kuniga 20 ta) va takrorlash, Writing darsi, mashq to'plami va Reading matni.
+- **O'qish kunlari:** yangi so'zlar (kuniga 29 tagacha, jami 2062 ta) va takrorlash, Writing darsi, mashq to'plami va Reading matni.
 - **Har 7-kun:** to'liq Reading testi (3 matn, 40 savol, 60 daqiqa).
 - **Har 14-kun: band darvozasi** (6.5, 7.0, 7.5, 8.0, 8.5, 9.0). Keyingi bosqich faqat 3 shart bajarilganda ochiladi:
 

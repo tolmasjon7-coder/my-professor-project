@@ -129,7 +129,7 @@ class Course {
   static const totalDays = 84;
   static const daysPerBlock = 14;
   static const blocks = 6;
-  static const wordsPerDay = 20;
+  static const wordsPerDay = 30;
   static const startBand = 6.0;
 
   /// Reading score out of 40 for each gate (IELTS Academic band table).

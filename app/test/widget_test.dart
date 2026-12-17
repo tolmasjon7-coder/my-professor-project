@@ -283,6 +283,8 @@ void main() {
       }
       final keys = [for (final w in course.courseWords) w.key];
       expect(keys.toSet(), hasLength(keys.length));
+      expect(keys, hasLength(content.allWords.length),
+          reason: 'every word is taught in the course');
       final targets = [for (final g in course.gates) g.wordsMin];
       for (var i = 1; i < targets.length; i++) {
         expect(targets[i], greaterThan(targets[i - 1]));
