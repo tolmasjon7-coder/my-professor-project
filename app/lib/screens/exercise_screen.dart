@@ -3,10 +3,11 @@ import 'package:material_ui/material_ui.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/fx.dart';
 import '../zoom.dart';
 
 /// Runs a list of auto-checked items one at a time with instant feedback.
-/// Used for Writing exercises and for vocabulary quizzes.
+/// Used for Writing exercises, the mistake notebook and vocabulary quizzes.
 class ExerciseScreen extends StatefulWidget {
   const ExerciseScreen({
     super.key,
@@ -15,6 +16,7 @@ class ExerciseScreen extends StatefulWidget {
     required this.items,
     this.onAnswered,
     this.onFinished,
+    this.xpPerCorrect = 10,
   });
 
   final String title;
@@ -22,6 +24,7 @@ class ExerciseScreen extends StatefulWidget {
   final List<ExerciseItem> items;
   final Future<void> Function(int index, bool correct)? onAnswered;
   final Future<void> Function(int score, int total)? onFinished;
+  final int xpPerCorrect;
 
   @override
   State<ExerciseScreen> createState() => _ExerciseScreenState();
@@ -30,17 +33,22 @@ class ExerciseScreen extends StatefulWidget {
 class _ExerciseScreenState extends State<ExerciseScreen> {
   int _index = 0;
   int _score = 0;
+  int _combo = 0;
+  int _bestCombo = 0;
   String? _given;
   bool _answered = false;
   bool _finished = false;
   final _typed = TextEditingController();
-  final List<int> _wrong = [];
+  final _typedFocus = FocusNode();
+  final Map<int, String> _wrong = {};
 
   ExerciseItem get _item => widget.items[_index];
+  bool get _isLast => _index + 1 >= widget.items.length;
 
   @override
   void dispose() {
     _typed.dispose();
+    _typedFocus.dispose();
     super.dispose();
   }
 
@@ -52,15 +60,18 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       _answered = true;
       if (correct) {
         _score++;
+        _combo++;
+        if (_combo > _bestCombo) _bestCombo = _combo;
       } else {
-        _wrong.add(_index);
+        _combo = 0;
+        _wrong[_index] = value;
       }
     });
     await widget.onAnswered?.call(_index, correct);
   }
 
   Future<void> _next() async {
-    if (_index + 1 >= widget.items.length) {
+    if (_isLast) {
       setState(() => _finished = true);
       await widget.onFinished?.call(_score, widget.items.length);
       return;
@@ -73,197 +84,669 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     });
   }
 
+  void _restart() {
+    setState(() {
+      _index = 0;
+      _score = 0;
+      _combo = 0;
+      _bestCombo = 0;
+      _given = null;
+      _answered = false;
+      _finished = false;
+      _wrong.clear();
+      _typed.clear();
+    });
+  }
+
+  Future<void> _close() async {
+    final midSession = !_finished && (_index > 0 || _answered);
+    if (!midSession) {
+      Navigator.of(context).pop();
+      return;
+    }
+    final quit = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Quit this set?'),
+        content: const Text('Your progress in this set will be lost.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(false),
+            child: const Text('Keep going'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(context).pop(true),
+            child: const Text('Quit'),
+          ),
+        ],
+      ),
+    );
+    if (quit == true && mounted) Navigator.of(context).pop();
+  }
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(_finished
-            ? widget.title
-            : '${widget.title} · ${_index + 1}/${widget.items.length}'),
-        actions: const [ZoomButton(), SizedBox(width: 8)],
+    return PopScope(
+      canPop: _finished || (_index == 0 && !_answered),
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _close();
+      },
+      child: Scaffold(
+        body: SafeArea(
+          child: Column(
+            children: [
+              _topBar(context),
+              Expanded(
+                child: _finished ? _summary(context) : _question(context),
+              ),
+              if (!_finished) _feedbackPanel(context),
+            ],
+          ),
+        ),
       ),
-      body: _finished ? _summary(context) : _question(context),
     );
   }
 
-  Widget _summary(BuildContext context) {
-    final theme = Theme.of(context);
+  // ---- Top bar ------------------------------------------------------------
+
+  Widget _topBar(BuildContext context) {
     final total = widget.items.length;
-    final pct = total == 0 ? 0 : (_score * 100 / total).round();
-    return PageBody(
-      maxWidth: 700,
-      children: [
-        const SizedBox(height: 24),
-        Icon(pct >= 80 ? Icons.emoji_events : Icons.trending_up, size: 64),
-        const SizedBox(height: 12),
-        Text('$_score / $total  ($pct%)',
-            textAlign: TextAlign.center, style: theme.textTheme.headlineSmall),
-        const SizedBox(height: 8),
-        Text(
-          pct >= 80
-              ? 'Excellent! You have mastered this set.'
-              : 'Review your mistakes below and try the set again.',
-          textAlign: TextAlign.center,
-        ),
-        if (_wrong.isNotEmpty) ...[
-          const SectionTitle('Review your mistakes'),
-          for (final i in _wrong)
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(12),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(widget.items[i].prompt),
-                    const SizedBox(height: 6),
-                    Text('✔ ${widget.items[i].answer}',
-                        style: const TextStyle(fontWeight: FontWeight.bold)),
-                    const SizedBox(height: 4),
-                    Text(widget.items[i].explanation,
-                        style: theme.textTheme.bodySmall),
-                  ],
-                ),
-              ),
-            ),
+    final progress = total == 0
+        ? 0.0
+        : _finished
+            ? 1.0
+            : (_index + (_answered ? 1 : 0)) / total;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(8, 8, 12, 4),
+      child: Row(
+        children: [
+          IconButton(
+            tooltip: 'Close',
+            onPressed: _close,
+            icon: const Icon(Icons.close_rounded),
+          ),
+          const SizedBox(width: 4),
+          Expanded(child: _ThickProgress(value: progress)),
+          const SizedBox(width: 10),
+          AnimatedSwitcher(
+            duration: const Duration(milliseconds: 250),
+            transitionBuilder: (child, a) =>
+                ScaleTransition(scale: a, child: child),
+            child: _combo >= 2 && !_finished
+                ? _ComboPill(key: ValueKey(_combo), combo: _combo)
+                : const SizedBox.shrink(key: ValueKey('none')),
+          ),
+          const SizedBox(width: 6),
+          const ZoomButton(),
         ],
-        const SizedBox(height: 16),
-        FilledButton(
-          onPressed: () => Navigator.of(context).pop(),
-          child: const Text('Done'),
-        ),
-        const SizedBox(height: 24),
-      ],
+      ),
     );
   }
+
+  // ---- Question -----------------------------------------------------------
 
   Widget _question(BuildContext context) {
     final theme = Theme.of(context);
     final item = _item;
-    final correct = _answered && item.isCorrect(_given);
-
     return PageBody(
       maxWidth: 760,
       children: [
-        LinearProgressIndicator(value: _index / widget.items.length),
-        const SizedBox(height: 12),
-        Text(widget.instructions,
-            style: theme.textTheme.bodyMedium
-                ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
-        const SizedBox(height: 12),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Text(item.prompt,
-                style: theme.textTheme.titleMedium?.copyWith(height: 1.4)),
-          ),
+        const SizedBox(height: 4),
+        Row(
+          children: [
+            Flexible(
+              child: Text(widget.title,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: theme.textTheme.labelLarge
+                      ?.copyWith(color: AppColors.accent)),
+            ),
+            const SizedBox(width: 8),
+            Text('${_index + 1} / ${widget.items.length}',
+                style: theme.textTheme.labelLarge?.copyWith(
+                    color: theme.colorScheme.onSurfaceVariant)),
+          ],
         ),
-        const SizedBox(height: 8),
+        const SizedBox(height: 10),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const IconBubble(
+                icon: Icons.lightbulb_outline_rounded, size: 34),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Text(widget.instructions,
+                  style: theme.textTheme.bodyMedium?.copyWith(
+                      color: theme.colorScheme.onSurfaceVariant)),
+            ),
+          ],
+        ),
+        const SizedBox(height: 14),
+        AppCard(
+          padding: const EdgeInsets.all(22),
+          child: Text(item.prompt,
+              style: theme.textTheme.titleLarge
+                  ?.copyWith(height: 1.45, fontWeight: FontWeight.w600)),
+        ),
+        const SizedBox(height: 12),
         if (item.isChoice)
-          for (final o in item.options)
+          for (var i = 0; i < item.options.length; i++)
             Padding(
-              padding: const EdgeInsets.symmetric(vertical: 4),
-              child: _OptionButton(
-                text: o,
+              padding: const EdgeInsets.symmetric(vertical: 5),
+              child: _OptionTile(
+                letter: String.fromCharCode(65 + i),
+                text: item.options[i],
                 state: !_answered
                     ? _OptionState.idle
-                    : item.isCorrect(o)
+                    : item.isCorrect(item.options[i])
                         ? _OptionState.correct
-                        : o == _given
+                        : item.options[i] == _given
                             ? _OptionState.wrong
                             : _OptionState.disabled,
-                onTap: () => _submit(o),
+                onTap: () => _submit(item.options[i]),
               ),
             )
         else ...[
           TextField(
             controller: _typed,
+            focusNode: _typedFocus,
             enabled: !_answered,
             autocorrect: false,
-            decoration: const InputDecoration(
+            style: theme.textTheme.titleMedium,
+            textInputAction: TextInputAction.done,
+            decoration: InputDecoration(
               hintText: 'Type your answer',
-              border: OutlineInputBorder(),
+              prefixIcon: const Icon(Icons.edit_rounded),
+              filled: true,
+              fillColor: _answered
+                  ? (item.isCorrect(_given)
+                      ? AppColors.successSoft
+                      : AppColors.errorSoft)
+                  : theme.colorScheme.surface,
+              contentPadding:
+                  const EdgeInsets.symmetric(horizontal: 18, vertical: 18),
             ),
             onSubmitted: _submit,
           ),
-          const SizedBox(height: 8),
-          if (!_answered)
-            FilledButton(
-              onPressed: () => _submit(_typed.text),
-              child: const Text('Check'),
-            ),
-        ],
-        if (_answered) ...[
           const SizedBox(height: 12),
-          Card(
-            color: correct
-                ? AppColors.successSoft
-                : theme.colorScheme.errorContainer,
-            child: Padding(
-              padding: const EdgeInsets.all(14),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    correct ? '✔ Correct' : '✘ Correct answer: ${item.answer}',
-                    style: theme.textTheme.titleSmall,
-                  ),
-                  const SizedBox(height: 6),
-                  Text(item.explanation),
-                ],
+          if (!_answered)
+            ListenableBuilder(
+              listenable: _typed,
+              builder: (context, _) => FilledButton.icon(
+                onPressed: _typed.text.trim().isEmpty
+                    ? null
+                    : () => _submit(_typed.text),
+                icon: const Icon(Icons.check_rounded),
+                label: const Text('Check'),
               ),
             ),
-          ),
-          const SizedBox(height: 12),
-          FilledButton(
-            onPressed: _next,
-            child: Text(_index + 1 >= widget.items.length ? 'Finish' : 'Next'),
-          ),
         ],
         const SizedBox(height: 24),
       ],
+    );
+  }
+
+  // ---- Feedback panel -----------------------------------------------------
+
+  Widget _feedbackPanel(BuildContext context) {
+    final theme = Theme.of(context);
+    final item = _item;
+    final correct = _answered && item.isCorrect(_given);
+    final color = correct ? AppColors.success : AppColors.error;
+    final soft = correct ? AppColors.successSoft : AppColors.errorSoft;
+    final maxHeight = MediaQuery.sizeOf(context).height * 0.45;
+
+    return AnimatedSwitcher(
+      duration: const Duration(milliseconds: 280),
+      switchInCurve: Curves.easeOutCubic,
+      transitionBuilder: (child, a) => SlideTransition(
+        position: Tween(begin: const Offset(0, 1), end: Offset.zero)
+            .animate(a),
+        child: child,
+      ),
+      child: !_answered
+          ? const SizedBox(key: ValueKey('empty'), width: double.infinity)
+          : Container(
+              key: ValueKey('fb$_index'),
+              width: double.infinity,
+              constraints: BoxConstraints(maxHeight: maxHeight),
+              decoration: BoxDecoration(
+                color: soft,
+                borderRadius:
+                    const BorderRadius.vertical(top: Radius.circular(28)),
+                boxShadow: softShadow(context, strength: 1.4),
+              ),
+              child: Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 760),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 18, 20, 16),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Flexible(
+                          child: SingleChildScrollView(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Row(
+                                  children: [
+                                    Container(
+                                      width: 34,
+                                      height: 34,
+                                      decoration: BoxDecoration(
+                                          color: color,
+                                          shape: BoxShape.circle),
+                                      child: Icon(
+                                          correct
+                                              ? Icons.check_rounded
+                                              : Icons.close_rounded,
+                                          color: Colors.white,
+                                          size: 20),
+                                    ),
+                                    const SizedBox(width: 10),
+                                    Expanded(
+                                      child: Text(
+                                        correct ? 'Correct!' : 'Not quite',
+                                        style: theme.textTheme.titleLarge
+                                            ?.copyWith(
+                                                color: color,
+                                                fontWeight: FontWeight.w800),
+                                      ),
+                                    ),
+                                    if (correct)
+                                      XpBadge(widget.xpPerCorrect),
+                                  ],
+                                ),
+                                if (!correct) ...[
+                                  const SizedBox(height: 10),
+                                  Text('Correct answer:',
+                                      style: theme.textTheme.labelLarge
+                                          ?.copyWith(color: color)),
+                                  Text(item.answer,
+                                      style: theme.textTheme.titleMedium
+                                          ?.copyWith(
+                                              fontWeight: FontWeight.w700)),
+                                ],
+                                const SizedBox(height: 8),
+                                Text(item.explanation,
+                                    style: theme.textTheme.bodyMedium
+                                        ?.copyWith(height: 1.45)),
+                              ],
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 14),
+                        FilledButton(
+                          style: FilledButton.styleFrom(
+                            backgroundColor: color,
+                            padding: const EdgeInsets.symmetric(vertical: 16),
+                          ),
+                          onPressed: _next,
+                          child: Text(_isLast ? 'Finish' : 'Continue'),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+    );
+  }
+
+  // ---- Summary ------------------------------------------------------------
+
+  Widget _summary(BuildContext context) {
+    final theme = Theme.of(context);
+    final total = widget.items.length;
+    final pct = total == 0 ? 0.0 : _score / total;
+    final body = PageBody(
+      maxWidth: 760,
+      children: [
+        const SizedBox(height: 8),
+        ResultHeader(
+          correct: _score,
+          total: total,
+          title: resultTitle(pct),
+          message: pct >= 0.8
+              ? 'Excellent! You have mastered this set.'
+              : 'Review your mistakes below and try the set again.',
+          xp: _score * widget.xpPerCorrect,
+        ),
+        const SizedBox(height: 12),
+        Row(
+          children: [
+            Expanded(
+              child: _StatChip(
+                icon: Icons.local_fire_department_rounded,
+                accent: Accents.orange,
+                value: '$_bestCombo',
+                label: 'best combo',
+              ),
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: _StatChip(
+                icon: Icons.track_changes_rounded,
+                accent: Accents.blue,
+                value: '${(pct * 100).round()}%',
+                label: 'accuracy',
+              ),
+            ),
+          ],
+        ),
+        if (_wrong.isNotEmpty) ...[
+          SectionTitle('Review your mistakes',
+              subtitle: plural(_wrong.length, 'item')),
+          for (final e in _wrong.entries)
+            AppCard(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(widget.items[e.key].prompt,
+                      style: theme.textTheme.titleSmall?.copyWith(height: 1.4)),
+                  const SizedBox(height: 10),
+                  _AnswerLine(
+                    icon: Icons.close_rounded,
+                    color: AppColors.error,
+                    background: AppColors.errorSoft,
+                    text: e.value,
+                    strike: true,
+                  ),
+                  const SizedBox(height: 6),
+                  _AnswerLine(
+                    icon: Icons.check_rounded,
+                    color: AppColors.success,
+                    background: AppColors.successSoft,
+                    text: widget.items[e.key].answer,
+                  ),
+                  const SizedBox(height: 10),
+                  Text(widget.items[e.key].explanation,
+                      style: theme.textTheme.bodySmall?.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                          height: 1.45)),
+                ],
+              ),
+            ),
+        ],
+        const SizedBox(height: 16),
+        Row(
+          children: [
+            Expanded(
+              child: OutlinedButton.icon(
+                onPressed: _restart,
+                icon: const Icon(Icons.replay_rounded),
+                label: const Text('Try again'),
+              ),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: FilledButton(
+                onPressed: () => Navigator.of(context).pop(),
+                child: const Text('Done'),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 24),
+      ],
+    );
+    return ConfettiBurst(play: pct >= 0.7, child: body);
+  }
+}
+
+// ---- Small widgets ----------------------------------------------------------
+
+class _ThickProgress extends StatelessWidget {
+  const _ThickProgress({required this.value});
+
+  final double value;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      height: 14,
+      decoration: BoxDecoration(
+        color: Theme.of(context).colorScheme.outlineVariant,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: LayoutBuilder(
+        builder: (context, c) => Align(
+          alignment: Alignment.centerLeft,
+          child: AnimatedContainer(
+            duration: const Duration(milliseconds: 400),
+            curve: Curves.easeOutCubic,
+            width: c.maxWidth * value.clamp(0, 1),
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                  colors: [Color(0xFFFF9A56), AppColors.accent]),
+              borderRadius: BorderRadius.circular(10),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _ComboPill extends StatelessWidget {
+  const _ComboPill({super.key, required this.combo});
+
+  final int combo;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+      decoration: BoxDecoration(
+        color: AppColors.accentSoft,
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Icon(Icons.local_fire_department_rounded,
+              size: 18, color: AppColors.accent),
+          const SizedBox(width: 2),
+          Text('$combo',
+              style: const TextStyle(
+                  fontWeight: FontWeight.w800, color: AppColors.accentInk)),
+        ],
+      ),
+    );
+  }
+}
+
+class _StatChip extends StatelessWidget {
+  const _StatChip({
+    required this.icon,
+    required this.accent,
+    required this.value,
+    required this.label,
+  });
+
+  final IconData icon;
+  final (Color, Color) accent;
+  final String value;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return AppCard(
+      padding: const EdgeInsets.all(14),
+      child: Row(
+        children: [
+          IconBubble(
+              icon: icon, color: accent.$1, background: accent.$2, size: 38),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(value,
+                    style: theme.textTheme.titleLarge
+                        ?.copyWith(fontWeight: FontWeight.w700)),
+                Text(label,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: theme.textTheme.bodySmall?.copyWith(
+                        color: theme.colorScheme.onSurfaceVariant)),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _AnswerLine extends StatelessWidget {
+  const _AnswerLine({
+    required this.icon,
+    required this.color,
+    required this.background,
+    required this.text,
+    this.strike = false,
+  });
+
+  final IconData icon;
+  final Color color;
+  final Color background;
+  final String text;
+  final bool strike;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      decoration: BoxDecoration(
+        color: background,
+        borderRadius: BorderRadius.circular(12),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(icon, size: 18, color: color),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              text,
+              style: TextStyle(
+                color: color,
+                fontWeight: FontWeight.w600,
+                decoration: strike ? TextDecoration.lineThrough : null,
+                decorationColor: color,
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
 
 enum _OptionState { idle, correct, wrong, disabled }
 
-class _OptionButton extends StatelessWidget {
-  const _OptionButton({
+class _OptionTile extends StatelessWidget {
+  const _OptionTile({
+    required this.letter,
     required this.text,
     required this.state,
     required this.onTap,
   });
 
+  final String letter;
   final String text;
   final _OptionState state;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    final (Color? bg, Color border, IconData? icon) = switch (state) {
-      _OptionState.idle => (null, scheme.outline, null),
-      _OptionState.correct =>
-        (AppColors.successSoft, AppColors.success, Icons.check_circle),
-      _OptionState.wrong => (scheme.errorContainer, scheme.error, Icons.cancel),
-      _OptionState.disabled => (null, scheme.outlineVariant, null),
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final (Color bg, Color border, Color badge, Color badgeText, IconData? icon) =
+        switch (state) {
+      _OptionState.idle => (
+          scheme.surface,
+          scheme.outlineVariant,
+          AppColors.accentSoft,
+          AppColors.accentInk,
+          null
+        ),
+      _OptionState.correct => (
+          AppColors.successSoft,
+          AppColors.success,
+          AppColors.success,
+          Colors.white,
+          Icons.check_circle_rounded
+        ),
+      _OptionState.wrong => (
+          AppColors.errorSoft,
+          AppColors.error,
+          AppColors.error,
+          Colors.white,
+          Icons.cancel_rounded
+        ),
+      _OptionState.disabled => (
+          scheme.surface.withValues(alpha: 0.6),
+          scheme.outlineVariant,
+          scheme.surfaceContainerHighest,
+          scheme.onSurfaceVariant,
+          null
+        ),
     };
-    return Material(
-      color: bg ?? Colors.transparent,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
-        side: BorderSide(color: border),
+    final faded = state == _OptionState.disabled;
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 220),
+      curve: Curves.easeOut,
+      decoration: BoxDecoration(
+        color: bg,
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(
+            color: border, width: state == _OptionState.idle ? 1.2 : 2),
+        boxShadow: state == _OptionState.idle
+            ? softShadow(context, strength: 0.5)
+            : null,
       ),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap: state == _OptionState.idle ? onTap : null,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-          child: Row(
-            children: [
-              Expanded(child: Text(text)),
-              if (icon != null) Icon(icon, color: border),
-            ],
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(18),
+          onTap: state == _OptionState.idle ? onTap : null,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+            child: Row(
+              children: [
+                AnimatedContainer(
+                  duration: const Duration(milliseconds: 220),
+                  width: 32,
+                  height: 32,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: badge,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: Text(letter,
+                      style: TextStyle(
+                          fontWeight: FontWeight.w700, color: badgeText)),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(text,
+                      style: theme.textTheme.bodyLarge?.copyWith(
+                          color: faded
+                              ? scheme.onSurfaceVariant
+                              : scheme.onSurface,
+                          fontWeight: FontWeight.w500)),
+                ),
+                if (icon != null) ...[
+                  const SizedBox(width: 8),
+                  Icon(icon, color: border),
+                ],
+              ],
+            ),
           ),
         ),
       ),

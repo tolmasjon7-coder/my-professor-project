@@ -95,4 +95,26 @@ class ContentRepository {
 
   List<Exercise> exercisesFor(Stage stage) =>
       exercises.where((x) => x.stage == stage.number).toList();
+
+  /// Finds the exercise item behind a mistake-notebook key.
+  (Exercise, int)? mistake(String key) {
+    final hash = key.lastIndexOf('#');
+    if (hash < 0) return null;
+    final id = key.substring(0, hash);
+    final index = int.tryParse(key.substring(hash + 1));
+    for (final x in exercises) {
+      if (x.id == id && index != null && index < x.items.length) {
+        return (x, index);
+      }
+    }
+    return null;
+  }
+
+  /// Finds a word by its key (`topicId/word`).
+  Word? wordByKey(String key) {
+    for (final w in allWords) {
+      if (w.key == key) return w;
+    }
+    return null;
+  }
 }

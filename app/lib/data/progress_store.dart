@@ -5,6 +5,17 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/content.dart';
 
+/// How well a flashcard was recalled.
+enum ReviewGrade {
+  again('Again'),
+  hard('Hard'),
+  good('Good'),
+  easy('Easy');
+
+  const ReviewGrade(this.label);
+  final String label;
+}
+
 /// Keeps all learner progress on the device (works offline).
 ///
 /// Vocabulary uses a Leitner-style spaced-repetition system: a word moves up
@@ -18,9 +29,13 @@ class ProgressStore extends ChangeNotifier {
     _exercises = _decodeMap(_prefs.getString('exercises'));
     _lessonsDone = (_prefs.getStringList('lessonsDone') ?? const []).toSet();
     _activity = _decodeMap(_prefs.getString('activity'));
+    _xp = _decodeMap(_prefs.getString('xp'));
+    _mistakes = (_prefs.getStringList('mistakes') ?? const []).toSet();
+    _starred = (_prefs.getStringList('starred') ?? const []).toSet();
   }
 
-  static const intervals = [0, 1, 3, 7, 16, 35];
+  /// Days until the next review for each box.
+  static const intervals = [1, 3, 7, 16, 35, 70];
   static const maxBox = 5;
 
   final SharedPreferences _prefs;
@@ -30,6 +45,17 @@ class ProgressStore extends ChangeNotifier {
   late Map<String, dynamic> _exercises;
   late Set<String> _lessonsDone;
   late Map<String, dynamic> _activity;
+  late Map<String, dynamic> _xp;
+  late Set<String> _mistakes;
+  late Set<String> _starred;
+
+  // XP rewards.
+  static const xpCorrect = 10;
+  static const xpReviewKnown = 5;
+  static const xpReviewAgain = 2;
+  static const xpReadingCorrect = 5;
+  static const xpPassageBonus = 20;
+  static const xpLesson = 30;
 
   static Future<ProgressStore> load() async =>
       ProgressStore._(await SharedPreferences.getInstance());
@@ -104,11 +130,119 @@ class ProgressStore extends ChangeNotifier {
   int masteredCount(List<Word> words) =>
       words.where((w) => boxOf(w) >= 3).length;
 
-  Future<void> review(Word w, {required bool known}) async {
+  /// Flashcard review with a simple yes/no answer.
+  Future<void> review(Word w, {required bool known}) =>
+      grade(w, known ? ReviewGrade.good : ReviewGrade.again);
+
+  /// The box a word moves to for each grade.
+  int boxAfter(Word w, ReviewGrade g) {
     final current = boxOf(w);
-    final box = known ? (current + 1).clamp(0, maxBox) : 0;
-    _srs[w.key] = {'box': box, 'due': today() + intervals[box]};
+    return switch (g) {
+      ReviewGrade.again => 0,
+      ReviewGrade.hard => current < 0 ? 0 : current,
+      ReviewGrade.good => (current + 1).clamp(0, maxBox),
+      ReviewGrade.easy => (current + 2).clamp(0, maxBox),
+    };
+  }
+
+  /// Days until the next review for each grade (shown on the buttons).
+  int daysAfter(Word w, ReviewGrade g) => switch (g) {
+        ReviewGrade.again => 0,
+        ReviewGrade.hard => (intervals[boxAfter(w, g)] ~/ 2).clamp(1, 99),
+        _ => intervals[boxAfter(w, g)],
+      };
+
+  /// Flashcard review graded Again / Hard / Good / Easy.
+  Future<void> grade(Word w, ReviewGrade g, {bool awardXp = true}) async {
+    _srs[w.key] = {'box': boxAfter(w, g), 'due': today() + daysAfter(w, g)};
     await _prefs.setString('srs', jsonEncode(_srs));
+    if (awardXp) {
+      await _addXp(g == ReviewGrade.again ? xpReviewAgain : xpReviewKnown);
+    }
+    await _markActive();
+    notifyListeners();
+  }
+
+  /// Human-readable spaced-repetition status of a word.
+  String statusOf(Word w) {
+    final entry = _srs[w.key];
+    if (entry == null) return 'New word';
+    final box = entry['box'] as int;
+    final days = (entry['due'] as int) - today();
+    final level = box >= 3 ? 'Mastered' : 'Learning';
+    if (days <= 0) return '$level · due today';
+    return '$level · next review in ${days == 1 ? '1 day' : '$days days'}';
+  }
+
+  // ---- Starred words --------------------------------------------------------
+
+  bool isStarred(Word w) => _starred.contains(w.key);
+
+  Set<String> get starredKeys => Set.unmodifiable(_starred);
+
+  Future<void> toggleStar(Word w) async {
+    if (!_starred.remove(w.key)) _starred.add(w.key);
+    await _prefs.setStringList('starred', _starred.toList());
+    notifyListeners();
+  }
+
+  // ---- XP, levels and daily goal --------------------------------------------
+
+  int xpOn(int day) => (_xp['$day'] as int?) ?? 0;
+  int get xpToday => xpOn(today());
+  int get totalXp => _prefs.getInt('totalXp') ?? 0;
+
+  /// XP for the last [days] days, oldest first, ending today.
+  List<int> recentXp([int days = 7]) {
+    final t = today();
+    return [for (var d = t - days + 1; d <= t; d++) xpOn(d)];
+  }
+
+  static const goalOptions = [30, 50, 100, 150];
+  int get dailyGoal => _prefs.getInt('dailyGoal') ?? 50;
+
+  Future<void> setDailyGoal(int goal) async {
+    await _prefs.setInt('dailyGoal', goal);
+    notifyListeners();
+  }
+
+  /// Level n needs n × 100 XP to complete: 100, 200, 300 ...
+  static ({int level, int into, int need}) levelFor(int xp) {
+    var level = 1;
+    var rest = xp;
+    while (rest >= level * 100) {
+      rest -= level * 100;
+      level++;
+    }
+    return (level: level, into: rest, need: level * 100);
+  }
+
+  ({int level, int into, int need}) get level => levelFor(totalXp);
+
+  Future<void> _addXp(int n) async {
+    if (n <= 0) return;
+    final t = today();
+    _xp['$t'] = xpOn(t) + n;
+    _xp.removeWhere((k, _) => (int.tryParse(k) ?? 0) < t - 60);
+    await _prefs.setString('xp', jsonEncode(_xp));
+    await _prefs.setInt('totalXp', totalXp + n);
+  }
+
+  // ---- Mistake notebook (Writing exercises) --------------------------------
+
+  static String mistakeKey(String exerciseId, int index) =>
+      '$exerciseId#$index';
+
+  Set<String> get mistakeKeys => Set.unmodifiable(_mistakes);
+
+  /// Records one answer in a Writing exercise: gives XP for a right answer
+  /// and keeps wrong answers in the mistake notebook until answered right.
+  Future<void> recordExerciseAnswer(String exerciseId, int index,
+      {required bool correct}) async {
+    final key = mistakeKey(exerciseId, index);
+    final changed = correct ? _mistakes.remove(key) : _mistakes.add(key);
+    if (changed) await _prefs.setStringList('mistakes', _mistakes.toList());
+    if (correct) await _addXp(xpCorrect);
     await _markActive();
     notifyListeners();
   }
@@ -124,6 +258,7 @@ class ProgressStore extends ChangeNotifier {
       _reading[passageId] = {'best': score, 'total': total};
       await _prefs.setString('reading', jsonEncode(_reading));
     }
+    await _addXp(score * xpReadingCorrect + xpPassageBonus);
     await _markActive();
     notifyListeners();
   }
@@ -138,6 +273,7 @@ class ProgressStore extends ChangeNotifier {
   Future<void> markLessonDone(String id) async {
     if (!_lessonsDone.add(id)) return;
     await _prefs.setStringList('lessonsDone', _lessonsDone.toList());
+    await _addXp(xpLesson);
     await _markActive();
     notifyListeners();
   }
@@ -163,9 +299,13 @@ class ProgressStore extends ChangeNotifier {
   /// a right answer on a due word counts as a successful review.
   Future<void> recordQuizAnswer(Word w, {required bool correct}) async {
     await _prefs.setInt('quizAnswered', quizAnswered + 1);
-    if (correct) await _prefs.setInt('quizCorrect', quizCorrect + 1);
+    if (correct) {
+      await _prefs.setInt('quizCorrect', quizCorrect + 1);
+      await _addXp(xpCorrect);
+    }
     if (!correct || isDue(w)) {
-      await review(w, known: correct);
+      await grade(w, correct ? ReviewGrade.good : ReviewGrade.again,
+          awardXp: false);
     } else {
       await _markActive();
       notifyListeners();

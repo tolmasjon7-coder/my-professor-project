@@ -5,6 +5,14 @@ IELTS **Academic** **Reading** va **Writing** bo'yicha B2 darajadan Band 9 gacha
 **Dizayn:** iliq och fon, oq yumaloq kartochkalar va to'q sariq (orange) asosiy rang, Inter shrifti (SIL Open Font License). Telefonda pastda suzuvchi menyu, Windows'da chap tomonda yon panel.
 
 **Zoom:** har bir sahifadagi lupa tugmasi (yoki Windows'dagi yon panel) orqali 80% dan 180% gacha. Telefonda ikki barmoq bilan kattalashtirish, Windows'da Ctrl + / Ctrl − / Ctrl 0 ishlaydi. Tanlangan zoom saqlanib qoladi.
+
+**O'rganish mexanikasi:**
+- XP va kunlik maqsad (30/50/100/150 XP), darajalar (Level) va haftalik XP grafigi.
+- Reading: savollar navigatori, taymer, matndagi so'zni bosib ma'nosini ko'rish, savol turlari bo'yicha tahlil va dalilni matnda ko'rsatish.
+- Mashqlar: ketma-ket to'g'ri javoblar (combo), darhol izoh, natija va xatolar tahlili; xato javoblar "Mistake notebook"ga tushadi.
+- Kartochkalar: 3D aylanish va Again / Hard / Good / Easy baholash (har biri keyingi takrorlash kunini ko'rsatadi).
+- Darslar: qadamlar, Band 6–9 misollar zinapoyasi, asosiy xulosalar va "Mark as learned (+30 XP)".
+- So'zlarni yulduzcha bilan saqlash va alohida takrorlash.
 Android telefon va Windows kompyuterda ishlaydi (Flutter, bitta kod).
 
 ## Bosqichlar

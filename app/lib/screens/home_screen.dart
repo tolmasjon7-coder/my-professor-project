@@ -4,6 +4,7 @@ import '../app_scope.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/goal.dart';
 import 'app_shell.dart';
 import 'lesson_screen.dart';
 import 'progress_screen.dart';
@@ -145,10 +146,10 @@ class HomeScreen extends StatelessWidget {
             subtitle: 'Activity & scores',
             icon: Icons.insights_rounded,
             accent: Accents.green,
-            done: progress.recentActivity().fold(0, (a, b) => a + b),
+            done: progress.recentXp().fold(0, (a, b) => a + b),
             total: null,
-            week: progress.recentActivity(),
-            unit: 'this week',
+            week: progress.recentXp(),
+            unit: 'XP this week',
             onTap: () => goToTab(
                 context, AppTab.progress, () => const ProgressScreen()),
           ),
@@ -165,6 +166,8 @@ class HomeScreen extends StatelessWidget {
                   title: 'English with me',
                 ),
                 hero,
+                const SizedBox(height: 6),
+                const DailyGoalCard(),
                 const SectionTitle('Today',
                     subtitle: 'Pick up where you left off'),
                 today,

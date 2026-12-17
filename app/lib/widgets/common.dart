@@ -84,15 +84,21 @@ class PageHeader extends StatelessWidget {
           Text(eyebrow!,
               style: theme.textTheme.bodyMedium
                   ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
-        Text(title, style: theme.textTheme.headlineMedium),
-        if (subtitle != null) ...[
-          const SizedBox(height: 2),
-          Text(subtitle!,
-              style: theme.textTheme.bodyMedium
-                  ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
-        ],
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: Alignment.centerLeft,
+          child: Text(title, maxLines: 1, style: theme.textTheme.headlineMedium),
+        ),
       ],
     );
+    final sub = subtitle == null
+        ? null
+        : Padding(
+            padding: const EdgeInsets.only(top: 2),
+            child: Text(subtitle!,
+                style: theme.textTheme.bodyMedium
+                    ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+          );
     const controls = Row(
       mainAxisSize: MainAxisSize.min,
       children: [
@@ -113,15 +119,22 @@ class PageHeader extends StatelessWidget {
               const Align(alignment: Alignment.centerRight, child: controls),
               const SizedBox(height: 8),
               titles,
+              ?sub,
             ],
           );
         }
-        return Row(
+        return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Expanded(child: titles),
-            const SizedBox(width: 12),
-            controls,
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.end,
+              children: [
+                Expanded(child: titles),
+                const SizedBox(width: 12),
+                controls,
+              ],
+            ),
+            ?sub,
           ],
         );
       }),

@@ -86,6 +86,47 @@ class _WritingScreenState extends State<WritingScreen> {
                 ],
               ),
             ),
+            if (progress.mistakeKeys.isNotEmpty)
+              AppCard(
+                onTap: () => openMistakeNotebook(context),
+                child: Row(
+                  children: [
+                    const IconBubble(
+                      icon: Icons.assignment_late_rounded,
+                      color: AppColors.error,
+                      background: AppColors.errorSoft,
+                    ),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text('Mistake notebook',
+                              style: theme.textTheme.titleMedium),
+                          Text(
+                              'Practise the ${plural(progress.mistakeKeys.length, 'item')} '
+                              'you got wrong. Right answers leave the notebook.',
+                              style: theme.textTheme.bodySmall?.copyWith(
+                                  color: theme.colorScheme.onSurfaceVariant)),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                          horizontal: 10, vertical: 4),
+                      decoration: BoxDecoration(
+                        color: AppColors.error,
+                        borderRadius: BorderRadius.circular(20),
+                      ),
+                      child: Text('${progress.mistakeKeys.length}',
+                          style: const TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.w700)),
+                    ),
+                  ],
+                ),
+              ),
             SectionTitle('Lessons',
                 subtitle:
                     '${progress.lessonsDoneCount(lessons.map((l) => l.id))} / ${lessons.length} learned'),
@@ -120,6 +161,9 @@ class _WritingScreenState extends State<WritingScreen> {
                 subtitle: '${x.items.length} items'
                     '${progress.exerciseBest(x.id) != null ? ' · best ${progress.exerciseBest(x.id)}/${x.items.length}' : ''}',
                 tag: x.task,
+                progress: progress.exerciseBest(x.id) == null || x.items.isEmpty
+                    ? null
+                    : progress.exerciseBest(x.id)! / x.items.length,
                 onTap: () => openExercise(context, x),
               ),
           ],
@@ -137,8 +181,10 @@ class _RowCard extends StatelessWidget {
     required this.subtitle,
     required this.tag,
     required this.onTap,
+    this.progress,
   });
 
+  final double? progress;
   final IconData icon;
   final (Color, Color) accent;
   final String title;
@@ -167,6 +213,19 @@ class _RowCard extends StatelessWidget {
                     overflow: TextOverflow.ellipsis,
                     style: theme.textTheme.bodySmall?.copyWith(
                         color: theme.colorScheme.onSurfaceVariant)),
+                if (progress != null) ...[
+                  const SizedBox(height: 8),
+                  LinearProgressIndicator(
+                    value: progress,
+                    minHeight: 5,
+                    color: progress! >= 0.8
+                        ? AppColors.success
+                        : AppColors.accent,
+                    backgroundColor: progress! >= 0.8
+                        ? AppColors.successSoft
+                        : AppColors.accentSoft,
+                  ),
+                ],
               ],
             ),
           ),
@@ -185,8 +244,30 @@ void openExercise(BuildContext context, Exercise x) {
       title: x.title,
       instructions: x.instructions,
       items: x.items,
+      onAnswered: (i, correct) =>
+          progress.recordExerciseAnswer(x.id, i, correct: correct),
       onFinished: (score, total) =>
           progress.saveExerciseScore(x.id, score, total),
+    ),
+  ));
+}
+
+/// Opens every item from the mistake notebook as one practice set.
+void openMistakeNotebook(BuildContext context) {
+  final scope = AppScope.of(context);
+  final resolved = [
+    for (final key in scope.progress.mistakeKeys) ?scope.content.mistake(key),
+  ];
+  if (resolved.isEmpty) return;
+  Navigator.of(context).push(MaterialPageRoute(
+    builder: (_) => ExerciseScreen(
+      title: 'Mistake notebook',
+      instructions: 'These are items you answered wrongly before. Get them '
+          'right to clear them from the notebook.',
+      items: [for (final (x, i) in resolved) x.items[i]],
+      onAnswered: (n, correct) => scope.progress.recordExerciseAnswer(
+          resolved[n].$1.id, resolved[n].$2,
+          correct: correct),
     ),
   ));
 }

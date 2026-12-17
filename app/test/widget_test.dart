@@ -7,8 +7,14 @@ import 'package:english_with_me/data/progress_store.dart';
 import 'package:english_with_me/data/quiz_generator.dart';
 import 'package:english_with_me/main.dart';
 import 'package:english_with_me/screens/app_shell.dart';
+import 'package:english_with_me/screens/exercise_screen.dart';
+import 'package:english_with_me/screens/flashcards_screen.dart';
+import 'package:english_with_me/screens/lesson_screen.dart';
 import 'package:english_with_me/screens/reading_list_screen.dart';
+import 'package:english_with_me/screens/reading_practice_screen.dart';
+import 'package:english_with_me/screens/vocabulary_screen.dart';
 import 'package:english_with_me/widgets/common.dart';
+import 'package:english_with_me/widgets/fx.dart';
 import 'package:english_with_me/zoom.dart';
 import 'package:flutter/services.dart';
 import 'package:english_with_me/models/content.dart';
@@ -146,6 +152,71 @@ void main() {
       expect(store.streak, 1);
     });
 
+    test('XP, daily goal and levels', () async {
+      final store = await ProgressStore.load();
+      final w = Word.fromJson(_wordJson('mitigate'), 'environment');
+      await store.recordQuizAnswer(w, correct: true); // +10
+      await store.grade(w, ReviewGrade.again); // +2
+      await store.markLessonDone('l1'); // +30
+      await store.markLessonDone('l1'); // already done: no XP
+      await store.saveReadingScore('p1', 4, 5); // 4 × 5 + 20
+      expect(store.xpToday, 10 + 2 + 30 + 40);
+      expect(store.totalXp, store.xpToday);
+      expect(store.recentXp().last, store.xpToday);
+      expect(store.dailyGoal, 50);
+      await store.setDailyGoal(100);
+      expect(store.dailyGoal, 100);
+      expect(ProgressStore.levelFor(0), (level: 1, into: 0, need: 100));
+      expect(ProgressStore.levelFor(150), (level: 2, into: 50, need: 200));
+      expect(ProgressStore.levelFor(300).level, 3);
+    });
+
+    test('graded reviews set intervals', () async {
+      final store = await ProgressStore.load();
+      final w = Word.fromJson(_wordJson('mitigate'), 'environment');
+      expect(store.statusOf(w), 'New word');
+      expect(store.daysAfter(w, ReviewGrade.again), 0);
+      expect(store.daysAfter(w, ReviewGrade.good), 1);
+      expect(store.daysAfter(w, ReviewGrade.easy), 3);
+      await store.grade(w, ReviewGrade.easy);
+      expect(store.boxOf(w), 1);
+      expect(store.daysAfter(w, ReviewGrade.hard), 1);
+      expect(store.daysAfter(w, ReviewGrade.good), 7);
+      expect(store.daysAfter(w, ReviewGrade.easy), 16);
+      await store.grade(w, ReviewGrade.easy);
+      expect(store.boxOf(w), 3);
+      expect(store.statusOf(w), startsWith('Mastered'));
+      await store.grade(w, ReviewGrade.hard);
+      expect(store.boxOf(w), 3);
+      await store.grade(w, ReviewGrade.again);
+      expect(store.boxOf(w), 0);
+      expect(store.isDue(w), isTrue);
+    });
+
+    test('mistake notebook and starred words', () async {
+      final store = await ProgressStore.load();
+      await store.recordExerciseAnswer('x1', 2, correct: false);
+      await store.recordExerciseAnswer('x1', 3, correct: false);
+      expect(store.mistakeKeys, {'x1#2', 'x1#3'});
+      await store.recordExerciseAnswer('x1', 2, correct: true);
+      expect(store.mistakeKeys, {'x1#3'});
+      expect(store.xpToday, 10);
+      final w = Word.fromJson(_wordJson('mitigate'), 'environment');
+      await store.toggleStar(w);
+      expect(store.isStarred(w), isTrue);
+      await store.toggleStar(w);
+      expect(store.isStarred(w), isFalse);
+    });
+
+    test('mistake keys resolve to exercise items', () {
+      final content = _content();
+      final x = content.exercises.first;
+      final found = content.mistake(ProgressStore.mistakeKey(x.id, 0));
+      expect(found?.$1.id, x.id);
+      expect(found?.$2, 0);
+      expect(content.mistake('missing#1'), isNull);
+    });
+
     test('lessons and exercise scores are stored', () async {
       final store = await ProgressStore.load();
       await store.markLessonDone('l1');
@@ -236,7 +307,7 @@ void main() {
 
     await tester.tap(find.text('Progress').first);
     await tester.pumpAndSettle();
-    expect(find.text('This week'), findsOneWidget);
+    expect(find.text('XP this week'), findsOneWidget);
 
     await tester.tap(find.text('Writing').first);
     await tester.pumpAndSettle();
@@ -317,6 +388,108 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
     expect(find.textContaining('Questions 1–'), findsOneWidget);
   });
+
+  for (final z in [1.0, ZoomController.max]) {
+    testWidgets('inner screens work on a phone at ${(z * 100).round()}% zoom',
+        (tester) async {
+      await startApp(tester, const Size(393, 851),
+          zoom: ZoomController(null, z));
+      final content = _content();
+      final nav = tester.state<NavigatorState>(find.byType(Navigator).first);
+      Future<void> open(Widget screen) async {
+        nav.push(MaterialPageRoute(builder: (_) => screen));
+        await tester.pumpAndSettle();
+      }
+
+      // Scrolls the current page until [f] is built, then taps it.
+      Future<void> tapScrolled(Finder f) async {
+        if (f.evaluate().isEmpty) {
+          await tester.scrollUntilVisible(f, 250,
+              scrollable: find.byType(Scrollable).hitTestable().first);
+        }
+        await tester.ensureVisible(f.last);
+        await tester.pumpAndSettle();
+        await tester.tap(f.last);
+      }
+
+      Future<void> close() async {
+        nav.pop();
+        await tester.pumpAndSettle();
+      }
+
+      // Lesson: mark as learned.
+      final lesson = content.lessonsFor(Stage.s1).first;
+      await open(LessonScreen(lesson: lesson));
+      expect(find.textContaining('Mark as learned'), findsWidgets);
+      await tester.tap(find.textContaining('Mark as learned').last);
+      await tester.pump(const Duration(seconds: 3));
+      await tester.pumpAndSettle();
+      await close();
+
+      // Exercise: answer every item, then see the results.
+      final x = content.exercisesFor(Stage.s1).first;
+      await open(ExerciseScreen(
+          title: x.title, instructions: x.instructions, items: x.items));
+      for (var i = 0; i < x.items.length; i++) {
+        final item = x.items[i];
+        if (item.isChoice) {
+          await tapScrolled(find.text(item.options.first));
+        } else {
+          await tester.enterText(find.byType(TextField).last, item.answer);
+          await tapScrolled(find.text('Check'));
+        }
+        await tester.pumpAndSettle();
+        await tapScrolled(
+            find.text(i == x.items.length - 1 ? 'Finish' : 'Continue'));
+        await tester.pump(const Duration(seconds: 3));
+        await tester.pumpAndSettle();
+      }
+      expect(find.byType(ResultHeader), findsOneWidget);
+      await close();
+
+      // Flashcards: reveal and grade each card.
+      final words = content.wordsFor(Stage.s1).take(2).toList();
+      await open(FlashcardsScreen(words: words));
+      for (var i = 0; i < words.length; i++) {
+        await tapScrolled(find.text('Show answer'));
+        await tester.pumpAndSettle();
+        await tapScrolled(find.text('Good'));
+        await tester.pumpAndSettle();
+      }
+      await tester.pump(const Duration(seconds: 3));
+      expect(find.textContaining('Review complete'), findsWidgets);
+      await close();
+
+      // Word and topic pages.
+      await open(WordDetailScreen(word: words.first));
+      await close();
+      await open(TopicWordsScreen(topic: content.topics.first));
+      await close();
+
+      // Reading: answer one question and check.
+      final passage = content.passagesFor(Stage.s1).first;
+      await open(ReadingPracticeScreen(passage: passage));
+      await tester.tap(find.text('Questions'));
+      await tester.pumpAndSettle();
+      final checkButton = find.textContaining('Check answers');
+      await tester.scrollUntilVisible(checkButton, 400,
+          scrollable: find.byType(Scrollable).hitTestable().last);
+      final gap = find.byType(TextField);
+      if (gap.evaluate().isNotEmpty) {
+        await tester.enterText(gap.first, 'answer');
+        await tester.pumpAndSettle();
+      }
+      await tester.tap(checkButton);
+      await tester.pumpAndSettle();
+      if (find.text('Check anyway').evaluate().isNotEmpty) {
+        await tester.tap(find.text('Check anyway'));
+      }
+      await tester.pump(const Duration(seconds: 3));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Estimated band'), findsWidgets);
+      await close();
+    });
+  }
 }
 
 Map<String, dynamic> _wordJson(String w) => {

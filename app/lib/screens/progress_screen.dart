@@ -5,6 +5,7 @@ import '../data/progress_store.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/goal.dart';
 
 class ProgressScreen extends StatelessWidget {
   const ProgressScreen({super.key});
@@ -19,7 +20,7 @@ class ProgressScreen extends StatelessWidget {
       listenable: progress,
       builder: (context, _) {
         final theme = Theme.of(context);
-        final week = progress.recentActivity();
+        final week = progress.recentXp();
         final quizPct = progress.quizAnswered == 0
             ? null
             : (progress.quizCorrect * 100 / progress.quizAnswered).round();
@@ -31,7 +32,8 @@ class ProgressScreen extends StatelessWidget {
           title: 'Progress',
           subtitle: 'Your activity and results',
           children: [
-            _WeekCard(week: week),
+            const DailyGoalCard(),
+            _WeekCard(week: week, goal: progress.dailyGoal),
             ResponsiveGrid(
               minItemWidth: 160,
               children: [
@@ -40,6 +42,12 @@ class ProgressScreen extends StatelessWidget {
                   accent: Accents.orange,
                   value: '${progress.streak}',
                   label: 'day streak',
+                ),
+                _MiniStat(
+                  icon: Icons.bolt_rounded,
+                  accent: Accents.navy,
+                  value: '${progress.totalXp}',
+                  label: 'total XP',
                 ),
                 _MiniStat(
                   icon: Icons.quiz_rounded,
@@ -123,9 +131,10 @@ class ProgressScreen extends StatelessWidget {
 }
 
 class _WeekCard extends StatelessWidget {
-  const _WeekCard({required this.week});
+  const _WeekCard({required this.week, required this.goal});
 
   final List<int> week;
+  final int goal;
 
   static const _days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
@@ -135,7 +144,7 @@ class _WeekCard extends StatelessWidget {
     final total = week.fold(0, (a, b) => a + b);
     final maxV = week.fold(0, (a, b) => a > b ? a : b);
     final now = DateTime.now();
-    final activeDays = week.where((v) => v > 0).length;
+    final goalDays = week.where((v) => v >= goal).length;
 
     return AppCard(
       padding: const EdgeInsets.all(20),
@@ -150,7 +159,7 @@ class _WeekCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('This week',
+                    Text('XP this week',
                         style: theme.textTheme.bodyMedium?.copyWith(
                             color: theme.colorScheme.onSurfaceVariant)),
                     Row(
@@ -162,7 +171,7 @@ class _WeekCard extends StatelessWidget {
                                 fontWeight: FontWeight.w800)),
                         const SizedBox(width: 8),
                         Flexible(
-                          child: Text('practice actions',
+                          child: Text('XP earned',
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: theme.textTheme.bodyMedium?.copyWith(
@@ -175,7 +184,7 @@ class _WeekCard extends StatelessWidget {
               ),
               const SizedBox(width: 8),
               Flexible(
-                child: Tag('$activeDays / 7 days active',
+                child: Tag('Goal met $goalDays / 7 days',
                     color: AppColors.accentInk,
                     background: AppColors.accentSoft),
               ),
@@ -193,6 +202,7 @@ class _WeekCard extends StatelessWidget {
                       value: week[i],
                       fraction: maxV == 0 ? 0 : week[i] / maxV,
                       today: i == week.length - 1,
+                      metGoal: week[i] >= goal,
                       label: _days[now
                               .subtract(Duration(days: week.length - 1 - i))
                               .weekday -
@@ -214,11 +224,13 @@ class _Bar extends StatelessWidget {
     required this.fraction,
     required this.today,
     required this.label,
+    required this.metGoal,
   });
 
   final int value;
   final double fraction;
   final bool today;
+  final bool metGoal;
   final String label;
 
   @override
@@ -245,9 +257,11 @@ class _Bar extends StatelessWidget {
                 decoration: BoxDecoration(
                   color: today
                       ? AppColors.accent
-                      : value > 0
-                          ? const Color(0xFFFFC8A6)
-                          : theme.colorScheme.outlineVariant,
+                      : metGoal
+                          ? const Color(0xFFFF9A5C)
+                          : value > 0
+                              ? const Color(0xFFFFC8A6)
+                              : theme.colorScheme.outlineVariant,
                   borderRadius: BorderRadius.circular(12),
                 ),
               ),
