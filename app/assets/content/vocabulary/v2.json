@@ -21,6 +21,33 @@
           "synonyms": [
             "global company",
             "transnational corporation"
+          ],
+          "ipa": {
+            "uk": "/ˌmʌltiˌnæʃnəl ˌkɔːpəˈreɪʃn/",
+            "us": "/ˌmʌltiˌnæʃnəl ˌkɔːrpəˈreɪʃn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a multinational corporation based in + place",
+              "example": "The multinational corporation based in Switzerland employs more than 50,000 people across four continents."
+            }
+          ],
+          "extraExamples": [
+            "Critics argue that some multinational corporations pay very little tax in the countries where they make their profits.",
+            "Local businesses often struggle to compete when a multinational corporation opens a branch in a small town."
+          ],
+          "senses": [],
+          "usage": "Multinational corporation is the neutral term in essays; transnational corporation means almost the same and is common in economics texts. In less formal writing the adjective can be used as a noun: 'a multinational'.",
+          "family": [
+            {
+              "word": "multinational",
+              "pos": "noun"
+            },
+            {
+              "word": "corporate",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -38,6 +65,33 @@
           "synonyms": [
             "open trade",
             "trade liberalisation"
+          ],
+          "ipa": {
+            "uk": "/ˌfriː ˈtreɪd/",
+            "us": "/ˌfriː ˈtreɪd/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "free trade between A and B",
+              "example": "The agreement will allow free trade between the two neighbouring countries from next year."
+            },
+            {
+              "pattern": "a free trade agreement/zone",
+              "example": "Several South American states have signed a free trade agreement to remove duties on farm products."
+            }
+          ],
+          "extraExamples": [
+            "Opponents of free trade claim that it destroys manufacturing jobs in richer countries.",
+            "Economists generally agree that free trade increases overall wealth, although the gains are not shared equally."
+          ],
+          "senses": [],
+          "usage": "Free trade is uncountable, so do not say 'a free trade'; use 'a free trade agreement' or 'a free trade area' for a single deal or zone. Its opposite is protectionism.",
+          "family": [
+            {
+              "word": "free-trader",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -55,6 +109,34 @@
           "synonyms": [
             "subcontract",
             "contract out"
+          ],
+          "ipa": {
+            "uk": "/ˈaʊtsɔːs/",
+            "us": "/ˈaʊtsɔːrs/"
+          },
+          "level": "C1",
+          "forms": "outsources, outsourcing, outsourced",
+          "patterns": [
+            {
+              "pattern": "outsource something",
+              "example": "The bank decided to outsource its customer service in order to reduce staff costs."
+            },
+            {
+              "pattern": "outsource something to somebody/something",
+              "example": "The hospital outsources cleaning and catering to private contractors."
+            }
+          ],
+          "extraExamples": [
+            "When jobs are outsourced, workers in the home country may find themselves unemployed.",
+            "Small companies often outsource tasks such as accounting and website design."
+          ],
+          "senses": [],
+          "usage": "Outsource is used for work that a company pays an outside firm to do; when the work is moved to another country, offshore is also used. Subcontract is more common for one part of a specific project, such as building work.",
+          "family": [
+            {
+              "word": "outsourcing",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -72,6 +154,33 @@
           "synonyms": [
             "standard of living",
             "quality of life"
+          ],
+          "ipa": {
+            "uk": "/ˌlɪvɪŋ ˈstændədz/",
+            "us": "/ˌlɪvɪŋ ˈstændərdz/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "living standards in + place",
+              "example": "Living standards in rural areas still lag far behind those in the capital."
+            },
+            {
+              "pattern": "a fall/rise in living standards",
+              "example": "High inflation has caused a sharp fall in living standards for families on fixed incomes."
+            }
+          ],
+          "extraExamples": [
+            "Improvements in education and healthcare have pushed up living standards across the region.",
+            "Many pensioners have seen their living standards decline as energy prices have risen."
+          ],
+          "senses": [],
+          "usage": "Living standards is usually plural and refers to material wealth and comfort; the singular form is 'standard of living', as in 'a high standard of living'. Quality of life is wider and also includes health, safety and happiness.",
+          "family": [
+            {
+              "word": "standard",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -89,6 +198,37 @@
           "synonyms": [
             "interconnected",
             "mutually dependent"
+          ],
+          "ipa": {
+            "uk": "/ˌɪntədɪˈpendənt/",
+            "us": "/ˌɪntərdɪˈpendənt/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "be interdependent",
+              "example": "In a healthy ecosystem, plants and animals are closely interdependent."
+            },
+            {
+              "pattern": "interdependent + noun",
+              "example": "Climate change is a problem that no single country can solve in an interdependent world."
+            }
+          ],
+          "extraExamples": [
+            "The two industries have become so interdependent that a strike in one quickly halts the other.",
+            "Supply chains link interdependent economies across several continents."
+          ],
+          "senses": [],
+          "usage": "Interdependent stresses that two or more things depend on each other; dependent describes a one-way relationship. Interconnected means linked, but not necessarily needing each other.",
+          "family": [
+            {
+              "word": "interdependence",
+              "pos": "noun"
+            },
+            {
+              "word": "dependent",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -98,14 +238,41 @@
           "definition": "the uneven way in which income is shared among people in a society",
           "uz": "daromadlar tengsizligi",
           "collocations": [
-            "widen income inequality",
             "reduce income inequality",
-            "growing income inequality"
+            "growing income inequality",
+            "address income inequality"
           ],
           "example": "Critics claim that globalisation has led to growing income inequality within wealthy nations.",
           "synonyms": [
-            "wealth gap",
-            "income gap"
+            "income gap",
+            "income disparity"
+          ],
+          "ipa": {
+            "uk": "/ˌɪnkʌm ˌɪnɪˈkwɒləti/",
+            "us": "/ˌɪnkʌm ˌɪnɪˈkwɑːləti/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "income inequality between/within groups",
+              "example": "Income inequality between urban and rural households has grown over the past decade."
+            }
+          ],
+          "extraExamples": [
+            "Progressive taxation is one of the main tools governments use to reduce income inequality.",
+            "High levels of income inequality are often linked to poorer health and lower social trust."
+          ],
+          "senses": [],
+          "usage": "Income inequality refers to differences in what people earn; wealth inequality refers to differences in what people own, such as property and savings. Do not write 'income unequality'.",
+          "family": [
+            {
+              "word": "unequal",
+              "pos": "adjective"
+            },
+            {
+              "word": "inequitable",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -123,6 +290,29 @@
           "synonyms": [
             "low-wage workers",
             "low-cost workforce"
+          ],
+          "ipa": {
+            "uk": "/ˌtʃiːp ˈleɪbə(r)/",
+            "us": "/ˌtʃiːp ˈleɪbər/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "rely on cheap labour",
+              "example": "The clothing industry has long relied on cheap labour in South Asia."
+            }
+          ],
+          "extraExamples": [
+            "Automation may reduce the advantage that cheap labour gives developing economies.",
+            "Some farms depend on cheap labour supplied by seasonal migrant workers."
+          ],
+          "senses": [],
+          "usage": "Cheap labour is uncountable and usually refers to workers as a group, so do not say 'a cheap labour'. The phrase can sound critical, so in neutral writing low-wage workers or low labour costs may be preferred. US spelling: cheap labor.",
+          "family": [
+            {
+              "word": "labourer",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -140,6 +330,47 @@
           "synonyms": [
             "national",
             "internal"
+          ],
+          "ipa": {
+            "uk": "/dəˈmestɪk/",
+            "us": "/dəˈmestɪk/"
+          },
+          "level": "B1",
+          "patterns": [
+            {
+              "pattern": "domestic + noun (only before a noun)",
+              "example": "Domestic demand for steel fell sharply after the construction boom ended."
+            }
+          ],
+          "extraExamples": [
+            "The government introduced subsidies to protect domestic farmers from foreign competition.",
+            "Domestic flights produce far more carbon per passenger than train journeys of the same length."
+          ],
+          "senses": [
+            {
+              "definition": "connected with the home, the family or household work",
+              "examples": [
+                "Domestic violence is now recognised as a serious crime in most countries.",
+                "Women still do the majority of domestic chores in many households."
+              ]
+            },
+            {
+              "definition": "(of animals) kept on farms or as pets rather than living in the wild",
+              "examples": [
+                "Domestic cats kill millions of wild birds every year."
+              ]
+            }
+          ],
+          "usage": "Domestic is used before a noun (domestic market, domestic policy) and is the opposite of foreign or international. Do not confuse it with 'local', which means a small area within a country.",
+          "family": [
+            {
+              "word": "domestically",
+              "pos": "adverb"
+            },
+            {
+              "word": "domesticate",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -157,6 +388,34 @@
           "synonyms": [
             "cultural uniformity",
             "cultural standardisation"
+          ],
+          "ipa": {
+            "uk": "/ˌkʌltʃərəl həˌmɒdʒənaɪˈzeɪʃn/",
+            "us": "/ˌkʌltʃərəl həˌmɑːdʒənəˈzeɪʃn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "cultural homogenisation of something",
+              "example": "Some sociologists warn against the cultural homogenisation of cities, which increasingly look the same."
+            }
+          ],
+          "extraExamples": [
+            "Global streaming services may accelerate cultural homogenisation as viewers everywhere watch the same shows.",
+            "Supporters of minority languages see them as a defence against cultural homogenisation."
+          ],
+          "senses": [],
+          "usage": "Cultural homogenisation is a formal, critical term used in essays on globalisation; Westernisation and Americanisation are narrower, naming the source of influence. US spelling: homogenization.",
+          "family": [
+            {
+              "word": "homogeneous",
+              "pos": "adjective"
+            },
+            {
+              "word": "homogenise",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -172,8 +431,35 @@
           ],
           "example": "During economic downturns, governments are often tempted to resort to protectionism.",
           "synonyms": [
-            "trade barriers",
-            "economic nationalism"
+            "economic nationalism",
+            "trade protection"
+          ],
+          "ipa": {
+            "uk": "/prəˈtekʃənɪzəm/",
+            "us": "/prəˈtekʃənɪzəm/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "a return to protectionism",
+              "example": "Many economists fear that a trade war could lead to a return to protectionism."
+            }
+          ],
+          "extraExamples": [
+            "Protectionism may save some jobs in the short term, but it usually raises prices for consumers.",
+            "The summit ended with a joint statement rejecting protectionism."
+          ],
+          "senses": [],
+          "usage": "Protectionism names the policy, while tariffs, quotas and subsidies are the tools used to carry it out. The word is usually negative in economics writing; its opposite is free trade.",
+          "family": [
+            {
+              "word": "protectionist",
+              "pos": "adjective"
+            },
+            {
+              "word": "protectionist",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -181,7 +467,7 @@
           "pos": "noun",
           "stage": 2,
           "definition": "a tax that a government charges on goods coming into the country",
-          "uz": "bojxona to'lovi, import boji",
+          "uz": "bojxona boji, import boji (tarif)",
           "collocations": [
             "impose tariffs on",
             "import tariffs",
@@ -190,8 +476,39 @@
           "example": "If a government imposes tariffs on foreign goods, consumers usually end up paying higher prices.",
           "synonyms": [
             "import duty",
-            "levy"
-          ]
+            "customs duty"
+          ],
+          "ipa": {
+            "uk": "/ˈtærɪf/",
+            "us": "/ˈtærɪf/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a tariff on something",
+              "example": "The country has placed a 25 per cent tariff on imported steel."
+            },
+            {
+              "pattern": "impose/raise/cut tariffs",
+              "example": "Cutting tariffs on food imports could lower prices in supermarkets."
+            }
+          ],
+          "extraExamples": [
+            "Tariffs make foreign goods more expensive, which can protect local manufacturers.",
+            "Retaliatory tariffs often lead to a damaging trade war between major economies."
+          ],
+          "senses": [
+            {
+              "definition": "a list of fixed prices or charges, for example for gas, electricity or hotel rooms",
+              "label": "especially British",
+              "examples": [
+                "Customers can switch to a cheaper electricity tariff online.",
+                "The hotel's tariff is displayed at reception."
+              ]
+            }
+          ],
+          "usage": "In trade texts tariff means a tax on imports (or occasionally exports); duty is a close synonym. Use 'tariff on' a product and 'impose' or 'lift' a tariff, not 'put a tariff to'.",
+          "family": []
         },
         {
           "word": "exploitation",
@@ -208,6 +525,41 @@
           "synonyms": [
             "abuse",
             "mistreatment"
+          ],
+          "ipa": {
+            "uk": "/ˌeksplɔɪˈteɪʃn/",
+            "us": "/ˌeksplɔɪˈteɪʃn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "the exploitation of somebody",
+              "example": "Campaigners have exposed the exploitation of children in the cocoa industry."
+            }
+          ],
+          "extraExamples": [
+            "Low pay and long hours without overtime are clear signs of exploitation.",
+            "Stronger trade unions can protect workers against exploitation."
+          ],
+          "senses": [
+            {
+              "definition": "the use or development of natural resources in order to gain benefit or profit from them",
+              "examples": [
+                "The exploitation of the region's oil reserves has brought great wealth but also pollution.",
+                "Sustainable exploitation of fish stocks requires strict quotas."
+              ]
+            }
+          ],
+          "usage": "When it refers to people, exploitation is always negative; when it refers to resources (oil, minerals, forests) it can be neutral. Abuse and mistreatment are broader and do not necessarily involve profit.",
+          "family": [
+            {
+              "word": "exploit",
+              "pos": "verb"
+            },
+            {
+              "word": "exploitative",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -221,10 +573,39 @@
             "widen the disparity between",
             "regional disparities"
           ],
-          "example": "Global trade has widened the disparity between skilled and unskilled workers.",
+          "example": "Global trade has widened the income disparity between skilled and unskilled workers.",
           "synonyms": [
             "gap",
             "imbalance"
+          ],
+          "ipa": {
+            "uk": "/dɪˈspærəti/",
+            "us": "/dɪˈspærəti/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "forms": "plural disparities",
+          "patterns": [
+            {
+              "pattern": "a disparity between A and B",
+              "example": "There is a striking disparity between the life expectancy of the richest and poorest groups."
+            },
+            {
+              "pattern": "a disparity in something",
+              "example": "Disparities in school funding help to explain differences in exam results."
+            }
+          ],
+          "extraExamples": [
+            "The report highlights the growing disparity in wealth between the north and the south of the country.",
+            "Gender disparities in pay remain a problem in many professions."
+          ],
+          "senses": [],
+          "usage": "Disparity is more formal than difference and usually suggests that the difference is large and unfair. Gap is the everyday equivalent, especially for income or wealth.",
+          "family": [
+            {
+              "word": "disparate",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -242,6 +623,33 @@
           "synonyms": [
             "economic union",
             "market integration"
+          ],
+          "ipa": {
+            "uk": "/ˌiːkəˌnɒmɪk ˌɪntɪˈɡreɪʃn/",
+            "us": "/ˌiːkəˌnɑːmɪk ˌɪntɪˈɡreɪʃn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "economic integration between/among countries",
+              "example": "Economic integration among the member states has increased steadily since the treaty was signed."
+            }
+          ],
+          "extraExamples": [
+            "Closer economic integration can make neighbouring countries less likely to go to war.",
+            "Critics argue that rapid economic integration left weaker economies exposed to competition."
+          ],
+          "senses": [],
+          "usage": "Economic integration describes a gradual process with several stages, such as free trade areas, customs unions and single markets; an economic union is one of the most advanced of these stages.",
+          "family": [
+            {
+              "word": "integrate",
+              "pos": "verb"
+            },
+            {
+              "word": "integrated",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -259,6 +667,34 @@
           "synonyms": [
             "overseas investment",
             "inward investment"
+          ],
+          "ipa": {
+            "uk": "/ˌfɒrən dəˌrekt ɪnˈvestmənt/",
+            "us": "/ˌfɔːrən dəˌrekt ɪnˈvestmənt/"
+          },
+          "level": "C1",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "foreign direct investment into a country",
+              "example": "Foreign direct investment into the country doubled after it joined the trade bloc."
+            }
+          ],
+          "extraExamples": [
+            "Foreign direct investment can bring new technology and management skills to developing economies.",
+            "Political instability is one of the main factors that discourage foreign direct investment."
+          ],
+          "senses": [],
+          "usage": "Foreign direct investment (often shortened to FDI) means owning or building businesses abroad; buying foreign shares or bonds without control is called portfolio investment. The phrase is uncountable.",
+          "family": [
+            {
+              "word": "investor",
+              "pos": "noun"
+            },
+            {
+              "word": "invest",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -276,6 +712,34 @@
           "synonyms": [
             "autonomy",
             "self-government"
+          ],
+          "ipa": {
+            "uk": "/ˈsɒvrənti/",
+            "us": "/ˈsɑːvrənti/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "sovereignty over something",
+              "example": "The two nations have argued for decades over sovereignty over the islands."
+            }
+          ],
+          "extraExamples": [
+            "Joining a common currency means giving up some sovereignty over economic policy.",
+            "The government insisted that national sovereignty must be respected in the negotiations."
+          ],
+          "senses": [],
+          "usage": "Sovereignty is used for states and governments, while autonomy is often used for regions or groups that govern themselves within a larger state. Note the spelling with -eign-, as in foreign.",
+          "family": [
+            {
+              "word": "sovereign",
+              "pos": "adjective"
+            },
+            {
+              "word": "sovereign",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -292,7 +756,25 @@
           "example": "Competition for foreign investment can trigger a race to the bottom on wages and working conditions.",
           "synonyms": [
             "downward spiral"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˌreɪs tə ðə ˈbɒtəm/",
+            "us": "/ˌreɪs tə ðə ˈbɑːtəm/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "a race to the bottom in/on something",
+              "example": "Tax competition between states has been described as a race to the bottom in corporate tax rates."
+            }
+          ],
+          "extraExamples": [
+            "International labour standards are designed to prevent a race to the bottom.",
+            "If every region cuts environmental rules to attract factories, the result is a race to the bottom."
+          ],
+          "senses": [],
+          "usage": "Race to the bottom is a critical, slightly informal metaphor that is acceptable in essays; it always describes harmful competition. It is usually used with the indefinite article: 'a race to the bottom'.",
+          "family": []
         },
         {
           "word": "inequitable",
@@ -309,6 +791,38 @@
           "synonyms": [
             "unjust",
             "unequal"
+          ],
+          "ipa": {
+            "uk": "/ɪnˈekwɪtəbl/",
+            "us": "/ɪnˈekwɪtəbl/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "inequitable + noun",
+              "example": "An inequitable tax system places the heaviest burden on the poor."
+            },
+            {
+              "pattern": "be inequitable",
+              "example": "The current funding formula is inequitable because it favours wealthy districts."
+            }
+          ],
+          "extraExamples": [
+            "Access to clean water remains highly inequitable across the region.",
+            "Critics described the pension reform as deeply inequitable."
+          ],
+          "senses": [],
+          "usage": "Inequitable means unfair, while unequal simply means not the same; something can be unequal without being inequitable. It is formal and common in writing about policy, health and wealth.",
+          "family": [
+            {
+              "word": "inequity",
+              "pos": "noun"
+            },
+            {
+              "word": "equitable",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -325,7 +839,53 @@
           "example": "Critics argue that the wealth created by globalisation rarely trickles down to the poorest workers.",
           "synonyms": [
             "filter down",
-            "spread"
+            "percolate down"
+          ],
+          "ipa": {
+            "uk": "/ˌtrɪkl ˈdaʊn/",
+            "us": "/ˌtrɪkl ˈdaʊn/"
+          },
+          "level": "C2",
+          "forms": "trickles down, trickling down, trickled down",
+          "patterns": [
+            {
+              "pattern": "trickle down to somebody",
+              "example": "Benefits from the new mine have been slow to trickle down to local villagers."
+            },
+            {
+              "pattern": "trickle down from somebody/something",
+              "example": "Wealth is supposed to trickle down from investors to ordinary workers."
+            }
+          ],
+          "extraExamples": [
+            "There is little evidence that tax cuts for the rich trickle down to the rest of the population.",
+            "The gains from economic growth trickled down only slowly to rural households."
+          ],
+          "senses": [
+            {
+              "definition": "(of a liquid) to flow slowly downwards in a thin stream or in drops",
+              "examples": [
+                "Rainwater trickled down the inside of the walls."
+              ]
+            },
+            {
+              "definition": "trickle-down: (of an economic theory) claiming that wealth given to the rich will eventually benefit everyone",
+              "pos": "adjective",
+              "examples": [
+                "Many economists are sceptical of trickle-down economics."
+              ]
+            }
+          ],
+          "usage": "Trickle down is often used sceptically, suggesting that very little wealth actually reaches poorer people. The hyphenated form trickle-down is used before a noun: 'trickle-down theory'.",
+          "family": [
+            {
+              "word": "trickle",
+              "pos": "noun"
+            },
+            {
+              "word": "trickle-down",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -343,6 +903,30 @@
           "synonyms": [
             "dominance",
             "supremacy"
+          ],
+          "ipa": {
+            "uk": "/hɪˈdʒeməni/",
+            "us": "/hɪˈdʒeməni/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "hegemony over somebody/something",
+              "example": "For centuries the empire maintained hegemony over the surrounding kingdoms."
+            }
+          ],
+          "extraExamples": [
+            "Some analysts believe that the era of single-country hegemony is coming to an end.",
+            "The spread of English is sometimes seen as a sign of linguistic hegemony."
+          ],
+          "senses": [],
+          "usage": "Hegemony is a formal academic word for political, economic or cultural control by one group; dominance is the neutral everyday equivalent. It often carries a critical tone in essays.",
+          "family": [
+            {
+              "word": "hegemonic",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -360,6 +944,44 @@
           "synonyms": [
             "instability",
             "unpredictability"
+          ],
+          "ipa": {
+            "uk": "/ˌvɒləˈtɪləti/",
+            "us": "/ˌvɑːləˈtɪləti/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "volatility in/of something",
+              "example": "Volatility in oil prices makes it hard for airlines to plan their budgets."
+            }
+          ],
+          "extraExamples": [
+            "Investors often move their money into gold during periods of high volatility.",
+            "Farmers suffer when the volatility of crop prices wipes out a year's profit."
+          ],
+          "senses": [
+            {
+              "definition": "the tendency of a situation or a person's mood to change suddenly, especially in a dangerous or violent way",
+              "examples": [
+                "The volatility of the political situation has discouraged tourists.",
+                "His volatility made him difficult to work with."
+              ]
+            },
+            {
+              "definition": "(in chemistry) the tendency of a liquid to change easily into a gas",
+              "label": "technical",
+              "examples": [
+                "The high volatility of petrol means it evaporates quickly."
+              ]
+            }
+          ],
+          "usage": "Volatility is the usual word for sudden ups and downs in markets, prices and currencies; instability is broader and often refers to political or social systems. The adjective is volatile.",
+          "family": [
+            {
+              "word": "volatile",
+              "pos": "adjective"
+            }
           ]
         }
       ]
@@ -385,6 +1007,37 @@
           "synonyms": [
             "the press",
             "news media"
+          ],
+          "ipa": {
+            "uk": "/ˌmæs ˈmiːdiə/",
+            "us": "/ˌmæs ˈmiːdiə/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "the mass media + plural or singular verb",
+              "example": "The mass media have a responsibility to report scientific findings accurately."
+            },
+            {
+              "pattern": "in the mass media",
+              "example": "Older people are rarely shown in a positive light in the mass media."
+            }
+          ],
+          "extraExamples": [
+            "Before the internet, the mass media decided which issues reached the public.",
+            "Many teenagers now get their news from social platforms rather than from the mass media."
+          ],
+          "senses": [],
+          "usage": "Mass media is normally used with 'the' and can take a plural or singular verb (the mass media is/are). The press refers mainly to newspapers and journalists, while the media is the more general and more frequent term.",
+          "family": [
+            {
+              "word": "media",
+              "pos": "noun"
+            },
+            {
+              "word": "medium",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -402,6 +1055,54 @@
           "synonyms": [
             "reporting",
             "reportage"
+          ],
+          "ipa": {
+            "uk": "/ˈkʌvərɪdʒ/",
+            "us": "/ˈkʌvərɪdʒ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "coverage of something",
+              "example": "The channel's coverage of the election was criticised for being one-sided."
+            },
+            {
+              "pattern": "receive/attract coverage",
+              "example": "The protest attracted little coverage in the national press."
+            }
+          ],
+          "extraExamples": [
+            "Negative coverage in the media can quickly damage a company's reputation.",
+            "Sports events attract far more television coverage than scientific discoveries."
+          ],
+          "senses": [
+            {
+              "definition": "the extent to which a service, such as a mobile phone network, reaches an area or a group of people",
+              "examples": [
+                "There is still no mobile coverage in some mountain villages.",
+                "The vaccination programme achieved 95 per cent coverage of young children."
+              ]
+            },
+            {
+              "definition": "the amount of a subject that a book, course or study deals with",
+              "examples": [
+                "The textbook offers good coverage of modern European history."
+              ]
+            },
+            {
+              "definition": "protection given by an insurance policy",
+              "label": "especially US",
+              "examples": [
+                "The policy provides coverage for flood damage."
+              ]
+            }
+          ],
+          "usage": "Coverage is uncountable, so say 'extensive coverage', not 'a coverage'. Use 'coverage of' an event and 'media coverage' for news reporting in general; reporting is a close synonym.",
+          "family": [
+            {
+              "word": "cover",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -419,13 +1120,40 @@
           "synonyms": [
             "target market",
             "intended audience"
+          ],
+          "ipa": {
+            "uk": "/ˌtɑːɡɪt ˈɔːdiəns/",
+            "us": "/ˌtɑːrɡɪt ˈɔːdiəns/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "the target audience for/of something",
+              "example": "The target audience for the campaign is women aged between 25 and 40."
+            },
+            {
+              "pattern": "be aimed at a target audience",
+              "example": "The magazine is aimed at a target audience of young professionals."
+            }
+          ],
+          "extraExamples": [
+            "A successful advertisement speaks directly to the concerns of its target audience.",
+            "Before writing, consider who your target audience is and what they already know."
+          ],
+          "senses": [],
+          "usage": "Target audience is used for people who read, watch or listen to something; target market is used for the people a company wants to sell products to. Do not say 'target public'.",
+          "family": [
+            {
+              "word": "target",
+              "pos": "verb"
+            }
           ]
         },
         {
           "word": "consumerism",
           "pos": "noun",
           "stage": 1,
-          "definition": "the belief that buying more goods is good, and the lifestyle based on this",
+          "definition": "the belief that buying more and more goods is good for people and the economy, and the way of life based on this",
           "uz": "iste'molchilik (ko'proq narsa sotib olishga intilish madaniyati)",
           "collocations": [
             "rampant consumerism",
@@ -436,6 +1164,44 @@
           "synonyms": [
             "materialism",
             "commercialism"
+          ],
+          "ipa": {
+            "uk": "/kənˈsjuːmərɪzəm/",
+            "us": "/kənˈsuːmərɪzəm/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "the rise/growth of consumerism",
+              "example": "The rise of consumerism after the war changed the shape of family life."
+            }
+          ],
+          "extraExamples": [
+            "Environmentalists argue that unlimited consumerism is incompatible with a healthy planet.",
+            "Festivals that were once religious have become occasions for consumerism."
+          ],
+          "senses": [
+            {
+              "definition": "the protection of the rights and interests of people who buy goods and services",
+              "examples": [
+                "The growth of consumerism in the 1960s led to new laws on product safety."
+              ]
+            }
+          ],
+          "usage": "Consumerism is usually critical in essays and suggests buying more than people need; materialism focuses on valuing possessions above other things. Do not confuse it with consumption, which is the neutral word for the amount used or bought.",
+          "family": [
+            {
+              "word": "consumer",
+              "pos": "noun"
+            },
+            {
+              "word": "consumerist",
+              "pos": "adjective"
+            },
+            {
+              "word": "consumption",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -453,6 +1219,41 @@
           "synonyms": [
             "convincing",
             "compelling"
+          ],
+          "ipa": {
+            "uk": "/pəˈsweɪsɪv/",
+            "us": "/pərˈsweɪsɪv/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "persuasive + noun",
+              "example": "She made a persuasive case for increasing the education budget."
+            },
+            {
+              "pattern": "be persuasive",
+              "example": "Statistics are often more persuasive than personal stories."
+            }
+          ],
+          "extraExamples": [
+            "The essay is well organised, but its arguments are not very persuasive.",
+            "Children are especially vulnerable to persuasive messages on social media."
+          ],
+          "senses": [],
+          "usage": "Persuasive describes people, arguments or messages that make others agree or act; convincing focuses more on making people believe that something is true. A 'persuasive essay' is one that argues for a position.",
+          "family": [
+            {
+              "word": "persuade",
+              "pos": "verb"
+            },
+            {
+              "word": "persuasion",
+              "pos": "noun"
+            },
+            {
+              "word": "persuasively",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -468,8 +1269,38 @@
           ],
           "example": "Companies that make misleading claims about their products should face heavy fines.",
           "synonyms": [
-            "deceptive",
-            "inaccurate"
+            "deceptive"
+          ],
+          "ipa": {
+            "uk": "/ˌmɪsˈliːdɪŋ/",
+            "us": "/ˌmɪsˈliːdɪŋ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "misleading + noun",
+              "example": "The advert gave a misleading impression of how quickly the product works."
+            },
+            {
+              "pattern": "it is misleading to do something",
+              "example": "It is misleading to compare the two countries without considering their population size."
+            }
+          ],
+          "extraExamples": [
+            "The graph is misleading because its vertical axis does not start at zero.",
+            "Headlines that exaggerate research findings can be highly misleading."
+          ],
+          "senses": [],
+          "usage": "A misleading statement may be technically true but still give a false idea, so misleading is not the same as false or wrong. Deceptive is very close but suggests an intention to deceive more strongly.",
+          "family": [
+            {
+              "word": "mislead",
+              "pos": "verb"
+            },
+            {
+              "word": "misleadingly",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -487,6 +1318,37 @@
           "synonyms": [
             "unbiased",
             "neutral"
+          ],
+          "ipa": {
+            "uk": "/ɪmˈpɑːʃl/",
+            "us": "/ɪmˈpɑːrʃl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "remain/be impartial",
+              "example": "Judges must be impartial whatever their personal views."
+            },
+            {
+              "pattern": "impartial + noun",
+              "example": "Students need impartial advice when choosing a university course."
+            }
+          ],
+          "extraExamples": [
+            "An impartial inquiry was set up to investigate the causes of the accident.",
+            "It is difficult for journalists to stay completely impartial on issues they care about."
+          ],
+          "senses": [],
+          "usage": "Impartial is used for people and processes that do not favour one side, such as judges, reports and advice; neutral and unbiased are close synonyms. Do not confuse it with 'partial', which can mean either 'not complete' or 'biased'.",
+          "family": [
+            {
+              "word": "impartiality",
+              "pos": "noun"
+            },
+            {
+              "word": "impartially",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -497,13 +1359,40 @@
           "uz": "shaxsiy hayotga tajovuz (aralashish)",
           "collocations": [
             "a serious invasion of privacy",
-            "an invasion of privacy",
+            "a gross invasion of privacy",
             "constitute an invasion of privacy"
           ],
           "example": "Many celebrities regard the constant presence of photographers as a serious invasion of privacy.",
           "synonyms": [
             "intrusion",
             "breach of privacy"
+          ],
+          "ipa": {
+            "uk": "/ɪnˌveɪʒn əv ˈprɪvəsi/",
+            "us": "/ɪnˌveɪʒn əv ˈpraɪvəsi/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "be an invasion of privacy",
+              "example": "Reading employees' private messages without permission is an invasion of privacy."
+            }
+          ],
+          "extraExamples": [
+            "Many people see facial recognition cameras in public places as an invasion of privacy.",
+            "The court ruled that publishing the photographs was an unlawful invasion of privacy."
+          ],
+          "senses": [],
+          "usage": "Use the article: 'an invasion of privacy'. Invasion of privacy refers to intruding into someone's private life, while breach of privacy is often used for personal data being shared or leaked.",
+          "family": [
+            {
+              "word": "invade",
+              "pos": "verb"
+            },
+            {
+              "word": "private",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -521,6 +1410,37 @@
           "synonyms": [
             "exaggeration",
             "hype"
+          ],
+          "ipa": {
+            "uk": "/senˈseɪʃənəlɪzəm/",
+            "us": "/senˈseɪʃənəlɪzəm/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "sensationalism in something",
+              "example": "There is a worrying amount of sensationalism in crime reporting."
+            }
+          ],
+          "extraExamples": [
+            "Tabloid newspapers have long been criticised for their sensationalism.",
+            "Responsible health journalism avoids sensationalism when reporting on new diseases."
+          ],
+          "senses": [],
+          "usage": "Sensationalism is a critical word for the style of some media; it is uncountable. The adjective sensational can be positive (a sensational goal), but sensationalist is always negative.",
+          "family": [
+            {
+              "word": "sensationalist",
+              "pos": "adjective"
+            },
+            {
+              "word": "sensational",
+              "pos": "adjective"
+            },
+            {
+              "word": "sensationalise",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -538,6 +1458,33 @@
           "synonyms": [
             "propaganda",
             "fake news"
+          ],
+          "ipa": {
+            "uk": "/ˌdɪsˌɪnfəˈmeɪʃn/",
+            "us": "/ˌdɪsˌɪnfərˈmeɪʃn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "disinformation about something",
+              "example": "Health authorities struggled to counter disinformation about the vaccine."
+            }
+          ],
+          "extraExamples": [
+            "Foreign governments have been accused of using disinformation to influence voters.",
+            "Teaching media literacy in schools can help young people recognise disinformation."
+          ],
+          "senses": [],
+          "usage": "Disinformation is false information spread deliberately, while misinformation is false information spread by people who believe it is true. Both words are uncountable.",
+          "family": [
+            {
+              "word": "misinformation",
+              "pos": "noun"
+            },
+            {
+              "word": "information",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -555,6 +1502,52 @@
           "synonyms": [
             "exploit",
             "sway"
+          ],
+          "ipa": {
+            "uk": "/məˈnɪpjuleɪt/",
+            "us": "/məˈnɪpjuleɪt/"
+          },
+          "level": "C1",
+          "forms": "manipulates, manipulating, manipulated",
+          "patterns": [
+            {
+              "pattern": "manipulate somebody/something",
+              "example": "Populist leaders often manipulate people's fears about immigration."
+            },
+            {
+              "pattern": "manipulate somebody into doing something",
+              "example": "Online games may manipulate children into spending real money."
+            }
+          ],
+          "extraExamples": [
+            "Voters can be manipulated by targeted political advertising they do not even notice.",
+            "The documentary shows how social media algorithms manipulate what users see."
+          ],
+          "senses": [
+            {
+              "definition": "to change information, figures or results dishonestly for your own advantage",
+              "examples": [
+                "The company was accused of manipulating its accounts to hide its losses.",
+                "Researchers must never manipulate data to fit their hypothesis."
+              ]
+            },
+            {
+              "definition": "to control or handle something skilfully, especially with your hands or a machine",
+              "examples": [
+                "The robot can manipulate very small objects with great precision."
+              ]
+            }
+          ],
+          "usage": "When it refers to people, manipulate is always negative and suggests hidden, unfair control; influence and persuade are neutral. Use 'manipulate somebody into doing something', not 'manipulate somebody to do'.",
+          "family": [
+            {
+              "word": "manipulation",
+              "pos": "noun"
+            },
+            {
+              "word": "manipulative",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -572,6 +1565,33 @@
           "synonyms": [
             "press freedom",
             "journalistic autonomy"
+          ],
+          "ipa": {
+            "uk": "/ˌedɪˌtɔːriəl ˌɪndɪˈpendəns/",
+            "us": "/ˌedɪˌtɔːriəl ˌɪndɪˈpendəns/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "editorial independence from somebody/something",
+              "example": "The broadcaster's charter guarantees its editorial independence from the government."
+            }
+          ],
+          "extraExamples": [
+            "Journalists resigned in protest at what they saw as an attack on editorial independence.",
+            "Public funding does not have to mean a loss of editorial independence."
+          ],
+          "senses": [],
+          "usage": "Editorial independence refers to one news organisation deciding its own content; press freedom is wider and describes the freedom of all media in a country.",
+          "family": [
+            {
+              "word": "editor",
+              "pos": "noun"
+            },
+            {
+              "word": "editorial",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -589,6 +1609,33 @@
           "synonyms": [
             "examination",
             "inspection"
+          ],
+          "ipa": {
+            "uk": "/ˈskruːtəni/",
+            "us": "/ˈskruːtəni/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "under scrutiny",
+              "example": "The safety of self-driving cars is now under intense scrutiny."
+            },
+            {
+              "pattern": "scrutiny of something",
+              "example": "Greater scrutiny of government spending could reduce waste."
+            }
+          ],
+          "extraExamples": [
+            "The new evidence does not stand up to scrutiny.",
+            "Large technology companies face growing scrutiny over how they use personal data."
+          ],
+          "senses": [],
+          "usage": "Scrutiny is uncountable and is common in the phrases 'under scrutiny' and 'come under scrutiny'. It is stronger and more formal than examination, often suggesting critical public attention.",
+          "family": [
+            {
+              "word": "scrutinise",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -606,6 +1653,30 @@
           "synonyms": [
             "unwanted",
             "unrequested"
+          ],
+          "ipa": {
+            "uk": "/ˌʌnsəˈlɪsɪtɪd/",
+            "us": "/ˌʌnsəˈlɪsɪtɪd/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "unsolicited + noun",
+              "example": "New rules ban companies from sending unsolicited text messages to customers."
+            }
+          ],
+          "extraExamples": [
+            "She received a lot of unsolicited advice from relatives after the baby was born.",
+            "Unsolicited job applications are sometimes successful in small companies."
+          ],
+          "senses": [],
+          "usage": "Unsolicited is formal and usually used before a noun (unsolicited mail, advice, offers). It often suggests that the thing is unwelcome, but its exact meaning is only that nobody asked for it.",
+          "family": [
+            {
+              "word": "solicit",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -623,6 +1694,48 @@
           "synonyms": [
             "promote",
             "back"
+          ],
+          "ipa": {
+            "uk": "/ɪnˈdɔːs/",
+            "us": "/ɪnˈdɔːrs/"
+          },
+          "level": "C1",
+          "forms": "endorses, endorsing, endorsed",
+          "patterns": [
+            {
+              "pattern": "endorse somebody/something",
+              "example": "Several leading scientists have publicly endorsed the proposal."
+            },
+            {
+              "pattern": "be endorsed by somebody",
+              "example": "The new sports drink is endorsed by a famous footballer."
+            }
+          ],
+          "extraExamples": [
+            "The government has endorsed the committee's recommendations on school meals.",
+            "Celebrities who endorse unhealthy products may set a bad example to young fans."
+          ],
+          "senses": [
+            {
+              "definition": "to write your name on the back of a cheque or document, for example to make it valid",
+              "examples": [
+                "The cheque must be endorsed before it can be paid into another account."
+              ]
+            },
+            {
+              "definition": "to record on a driver's licence that the driver has broken the law",
+              "label": "British",
+              "examples": [
+                "His licence was endorsed after he was caught speeding."
+              ]
+            }
+          ],
+          "usage": "Endorse is more formal than support or back and suggests public, official approval. In advertising it means appearing in or allowing your name to be used to promote a product.",
+          "family": [
+            {
+              "word": "endorsement",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -640,6 +1753,33 @@
           "synonyms": [
             "suggestible",
             "easily influenced"
+          ],
+          "ipa": {
+            "uk": "/ɪmˈpreʃənəbl/",
+            "us": "/ɪmˈpreʃənəbl/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "impressionable + noun",
+              "example": "Violent films may have a strong effect on impressionable teenagers."
+            },
+            {
+              "pattern": "at an impressionable age",
+              "example": "He moved abroad at an impressionable age and quickly adopted local habits."
+            }
+          ],
+          "extraExamples": [
+            "Young viewers are impressionable and may copy what they see online.",
+            "Teachers have a strong influence on impressionable students."
+          ],
+          "senses": [],
+          "usage": "Impressionable is used mainly about children and young people and suggests that they are easily influenced, especially in a bad way. Do not confuse it with impressive, which means admirable.",
+          "family": [
+            {
+              "word": "impression",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -649,14 +1789,38 @@
           "definition": "the quality of being true or accurate",
           "uz": "haqqoniylik, to'g'rilik",
           "collocations": [
-            "the veracity of",
+            "the veracity of the claims",
             "question the veracity of",
-            "check the veracity of"
+            "doubt the veracity of"
           ],
           "example": "Readers should question the veracity of stories that are shared online without a reliable source.",
           "synonyms": [
             "accuracy",
             "truthfulness"
+          ],
+          "ipa": {
+            "uk": "/vəˈræsəti/",
+            "us": "/vəˈræsəti/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "the veracity of something",
+              "example": "Historians have questioned the veracity of the diary."
+            }
+          ],
+          "extraExamples": [
+            "There is no way to check the veracity of the witness's statement.",
+            "Fact-checking websites assess the veracity of claims made by politicians."
+          ],
+          "senses": [],
+          "usage": "Veracity is a very formal word, usually followed by 'of'; truth and accuracy are the everyday equivalents. Do not confuse it with voracity, which means a great hunger or eagerness.",
+          "family": [
+            {
+              "word": "veracious",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -674,6 +1838,54 @@
           "synonyms": [
             "spread",
             "promote"
+          ],
+          "ipa": {
+            "uk": "/ˈprɒpəɡeɪt/",
+            "us": "/ˈprɑːpəɡeɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "propagates, propagating, propagated",
+          "patterns": [
+            {
+              "pattern": "propagate something",
+              "example": "Extremist groups use the internet to propagate their views."
+            },
+            {
+              "pattern": "be propagated through/by something",
+              "example": "False rumours were propagated through private messaging apps."
+            }
+          ],
+          "extraExamples": [
+            "Textbooks can propagate outdated ideas if they are not regularly revised.",
+            "Myths about the diet were propagated by popular television shows."
+          ],
+          "senses": [
+            {
+              "definition": "to grow new plants from a parent plant, or (of plants) to produce new plants",
+              "label": "technical",
+              "examples": [
+                "Gardeners propagate the bushes by taking cuttings in spring."
+              ]
+            },
+            {
+              "definition": "(of sound, light or another wave) to travel through a substance or space",
+              "label": "technical",
+              "examples": [
+                "Sound propagates more quickly through water than through air."
+              ]
+            }
+          ],
+          "usage": "Propagate is formal and often critical when used about ideas, suggesting that they are being spread deliberately; spread is the neutral everyday word. Disseminate is used more for information and research.",
+          "family": [
+            {
+              "word": "propagation",
+              "pos": "noun"
+            },
+            {
+              "word": "propaganda",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -691,6 +1903,41 @@
           "synonyms": [
             "division",
             "divisiveness"
+          ],
+          "ipa": {
+            "uk": "/ˌpəʊləraɪˈzeɪʃn/",
+            "us": "/ˌpoʊlərəˈzeɪʃn/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "polarisation of something",
+              "example": "The polarisation of the debate has made compromise almost impossible."
+            }
+          ],
+          "extraExamples": [
+            "Social media algorithms have been blamed for increasing political polarisation.",
+            "Economic polarisation has left many towns with either very rich or very poor residents."
+          ],
+          "senses": [
+            {
+              "definition": "(in physics) the process of making light or other waves vibrate in one particular direction",
+              "label": "technical",
+              "examples": [
+                "Sunglasses that use polarisation reduce glare from water."
+              ]
+            }
+          ],
+          "usage": "Polarisation describes a split into two extreme and opposed groups, so it is stronger than division or disagreement. US spelling: polarization.",
+          "family": [
+            {
+              "word": "polarise",
+              "pos": "verb"
+            },
+            {
+              "word": "polarised",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -708,6 +1955,34 @@
           "synonyms": [
             "hidden",
             "concealed"
+          ],
+          "ipa": {
+            "uk": "/ˈkʌvət/",
+            "us": "/ˈkoʊvɜːrt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "covert + noun",
+              "example": "The agency carried out covert surveillance of the suspects for months."
+            }
+          ],
+          "extraExamples": [
+            "Influencers who do not label sponsored posts are engaging in covert marketing.",
+            "The study revealed covert discrimination against older job applicants."
+          ],
+          "senses": [],
+          "usage": "Covert is formal and is the opposite of overt (done openly); it is common with operations, surveillance and advertising. Secret is the everyday equivalent; hidden can describe objects as well as actions.",
+          "family": [
+            {
+              "word": "covertly",
+              "pos": "adverb"
+            },
+            {
+              "word": "overt",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -725,6 +2000,33 @@
           "synonyms": [
             "responsibility",
             "answerability"
+          ],
+          "ipa": {
+            "uk": "/əˌkaʊntəˈbɪləti/",
+            "us": "/əˌkaʊntəˈbɪləti/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "accountability for something",
+              "example": "There must be clear accountability for decisions that affect public safety."
+            },
+            {
+              "pattern": "accountability to somebody",
+              "example": "Police forces need greater accountability to the communities they serve."
+            }
+          ],
+          "extraExamples": [
+            "Publishing school results is intended to increase accountability.",
+            "Victims' families demanded accountability after the disaster."
+          ],
+          "senses": [],
+          "usage": "Accountability means having to explain and justify your actions to others, especially the public; responsibility is broader and also means having a duty to do something. The adjective pattern is 'accountable to somebody for something'.",
+          "family": [
+            {
+              "word": "accountable",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -742,6 +2044,34 @@
           "synonyms": [
             "ostentation",
             "status spending"
+          ],
+          "ipa": {
+            "uk": "/kənˌspɪkjuəs kənˈsʌmpʃn/",
+            "us": "/kənˌspɪkjuəs kənˈsʌmpʃn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "conspicuous consumption among somebody",
+              "example": "Conspicuous consumption among the new middle class has boosted sales of luxury cars."
+            }
+          ],
+          "extraExamples": [
+            "Social media has made conspicuous consumption more visible than ever before.",
+            "Expensive weddings are sometimes criticised as a form of conspicuous consumption."
+          ],
+          "senses": [],
+          "usage": "Conspicuous consumption is a term from economics and sociology for buying things to display status, so it is more specific than consumerism. It is critical in tone and uncountable.",
+          "family": [
+            {
+              "word": "conspicuous",
+              "pos": "adjective"
+            },
+            {
+              "word": "consume",
+              "pos": "verb"
+            }
           ]
         }
       ]
@@ -767,6 +2097,33 @@
           "synonyms": [
             "urban growth",
             "urban expansion"
+          ],
+          "ipa": {
+            "uk": "/ˌɜːbənaɪˈzeɪʃn/",
+            "us": "/ˌɜːrbənəˈzeɪʃn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "urbanisation of somewhere",
+              "example": "The urbanisation of China's coastal provinces happened at an extraordinary speed."
+            }
+          ],
+          "extraExamples": [
+            "Urbanisation often brings better access to jobs, schools and hospitals.",
+            "The graph shows that the level of urbanisation rose from 30 to 55 per cent between 1960 and 2010."
+          ],
+          "senses": [],
+          "usage": "Urbanisation is the process of a population becoming more urban; urban growth or urban expansion often refers to the physical spread of the city itself. US spelling: urbanization.",
+          "family": [
+            {
+              "word": "urban",
+              "pos": "adjective"
+            },
+            {
+              "word": "urbanised",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -784,6 +2141,33 @@
           "synonyms": [
             "low-cost housing",
             "social housing"
+          ],
+          "ipa": {
+            "uk": "/əˌfɔːdəbl ˈhaʊzɪŋ/",
+            "us": "/əˌfɔːrdəbl ˈhaʊzɪŋ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "affordable housing for somebody",
+              "example": "The council has promised more affordable housing for nurses and teachers."
+            }
+          ],
+          "extraExamples": [
+            "Developers are often required to include a share of affordable housing in new projects.",
+            "A lack of affordable housing forces many young adults to stay with their parents."
+          ],
+          "senses": [],
+          "usage": "Affordable housing is uncountable, so do not say 'an affordable housing'; use 'affordable homes' for countable units. Social housing is narrower and means homes owned by the state or a non-profit organisation and rented at low cost.",
+          "family": [
+            {
+              "word": "afford",
+              "pos": "verb"
+            },
+            {
+              "word": "affordability",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -801,6 +2185,37 @@
           "synonyms": [
             "congested",
             "packed"
+          ],
+          "ipa": {
+            "uk": "/ˌəʊvəˈkraʊdɪd/",
+            "us": "/ˌoʊvərˈkraʊdɪd/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "overcrowded with somebody/something",
+              "example": "The old town is overcrowded with tourists every summer."
+            },
+            {
+              "pattern": "overcrowded + noun",
+              "example": "Overcrowded classrooms make it hard for teachers to give individual attention."
+            }
+          ],
+          "extraExamples": [
+            "Commuter trains become dangerously overcrowded during rush hour.",
+            "Prisons in many countries are seriously overcrowded."
+          ],
+          "senses": [],
+          "usage": "Overcrowded is used for places and vehicles that contain more people than they were designed for; congested is used mainly for roads and traffic. The noun is overcrowding.",
+          "family": [
+            {
+              "word": "overcrowding",
+              "pos": "noun"
+            },
+            {
+              "word": "crowded",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -818,6 +2233,33 @@
           "synonyms": [
             "lack of housing",
             "housing crisis"
+          ],
+          "ipa": {
+            "uk": "/ˈhaʊzɪŋ ˌʃɔːtɪdʒ/",
+            "us": "/ˈhaʊzɪŋ ˌʃɔːrtɪdʒ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a housing shortage in + place",
+              "example": "There is a severe housing shortage in most university cities."
+            }
+          ],
+          "extraExamples": [
+            "The housing shortage has been made worse by slow planning procedures.",
+            "Building on brownfield sites could help to ease the housing shortage."
+          ],
+          "senses": [],
+          "usage": "Housing shortage is countable ('a housing shortage') and stresses that there are too few homes; housing crisis is a stronger, more dramatic phrase that can also include high prices and poor conditions.",
+          "family": [
+            {
+              "word": "short",
+              "pos": "adjective"
+            },
+            {
+              "word": "housing",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -835,7 +2277,25 @@
           "synonyms": [
             "parkland",
             "open space"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˌɡriːn ˈspeɪs/",
+            "us": "/ˌɡriːn ˈspeɪs/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "access to green space",
+              "example": "Children with easy access to green space tend to be more physically active."
+            }
+          ],
+          "extraExamples": [
+            "New housing developments should include green spaces where residents can relax.",
+            "Green spaces help to cool cities during heatwaves."
+          ],
+          "senses": [],
+          "usage": "Green space can be uncountable (access to green space) or countable (green spaces). Open space is wider and can include squares and paved areas, while green belt means protected countryside around a city.",
+          "family": []
         },
         {
           "word": "high-rise",
@@ -851,7 +2311,39 @@
           "example": "High-rise apartments allow cities to house more people on a limited amount of land.",
           "synonyms": [
             "multi-storey",
-            "tower-block"
+            "tall"
+          ],
+          "ipa": {
+            "uk": "/ˈhaɪ raɪz/",
+            "us": "/ˈhaɪ raɪz/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "high-rise + noun (only before a noun)",
+              "example": "The city plans to replace its old high-rise flats with low-rise terraced homes."
+            }
+          ],
+          "extraExamples": [
+            "Living in a high-rise block can feel isolating for families with young children.",
+            "Strict fire regulations now apply to all high-rise buildings."
+          ],
+          "senses": [
+            {
+              "definition": "a very tall building with many floors",
+              "pos": "noun",
+              "examples": [
+                "The view from the top of the high-rise is spectacular.",
+                "Most residents of the high-rises work in the financial district."
+              ]
+            }
+          ],
+          "usage": "As an adjective high-rise is used only before a noun (high-rise buildings, not 'the building is high-rise'). Skyscraper is used for the very tallest towers, usually offices; the opposite of high-rise is low-rise.",
+          "family": [
+            {
+              "word": "low-rise",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -868,6 +2360,29 @@
           "example": "Rising rents are one of the main causes of homelessness in large cities.",
           "synonyms": [
             "rough sleeping"
+          ],
+          "ipa": {
+            "uk": "/ˈhəʊmləsnəs/",
+            "us": "/ˈhoʊmləsnəs/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "homelessness among somebody",
+              "example": "Homelessness among young people has risen sharply since the recession."
+            }
+          ],
+          "extraExamples": [
+            "Providing permanent housing is often cheaper than dealing with the effects of homelessness.",
+            "Mental illness and addiction can be both causes and results of homelessness."
+          ],
+          "senses": [],
+          "usage": "Homelessness is uncountable and includes people in shelters or temporary rooms; rough sleeping refers only to people sleeping outdoors, so it is narrower. To refer to the people, use 'homeless people', not 'the homelessnesses'.",
+          "family": [
+            {
+              "word": "homeless",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -885,6 +2400,33 @@
           "synonyms": [
             "suburban sprawl",
             "unplanned expansion"
+          ],
+          "ipa": {
+            "uk": "/ˌɜːbən ˈsprɔːl/",
+            "us": "/ˌɜːrbən ˈsprɔːl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "urban sprawl around/into something",
+              "example": "Urban sprawl around the capital has swallowed many former villages."
+            }
+          ],
+          "extraExamples": [
+            "Urban sprawl increases dependence on cars because homes, shops and jobs are far apart.",
+            "Green belts were introduced to limit urban sprawl."
+          ],
+          "senses": [],
+          "usage": "Urban sprawl is uncountable and critical in tone, suggesting low-density, poorly planned growth. Urbanisation is the neutral word for the general process of cities growing.",
+          "family": [
+            {
+              "word": "sprawl",
+              "pos": "verb"
+            },
+            {
+              "word": "sprawling",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -900,7 +2442,34 @@
           ],
           "example": "The gentrification of old working-class districts has made them unaffordable for long-term residents.",
           "synonyms": [
-            "upmarket redevelopment"
+            "urban renewal"
+          ],
+          "ipa": {
+            "uk": "/ˌdʒentrɪfɪˈkeɪʃn/",
+            "us": "/ˌdʒentrɪfɪˈkeɪʃn/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "the gentrification of somewhere",
+              "example": "The gentrification of the harbour area began when artists moved into its empty warehouses."
+            }
+          ],
+          "extraExamples": [
+            "Gentrification can improve local services, but it often pushes up rents.",
+            "Campaigners argue that gentrification destroys the character of traditional neighbourhoods."
+          ],
+          "senses": [],
+          "usage": "Gentrification usually implies that poorer residents are displaced, so it is often critical; urban renewal and regeneration are more neutral or positive and focus on improvement. The verb is gentrify.",
+          "family": [
+            {
+              "word": "gentrify",
+              "pos": "verb"
+            },
+            {
+              "word": "gentrified",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -918,6 +2487,37 @@
           "synonyms": [
             "crowded",
             "heavily populated"
+          ],
+          "ipa": {
+            "uk": "/ˌdensli ˈpɒpjuleɪtɪd/",
+            "us": "/ˌdensli ˈpɑːpjuleɪtɪd/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a densely populated + noun",
+              "example": "Bangladesh is one of the most densely populated countries in the world."
+            },
+            {
+              "pattern": "be densely populated",
+              "example": "The coastal strip is densely populated, while the interior is almost empty."
+            }
+          ],
+          "extraExamples": [
+            "Earthquakes cause the greatest loss of life in densely populated regions.",
+            "Public transport works best in densely populated urban areas."
+          ],
+          "senses": [],
+          "usage": "Densely populated is the standard phrase in Task 1 and Task 2 writing; its opposite is sparsely populated. Overcrowded is more negative and suggests that there are too many people for the space.",
+          "family": [
+            {
+              "word": "density",
+              "pos": "noun"
+            },
+            {
+              "word": "population",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -935,7 +2535,26 @@
           "synonyms": [
             "facilities",
             "services"
-          ]
+          ],
+          "ipa": {
+            "uk": "/əˈmiːnətiz/",
+            "us": "/əˈmenətiz/"
+          },
+          "level": "C1",
+          "forms": "singular: amenity",
+          "patterns": [
+            {
+              "pattern": "amenities such as A and B",
+              "example": "The estate has amenities such as a library, a gym and a health centre."
+            }
+          ],
+          "extraExamples": [
+            "House prices are usually higher in areas with good local amenities.",
+            "Many rural villages have lost basic amenities like post offices and bus services."
+          ],
+          "senses": [],
+          "usage": "Amenities is usually plural and refers to things that make a place pleasant or convenient to live in; facilities is very close but is also used for buildings and equipment for a particular purpose (sports facilities). Note the US pronunciation /əˈmenətiz/.",
+          "family": []
         },
         {
           "word": "regeneration",
@@ -952,6 +2571,44 @@
           "synonyms": [
             "renewal",
             "revitalisation"
+          ],
+          "ipa": {
+            "uk": "/rɪˌdʒenəˈreɪʃn/",
+            "us": "/rɪˌdʒenəˈreɪʃn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "the regeneration of somewhere",
+              "example": "The regeneration of the old docks created thousands of new jobs."
+            }
+          ],
+          "extraExamples": [
+            "Government money for regeneration has been focused on former industrial towns.",
+            "Successful regeneration involves local people, not just new buildings."
+          ],
+          "senses": [
+            {
+              "definition": "(in biology) the natural growth of new cells, tissue or body parts to replace damaged ones",
+              "label": "technical",
+              "examples": [
+                "Some lizards are capable of tail regeneration.",
+                "Scientists are studying the regeneration of nerve cells after injury."
+              ]
+            },
+            {
+              "definition": "the natural regrowth of trees and plants in an area",
+              "examples": [
+                "Fencing out deer has allowed the natural regeneration of the forest."
+              ]
+            }
+          ],
+          "usage": "Urban regeneration usually involves economic and social improvement as well as new buildings; renewal is a close synonym, while gentrification is more critical. The verb is regenerate.",
+          "family": [
+            {
+              "word": "regenerate",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -967,9 +2624,28 @@
           ],
           "example": "Crime rates tend to be higher in deprived inner cities than in the suburbs.",
           "synonyms": [
-            "city centre",
-            "urban core"
-          ]
+            "urban core",
+            "central city"
+          ],
+          "ipa": {
+            "uk": "/ˌɪnə ˈsɪti/",
+            "us": "/ˌɪnər ˈsɪti/"
+          },
+          "level": "C1",
+          "forms": "plural inner cities; inner-city before a noun",
+          "patterns": [
+            {
+              "pattern": "inner-city + noun",
+              "example": "Inner-city schools often struggle to recruit experienced teachers."
+            }
+          ],
+          "extraExamples": [
+            "Many families left the inner city for the suburbs in the 1970s.",
+            "Investment in the inner city has brought new cafés and offices to formerly neglected streets."
+          ],
+          "senses": [],
+          "usage": "Inner city usually suggests social problems such as poverty and crime, so it is not the same as city centre, which is the busy commercial area. Use the hyphen before a noun: inner-city areas.",
+          "family": []
         },
         {
           "word": "zoning",
@@ -985,6 +2661,34 @@
           "example": "Stricter zoning regulations could prevent factories from being built next to schools and homes.",
           "synonyms": [
             "land-use planning"
+          ],
+          "ipa": {
+            "uk": "/ˈzəʊnɪŋ/",
+            "us": "/ˈzoʊnɪŋ/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "zoning for something",
+              "example": "The council has changed the zoning for the area to allow apartment blocks."
+            }
+          ],
+          "extraExamples": [
+            "Zoning laws in many suburbs allow only detached family homes.",
+            "Critics argue that strict zoning has made housing more expensive."
+          ],
+          "senses": [],
+          "usage": "Zoning is uncountable and is most often used before another noun (zoning laws, zoning rules). In British English, planning or land-use planning is more common; zoning is especially frequent in American texts.",
+          "family": [
+            {
+              "word": "zone",
+              "pos": "noun"
+            },
+            {
+              "word": "zone",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1002,6 +2706,33 @@
           "synonyms": [
             "run-down",
             "crumbling"
+          ],
+          "ipa": {
+            "uk": "/dɪˈlæpɪdeɪtɪd/",
+            "us": "/dɪˈlæpɪdeɪtɪd/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "dilapidated + noun",
+              "example": "The dilapidated factory was finally converted into a museum."
+            },
+            {
+              "pattern": "become dilapidated",
+              "example": "Without regular maintenance, the old school became dilapidated."
+            }
+          ],
+          "extraExamples": [
+            "Many rural clinics operate from dilapidated buildings with no running water.",
+            "The bridge was so dilapidated that it had to be closed to traffic."
+          ],
+          "senses": [],
+          "usage": "Dilapidated describes buildings, vehicles and furniture that have fallen into ruin through neglect; it is not used for people. Run-down is less formal and can also describe areas.",
+          "family": [
+            {
+              "word": "dilapidation",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1017,8 +2748,35 @@
           ],
           "example": "Well-designed public spaces can strengthen community cohesion by bringing neighbours together.",
           "synonyms": [
-            "social unity",
+            "social cohesion",
             "solidarity"
+          ],
+          "ipa": {
+            "uk": "/kəˌmjuːnəti kəʊˈhiːʒn/",
+            "us": "/kəˌmjuːnəti koʊˈhiːʒn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "community cohesion in + place",
+              "example": "Community cohesion in the town improved after residents worked together to rebuild after the flood."
+            }
+          ],
+          "extraExamples": [
+            "Local festivals and sports clubs can do a great deal to build community cohesion.",
+            "Rapid population change can weaken community cohesion if newcomers feel unwelcome."
+          ],
+          "senses": [],
+          "usage": "Community cohesion is a formal phrase from British policy writing and refers to a local area; social cohesion is used for a whole society. Both are uncountable.",
+          "family": [
+            {
+              "word": "cohesive",
+              "pos": "adjective"
+            },
+            {
+              "word": "cohere",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1036,6 +2794,40 @@
           "synonyms": [
             "filthy",
             "wretched"
+          ],
+          "ipa": {
+            "uk": "/ˈskwɒlɪd/",
+            "us": "/ˈskwɑːlɪd/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "squalid + noun",
+              "example": "Refugees were housed in squalid camps with very little clean water."
+            },
+            {
+              "pattern": "live in squalid conditions",
+              "example": "Thousands of workers live in squalid conditions near the construction sites."
+            }
+          ],
+          "extraExamples": [
+            "The report described the prison cells as overcrowded and squalid.",
+            "Cholera spreads quickly in squalid settlements without proper sewers."
+          ],
+          "senses": [
+            {
+              "definition": "morally unpleasant or dishonest",
+              "examples": [
+                "The minister resigned after a squalid scandal involving bribes."
+              ]
+            }
+          ],
+          "usage": "Squalid is stronger than dirty and suggests poverty and neglect as well; it is often used in 'squalid conditions'. Filthy refers only to dirt.",
+          "family": [
+            {
+              "word": "squalor",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1043,7 +2835,7 @@
           "pos": "noun",
           "stage": 3,
           "definition": "the state of not being known or recognised by the people around you",
-          "uz": "begonalik, anonimlik (hech kim hech kimni tanimasligi)",
+          "uz": "notanishlik (atrofdagilar seni tanimasligi), anonimlik",
           "collocations": [
             "the anonymity of city life",
             "a sense of anonymity",
@@ -1053,6 +2845,47 @@
           "synonyms": [
             "impersonality",
             "namelessness"
+          ],
+          "ipa": {
+            "uk": "/ˌænəˈnɪməti/",
+            "us": "/ˌænəˈnɪməti/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "the anonymity of something",
+              "example": "Some people enjoy the anonymity of a big city after growing up in a small village."
+            }
+          ],
+          "extraExamples": [
+            "The anonymity of urban life can make it easier for crime to go unnoticed.",
+            "Online, anonymity may encourage people to behave more aggressively."
+          ],
+          "senses": [
+            {
+              "definition": "the situation in which a person's name is not made public",
+              "examples": [
+                "The donor gave the money on condition of anonymity.",
+                "Journalists have a duty to protect the anonymity of their sources."
+              ]
+            },
+            {
+              "definition": "the lack of any special or interesting features",
+              "examples": [
+                "The anonymity of the hotel rooms made every city feel the same."
+              ]
+            }
+          ],
+          "usage": "Anonymity is uncountable; common phrases are 'on condition of anonymity' and 'the anonymity of city life'. The adjective is anonymous; be careful with the stress, which moves from a-NON-y-mous to an-o-NYM-i-ty.",
+          "family": [
+            {
+              "word": "anonymous",
+              "pos": "adjective"
+            },
+            {
+              "word": "anonymously",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -1070,6 +2903,29 @@
           "synonyms": [
             "quality of life",
             "habitability"
+          ],
+          "ipa": {
+            "uk": "/ˌlɪvəˈbɪləti/",
+            "us": "/ˌlɪvəˈbɪləti/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "the liveability of somewhere",
+              "example": "Planners measure the liveability of a city using factors such as safety, transport and culture."
+            }
+          ],
+          "extraExamples": [
+            "Reducing traffic noise is one of the cheapest ways to improve liveability.",
+            "Rising crime has damaged the liveability of several districts."
+          ],
+          "senses": [],
+          "usage": "Liveability is used mainly in urban planning and in city rankings; quality of life refers to people rather than places. The usual US spelling is livability.",
+          "family": [
+            {
+              "word": "liveable",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1080,12 +2936,36 @@
           "uz": "aralash maqsadli qurilish (uy, do'kon va ofislar bir hududda)",
           "collocations": [
             "promote mixed-use development",
-            "a mixed-use development",
+            "a large mixed-use development",
             "mixed-use developments that combine"
           ],
           "example": "Mixed-use developments reduce the need to travel because residents can work and shop close to home.",
           "synonyms": [
             "multi-purpose development"
+          ],
+          "ipa": {
+            "uk": "/ˌmɪkst juːs dɪˈveləpmənt/",
+            "us": "/ˌmɪkst juːs dɪˈveləpmənt/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "a mixed-use development with/of something",
+              "example": "The old railway yard will become a mixed-use development with 800 homes and a business park."
+            }
+          ],
+          "extraExamples": [
+            "Mixed-use development can keep streets lively both during the day and in the evening.",
+            "Planners increasingly favour mixed-use development over separate residential and business zones."
+          ],
+          "senses": [],
+          "usage": "Mixed-use development is a planning term; it can be uncountable (the general approach) or countable (one project). It is the opposite of single-use zoning, where homes and businesses are kept apart.",
+          "family": [
+            {
+              "word": "develop",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1103,6 +2983,37 @@
           "synonyms": [
             "real-estate speculation",
             "profiteering"
+          ],
+          "ipa": {
+            "uk": "/ˈprɒpəti ˌspekjuˈleɪʃn/",
+            "us": "/ˈprɑːpərti ˌspekjuˈleɪʃn/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "property speculation in + place",
+              "example": "Property speculation in the capital has left many new flats standing empty."
+            }
+          ],
+          "extraExamples": [
+            "Some governments tax empty homes to discourage property speculation.",
+            "Low interest rates encouraged property speculation by wealthy investors."
+          ],
+          "senses": [],
+          "usage": "Property speculation is critical in tone and suggests buying for profit rather than to live in or use; property investment is the neutral phrase. Speculation also has the general meaning of guessing without facts.",
+          "family": [
+            {
+              "word": "speculator",
+              "pos": "noun"
+            },
+            {
+              "word": "speculate",
+              "pos": "verb"
+            },
+            {
+              "word": "speculative",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1120,6 +3031,38 @@
           "synonyms": [
             "spatial segregation",
             "social separation"
+          ],
+          "ipa": {
+            "uk": "/ˌrezɪˌdenʃl ˌseɡrɪˈɡeɪʃn/",
+            "us": "/ˌrezɪˌdenʃl ˌseɡrɪˈɡeɪʃn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "residential segregation by income/ethnicity",
+              "example": "Residential segregation by ethnicity remains high in many American cities."
+            }
+          ],
+          "extraExamples": [
+            "Residential segregation can limit children's access to good schools.",
+            "The study measured residential segregation between migrants and long-term residents."
+          ],
+          "senses": [],
+          "usage": "Residential segregation describes groups living in separate neighbourhoods, whether by choice or because of price and discrimination; it does not necessarily mean legal separation. It is a formal term from sociology and geography.",
+          "family": [
+            {
+              "word": "segregate",
+              "pos": "verb"
+            },
+            {
+              "word": "segregated",
+              "pos": "adjective"
+            },
+            {
+              "word": "residential",
+              "pos": "adjective"
+            }
           ]
         }
       ]
@@ -1145,6 +3088,33 @@
           "synonyms": [
             "mass transit",
             "public transit"
+          ],
+          "ipa": {
+            "uk": "/ˌpʌblɪk ˈtrænspɔːt/",
+            "us": "/ˌpʌblɪk ˈtrænspɔːrt/"
+          },
+          "level": "B1",
+          "patterns": [
+            {
+              "pattern": "by/on public transport",
+              "example": "Most students in the city travel to college by public transport."
+            }
+          ],
+          "extraExamples": [
+            "Cheap and reliable public transport is essential for people who cannot afford a car.",
+            "The chart shows that the use of public transport fell sharply in 2020."
+          ],
+          "senses": [],
+          "usage": "Public transport is British English and is uncountable, so do not say 'a public transport' or 'public transports'; Americans say public transportation or public transit. Use 'by public transport' or 'on public transport'.",
+          "family": [
+            {
+              "word": "transport",
+              "pos": "verb"
+            },
+            {
+              "word": "transportation",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1162,6 +3132,29 @@
           "synonyms": [
             "traffic jams",
             "heavy traffic"
+          ],
+          "ipa": {
+            "uk": "/ˈtræfɪk kənˌdʒestʃən/",
+            "us": "/ˈtræfɪk kənˌdʒestʃən/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "traffic congestion in + place",
+              "example": "Traffic congestion in the city centre is worst between eight and nine in the morning."
+            }
+          ],
+          "extraExamples": [
+            "Building more roads rarely solves traffic congestion for long, because it attracts more drivers.",
+            "Flexible working hours could help to spread out traffic congestion."
+          ],
+          "senses": [],
+          "usage": "Traffic congestion is uncountable and more formal than traffic jam, which is countable and describes one particular queue of vehicles. In essays, 'congestion' alone is often enough when the context is clear.",
+          "family": [
+            {
+              "word": "congested",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1169,15 +3162,63 @@
           "pos": "verb",
           "stage": 1,
           "definition": "to travel regularly between home and the place where you work or study",
-          "uz": "(har kuni) ishga qatnamoq",
+          "uz": "ishga (yoki o'qishga) qatnamoq",
           "collocations": [
             "commute to work",
-            "a long commute",
-            "the daily commute"
+            "commute long distances",
+            "commute daily"
           ],
           "example": "Millions of people commute to work by car, even when good train services are available.",
           "synonyms": [
             "travel to work"
+          ],
+          "ipa": {
+            "uk": "/kəˈmjuːt/",
+            "us": "/kəˈmjuːt/"
+          },
+          "level": "B2",
+          "forms": "commutes, commuting, commuted",
+          "patterns": [
+            {
+              "pattern": "commute to/from somewhere",
+              "example": "She commutes from a small town to the capital every day."
+            },
+            {
+              "pattern": "commute between A and B",
+              "example": "Thousands of workers commute between the two cities by train."
+            }
+          ],
+          "extraExamples": [
+            "Remote working means that fewer employees need to commute five days a week.",
+            "People who commute by bicycle tend to be healthier than those who drive."
+          ],
+          "senses": [
+            {
+              "definition": "the journey that a person makes regularly to and from work or school",
+              "pos": "noun",
+              "examples": [
+                "The average commute in the city now takes over an hour.",
+                "A long daily commute can damage family life."
+              ]
+            },
+            {
+              "definition": "to replace a legal punishment with a less severe one",
+              "label": "law",
+              "examples": [
+                "The governor commuted his death sentence to life imprisonment."
+              ]
+            }
+          ],
+          "usage": "Commute means travelling to work or study regularly, not any trip; do not use it for holidays or one-off journeys. It is intransitive in this meaning, so say 'commute to work', not 'commute the work'.",
+          "family": [
+            {
+              "word": "commuter",
+              "pos": "noun"
+            },
+            {
+              "word": "commuting",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1195,6 +3236,42 @@
           "synonyms": [
             "walker",
             "person on foot"
+          ],
+          "ipa": {
+            "uk": "/pəˈdestriən/",
+            "us": "/pəˈdestriən/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "pedestrian + noun (zone/crossing/area)",
+              "example": "The council plans to turn the market square into a pedestrian area."
+            }
+          ],
+          "extraExamples": [
+            "Wider pavements would make the road much safer for pedestrians.",
+            "A pedestrian was injured when a car failed to stop at the crossing."
+          ],
+          "senses": [
+            {
+              "definition": "without imagination or interest; dull",
+              "pos": "adjective",
+              "label": "formal",
+              "examples": [
+                "The film has a pedestrian plot and weak dialogue."
+              ]
+            }
+          ],
+          "usage": "Pedestrian is mostly a noun, but it is also used before other nouns (pedestrian crossing, pedestrian zone). As a separate adjective it is formal and negative, meaning dull, so do not use it as a compliment.",
+          "family": [
+            {
+              "word": "pedestrianise",
+              "pos": "verb"
+            },
+            {
+              "word": "pedestrianisation",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1212,6 +3289,37 @@
           "synonyms": [
             "economical",
             "low-consumption"
+          ],
+          "ipa": {
+            "uk": "/ˌfjuːəl ɪˈfɪʃnt/",
+            "us": "/ˌfjuːəl ɪˈfɪʃnt/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "fuel-efficient + noun",
+              "example": "Airlines are replacing old planes with more fuel-efficient models."
+            },
+            {
+              "pattern": "be fuel-efficient",
+              "example": "Small cars are generally more fuel-efficient than large SUVs."
+            }
+          ],
+          "extraExamples": [
+            "Fuel-efficient driving techniques, such as avoiding sudden braking, can cut fuel bills.",
+            "Stricter standards have forced manufacturers to make their engines more fuel-efficient."
+          ],
+          "senses": [],
+          "usage": "Fuel-efficient is hyphenated before a noun and is used for vehicles, engines and appliances. Economical is a little less precise and can refer to cost in general, not only fuel.",
+          "family": [
+            {
+              "word": "fuel efficiency",
+              "pos": "noun"
+            },
+            {
+              "word": "efficient",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1228,6 +3336,33 @@
           "example": "Rising car ownership in developing countries has led to more air pollution and road accidents.",
           "synonyms": [
             "vehicle ownership"
+          ],
+          "ipa": {
+            "uk": "/ˈkɑːr ˌəʊnəʃɪp/",
+            "us": "/ˈkɑːr ˌoʊnərʃɪp/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "car ownership among somebody",
+              "example": "Car ownership among young adults has fallen in many European cities."
+            }
+          ],
+          "extraExamples": [
+            "The table shows that car ownership doubled between 1990 and 2010.",
+            "Good public transport makes car ownership less necessary in big cities."
+          ],
+          "senses": [],
+          "usage": "Car ownership is uncountable and is useful in Task 1 for describing trends ('levels of car ownership rose'). Do not confuse it with car use: people can own a car but use it rarely.",
+          "family": [
+            {
+              "word": "owner",
+              "pos": "noun"
+            },
+            {
+              "word": "own",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1244,13 +3379,36 @@
           "example": "Lower speed limits near schools are a simple way to improve road safety.",
           "synonyms": [
             "traffic safety"
+          ],
+          "ipa": {
+            "uk": "/ˌrəʊd ˈseɪfti/",
+            "us": "/ˌroʊd ˈseɪfti/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "road safety for somebody",
+              "example": "Better street lighting would improve road safety for cyclists at night."
+            }
+          ],
+          "extraExamples": [
+            "Road safety education should start in primary school.",
+            "Speed cameras remain a controversial road safety measure."
+          ],
+          "senses": [],
+          "usage": "Road safety is uncountable and is often used before another noun (road safety campaign, road safety measures). Traffic safety is the more common phrase in American English.",
+          "family": [
+            {
+              "word": "safe",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "accessible",
           "pos": "adjective",
           "stage": 1,
-          "definition": "easy to reach, enter or use, including for people with disabilities",
+          "definition": "(of a place) possible and easy to reach or get into",
           "uz": "oson yetib boriladigan, hamma uchun qulay",
           "collocations": [
             "easily accessible",
@@ -1261,6 +3419,61 @@
           "synonyms": [
             "reachable",
             "convenient"
+          ],
+          "ipa": {
+            "uk": "/əkˈsesəbl/",
+            "us": "/əkˈsesəbl/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "accessible to somebody",
+              "example": "The museum is accessible to visitors in wheelchairs."
+            },
+            {
+              "pattern": "accessible by/from something",
+              "example": "The island is only accessible by boat."
+            }
+          ],
+          "extraExamples": [
+            "The new stadium will be easily accessible from the motorway.",
+            "Shops in the town centre are less accessible since the bus route was cut."
+          ],
+          "senses": [
+            {
+              "definition": "designed so that people with disabilities can enter and use it",
+              "examples": [
+                "All new stations must be fully accessible, with lifts and ramps.",
+                "The council is making its website accessible for blind users."
+              ]
+            },
+            {
+              "definition": "easy to obtain or use",
+              "examples": [
+                "Higher education should be accessible to students from all backgrounds."
+              ]
+            },
+            {
+              "definition": "easy to understand",
+              "examples": [
+                "The book makes complex economic ideas accessible to ordinary readers."
+              ]
+            }
+          ],
+          "usage": "Accessible is followed by 'to' for people (accessible to all) and 'by' for a means of transport (accessible by car). When it describes buildings or services it often means suitable for disabled people.",
+          "family": [
+            {
+              "word": "access",
+              "pos": "noun"
+            },
+            {
+              "word": "accessibility",
+              "pos": "noun"
+            },
+            {
+              "word": "inaccessible",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1278,6 +3491,29 @@
           "synonyms": [
             "congestion charging",
             "road tolls"
+          ],
+          "ipa": {
+            "uk": "/ˈrəʊd ˌpraɪsɪŋ/",
+            "us": "/ˈroʊd ˌpraɪsɪŋ/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "road pricing in + place",
+              "example": "Road pricing in the city centre has cut traffic by about a fifth."
+            }
+          ],
+          "extraExamples": [
+            "Supporters of road pricing argue that drivers should pay for the congestion they cause.",
+            "Road pricing is unpopular with voters, which makes politicians reluctant to introduce it."
+          ],
+          "senses": [],
+          "usage": "Road pricing is the general term for charging drivers to use roads; a congestion charge is one type that applies to a central zone, and a toll is paid to use a particular road or bridge.",
+          "family": [
+            {
+              "word": "price",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1295,6 +3531,29 @@
           "synonyms": [
             "vehicle emissions",
             "fumes"
+          ],
+          "ipa": {
+            "uk": "/ɪɡˈzɔːst fjuːmz/",
+            "us": "/ɪɡˈzɔːst fjuːmz/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "exhaust fumes from something",
+              "example": "Exhaust fumes from diesel lorries contain tiny particles that damage the lungs."
+            }
+          ],
+          "extraExamples": [
+            "Pedestrianising the street has greatly reduced exhaust fumes outside the school.",
+            "Plants along busy roads can absorb some exhaust fumes."
+          ],
+          "senses": [],
+          "usage": "Exhaust fumes is plural and is the everyday phrase; vehicle emissions is more technical and more common in scientific or policy writing. 'Exhaust' alone can also mean the pipe that the gases come out of.",
+          "family": [
+            {
+              "word": "exhaust",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1312,6 +3571,37 @@
           "synonyms": [
             "car-reliant",
             "car-centric"
+          ],
+          "ipa": {
+            "uk": "/ˌkɑː dɪˈpendənt/",
+            "us": "/ˌkɑːr dɪˈpendənt/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "car-dependent + noun",
+              "example": "Car-dependent communities often have no shops within walking distance."
+            },
+            {
+              "pattern": "be car-dependent",
+              "example": "Rural households are far more car-dependent than those in the city."
+            }
+          ],
+          "extraExamples": [
+            "Decades of road building have produced a car-dependent culture.",
+            "Older people in car-dependent areas may become isolated when they stop driving."
+          ],
+          "senses": [],
+          "usage": "Car-dependent describes places, lifestyles or people that rely on cars, and is usually critical in tone. Car-centric is a newer, informal-sounding alternative used mainly about city design.",
+          "family": [
+            {
+              "word": "car dependency",
+              "pos": "noun"
+            },
+            {
+              "word": "dependent",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1328,6 +3618,29 @@
           "example": "A high-speed rail network could replace many short domestic flights.",
           "synonyms": [
             "bullet train"
+          ],
+          "ipa": {
+            "uk": "/ˌhaɪ spiːd ˈreɪl/",
+            "us": "/ˌhaɪ spiːd ˈreɪl/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "high-speed rail between A and B",
+              "example": "High-speed rail between the two capitals has cut the journey time to under three hours."
+            }
+          ],
+          "extraExamples": [
+            "High-speed rail produces far less carbon per passenger than air travel.",
+            "The cost of building high-speed rail lines has been heavily criticised."
+          ],
+          "senses": [],
+          "usage": "High-speed rail refers to the whole system and is uncountable; bullet train is an informal name for one of the trains, originally in Japan. Use 'a high-speed rail line' or 'network' for a countable noun.",
+          "family": [
+            {
+              "word": "railway",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1345,6 +3658,33 @@
           "synonyms": [
             "bike lane",
             "cycle path"
+          ],
+          "ipa": {
+            "uk": "/ˈsaɪkl leɪn/",
+            "us": "/ˈsaɪkl leɪn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a cycle lane along/on something",
+              "example": "A new cycle lane along the river connects the suburbs to the city centre."
+            }
+          ],
+          "extraExamples": [
+            "Separated cycle lanes protect riders from fast-moving traffic.",
+            "Drivers sometimes park illegally in cycle lanes, forcing cyclists into the road."
+          ],
+          "senses": [],
+          "usage": "Cycle lane is British English and usually means part of a road; a cycle path is often away from the road. American English uses bike lane.",
+          "family": [
+            {
+              "word": "cyclist",
+              "pos": "noun"
+            },
+            {
+              "word": "cycle",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1355,13 +3695,49 @@
           "uz": "(biror ishdan) qaytarmoq, to'xtatmoq",
           "collocations": [
             "deter drivers from",
-            "act as a deterrent",
-            "effectively deter"
+            "effectively deter",
+            "be deterred by"
           ],
           "example": "High parking charges can deter drivers from bringing their cars into the city centre.",
           "synonyms": [
             "discourage",
             "dissuade"
+          ],
+          "ipa": {
+            "uk": "/dɪˈtɜː(r)/",
+            "us": "/dɪˈtɜːr/"
+          },
+          "level": "C1",
+          "forms": "deters, deterring, deterred",
+          "patterns": [
+            {
+              "pattern": "deter somebody from doing something",
+              "example": "High fares deter many young people from using the train."
+            },
+            {
+              "pattern": "deter something",
+              "example": "Better street lighting can deter crime."
+            },
+            {
+              "pattern": "be deterred by something",
+              "example": "Few cyclists were deterred by the cold weather."
+            }
+          ],
+          "extraExamples": [
+            "Heavy fines are intended to deter motorists from using their phones while driving.",
+            "Nothing seems to deter tourists from visiting the overcrowded old town."
+          ],
+          "senses": [],
+          "usage": "Deter is more formal than put off or discourage and often refers to fear of punishment or cost. Note the doubled r in deterring and deterred, and use 'from doing', not 'to do'.",
+          "family": [
+            {
+              "word": "deterrent",
+              "pos": "noun"
+            },
+            {
+              "word": "deterrence",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1378,6 +3754,33 @@
           "example": "A fully integrated transport system allows passengers to switch easily between buses, trams and trains.",
           "synonyms": [
             "joined-up transport network"
+          ],
+          "ipa": {
+            "uk": "/ˌɪntɪɡreɪtɪd ˈtrænspɔːt ˌsɪstəm/",
+            "us": "/ˌɪntɪɡreɪtɪd ˈtrænspɔːrt ˌsɪstəm/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "an integrated transport system for + place",
+              "example": "The region needs an integrated transport system for its fast-growing towns."
+            }
+          ],
+          "extraExamples": [
+            "In an integrated transport system, a single ticket can be used on buses, trams and trains.",
+            "Without an integrated transport system, passengers waste time waiting for connections."
+          ],
+          "senses": [],
+          "usage": "Integrated transport system is a planning term; 'integrated' stresses that different types of transport work together. In American English, transportation is used instead of transport.",
+          "family": [
+            {
+              "word": "integrate",
+              "pos": "verb"
+            },
+            {
+              "word": "integration",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1394,6 +3797,30 @@
           "example": "Cheaper fares alone may not achieve a modal shift from private cars to public transport.",
           "synonyms": [
             "shift in travel behaviour"
+          ],
+          "ipa": {
+            "uk": "/ˌməʊdl ˈʃɪft/",
+            "us": "/ˌmoʊdl ˈʃɪft/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "a modal shift from A to B",
+              "example": "The government hopes to achieve a modal shift from lorries to rail freight."
+            }
+          ],
+          "extraExamples": [
+            "Free bus travel produced only a small modal shift among commuters.",
+            "A significant modal shift will be needed to meet the city's emissions targets."
+          ],
+          "senses": [],
+          "usage": "Modal shift is a technical term from transport planning; 'modal' here refers to modes of transport. In general essays you can explain it as 'a shift from cars to public transport'.",
+          "family": [
+            {
+              "word": "mode",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1411,6 +3838,37 @@
           "synonyms": [
             "standstill",
             "logjam"
+          ],
+          "ipa": {
+            "uk": "/ˈɡrɪdlɒk/",
+            "us": "/ˈɡrɪdlɑːk/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "gridlock in/on something",
+              "example": "An accident on the bridge caused gridlock on the roads leading to the city."
+            }
+          ],
+          "extraExamples": [
+            "Holiday weekends regularly bring gridlock to coastal towns.",
+            "Commuters were stuck in gridlock for over two hours after the storm."
+          ],
+          "senses": [
+            {
+              "definition": "a situation in which no progress can be made because people or groups cannot agree",
+              "examples": [
+                "Political gridlock has delayed the budget for months.",
+                "The talks ended in gridlock."
+              ]
+            }
+          ],
+          "usage": "Gridlock is uncountable and is stronger than congestion: traffic cannot move at all. The adjective gridlocked can describe both roads and political systems.",
+          "family": [
+            {
+              "word": "gridlocked",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1428,6 +3886,30 @@
           "synonyms": [
             "passenger numbers",
             "patronage"
+          ],
+          "ipa": {
+            "uk": "/ˈraɪdəʃɪp/",
+            "us": "/ˈraɪdərʃɪp/"
+          },
+          "level": "C2",
+          "register": "especially US",
+          "patterns": [
+            {
+              "pattern": "ridership on something",
+              "example": "Ridership on the new tram line exceeded forecasts in its first year."
+            }
+          ],
+          "extraExamples": [
+            "Ridership fell dramatically during the pandemic and has recovered only slowly.",
+            "Higher ridership allows transport companies to run services more often."
+          ],
+          "senses": [],
+          "usage": "Ridership is mainly American; in British English passenger numbers is more usual. It is uncountable and is used for public transport rather than private cars.",
+          "family": [
+            {
+              "word": "rider",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1445,6 +3927,38 @@
           "synonyms": [
             "make carbon-neutral",
             "green"
+          ],
+          "ipa": {
+            "uk": "/ˌdiːˈkɑːbənaɪz/",
+            "us": "/ˌdiːˈkɑːrbənaɪz/"
+          },
+          "level": "C2",
+          "forms": "decarbonises, decarbonising, decarbonised",
+          "patterns": [
+            {
+              "pattern": "decarbonise something",
+              "example": "Shipping companies are under pressure to decarbonise their fleets."
+            },
+            {
+              "pattern": "decarbonise by + date",
+              "example": "The country aims to decarbonise its electricity supply by 2035."
+            }
+          ],
+          "extraExamples": [
+            "Aviation is one of the hardest sectors to decarbonise.",
+            "Heavy industry cannot be decarbonised without large investment in new technology."
+          ],
+          "senses": [],
+          "usage": "Decarbonise usually takes an object such as an economy, sector or energy supply; it is a key word in climate policy. US spelling: decarbonize; the noun is decarbonisation.",
+          "family": [
+            {
+              "word": "decarbonisation",
+              "pos": "noun"
+            },
+            {
+              "word": "carbon",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1462,24 +3976,88 @@
           "synonyms": [
             "unaffordable",
             "exorbitant"
+          ],
+          "ipa": {
+            "uk": "/prəˌhɪbətɪvli ɪkˈspensɪv/",
+            "us": "/proʊˌhɪbətɪvli ɪkˈspensɪv/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "be prohibitively expensive for somebody",
+              "example": "Private healthcare is prohibitively expensive for most families."
+            },
+            {
+              "pattern": "be prohibitively expensive to do something",
+              "example": "It would be prohibitively expensive to move the airport to a new site."
+            }
+          ],
+          "extraExamples": [
+            "For many students, studying abroad has become prohibitively expensive.",
+            "Electric cars were once prohibitively expensive, but prices have fallen quickly."
+          ],
+          "senses": [],
+          "usage": "Prohibitively expensive is a strong, formal way of saying that the cost prevents people from doing something. Exorbitant describes the price itself as unreasonably high, while unaffordable is the neutral equivalent.",
+          "family": [
+            {
+              "word": "prohibitive",
+              "pos": "adjective"
+            },
+            {
+              "word": "prohibit",
+              "pos": "verb"
+            }
           ]
         },
         {
           "word": "overhaul",
           "pos": "noun",
           "stage": 3,
-          "definition": "a thorough change or repair of a system to make it work better",
+          "definition": "a thorough change to a system or organisation in order to make it work better",
           "uz": "tubdan isloh qilish, to'liq yangilash",
           "collocations": [
             "a major overhaul of",
-            "overhaul the transport network",
+            "a complete overhaul",
             "in need of an overhaul"
           ],
           "example": "The country's outdated rail network is in urgent need of an overhaul.",
           "synonyms": [
             "revamp",
             "restructuring"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈəʊvəhɔːl/",
+            "us": "/ˈoʊvərhɔːl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "an overhaul of something",
+              "example": "The minister announced an overhaul of the country's bus subsidies."
+            }
+          ],
+          "extraExamples": [
+            "A complete overhaul of the ticketing system has made fares simpler.",
+            "Experts agree that the pension system needs a radical overhaul."
+          ],
+          "senses": [
+            {
+              "definition": "to change a system thoroughly so that it works better, or to examine and repair a machine",
+              "pos": "verb",
+              "examples": [
+                "The government plans to overhaul the tax system.",
+                "All the engines are overhauled every five years."
+              ]
+            },
+            {
+              "definition": "a careful examination of a machine or vehicle, with repairs where needed",
+              "examples": [
+                "The aircraft is grounded for a full overhaul."
+              ]
+            }
+          ],
+          "usage": "Overhaul suggests a thorough, large-scale change, stronger than reform or improvement. The noun is stressed on the first syllable (/ˈəʊvəhɔːl/), the verb on the last (/ˌəʊvəˈhɔːl/).",
+          "family": []
         },
         {
           "word": "autonomous vehicle",
@@ -1496,6 +4074,33 @@
           "synonyms": [
             "self-driving car",
             "driverless vehicle"
+          ],
+          "ipa": {
+            "uk": "/ɔːˌtɒnəməs ˈviːəkl/",
+            "us": "/ɔːˌtɑːnəməs ˈviːəkl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "autonomous vehicles on + roads/streets",
+              "example": "Several cities are testing autonomous vehicles on public roads."
+            }
+          ],
+          "extraExamples": [
+            "Autonomous vehicles may put millions of professional drivers out of work.",
+            "Insurance companies are unsure who should be responsible when an autonomous vehicle crashes."
+          ],
+          "senses": [],
+          "usage": "Autonomous vehicle is the formal, technical term; self-driving car and driverless car are more common in everyday and journalistic writing. 'Autonomous' alone also means independent or self-governing.",
+          "family": [
+            {
+              "word": "autonomy",
+              "pos": "noun"
+            },
+            {
+              "word": "autonomous",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1513,6 +4118,31 @@
           "synonyms": [
             "social costs",
             "hidden costs"
+          ],
+          "ipa": {
+            "uk": "/ˌneɡətɪv ˌekstɜːˈnælətiz/",
+            "us": "/ˌneɡətɪv ˌekstɜːrˈnælətiz/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "forms": "singular: negative externality",
+          "patterns": [
+            {
+              "pattern": "negative externalities of something",
+              "example": "The negative externalities of air travel include noise and climate change."
+            }
+          ],
+          "extraExamples": [
+            "Taxes on sugary drinks are designed to reduce negative externalities such as higher healthcare costs.",
+            "Markets fail when prices ignore negative externalities like pollution."
+          ],
+          "senses": [],
+          "usage": "Negative externalities is a term from economics; in general writing, 'social costs' or 'side effects on others' are simpler. The opposite is positive externalities, such as the benefits of education to society.",
+          "family": [
+            {
+              "word": "external",
+              "pos": "adjective"
+            }
           ]
         }
       ]
@@ -1525,7 +4155,7 @@
       "words": [
         {
           "word": "conduct research",
-          "pos": "phrase",
+          "pos": "verb phrase",
           "stage": 1,
           "definition": "to plan and carry out a scientific study",
           "uz": "tadqiqot o'tkazmoq",
@@ -1538,6 +4168,38 @@
           "synonyms": [
             "carry out research",
             "undertake research"
+          ],
+          "ipa": {
+            "uk": "/kənˌdʌkt rɪˈsɜːtʃ/",
+            "us": "/kənˌdʌkt rɪˈsɜːrtʃ/"
+          },
+          "level": "B2",
+          "forms": "conducts research, conducting research, conducted research",
+          "patterns": [
+            {
+              "pattern": "conduct research into/on something",
+              "example": "The team is conducting research on how sleep affects memory."
+            },
+            {
+              "pattern": "conduct research among somebody",
+              "example": "Sociologists conducted research among factory workers in three different cities."
+            }
+          ],
+          "extraExamples": [
+            "Scientists must obtain ethical approval before they conduct research involving human subjects.",
+            "Few companies are willing to conduct research that will not produce profits for many years."
+          ],
+          "senses": [],
+          "usage": "Conduct research is more formal than do research, and carry out research is a close equivalent. Research is uncountable, so say 'conduct research' or 'conduct a study', not 'conduct a research' or 'researches'.",
+          "family": [
+            {
+              "word": "researcher",
+              "pos": "noun"
+            },
+            {
+              "word": "research",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1555,6 +4217,41 @@
           "synonyms": [
             "financing",
             "investment"
+          ],
+          "ipa": {
+            "uk": "/ˈfʌndɪŋ/",
+            "us": "/ˈfʌndɪŋ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "funding for something",
+              "example": "The charity has received funding for a five-year study of childhood asthma."
+            },
+            {
+              "pattern": "funding from somebody",
+              "example": "Most of the project's funding comes from private donors."
+            }
+          ],
+          "extraExamples": [
+            "Cuts in public funding have forced some laboratories to close.",
+            "Universities increasingly rely on industry funding, which may affect their independence."
+          ],
+          "senses": [],
+          "usage": "Funding is uncountable, so say 'more funding', not 'more fundings'. Use 'funding for' the purpose and 'funding from' the source; investment usually implies an expectation of profit.",
+          "family": [
+            {
+              "word": "fund",
+              "pos": "verb"
+            },
+            {
+              "word": "fund",
+              "pos": "noun"
+            },
+            {
+              "word": "underfunded",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1572,6 +4269,29 @@
           "synonyms": [
             "animal experimentation",
             "vivisection"
+          ],
+          "ipa": {
+            "uk": "/ˌænɪml ˈtestɪŋ/",
+            "us": "/ˌænɪml ˈtestɪŋ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "animal testing for/of something",
+              "example": "The European Union banned animal testing for cosmetics in 2013."
+            }
+          ],
+          "extraExamples": [
+            "Supporters of animal testing say it has been essential for developing vaccines.",
+            "Many consumers now look for products that are labelled as free from animal testing."
+          ],
+          "senses": [],
+          "usage": "Animal testing is uncountable and is the usual neutral term; animal experimentation is more formal. Vivisection strictly means operating on living animals and is used mainly by opponents, so it is not neutral.",
+          "family": [
+            {
+              "word": "test",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1588,6 +4308,33 @@
           "example": "Some people argue that the money spent on space exploration should be used to solve problems on Earth.",
           "synonyms": [
             "space research"
+          ],
+          "ipa": {
+            "uk": "/ˌspeɪs ˌekspləˈreɪʃn/",
+            "us": "/ˌspeɪs ˌekspləˈreɪʃn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "spending on space exploration",
+              "example": "Government spending on space exploration has risen as private companies enter the market."
+            }
+          ],
+          "extraExamples": [
+            "Space exploration has produced technologies we use every day, such as satellite navigation.",
+            "International cooperation in space exploration can build trust between rival nations."
+          ],
+          "senses": [],
+          "usage": "Space exploration is uncountable and refers to travelling to and investigating space; space research is broader and includes work done on Earth. Do not add 'the' in general statements: 'Space exploration is expensive.'",
+          "family": [
+            {
+              "word": "explore",
+              "pos": "verb"
+            },
+            {
+              "word": "explorer",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1605,6 +4352,34 @@
           "synonyms": [
             "medical progress",
             "medical innovations"
+          ],
+          "ipa": {
+            "uk": "/ˌmedɪkl ədˈvɑːnsɪz/",
+            "us": "/ˌmedɪkl ədˈvænsɪz/"
+          },
+          "level": "B2",
+          "forms": "singular: medical advance",
+          "patterns": [
+            {
+              "pattern": "medical advances in something",
+              "example": "Medical advances in cancer treatment have greatly improved survival rates."
+            }
+          ],
+          "extraExamples": [
+            "Medical advances have created new ethical dilemmas about how long to keep patients alive.",
+            "Not everyone benefits equally from medical advances, as new drugs are often very expensive."
+          ],
+          "senses": [],
+          "usage": "Advances is used here as a countable noun meaning steps forward; use 'advances in' a field, not 'advances of'. Medical progress is uncountable and refers to the overall improvement.",
+          "family": [
+            {
+              "word": "advance",
+              "pos": "verb"
+            },
+            {
+              "word": "advanced",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1620,8 +4395,50 @@
           ],
           "example": "Genetic engineering raises serious ethical questions about how far humans should alter nature.",
           "synonyms": [
-            "moral",
-            "principled"
+            "moral"
+          ],
+          "ipa": {
+            "uk": "/ˈeθɪkl/",
+            "us": "/ˈeθɪkl/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "ethical + noun",
+              "example": "Cloning raises difficult ethical issues for scientists and lawmakers."
+            },
+            {
+              "pattern": "on ethical grounds",
+              "example": "Some doctors refuse to take part in the procedure on ethical grounds."
+            }
+          ],
+          "extraExamples": [
+            "Every research project involving patients must be checked by an ethical committee.",
+            "The use of artificial intelligence in hiring creates new ethical challenges."
+          ],
+          "senses": [
+            {
+              "definition": "morally right or acceptable; treating people, animals and the environment fairly",
+              "examples": [
+                "Is it ethical to keep large animals in zoos?",
+                "More investors want their money to go to ethical companies."
+              ]
+            }
+          ],
+          "usage": "Ethical in its main meaning is neutral (ethical questions can have any answer); in its second meaning it is positive and means morally acceptable. The opposite of the second meaning is unethical; ethics (plural) is the study of right and wrong.",
+          "family": [
+            {
+              "word": "ethics",
+              "pos": "noun"
+            },
+            {
+              "word": "ethically",
+              "pos": "adverb"
+            },
+            {
+              "word": "unethical",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1639,6 +4456,38 @@
           "synonyms": [
             "real-world uses",
             "practical uses"
+          ],
+          "ipa": {
+            "uk": "/ˌpræktɪkl ˌæplɪˈkeɪʃnz/",
+            "us": "/ˌpræktɪkl ˌæplɪˈkeɪʃnz/"
+          },
+          "level": "B2",
+          "forms": "singular: practical application",
+          "patterns": [
+            {
+              "pattern": "practical applications of something",
+              "example": "The practical applications of the new material include lighter car bodies and stronger bridges."
+            },
+            {
+              "pattern": "practical applications in something",
+              "example": "Laser technology has practical applications in medicine, industry and communications."
+            }
+          ],
+          "extraExamples": [
+            "Some of the most useful inventions came from studies with no obvious practical applications.",
+            "Students learn the theory first and then its practical applications in the laboratory."
+          ],
+          "senses": [],
+          "usage": "Application here means a practical use, not a computer program or a formal request for a job. Use 'applications of' a discovery and 'applications in' a field.",
+          "family": [
+            {
+              "word": "apply",
+              "pos": "verb"
+            },
+            {
+              "word": "applied",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1656,6 +4505,37 @@
           "synonyms": [
             "observational",
             "experimental"
+          ],
+          "ipa": {
+            "uk": "/ɪmˈpɪrɪkl/",
+            "us": "/ɪmˈpɪrɪkl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "empirical + noun",
+              "example": "The theory has not yet been tested with empirical data."
+            },
+            {
+              "pattern": "empirical evidence for/of something",
+              "example": "There is strong empirical evidence for the link between smoking and heart disease."
+            }
+          ],
+          "extraExamples": [
+            "Economics has become more empirical as large data sets have become available.",
+            "The author's claims are interesting but lack empirical support."
+          ],
+          "senses": [],
+          "usage": "Empirical is a key academic word and is mainly used before nouns such as evidence, research, data and study. It contrasts with theoretical; do not confuse it with 'imperial', which relates to an empire.",
+          "family": [
+            {
+              "word": "empirically",
+              "pos": "adverb"
+            },
+            {
+              "word": "empiricism",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1673,6 +4553,41 @@
           "synonyms": [
             "expert evaluation",
             "refereeing"
+          ],
+          "ipa": {
+            "uk": "/ˌpɪə rɪˈvjuː/",
+            "us": "/ˌpɪr rɪˈvjuː/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "undergo peer review",
+              "example": "Every article in the journal must undergo peer review by two independent experts."
+            }
+          ],
+          "extraExamples": [
+            "Peer review helps to catch errors, but it cannot detect every case of fraud.",
+            "The study was released online before peer review, so its conclusions should be treated with caution."
+          ],
+          "senses": [
+            {
+              "definition": "to examine another scientist's work as an expert before it is published",
+              "pos": "verb",
+              "examples": [
+                "The paper was peer-reviewed by specialists in climate science."
+              ]
+            }
+          ],
+          "usage": "Peer review is uncountable as a noun; the adjective peer-reviewed (with a hyphen) describes journals and articles that have passed this check. In everyday contexts, 'peer' means a person of the same age or status.",
+          "family": [
+            {
+              "word": "peer-reviewed",
+              "pos": "adjective"
+            },
+            {
+              "word": "reviewer",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1690,6 +4605,54 @@
           "synonyms": [
             "reproduce",
             "repeat"
+          ],
+          "ipa": {
+            "uk": "/ˈreplɪkeɪt/",
+            "us": "/ˈreplɪkeɪt/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "forms": "replicates, replicating, replicated",
+          "patterns": [
+            {
+              "pattern": "replicate something",
+              "example": "Other laboratories have so far failed to replicate the experiment."
+            },
+            {
+              "pattern": "be replicated in/by something",
+              "example": "The results were replicated in a much larger study."
+            }
+          ],
+          "extraExamples": [
+            "Many famous psychology findings could not be replicated when researchers tested them again.",
+            "It is important to describe methods clearly so that others can replicate the work."
+          ],
+          "senses": [
+            {
+              "definition": "to copy something exactly, or to repeat a success in another place",
+              "examples": [
+                "Other cities have tried to replicate the success of the bike-sharing scheme.",
+                "The software replicates the sound of a real piano."
+              ]
+            },
+            {
+              "definition": "(in biology) to make an exact copy of itself",
+              "label": "technical",
+              "examples": [
+                "Viruses can only replicate inside living cells."
+              ]
+            }
+          ],
+          "usage": "In science, replicate means repeating a study to see whether the same results appear; reproduce is often used in the same way. Outside science, replicate means to copy and is more formal than copy.",
+          "family": [
+            {
+              "word": "replication",
+              "pos": "noun"
+            },
+            {
+              "word": "replica",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1707,14 +4670,41 @@
           "synonyms": [
             "basic research",
             "pure research"
+          ],
+          "ipa": {
+            "uk": "/ˌfʌndəˌmentl rɪˈsɜːtʃ/",
+            "us": "/ˌfʌndəˌmentl rɪˈsɜːrtʃ/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "fundamental research in + field",
+              "example": "Fundamental research in physics led to the development of the laser."
+            }
+          ],
+          "extraExamples": [
+            "Private companies rarely pay for fundamental research because the profits are uncertain.",
+            "Cuts to fundamental research may slow down innovation for decades."
+          ],
+          "senses": [],
+          "usage": "Fundamental research means the same as basic or pure research and contrasts with applied research, which aims to solve a practical problem. Like research, it is uncountable.",
+          "family": [
+            {
+              "word": "fundamentally",
+              "pos": "adverb"
+            },
+            {
+              "word": "fundamentals",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "vested interests",
           "pos": "noun phrase",
           "stage": 2,
-          "definition": "a strong personal, often financial, reason for wanting a particular result",
-          "uz": "shaxsiy (moddiy) manfaatdorlik",
+          "definition": "people or groups who have a strong, often financial, reason for wanting a situation to stay the same or to develop in a particular way",
+          "uz": "manfaatdor guruhlar (shaxsiy, ko'pincha moddiy manfaati bor kuchlar)",
           "collocations": [
             "powerful vested interests",
             "have a vested interest in",
@@ -1722,9 +4712,35 @@
           ],
           "example": "Research funded by tobacco companies may be influenced by powerful vested interests.",
           "synonyms": [
-            "self-interest",
-            "ulterior motives"
-          ]
+            "interest groups",
+            "lobbies"
+          ],
+          "ipa": {
+            "uk": "/ˌvestɪd ˈɪntrəsts/",
+            "us": "/ˌvestɪd ˈɪntrəsts/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "opposition from vested interests",
+              "example": "Attempts to reform the energy market have met fierce opposition from vested interests."
+            }
+          ],
+          "extraExamples": [
+            "Independent regulators are needed to stop vested interests from shaping public health policy.",
+            "Vested interests in the oil industry have long resisted stricter climate laws."
+          ],
+          "senses": [
+            {
+              "definition": "a vested interest (in something): a personal reason, often financial, for wanting something to happen",
+              "examples": [
+                "Drug companies have a vested interest in proving that their medicines work.",
+                "As a landlord, he has a vested interest in keeping rents high."
+              ]
+            }
+          ],
+          "usage": "The plural vested interests usually refers to powerful groups; the singular is used in the fixed phrase 'have a vested interest in (doing) something'. Both suggest that judgement may be biased by self-interest.",
+          "family": []
         },
         {
           "word": "hypothesis",
@@ -1741,6 +4757,38 @@
           "synonyms": [
             "theory",
             "proposition"
+          ],
+          "ipa": {
+            "uk": "/haɪˈpɒθəsɪs/",
+            "us": "/haɪˈpɑːθəsɪs/"
+          },
+          "level": "C1",
+          "forms": "plural hypotheses",
+          "patterns": [
+            {
+              "pattern": "the hypothesis that…",
+              "example": "The data support the hypothesis that regular exercise slows mental decline."
+            },
+            {
+              "pattern": "a hypothesis about something",
+              "example": "Researchers proposed a new hypothesis about the origin of the virus."
+            }
+          ],
+          "extraExamples": [
+            "A good hypothesis must be possible to prove wrong.",
+            "Several competing hypotheses have been put forward to explain the extinction of the dinosaurs."
+          ],
+          "senses": [],
+          "usage": "A hypothesis is an idea that has not yet been tested; a theory is a well-supported explanation based on a large amount of evidence, so the two words are not identical in scientific writing. The plural is hypotheses (/haɪˈpɒθəsiːz/).",
+          "family": [
+            {
+              "word": "hypothetical",
+              "pos": "adjective"
+            },
+            {
+              "word": "hypothesise",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1758,6 +4806,33 @@
           "synonyms": [
             "pioneering",
             "innovative"
+          ],
+          "ipa": {
+            "uk": "/ˈɡraʊndbreɪkɪŋ/",
+            "us": "/ˈɡraʊndbreɪkɪŋ/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "groundbreaking + noun",
+              "example": "The team won the prize for its groundbreaking work on gene editing."
+            },
+            {
+              "pattern": "be groundbreaking",
+              "example": "At the time, the idea that continents move was truly groundbreaking."
+            }
+          ],
+          "extraExamples": [
+            "The groundbreaking study changed how doctors treat heart attacks.",
+            "Her groundbreaking novel was the first to describe life in the new industrial cities."
+          ],
+          "senses": [],
+          "usage": "Groundbreaking is always positive and is used for research, discoveries and works of art; pioneering is very close. It is also written ground-breaking in British English.",
+          "family": [
+            {
+              "word": "break new ground",
+              "pos": "phrase"
+            }
           ]
         },
         {
@@ -1775,6 +4850,33 @@
           "synonyms": [
             "concrete benefits",
             "real gains"
+          ],
+          "ipa": {
+            "uk": "/ˌtændʒəbl ˈbenɪfɪts/",
+            "us": "/ˌtændʒəbl ˈbenɪfɪts/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "tangible benefits for/to somebody",
+              "example": "The new clinic has brought tangible benefits to patients in the area."
+            }
+          ],
+          "extraExamples": [
+            "Investment in early education produces tangible benefits, such as higher employment later in life.",
+            "Voters want to see tangible benefits from the money spent on infrastructure."
+          ],
+          "senses": [],
+          "usage": "Tangible literally means able to be touched, so tangible benefits are real and measurable rather than theoretical. The opposite is intangible benefits, such as improved confidence or reputation.",
+          "family": [
+            {
+              "word": "tangible",
+              "pos": "adjective"
+            },
+            {
+              "word": "intangible",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1792,6 +4894,33 @@
           "synonyms": [
             "unintended consequences",
             "side effects"
+          ],
+          "ipa": {
+            "uk": "/ˌʌnfɔːˌsiːn ˈkɒnsɪkwənsɪz/",
+            "us": "/ˌʌnfɔːrˌsiːn ˈkɑːnsəkwensɪz/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "unforeseen consequences for somebody/something",
+              "example": "The new law had unforeseen consequences for small businesses."
+            }
+          ],
+          "extraExamples": [
+            "Introducing foreign species to control pests has often produced unforeseen consequences.",
+            "Policymakers should test new ideas on a small scale to reduce the risk of unforeseen consequences."
+          ],
+          "senses": [],
+          "usage": "Unforeseen means not predicted, while unintended means not wanted or planned; the two phrases overlap but are not identical. Note the spelling: unforeseen, from foresee.",
+          "family": [
+            {
+              "word": "foresee",
+              "pos": "verb"
+            },
+            {
+              "word": "foreseeable",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1809,6 +4938,39 @@
           "synonyms": [
             "confirm",
             "substantiate"
+          ],
+          "ipa": {
+            "uk": "/kəˈrɒbəreɪt/",
+            "us": "/kəˈrɑːbəreɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "corroborates, corroborating, corroborated",
+          "patterns": [
+            {
+              "pattern": "corroborate something",
+              "example": "Satellite images corroborate reports that the glacier is shrinking rapidly."
+            },
+            {
+              "pattern": "be corroborated by something",
+              "example": "The witness's account was corroborated by video footage."
+            }
+          ],
+          "extraExamples": [
+            "There is no independent evidence to corroborate the company's claims.",
+            "Later excavations corroborated the theory that the city was destroyed by fire."
+          ],
+          "senses": [],
+          "usage": "Corroborate is formal and means to support a claim with additional, independent evidence; confirm is the general word. It is common in legal, scientific and historical writing.",
+          "family": [
+            {
+              "word": "corroboration",
+              "pos": "noun"
+            },
+            {
+              "word": "corroborative",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1818,7 +4980,7 @@
           "definition": "the effort to discover and understand more about the world",
           "uz": "bilimga intilish",
           "collocations": [
-            "the pursuit of knowledge",
+            "a lifelong pursuit of knowledge",
             "the pursuit of knowledge for its own sake",
             "dedicated to the pursuit of knowledge"
           ],
@@ -1826,23 +4988,79 @@
           "synonyms": [
             "quest for knowledge",
             "intellectual curiosity"
+          ],
+          "ipa": {
+            "uk": "/pəˌsjuːt əv ˈnɒlɪdʒ/",
+            "us": "/pərˌsuːt əv ˈnɑːlɪdʒ/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "in the pursuit of knowledge",
+              "example": "Early explorers risked their lives in the pursuit of knowledge."
+            }
+          ],
+          "extraExamples": [
+            "Universities were originally founded to support the pursuit of knowledge.",
+            "Some argue that the pursuit of knowledge should be limited when it threatens human safety."
+          ],
+          "senses": [],
+          "usage": "Pursuit of knowledge is a formal phrase, often used with 'the' and 'for its own sake' to describe learning without a practical aim. Pursuit is also used in 'the pursuit of happiness/profit/excellence'.",
+          "family": [
+            {
+              "word": "pursue",
+              "pos": "verb"
+            }
           ]
         },
         {
           "word": "tamper with",
           "pos": "phrasal verb",
           "stage": 3,
-          "definition": "to interfere with something in a way that may damage it",
+          "definition": "to make changes to something that you should not change, often in order to damage it or without permission",
           "uz": "(zararli tarzda) aralashmoq, buzmoq",
           "collocations": [
             "tamper with nature",
-            "tamper with genes",
-            "should not tamper with"
+            "tamper with evidence",
+            "tamper with genes"
           ],
           "example": "Opponents of genetic engineering argue that scientists should not tamper with nature.",
           "synonyms": [
             "interfere with",
             "meddle with"
+          ],
+          "ipa": {
+            "uk": "/ˈtæmpə wɪð/",
+            "us": "/ˈtæmpər wɪð/"
+          },
+          "level": "C2",
+          "forms": "tampers with, tampering with, tampered with",
+          "patterns": [
+            {
+              "pattern": "tamper with something",
+              "example": "Someone had tampered with the brakes of the car."
+            },
+            {
+              "pattern": "be tampered with",
+              "example": "The seal shows whether the medicine has been tampered with."
+            }
+          ],
+          "extraExamples": [
+            "Researchers who tamper with their data can damage public trust in science.",
+            "Critics fear that tampering with the human genome could have dangerous effects."
+          ],
+          "senses": [],
+          "usage": "Tamper with is always negative and suggests secret or dishonest interference; interfere with and meddle with are close, but meddle is more informal. Always use 'with': do not say 'tamper something'.",
+          "family": [
+            {
+              "word": "tamper-proof",
+              "pos": "adjective"
+            },
+            {
+              "word": "tampering",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1860,6 +5078,30 @@
           "synonyms": [
             "chance",
             "happy accident"
+          ],
+          "ipa": {
+            "uk": "/ˌserənˈdɪpəti/",
+            "us": "/ˌserənˈdɪpəti/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "by serendipity",
+              "example": "The drug's effect on hair growth was discovered by serendipity."
+            }
+          ],
+          "extraExamples": [
+            "Scientific progress depends on careful planning, but serendipity also plays a part.",
+            "Open-plan laboratories are meant to encourage serendipity, as researchers meet by chance."
+          ],
+          "senses": [],
+          "usage": "Serendipity refers to a lucky, unplanned discovery or meeting, so it is more specific than luck or chance. It is uncountable and has a positive meaning.",
+          "family": [
+            {
+              "word": "serendipitous",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1877,6 +5119,30 @@
           "synonyms": [
             "spread",
             "circulation"
+          ],
+          "ipa": {
+            "uk": "/dɪˌsemɪˈneɪʃn/",
+            "us": "/dɪˌsemɪˈneɪʃn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "the dissemination of something",
+              "example": "The dissemination of medical advice through social media has both benefits and risks."
+            }
+          ],
+          "extraExamples": [
+            "Open-access journals allow faster dissemination of scientific results.",
+            "Libraries have played a central role in the dissemination of knowledge for centuries."
+          ],
+          "senses": [],
+          "usage": "Dissemination is formal and is used for information, knowledge and research findings; spread is the everyday word. The verb is disseminate.",
+          "family": [
+            {
+              "word": "disseminate",
+              "pos": "verb"
+            }
           ]
         }
       ]

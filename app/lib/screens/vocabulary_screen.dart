@@ -813,7 +813,7 @@ class WordDetailScreen extends StatelessWidget {
 }
 
 /// Pattern that finds [word] (or an inflected form) inside a sentence.
-RegExp _wordPattern(String word) {
+String _wordPatternSource(String word) {
   String stem(String p) {
     if (p.length > 6) return p.substring(0, p.length - 2);
     if (p.length > 4 && (p.endsWith('e') || p.endsWith('y'))) {
@@ -827,14 +827,40 @@ RegExp _wordPattern(String word) {
       .split(RegExp(r'[\s-]+'))
       .where((p) => p.isNotEmpty)
       .map((p) => '${RegExp.escape(stem(p))}\\w*');
-  return RegExp('\\b${parts.join(r'[\s-]+')}', caseSensitive: false);
+  return '\\b${parts.join(r'[\s-]+')}';
 }
 
-/// Splits [text] into spans with every match of [word] in [bold].
-List<TextSpan> _emphasise(String text, String word, TextStyle bold) {
+/// The headword and its listed forms, e.g. "fall", "fell", "fallen".
+List<String> _formsOf(Word w) {
+  final forms = [w.word];
+  for (final part in (w.forms ?? '').split(RegExp('[,;]'))) {
+    final f = part
+        .replaceFirst(RegExp(r'^[^:]*:'), '') // "plural: criteria"
+        .replaceAll(RegExp(r'\(.*?\)'), '')
+        .trim();
+    if (f.isNotEmpty && f.split(' ').length <= 6) forms.add(f);
+  }
+  return forms;
+}
+
+final _patterns = <String, RegExp>{};
+
+RegExp _patternFor(Word w) => _patterns.putIfAbsent(
+  w.key,
+  () => RegExp(
+    (_formsOf(w)..sort((a, b) => b.length.compareTo(a.length)))
+        .map(_wordPatternSource)
+        .join('|'),
+    caseSensitive: false,
+  ),
+);
+
+/// Splits [text] into spans with every form of [word] in [bold].
+List<TextSpan> _emphasise(String text, Word word, TextStyle bold) {
   final spans = <TextSpan>[];
   var pos = 0;
-  for (final m in _wordPattern(word).allMatches(text)) {
+  for (final m in _patternFor(word).allMatches(text)) {
+    if (m.start < pos || m.end == m.start) continue;
     if (m.start > pos) spans.add(TextSpan(text: text.substring(pos, m.start)));
     spans.add(TextSpan(text: m.group(0), style: bold));
     pos = m.end;
@@ -916,11 +942,153 @@ class WordDetails extends StatelessWidget {
     );
 
     final stage = Stage.fromNumber(word.stage);
+    final muted = scheme.onSurfaceVariant;
+    final hasSenses = word.senses.isNotEmpty;
+
+    // An example sentence with the word in bold.
+    Widget exampleText(String text, {TextStyle? style}) => Text.rich(
+      TextSpan(children: _emphasise(text, word, bold)),
+      style: (style ?? theme.textTheme.bodyMedium)?.copyWith(
+        fontStyle: FontStyle.italic,
+        height: 1.5,
+      ),
+    );
+
+    // A bulleted line, like the example list of a learner's dictionary.
+    Widget bullet(Widget child) => Padding(
+      padding: const EdgeInsets.only(top: 6),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Padding(
+            padding: const EdgeInsets.only(top: 8, right: 10),
+            child: Container(
+              width: 6,
+              height: 6,
+              decoration: const BoxDecoration(
+                color: AppColors.accent,
+                shape: BoxShape.circle,
+              ),
+            ),
+          ),
+          Expanded(child: child),
+        ],
+      ),
+    );
+
+    Widget number(int n) => Container(
+      width: 26,
+      height: 26,
+      margin: const EdgeInsets.only(right: 10, top: 1),
+      alignment: Alignment.center,
+      decoration: const BoxDecoration(
+        color: AppColors.accent,
+        shape: BoxShape.circle,
+      ),
+      child: Text(
+        '$n',
+        style: theme.textTheme.labelLarge?.copyWith(
+          color: Colors.white,
+          fontWeight: FontWeight.w800,
+        ),
+      ),
+    );
+
+    // Main meaning: definition, grammar patterns and examples.
+    final mainMeaning = Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (hasSenses) number(1),
+            Expanded(
+              child: Text.rich(
+                TextSpan(children: [
+                  if (word.level != null)
+                    WidgetSpan(
+                      alignment: PlaceholderAlignment.middle,
+                      child: Padding(
+                        padding: const EdgeInsets.only(right: 8),
+                        child: LevelBadge(word.level!),
+                      ),
+                    ),
+                  if (word.register != null)
+                    TextSpan(
+                      text: '${word.register!.toUpperCase()}  ',
+                      style: theme.textTheme.labelMedium?.copyWith(
+                        color: muted,
+                        letterSpacing: 0.8,
+                      ),
+                    ),
+                  TextSpan(text: word.definition),
+                ]),
+                style: theme.textTheme.bodyLarge?.copyWith(height: 1.5),
+              ),
+            ),
+          ],
+        ),
+        if (word.synonyms.isNotEmpty && !_compact)
+          Padding(
+            padding: EdgeInsets.only(top: 8, left: hasSenses ? 36 : 0),
+            child: Text.rich(
+              TextSpan(children: [
+                TextSpan(
+                  text: 'SYNONYM${word.synonyms.length > 1 ? 'S' : ''}  ',
+                  style: theme.textTheme.labelSmall?.copyWith(
+                    color: muted,
+                    letterSpacing: 0.8,
+                  ),
+                ),
+                TextSpan(
+                  text: word.synonyms.join(', '),
+                  style: const TextStyle(
+                    color: Color(0xFF2F6FB0),
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ]),
+              style: theme.textTheme.bodyMedium,
+            ),
+          ),
+        Padding(
+          padding: EdgeInsets.only(left: hasSenses ? 36 : 0, top: 4),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final p in _compact ? word.patterns.take(1) : word.patterns)
+                bullet(
+                  Text.rich(
+                    TextSpan(children: [
+                      TextSpan(
+                        text: '${p.pattern}  ',
+                        style: const TextStyle(fontWeight: FontWeight.w800),
+                      ),
+                      ..._emphasise(p.example, word, bold).map(
+                        (t) => TextSpan(
+                          text: t.text,
+                          style: (t.style ?? const TextStyle()).copyWith(
+                            fontStyle: FontStyle.italic,
+                          ),
+                        ),
+                      ),
+                    ]),
+                    style: theme.textTheme.bodyMedium?.copyWith(height: 1.5),
+                  ),
+                ),
+              bullet(exampleText(word.example)),
+              if (!_compact)
+                for (final e in word.extraExamples) bullet(exampleText(e)),
+            ],
+          ),
+        ),
+      ],
+    );
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (_compact)
+        if (_compact) ...[
           Wrap(
             spacing: 8,
             runSpacing: 6,
@@ -929,16 +1097,35 @@ class WordDetails extends StatelessWidget {
               Text(word.word, style: theme.textTheme.headlineSmall),
               Tag(word.pos),
             ],
-          )
-        else
-          _WordHero(word: word, stage: stage),
-        label('Definition', Icons.menu_book_rounded),
-        block(
-          Text(
-            word.definition,
-            style: theme.textTheme.bodyLarge?.copyWith(height: 1.5),
           ),
+          if (word.ipaUk != null) ...[
+            const SizedBox(height: 4),
+            Pronunciation(word: word),
+          ],
+        ] else
+          _WordHero(word: word, stage: stage),
+        label(
+          hasSenses ? 'Meanings' : 'Meaning',
+          Icons.menu_book_rounded,
         ),
+        block(mainMeaning),
+        if (hasSenses) ...[
+          const SizedBox(height: 10),
+          for (var i = 0; i < word.senses.length; i++) ...[
+            block(
+              _SenseView(
+                sense: word.senses[i],
+                index: i + 2,
+                word: word,
+                compact: _compact,
+                number: number,
+                bullet: bullet,
+                exampleText: exampleText,
+              ),
+            ),
+            const SizedBox(height: 10),
+          ],
+        ],
         if (word.collocations.isNotEmpty) ...[
           label('Collocations', Icons.link_rounded),
           Wrap(
@@ -948,7 +1135,7 @@ class WordDetails extends StatelessWidget {
               for (final c in word.collocations)
                 pill(
                   Text.rich(
-                    TextSpan(children: _emphasise(c, word.word, bold)),
+                    TextSpan(children: _emphasise(c, word, bold)),
                     style: theme.textTheme.bodyMedium,
                   ),
                   bg: scheme.surface,
@@ -956,34 +1143,17 @@ class WordDetails extends StatelessWidget {
             ],
           ),
         ],
-        label('Example', Icons.format_quote_rounded),
-        block(
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                '“',
-                style: theme.textTheme.displaySmall?.copyWith(
-                  color: AppColors.accent,
-                  height: 0.9,
-                  fontWeight: FontWeight.w800,
-                ),
-              ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: Text.rich(
-                  TextSpan(children: _emphasise(word.example, word.word, bold)),
-                  style: theme.textTheme.bodyLarge?.copyWith(
-                    fontStyle: FontStyle.italic,
-                    height: 1.5,
-                  ),
-                ),
-              ),
-            ],
+        if (word.usage != null) ...[
+          label('Which word when?', Icons.lightbulb_outline_rounded),
+          block(
+            Text(
+              word.usage!,
+              style: theme.textTheme.bodyMedium?.copyWith(height: 1.55),
+            ),
+            color: AppColors.lilac,
           ),
-          color: AppColors.accentSoft,
-        ),
-        if (word.synonyms.isNotEmpty) ...[
+        ],
+        if (_compact && word.synonyms.isNotEmpty) ...[
           label('Synonyms', Icons.swap_horiz_rounded),
           Wrap(
             spacing: 8,
@@ -992,6 +1162,61 @@ class WordDetails extends StatelessWidget {
               for (final s in word.synonyms)
                 Tag(s, background: AppColors.cool, color: AppColors.inkSoft),
             ],
+          ),
+        ],
+        if (!_compact && (word.forms != null || word.family.isNotEmpty)) ...[
+          label('Word forms & family', Icons.account_tree_outlined),
+          block(
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (word.forms != null)
+                  Text.rich(
+                    TextSpan(children: [
+                      TextSpan(
+                        text: 'FORMS  ',
+                        style: theme.textTheme.labelSmall?.copyWith(
+                          color: muted,
+                          letterSpacing: 0.8,
+                        ),
+                      ),
+                      TextSpan(text: word.forms),
+                    ]),
+                    style: theme.textTheme.bodyMedium,
+                  ),
+                if (word.forms != null && word.family.isNotEmpty)
+                  const SizedBox(height: 10),
+                if (word.family.isNotEmpty)
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      for (final f in word.family)
+                        pill(
+                          Text.rich(
+                            TextSpan(children: [
+                              TextSpan(
+                                text: f.word,
+                                style: const TextStyle(
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                              TextSpan(
+                                text: '  ${f.pos}',
+                                style: TextStyle(
+                                  color: muted,
+                                  fontStyle: FontStyle.italic,
+                                ),
+                              ),
+                            ]),
+                            style: theme.textTheme.bodyMedium,
+                          ),
+                          bg: scheme.surface,
+                        ),
+                    ],
+                  ),
+              ],
+            ),
           ),
         ],
         if (showDictionaries) ...[
@@ -1054,6 +1279,9 @@ class _WordHero extends StatelessWidget {
                 runSpacing: 6,
                 children: [
                   Tag(word.pos, color: AppColors.ink, background: glass),
+                  if (word.level != null) LevelBadge(word.level!),
+                  if (word.register != null)
+                    Tag(word.register!, color: AppColors.ink, background: glass),
                   Tag(
                     'Band ${stage.short}',
                     color: AppColors.ink,
@@ -1075,6 +1303,10 @@ class _WordHero extends StatelessWidget {
                   fontWeight: FontWeight.w800,
                 ),
               ),
+              if (word.ipaUk != null) ...[
+                const SizedBox(height: 6),
+                Pronunciation(word: word, onHero: true),
+              ],
               const SizedBox(height: 12),
               Container(
                 padding: const EdgeInsets.symmetric(
@@ -1112,6 +1344,158 @@ class _WordHero extends StatelessWidget {
           ),
         );
       },
+    );
+  }
+}
+
+/// Another meaning of a word: number, labels, definition and examples.
+class _SenseView extends StatelessWidget {
+  const _SenseView({
+    required this.sense,
+    required this.index,
+    required this.word,
+    required this.compact,
+    required this.number,
+    required this.bullet,
+    required this.exampleText,
+  });
+
+  final WordSense sense;
+  final int index;
+  final Word word;
+  final bool compact;
+  final Widget Function(int) number;
+  final Widget Function(Widget) bullet;
+  final Widget Function(String, {TextStyle? style}) exampleText;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final muted = theme.colorScheme.onSurfaceVariant;
+    final labels = [?sense.pos, ?sense.label];
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            number(index),
+            Expanded(
+              child: Text.rich(
+                TextSpan(children: [
+                  if (labels.isNotEmpty)
+                    TextSpan(
+                      text: '${labels.join(' · ').toUpperCase()}  ',
+                      style: theme.textTheme.labelMedium?.copyWith(
+                        color: muted,
+                        letterSpacing: 0.8,
+                      ),
+                    ),
+                  TextSpan(text: sense.definition),
+                ]),
+                style: theme.textTheme.bodyLarge?.copyWith(height: 1.5),
+              ),
+            ),
+          ],
+        ),
+        Padding(
+          padding: const EdgeInsets.only(left: 36, top: 4),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final e in compact ? sense.examples.take(1) : sense.examples)
+                bullet(exampleText(e)),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// CEFR level badge (B2, C1, C2), coloured like a learner's dictionary.
+class LevelBadge extends StatelessWidget {
+  const LevelBadge(this.level, {super.key});
+
+  final String level;
+
+  static Color colorOf(String level) => switch (level) {
+    'B1' => const Color(0xFF2F8F5B),
+    'B2' => const Color(0xFF2F6FB0),
+    'C1' => const Color(0xFF8E3FB0),
+    _ => const Color(0xFFB0307A),
+  };
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+      decoration: BoxDecoration(
+        color: colorOf(level),
+        borderRadius: BorderRadius.circular(5),
+      ),
+      child: Text(
+        level,
+        style: const TextStyle(
+          color: Colors.white,
+          fontSize: 12,
+          fontWeight: FontWeight.w800,
+          height: 1.2,
+        ),
+      ),
+    );
+  }
+}
+
+/// British and American pronunciation in IPA.
+class Pronunciation extends StatelessWidget {
+  const Pronunciation({super.key, required this.word, this.onHero = false});
+
+  final Word word;
+  final bool onHero;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    Widget one(String flag, String ipa, Color color) => Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Container(
+          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
+          decoration: BoxDecoration(
+            color: color.withValues(alpha: onHero ? 0.9 : 0.12),
+            borderRadius: BorderRadius.circular(5),
+          ),
+          child: Text(
+            flag,
+            style: TextStyle(
+              fontSize: 11,
+              fontWeight: FontWeight.w800,
+              color: onHero ? Colors.white : color,
+            ),
+          ),
+        ),
+        const SizedBox(width: 6),
+        Flexible(
+          child: Text(
+            ipa,
+            style: theme.textTheme.titleMedium?.copyWith(
+              fontWeight: FontWeight.w500,
+              color: onHero ? AppColors.ink : null,
+            ),
+          ),
+        ),
+      ],
+    );
+    return Wrap(
+      spacing: 16,
+      runSpacing: 4,
+      children: [
+        if (word.ipaUk != null)
+          one('UK', word.ipaUk!, const Color(0xFF2F4FA8)),
+        if (word.ipaUs != null && word.ipaUs != word.ipaUk)
+          one('US', word.ipaUs!, const Color(0xFFC2185B)),
+      ],
     );
   }
 }

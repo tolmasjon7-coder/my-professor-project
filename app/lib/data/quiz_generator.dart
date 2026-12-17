@@ -144,13 +144,51 @@ class QuizGenerator {
     }
   }
 
+  /// "Which meaning is used here?" for a word with several meanings: an
+  /// example of one meaning, with the word's meanings as options.
+  QuizItem? _meaningInContext(Word w) {
+    if (w.senses.isEmpty) return null;
+    final meanings = <(String, String)>[
+      (w.definition, w.example),
+      for (final s in w.senses)
+        if (s.examples.isNotEmpty) (s.definition, s.examples.first),
+    ];
+    if (meanings.length < 2) return null;
+    final pick = meanings[_rnd.nextInt(meanings.length)];
+    final options = {for (final m in meanings) m.$1}.take(4).toList();
+    // With only two meanings, add one from another word to make three.
+    if (options.length < 3) {
+      final other = (pool.where((o) => o.word != w.word && o.pos == w.pos)
+              .toList()
+            ..shuffle(_rnd))
+          .firstOrNull;
+      if (other != null) options.add(other.definition);
+    }
+    options.shuffle(_rnd);
+    return QuizItem(
+      w,
+      ExerciseItem(
+        prompt: 'Which meaning of “${w.word}” is used here?\n“${pick.$2}”',
+        options: options,
+        answer: pick.$1,
+        accept: [pick.$1],
+        explanation: '“${w.word}” has ${meanings.length} meanings:\n'
+            '${[for (var i = 0; i < meanings.length; i++) '${i + 1}. ${meanings[i].$1}'].join('\n')}',
+      ),
+    );
+  }
+
   /// Builds a quiz of up to [count] items from [words], mixing all drill
   /// types. Words listed first in [words] (e.g. words due for review) are
   /// preferred.
   List<QuizItem> build(List<Word> words, {int count = 12}) {
     final selected = words.take(count).toList();
     return [
-      for (var i = 0; i < selected.length; i++) _make(selected[i], i % 5),
+      for (var i = 0; i < selected.length; i++)
+        // Words with several meanings get a meaning-in-context question in
+        // place of a definition drill.
+        (i % 5 == 2 || i % 5 == 3 ? _meaningInContext(selected[i]) : null) ??
+            _make(selected[i], i % 5),
     ]..shuffle(_rnd);
   }
 }

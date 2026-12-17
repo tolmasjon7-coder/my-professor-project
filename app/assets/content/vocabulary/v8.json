@@ -22,6 +22,40 @@
           "synonyms": [
             "AI",
             "machine intelligence"
+          ],
+          "ipa": {
+            "uk": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+            "us": "/ˌɑːrtɪfɪʃl ɪnˈtelɪdʒəns/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "the use of artificial intelligence in something",
+              "example": "The use of artificial intelligence in medical imaging has made some scans faster to interpret."
+            }
+          ],
+          "extraExamples": [
+            "Artificial intelligence can now translate everyday conversations almost instantly.",
+            "Critics fear that decisions made by artificial intelligence are hard to challenge because nobody can fully explain them."
+          ],
+          "senses": [
+            {
+              "definition": "the branch of computer science that studies and builds systems able to perform tasks that normally require human intelligence",
+              "examples": [
+                "She is doing a doctorate in artificial intelligence at a technical university."
+              ]
+            }
+          ],
+          "usage": "Usually uncountable and often shortened to AI, which is acceptable in essays once the full term has been used. Do not write 'an artificial intelligence' when you mean the technology in general; say 'AI tools' or 'an AI system' for a single program.",
+          "family": [
+            {
+              "word": "artificially",
+              "pos": "adverb"
+            },
+            {
+              "word": "intelligent",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -40,6 +74,33 @@
           "synonyms": [
             "computer literacy",
             "digital competence"
+          ],
+          "ipa": {
+            "uk": "/ˌdɪdʒɪtl ˈlɪtərəsi/",
+            "us": "/ˌdɪdʒɪtl ˈlɪtərəsi/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "digital literacy among somebody",
+              "example": "Low levels of digital literacy among older adults make online-only public services hard for them to use."
+            }
+          ],
+          "extraExamples": [
+            "Digital literacy now matters as much as traditional reading and writing for finding work.",
+            "Libraries in many towns run free courses to improve digital literacy among unemployed adults."
+          ],
+          "senses": [],
+          "usage": "Digital literacy is broader than computer literacy: it includes judging whether online information is reliable and behaving safely online, not just knowing how to operate a device. It is uncountable, so do not say 'a digital literacy'.",
+          "family": [
+            {
+              "word": "digitally literate",
+              "pos": "adjective phrase"
+            },
+            {
+              "word": "literate",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -57,7 +118,39 @@
           "example": "Banking apps have become so user-friendly that many older customers now manage their accounts on their phones.",
           "synonyms": [
             "easy to use",
-            "accessible"
+            "intuitive"
+          ],
+          "ipa": {
+            "uk": "/ˌjuːzə ˈfrendli/",
+            "us": "/ˌjuːzər ˈfrendli/"
+          },
+          "level": "B2",
+          "forms": "more user-friendly, most user-friendly",
+          "patterns": [
+            {
+              "pattern": "user-friendly + noun",
+              "example": "The council has launched a user-friendly website for reporting broken street lights."
+            },
+            {
+              "pattern": "make something more user-friendly",
+              "example": "Designers are trying to make ticket machines more user-friendly for tourists."
+            }
+          ],
+          "extraExamples": [
+            "Government forms should be user-friendly enough for people with limited reading skills to complete.",
+            "The latest version of the software is far more user-friendly than the original."
+          ],
+          "senses": [],
+          "usage": "Use user-friendly for machines, software, websites and systems that ordinary people can operate easily; for a place or service that people can reach or enter, use accessible instead. The hyphen is needed before a noun (a user-friendly app).",
+          "family": [
+            {
+              "word": "user",
+              "pos": "noun"
+            },
+            {
+              "word": "friendly",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -76,6 +169,33 @@
           "synonyms": [
             "online harassment",
             "online abuse"
+          ],
+          "ipa": {
+            "uk": "/ˈsaɪbəbʊliɪŋ/",
+            "us": "/ˈsaɪbərbʊliɪŋ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "be a victim of cyberbullying",
+              "example": "Teenagers who are victims of cyberbullying are more likely to miss school."
+            }
+          ],
+          "extraExamples": [
+            "Many schools now teach pupils how to report cyberbullying and block abusive accounts.",
+            "Anonymous accounts make cyberbullying harder to stop than face-to-face bullying."
+          ],
+          "senses": [],
+          "usage": "Cyberbullying usually refers to young people being targeted by peers; for abuse of adults online, writers often prefer online harassment or online abuse. The word is uncountable; the verb is cyberbully and the person is a cyberbully.",
+          "family": [
+            {
+              "word": "cyberbully",
+              "pos": "noun"
+            },
+            {
+              "word": "cyberbully",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -94,6 +214,38 @@
           "synonyms": [
             "technologically literate",
             "computer-literate"
+          ],
+          "ipa": {
+            "uk": "/ˌtek ˈsævi/",
+            "us": "/ˌtek ˈsævi/"
+          },
+          "level": "C1",
+          "register": "informal",
+          "patterns": [
+            {
+              "pattern": "tech-savvy + noun",
+              "example": "Banks are closing branches as their tech-savvy customers move to mobile apps."
+            },
+            {
+              "pattern": "be/become tech-savvy",
+              "example": "Older people are becoming increasingly tech-savvy, especially since video calls became common."
+            }
+          ],
+          "extraExamples": [
+            "Being tech-savvy does not automatically mean that young people can judge the reliability of what they read online.",
+            "The company hires tech-savvy graduates to manage its online sales."
+          ],
+          "senses": [],
+          "usage": "Tech-savvy is slightly informal; in a formal essay, technologically literate or digitally skilled is safer. Note that being tech-savvy is about practical skill with devices, which is not the same as digital literacy.",
+          "family": [
+            {
+              "word": "savvy",
+              "pos": "noun"
+            },
+            {
+              "word": "technology",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -112,6 +264,33 @@
           "synonyms": [
             "time-saving",
             "efficient"
+          ],
+          "ipa": {
+            "uk": "/ˈleɪbə seɪvɪŋ/",
+            "us": "/ˈleɪbər seɪvɪŋ/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "labour-saving + noun",
+              "example": "Labour-saving machinery allowed farms to produce more food with far fewer workers."
+            }
+          ],
+          "extraExamples": [
+            "Dishwashers and microwave ovens are typical labour-saving appliances found in modern kitchens.",
+            "Ironically, some labour-saving technologies have increased the amount of work people are expected to do."
+          ],
+          "senses": [],
+          "usage": "Labour-saving is used almost only before a noun (devices, appliances, technology). It focuses on reducing physical effort; time-saving focuses on reducing time. The American spelling is labor-saving.",
+          "family": [
+            {
+              "word": "labour",
+              "pos": "noun"
+            },
+            {
+              "word": "save",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -130,6 +309,27 @@
           "synonyms": [
             "online retail",
             "online shopping"
+          ],
+          "ipa": {
+            "uk": "/ˈiː kɒmɜːs/",
+            "us": "/ˈiː kɑːmɜːrs/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "E-commerce allows small producers in rural areas to sell their goods to customers worldwide.",
+            "The expansion of e-commerce has increased the number of delivery vans on city streets."
+          ],
+          "senses": [],
+          "usage": "E-commerce is uncountable and refers to the whole activity of trading online; for a single business use an online retailer or an e-commerce company. In general writing, online shopping is the everyday equivalent from the customer's point of view.",
+          "family": [
+            {
+              "word": "commerce",
+              "pos": "noun"
+            },
+            {
+              "word": "commercial",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -148,6 +348,27 @@
           "synonyms": [
             "computer crime",
             "online fraud"
+          ],
+          "ipa": {
+            "uk": "/ˈsaɪbəkraɪm/",
+            "us": "/ˈsaɪbərkraɪm/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Small businesses are often targeted by cybercrime because their security systems are weak.",
+            "Cybercrime costs the global economy enormous sums every year, although exact figures are hard to measure."
+          ],
+          "senses": [],
+          "usage": "Cybercrime is usually uncountable when it refers to the problem in general, but countable for individual offences (cybercrimes such as phishing). Online fraud is only one type of cybercrime, so it is a narrower term.",
+          "family": [
+            {
+              "word": "cybercriminal",
+              "pos": "noun"
+            },
+            {
+              "word": "crime",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -166,6 +387,31 @@
           "synonyms": [
             "technological progress",
             "innovation"
+          ],
+          "ipa": {
+            "uk": "/ˌteknəˌlɒdʒɪkl ədˈvɑːnsmənt/",
+            "us": "/ˌteknəˌlɑːdʒɪkl ədˈvænsmənt/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Technological advancement has transformed the way farmers monitor their crops.",
+            "Not everyone benefits equally from technological advancement, as some workers lose their jobs to machines."
+          ],
+          "senses": [],
+          "usage": "It can be uncountable (progress in general) or countable (technological advancements = particular new developments). Technological advances is equally common and slightly shorter; avoid repeating the phrase too often in one essay.",
+          "family": [
+            {
+              "word": "advance",
+              "pos": "verb"
+            },
+            {
+              "word": "advanced",
+              "pos": "adjective"
+            },
+            {
+              "word": "technological",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -178,12 +424,33 @@
             "strengthen cyber security",
             "cyber security threats",
             "invest in cyber security",
-            "a breach of cyber security"
+            "a cyber security breach"
           ],
           "example": "As more public services move online, strong cyber security has become a matter of national importance.",
           "synonyms": [
             "online security",
             "information security"
+          ],
+          "ipa": {
+            "uk": "/ˈsaɪbə sɪˌkjʊərəti/",
+            "us": "/ˈsaɪbər sɪˌkjʊrəti/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Hospitals have been urged to improve their cyber security after several attacks on patient records.",
+            "A shortage of trained cyber security specialists leaves many organisations exposed."
+          ],
+          "senses": [],
+          "usage": "The term is also written as one word, cybersecurity, which is now the most common spelling; be consistent within one text. It is uncountable, so say 'improve cyber security', not 'a cyber security'.",
+          "family": [
+            {
+              "word": "secure",
+              "pos": "adjective"
+            },
+            {
+              "word": "security",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -201,6 +468,23 @@
           "example": "Critics argue that planned obsolescence in smartphones generates huge quantities of electronic waste every year.",
           "synonyms": [
             "built-in obsolescence"
+          ],
+          "ipa": {
+            "uk": "/ˌplænd ˌɒbsəˈlesns/",
+            "us": "/ˌplænd ˌɑːbsəˈlesns/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Repair campaigners say that planned obsolescence forces families to replace appliances far too often.",
+            "Some governments have passed laws against planned obsolescence, requiring spare parts to remain available for several years."
+          ],
+          "senses": [],
+          "usage": "Use planned obsolescence for a deliberate business strategy; if products simply wear out or become old-fashioned with no intention behind it, say they become obsolete or outdated. It is uncountable.",
+          "family": [
+            {
+              "word": "obsolete",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -217,8 +501,33 @@
           ],
           "example": "End-to-end encryption ensures that messages can be read only by the sender and the recipient, not by the service provider.",
           "synonyms": [
-            "encoding",
-            "cryptography"
+            "encoding"
+          ],
+          "ipa": {
+            "uk": "/ɪnˈkrɪpʃn/",
+            "us": "/ɪnˈkrɪpʃn/"
+          },
+          "level": "C1",
+          "register": "technical",
+          "extraExamples": [
+            "Online banks rely on encryption to protect customers' passwords and card details.",
+            "Some politicians want access to encrypted messages, but experts warn that weakening encryption would help criminals too."
+          ],
+          "senses": [],
+          "usage": "Encryption is the process of putting data into code; decryption is turning it back into readable form. Cryptography is the wider science of codes, so it is not an exact synonym.",
+          "family": [
+            {
+              "word": "encrypt",
+              "pos": "verb"
+            },
+            {
+              "word": "encrypted",
+              "pos": "adjective"
+            },
+            {
+              "word": "decryption",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -237,6 +546,38 @@
           "synonyms": [
             "computerise",
             "digitalise"
+          ],
+          "ipa": {
+            "uk": "/ˈdɪdʒɪtaɪz/",
+            "us": "/ˈdɪdʒɪtaɪz/"
+          },
+          "level": "C1",
+          "forms": "digitises, digitising, digitised (US digitize)",
+          "patterns": [
+            {
+              "pattern": "digitise something",
+              "example": "The museum plans to digitise its entire photographic collection within five years."
+            },
+            {
+              "pattern": "be digitised",
+              "example": "Once medical records are digitised, they can be shared instantly between hospitals."
+            }
+          ],
+          "extraExamples": [
+            "Digitising old newspapers has given historians access to millions of pages that were previously hard to reach.",
+            "Many governments have digitised tax returns, so citizens no longer need to visit an office."
+          ],
+          "senses": [],
+          "usage": "Digitise means changing information from paper, film or sound into digital data. Digitalise is often used more broadly for transforming a whole business or service with digital technology, so the two are not always interchangeable.",
+          "family": [
+            {
+              "word": "digitisation",
+              "pos": "noun"
+            },
+            {
+              "word": "digital",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -255,6 +596,37 @@
           "synonyms": [
             "interlinked",
             "networked"
+          ],
+          "ipa": {
+            "uk": "/ˌɪntəkəˈnektɪd/",
+            "us": "/ˌɪntərkəˈnektɪd/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "interconnected + noun",
+              "example": "Climate change, poverty and migration are interconnected problems that cannot be solved separately."
+            },
+            {
+              "pattern": "be interconnected with something",
+              "example": "Local economies are now closely interconnected with global supply chains."
+            }
+          ],
+          "extraExamples": [
+            "Because financial markets are so interconnected, a crisis in one country quickly spreads to others.",
+            "The internet has created an interconnected community of researchers who share data across continents."
+          ],
+          "senses": [],
+          "usage": "Interconnected stresses that parts depend on each other, so a change in one affects the rest; connected alone only says there is a link. Interlinked is a close synonym and can be used to avoid repetition.",
+          "family": [
+            {
+              "word": "interconnect",
+              "pos": "verb"
+            },
+            {
+              "word": "interconnection",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -273,6 +645,55 @@
           "synonyms": [
             "user-friendly",
             "straightforward"
+          ],
+          "ipa": {
+            "uk": "/ɪnˈtjuːɪtɪv/",
+            "us": "/ɪnˈtuːɪtɪv/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "intuitive + noun",
+              "example": "An intuitive layout helps first-time visitors find information on the website quickly."
+            },
+            {
+              "pattern": "intuitive to use",
+              "example": "The new booking system is so intuitive to use that staff needed almost no training."
+            }
+          ],
+          "extraExamples": [
+            "Good design makes complex technology feel intuitive.",
+            "Many users find voice assistants more intuitive than typing commands."
+          ],
+          "senses": [
+            {
+              "definition": "based on feelings or instinct rather than on facts or conscious reasoning",
+              "examples": [
+                "She had an intuitive sense that the figures were wrong, even before she checked them.",
+                "Some experienced doctors make intuitive judgements that later prove to be correct."
+              ]
+            },
+            {
+              "definition": "(of a person) able to understand situations or people's feelings without being told",
+              "examples": [
+                "An intuitive teacher often notices when a pupil is struggling before the pupil says anything."
+              ]
+            }
+          ],
+          "usage": "When describing technology, intuitive means easy to use without instructions; when describing people or judgements, it means based on instinct. Do not confuse it with instinctive, which describes automatic natural reactions rather than understanding.",
+          "family": [
+            {
+              "word": "intuition",
+              "pos": "noun"
+            },
+            {
+              "word": "intuitively",
+              "pos": "adverb"
+            },
+            {
+              "word": "counter-intuitive",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -289,8 +710,29 @@
           ],
           "example": "Stricter laws are needed to restrict data harvesting by apps that collect far more information than they actually require.",
           "synonyms": [
-            "data mining",
-            "data collection"
+            "data collection",
+            "data gathering"
+          ],
+          "ipa": {
+            "uk": "/ˈdeɪtə hɑːvɪstɪŋ/",
+            "us": "/ˈdeɪtə hɑːrvɪstɪŋ/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Many users accept data harvesting without reading the long privacy terms of the apps they install.",
+            "Regulators fined the company for data harvesting that went far beyond what customers had agreed to."
+          ],
+          "senses": [],
+          "usage": "Data harvesting usually has a negative tone, suggesting collection on a large scale and without proper consent; data collection is the neutral term. Do not confuse it with data mining, which means analysing large data sets to find patterns.",
+          "family": [
+            {
+              "word": "harvest",
+              "pos": "verb"
+            },
+            {
+              "word": "harvest",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -307,8 +749,34 @@
           ],
           "example": "Some developing countries were early adopters of mobile banking, largely because traditional bank branches were scarce.",
           "synonyms": [
-            "pioneer",
-            "trendsetter"
+            "pioneer"
+          ],
+          "ipa": {
+            "uk": "/ˌɜːli əˈdɒptə(r)/",
+            "us": "/ˌɜːrli əˈdɑːptər/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "an early adopter of something",
+              "example": "Estonia was an early adopter of online voting."
+            }
+          ],
+          "extraExamples": [
+            "Early adopters often pay high prices for new gadgets that later become much cheaper.",
+            "Feedback from early adopters helps companies fix problems before a product reaches the mass market."
+          ],
+          "senses": [],
+          "usage": "Use early adopter for people, companies or countries that take up something new quickly; the opposite is a late adopter or a laggard. It is a neutral, business-style term, unlike trendsetter, which refers to fashion and style.",
+          "family": [
+            {
+              "word": "adopt",
+              "pos": "verb"
+            },
+            {
+              "word": "adoption",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -327,6 +795,24 @@
           "synonyms": [
             "initial difficulties",
             "early hitches"
+          ],
+          "ipa": {
+            "uk": "/ˈtiːðɪŋ prɒbləmz/",
+            "us": "/ˈtiːðɪŋ prɑːbləmz/"
+          },
+          "level": "C1",
+          "register": "British English",
+          "extraExamples": [
+            "Like most new transport systems, the tram network had some teething problems in its first year.",
+            "Staff were patient with the teething problems of the new software because they could see its long-term benefits."
+          ],
+          "senses": [],
+          "usage": "Teething problems (also teething troubles) are minor and temporary; do not use the phrase for serious or permanent failures. It comes from babies' teeth growing, so it is always plural and usually used about something new.",
+          "family": [
+            {
+              "word": "teethe",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -345,6 +831,27 @@
           "synonyms": [
             "face recognition",
             "biometric identification"
+          ],
+          "ipa": {
+            "uk": "/ˌfeɪʃl ˌrekəɡˈnɪʃn/",
+            "us": "/ˌfeɪʃl ˌrekəɡˈnɪʃn/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Some airports now use facial recognition instead of checking paper passports at the gate.",
+            "Studies have found that facial recognition systems can be less accurate for certain groups of people."
+          ],
+          "senses": [],
+          "usage": "Facial recognition is usually used as a noun modifier (facial recognition cameras, software, technology). Face recognition means the same, while biometric identification is a broader term that also covers fingerprints and iris scans.",
+          "family": [
+            {
+              "word": "recognise",
+              "pos": "verb"
+            },
+            {
+              "word": "face",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -363,6 +870,23 @@
           "synonyms": [
             "online presence",
             "data trail"
+          ],
+          "ipa": {
+            "uk": "/ˌdɪdʒɪtl ˈfʊtprɪnt/",
+            "us": "/ˌdɪdʒɪtl ˈfʊtprɪnt/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Every search, purchase and post adds to a person's digital footprint.",
+            "Teaching children to think before they post can help them avoid a harmful digital footprint later in life."
+          ],
+          "senses": [],
+          "usage": "A digital footprint is the trail of data a person leaves, both deliberately (posts, photos) and unknowingly (location data, browsing history). Online presence is narrower: it refers to how visible someone or something is online.",
+          "family": [
+            {
+              "word": "footprint",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -380,6 +904,28 @@
           "example": "Claiming that smartphones alone have made teenagers less sociable risks lapsing into technological determinism, since it ignores wider social changes.",
           "synonyms": [
             "techno-determinism"
+          ],
+          "ipa": {
+            "uk": "/ˌteknəˌlɒdʒɪkl dɪˈtɜːmɪnɪzəm/",
+            "us": "/ˌteknəˌlɑːdʒɪkl dɪˈtɜːrmɪnɪzəm/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "Historians who reject technological determinism point out that societies choose how to use new inventions.",
+            "Technological determinism suggests that the printing press, rather than political ideas, drove the Reformation."
+          ],
+          "senses": [],
+          "usage": "Use this term when discussing theories about the relationship between technology and society; it is often used critically, to describe an argument that gives technology too much importance. The adjective is technologically deterministic.",
+          "family": [
+            {
+              "word": "determinist",
+              "pos": "noun"
+            },
+            {
+              "word": "deterministic",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -398,13 +944,39 @@
           "synonyms": [
             "technophobe",
             "traditionalist"
+          ],
+          "ipa": {
+            "uk": "/ˈlʌdaɪt/",
+            "us": "/ˈlʌdaɪt/"
+          },
+          "level": "C2",
+          "register": "disapproving",
+          "extraExamples": [
+            "My grandfather calls himself a Luddite because he still refuses to own a smartphone.",
+            "Teachers who limit screen time in class are sometimes unfairly labelled Luddites."
+          ],
+          "senses": [
+            {
+              "definition": "a member of the groups of English textile workers in the early nineteenth century who destroyed new machines that they believed were taking away their jobs",
+              "label": "history",
+              "examples": [
+                "The Luddites smashed weaving machines in protest against falling wages and unemployment."
+              ]
+            }
+          ],
+          "usage": "Luddite is usually critical or humorous and is often written with a capital letter. In a balanced essay, use it to report how others describe people (they are dismissed as Luddites) rather than to insult them; technophobe is a less political alternative.",
+          "family": [
+            {
+              "word": "Luddism",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "panacea",
           "pos": "noun",
           "stage": 3,
-          "definition": "a single solution that is wrongly believed to be able to solve every problem or cure every illness",
+          "definition": "something that people believe will solve all the problems of a situation or cure every illness",
           "uz": "hamma dardga davo, barcha muammolarni hal qiluvchi vosita",
           "collocations": [
             "no panacea for",
@@ -416,7 +988,26 @@
           "synonyms": [
             "cure-all",
             "magic bullet"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˌpænəˈsiːə/",
+            "us": "/ˌpænəˈsiːə/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "a panacea for something",
+              "example": "Raising taxes is not a panacea for every problem in public services."
+            }
+          ],
+          "extraExamples": [
+            "Technology is often presented as a panacea, but it cannot replace good teaching.",
+            "Economists warn that lower interest rates are no panacea for weak growth."
+          ],
+          "senses": [],
+          "usage": "Panacea is most often used in negative statements (not a panacea, no panacea, hardly a panacea) to argue that a solution is too limited. Avoid 'a panacea to'; the normal preposition is for.",
+          "family": []
         },
         {
           "word": "dystopian",
@@ -434,6 +1025,33 @@
           "synonyms": [
             "nightmarish",
             "apocalyptic"
+          ],
+          "ipa": {
+            "uk": "/dɪsˈtəʊpiən/",
+            "us": "/dɪsˈtoʊpiən/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "dystopian + noun",
+              "example": "Many dystopian novels imagine governments that watch citizens through hidden cameras."
+            }
+          ],
+          "extraExamples": [
+            "The film presents a dystopian vision of a city where clean air must be bought.",
+            "Some fears about artificial intelligence are more dystopian than realistic."
+          ],
+          "senses": [],
+          "usage": "Dystopian is the opposite of utopian. It describes an imagined, frightening future society, often in fiction; for a real disaster or the end of the world, apocalyptic is more suitable.",
+          "family": [
+            {
+              "word": "dystopia",
+              "pos": "noun"
+            },
+            {
+              "word": "utopian",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -451,6 +1069,27 @@
           "example": "In the attention economy, platforms are rewarded for keeping users scrolling rather than for informing them accurately.",
           "synonyms": [
             "engagement economy"
+          ],
+          "ipa": {
+            "uk": "/əˈtenʃn ɪkɒnəmi/",
+            "us": "/əˈtenʃn ɪkɑːnəmi/"
+          },
+          "level": "C2",
+          "extraExamples": [
+            "The attention economy encourages designers to add features such as endless scrolling and constant notifications.",
+            "News outlets competing in the attention economy may favour shocking headlines over careful reporting."
+          ],
+          "senses": [],
+          "usage": "Use attention economy when arguing about why apps and websites are designed to be addictive; it is a concept from economics and media studies, so define it briefly the first time you use it in an essay.",
+          "family": [
+            {
+              "word": "attention",
+              "pos": "noun"
+            },
+            {
+              "word": "economic",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -469,6 +1108,50 @@
           "synonyms": [
             "obscure",
             "impenetrable"
+          ],
+          "ipa": {
+            "uk": "/əʊˈpeɪk/",
+            "us": "/oʊˈpeɪk/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "opaque + noun",
+              "example": "Citizens have little trust in opaque decision-making by unelected officials."
+            },
+            {
+              "pattern": "be opaque to somebody",
+              "example": "The rules for awarding contracts remain opaque to the public."
+            }
+          ],
+          "extraExamples": [
+            "Critics complain that the pricing of many online services is deliberately opaque.",
+            "When funding decisions are opaque, suspicions of favouritism grow."
+          ],
+          "senses": [
+            {
+              "definition": "(of glass, liquid or a material) not allowing light to pass through, so you cannot see through it",
+              "examples": [
+                "The bathroom window is made of opaque glass for privacy."
+              ]
+            },
+            {
+              "definition": "(of language or writing) difficult to understand",
+              "examples": [
+                "The instructions were written in such opaque legal language that few customers understood them."
+              ]
+            }
+          ],
+          "usage": "In essays, opaque is the opposite of transparent when talking about processes, institutions and algorithms. For writing that is hard to understand, obscure or impenetrable may also be used; opaque is more formal than unclear.",
+          "family": [
+            {
+              "word": "opacity",
+              "pos": "noun"
+            },
+            {
+              "word": "opaquely",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -480,14 +1163,51 @@
           "collocations": [
             "leapfrog older technologies",
             "leapfrog straight to",
-            "leapfrog the competition",
+            "leapfrog over",
             "enable countries to leapfrog"
           ],
           "example": "Many African nations leapfrogged landline networks almost entirely and moved directly to mobile phones.",
           "synonyms": [
             "bypass",
             "jump ahead of"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈliːpfrɒɡ/",
+            "us": "/ˈliːpfrɔːɡ/"
+          },
+          "level": "C2",
+          "forms": "leapfrogs, leapfrogging, leapfrogged",
+          "patterns": [
+            {
+              "pattern": "leapfrog something",
+              "example": "Some villages leapfrogged the national electricity grid by installing solar panels."
+            },
+            {
+              "pattern": "leapfrog to something",
+              "example": "Rather than building factories, the region leapfrogged to a service-based economy."
+            }
+          ],
+          "extraExamples": [
+            "Mobile payment systems allowed millions of people to leapfrog traditional banking.",
+            "Developing countries may be able to leapfrog the polluting stages of industrialisation by adopting clean energy early."
+          ],
+          "senses": [
+            {
+              "definition": "to suddenly move ahead of others in a position, ranking or competition",
+              "examples": [
+                "The university leapfrogged several rivals to enter the global top fifty."
+              ]
+            },
+            {
+              "definition": "a children's game in which players jump over others who are bending down",
+              "pos": "noun",
+              "examples": [
+                "The children were playing leapfrog in the school yard."
+              ]
+            }
+          ],
+          "usage": "In development and technology essays, leapfrog means skipping a stage; the phrase is a strong, vivid alternative to skip or bypass. Note the double g in leapfrogging and leapfrogged.",
+          "family": []
         },
         {
           "word": "Faustian bargain",
@@ -505,6 +1225,28 @@
           "synonyms": [
             "devil's bargain",
             "a deal with the devil"
+          ],
+          "ipa": {
+            "uk": "/ˌfaʊstiən ˈbɑːɡən/",
+            "us": "/ˌfaʊstiən ˈbɑːrɡən/"
+          },
+          "level": "C2",
+          "register": "literary",
+          "extraExamples": [
+            "For some towns, accepting a polluting factory in return for jobs felt like a Faustian bargain.",
+            "Critics describe cheap fossil fuels as a Faustian bargain: prosperity today in exchange for climate damage tomorrow."
+          ],
+          "senses": [],
+          "usage": "The phrase refers to the legend of Faust, who sold his soul to the devil. Use it for a deal with serious long-term costs, not for any ordinary compromise; Faustian pact means the same. Always write Faustian with a capital letter.",
+          "family": [
+            {
+              "word": "Faustian",
+              "pos": "adjective"
+            },
+            {
+              "word": "bargain",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -523,6 +1265,34 @@
           "synonyms": [
             "compatibility",
             "integration"
+          ],
+          "ipa": {
+            "uk": "/ˌɪntərˌɒpərəˈbɪləti/",
+            "us": "/ˌɪntərˌɑːpərəˈbɪləti/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "interoperability between/with something",
+              "example": "Interoperability between different payment apps would let users send money across platforms."
+            }
+          ],
+          "extraExamples": [
+            "Emergency services need radio interoperability so that police and firefighters can talk to each other.",
+            "The European Union has pushed for greater interoperability of phone chargers to reduce electronic waste."
+          ],
+          "senses": [],
+          "usage": "Interoperability is a technical term for systems that can exchange and use each other's data; compatibility is the everyday word and can simply mean that two things work together. The adjective is interoperable.",
+          "family": [
+            {
+              "word": "interoperable",
+              "pos": "adjective"
+            },
+            {
+              "word": "operate",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -541,6 +1311,47 @@
           "synonyms": [
             "patented",
             "exclusive"
+          ],
+          "ipa": {
+            "uk": "/prəˈpraɪətri/",
+            "us": "/prəˈpraɪəteri/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "proprietary + noun",
+              "example": "The phone uses a proprietary charging cable that cannot be replaced with a cheaper one."
+            }
+          ],
+          "extraExamples": [
+            "Universities increasingly prefer open-source tools to proprietary software for teaching.",
+            "The firm refused to share its proprietary data with independent researchers."
+          ],
+          "senses": [
+            {
+              "definition": "(of a product) made and sold by a particular company under its own brand name",
+              "examples": [
+                "Proprietary medicines are often more expensive than generic versions with the same ingredients."
+              ]
+            },
+            {
+              "definition": "behaving as if you own something or someone",
+              "examples": [
+                "He walked around the new office with a proprietary air."
+              ]
+            }
+          ],
+          "usage": "Proprietary is the opposite of open or open-source when describing software and technology. Do not confuse it with the noun proprietor, which means the owner of a business; note the spelling -ary.",
+          "family": [
+            {
+              "word": "proprietor",
+              "pos": "noun"
+            },
+            {
+              "word": "property",
+              "pos": "noun"
+            }
           ]
         }
       ]
@@ -567,13 +1378,38 @@
           "synonyms": [
             "scientific approach",
             "empirical method"
+          ],
+          "ipa": {
+            "uk": "/ˌsaɪənˌtɪfɪk ˈmeθəd/",
+            "us": "/ˌsaɪənˌtɪfɪk ˈmeθəd/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "The scientific method requires that experiments can be repeated by other researchers.",
+            "Astrology fails the most basic tests of the scientific method."
+          ],
+          "senses": [],
+          "usage": "Use the scientific method (with the) for the general process of testing ideas through observation and experiment. A scientific approach is less specific and can describe any careful, logical way of working.",
+          "family": [
+            {
+              "word": "science",
+              "pos": "noun"
+            },
+            {
+              "word": "scientist",
+              "pos": "noun"
+            },
+            {
+              "word": "methodical",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "controlled experiment",
           "pos": "noun phrase",
           "stage": 1,
-          "definition": "a test in which only one factor is changed at a time so that its effect can be measured accurately",
+          "definition": "an experiment in which all the conditions except one are kept the same, so that the effect of that one factor can be measured accurately",
           "uz": "nazorat ostidagi tajriba",
           "collocations": [
             "conduct a controlled experiment",
@@ -584,7 +1420,28 @@
           "example": "In a controlled experiment, all the plants received identical light and water, and only the type of fertiliser varied.",
           "synonyms": [
             "controlled trial",
-            "laboratory test"
+            "controlled study"
+          ],
+          "ipa": {
+            "uk": "/kənˌtrəʊld ɪkˈsperɪmənt/",
+            "us": "/kənˌtroʊld ɪkˈsperɪmənt/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "A controlled experiment showed that the new seed variety produced higher yields only when water was plentiful.",
+            "Ethical rules mean that some questions about human behaviour cannot be studied through a controlled experiment."
+          ],
+          "senses": [],
+          "usage": "Use controlled experiment for laboratory or field studies in science; in medicine the usual term is a controlled trial or clinical trial. The word controlled refers to the conditions being held constant, not to anyone controlling the participants.",
+          "family": [
+            {
+              "word": "control",
+              "pos": "verb"
+            },
+            {
+              "word": "experimental",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -603,6 +1460,46 @@
           "synonyms": [
             "results",
             "conclusions"
+          ],
+          "ipa": {
+            "uk": "/ˈfaɪndɪŋz/",
+            "us": "/ˈfaɪndɪŋz/"
+          },
+          "level": "B2",
+          "forms": "singular: finding",
+          "patterns": [
+            {
+              "pattern": "findings on/about something",
+              "example": "The report presents new findings on the causes of childhood obesity."
+            },
+            {
+              "pattern": "the findings suggest/show/indicate that ...",
+              "example": "The findings indicate that bilingual children may be better at switching between tasks."
+            }
+          ],
+          "extraExamples": [
+            "The team will publish its findings in a peer-reviewed journal next year.",
+            "These findings contradict earlier research on the effects of sleep on memory."
+          ],
+          "senses": [
+            {
+              "definition": "a decision or conclusion reached by a court, jury or official inquiry",
+              "label": "law",
+              "examples": [
+                "The inquiry's main finding was that safety checks had been ignored for years."
+              ]
+            }
+          ],
+          "usage": "Findings is usually plural in academic writing and takes a plural verb (the findings show). It refers to what a study discovered; results is very close but more often used for numbers and measurements, while conclusions are what researchers decide the findings mean.",
+          "family": [
+            {
+              "word": "find",
+              "pos": "verb"
+            },
+            {
+              "word": "finding",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -621,6 +1518,33 @@
           "synonyms": [
             "research-based",
             "data-driven"
+          ],
+          "ipa": {
+            "uk": "/ˈevɪdəns beɪst/",
+            "us": "/ˈevɪdəns beɪst/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "evidence-based + noun",
+              "example": "Nurses are trained to follow evidence-based guidelines when treating wounds."
+            }
+          ],
+          "extraExamples": [
+            "Teaching methods should be evidence-based rather than chosen because they are fashionable.",
+            "An evidence-based approach to crime prevention looks at what has actually worked in other cities."
+          ],
+          "senses": [],
+          "usage": "Evidence-based is mostly used before a noun (policy, medicine, practice, approach) and is common in formal and academic writing. Data-driven is close but stresses numerical data, whereas evidence-based includes any reliable research.",
+          "family": [
+            {
+              "word": "evidence",
+              "pos": "noun"
+            },
+            {
+              "word": "evident",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -639,6 +1563,27 @@
           "synonyms": [
             "scientists",
             "research community"
+          ],
+          "ipa": {
+            "uk": "/ˌsaɪənˌtɪfɪk kəˈmjuːnəti/",
+            "us": "/ˌsaɪənˌtɪfɪk kəˈmjuːnəti/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "The scientific community reacted with caution to claims that a cure had been found.",
+            "Open access journals make research available to the scientific community in poorer countries."
+          ],
+          "senses": [],
+          "usage": "Use the scientific community (with the) to talk about scientists as a group with shared standards and opinions. It is singular in form, so in British English it can take a singular or plural verb, but a singular verb is safer in essays.",
+          "family": [
+            {
+              "word": "scientific",
+              "pos": "adjective"
+            },
+            {
+              "word": "scientifically",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -657,6 +1602,27 @@
           "synonyms": [
             "data gathering",
             "information gathering"
+          ],
+          "ipa": {
+            "uk": "/ˈdeɪtə kəlekʃn/",
+            "us": "/ˈdeɪtə kəlekʃn/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Careful data collection is the foundation of any reliable survey.",
+            "Smartphone apps have made data collection on people's travel habits much easier for researchers."
+          ],
+          "senses": [],
+          "usage": "Data collection is the neutral term for gathering information in research. Note that data is often treated as uncountable in general English (the data is) but many academic writers use it as a plural (the data are); either is accepted in IELTS if you are consistent.",
+          "family": [
+            {
+              "word": "collect",
+              "pos": "verb"
+            },
+            {
+              "word": "collector",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -673,8 +1639,28 @@
           ],
           "example": "Countries that spend a high share of their GDP on research and development tend to register more patents.",
           "synonyms": [
-            "R&D",
-            "innovation"
+            "R&D"
+          ],
+          "ipa": {
+            "uk": "/rɪˌsɜːtʃ ən dɪˈveləpmənt/",
+            "us": "/rɪˌsɜːrtʃ ən dɪˈveləpmənt/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "The company spends almost a fifth of its income on research and development.",
+            "Government support for research and development helped the country become a leader in battery technology."
+          ],
+          "senses": [],
+          "usage": "Use the full phrase the first time in an essay and R&D afterwards. It refers to organised investment in creating new products and processes; innovation is the result, not the same thing. It is uncountable.",
+          "family": [
+            {
+              "word": "researcher",
+              "pos": "noun"
+            },
+            {
+              "word": "develop",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -693,6 +1679,52 @@
           "synonyms": [
             "factor",
             "parameter"
+          ],
+          "ipa": {
+            "uk": "/ˈveəriəbl/",
+            "us": "/ˈveriəbl/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a variable such as something",
+              "example": "The model includes variables such as income, age and level of education."
+            }
+          ],
+          "extraExamples": [
+            "Temperature was the only variable that changed during the experiment.",
+            "Many variables influence exam results, including sleep, diet and family support."
+          ],
+          "senses": [
+            {
+              "definition": "often changing, or likely to change; not staying the same",
+              "pos": "adjective",
+              "examples": [
+                "The quality of public transport is highly variable between regions.",
+                "Rainfall in the area is low and extremely variable from year to year."
+              ]
+            },
+            {
+              "definition": "(in mathematics) a symbol such as x that stands for a quantity that can take different values",
+              "examples": [
+                "In the equation, the variable y represents the total cost."
+              ]
+            }
+          ],
+          "usage": "In research writing, distinguish the independent variable (the one researchers change) from the dependent variable (the one they measure). A factor is a more general word for something that influences a result.",
+          "family": [
+            {
+              "word": "vary",
+              "pos": "verb"
+            },
+            {
+              "word": "variation",
+              "pos": "noun"
+            },
+            {
+              "word": "variability",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -709,8 +1741,29 @@
           ],
           "example": "Because the sample size was only forty students, the conclusions cannot be applied to the whole population.",
           "synonyms": [
-            "sample",
-            "number of participants"
+            "number of participants",
+            "number of subjects"
+          ],
+          "ipa": {
+            "uk": "/ˈsɑːmpl saɪz/",
+            "us": "/ˈsæmpl saɪz/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "A larger sample size would have made the survey results more convincing.",
+            "Researchers must decide on the sample size before they begin collecting data."
+          ],
+          "senses": [],
+          "usage": "The sample is the group studied; the sample size is how many people or items are in it, so say 'a small sample size' or 'a small sample', not 'a small sample of size'. Criticising a small sample size is a useful way to evaluate research in essays.",
+          "family": [
+            {
+              "word": "sample",
+              "pos": "noun"
+            },
+            {
+              "word": "sampling",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -727,8 +1780,35 @@
           ],
           "example": "Although animal cloning is technically possible, many countries have banned human cloning on ethical grounds.",
           "synonyms": [
-            "genetic replication",
-            "genetic duplication"
+            "genetic copying"
+          ],
+          "ipa": {
+            "uk": "/ˈkləʊnɪŋ/",
+            "us": "/ˈkloʊnɪŋ/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Cloning could help to protect endangered species whose numbers have fallen too low.",
+            "Public opinion on cloning is divided between hopes for medical progress and fears of misuse."
+          ],
+          "senses": [
+            {
+              "definition": "the illegal copying of the electronic details of a bank card or mobile phone so that someone else can use them",
+              "examples": [
+                "Card cloning at cash machines has fallen since banks introduced chip technology."
+              ]
+            }
+          ],
+          "usage": "Cloning is uncountable. The verb is clone and the copy produced is a clone. Distinguish reproductive cloning (creating a whole organism) from therapeutic cloning (producing cells for medical treatment) in discussions of ethics.",
+          "family": [
+            {
+              "word": "clone",
+              "pos": "verb"
+            },
+            {
+              "word": "clone",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -747,6 +1827,29 @@
           "synonyms": [
             "approach",
             "procedure"
+          ],
+          "ipa": {
+            "uk": "/ˌmeθəˈdɒlədʒi/",
+            "us": "/ˌmeθəˈdɑːlədʒi/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "forms": "plural: methodologies",
+          "extraExamples": [
+            "The methodology section explains how participants were chosen and how data were analysed.",
+            "Two studies reached opposite conclusions because they used different methodologies."
+          ],
+          "senses": [],
+          "usage": "A method is one specific technique (a questionnaire, an interview); methodology is the whole system of methods and the principles behind them. Do not use methodology simply as a longer word for method.",
+          "family": [
+            {
+              "word": "method",
+              "pos": "noun"
+            },
+            {
+              "word": "methodological",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -765,6 +1868,38 @@
           "synonyms": [
             "irregularity",
             "aberration"
+          ],
+          "ipa": {
+            "uk": "/əˈnɒməli/",
+            "us": "/əˈnɑːməli/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "forms": "plural: anomalies",
+          "patterns": [
+            {
+              "pattern": "an anomaly in something",
+              "example": "Auditors noticed an anomaly in the company's accounts."
+            }
+          ],
+          "extraExamples": [
+            "The unusually warm winter was not an anomaly but part of a long-term trend.",
+            "Satellite data revealed temperature anomalies across the Arctic."
+          ],
+          "senses": [
+            {
+              "definition": "a situation or rule that seems strange or unfair because it does not fit the system it is part of",
+              "examples": [
+                "It is an anomaly that part-time workers pay a higher rate of tax than some full-time employees."
+              ]
+            }
+          ],
+          "usage": "Anomaly is formal and is common in scientific and statistical writing for a result that does not fit a pattern. The adjective anomalous is useful in Task 1 for a figure that is unusual compared with the rest of a chart.",
+          "family": [
+            {
+              "word": "anomalous",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -781,8 +1916,43 @@
           ],
           "example": "The evidence linking heavy mobile phone use to serious illness remains inconclusive.",
           "synonyms": [
-            "indecisive",
-            "open to question"
+            "uncertain",
+            "unresolved"
+          ],
+          "ipa": {
+            "uk": "/ˌɪnkənˈkluːsɪv/",
+            "us": "/ˌɪnkənˈkluːsɪv/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "inconclusive + noun",
+              "example": "After two days of inconclusive talks, the negotiators agreed to meet again."
+            },
+            {
+              "pattern": "be/prove/remain inconclusive",
+              "example": "Early tests of the drug proved inconclusive, so a larger trial was planned."
+            }
+          ],
+          "extraExamples": [
+            "The evidence on whether video games cause aggression is still inconclusive.",
+            "The police investigation was inconclusive, and nobody was charged."
+          ],
+          "senses": [],
+          "usage": "Use inconclusive for evidence, results, tests, talks or votes that do not settle a question. Do not use it for people; a person who cannot make decisions is indecisive.",
+          "family": [
+            {
+              "word": "conclusive",
+              "pos": "adjective"
+            },
+            {
+              "word": "conclusion",
+              "pos": "noun"
+            },
+            {
+              "word": "inconclusively",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -801,6 +1971,38 @@
           "synonyms": [
             "confirm",
             "validate"
+          ],
+          "ipa": {
+            "uk": "/ˈverɪfaɪ/",
+            "us": "/ˈverɪfaɪ/"
+          },
+          "level": "C1",
+          "forms": "verifies, verifying, verified",
+          "patterns": [
+            {
+              "pattern": "verify something",
+              "example": "Journalists should verify their sources before publishing a story."
+            },
+            {
+              "pattern": "verify that ...",
+              "example": "The bank called to verify that the customer had made the payment."
+            }
+          ],
+          "extraExamples": [
+            "Social media platforms struggle to verify the identity of millions of users.",
+            "The data could not be verified because the original records had been destroyed."
+          ],
+          "senses": [],
+          "usage": "Verify means to check that something is true or correct, often by an official or careful process; confirm is more general and can simply mean to state that something is true. The noun verification is common in formal writing.",
+          "family": [
+            {
+              "word": "verification",
+              "pos": "noun"
+            },
+            {
+              "word": "verifiable",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -819,6 +2021,42 @@
           "synonyms": [
             "measure",
             "calculate"
+          ],
+          "ipa": {
+            "uk": "/ˈkwɒntɪfaɪ/",
+            "us": "/ˈkwɑːntɪfaɪ/"
+          },
+          "level": "C1",
+          "forms": "quantifies, quantifying, quantified",
+          "patterns": [
+            {
+              "pattern": "quantify something",
+              "example": "Economists have tried to quantify the cost of traffic congestion to businesses."
+            },
+            {
+              "pattern": "be difficult/hard to quantify",
+              "example": "The cultural value of a museum is hard to quantify in money."
+            }
+          ],
+          "extraExamples": [
+            "The survey aims to quantify how much time teenagers spend online each day.",
+            "Some benefits of green spaces, such as reduced stress, cannot easily be quantified."
+          ],
+          "senses": [],
+          "usage": "Quantify is more formal than measure and stresses turning something into a number. It is often used with difficult, impossible or hard to, especially for abstract things like happiness or social benefits.",
+          "family": [
+            {
+              "word": "quantity",
+              "pos": "noun"
+            },
+            {
+              "word": "quantifiable",
+              "pos": "adjective"
+            },
+            {
+              "word": "quantitative",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -836,6 +2074,23 @@
           "example": "Patients who took the new drug recovered faster than those in the control group, who were given a placebo.",
           "synonyms": [
             "comparison group"
+          ],
+          "ipa": {
+            "uk": "/kənˈtrəʊl ɡruːp/",
+            "us": "/kənˈtroʊl ɡruːp/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Without a control group, it is impossible to know whether the improvement was caused by the new teaching method.",
+            "Members of the control group followed their normal diet throughout the study."
+          ],
+          "senses": [],
+          "usage": "The control group is compared with the experimental (or treatment) group. Use it when evaluating whether a study is reliable: a study without a control group gives weak evidence.",
+          "family": [
+            {
+              "word": "control",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -854,6 +2109,29 @@
           "synonyms": [
             "expert agreement",
             "general agreement"
+          ],
+          "ipa": {
+            "uk": "/ˌsaɪənˌtɪfɪk kənˈsensəs/",
+            "us": "/ˌsaɪənˌtɪfɪk kənˈsensəs/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a scientific consensus on/that ...",
+              "example": "There is a strong scientific consensus that smoking causes lung cancer."
+            }
+          ],
+          "extraExamples": [
+            "Public opinion does not always follow the scientific consensus on issues such as vaccination.",
+            "It took decades for a scientific consensus to form around the theory of continental drift."
+          ],
+          "senses": [],
+          "usage": "Consensus already means general agreement, so avoid 'general consensus of opinion', which repeats the idea. The scientific consensus is not the same as unanimous agreement; a few experts may still disagree.",
+          "family": [
+            {
+              "word": "consensual",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -872,6 +2150,31 @@
           "synonyms": [
             "genome editing",
             "genetic engineering"
+          ],
+          "ipa": {
+            "uk": "/ˈdʒiːn edɪtɪŋ/",
+            "us": "/ˈdʒiːn edɪtɪŋ/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Gene editing has been used to develop crops that resist drought and disease.",
+            "Many scientists support gene editing to treat disease but oppose using it to change human embryos."
+          ],
+          "senses": [],
+          "usage": "Gene editing refers to precise, targeted changes to DNA, while genetic engineering is a broader, older term for any deliberate change to an organism's genes. Genome editing is the more technical equivalent.",
+          "family": [
+            {
+              "word": "gene",
+              "pos": "noun"
+            },
+            {
+              "word": "genetic",
+              "pos": "adjective"
+            },
+            {
+              "word": "edit",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -888,8 +2191,35 @@
           ],
           "example": "Although there is plenty of anecdotal evidence that the herbal remedy works, no controlled trial has confirmed it.",
           "synonyms": [
-            "hearsay",
+            "anecdotes",
             "personal testimony"
+          ],
+          "ipa": {
+            "uk": "/ˌænɪkˌdəʊtl ˈevɪdəns/",
+            "us": "/ˌænɪkˌdoʊtl ˈevɪdəns/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "anecdotal evidence that/of ...",
+              "example": "There is anecdotal evidence that more young people are cycling to work."
+            }
+          ],
+          "extraExamples": [
+            "Policy should not be based on anecdotal evidence from a few dissatisfied customers.",
+            "Anecdotal evidence can suggest a question worth investigating, but it cannot prove a cause."
+          ],
+          "senses": [],
+          "usage": "Anecdotal evidence is useful for pointing out weaknesses in an argument: it is not necessarily false, just unsystematic. Hearsay is different: it means information heard from other people that may be untrue.",
+          "family": [
+            {
+              "word": "anecdote",
+              "pos": "noun"
+            },
+            {
+              "word": "anecdotally",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -908,6 +2238,34 @@
           "synonyms": [
             "disprove",
             "discredit"
+          ],
+          "ipa": {
+            "uk": "/ˌdiːˈbʌŋk/",
+            "us": "/ˌdiːˈbʌŋk/"
+          },
+          "level": "C2",
+          "forms": "debunks, debunking, debunked",
+          "patterns": [
+            {
+              "pattern": "debunk something",
+              "example": "The documentary debunks several popular myths about healthy eating."
+            },
+            {
+              "pattern": "be debunked by somebody/something",
+              "example": "The idea that we use only ten per cent of our brains has been debunked by neuroscientists."
+            }
+          ],
+          "extraExamples": [
+            "Fact-checking websites work to debunk false stories before they spread widely.",
+            "Even when a myth is debunked, many people continue to believe it."
+          ],
+          "senses": [],
+          "usage": "Debunk is used for popular beliefs, myths and claims, especially exaggerated or fashionable ones; disprove is more neutral and technical. Debunk is slightly informal but widely accepted in academic and journalistic writing.",
+          "family": [
+            {
+              "word": "debunking",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -926,6 +2284,38 @@
           "synonyms": [
             "testable",
             "refutable"
+          ],
+          "ipa": {
+            "uk": "/ˈfɔːlsɪfaɪəbl/",
+            "us": "/ˈfɔːlsɪfaɪəbl/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "a falsifiable + noun",
+              "example": "A good experiment begins with a falsifiable prediction."
+            }
+          ],
+          "extraExamples": [
+            "The claim that the universe was created five minutes ago is not falsifiable, because no observation could disprove it.",
+            "Philosophers of science argue that a hypothesis must be falsifiable to be useful."
+          ],
+          "senses": [],
+          "usage": "Falsifiable does not mean false; it means that a theory could in principle be shown to be wrong by evidence. This idea is associated with the philosopher Karl Popper and is used mainly in discussions of what makes knowledge scientific.",
+          "family": [
+            {
+              "word": "falsify",
+              "pos": "verb"
+            },
+            {
+              "word": "falsifiability",
+              "pos": "noun"
+            },
+            {
+              "word": "unfalsifiable",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -944,6 +2334,35 @@
           "synonyms": [
             "project",
             "infer"
+          ],
+          "ipa": {
+            "uk": "/ɪkˈstræpəleɪt/",
+            "us": "/ɪkˈstræpəleɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "extrapolates, extrapolating, extrapolated",
+          "patterns": [
+            {
+              "pattern": "extrapolate from something",
+              "example": "We cannot extrapolate from one village to the whole country."
+            },
+            {
+              "pattern": "extrapolate something (from something)",
+              "example": "Researchers extrapolated future demand for water from population forecasts."
+            }
+          ],
+          "extraExamples": [
+            "If current trends are extrapolated, the city's population will double by the middle of the century.",
+            "It is risky to extrapolate results from a short trial to a lifetime of use."
+          ],
+          "senses": [],
+          "usage": "Extrapolate means extending known data beyond its range, for example into the future; interpolate means estimating a value between known points. It is useful in Task 1 when discussing projections and in evaluating research.",
+          "family": [
+            {
+              "word": "extrapolation",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -962,7 +2381,19 @@
           "synonyms": [
             "basic research",
             "curiosity-driven research"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˌbluː skaɪ rɪˈsɜːtʃ/",
+            "us": "/ˌbluː skaɪ rɪˈsɜːrtʃ/"
+          },
+          "level": "C2",
+          "extraExamples": [
+            "Governments under financial pressure are often tempted to cut funding for blue-sky research.",
+            "Blue-sky research into how jellyfish glow eventually produced valuable tools for medical science."
+          ],
+          "senses": [],
+          "usage": "Blue-sky research is a slightly informal, mainly British term; basic research or fundamental research is the neutral academic equivalent. Its opposite is applied research, which has a clear practical aim.",
+          "family": []
         },
         {
           "word": "confounding variable",
@@ -980,6 +2411,28 @@
           "synonyms": [
             "confounder",
             "hidden variable"
+          ],
+          "ipa": {
+            "uk": "/kənˌfaʊndɪŋ ˈveəriəbl/",
+            "us": "/kənˌfaʊndɪŋ ˈveriəbl/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "Age is a common confounding variable in studies of diet and health.",
+            "The researchers matched participants by income to reduce the effect of a confounding variable."
+          ],
+          "senses": [],
+          "usage": "Use this term to explain why a correlation may not show cause and effect. In statistics it is often shortened to confounder; the verb is to confound (the results).",
+          "family": [
+            {
+              "word": "confound",
+              "pos": "verb"
+            },
+            {
+              "word": "confounder",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -997,6 +2450,27 @@
           "example": "The replication crisis has prompted many journals to require researchers to share their raw data.",
           "synonyms": [
             "reproducibility crisis"
+          ],
+          "ipa": {
+            "uk": "/ˌreplɪˈkeɪʃn kraɪsɪs/",
+            "us": "/ˌreplɪˈkeɪʃn kraɪsɪs/"
+          },
+          "level": "C2",
+          "extraExamples": [
+            "The replication crisis has made many readers more cautious about surprising headlines based on single studies.",
+            "Medicine and economics have also been affected by the replication crisis, not only psychology."
+          ],
+          "senses": [],
+          "usage": "Replication crisis is usually used with the, as it refers to a specific, well-known problem in modern science. Reproducibility crisis means the same; the verb replicate means to repeat a study and obtain the same results.",
+          "family": [
+            {
+              "word": "replicate",
+              "pos": "verb"
+            },
+            {
+              "word": "replicable",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1015,6 +2489,24 @@
           "synonyms": [
             "junk science",
             "quackery"
+          ],
+          "ipa": {
+            "uk": "/ˈsuːdəʊsaɪəns/",
+            "us": "/ˈsuːdoʊsaɪəns/"
+          },
+          "level": "C2",
+          "register": "disapproving",
+          "extraExamples": [
+            "Teaching critical thinking helps students recognise pseudoscience in advertising.",
+            "Some diet books mix genuine nutrition science with pseudoscience."
+          ],
+          "senses": [],
+          "usage": "Pseudoscience is a strong, critical word for practices that copy the language of science without its methods; junk science is more informal, and quackery is used mainly for fake medicine. The adjective pseudoscientific is common.",
+          "family": [
+            {
+              "word": "pseudoscientific",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1033,6 +2525,36 @@
           "synonyms": [
             "conventional wisdom",
             "established view"
+          ],
+          "ipa": {
+            "uk": "/ˈɔːθədɒksi/",
+            "us": "/ˈɔːrθədɑːksi/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "plural: orthodoxies",
+          "extraExamples": [
+            "For decades, economic orthodoxy held that governments should not interfere in markets.",
+            "The discovery of bacteria in the stomach overturned medical orthodoxy about the causes of ulcers."
+          ],
+          "senses": [
+            {
+              "definition": "the traditional beliefs of a religion, or the fact of following them strictly",
+              "examples": [
+                "The new priest was known for his strict religious orthodoxy."
+              ]
+            }
+          ],
+          "usage": "Orthodoxy usually appears with words like prevailing, current, received and challenge. Conventional wisdom is less formal and refers to what most people believe, not just experts.",
+          "family": [
+            {
+              "word": "orthodox",
+              "pos": "adjective"
+            },
+            {
+              "word": "unorthodox",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1051,6 +2573,44 @@
           "synonyms": [
             "speculation",
             "supposition"
+          ],
+          "ipa": {
+            "uk": "/kənˈdʒektʃə(r)/",
+            "us": "/kənˈdʒektʃər/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "conjecture about/as to something",
+              "example": "There has been much conjecture about why the ancient city was abandoned."
+            }
+          ],
+          "extraExamples": [
+            "The reasons for the bird's sudden decline are still a matter of conjecture.",
+            "The article presented conjecture as if it were established fact."
+          ],
+          "senses": [
+            {
+              "definition": "to form an opinion about something even though you do not have much information on it",
+              "pos": "verb",
+              "examples": [
+                "Some historians conjecture that the trade route was used much earlier than records show."
+              ]
+            },
+            {
+              "definition": "(in mathematics) a statement that is believed to be true but has not yet been proved",
+              "examples": [
+                "The famous conjecture remained unproved for more than three hundred years."
+              ]
+            }
+          ],
+          "usage": "Conjecture can be uncountable (a matter of conjecture) or countable (a conjecture). It is more formal than guess and stronger than speculation in suggesting that there is little evidence.",
+          "family": [
+            {
+              "word": "conjectural",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1069,7 +2629,31 @@
           "synonyms": [
             "propose",
             "postulate"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈpɒzɪt/",
+            "us": "/ˈpɑːzɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "posits, positing, posited",
+          "patterns": [
+            {
+              "pattern": "posit something",
+              "example": "The theory posits a link between childhood stress and adult illness."
+            },
+            {
+              "pattern": "posit that ...",
+              "example": "Some economists posit that higher wages actually increase productivity."
+            }
+          ],
+          "extraExamples": [
+            "Early astronomers posited that the Earth was at the centre of the universe.",
+            "The model posits three stages in the development of a child's language."
+          ],
+          "senses": [],
+          "usage": "Posit is a very formal academic verb used to report theories and assumptions; propose or suggest are more neutral. Do not confuse it with position or deposit.",
+          "family": []
         }
       ]
     },
@@ -1095,6 +2679,23 @@
           "synonyms": [
             "space administration",
             "space organisation"
+          ],
+          "ipa": {
+            "uk": "/ˈspeɪs eɪdʒənsi/",
+            "us": "/ˈspeɪs eɪdʒənsi/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "The space agency announced that the launch had been delayed because of bad weather.",
+            "National space agencies increasingly work with private companies to reduce costs."
+          ],
+          "senses": [],
+          "usage": "A space agency is a government body; for private businesses that build rockets, use space company or private launch provider. Capitalise it only as part of an official name (the European Space Agency).",
+          "family": [
+            {
+              "word": "agent",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1113,6 +2714,27 @@
           "synonyms": [
             "orbital station",
             "orbital laboratory"
+          ],
+          "ipa": {
+            "uk": "/ˈspeɪs steɪʃn/",
+            "us": "/ˈspeɪs steɪʃn/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Astronauts usually spend about six months on the space station before returning to Earth.",
+            "Running a space station costs billions, so several countries share the expense."
+          ],
+          "senses": [],
+          "usage": "People live and work aboard or on a space station, which stays in orbit; a spacecraft or spaceship is any vehicle that travels in space. With the International Space Station, the abbreviation ISS is acceptable after the first mention.",
+          "family": [
+            {
+              "word": "space",
+              "pos": "noun"
+            },
+            {
+              "word": "station",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1131,6 +2753,24 @@
           "synonyms": [
             "spaceship",
             "space vehicle"
+          ],
+          "ipa": {
+            "uk": "/ˈspeɪskrɑːft/",
+            "us": "/ˈspeɪskræft/"
+          },
+          "level": "B2",
+          "forms": "plural: spacecraft",
+          "extraExamples": [
+            "The spacecraft took almost seven months to reach Mars.",
+            "Several uncrewed spacecraft are currently studying the outer planets."
+          ],
+          "senses": [],
+          "usage": "The plural of spacecraft is spacecraft, not spacecrafts. It covers both crewed and uncrewed vehicles, while spaceship is more informal and usually suggests a vehicle carrying people.",
+          "family": [
+            {
+              "word": "aircraft",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1148,6 +2788,34 @@
           "example": "Probes sent to the outer solar system suggest that some moons may hold liquid water beneath their icy surfaces.",
           "synonyms": [
             "planetary system"
+          ],
+          "ipa": {
+            "uk": "/ˈsəʊlə sɪstəm/",
+            "us": "/ˈsoʊlər sɪstəm/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Jupiter is the largest planet in the solar system.",
+            "Studying meteorites helps scientists understand how the solar system formed."
+          ],
+          "senses": [
+            {
+              "definition": "a star together with the planets and other objects that move around it",
+              "examples": [
+                "Astronomers have found a distant solar system with at least seven planets."
+              ]
+            }
+          ],
+          "usage": "Our own system is the solar system (often with capital letters: the Solar System). For other stars, planetary system is the more precise scientific term.",
+          "family": [
+            {
+              "word": "solar",
+              "pos": "adjective"
+            },
+            {
+              "word": "sun",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1165,6 +2833,41 @@
           "example": "Powerful telescopes allow astronomers to observe galaxies whose light has travelled for billions of years.",
           "synonyms": [
             "star system"
+          ],
+          "ipa": {
+            "uk": "/ˈɡæləksi/",
+            "us": "/ˈɡæləksi/"
+          },
+          "level": "B2",
+          "forms": "plural: galaxies",
+          "extraExamples": [
+            "Our solar system is located in one of the spiral arms of the galaxy.",
+            "Some galaxies collide and merge over hundreds of millions of years."
+          ],
+          "senses": [
+            {
+              "definition": "the Galaxy: the galaxy that contains the Earth and our solar system; the Milky Way",
+              "examples": [
+                "The Galaxy contains hundreds of billions of stars."
+              ]
+            },
+            {
+              "definition": "a large group of famous or impressive people or things",
+              "examples": [
+                "The conference attracted a galaxy of leading scientists."
+              ]
+            }
+          ],
+          "usage": "A galaxy contains billions of stars; do not confuse it with a constellation, which is a pattern of stars seen from Earth, or with the universe, which contains all galaxies. The adjective is galactic.",
+          "family": [
+            {
+              "word": "galactic",
+              "pos": "adjective"
+            },
+            {
+              "word": "intergalactic",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1183,6 +2886,46 @@
           "synonyms": [
             "gravitational force",
             "gravitation"
+          ],
+          "ipa": {
+            "uk": "/ˈɡrævəti/",
+            "us": "/ˈɡrævəti/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "The moon's gravity is only about one sixth as strong as the Earth's.",
+            "Gravity holds the planets in their orbits around the sun."
+          ],
+          "senses": [
+            {
+              "definition": "extreme importance or seriousness of a situation",
+              "label": "formal",
+              "examples": [
+                "Politicians were slow to recognise the gravity of the economic crisis.",
+                "The judge stressed the gravity of the offence."
+              ]
+            },
+            {
+              "definition": "a serious and solemn manner",
+              "examples": [
+                "She spoke with great gravity about the loss of her colleagues."
+              ]
+            }
+          ],
+          "usage": "In science writing, gravity is uncountable; in formal essays, the gravity of a situation (= how serious it is) is a strong alternative to seriousness. Gravitation is a more technical word for the force itself.",
+          "family": [
+            {
+              "word": "gravitational",
+              "pos": "adjective"
+            },
+            {
+              "word": "grave",
+              "pos": "adjective"
+            },
+            {
+              "word": "gravitate",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1201,6 +2944,27 @@
           "synonyms": [
             "commercial space travel",
             "private spaceflight"
+          ],
+          "ipa": {
+            "uk": "/ˈspeɪs tʊərɪzəm/",
+            "us": "/ˈspeɪs tʊrɪzəm/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "At present, space tourism is affordable only for a tiny number of wealthy people.",
+            "Supporters believe space tourism will eventually lower the cost of all space travel."
+          ],
+          "senses": [],
+          "usage": "Space tourism is uncountable; the people involved are space tourists. In essays, it is usually discussed in terms of cost, environmental impact and safety regulation.",
+          "family": [
+            {
+              "word": "tourist",
+              "pos": "noun"
+            },
+            {
+              "word": "tour",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1218,6 +2982,31 @@
           "example": "A space telescope can produce sharper images than one on the ground because it is not affected by the atmosphere.",
           "synonyms": [
             "optical instrument"
+          ],
+          "ipa": {
+            "uk": "/ˈtelɪskəʊp/",
+            "us": "/ˈtelɪskoʊp/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Large telescopes are often built on mountains, where the air is thin and dry.",
+            "Through a small telescope, you can see the rings of Saturn."
+          ],
+          "senses": [
+            {
+              "definition": "to make a process or period of time shorter, or to become shorter, by combining its parts",
+              "pos": "verb",
+              "examples": [
+                "The new training programme telescopes three years of study into eighteen months."
+              ]
+            }
+          ],
+          "usage": "Use look through a telescope or observe something with a telescope. A radio telescope collects radio waves rather than light, so it does not show images in the usual way.",
+          "family": [
+            {
+              "word": "telescopic",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1236,6 +3025,27 @@
           "synonyms": [
             "manned mission",
             "human spaceflight"
+          ],
+          "ipa": {
+            "uk": "/ˌkruːd ˈmɪʃn/",
+            "us": "/ˌkruːd ˈmɪʃn/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "The agency hopes to launch its first crewed mission within the next decade.",
+            "Every crewed mission must carry enough food, water and oxygen for the whole journey."
+          ],
+          "senses": [],
+          "usage": "Crewed is now preferred to manned because it is gender-neutral; the opposite is uncrewed or robotic. Human spaceflight is the general term for sending people into space.",
+          "family": [
+            {
+              "word": "crew",
+              "pos": "noun"
+            },
+            {
+              "word": "uncrewed",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1252,8 +3062,38 @@
           ],
           "example": "Mars has a thin atmosphere that offers little protection from harmful radiation.",
           "synonyms": [
-            "air",
-            "gaseous envelope"
+            "air"
+          ],
+          "ipa": {
+            "uk": "/ˈætməsfɪə(r)/",
+            "us": "/ˈætməsfɪr/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Venus has a thick atmosphere made mostly of carbon dioxide.",
+            "Greenhouse gases trap heat in the atmosphere and warm the planet."
+          ],
+          "senses": [
+            {
+              "definition": "the mood or feeling that exists in a place or situation",
+              "examples": [
+                "The new library has a calm and welcoming atmosphere.",
+                "Talks between the two sides took place in a tense atmosphere."
+              ]
+            },
+            {
+              "definition": "the air in a room or enclosed space",
+              "examples": [
+                "The atmosphere in the crowded hall was hot and stuffy."
+              ]
+            }
+          ],
+          "usage": "When it means the gases around the Earth, use the atmosphere with the. For a place's mood, atmosphere is countable or uncountable (a friendly atmosphere); the adjective atmospheric is used for both meanings.",
+          "family": [
+            {
+              "word": "atmospheric",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1271,6 +3111,29 @@
           "example": "Several countries plan to build a permanent lunar base that could serve as a stepping stone to Mars.",
           "synonyms": [
             "moon-related"
+          ],
+          "ipa": {
+            "uk": "/ˈluːnə(r)/",
+            "us": "/ˈluːnər/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "lunar + noun",
+              "example": "Rock samples from the lunar surface revealed that the moon is billions of years old."
+            }
+          ],
+          "extraExamples": [
+            "The lunar calendar is still used to set the dates of several religious festivals.",
+            "A lunar eclipse occurs when the Earth passes between the sun and the moon."
+          ],
+          "senses": [],
+          "usage": "Lunar is used only before a noun and is more formal or technical than moon (lunar landing, but also moon landing). Compare solar (the sun) and terrestrial (the Earth).",
+          "family": [
+            {
+              "word": "moon",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1288,7 +3151,19 @@
           "example": "Some analysts warn that a new space race between major powers could increase the risk of conflict beyond Earth.",
           "synonyms": [
             "space competition"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈspeɪs reɪs/",
+            "us": "/ˈspeɪs reɪs/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "The space race of the 1960s produced rapid advances in computing and materials.",
+            "Commercial firms are now competing in a new space race to send tourists into orbit."
+          ],
+          "senses": [],
+          "usage": "The space race usually refers to the historical competition between the USA and the Soviet Union; a new space race describes modern competition between countries or companies. It often suggests prestige and rivalry rather than scientific cooperation.",
+          "family": []
         },
         {
           "word": "propulsion",
@@ -1306,6 +3181,32 @@
           "synonyms": [
             "thrust",
             "drive"
+          ],
+          "ipa": {
+            "uk": "/prəˈpʌlʃn/",
+            "us": "/prəˈpʌlʃn/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "Electric propulsion uses very little fuel but produces only a tiny amount of force.",
+            "Ships with wind-assisted propulsion could cut emissions from global trade."
+          ],
+          "senses": [],
+          "usage": "Propulsion is uncountable and technical; it covers both the force and the engine system. Thrust refers specifically to the force produced, so 'the engine produces thrust' is more natural than 'the engine produces propulsion'.",
+          "family": [
+            {
+              "word": "propel",
+              "pos": "verb"
+            },
+            {
+              "word": "propellant",
+              "pos": "noun"
+            },
+            {
+              "word": "propeller",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1324,6 +3225,37 @@
           "synonyms": [
             "cargo",
             "load"
+          ],
+          "ipa": {
+            "uk": "/ˈpeɪləʊd/",
+            "us": "/ˈpeɪloʊd/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "The rocket's main payload was a weather satellite.",
+            "Reducing the weight of the payload allows a rocket to reach a higher orbit."
+          ],
+          "senses": [
+            {
+              "definition": "the explosive part of a missile or bomb",
+              "examples": [
+                "The missile was designed to carry a nuclear payload."
+              ]
+            },
+            {
+              "definition": "the goods or passengers that a vehicle carries and that earn money for its owner",
+              "examples": [
+                "The new aircraft has a larger payload than older models, which makes it cheaper to run."
+              ]
+            }
+          ],
+          "usage": "Payload means the useful load being delivered, not the fuel or the vehicle itself. In computing it can also mean the harmful part of a virus, so check the context.",
+          "family": [
+            {
+              "word": "load",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1342,6 +3274,27 @@
           "synonyms": [
             "zero gravity",
             "microgravity"
+          ],
+          "ipa": {
+            "uk": "/ˈweɪtləsnəs/",
+            "us": "/ˈweɪtləsnəs/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Astronauts exercise for about two hours a day to reduce the harmful effects of weightlessness.",
+            "During weightlessness, fluids in the body move towards the head."
+          ],
+          "senses": [],
+          "usage": "Weightlessness describes the experience of floating; scientists prefer microgravity, because a small amount of gravity is still present in orbit. Zero gravity is common in everyday speech but not strictly accurate.",
+          "family": [
+            {
+              "word": "weightless",
+              "pos": "adjective"
+            },
+            {
+              "word": "weight",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1360,6 +3313,25 @@
           "synonyms": [
             "heavenly body",
             "astronomical object"
+          ],
+          "ipa": {
+            "uk": "/səˌlestiəl ˈbɒdi/",
+            "us": "/səˌlestʃl ˈbɑːdi/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "forms": "plural: celestial bodies",
+          "extraExamples": [
+            "Comets are icy celestial bodies that develop tails as they approach the sun.",
+            "The probe will collect dust from a small celestial body and bring it back to Earth."
+          ],
+          "senses": [],
+          "usage": "Celestial body is a formal or technical term; in general writing, object in space is fine. Heavenly body means the same but sounds old-fashioned or literary.",
+          "family": [
+            {
+              "word": "celestial",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1378,6 +3350,41 @@
           "synonyms": [
             "return",
             "descent"
+          ],
+          "ipa": {
+            "uk": "/riˈentri/",
+            "us": "/riˈentri/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "re-entry into something",
+              "example": "The capsule's heat shield protects the crew during re-entry into the atmosphere."
+            }
+          ],
+          "extraExamples": [
+            "Temperatures on the outside of a spacecraft can exceed a thousand degrees during re-entry.",
+            "Engineers designed the satellite to break up safely on re-entry at the end of its life."
+          ],
+          "senses": [
+            {
+              "definition": "the act of returning to a place, organisation or activity that you have left",
+              "examples": [
+                "Training courses can ease the re-entry of parents into the job market after years at home.",
+                "Prisoners often need support with their re-entry into society."
+              ]
+            }
+          ],
+          "usage": "Re-entry is written with a hyphen in British English (reentry is also seen in American English). In the general sense it is often followed by into: re-entry into work, education or society.",
+          "family": [
+            {
+              "word": "re-enter",
+              "pos": "verb"
+            },
+            {
+              "word": "entry",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1395,7 +3402,28 @@
           "example": "Even the nearest star beyond the sun is more than four light years from Earth.",
           "synonyms": [
             "astronomical distance unit"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈlaɪt jɪə(r)/",
+            "us": "/ˈlaɪt jɪr/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "The galaxy is about two million light years away, so we see it as it was two million years ago.",
+            "A light year is roughly nine and a half trillion kilometres."
+          ],
+          "senses": [
+            {
+              "definition": "light years: a very long time, or a very great difference in quality or progress",
+              "label": "informal",
+              "examples": [
+                "The new hospital is light years ahead of the old one in terms of equipment.",
+                "It feels like light years since we last met."
+              ]
+            }
+          ],
+          "usage": "A light year measures distance, not time, which is a common mistake. It is also written light-year; the informal plural phrase light years ahead/away means very much better or very far.",
+          "family": []
         },
         {
           "word": "uninhabitable",
@@ -1413,6 +3441,41 @@
           "synonyms": [
             "inhospitable",
             "unliveable"
+          ],
+          "ipa": {
+            "uk": "/ˌʌnɪnˈhæbɪtəbl/",
+            "us": "/ˌʌnɪnˈhæbɪtəbl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "be/become uninhabitable",
+              "example": "Rising sea levels could make some low-lying islands uninhabitable."
+            },
+            {
+              "pattern": "render/make something uninhabitable",
+              "example": "The earthquake rendered thousands of homes uninhabitable."
+            }
+          ],
+          "extraExamples": [
+            "Extreme heat may leave parts of the region uninhabitable for much of the year.",
+            "The old building was declared uninhabitable after inspectors found serious damage to the roof."
+          ],
+          "senses": [],
+          "usage": "Uninhabitable means people cannot live there; uninhabited means nobody lives there, even if they could. Inhospitable is used for places that are difficult or unpleasant to live in, but not necessarily impossible.",
+          "family": [
+            {
+              "word": "habitable",
+              "pos": "adjective"
+            },
+            {
+              "word": "inhabit",
+              "pos": "verb"
+            },
+            {
+              "word": "inhabitant",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1431,6 +3494,28 @@
           "synonyms": [
             "space radiation",
             "cosmic rays"
+          ],
+          "ipa": {
+            "uk": "/ˌkɒzmɪk ˌreɪdiˈeɪʃn/",
+            "us": "/ˌkɑːzmɪk ˌreɪdiˈeɪʃn/"
+          },
+          "level": "C1",
+          "register": "technical",
+          "extraExamples": [
+            "Airline pilots receive slightly more cosmic radiation than people who work on the ground.",
+            "The Earth's magnetic field shields us from much of the cosmic radiation that reaches our planet."
+          ],
+          "senses": [],
+          "usage": "Cosmic radiation is uncountable; the individual particles are called cosmic rays. It is different from solar radiation, which comes from the sun and includes ordinary sunlight.",
+          "family": [
+            {
+              "word": "cosmos",
+              "pos": "noun"
+            },
+            {
+              "word": "radiate",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1449,6 +3534,35 @@
           "synonyms": [
             "make habitable",
             "planetary engineering"
+          ],
+          "ipa": {
+            "uk": "/ˈterəfɔːm/",
+            "us": "/ˈterəfɔːrm/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "forms": "terraforms, terraforming, terraformed",
+          "patterns": [
+            {
+              "pattern": "terraform something",
+              "example": "Some scientists believe it would be impossible to terraform Venus because of its extreme heat."
+            },
+            {
+              "pattern": "be terraformed",
+              "example": "Even if Mars could be terraformed, the process would take many centuries."
+            }
+          ],
+          "extraExamples": [
+            "Before trying to terraform other planets, critics say, we should protect the one we already have.",
+            "Terraforming would require releasing huge amounts of gas to thicken a planet's atmosphere."
+          ],
+          "senses": [],
+          "usage": "Terraform is used mainly in science and science fiction; it often appears as the noun terraforming. Do not use it for ordinary landscape changes on Earth.",
+          "family": [
+            {
+              "word": "terraforming",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1466,6 +3580,27 @@
           "example": "Supporters claim that asteroid mining could one day reduce environmentally damaging extraction on Earth.",
           "synonyms": [
             "space mining"
+          ],
+          "ipa": {
+            "uk": "/ˈæstərɔɪd maɪnɪŋ/",
+            "us": "/ˈæstərɔɪd maɪnɪŋ/"
+          },
+          "level": "C2",
+          "extraExamples": [
+            "Asteroid mining is still far too expensive to compete with mining on Earth.",
+            "International law is unclear about who would own the metals obtained through asteroid mining."
+          ],
+          "senses": [],
+          "usage": "Asteroid mining refers to a future or experimental industry, so it is usually discussed with modal verbs (could, might) and words like prospect and potential. Space mining is a broader term that also includes the moon.",
+          "family": [
+            {
+              "word": "asteroid",
+              "pos": "noun"
+            },
+            {
+              "word": "mine",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1483,6 +3618,28 @@
           "example": "The emerging field of astrobiology combines chemistry, geology and biology to assess whether life could exist on other worlds.",
           "synonyms": [
             "exobiology"
+          ],
+          "ipa": {
+            "uk": "/ˌæstrəʊbaɪˈɒlədʒi/",
+            "us": "/ˌæstroʊbaɪˈɑːlədʒi/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "Astrobiology studies organisms that survive in extreme environments on Earth to guess where life might exist elsewhere.",
+            "Interest in astrobiology has grown since the discovery of water ice on several moons."
+          ],
+          "senses": [],
+          "usage": "Astrobiology is the name of a field, so it is uncountable and used without a; a person who works in it is an astrobiologist. Do not confuse it with astrology, which is not a science.",
+          "family": [
+            {
+              "word": "astrobiologist",
+              "pos": "noun"
+            },
+            {
+              "word": "biology",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1500,6 +3657,28 @@
           "example": "Astronomers have now confirmed thousands of exoplanets, a few of which lie in zones where liquid water could exist.",
           "synonyms": [
             "extrasolar planet"
+          ],
+          "ipa": {
+            "uk": "/ˈeksəʊplænɪt/",
+            "us": "/ˈeksoʊplænɪt/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "Most exoplanets are detected by the slight dimming of a star's light as the planet passes in front of it.",
+            "The newly found exoplanet is slightly larger than the Earth."
+          ],
+          "senses": [],
+          "usage": "Exoplanet is the standard scientific word; extrasolar planet is the longer, more formal equivalent. Use habitable exoplanet for one where liquid water might exist, without claiming that life exists there.",
+          "family": [
+            {
+              "word": "planet",
+              "pos": "noun"
+            },
+            {
+              "word": "planetary",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1517,6 +3696,33 @@
           "example": "Interstellar travel remains beyond current technology because of the immense distances involved.",
           "synonyms": [
             "deep-space"
+          ],
+          "ipa": {
+            "uk": "/ˌɪntəˈstelə(r)/",
+            "us": "/ˌɪntərˈstelər/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "interstellar + noun",
+              "example": "The probe became the first human-made object to enter interstellar space."
+            }
+          ],
+          "extraExamples": [
+            "Interstellar dust and gas are the raw materials from which new stars form.",
+            "Even at the speed of our fastest probes, interstellar journeys would last for many thousands of years."
+          ],
+          "senses": [],
+          "usage": "Interstellar means between stars; interplanetary means between planets, and intergalactic means between galaxies. It is used only before a noun.",
+          "family": [
+            {
+              "word": "stellar",
+              "pos": "adjective"
+            },
+            {
+              "word": "star",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1534,6 +3740,28 @@
           "example": "Strict planetary protection protocols require spacecraft bound for Mars to be carefully sterilised before launch.",
           "synonyms": [
             "contamination control"
+          ],
+          "ipa": {
+            "uk": "/ˌplænətri prəˈtekʃn/",
+            "us": "/ˌplænəteri prəˈtekʃn/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "Planetary protection is one reason why samples from Mars will be handled in sealed laboratories.",
+            "Private companies sending probes into space must also follow planetary protection guidelines."
+          ],
+          "senses": [],
+          "usage": "Planetary protection is a technical term in space policy and refers to biological contamination, not to defending planets from asteroids (that is called planetary defence).",
+          "family": [
+            {
+              "word": "planet",
+              "pos": "noun"
+            },
+            {
+              "word": "protect",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1551,6 +3779,28 @@
           "example": "Communications satellites in geostationary orbit appear fixed in the sky, so dishes on the ground can point permanently at them.",
           "synonyms": [
             "geosynchronous orbit"
+          ],
+          "ipa": {
+            "uk": "/ˌdʒiːəʊˌsteɪʃənri ˈɔːbɪt/",
+            "us": "/ˌdʒiːoʊˌsteɪʃəneri ˈɔːrbɪt/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "Weather satellites in geostationary orbit can watch the same region of the Earth around the clock.",
+            "A geostationary orbit lies roughly thirty-six thousand kilometres above the equator."
+          ],
+          "senses": [],
+          "usage": "A geostationary orbit is a special kind of geosynchronous orbit that lies directly above the equator; low Earth orbit is much closer to the surface. Use in or into with orbit (a satellite in geostationary orbit).",
+          "family": [
+            {
+              "word": "stationary",
+              "pos": "adjective"
+            },
+            {
+              "word": "orbit",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1568,6 +3818,29 @@
           "example": "As more countries become spacefaring nations, agreeing on rules for the use of orbit becomes increasingly urgent.",
           "synonyms": [
             "space-capable"
+          ],
+          "ipa": {
+            "uk": "/ˈspeɪsfeərɪŋ/",
+            "us": "/ˈspeɪsferɪŋ/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "spacefaring + noun",
+              "example": "Only a handful of spacefaring nations can launch astronauts on their own rockets."
+            }
+          ],
+          "extraExamples": [
+            "Humanity is still at the very beginning of its spacefaring history.",
+            "Becoming a spacefaring power has become a matter of national prestige for several countries."
+          ],
+          "senses": [],
+          "usage": "Spacefaring is formed like seafaring and is used mostly before a noun (nation, civilisation, species). Space-capable is more technical and less common.",
+          "family": [
+            {
+              "word": "seafaring",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1586,6 +3859,27 @@
           "synonyms": [
             "existential threat",
             "extinction risk"
+          ],
+          "ipa": {
+            "uk": "/ˌeɡzɪˌstenʃl ˈrɪsk/",
+            "us": "/ˌeɡzɪˌstenʃl ˈrɪsk/"
+          },
+          "level": "C2",
+          "extraExamples": [
+            "Some researchers rank uncontrolled artificial intelligence among the most serious existential risks.",
+            "A large asteroid impact is a rare but genuine existential risk."
+          ],
+          "senses": [],
+          "usage": "Use existential risk only for dangers to the survival of humanity as a whole, not for serious problems in general. Existential threat is also used more loosely, for example for a threat to a company's or a country's existence.",
+          "family": [
+            {
+              "word": "existence",
+              "pos": "noun"
+            },
+            {
+              "word": "exist",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1603,6 +3897,31 @@
           "example": "Building a self-sustaining colony on Mars would require methods of growing food and recycling water that do not yet exist at scale.",
           "synonyms": [
             "self-sufficient settlement"
+          ],
+          "ipa": {
+            "uk": "/ˌself səˌsteɪnɪŋ ˈkɒləni/",
+            "us": "/ˌself səˌsteɪnɪŋ ˈkɑːləni/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "A self-sustaining colony would need to produce its own oxygen as well as food.",
+            "Many experts doubt that a self-sustaining colony beyond Earth is possible this century."
+          ],
+          "senses": [],
+          "usage": "Self-sustaining stresses that the colony can continue without outside help; self-sufficient is very close. In essays, the phrase usually appears in discussions about the value of space exploration.",
+          "family": [
+            {
+              "word": "sustain",
+              "pos": "verb"
+            },
+            {
+              "word": "colonise",
+              "pos": "verb"
+            },
+            {
+              "word": "colonist",
+              "pos": "noun"
+            }
           ]
         }
       ]
@@ -1629,6 +3948,27 @@
           "synonyms": [
             "health service",
             "medical system"
+          ],
+          "ipa": {
+            "uk": "/ˈhelθkeə sɪstəm/",
+            "us": "/ˈhelθker sɪstəm/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "A strong healthcare system depends on having enough trained nurses as well as doctors.",
+            "Countries with universal healthcare systems tend to spend less per person on medical care."
+          ],
+          "senses": [],
+          "usage": "Healthcare is often written as one word in British English, though health care is also common. Health service is close in meaning; in the UK, the Health Service usually refers specifically to the NHS.",
+          "family": [
+            {
+              "word": "healthy",
+              "pos": "adjective"
+            },
+            {
+              "word": "care",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1647,6 +3987,27 @@
           "synonyms": [
             "non-communicable disease",
             "diet-related illness"
+          ],
+          "ipa": {
+            "uk": "/ˈlaɪfstaɪl dɪziːz/",
+            "us": "/ˈlaɪfstaɪl dɪziːz/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Many lifestyle diseases could be prevented by eating less sugar and walking more.",
+            "As incomes rise, lifestyle diseases often replace infections as the main threat to public health."
+          ],
+          "senses": [],
+          "usage": "Lifestyle disease is a useful general term in Task 2 essays about health; the more technical term non-communicable disease also includes conditions that are not caused by lifestyle. Avoid suggesting that people with these illnesses are always to blame.",
+          "family": [
+            {
+              "word": "lifestyle",
+              "pos": "noun"
+            },
+            {
+              "word": "diseased",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1665,6 +4026,27 @@
           "synonyms": [
             "psychological well-being",
             "emotional health"
+          ],
+          "ipa": {
+            "uk": "/ˌmentl ˈhelθ/",
+            "us": "/ˌmentl ˈhelθ/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Spending time in nature can have a positive effect on mental health.",
+            "Employers are increasingly expected to support the mental health of their staff."
+          ],
+          "senses": [],
+          "usage": "Mental health is uncountable and neutral; it covers good as well as poor psychological condition, so say mental health problems or mental illness when you mean a disorder. Well-being is broader and includes happiness and life satisfaction.",
+          "family": [
+            {
+              "word": "mentally",
+              "pos": "adverb"
+            },
+            {
+              "word": "healthy",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1683,6 +4065,33 @@
           "synonyms": [
             "immunisation",
             "inoculation"
+          ],
+          "ipa": {
+            "uk": "/ˌvæksɪˈneɪʃn/",
+            "us": "/ˌvæksɪˈneɪʃn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "vaccination against something",
+              "example": "Vaccination against measles is offered free to all children."
+            }
+          ],
+          "extraExamples": [
+            "Falling vaccination rates have led to outbreaks of diseases that were once rare.",
+            "Some parents delay vaccination because of misleading information online."
+          ],
+          "senses": [],
+          "usage": "Use vaccination against a disease, not for it. Immunisation is a close synonym and is common in official British usage; inoculation sounds more old-fashioned.",
+          "family": [
+            {
+              "word": "vaccinate",
+              "pos": "verb"
+            },
+            {
+              "word": "vaccine",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1701,6 +4110,23 @@
           "synonyms": [
             "population health",
             "community health"
+          ],
+          "ipa": {
+            "uk": "/ˌpʌblɪk ˈhelθ/",
+            "us": "/ˌpʌblɪk ˈhelθ/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Clean drinking water has done more for public health than almost any medical treatment.",
+            "Air pollution is now recognised as a major public health problem in large cities."
+          ],
+          "senses": [],
+          "usage": "Public health refers to the health of a whole population and to prevention (vaccination, clean water, campaigns), while healthcare usually means treating individual patients. It is uncountable.",
+          "family": [
+            {
+              "word": "publicly",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -1719,6 +4145,27 @@
           "synonyms": [
             "exercise",
             "physical exercise"
+          ],
+          "ipa": {
+            "uk": "/ˌfɪzɪkl ækˈtɪvəti/",
+            "us": "/ˌfɪzɪkl ækˈtɪvəti/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Adults are advised to do at least two and a half hours of moderate physical activity each week.",
+            "Cycling to school is an easy way to build physical activity into children's daily routines."
+          ],
+          "senses": [],
+          "usage": "Physical activity is broader than exercise: it includes housework, gardening and walking to work, not only planned sport. It is usually uncountable in this meaning.",
+          "family": [
+            {
+              "word": "physically",
+              "pos": "adverb"
+            },
+            {
+              "word": "active",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1737,7 +4184,33 @@
           "synonyms": [
             "adverse effect",
             "adverse reaction"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈsaɪd ɪfekt/",
+            "us": "/ˈsaɪd ɪfekt/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a side effect of something",
+              "example": "Drowsiness is a common side effect of some allergy tablets."
+            }
+          ],
+          "extraExamples": [
+            "Patients should report any unusual side effects to their doctor.",
+            "The new treatment causes fewer side effects than chemotherapy."
+          ],
+          "senses": [
+            {
+              "definition": "an unexpected result of a situation or action, in addition to the intended one",
+              "examples": [
+                "One positive side effect of working from home was a fall in traffic pollution.",
+                "Rising tourism has had the side effect of pushing up local house prices."
+              ]
+            }
+          ],
+          "usage": "Side effect is also written side-effect. For medicines it is usually unwanted, but in its general meaning a side effect can be positive or negative. Adverse effect is the more formal medical term.",
+          "family": []
         },
         {
           "word": "infectious disease",
@@ -1755,13 +4228,34 @@
           "synonyms": [
             "communicable disease",
             "contagious disease"
+          ],
+          "ipa": {
+            "uk": "/ɪnˌfekʃəs dɪˈziːz/",
+            "us": "/ɪnˌfekʃəs dɪˈziːz/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Crowded living conditions allow infectious diseases to spread quickly.",
+            "Global travel means that an infectious disease can cross continents within days."
+          ],
+          "senses": [],
+          "usage": "Infectious diseases are caused by germs such as bacteria and viruses and can spread in various ways; contagious usually emphasises spread by direct contact between people. The opposite in public health writing is non-communicable disease.",
+          "family": [
+            {
+              "word": "infect",
+              "pos": "verb"
+            },
+            {
+              "word": "infection",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "diagnose",
           "pos": "verb",
           "stage": 1,
-          "definition": "to identify an illness or problem by examining someone or something",
+          "definition": "to find out what illness a person has by examining them or carrying out tests",
           "uz": "tashxis qo'ymoq, kasallikni aniqlamoq",
           "collocations": [
             "be diagnosed with",
@@ -1773,6 +4267,50 @@
           "synonyms": [
             "identify",
             "detect"
+          ],
+          "ipa": {
+            "uk": "/ˈdaɪəɡnəʊz/",
+            "us": "/ˌdaɪəɡˈnoʊs/"
+          },
+          "level": "B2",
+          "forms": "diagnoses, diagnosing, diagnosed",
+          "patterns": [
+            {
+              "pattern": "be diagnosed with something",
+              "example": "She was diagnosed with diabetes at the age of forty."
+            },
+            {
+              "pattern": "diagnose somebody/something as something",
+              "example": "The rash was wrongly diagnosed as an allergy."
+            },
+            {
+              "pattern": "diagnose something",
+              "example": "Blood tests can diagnose many infections within hours."
+            }
+          ],
+          "extraExamples": [
+            "Artificial intelligence is helping doctors to diagnose eye disease from scans.",
+            "Many mental health conditions go undiagnosed for years."
+          ],
+          "senses": [
+            {
+              "definition": "to find the cause of a problem with a machine, system or situation",
+              "examples": [
+                "The report diagnoses the main weaknesses in the country's education system.",
+                "Mechanics use computers to diagnose engine faults."
+              ]
+            }
+          ],
+          "usage": "A common mistake is 'He was diagnosed diabetes'; the correct patterns are 'He was diagnosed with diabetes' or 'His diabetes was diagnosed'. The noun is diagnosis (plural diagnoses).",
+          "family": [
+            {
+              "word": "diagnosis",
+              "pos": "noun"
+            },
+            {
+              "word": "diagnostic",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1791,6 +4329,37 @@
           "synonyms": [
             "epidemic",
             "flare-up"
+          ],
+          "ipa": {
+            "uk": "/ˈaʊtbreɪk/",
+            "us": "/ˈaʊtbreɪk/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "an outbreak of something",
+              "example": "An outbreak of food poisoning was traced to a single restaurant."
+            }
+          ],
+          "extraExamples": [
+            "Poor sanitation in the camp led to an outbreak of cholera.",
+            "Early detection helps health workers stop an outbreak before it becomes an epidemic."
+          ],
+          "senses": [
+            {
+              "definition": "the sudden start of something unpleasant, such as war or violence",
+              "examples": [
+                "The outbreak of war forced millions of people to leave their homes.",
+                "Officials feared a fresh outbreak of violence after the election."
+              ]
+            }
+          ],
+          "usage": "An outbreak is usually local and sudden; an epidemic affects many people in a wider area, and a pandemic spreads across countries. The verb is break out (a disease or war breaks out).",
+          "family": [
+            {
+              "word": "break out",
+              "pos": "phrasal verb"
+            }
           ]
         },
         {
@@ -1809,6 +4378,31 @@
           "synonyms": [
             "global epidemic",
             "worldwide outbreak"
+          ],
+          "ipa": {
+            "uk": "/pænˈdemɪk/",
+            "us": "/pænˈdemɪk/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "During the pandemic, millions of employees started working from home.",
+            "Scientists warn that another pandemic is a question of when, not if."
+          ],
+          "senses": [
+            {
+              "definition": "(of a disease) existing in almost all of a country or the whole world",
+              "pos": "adjective",
+              "examples": [
+                "The pandemic virus spread to every continent within months."
+              ]
+            }
+          ],
+          "usage": "A pandemic is an epidemic that has spread internationally, so 'a global pandemic' is common but slightly repetitive. Use the pandemic for a specific recent one when the reader knows which you mean.",
+          "family": [
+            {
+              "word": "epidemic",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1825,8 +4419,39 @@
           ],
           "example": "Even a minor infection can become life-threatening for patients with weakened immune systems.",
           "synonyms": [
-            "fatal",
-            "potentially fatal"
+            "potentially fatal",
+            "critical"
+          ],
+          "ipa": {
+            "uk": "/ˈlaɪf θretnɪŋ/",
+            "us": "/ˈlaɪf θretnɪŋ/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "life-threatening + noun",
+              "example": "Severe allergies can trigger a life-threatening reaction within minutes."
+            },
+            {
+              "pattern": "be/become life-threatening",
+              "example": "Dehydration can quickly become life-threatening for young children."
+            }
+          ],
+          "extraExamples": [
+            "Ambulance crews give priority to patients with life-threatening injuries.",
+            "Some heatwaves are life-threatening for elderly people living alone."
+          ],
+          "senses": [],
+          "usage": "Life-threatening means that something could cause death; fatal means it actually does. It is useful for being precise in essays about health risks.",
+          "family": [
+            {
+              "word": "threaten",
+              "pos": "verb"
+            },
+            {
+              "word": "threat",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1845,6 +4470,27 @@
           "synonyms": [
             "immunity",
             "the body's defences"
+          ],
+          "ipa": {
+            "uk": "/ɪˈmjuːn sɪstəm/",
+            "us": "/ɪˈmjuːn sɪstəm/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Vaccines train the immune system to recognise a virus without causing the disease.",
+            "Lack of sleep may make the immune system less effective."
+          ],
+          "senses": [],
+          "usage": "Usually used with the or a possessive (the body's immune system). Note that phrases like 'boost the immune system' are common in advertising but scientists prefer more careful wording such as support or strengthen.",
+          "family": [
+            {
+              "word": "immune",
+              "pos": "adjective"
+            },
+            {
+              "word": "immunity",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1863,6 +4509,27 @@
           "synonyms": [
             "drug companies",
             "Big Pharma"
+          ],
+          "ipa": {
+            "uk": "/ˌfɑːməˌsuːtɪkl ˈɪndəstri/",
+            "us": "/ˌfɑːrməˌsuːtɪkl ˈɪndəstri/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "The pharmaceutical industry spends billions developing each new drug.",
+            "Some doctors worry about the influence of the pharmaceutical industry on medical research."
+          ],
+          "senses": [],
+          "usage": "This is the neutral, formal term. Big Pharma is informal and usually critical, so avoid it in a balanced essay unless you are reporting what critics say.",
+          "family": [
+            {
+              "word": "pharmacy",
+              "pos": "noun"
+            },
+            {
+              "word": "pharmaceuticals",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1881,6 +4548,33 @@
           "synonyms": [
             "health disparities",
             "unequal health outcomes"
+          ],
+          "ipa": {
+            "uk": "/ˈhelθ ɪnikwɒlətiz/",
+            "us": "/ˈhelθ ɪnikwɑːlətiz/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "health inequalities between groups",
+              "example": "Health inequalities between urban and rural areas have widened."
+            }
+          ],
+          "extraExamples": [
+            "Poor housing and low income are major causes of health inequalities.",
+            "Reducing health inequalities requires action on education and employment, not only on medical care."
+          ],
+          "senses": [],
+          "usage": "Usually plural. Health inequalities suggests the differences are unfair and avoidable; health disparities is the more common American term. It refers to outcomes, so do not use it simply to mean unequal access to hospitals.",
+          "family": [
+            {
+              "word": "unequal",
+              "pos": "adjective"
+            },
+            {
+              "word": "equality",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1899,6 +4593,23 @@
           "synonyms": [
             "basic healthcare",
             "general practice"
+          ],
+          "ipa": {
+            "uk": "/ˌpraɪməri ˈkeə(r)/",
+            "us": "/ˌpraɪmeri ˈker/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Most health problems can be managed in primary care without a hospital visit.",
+            "Long waiting times for primary care appointments push many patients towards emergency departments."
+          ],
+          "senses": [],
+          "usage": "Primary care (family doctors, local clinics) is followed by secondary care (hospital specialists) and tertiary care (highly specialised centres). It is uncountable.",
+          "family": [
+            {
+              "word": "primarily",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -1917,6 +4628,27 @@
           "synonyms": [
             "community immunity",
             "population immunity"
+          ],
+          "ipa": {
+            "uk": "/ˌhɜːd ɪˈmjuːnəti/",
+            "us": "/ˌhɜːrd ɪˈmjuːnəti/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Herd immunity protects babies who are too young to be vaccinated.",
+            "Experts estimate that around ninety-five per cent of people must be immune to measles for herd immunity to work."
+          ],
+          "senses": [],
+          "usage": "Herd immunity is the usual term in the media; community immunity is preferred by some health organisations because it sounds less like animals. It is uncountable.",
+          "family": [
+            {
+              "word": "immune",
+              "pos": "adjective"
+            },
+            {
+              "word": "immunise",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1935,6 +4667,35 @@
           "synonyms": [
             "eliminate",
             "wipe out"
+          ],
+          "ipa": {
+            "uk": "/ɪˈrædɪkeɪt/",
+            "us": "/ɪˈrædɪkeɪt/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "forms": "eradicates, eradicating, eradicated",
+          "patterns": [
+            {
+              "pattern": "eradicate something",
+              "example": "The programme aims to eradicate malaria from the region within twenty years."
+            },
+            {
+              "pattern": "be eradicated",
+              "example": "Some invasive plants are almost impossible to eradicate once they spread."
+            }
+          ],
+          "extraExamples": [
+            "Free school meals alone cannot eradicate child poverty.",
+            "Health workers are close to eradicating polio worldwide."
+          ],
+          "senses": [],
+          "usage": "Eradicate means removing something completely and permanently; reduce or tackle are more realistic when complete removal is unlikely. It is formal and is used for diseases, poverty, corruption and pests.",
+          "family": [
+            {
+              "word": "eradication",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1953,13 +4714,35 @@
           "synonyms": [
             "end-of-life care",
             "hospice care"
+          ],
+          "ipa": {
+            "uk": "/ˌpæliətɪv ˈkeə(r)/",
+            "us": "/ˌpæliətɪv ˈker/"
+          },
+          "level": "C2",
+          "register": "medical",
+          "extraExamples": [
+            "Palliative care teams support families as well as patients.",
+            "Palliative care can begin at the time of diagnosis, not only in the last days of life."
+          ],
+          "senses": [],
+          "usage": "Palliative care aims to relieve symptoms rather than cure; end-of-life care is part of it but narrower. The adjective palliative can also describe any action that reduces a problem without solving its cause.",
+          "family": [
+            {
+              "word": "palliative",
+              "pos": "adjective"
+            },
+            {
+              "word": "palliate",
+              "pos": "verb"
+            }
           ]
         },
         {
           "word": "comorbidity",
           "pos": "noun",
           "stage": 3,
-          "definition": "the presence of two or more illnesses in the same person at the same time",
+          "definition": "the presence of one or more other illnesses in a person who already has a particular disease; also, one of these other illnesses",
           "uz": "komorbidlik, hamroh (bir vaqtda kechadigan) kasalliklar",
           "collocations": [
             "patients with comorbidities",
@@ -1971,6 +4754,29 @@
           "synonyms": [
             "co-existing condition",
             "multimorbidity"
+          ],
+          "ipa": {
+            "uk": "/ˌkəʊmɔːˈbɪdəti/",
+            "us": "/ˌkoʊmɔːrˈbɪdəti/"
+          },
+          "level": "C2",
+          "register": "medical",
+          "forms": "plural: comorbidities",
+          "extraExamples": [
+            "Obesity is a common comorbidity in patients with heart disease.",
+            "Depression often occurs as a comorbidity alongside chronic pain."
+          ],
+          "senses": [],
+          "usage": "Comorbidity is a medical term; in general writing you can say other health conditions or underlying conditions. It is often used in the plural to describe patients with several conditions.",
+          "family": [
+            {
+              "word": "comorbid",
+              "pos": "adjective"
+            },
+            {
+              "word": "morbidity",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1989,6 +4795,24 @@
           "synonyms": [
             "paternalism",
             "state interference"
+          ],
+          "ipa": {
+            "uk": "/ˌnæni ˈsteɪt/",
+            "us": "/ˌnæni ˈsteɪt/"
+          },
+          "level": "C2",
+          "register": "informal, disapproving",
+          "extraExamples": [
+            "Critics of sugar taxes see them as a sign of the nanny state.",
+            "Supporters reply that protecting children from harmful products is not the nanny state but a basic duty of government."
+          ],
+          "senses": [],
+          "usage": "Nanny state is always critical, so in an essay use it to report an opposing view (some call this the nanny state). Paternalism is the neutral, academic word for the same idea.",
+          "family": [
+            {
+              "word": "nanny",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2007,6 +4831,27 @@
           "synonyms": [
             "overmedication",
             "excessive prescribing"
+          ],
+          "ipa": {
+            "uk": "/ˌəʊvəprɪˈskrɪpʃn/",
+            "us": "/ˌoʊvərprɪˈskrɪpʃn/"
+          },
+          "level": "C2",
+          "extraExamples": [
+            "Overprescription of sleeping pills can lead to dependence.",
+            "Doctors under time pressure may contribute to overprescription because writing a prescription is quicker than discussing alternatives."
+          ],
+          "senses": [],
+          "usage": "Overprescription is usually followed by of (the overprescription of antibiotics). The verb is overprescribe; overprescribing is equally common as a noun.",
+          "family": [
+            {
+              "word": "overprescribe",
+              "pos": "verb"
+            },
+            {
+              "word": "prescription",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2024,6 +4869,28 @@
           "example": "Some psychiatrists warn against the medicalisation of ordinary grief, arguing that not every form of sadness requires medication.",
           "synonyms": [
             "pathologisation"
+          ],
+          "ipa": {
+            "uk": "/ˌmedɪkəlaɪˈzeɪʃn/",
+            "us": "/ˌmedɪkələˈzeɪʃn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "extraExamples": [
+            "Sociologists have criticised the medicalisation of childbirth.",
+            "The medicalisation of shyness may lead to unnecessary treatment."
+          ],
+          "senses": [],
+          "usage": "Medicalisation is usually critical, suggesting that ordinary life is being treated as illness. It is spelt medicalization in American English; the verb is medicalise.",
+          "family": [
+            {
+              "word": "medicalise",
+              "pos": "verb"
+            },
+            {
+              "word": "medical",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -2042,6 +4909,30 @@
           "synonyms": [
             "effectiveness",
             "potency"
+          ],
+          "ipa": {
+            "uk": "/ˈefɪkəsi/",
+            "us": "/ˈefɪkəsi/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "the efficacy of something",
+              "example": "Researchers questioned the efficacy of the diet in preventing heart disease."
+            }
+          ],
+          "extraExamples": [
+            "Trials showed that the vaccine had high efficacy against severe illness.",
+            "There is little evidence of the efficacy of many herbal remedies."
+          ],
+          "senses": [],
+          "usage": "In medicine, efficacy often means how well a treatment works under ideal trial conditions, while effectiveness means how well it works in everyday use. Do not confuse efficacy with efficiency, which is about using resources well.",
+          "family": [
+            {
+              "word": "efficacious",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -2059,6 +4950,23 @@
           "example": "Many of the benefits reported by users of alternative remedies may be explained by the placebo effect.",
           "synonyms": [
             "placebo response"
+          ],
+          "ipa": {
+            "uk": "/pləˈsiːbəʊ ɪfekt/",
+            "us": "/pləˈsiːboʊ ɪfekt/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "The placebo effect is strongest for symptoms such as pain and tiredness.",
+            "To rule out the placebo effect, neither patients nor doctors knew who was receiving the real drug."
+          ],
+          "senses": [],
+          "usage": "A placebo is a harmless substance with no active ingredient; the placebo effect is the improvement it produces. Use the phrase when explaining why controlled trials need a comparison group.",
+          "family": [
+            {
+              "word": "placebo",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2077,7 +4985,34 @@
           "synonyms": [
             "prioritisation",
             "sorting"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈtriːɑːʒ/",
+            "us": "/ˈtriːɑːʒ/"
+          },
+          "level": "C2",
+          "register": "medical",
+          "extraExamples": [
+            "After the earthquake, doctors set up a triage area outside the damaged hospital.",
+            "Telephone triage helps decide whether callers need an ambulance or a routine appointment."
+          ],
+          "senses": [
+            {
+              "definition": "to decide which patients should be treated first according to how serious their condition is",
+              "pos": "verb",
+              "examples": [
+                "Nurses triaged more than two hundred patients during the night."
+              ]
+            },
+            {
+              "definition": "the process of deciding which of many problems or tasks to deal with first",
+              "examples": [
+                "With limited funds, the charity had to carry out a kind of triage among its projects."
+              ]
+            }
+          ],
+          "usage": "Triage comes from French and is pronounced /ˈtriːɑːʒ/. In general writing it can be used figuratively for prioritising limited resources; prioritisation is the plain alternative.",
+          "family": []
         },
         {
           "word": "asymptomatic",
@@ -2095,6 +5030,38 @@
           "synonyms": [
             "symptom-free",
             "without symptoms"
+          ],
+          "ipa": {
+            "uk": "/ˌeɪsɪmptəˈmætɪk/",
+            "us": "/ˌeɪsɪmptəˈmætɪk/"
+          },
+          "level": "C2",
+          "register": "medical",
+          "patterns": [
+            {
+              "pattern": "asymptomatic + noun",
+              "example": "Mass testing was used to find asymptomatic cases in schools."
+            },
+            {
+              "pattern": "be/remain asymptomatic",
+              "example": "Many people with high blood pressure remain asymptomatic for years."
+            }
+          ],
+          "extraExamples": [
+            "Because the disease is often asymptomatic, regular screening is recommended.",
+            "Asymptomatic infections make outbreaks harder to control."
+          ],
+          "senses": [],
+          "usage": "Asymptomatic is a medical term; in general writing, symptom-free or without symptoms is easier to read. Do not confuse it with a mild case, in which some symptoms are present.",
+          "family": [
+            {
+              "word": "symptom",
+              "pos": "noun"
+            },
+            {
+              "word": "symptomatic",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -2113,6 +5080,28 @@
           "synonyms": [
             "regional inequality",
             "geographical disparity"
+          ],
+          "ipa": {
+            "uk": "/ˈpəʊstkəʊd lɒtəri/",
+            "us": "/ˈpoʊstkoʊd lɑːtəri/"
+          },
+          "level": "C2",
+          "register": "British English, informal",
+          "extraExamples": [
+            "Campaigners say that access to mental health services is a postcode lottery.",
+            "A national standard for cancer treatment would help end the postcode lottery."
+          ],
+          "senses": [],
+          "usage": "Postcode lottery is a critical, mainly British journalistic phrase; in a formal essay, regional variation in services or geographical inequality is more neutral. The American equivalent idea is sometimes expressed with zip code.",
+          "family": [
+            {
+              "word": "postcode",
+              "pos": "noun"
+            },
+            {
+              "word": "lottery",
+              "pos": "noun"
+            }
           ]
         }
       ]
@@ -2139,6 +5128,27 @@
           "synonyms": [
             "population increase",
             "demographic growth"
+          ],
+          "ipa": {
+            "uk": "/ˌpɒpjuˈleɪʃn ɡrəʊθ/",
+            "us": "/ˌpɑːpjuˈleɪʃn ɡroʊθ/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Population growth in the region has slowed sharply over the past thirty years.",
+            "Rapid population growth puts pressure on water supplies, schools and housing."
+          ],
+          "senses": [],
+          "usage": "Population growth is uncountable and is often described with adjectives such as rapid, slow, steady or negative. In Task 1, you can also write that the population grew, rose or increased.",
+          "family": [
+            {
+              "word": "populate",
+              "pos": "verb"
+            },
+            {
+              "word": "populous",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -2155,7 +5165,28 @@
           ],
           "example": "When the fertility rate stays below about 2.1 children per woman, a population will eventually shrink unless immigration fills the gap.",
           "synonyms": [
-            "birth rate"
+            "total fertility rate"
+          ],
+          "ipa": {
+            "uk": "/fəˈtɪləti reɪt/",
+            "us": "/fərˈtɪləti reɪt/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Fertility rates tend to fall as more women stay in education for longer.",
+            "The country's fertility rate has dropped to just over one child per woman."
+          ],
+          "senses": [],
+          "usage": "Do not confuse fertility rate (average children per woman) with birth rate (births per 1,000 people per year); they are related but measured differently. Fertility rates rise and fall, or are high and low, not big or small.",
+          "family": [
+            {
+              "word": "fertile",
+              "pos": "adjective"
+            },
+            {
+              "word": "fertility",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2174,7 +5205,25 @@
           "synonyms": [
             "exodus of talent",
             "human capital flight"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈbreɪn dreɪn/",
+            "us": "/ˈbreɪn dreɪn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a brain drain from somewhere to somewhere",
+              "example": "There has been a steady brain drain of nurses from poorer countries to richer ones."
+            }
+          ],
+          "extraExamples": [
+            "Low salaries in universities have caused a serious brain drain.",
+            "The government offered tax breaks to graduates in an attempt to stop the brain drain."
+          ],
+          "senses": [],
+          "usage": "Brain drain is slightly informal but widely used in academic and journalistic writing; it is usually seen from the point of view of the country losing people. The opposite is brain gain.",
+          "family": []
         },
         {
           "word": "immigration policy",
@@ -2191,7 +5240,28 @@
           "example": "Countries with shrinking workforces may need to relax their immigration policy to fill labour shortages.",
           "synonyms": [
             "migration policy",
-            "border policy"
+            "immigration rules"
+          ],
+          "ipa": {
+            "uk": "/ˌɪmɪˈɡreɪʃn pɒləsi/",
+            "us": "/ˌɪmɪˈɡreɪʃn pɑːləsi/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Changes in immigration policy have made it harder for overseas students to stay after graduating.",
+            "A well-designed immigration policy can help fill gaps in the labour market."
+          ],
+          "senses": [],
+          "usage": "Immigration policy concerns people coming into a country; emigration is about leaving. It can be countable (different immigration policies) or uncountable (a debate on immigration policy).",
+          "family": [
+            {
+              "word": "immigrate",
+              "pos": "verb"
+            },
+            {
+              "word": "immigrant",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2209,6 +5279,27 @@
           "example": "Cities with high population density can provide public transport more efficiently than sprawling suburbs.",
           "synonyms": [
             "density of population"
+          ],
+          "ipa": {
+            "uk": "/ˌpɒpjuˈleɪʃn densəti/",
+            "us": "/ˌpɑːpjuˈleɪʃn densəti/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "Population density is highest along the coast and lowest in the mountainous interior.",
+            "High population density can increase the spread of infectious disease."
+          ],
+          "senses": [],
+          "usage": "Population density describes how crowded an area is, not how many people live there in total. Describe it as high or low, not big or small; the adjective is densely populated.",
+          "family": [
+            {
+              "word": "dense",
+              "pos": "adjective"
+            },
+            {
+              "word": "densely",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -2227,7 +5318,20 @@
           "synonyms": [
             "population count",
             "population survey"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈsensəs/",
+            "us": "/ˈsensəs/"
+          },
+          "level": "C1",
+          "forms": "plural: censuses",
+          "extraExamples": [
+            "Most countries carry out a census every ten years.",
+            "Historians use old census records to trace how families moved from the countryside to cities."
+          ],
+          "senses": [],
+          "usage": "A census counts the whole population, while a survey questions only a sample. Use take or conduct with census, and in the census when referring to its results.",
+          "family": []
         },
         {
           "word": "working-age population",
@@ -2243,8 +5347,24 @@
           ],
           "example": "As the working-age population shrinks, fewer taxpayers are left to fund pensions and healthcare for retirees.",
           "synonyms": [
-            "labour force",
-            "economically active population"
+            "people of working age"
+          ],
+          "ipa": {
+            "uk": "/ˌwɜːkɪŋ eɪdʒ ˌpɒpjuˈleɪʃn/",
+            "us": "/ˌwɜːrkɪŋ eɪdʒ ˌpɑːpjuˈleɪʃn/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "The working-age population is expected to peak within the next decade.",
+            "Automation may help countries whose working-age population is falling."
+          ],
+          "senses": [],
+          "usage": "The working-age population counts everyone in the right age range, whether or not they have a job; the labour force (or workforce) includes only people who are working or looking for work. Do not use the terms as exact synonyms.",
+          "family": [
+            {
+              "word": "work",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -2263,6 +5383,28 @@
           "synonyms": [
             "pensioners",
             "older people"
+          ],
+          "ipa": {
+            "uk": "/ˌsiːniə ˈsɪtɪznz/",
+            "us": "/ˌsiːniər ˈsɪtɪznz/"
+          },
+          "level": "B2",
+          "forms": "singular: senior citizen",
+          "extraExamples": [
+            "Many museums offer reduced entry prices for senior citizens.",
+            "Volunteers visit senior citizens who live alone to reduce loneliness."
+          ],
+          "senses": [],
+          "usage": "Senior citizens is polite and respectful; older people is the most neutral choice in academic writing, while the elderly can sound impersonal. Avoid old people in formal essays.",
+          "family": [
+            {
+              "word": "seniority",
+              "pos": "noun"
+            },
+            {
+              "word": "citizen",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2281,6 +5423,37 @@
           "synonyms": [
             "thinly populated",
             "underpopulated"
+          ],
+          "ipa": {
+            "uk": "/ˌspɑːsli ˈpɒpjuleɪtɪd/",
+            "us": "/ˌspɑːrsli ˈpɑːpjuleɪtɪd/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a sparsely populated + noun",
+              "example": "Mobile clinics bring basic healthcare to sparsely populated areas."
+            },
+            {
+              "pattern": "be sparsely populated",
+              "example": "The northern half of the country is sparsely populated because of its harsh climate."
+            }
+          ],
+          "extraExamples": [
+            "Broadband companies often ignore sparsely populated regions because they are less profitable.",
+            "Even sparsely populated islands can suffer from overtourism in summer."
+          ],
+          "senses": [],
+          "usage": "The opposite is densely populated. Underpopulated suggests there are too few people for the area's needs, while sparsely populated simply describes a low density without judgement.",
+          "family": [
+            {
+              "word": "sparse",
+              "pos": "adjective"
+            },
+            {
+              "word": "populate",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -2299,6 +5472,38 @@
           "synonyms": [
             "move abroad",
             "relocate"
+          ],
+          "ipa": {
+            "uk": "/ˈemɪɡreɪt/",
+            "us": "/ˈemɪɡreɪt/"
+          },
+          "level": "B2",
+          "forms": "emigrates, emigrating, emigrated",
+          "patterns": [
+            {
+              "pattern": "emigrate (from somewhere) (to somewhere)",
+              "example": "His grandparents emigrated from Ireland to Canada in the 1950s."
+            },
+            {
+              "pattern": "emigrate in search of something",
+              "example": "Many young nurses emigrate in search of better working conditions."
+            }
+          ],
+          "extraExamples": [
+            "When skilled workers emigrate, the cost of their education is lost to their home country.",
+            "Fewer people emigrated during the economic boom."
+          ],
+          "senses": [],
+          "usage": "Emigrate is used from the point of view of the country people leave; immigrate is used from the point of view of the country they move to; migrate is the general word and can also be temporary or within a country.",
+          "family": [
+            {
+              "word": "emigration",
+              "pos": "noun"
+            },
+            {
+              "word": "emigrant",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2317,6 +5522,32 @@
           "synonyms": [
             "money transfers",
             "migrant transfers"
+          ],
+          "ipa": {
+            "uk": "/rɪˈmɪtnsɪz/",
+            "us": "/rɪˈmɪtnsɪz/"
+          },
+          "level": "C2",
+          "forms": "singular: remittance",
+          "extraExamples": [
+            "Remittances help families pay for school fees and medical bills.",
+            "When the host economy slows down, the value of remittances sent home often falls."
+          ],
+          "senses": [
+            {
+              "definition": "remittance: a sum of money sent to pay for something",
+              "label": "formal",
+              "examples": [
+                "Please return the form with your remittance by the end of the month."
+              ]
+            }
+          ],
+          "usage": "In development economics, remittances (usually plural) means money sent home by migrant workers. Do not use it for foreign aid, which comes from governments and organisations.",
+          "family": [
+            {
+              "word": "remit",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -2335,6 +5566,27 @@
           "synonyms": [
             "population decline",
             "declining population"
+          ],
+          "ipa": {
+            "uk": "/ˌʃrɪŋkɪŋ ˌpɒpjuˈleɪʃn/",
+            "us": "/ˌʃrɪŋkɪŋ ˌpɑːpjuˈleɪʃn/"
+          },
+          "level": "B2",
+          "extraExamples": [
+            "A shrinking population can lead to empty houses and closed schools in rural areas.",
+            "Several countries are trying to slow their shrinking population with incentives for families."
+          ],
+          "senses": [],
+          "usage": "Shrinking is a vivid, slightly informal word; declining population or population decline is more formal. In Task 1, write that the population fell or decreased rather than shrank when describing a chart.",
+          "family": [
+            {
+              "word": "shrink",
+              "pos": "verb"
+            },
+            {
+              "word": "shrinkage",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2353,6 +5605,23 @@
           "synonyms": [
             "age profile",
             "age distribution"
+          ],
+          "ipa": {
+            "uk": "/ˈeɪdʒ strʌktʃə(r)/",
+            "us": "/ˈeɪdʒ strʌktʃər/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "The age structure of a population affects how much it spends on schools and pensions.",
+            "Migration of young workers to cities has changed the age structure of many villages."
+          ],
+          "senses": [],
+          "usage": "Age structure is a technical but common term in geography and economics; age profile is less formal. It is usually shown in a population pyramid.",
+          "family": [
+            {
+              "word": "structural",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -2370,7 +5639,24 @@
           "example": "The population pyramid shows a narrow base, which indicates a low birth rate and an ageing society.",
           "synonyms": [
             "age-sex pyramid",
-            "age-sex structure"
+            "age pyramid"
+          ],
+          "ipa": {
+            "uk": "/ˌpɒpjuˈleɪʃn pɪrəmɪd/",
+            "us": "/ˌpɑːpjuˈleɪʃn pɪrəmɪd/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "A population pyramid with a wide base is typical of countries with high birth rates.",
+            "Compare the two population pyramids and describe how the age structure changed between 1960 and 2020."
+          ],
+          "senses": [],
+          "usage": "Population pyramid is common in IELTS Task 1. Describe its shape (a wide base, a narrow top, bulges, an inverted shape) and what it tells us about birth rates and life expectancy.",
+          "family": [
+            {
+              "word": "pyramidal",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -2388,6 +5674,24 @@
           "example": "In some European countries, natural increase has turned negative, so any population growth now comes from immigration.",
           "synonyms": [
             "natural growth"
+          ],
+          "ipa": {
+            "uk": "/ˌnætʃrəl ˈɪŋkriːs/",
+            "us": "/ˌnætʃrəl ˈɪŋkriːs/"
+          },
+          "level": "C1",
+          "register": "technical",
+          "extraExamples": [
+            "In much of Africa, natural increase remains high because birth rates are well above death rates.",
+            "The rate of natural increase is calculated by subtracting the death rate from the birth rate."
+          ],
+          "senses": [],
+          "usage": "Natural increase ignores migration; total population change combines natural increase and net migration. When deaths exceed births, geographers speak of natural decrease or negative natural increase.",
+          "family": [
+            {
+              "word": "naturally",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -2405,6 +5709,27 @@
           "example": "Net migration figures have become a central issue in political debates across Europe.",
           "synonyms": [
             "migration balance"
+          ],
+          "ipa": {
+            "uk": "/ˌnet maɪˈɡreɪʃn/",
+            "us": "/ˌnet maɪˈɡreɪʃn/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Net migration was negative throughout the 1990s, as more people left than arrived.",
+            "Without positive net migration, the country's population would already be falling."
+          ],
+          "senses": [],
+          "usage": "Net means after subtracting, so net migration can be positive or negative. Do not use it for the total number of immigrants; that is gross immigration.",
+          "family": [
+            {
+              "word": "migrate",
+              "pos": "verb"
+            },
+            {
+              "word": "migrant",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2421,15 +5746,37 @@
           ],
           "example": "Canada and Australia use points-based systems to attract skilled migrants in fields such as medicine and engineering.",
           "synonyms": [
-            "skilled workers from abroad",
-            "economic migrants"
+            "skilled immigrants",
+            "skilled workers from abroad"
+          ],
+          "ipa": {
+            "uk": "/ˌskɪld ˈmaɪɡrənts/",
+            "us": "/ˌskɪld ˈmaɪɡrənts/"
+          },
+          "level": "B2",
+          "forms": "singular: skilled migrant",
+          "extraExamples": [
+            "Skilled migrants fill important gaps in hospitals and technology firms.",
+            "Countries compete to attract skilled migrants by offering fast-track visas."
+          ],
+          "senses": [],
+          "usage": "Skilled migrants are defined by their qualifications; economic migrants are people who move for work or money in general, whatever their skills, so the terms are not interchangeable.",
+          "family": [
+            {
+              "word": "skill",
+              "pos": "noun"
+            },
+            {
+              "word": "migration",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "infant mortality",
           "pos": "noun phrase",
           "stage": 2,
-          "definition": "the number of babies who die before their first birthday, usually measured per 1,000 live births",
+          "definition": "the death of babies before their first birthday; also, the number of such deaths, usually measured per 1,000 live births",
           "uz": "go'daklar o'limi (bir yoshgacha bo'lgan bolalar o'limi)",
           "collocations": [
             "reduce infant mortality",
@@ -2440,6 +5787,27 @@
           "example": "Falling infant mortality is usually followed by a fall in birth rates, as parents no longer need large families to ensure that some children survive.",
           "synonyms": [
             "infant death rate"
+          ],
+          "ipa": {
+            "uk": "/ˌɪnfənt mɔːˈtæləti/",
+            "us": "/ˌɪnfənt mɔːrˈtæləti/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Clean water and vaccination have dramatically reduced infant mortality.",
+            "Infant mortality is still much higher in rural areas than in the capital."
+          ],
+          "senses": [],
+          "usage": "Infant mortality refers to babies under one year old; child mortality usually covers children under five. In Task 1 use the infant mortality rate with numbers (the rate fell from 50 to 20 per 1,000 live births).",
+          "family": [
+            {
+              "word": "mortal",
+              "pos": "adjective"
+            },
+            {
+              "word": "infancy",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2458,6 +5826,28 @@
           "synonyms": [
             "elderly care",
             "eldercare"
+          ],
+          "ipa": {
+            "uk": "/ˌdʒeriˈætrɪk keə(r)/",
+            "us": "/ˌdʒeriˈætrɪk ker/"
+          },
+          "level": "C1",
+          "register": "medical",
+          "extraExamples": [
+            "Geriatric care often involves managing several long-term conditions at once.",
+            "Hospitals are expanding their geriatric care units to cope with an ageing population."
+          ],
+          "senses": [],
+          "usage": "Geriatric is a medical word; in general writing, elderly care or care for older people sounds more natural and less clinical. Avoid using geriatric to describe people, as it can sound insulting.",
+          "family": [
+            {
+              "word": "geriatrics",
+              "pos": "noun"
+            },
+            {
+              "word": "geriatrician",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2476,6 +5866,42 @@
           "synonyms": [
             "pro-birth",
             "natalist"
+          ],
+          "ipa": {
+            "uk": "/ˌprəʊˈneɪtəlɪst/",
+            "us": "/ˌproʊˈneɪtəlɪst/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "pronatalist + noun",
+              "example": "Pronatalist measures such as longer parental leave have had only a modest effect on birth rates."
+            }
+          ],
+          "extraExamples": [
+            "Some governments have turned to pronatalist campaigns as their populations age.",
+            "Critics argue that pronatalist policy should not put pressure on women to have children."
+          ],
+          "senses": [
+            {
+              "definition": "a person who supports policies that encourage people to have more children",
+              "pos": "noun",
+              "examples": [
+                "Pronatalists argue that higher birth rates are needed to fund future pensions."
+              ]
+            }
+          ],
+          "usage": "Pronatalist is a technical term from demography, usually used before policy, policies or measures. The opposite is antinatalist, describing policies that discourage births.",
+          "family": [
+            {
+              "word": "pronatalism",
+              "pos": "noun"
+            },
+            {
+              "word": "natal",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -2493,6 +5919,28 @@
           "example": "Countries that invest in education and jobs can reap a demographic dividend as their large youth population enters the workforce.",
           "synonyms": [
             "demographic bonus"
+          ],
+          "ipa": {
+            "uk": "/ˌdeməˌɡræfɪk ˈdɪvɪdend/",
+            "us": "/ˌdeməˌɡræfɪk ˈdɪvɪdend/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "The demographic dividend will be wasted if young people cannot find jobs.",
+            "Economists credit part of East Asia's rapid growth to a demographic dividend."
+          ],
+          "senses": [],
+          "usage": "A demographic dividend is an opportunity, not a guarantee: it depends on education, jobs and health. The phrase uses dividend metaphorically to mean a benefit, as in a peace dividend.",
+          "family": [
+            {
+              "word": "demography",
+              "pos": "noun"
+            },
+            {
+              "word": "demographer",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2510,6 +5958,28 @@
           "example": "Most industrialised countries have completed the demographic transition, with both birth and death rates now low.",
           "synonyms": [
             "demographic shift"
+          ],
+          "ipa": {
+            "uk": "/ˌdeməˌɡræfɪk trænˈzɪʃn/",
+            "us": "/ˌdeməˌɡræfɪk trænˈzɪʃn/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "During the demographic transition, death rates usually fall before birth rates do, so the population grows quickly.",
+            "Many African countries are in the middle of the demographic transition."
+          ],
+          "senses": [],
+          "usage": "The demographic transition is usually described as a model with stages; refer to the demographic transition model when explaining the theory. Demographic shift is a looser, non-technical term for any change in population.",
+          "family": [
+            {
+              "word": "demographic",
+              "pos": "adjective"
+            },
+            {
+              "word": "transitional",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -2527,6 +5997,38 @@
           "example": "So far, Malthusian predictions of mass famine have been confounded by dramatic increases in agricultural productivity.",
           "synonyms": [
             "alarmist"
+          ],
+          "ipa": {
+            "uk": "/mælˈθjuːziən/",
+            "us": "/mælˈθuːʒn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "Malthusian + noun",
+              "example": "Malthusian warnings about overpopulation became popular again in the 1970s."
+            }
+          ],
+          "extraExamples": [
+            "Some environmentalists hold a broadly Malthusian view of the planet's limits.",
+            "The Green Revolution helped many countries avoid a Malthusian crisis."
+          ],
+          "senses": [
+            {
+              "definition": "a person who believes that population growth will outstrip food supplies unless it is controlled",
+              "pos": "noun",
+              "examples": [
+                "Modern Malthusians point to water shortages as evidence of their case."
+              ]
+            }
+          ],
+          "usage": "Malthusian comes from the economist Thomas Malthus and is always capitalised. It is often used critically for predictions that are seen as too pessimistic; alarmist is a general near-synonym, not an exact one.",
+          "family": [
+            {
+              "word": "Malthusianism",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2544,6 +6046,28 @@
           "example": "Decades of sub-replacement fertility mean that some countries will see their populations fall even if birth rates recover.",
           "synonyms": [
             "below-replacement fertility"
+          ],
+          "ipa": {
+            "uk": "/ˌsʌb rɪˌpleɪsmənt fəˈtɪləti/",
+            "us": "/ˌsʌb rɪˌpleɪsmənt fərˈtɪləti/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "extraExamples": [
+            "Most European countries have experienced sub-replacement fertility for several decades.",
+            "Sub-replacement fertility does not cause an immediate fall in population if life expectancy is still rising."
+          ],
+          "senses": [],
+          "usage": "Replacement-level fertility is about 2.1 children per woman in most developed countries; anything below that is sub-replacement (or below-replacement) fertility. Use the term in essays about ageing and shrinking populations.",
+          "family": [
+            {
+              "word": "replace",
+              "pos": "verb"
+            },
+            {
+              "word": "replacement",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -2560,8 +6084,29 @@
           ],
           "example": "Businesses are increasingly tapping into the silver economy by designing products and services for active retirees.",
           "synonyms": [
-            "grey market",
-            "senior market"
+            "senior market",
+            "longevity economy"
+          ],
+          "ipa": {
+            "uk": "/ˌsɪlvər ɪˈkɒnəmi/",
+            "us": "/ˌsɪlvər ɪˈkɑːnəmi/"
+          },
+          "level": "C2",
+          "extraExamples": [
+            "Travel companies are adapting their holidays to the silver economy.",
+            "Smart home devices that help older people live independently are a fast-growing part of the silver economy."
+          ],
+          "senses": [],
+          "usage": "Silver refers to grey or white hair, so the phrase is a positive way to describe older consumers as a market. Avoid grey market as a synonym in essays, because it usually means unofficial trade in goods.",
+          "family": [
+            {
+              "word": "economic",
+              "pos": "adjective"
+            },
+            {
+              "word": "economise",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -2580,6 +6125,23 @@
           "synonyms": [
             "population stability",
             "a stable population"
+          ],
+          "ipa": {
+            "uk": "/ˌzɪərəʊ ˌpɒpjuˈleɪʃn ɡrəʊθ/",
+            "us": "/ˌzɪroʊ ˌpɑːpjuˈleɪʃn ɡroʊθ/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "Several European countries are close to zero population growth.",
+            "Zero population growth would mean that schools and hospitals could be planned for a stable number of users."
+          ],
+          "senses": [],
+          "usage": "Zero population growth (often shortened to ZPG) describes a stable population, not a falling one; a falling population has negative growth. It can be a description or a policy goal.",
+          "family": [
+            {
+              "word": "grow",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -2598,7 +6160,41 @@
           "synonyms": [
             "generation",
             "age group"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈkəʊhɔːt/",
+            "us": "/ˈkoʊhɔːrt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "a cohort of somebody",
+              "example": "The study followed a cohort of ten thousand children from birth to adulthood."
+            }
+          ],
+          "extraExamples": [
+            "Each new cohort of students arrives with different digital skills.",
+            "Younger cohorts are marrying later than their parents did."
+          ],
+          "senses": [
+            {
+              "definition": "a group of people who support or follow a particular person",
+              "label": "disapproving",
+              "examples": [
+                "The minister arrived with a cohort of advisers and journalists."
+              ]
+            },
+            {
+              "definition": "one of the ten units of soldiers that made up a legion in the army of ancient Rome",
+              "label": "history",
+              "examples": [
+                "Each Roman cohort contained several hundred soldiers."
+              ]
+            }
+          ],
+          "usage": "In research and statistics, a cohort is a group defined by a shared experience, usually being born or starting something at the same time; a cohort study follows such a group over time. Generation is less precise and refers only to age.",
+          "family": []
         },
         {
           "word": "brain gain",
@@ -2616,7 +6212,19 @@
           "synonyms": [
             "talent influx",
             "inflow of talent"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈbreɪn ɡeɪn/",
+            "us": "/ˈbreɪn ɡeɪn/"
+          },
+          "level": "C1",
+          "extraExamples": [
+            "The city enjoys a brain gain as international students stay on to work after graduating.",
+            "Brain gain can boost innovation, but it may deepen inequality between countries."
+          ],
+          "senses": [],
+          "usage": "Brain gain is formed as the opposite of brain drain and describes the benefit to the receiving country. It is slightly informal, so in very formal writing you can say an inflow of skilled workers.",
+          "family": []
         }
       ]
     }

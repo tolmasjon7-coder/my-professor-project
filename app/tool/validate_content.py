@@ -34,7 +34,7 @@ def stem_in(word, text):
     w = norm(word)
     if w in t:
         return True
-    parts = w.split()
+    parts = re.split(r"[\s-]+", w)
     stems = [p[:-2] if len(p) > 5 else (p[:-1] if len(p) > 3 else p) for p in parts]
     pattern = r"\b" + r"\w*\W+".join(re.escape(s) for s in stems)
     return re.search(pattern, t) is not None
@@ -62,6 +62,116 @@ def need(r, obj, where, *fields):
             r.err(where, f"missing or empty '{f}'")
             ok = False
     return ok
+
+
+LEVELS = ("B1", "B2", "C1", "C2")
+POS = ("noun", "verb", "adjective", "adverb", "phrasal verb", "noun phrase",
+       "verb phrase", "adjective phrase", "adverb phrase",
+       "prepositional phrase", "linking phrase", "phrase", "conjunction",
+       "preposition", "determiner")
+PATTERN_POS = ("verb", "adjective", "phrasal verb")
+
+
+def sentence(text):
+    return isinstance(text, str) and text.strip().endswith((".", "?", "!"))
+
+
+def word_forms(w):
+    """The headword plus its listed forms ("falls, falling, fell, fallen")."""
+    forms = [w["word"]]
+    for part in re.split(r"[,;]", w.get("forms") or ""):
+        part = re.sub(r"^[^:]*:", "", part).strip()  # "plural: criteria"
+        part = re.sub(r"\(.*?\)", "", part).strip()
+        if part and len(part.split()) <= 6:
+            forms.append(part)
+    return forms
+
+
+def has_word(w, text):
+    return any(stem_in(f, text) for f in word_forms(w))
+
+
+def check_rich_word(w, ww, r):
+    """Dictionary-style fields: pronunciation, level, patterns, more
+    examples, other meanings, a usage note and the word family."""
+    if w["pos"] not in POS:
+        r.err(ww, f"pos must be one of {POS}: {w['pos']!r}")
+    ipa = w.get("ipa")
+    if not isinstance(ipa, dict) or not ipa.get("uk") or not ipa.get("us"):
+        r.err(ww, "needs ipa {uk, us}")
+    else:
+        for k in ("uk", "us"):
+            v = ipa[k]
+            if not (v.startswith("/") and v.endswith("/") and len(v) > 2):
+                r.err(ww, f"ipa.{k} must look like /.../: {v!r}")
+    if w.get("level") not in LEVELS:
+        r.err(ww, f"level must be one of {LEVELS}")
+    for k in ("register", "forms", "usage"):
+        if k in w and (not isinstance(w[k], str) or not w[k].strip()):
+            r.err(ww, f"{k} must be a non-empty string")
+    if len(w.get("usage", "")) < 40:
+        r.err(ww, "needs a usage note (when to use it, vs close words), 40+ chars")
+    examples = [w["example"]]
+    pats = w.get("patterns", [])
+    if not isinstance(pats, list):
+        r.err(ww, "patterns must be a list")
+        pats = []
+    if w["pos"] in PATTERN_POS and not pats:
+        r.err(ww, "verbs and adjectives need at least 1 grammar pattern")
+    for p in pats:
+        if not isinstance(p, dict) or not p.get("pattern") or not p.get("example"):
+            r.err(ww, "pattern needs 'pattern' and 'example'")
+            continue
+        if not stem_in(w["word"], p["pattern"]):
+            r.warn(ww, f"pattern does not contain the word: {p['pattern']!r}")
+        if not has_word(w, p["example"]):
+            r.err(ww, f"pattern example does not contain the word: {p['example']!r}")
+        if not sentence(p["example"]):
+            r.err(ww, f"pattern example should be a full sentence: {p['example']!r}")
+        examples.append(p["example"])
+    extra = w.get("extraExamples", [])
+    if not isinstance(extra, list) or len(extra) < 2:
+        r.err(ww, "needs at least 2 extraExamples")
+        extra = extra if isinstance(extra, list) else []
+    for e in extra:
+        if not has_word(w, e):
+            r.err(ww, f"extra example does not contain the word: {e!r}")
+        if not sentence(e):
+            r.err(ww, f"extra example should be a full sentence: {e!r}")
+        examples.append(e)
+    senses = w.get("senses", [])
+    if not isinstance(senses, list):
+        r.err(ww, "senses must be a list")
+        senses = []
+    for si, sn in enumerate(senses):
+        sw = f"{ww} sense[{si}]"
+        if not isinstance(sn, dict) or not sn.get("definition"):
+            r.err(sw, "needs a definition")
+            continue
+        if sn.get("pos") is not None and sn["pos"] not in POS:
+            r.err(sw, f"pos must be one of {POS}: {sn['pos']!r}")
+        if sn["definition"].strip().lower() == w["definition"].strip().lower():
+            r.err(sw, "repeats the main definition")
+        ex = sn.get("examples")
+        if not isinstance(ex, list) or not ex:
+            r.err(sw, "needs at least 1 example")
+            continue
+        for e in ex:
+            if not has_word(w, e):
+                r.warn(sw, f"example does not contain the word: {e!r}")
+            if not sentence(e):
+                r.err(sw, f"example should be a full sentence: {e!r}")
+            examples.append(e)
+    lowered = [norm(e) for e in examples]
+    if len(set(lowered)) != len(lowered):
+        r.err(ww, "the same example is used twice")
+    fam = w.get("family", [])
+    if not isinstance(fam, list):
+        r.err(ww, "family must be a list")
+        fam = []
+    for f in fam:
+        if not isinstance(f, dict) or not f.get("word") or not f.get("pos"):
+            r.err(ww, "family entries need 'word' and 'pos'")
 
 
 def check_vocab(data, r):
@@ -95,10 +205,11 @@ def check_vocab(data, r):
             for c in w["collocations"]:
                 if not stem_in(w["word"], c):
                     r.warn(ww, f"collocation does not contain the word: {c!r}")
-            if not stem_in(w["word"], w["example"]):
+            if not has_word(w, w["example"]):
                 r.err(ww, "example does not contain the word")
             if not w["example"].rstrip().endswith((".", "?", "!")):
                 r.warn(ww, "example should be a full sentence")
+            check_rich_word(w, ww, r)
             total += 1
         r.info.append(f"{t.get('id')}: {per_stage[1]}/{per_stage[2]}/{per_stage[3]} words (stage 1/2/3)")
     r.info.append(f"total words: {total}")

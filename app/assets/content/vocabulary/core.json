@@ -11,7 +11,7 @@
           "pos": "verb",
           "stage": 1,
           "definition": "to reduce the amount of something until very little of it remains",
-          "uz": "kamaytirib tugatmoq, sarflab qo'ymoq",
+          "uz": "(zaxirani) kamaytirib yubormoq, tugatib qo'ymoq",
           "collocations": [
             "deplete natural resources",
             "severely depleted",
@@ -21,14 +21,50 @@
           "synonyms": [
             "exhaust",
             "use up"
+          ],
+          "ipa": {
+            "uk": "/dɪˈpliːt/",
+            "us": "/dɪˈpliːt/"
+          },
+          "level": "C1",
+          "forms": "depletes, depleting, depleted",
+          "patterns": [
+            {
+              "pattern": "deplete something",
+              "example": "Overfishing has depleted cod stocks in the North Atlantic."
+            },
+            {
+              "pattern": "be depleted (by something)",
+              "example": "Groundwater reserves are being depleted by rapid urban growth."
+            },
+            {
+              "pattern": "depleted + noun",
+              "example": "Farmers often add fertiliser to restore depleted soils."
+            }
+          ],
+          "extraExamples": [
+            "If current consumption continues, the region could deplete its freshwater supplies within a generation.",
+            "Long periods of stress can deplete the body's reserves of energy."
+          ],
+          "senses": [],
+          "usage": "Deplete is used for supplies, resources or reserves that become much smaller (fish stocks, soil nutrients, savings); it is common in the passive and as the adjective depleted. It is more formal than use up, and exhaust suggests that nothing at all is left.",
+          "family": [
+            {
+              "word": "depletion",
+              "pos": "noun"
+            },
+            {
+              "word": "depleted",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "sustainable",
           "pos": "adjective",
           "stage": 1,
-          "definition": "able to continue for a long time without damaging the environment",
-          "uz": "barqaror (tabiatga zarar yetkazmaydigan)",
+          "definition": "using natural resources in a way that does not harm the environment, so that it can continue for a long time",
+          "uz": "barqaror, ekologik jihatdan barqaror (tabiatga zarar yetkazmaydigan)",
           "collocations": [
             "sustainable development",
             "environmentally sustainable",
@@ -36,16 +72,63 @@
           ],
           "example": "Governments should invest more in sustainable energy sources such as wind and solar power.",
           "synonyms": [
-            "renewable",
-            "viable"
+            "environmentally friendly",
+            "green"
+          ],
+          "ipa": {
+            "uk": "/səˈsteɪnəbl/",
+            "us": "/səˈsteɪnəbl/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "sustainable + noun",
+              "example": "The city has introduced a more sustainable transport policy based on cycling and trams."
+            },
+            {
+              "pattern": "be sustainable",
+              "example": "Current levels of meat production are not environmentally sustainable."
+            }
+          ],
+          "extraExamples": [
+            "Sustainable forestry involves planting new trees to replace those that are cut down.",
+            "Consumers are increasingly willing to pay more for sustainably produced food."
+          ],
+          "senses": [
+            {
+              "definition": "able to continue at the same level or rate for a long period",
+              "examples": [
+                "Economists question whether such rapid growth is sustainable.",
+                "The government's level of borrowing is no longer sustainable."
+              ]
+            }
+          ],
+          "usage": "In IELTS essays sustainable usually describes development, energy, farming or lifestyles that protect the environment; in economics it simply means able to continue. Do not use it as a synonym for renewable: renewable describes energy sources that are naturally replaced, while sustainable describes the way something is done.",
+          "family": [
+            {
+              "word": "sustainability",
+              "pos": "noun"
+            },
+            {
+              "word": "sustainably",
+              "pos": "adverb"
+            },
+            {
+              "word": "sustain",
+              "pos": "verb"
+            },
+            {
+              "word": "unsustainable",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "emission",
           "pos": "noun",
           "stage": 1,
-          "definition": "gas or another substance that is sent out into the air",
-          "uz": "(gaz) chiqarish, chiqindi gaz",
+          "definition": "gas or another substance that is sent out into the air, especially from vehicles, factories or power stations",
+          "uz": "chiqindi gaz, (havoga) chiqariladigan modda",
           "collocations": [
             "carbon emissions",
             "cut / reduce emissions",
@@ -55,6 +138,42 @@
           "synonyms": [
             "discharge",
             "release"
+          ],
+          "ipa": {
+            "uk": "/iˈmɪʃn/",
+            "us": "/iˈmɪʃn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "emissions of something",
+              "example": "Emissions of sulphur dioxide have fallen since coal power stations were closed."
+            },
+            {
+              "pattern": "emissions from something",
+              "example": "Emissions from road transport account for a large share of urban air pollution."
+            }
+          ],
+          "extraExamples": [
+            "The chart shows that carbon dioxide emissions per person were highest in the United States.",
+            "Stricter vehicle emission standards were introduced across Europe."
+          ],
+          "senses": [
+            {
+              "definition": "the act or process of sending out light, heat, gas or radiation",
+              "label": "technical",
+              "examples": [
+                "The emission of radiation from the damaged reactor was carefully monitored.",
+                "Stars are studied by analysing the emission of light at different wavelengths."
+              ]
+            }
+          ],
+          "usage": "In the meaning of gases sent into the air, emission is almost always plural (carbon emissions, greenhouse gas emissions). We usually say cut, reduce or curb emissions, not 'decrease emissions down'. Release and discharge are wider words that are also used for liquids and waste.",
+          "family": [
+            {
+              "word": "emit",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -72,6 +191,48 @@
           "synonyms": [
             "alleviate",
             "lessen"
+          ],
+          "ipa": {
+            "uk": "/ˈmɪtɪɡeɪt/",
+            "us": "/ˈmɪtɪɡeɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "mitigates, mitigating, mitigated",
+          "patterns": [
+            {
+              "pattern": "mitigate something",
+              "example": "Flood barriers were built to mitigate the risk to coastal towns."
+            },
+            {
+              "pattern": "be mitigated by something",
+              "example": "The economic damage was partly mitigated by emergency loans to small businesses."
+            }
+          ],
+          "extraExamples": [
+            "Well-designed green spaces can mitigate some of the negative effects of urban living.",
+            "Governments must act quickly to mitigate climate change rather than simply adapt to it."
+          ],
+          "senses": [
+            {
+              "definition": "to make a wrong action or crime seem less serious, so that the punishment is less severe; mostly used in the form mitigating",
+              "label": "law",
+              "examples": [
+                "The judge accepted that there were mitigating circumstances, as the defendant had acted under pressure.",
+                "His previous good character was taken into account as a mitigating factor."
+              ]
+            }
+          ],
+          "usage": "Mitigate means to reduce the harm of something that still happens; it does not mean to prevent it. In climate writing, mitigate (reducing the cause, e.g. emissions) is often contrasted with adapt (living with the effects). Do not confuse it with militate (against), which means to make something less likely.",
+          "family": [
+            {
+              "word": "mitigation",
+              "pos": "noun"
+            },
+            {
+              "word": "mitigating",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -89,6 +250,41 @@
           "synonyms": [
             "permanent",
             "irreparable"
+          ],
+          "ipa": {
+            "uk": "/ˌɪrɪˈvɜːsəbl/",
+            "us": "/ˌɪrɪˈvɜːrsəbl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "irreversible + noun",
+              "example": "Deforestation on this scale could cause irreversible changes to the regional climate."
+            },
+            {
+              "pattern": "be/become irreversible",
+              "example": "Once a species becomes extinct, the loss is irreversible."
+            }
+          ],
+          "extraExamples": [
+            "Some medical treatments carry a small risk of irreversible side effects.",
+            "Critics fear that the decision to sell public land is effectively irreversible."
+          ],
+          "senses": [],
+          "usage": "Irreversible stresses that a change cannot be undone, so it is common with damage, decline and change. Irreparable is used for damage or harm that cannot be repaired, while permanent simply means lasting for ever and is less emphatic.",
+          "family": [
+            {
+              "word": "irreversibly",
+              "pos": "adverb"
+            },
+            {
+              "word": "reversible",
+              "pos": "adjective"
+            },
+            {
+              "word": "reverse",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -106,6 +302,35 @@
           "synonyms": [
             "aggravate",
             "worsen"
+          ],
+          "ipa": {
+            "uk": "/ɪɡˈzæsəbeɪt/",
+            "us": "/ɪɡˈzæsərbeɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "exacerbates, exacerbating, exacerbated",
+          "patterns": [
+            {
+              "pattern": "exacerbate something",
+              "example": "Cutting school budgets would only exacerbate existing inequalities."
+            },
+            {
+              "pattern": "be exacerbated by something",
+              "example": "The housing shortage has been exacerbated by a sharp rise in population."
+            }
+          ],
+          "extraExamples": [
+            "Stress can exacerbate the symptoms of many chronic illnesses.",
+            "Poorly planned roads may exacerbate congestion instead of relieving it."
+          ],
+          "senses": [],
+          "usage": "Exacerbate is used only for things that are already bad (a problem, tension, symptoms, inequality); it is more formal than make worse or worsen. Aggravate is very close but in informal English it can also mean 'annoy', so exacerbate is the safer choice in academic writing.",
+          "family": [
+            {
+              "word": "exacerbation",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -123,6 +348,63 @@
           "synonyms": [
             "trigger",
             "bring on"
+          ],
+          "ipa": {
+            "uk": "/prɪˈsɪpɪteɪt/",
+            "us": "/prɪˈsɪpɪteɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "precipitates, precipitating, precipitated",
+          "patterns": [
+            {
+              "pattern": "precipitate something",
+              "example": "The sudden fall in oil prices precipitated a recession in several exporting countries."
+            },
+            {
+              "pattern": "precipitate somebody/something into something",
+              "example": "The failure of the harvest precipitated the region into famine."
+            }
+          ],
+          "extraExamples": [
+            "Historians disagree about which event precipitated the collapse of the empire.",
+            "Rising sea temperatures may precipitate a rapid decline in coral populations."
+          ],
+          "senses": [
+            {
+              "definition": "(chemistry) to make a solid substance separate from a liquid solution",
+              "label": "technical",
+              "examples": [
+                "Adding the acid precipitates the salt out of the solution."
+              ]
+            },
+            {
+              "pos": "adjective",
+              "definition": "done too quickly, without enough thought or care",
+              "label": "formal",
+              "examples": [
+                "The minister was criticised for taking precipitate action before all the evidence was available."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "(chemistry) a solid substance that has separated from a liquid during a chemical reaction",
+              "label": "technical",
+              "examples": [
+                "A white precipitate formed at the bottom of the test tube."
+              ]
+            }
+          ],
+          "usage": "As a verb, precipitate means that one event causes another, usually bad, event to happen suddenly or earlier than expected (a crisis, a war, a collapse). Trigger is the more common, neutral choice. Note that the adjective and noun are pronounced /prɪˈsɪpɪtət/, and precipitation is the scientific word for rain and snow.",
+          "family": [
+            {
+              "word": "precipitation",
+              "pos": "noun"
+            },
+            {
+              "word": "precipitous",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -140,6 +422,35 @@
           "synonyms": [
             "improve",
             "alleviate"
+          ],
+          "ipa": {
+            "uk": "/əˈmiːliəreɪt/",
+            "us": "/əˈmiːliəreɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "ameliorates, ameliorating, ameliorated",
+          "patterns": [
+            {
+              "pattern": "ameliorate something",
+              "example": "The new housing scheme was designed to ameliorate overcrowding in the city centre."
+            },
+            {
+              "pattern": "be ameliorated by something",
+              "example": "The effects of the drought were ameliorated by emergency water deliveries."
+            }
+          ],
+          "extraExamples": [
+            "Few of the reforms did anything to ameliorate the living conditions of factory workers.",
+            "Better street lighting may ameliorate residents' fears about crime."
+          ],
+          "senses": [],
+          "usage": "Ameliorate is a very formal word for making a bad situation better (conditions, suffering, effects); in most contexts improve is more natural. Alleviate is used mainly for reducing pain, suffering or a problem, whereas ameliorate suggests the general situation becomes better.",
+          "family": [
+            {
+              "word": "amelioration",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -157,6 +468,38 @@
           "synonyms": [
             "spread",
             "expansion"
+          ],
+          "ipa": {
+            "uk": "/prəˌlɪfəˈreɪʃn/",
+            "us": "/prəˌlɪfəˈreɪʃn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "the proliferation of something",
+              "example": "The proliferation of fast-food outlets near schools worries health experts."
+            }
+          ],
+          "extraExamples": [
+            "International treaties aim to prevent nuclear proliferation.",
+            "The rapid proliferation of online news sources has made it harder to judge reliability."
+          ],
+          "senses": [
+            {
+              "definition": "(biology) the rapid multiplication of cells, as in growth or disease",
+              "label": "technical",
+              "examples": [
+                "Cancer involves the uncontrolled proliferation of abnormal cells."
+              ]
+            }
+          ],
+          "usage": "Proliferation describes a fast and often uncontrolled increase in the number of something, and it frequently has a negative tone (the proliferation of weapons, plastics, apps). Spread focuses on movement to new places, while expansion is neutral and often planned.",
+          "family": [
+            {
+              "word": "proliferate",
+              "pos": "verb"
+            }
           ]
         }
       ]
@@ -172,7 +515,7 @@
           "pos": "noun",
           "stage": 1,
           "definition": "the subjects that are included in a course of study at a school or college",
-          "uz": "o'quv dasturi",
+          "uz": "o'quv dasturi (fanlar majmui)",
           "collocations": [
             "the national curriculum",
             "a broad curriculum",
@@ -182,13 +525,45 @@
           "synonyms": [
             "syllabus",
             "programme of study"
+          ],
+          "ipa": {
+            "uk": "/kəˈrɪkjələm/",
+            "us": "/kəˈrɪkjələm/"
+          },
+          "level": "B2",
+          "forms": "plural curricula or curriculums",
+          "patterns": [
+            {
+              "pattern": "on the curriculum",
+              "example": "Coding is now on the curriculum in many primary schools."
+            },
+            {
+              "pattern": "the curriculum for something",
+              "example": "The curriculum for teacher training was revised last year."
+            }
+          ],
+          "extraExamples": [
+            "Some parents believe the school curriculum places too little emphasis on practical skills.",
+            "Universities have broadened their curricula to include courses on sustainability."
+          ],
+          "senses": [],
+          "usage": "Curriculum refers to all the subjects or all the content taught in a school, college or course, while a syllabus is the detailed list of topics for one subject or exam. The plural is curricula in formal writing, though curriculums is also correct.",
+          "family": [
+            {
+              "word": "curricular",
+              "pos": "adjective"
+            },
+            {
+              "word": "extracurricular",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "compulsory",
           "pos": "adjective",
           "stage": 1,
-          "definition": "required by a law or a rule",
+          "definition": "that must be done because of a law or a rule",
           "uz": "majburiy",
           "collocations": [
             "compulsory education",
@@ -199,13 +574,52 @@
           "synonyms": [
             "mandatory",
             "obligatory"
+          ],
+          "ipa": {
+            "uk": "/kəmˈpʌlsəri/",
+            "us": "/kəmˈpʌlsəri/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "compulsory + noun",
+              "example": "Military service is compulsory for young men in some countries."
+            },
+            {
+              "pattern": "it is compulsory (for somebody) to do something",
+              "example": "It is compulsory for all drivers to have insurance."
+            },
+            {
+              "pattern": "make something compulsory",
+              "example": "The government decided to make the wearing of seat belts compulsory."
+            }
+          ],
+          "extraExamples": [
+            "Physical education is a compulsory part of the timetable until the final year.",
+            "Some argue that voting should be compulsory to increase participation."
+          ],
+          "senses": [],
+          "usage": "Compulsory is the usual word for things required by a school, law or organisation (compulsory education, subjects, voting). Mandatory and obligatory mean the same but are more formal; the opposite is optional or voluntary. Do not confuse it with compulsive, which describes behaviour someone cannot control.",
+          "family": [
+            {
+              "word": "compel",
+              "pos": "verb"
+            },
+            {
+              "word": "compulsion",
+              "pos": "noun"
+            },
+            {
+              "word": "compulsorily",
+              "pos": "adverb"
+            }
           ]
         },
         {
           "word": "acquire",
           "pos": "verb",
           "stage": 1,
-          "definition": "to gain knowledge or a skill through your own effort",
+          "definition": "to gain knowledge, a skill or a language by learning it or through experience",
           "uz": "egallamoq, o'zlashtirmoq",
           "collocations": [
             "acquire knowledge",
@@ -216,14 +630,62 @@
           "synonyms": [
             "gain",
             "develop"
+          ],
+          "ipa": {
+            "uk": "/əˈkwaɪə(r)/",
+            "us": "/əˈkwaɪər/"
+          },
+          "level": "B2",
+          "register": "formal",
+          "forms": "acquires, acquiring, acquired",
+          "patterns": [
+            {
+              "pattern": "acquire something",
+              "example": "Apprentices acquire practical skills by working alongside experienced staff."
+            },
+            {
+              "pattern": "acquire something from/through something",
+              "example": "Much of what we know about money is acquired through experience rather than lessons."
+            }
+          ],
+          "extraExamples": [
+            "Students who read widely tend to acquire a richer vocabulary.",
+            "Knowledge acquired at school may soon become outdated in a fast-changing economy."
+          ],
+          "senses": [
+            {
+              "definition": "to obtain something, especially by buying it or being given it",
+              "examples": [
+                "The museum acquired several rare paintings from a private collector.",
+                "The technology giant acquired a small start-up for an undisclosed sum."
+              ]
+            },
+            {
+              "definition": "to begin to have a particular quality, reputation or habit",
+              "examples": [
+                "The city has acquired a reputation for innovative architecture.",
+                "Over time, the word acquired a more negative meaning."
+              ]
+            }
+          ],
+          "usage": "Acquire is a formal verb; in everyday English people usually say get, learn or pick up. Language acquisition is the technical term for learning a language naturally, especially as a child. In business, acquire means to buy another company.",
+          "family": [
+            {
+              "word": "acquisition",
+              "pos": "noun"
+            },
+            {
+              "word": "acquired",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "foster",
           "pos": "verb",
           "stage": 2,
-          "definition": "to encourage something to develop",
-          "uz": "rivojlantirmoq, shakllanishiga yordam bermoq",
+          "definition": "to encourage a feeling, skill or idea to develop over time",
+          "uz": "rivojlantirmoq, shakllanishiga yordam bermoq (tuyg'u, ko'nikma)",
           "collocations": [
             "foster creativity",
             "foster a sense of responsibility",
@@ -233,6 +695,49 @@
           "synonyms": [
             "encourage",
             "promote"
+          ],
+          "ipa": {
+            "uk": "/ˈfɒstə(r)/",
+            "us": "/ˈfɑːstər/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "forms": "fosters, fostering, fostered",
+          "patterns": [
+            {
+              "pattern": "foster something",
+              "example": "Team sports foster cooperation and mutual respect."
+            },
+            {
+              "pattern": "foster something in/among somebody",
+              "example": "Teachers can foster a love of reading in young children by reading aloud to them."
+            }
+          ],
+          "extraExamples": [
+            "International exchange programmes help to foster understanding between cultures.",
+            "A competitive atmosphere may foster anxiety rather than motivation."
+          ],
+          "senses": [
+            {
+              "definition": "to take another person's child into your home and care for them for a period of time, without becoming their legal parent",
+              "examples": [
+                "The couple have fostered more than twenty children over the years."
+              ]
+            },
+            {
+              "pos": "adjective",
+              "definition": "used to describe a family, home or parent that cares for a child who is not legally their own",
+              "examples": [
+                "She grew up in a foster family after her parents became ill."
+              ]
+            }
+          ],
+          "usage": "Foster is used with positive qualities and relationships (creativity, cooperation, a sense of belonging, good relations); it is more formal than encourage and suggests long-term support. Do not confuse fostering a child (temporary care) with adopting one (becoming the legal parent).",
+          "family": [
+            {
+              "word": "fostering",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -240,7 +745,7 @@
           "pos": "noun",
           "stage": 2,
           "definition": "learning by repeating something many times, without really understanding it",
-          "uz": "tushunmasdan yodlash",
+          "uz": "mexanik yodlash, ma'nosini tushunmasdan yodlab olish",
           "collocations": [
             "rely heavily on rote learning",
             "rote learning methods",
@@ -250,6 +755,29 @@
           "synonyms": [
             "memorisation",
             "drilling"
+          ],
+          "ipa": {
+            "uk": "/ˌrəʊt ˈlɜːnɪŋ/",
+            "us": "/ˌroʊt ˈlɜːrnɪŋ/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "an emphasis on rote learning",
+              "example": "The report criticised the emphasis on rote learning in secondary schools."
+            }
+          ],
+          "extraExamples": [
+            "Rote learning may help students pass exams, but the knowledge is often quickly forgotten.",
+            "Multiplication tables are one area where rote learning can still be useful."
+          ],
+          "senses": [],
+          "usage": "Rote learning is usually used critically, to contrast memorising facts with real understanding or critical thinking. The related phrase is learn something by rote. Memorisation is neutral, while rote learning suggests mechanical repetition without thought.",
+          "family": [
+            {
+              "word": "rote",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -267,23 +795,77 @@
           "synonyms": [
             "higher (education)",
             "university-level"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈtɜːʃəri/",
+            "us": "/ˈtɜːrʃieri/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "tertiary + noun",
+              "example": "The number of students in tertiary education has doubled since the 1990s."
+            }
+          ],
+          "extraExamples": [
+            "Tertiary institutions are under pressure to prepare graduates for the job market.",
+            "In many countries, tertiary tuition is free for local students."
+          ],
+          "senses": [
+            {
+              "definition": "third in order, rank or importance; coming after primary and secondary",
+              "examples": [
+                "The tertiary sector of the economy, which provides services, now employs most workers.",
+                "Patients with rare conditions may be referred to a tertiary hospital for specialist care."
+              ]
+            }
+          ],
+          "usage": "Tertiary is only used before a noun and is mainly formal or official: in education it means college or university level, after primary and secondary education. In everyday English people usually say higher education or university."
         },
         {
           "word": "pedagogy",
           "pos": "noun",
           "stage": 3,
-          "definition": "the methods and theory of teaching",
-          "uz": "pedagogika, o'qitish uslubi",
+          "definition": "the methods and principles of teaching, and the study of them",
+          "uz": "pedagogika, o'qitish metodikasi",
           "collocations": [
             "modern pedagogy",
             "a shift in pedagogy",
-            "pedagogical approach"
+            "innovative pedagogy"
           ],
           "example": "Advances in pedagogy have shifted the focus of lessons from teachers to learners.",
           "synonyms": [
             "teaching methodology",
-            "instruction"
+            "teaching methods"
+          ],
+          "ipa": {
+            "uk": "/ˈpedəɡɒdʒi/",
+            "us": "/ˈpedəɡoʊdʒi/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "pedagogy of something",
+              "example": "Her research focuses on the pedagogy of second language writing."
+            }
+          ],
+          "extraExamples": [
+            "Online learning has forced universities to rethink their pedagogy.",
+            "Trainee teachers study pedagogy alongside their chosen subject."
+          ],
+          "senses": [],
+          "usage": "Pedagogy is a formal, academic word used mainly by educators and researchers; in general writing, teaching methods is clearer. The adjective is pedagogical (a pedagogical approach). Do not confuse it with pedantry, which means paying too much attention to small details.",
+          "family": [
+            {
+              "word": "pedagogical",
+              "pos": "adjective"
+            },
+            {
+              "word": "pedagogue",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -291,7 +873,7 @@
           "pos": "verb",
           "stage": 3,
           "definition": "to develop a skill, quality or attitude through deliberate effort",
-          "uz": "tarbiyalamoq, shakllantirmoq",
+          "uz": "(ko'nikma, fazilat, munosabatni) rivojlantirmoq, shakllantirmoq",
           "collocations": [
             "cultivate critical thinking",
             "cultivate a habit",
@@ -301,14 +883,65 @@
           "synonyms": [
             "nurture",
             "develop"
+          ],
+          "ipa": {
+            "uk": "/ˈkʌltɪveɪt/",
+            "us": "/ˈkʌltɪveɪt/"
+          },
+          "level": "C1",
+          "forms": "cultivates, cultivating, cultivated",
+          "patterns": [
+            {
+              "pattern": "cultivate something",
+              "example": "Debating clubs help students cultivate confidence in public speaking."
+            },
+            {
+              "pattern": "cultivate something in somebody",
+              "example": "Good teachers cultivate curiosity in their pupils."
+            }
+          ],
+          "extraExamples": [
+            "The company has carefully cultivated an image of social responsibility.",
+            "Regular practice is needed to cultivate the habit of independent study."
+          ],
+          "senses": [
+            {
+              "definition": "to prepare and use land for growing crops",
+              "examples": [
+                "Only a small proportion of the land in the region is cultivated."
+              ]
+            },
+            {
+              "definition": "to grow plants or crops",
+              "examples": [
+                "Rice has been cultivated in this valley for thousands of years."
+              ]
+            },
+            {
+              "definition": "to try to develop a friendly relationship with someone, often because they can be useful to you",
+              "examples": [
+                "Successful entrepreneurs cultivate contacts in government and finance."
+              ]
+            }
+          ],
+          "usage": "When it means developing a quality, cultivate suggests slow, deliberate effort over time, like growing a plant; it is often used with skills, habits, attitudes and images. Nurture is similar but stresses care and support, while develop is the neutral word.",
+          "family": [
+            {
+              "word": "cultivation",
+              "pos": "noun"
+            },
+            {
+              "word": "cultivated",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "attainment",
           "pos": "noun",
           "stage": 3,
-          "definition": "the level of success someone reaches, especially in education",
-          "uz": "(ta'limdagi) erishilgan natija, yutuq",
+          "definition": "the level of success someone reaches, especially in education, often measured by exam results",
+          "uz": "(o'quvdagi) erishilgan natija, o'zlashtirish darajasi",
           "collocations": [
             "educational attainment",
             "the attainment gap",
@@ -318,6 +951,42 @@
           "synonyms": [
             "achievement",
             "accomplishment"
+          ],
+          "ipa": {
+            "uk": "/əˈteɪnmənt/",
+            "us": "/əˈteɪnmənt/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "attainment in something",
+              "example": "Attainment in mathematics was lower among pupils who missed school regularly."
+            }
+          ],
+          "extraExamples": [
+            "Parental income remains one of the strongest predictors of educational attainment.",
+            "The policy aims to raise attainment in the poorest-performing schools."
+          ],
+          "senses": [
+            {
+              "definition": "the act of achieving something that you have worked for",
+              "examples": [
+                "The attainment of full employment proved to be an unrealistic goal.",
+                "Many people see the attainment of a degree as a route to a better job."
+              ]
+            }
+          ],
+          "usage": "Attainment is a formal word that is common in reports on education (educational attainment, the attainment gap). Achievement is more general and is countable (her achievements), while attainment usually refers to measured levels of success.",
+          "family": [
+            {
+              "word": "attain",
+              "pos": "verb"
+            },
+            {
+              "word": "attainable",
+              "pos": "adjective"
+            }
           ]
         }
       ]
@@ -333,7 +1002,7 @@
           "pos": "noun",
           "stage": 1,
           "definition": "a new idea, method or product, or the process of creating one",
-          "uz": "innovatsiya, yangilik",
+          "uz": "innovatsiya, yangilik (yangi g'oya, usul yoki mahsulot)",
           "collocations": [
             "technological innovation",
             "drive innovation",
@@ -343,6 +1012,41 @@
           "synonyms": [
             "invention",
             "advance"
+          ],
+          "ipa": {
+            "uk": "/ˌɪnəˈveɪʃn/",
+            "us": "/ˌɪnəˈveɪʃn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "innovation in something",
+              "example": "Recent innovations in battery design have made electric cars more affordable."
+            },
+            {
+              "pattern": "a source of innovation",
+              "example": "Small firms are often a major source of innovation."
+            }
+          ],
+          "extraExamples": [
+            "Tax incentives can encourage innovation in the renewable energy sector.",
+            "The smartphone was less an invention than an innovation that combined existing technologies."
+          ],
+          "senses": [],
+          "usage": "Innovation is countable when it means a particular new idea or product (a recent innovation) and uncountable when it means the process of creating new things (encourage innovation). An invention is something completely new that is made for the first time, whereas an innovation can also be an improvement or a new way of using something.",
+          "family": [
+            {
+              "word": "innovate",
+              "pos": "verb"
+            },
+            {
+              "word": "innovative",
+              "pos": "adjective"
+            },
+            {
+              "word": "innovator",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -360,14 +1064,45 @@
           "synonyms": [
             "mechanisation",
             "computerisation"
+          ],
+          "ipa": {
+            "uk": "/ˌɔːtəˈmeɪʃn/",
+            "us": "/ˌɔːtəˈmeɪʃn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "the automation of something",
+              "example": "The automation of checkout counters has reduced the number of cashiers in supermarkets."
+            }
+          ],
+          "extraExamples": [
+            "Automation has greatly increased productivity in car factories.",
+            "Workers in routine jobs are most at risk from automation."
+          ],
+          "senses": [],
+          "usage": "Automation is an uncountable noun for the use of machines and computer systems instead of human workers; it is the key word in essays about technology and jobs. Mechanisation is used mainly for replacing physical work with machines, for example in farming, while automation suggests machines that work with little human control.",
+          "family": [
+            {
+              "word": "automate",
+              "pos": "verb"
+            },
+            {
+              "word": "automated",
+              "pos": "adjective"
+            },
+            {
+              "word": "automatic",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "reliance",
           "pos": "noun",
           "stage": 1,
-          "definition": "the state of depending on someone or something",
-          "uz": "tayanish, qaramlik",
+          "definition": "the state of depending on someone or something in order to function or succeed",
+          "uz": "tayanish, bog'liqlik, qaramlik",
           "collocations": [
             "growing reliance on",
             "heavy reliance on",
@@ -377,14 +1112,54 @@
           "synonyms": [
             "dependence",
             "dependency"
+          ],
+          "ipa": {
+            "uk": "/rɪˈlaɪəns/",
+            "us": "/rɪˈlaɪəns/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "reliance on/upon somebody/something",
+              "example": "The country's reliance on imported gas makes it vulnerable to price rises."
+            }
+          ],
+          "extraExamples": [
+            "Excessive reliance on calculators may weaken pupils' mental arithmetic.",
+            "Reducing reliance on fossil fuels is central to most climate policies."
+          ],
+          "senses": [
+            {
+              "definition": "trust in the accuracy or quality of something, used especially in the phrase place reliance on",
+              "label": "formal",
+              "examples": [
+                "Little reliance can be placed on figures collected from such a small sample.",
+                "Courts place considerable reliance on expert evidence."
+              ]
+            }
+          ],
+          "usage": "Reliance is always followed by on (or formal upon), never by of or to. It is slightly more formal than dependence; dependence on drugs or alcohol is the usual phrase for addiction, while reliance is preferred for resources, technology and sources of income.",
+          "family": [
+            {
+              "word": "rely",
+              "pos": "verb"
+            },
+            {
+              "word": "reliant",
+              "pos": "adjective"
+            },
+            {
+              "word": "reliable",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "obsolete",
           "pos": "adjective",
           "stage": 2,
-          "definition": "no longer used because something newer and better exists",
-          "uz": "eskirgan, foydalanishdan chiqqan",
+          "definition": "no longer used or useful because something newer or better has replaced it",
+          "uz": "eskirgan, iste'moldan chiqqan",
           "collocations": [
             "become obsolete",
             "render something obsolete",
@@ -394,14 +1169,45 @@
           "synonyms": [
             "outdated",
             "outmoded"
+          ],
+          "ipa": {
+            "uk": "/ˈɒbsəliːt/",
+            "us": "/ˌɑːbsəˈliːt/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "become/be made obsolete",
+              "example": "Paper maps have almost become obsolete since the arrival of satellite navigation."
+            },
+            {
+              "pattern": "render something obsolete",
+              "example": "Advances in artificial intelligence could render some professions obsolete."
+            }
+          ],
+          "extraExamples": [
+            "Much of the equipment in the laboratory is obsolete and needs to be replaced.",
+            "Factories that rely on obsolete machinery struggle to compete internationally."
+          ],
+          "senses": [],
+          "usage": "Obsolete describes machines, skills, methods or words that are no longer used at all; outdated and old-fashioned are weaker and mean that something is still used but is no longer modern. Render something obsolete is a useful formal phrase for academic writing.",
+          "family": [
+            {
+              "word": "obsolescence",
+              "pos": "noun"
+            },
+            {
+              "word": "obsolescent",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "intrusive",
           "pos": "adjective",
           "stage": 2,
-          "definition": "affecting someone's private life in a way that is not welcome",
-          "uz": "shaxsiy hayotga suqilib kiradigan, bezovta qiluvchi",
+          "definition": "involving yourself in someone's private life or affairs in a way that is unwelcome and disturbing",
+          "uz": "shaxsiy hayotga aralashadigan, bezovta qiluvchi",
           "collocations": [
             "intrusive surveillance",
             "intrusive advertising",
@@ -411,6 +1217,56 @@
           "synonyms": [
             "invasive",
             "prying"
+          ],
+          "ipa": {
+            "uk": "/ɪnˈtruːsɪv/",
+            "us": "/ɪnˈtruːsɪv/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "intrusive + noun",
+              "example": "Many applicants found the questions about their family life highly intrusive."
+            },
+            {
+              "pattern": "be intrusive",
+              "example": "Security checks should be effective without being intrusive."
+            }
+          ],
+          "extraExamples": [
+            "The use of facial recognition cameras in public places is seen by many as intrusive.",
+            "Celebrities often complain about intrusive photographers following their children."
+          ],
+          "senses": [
+            {
+              "definition": "too noticeable in a way that spoils something or makes people uncomfortable",
+              "examples": [
+                "The new wind farm is barely visible and not at all intrusive.",
+                "Intrusive background music made it hard to hold a conversation."
+              ]
+            },
+            {
+              "definition": "(geology) formed from hot liquid rock that forced its way into other rock layers and cooled below the surface",
+              "label": "technical",
+              "examples": [
+                "Granite is a common type of intrusive rock."
+              ]
+            }
+          ],
+          "usage": "Intrusive is used for things or people that enter areas where they are not wanted, especially private life (intrusive questions, media, surveillance). Invasive is very close but is also used in medicine (invasive surgery) and biology (invasive species). Do not confuse it with intrusion (noun) or obtrusive (noticeable in an unpleasant way).",
+          "family": [
+            {
+              "word": "intrude",
+              "pos": "verb"
+            },
+            {
+              "word": "intrusion",
+              "pos": "noun"
+            },
+            {
+              "word": "intruder",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -418,7 +1274,7 @@
           "pos": "adjective",
           "stage": 2,
           "definition": "never having happened or existed before",
-          "uz": "misli ko'rilmagan, avval bo'lmagan",
+          "uz": "misli ko'rilmagan, avval sodir bo'lmagan",
           "collocations": [
             "on an unprecedented scale",
             "unprecedented levels of",
@@ -428,14 +1284,45 @@
           "synonyms": [
             "unparalleled",
             "unheard of"
+          ],
+          "ipa": {
+            "uk": "/ʌnˈpresɪdentɪd/",
+            "us": "/ʌnˈpresɪdentɪd/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "unprecedented + noun",
+              "example": "The city experienced an unprecedented rise in house prices last year."
+            },
+            {
+              "pattern": "be unprecedented",
+              "example": "The scale of the floods was unprecedented in the region's recorded history."
+            }
+          ],
+          "extraExamples": [
+            "Climate scientists describe the current rate of warming as unprecedented.",
+            "The pandemic led to unprecedented levels of government spending."
+          ],
+          "senses": [],
+          "usage": "Unprecedented means that nothing like this has happened before, so it is common with scale, levels, rise and growth. It is a strong word, so use it only when something is truly new; for something very large but not new, use exceptional or record. The 'pre' is pronounced like 'press'.",
+          "family": [
+            {
+              "word": "precedent",
+              "pos": "noun"
+            },
+            {
+              "word": "unprecedentedly",
+              "pos": "adverb"
+            }
           ]
         },
         {
           "word": "ubiquitous",
           "pos": "adjective",
           "stage": 3,
-          "definition": "seeming to be everywhere at the same time",
-          "uz": "hamma joyda uchraydigan",
+          "definition": "present or found everywhere, or seeming to be",
+          "uz": "hamma joyda uchraydigan, keng tarqalgan",
           "collocations": [
             "become ubiquitous",
             "a ubiquitous presence",
@@ -445,14 +1332,46 @@
           "synonyms": [
             "omnipresent",
             "pervasive"
+          ],
+          "ipa": {
+            "uk": "/juːˈbɪkwɪtəs/",
+            "us": "/juːˈbɪkwɪtəs/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "become ubiquitous",
+              "example": "Within a decade, social media had become ubiquitous among teenagers."
+            },
+            {
+              "pattern": "the ubiquitous + noun",
+              "example": "The ubiquitous plastic bag is now banned in many countries."
+            }
+          ],
+          "extraExamples": [
+            "Surveillance cameras are now ubiquitous in large cities.",
+            "Microplastics have been found to be ubiquitous in the oceans, from the surface to the deep sea."
+          ],
+          "senses": [],
+          "usage": "Ubiquitous is a formal word for something that is seen or used everywhere, often things in modern life such as phones, screens or advertising. It can sound slightly negative or humorous. Omnipresent is a close synonym, and pervasive suggests something (often unwelcome) that has spread through every part of something.",
+          "family": [
+            {
+              "word": "ubiquity",
+              "pos": "noun"
+            },
+            {
+              "word": "ubiquitously",
+              "pos": "adverb"
+            }
           ]
         },
         {
           "word": "disruptive",
           "pos": "adjective",
           "stage": 3,
-          "definition": "causing major change to an industry or the way things are usually done",
-          "uz": "(sohani) tubdan o'zgartiruvchi",
+          "definition": "(of a new product, technology or business model) changing an industry so completely that older products, methods or companies are replaced",
+          "uz": "(sohani) tubdan o'zgartiruvchi, eski usullarni siqib chiqaruvchi",
           "collocations": [
             "disruptive technology",
             "disruptive innovation",
@@ -462,6 +1381,41 @@
           "synonyms": [
             "transformative",
             "revolutionary"
+          ],
+          "ipa": {
+            "uk": "/dɪsˈrʌptɪv/",
+            "us": "/dɪsˈrʌptɪv/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "disruptive + noun",
+              "example": "Ride-hailing apps have been a disruptive force in the taxi industry."
+            }
+          ],
+          "extraExamples": [
+            "Artificial intelligence is expected to be one of the most disruptive technologies of the century.",
+            "Disruptive start-ups often begin by serving customers that larger firms ignore."
+          ],
+          "senses": [
+            {
+              "definition": "causing problems or noise so that an activity or process cannot continue normally",
+              "examples": [
+                "Disruptive behaviour in the classroom affects the learning of every pupil.",
+                "The strike was highly disruptive to rail passengers."
+              ]
+            }
+          ],
+          "usage": "In business and technology, disruptive is positive or neutral and describes innovation that transforms a market (disruptive technology). In everyday contexts it is negative and means causing trouble (disruptive pupils, disruptive roadworks), so check which meaning fits your sentence.",
+          "family": [
+            {
+              "word": "disrupt",
+              "pos": "verb"
+            },
+            {
+              "word": "disruption",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -469,7 +1423,7 @@
           "pos": "noun",
           "stage": 3,
           "definition": "a fundamental change in the usual way of thinking about or doing something",
-          "uz": "yondashuvning tubdan o'zgarishi",
+          "uz": "yondashuvning (fikrlash tarzining) tubdan o'zgarishi",
           "collocations": [
             "represent a paradigm shift",
             "mark a paradigm shift",
@@ -479,6 +1433,30 @@
           "synonyms": [
             "sea change",
             "revolution"
+          ],
+          "ipa": {
+            "uk": "/ˈpærədaɪm ʃɪft/",
+            "us": "/ˈpærədaɪm ʃɪft/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "a paradigm shift in something",
+              "example": "The discovery of antibiotics brought about a paradigm shift in medicine."
+            }
+          ],
+          "extraExamples": [
+            "Online learning may require a paradigm shift in the way teachers assess students.",
+            "Some economists argue that a paradigm shift is needed to move away from endless growth."
+          ],
+          "senses": [],
+          "usage": "A paradigm shift is a change in the basic assumptions or way of thinking in a field, not just a large change; the term comes from the history of science. It is overused in business language, so in essays save it for truly fundamental changes. Sea change is a less technical alternative.",
+          "family": [
+            {
+              "word": "paradigm",
+              "pos": "noun"
+            }
           ]
         }
       ]
@@ -494,7 +1472,7 @@
           "pos": "adjective",
           "stage": 1,
           "definition": "involving a lot of sitting and very little physical activity",
-          "uz": "kam harakatli, o'tirib o'tkaziladigan",
+          "uz": "kam harakatli, asosan o'tirib o'tkaziladigan",
           "collocations": [
             "a sedentary lifestyle",
             "a sedentary job",
@@ -504,14 +1482,45 @@
           "synonyms": [
             "inactive",
             "desk-bound"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈsedntri/",
+            "us": "/ˈsednteri/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "sedentary + noun",
+              "example": "Office workers with sedentary jobs are advised to stand up and move every hour."
+            },
+            {
+              "pattern": "become sedentary",
+              "example": "Many people become more sedentary as they get older."
+            }
+          ],
+          "extraExamples": [
+            "The rise of screen-based entertainment has made children's lives more sedentary.",
+            "Long periods of sedentary behaviour have been linked to poor mental health."
+          ],
+          "senses": [
+            {
+              "definition": "(of people or animals) living in one place rather than moving from place to place",
+              "label": "technical",
+              "examples": [
+                "The development of farming allowed hunter-gatherers to adopt a sedentary way of life.",
+                "Some bird species are sedentary and do not migrate in winter."
+              ]
+            }
+          ],
+          "usage": "Sedentary is the standard formal word for a lifestyle or job with little physical activity; it is more precise than inactive. In history and anthropology texts it means settled in one place, the opposite of nomadic, which often appears in IELTS Reading passages."
         },
         {
           "word": "obesity",
           "pos": "noun",
           "stage": 1,
           "definition": "the condition of being extremely overweight in a way that is dangerous to health",
-          "uz": "semizlik",
+          "uz": "semizlik (sog'liq uchun xavfli darajadagi ortiqcha vazn)",
           "collocations": [
             "childhood obesity",
             "obesity rates",
@@ -519,8 +1528,30 @@
           ],
           "example": "Rising obesity rates have put pressure on public health systems.",
           "synonyms": [
-            "excess weight",
-            "overweight"
+            "excess weight"
+          ],
+          "ipa": {
+            "uk": "/əʊˈbiːsəti/",
+            "us": "/oʊˈbiːsəti/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "obesity in/among somebody",
+              "example": "Obesity among teenagers has increased in most developed countries."
+            }
+          ],
+          "extraExamples": [
+            "Sugary drinks are widely regarded as a major cause of obesity.",
+            "Some governments have introduced a tax on sugar in an attempt to reduce obesity."
+          ],
+          "senses": [],
+          "usage": "Obesity is a medical term for a serious degree of excess body fat; overweight (an adjective) describes a less serious condition, so the two are not interchangeable. The adjective is obese (an obese patient). In polite or personal contexts, people usually avoid calling someone obese.",
+          "family": [
+            {
+              "word": "obese",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -528,7 +1559,7 @@
           "pos": "noun",
           "stage": 1,
           "definition": "the state of being healthy, comfortable and happy",
-          "uz": "farovonlik, (ruhiy va jismoniy) salomatlik",
+          "uz": "farovonlik, (ruhiy va jismoniy) sog'lomlik, yaxshi holat",
           "collocations": [
             "mental well-being",
             "physical and emotional well-being",
@@ -538,7 +1569,28 @@
           "synonyms": [
             "welfare",
             "health"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈwel biːɪŋ/",
+            "us": "/ˈwel biːɪŋ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "the well-being of somebody",
+              "example": "Schools have a duty to protect the well-being of their pupils."
+            },
+            {
+              "pattern": "a sense of well-being",
+              "example": "Spending time in nature can create a strong sense of well-being."
+            }
+          ],
+          "extraExamples": [
+            "Long working hours can damage employees' emotional well-being.",
+            "Economists increasingly measure national well-being as well as economic growth."
+          ],
+          "senses": [],
+          "usage": "Well-being is uncountable and covers both physical and mental health and happiness. Welfare is close but often refers to people's basic needs or to state support (social welfare, animal welfare). It is also written wellbeing, especially in British English; just be consistent."
         },
         {
           "word": "detrimental",
@@ -555,6 +1607,38 @@
           "synonyms": [
             "harmful",
             "damaging"
+          ],
+          "ipa": {
+            "uk": "/ˌdetrɪˈmentl/",
+            "us": "/ˌdetrɪˈmentl/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "detrimental to somebody/something",
+              "example": "Excessive screen time may be detrimental to children's eyesight."
+            },
+            {
+              "pattern": "have a detrimental effect/impact on something",
+              "example": "Rising sea levels will have a detrimental impact on coastal farming."
+            }
+          ],
+          "extraExamples": [
+            "The detrimental effects of air pollution on lung function are well documented.",
+            "Some economists believe that high taxes are detrimental to growth."
+          ],
+          "senses": [],
+          "usage": "Detrimental is a formal alternative to harmful or damaging and is followed by to (detrimental to health), not for. It is very common in the phrase have a detrimental effect on, which is useful in IELTS Task 2.",
+          "family": [
+            {
+              "word": "detriment",
+              "pos": "noun"
+            },
+            {
+              "word": "detrimentally",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -572,6 +1656,41 @@
           "synonyms": [
             "precautionary",
             "protective"
+          ],
+          "ipa": {
+            "uk": "/prɪˈventɪv/",
+            "us": "/prɪˈventɪv/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "preventive + noun",
+              "example": "Vaccination is one of the most cost-effective forms of preventive medicine."
+            },
+            {
+              "pattern": "take preventive action/measures",
+              "example": "Local councils took preventive measures before the storm arrived."
+            }
+          ],
+          "extraExamples": [
+            "Regular dental check-ups are a simple form of preventive care.",
+            "Preventive maintenance reduces the risk of costly breakdowns."
+          ],
+          "senses": [],
+          "usage": "Preventive and preventative mean the same; preventive is more common in American English and in medical writing, and both are used in British English. The word is almost always used before a noun (preventive measures, healthcare, action).",
+          "family": [
+            {
+              "word": "prevent",
+              "pos": "verb"
+            },
+            {
+              "word": "prevention",
+              "pos": "noun"
+            },
+            {
+              "word": "preventative",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -589,6 +1708,41 @@
           "synonyms": [
             "vulnerable",
             "prone"
+          ],
+          "ipa": {
+            "uk": "/səˈseptəbl/",
+            "us": "/səˈseptəbl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "susceptible to something",
+              "example": "Crops grown in a single variety are more susceptible to disease."
+            },
+            {
+              "pattern": "be/become susceptible",
+              "example": "Children whose diets lack vitamins become more susceptible to infection."
+            }
+          ],
+          "extraExamples": [
+            "Low-lying coastal cities are highly susceptible to flooding.",
+            "Teenagers may be especially susceptible to peer pressure and advertising."
+          ],
+          "senses": [
+            {
+              "definition": "able to be treated, explained or understood in a particular way",
+              "label": "formal",
+              "examples": [
+                "The results are susceptible to more than one interpretation."
+              ]
+            }
+          ],
+          "usage": "Susceptible is always followed by to (susceptible to disease, to pressure). Vulnerable is broader and suggests being easily hurt or attacked, while prone to describes a tendency to suffer from something repeatedly (prone to injury). Do not confuse it with sensitive, which means quick to react or easily upset.",
+          "family": [
+            {
+              "word": "susceptibility",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -596,7 +1750,7 @@
           "pos": "adjective",
           "stage": 3,
           "definition": "making someone physically or mentally very weak",
-          "uz": "holdan toydiruvchi, zaiflashtiruvchi",
+          "uz": "(odamni) holdan toydiradigan, zaiflashtiradigan",
           "collocations": [
             "a debilitating illness",
             "a debilitating condition",
@@ -606,6 +1760,46 @@
           "synonyms": [
             "incapacitating",
             "crippling"
+          ],
+          "ipa": {
+            "uk": "/dɪˈbɪlɪteɪtɪŋ/",
+            "us": "/dɪˈbɪlɪteɪtɪŋ/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "debilitating + noun",
+              "example": "Malaria remains a debilitating disease in many tropical regions."
+            },
+            {
+              "pattern": "be debilitating (for somebody)",
+              "example": "Long-term anxiety can be debilitating for young people."
+            }
+          ],
+          "extraExamples": [
+            "The debilitating effects of the illness forced him to leave his job.",
+            "Some patients experience debilitating fatigue for months after the infection."
+          ],
+          "senses": [
+            {
+              "definition": "making an organisation, economy or system weaker and less effective",
+              "examples": [
+                "Years of conflict had a debilitating effect on the country's economy.",
+                "Debilitating strikes left the industry unable to meet its orders."
+              ]
+            }
+          ],
+          "usage": "Debilitating is used mainly for illnesses, conditions and symptoms that make a person physically or mentally weak for a long time. It is stronger than tiring; crippling is similar but more emotive, so debilitating is preferred in academic and medical writing.",
+          "family": [
+            {
+              "word": "debilitate",
+              "pos": "verb"
+            },
+            {
+              "word": "debility",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -623,14 +1817,46 @@
           "synonyms": [
             "frequency",
             "incidence"
+          ],
+          "ipa": {
+            "uk": "/ˈprevələns/",
+            "us": "/ˈprevələns/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "the prevalence of something",
+              "example": "The prevalence of smoking has fallen steadily among young adults."
+            },
+            {
+              "pattern": "prevalence among somebody",
+              "example": "The prevalence of the disease among older women was almost twice as high as among men."
+            }
+          ],
+          "extraExamples": [
+            "The table shows the prevalence of obesity in five countries in 2020.",
+            "Researchers were surprised by the prevalence of vitamin D deficiency in sunny countries."
+          ],
+          "senses": [],
+          "usage": "Prevalence describes how widespread something is, often a disease, habit or belief. In medical writing it means the total number of existing cases, while incidence means the number of new cases in a period, so the two are not exact synonyms. The adjective is prevalent (prevalent among).",
+          "family": [
+            {
+              "word": "prevalent",
+              "pos": "adjective"
+            },
+            {
+              "word": "prevail",
+              "pos": "verb"
+            }
           ]
         },
         {
           "word": "holistic",
           "pos": "adjective",
           "stage": 3,
-          "definition": "dealing with the whole of something rather than with its separate parts",
-          "uz": "yaxlit, kompleks",
+          "definition": "dealing with something as a whole, including all its parts and how they affect each other, rather than with each part separately",
+          "uz": "yaxlit, har tomonlama (kompleks)",
           "collocations": [
             "a holistic approach",
             "a holistic view",
@@ -640,6 +1866,46 @@
           "synonyms": [
             "comprehensive",
             "integrated"
+          ],
+          "ipa": {
+            "uk": "/həʊˈlɪstɪk/",
+            "us": "/hoʊˈlɪstɪk/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "a holistic approach to something",
+              "example": "The school takes a holistic approach to education, valuing art and sport as much as exams."
+            },
+            {
+              "pattern": "holistic + noun",
+              "example": "Planners need a holistic view of how transport, housing and jobs are connected."
+            }
+          ],
+          "extraExamples": [
+            "Tackling poverty requires holistic solutions rather than isolated projects.",
+            "Universities increasingly use holistic admissions, looking beyond grades alone."
+          ],
+          "senses": [
+            {
+              "definition": "(medicine) treating the whole person, including their mind and lifestyle, rather than only the physical symptoms of a disease",
+              "label": "medical",
+              "examples": [
+                "Holistic medicine pays attention to diet, sleep and emotional health as well as symptoms."
+              ]
+            }
+          ],
+          "usage": "Holistic is used with approach, view, perspective and care to show that all the parts of a problem are considered together. Comprehensive means covering everything, while holistic also stresses how the parts are connected. In health contexts it can suggest alternative medicine, so be precise.",
+          "family": [
+            {
+              "word": "holism",
+              "pos": "noun"
+            },
+            {
+              "word": "holistically",
+              "pos": "adverb"
+            }
           ]
         }
       ]

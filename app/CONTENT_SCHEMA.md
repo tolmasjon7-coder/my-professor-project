@@ -84,6 +84,75 @@ The validator must print `OK` with no errors before a file is committed.
   stage 2 = precise Band 8 words, stage 3 = sophisticated Band 9 words.
 - No duplicate `word` within a topic.
 
+### Dictionary fields (required for every word)
+
+Every word also carries learner-dictionary information, in the style of
+OALD and the Cambridge Dictionary but written in **our own words** (never copy
+their definitions or examples):
+
+```json
+{
+  "word": "hinder",
+  "pos": "verb",
+  "stage": 2,
+  "definition": "to make it more difficult for something to happen or develop",
+  "uz": "to'sqinlik qilmoq, xalal bermoq",
+  "collocations": ["hinder progress", "hinder development", "seriously hinder"],
+  "example": "Poor internet connections continue to hinder economic development in rural areas.",
+  "synonyms": ["hamper", "obstruct"],
+  "ipa": {"uk": "/ˈhɪndə(r)/", "us": "/ˈhɪndər/"},
+  "level": "C1",
+  "register": "formal",
+  "forms": "hinders, hindering, hindered",
+  "patterns": [
+    {"pattern": "hinder something",
+     "example": "A shortage of qualified teachers may hinder the reform."},
+    {"pattern": "hinder somebody/something from doing something",
+     "example": "Language barriers can hinder migrants from finding skilled work."},
+    {"pattern": "be hindered by something",
+     "example": "The rescue effort was hindered by heavy rain."}
+  ],
+  "extraExamples": [
+    "High housing costs hinder young people's ability to save.",
+    "Rather than helping, strict rules may actually hinder innovation."
+  ],
+  "senses": [],
+  "usage": "Hinder means to make something slower or harder, not to stop it completely; use prevent or stop when something does not happen at all. Hamper is very close in meaning; obstruct suggests a physical block or deliberate interference.",
+  "family": [{"word": "hindrance", "pos": "noun"}]
+}
+```
+
+- `pos`: one of noun, verb, adjective, adverb, phrasal verb, noun phrase,
+  verb phrase, adjective phrase, adverb phrase, prepositional phrase,
+  linking phrase, phrase, conjunction, preposition, determiner. It is the
+  part of speech of the main meaning; other parts of speech go in `senses`.
+- `ipa`: British (`uk`) and American (`us`) pronunciation between slashes,
+  with stress marks, as in a learner's dictionary. Phrases get the whole
+  phrase (`/ˌpeti ˈkraɪm/`).
+- `level`: CEFR level of the main meaning (B1, B2, C1 or C2), as in the
+  English Vocabulary Profile / Oxford 5000.
+- `register` (optional): formal, informal, technical, literary, law,
+  medical, etc., only when the main meaning is marked.
+- `forms` (optional): irregular or useful inflections (verb forms, irregular
+  plurals, comparatives).
+- `patterns`: the grammar patterns of the main meaning, each with its own
+  example sentence. Required (at least 1) for verbs, adjectives and phrasal
+  verbs; add them for nouns when they have a typical pattern
+  ("a shortage of something").
+- `extraExamples`: at least 2 more natural sentences for the main meaning,
+  different contexts (Academic Writing and Reading style).
+- `senses`: the word's **other real meanings** in English, the ones a
+  learner will meet, each with a `definition`, 1–2 `examples`, and an optional
+  `pos` (if different, e.g. "noun" for a verb headword) and `label`
+  ("informal", "law", "medical"). Order by frequency. Leave the list empty
+  when the word has only one meaning; never invent a meaning.
+- `usage`: 1–3 sentences on **when to use this word and when not**: how it
+  differs from its synonyms and from words learners confuse it with,
+  register, and any common learner mistake.
+- `family` (optional): other words from the same family.
+- Every example (main, patterns, extra, senses) must be a full sentence that
+  contains the word (or a form of it), and no sentence may be used twice.
+
 ## Reading: `assets/content/reading/*.json`
 
 ```json

@@ -8,7 +8,7 @@ import 'theme.dart';
 import 'zoom.dart';
 
 Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
+  AppBinding.ensureInitialized();
   final content = await ContentRepository.load();
   final progress = await ProgressStore.load();
   final zoom = await ZoomController.load();

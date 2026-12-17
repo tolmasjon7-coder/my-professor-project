@@ -21,6 +21,37 @@
           "synonyms": [
             "cultural legacy",
             "heritage"
+          ],
+          "ipa": {
+            "uk": "/ˌkʌltʃərəl ˈherɪtɪdʒ/",
+            "us": "/ˌkʌltʃərəl ˈherɪtɪdʒ/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "the cultural heritage of somebody/something",
+              "example": "Carpet weaving is an important part of the cultural heritage of Central Asia."
+            },
+            {
+              "pattern": "preserve/protect cultural heritage",
+              "example": "Local councils are often expected to protect cultural heritage with very limited budgets."
+            }
+          ],
+          "extraExamples": [
+            "Tourism can provide the money needed to restore sites of cultural heritage, but it can also damage them.",
+            "Language is often described as the most fragile part of a community's cultural heritage."
+          ],
+          "senses": [],
+          "usage": "Heritage is uncountable, so say 'our cultural heritage', not 'cultural heritages'. Do not confuse it with inheritance, which is the money or property a person receives from a relative who has died; legacy is close in meaning but usually refers to what one person or period leaves behind.",
+          "family": [
+            {
+              "word": "heritage",
+              "pos": "noun"
+            },
+            {
+              "word": "inherit",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -38,6 +69,69 @@
           "synonyms": [
             "tradition",
             "convention"
+          ],
+          "ipa": {
+            "uk": "/ˈkʌstəm/",
+            "us": "/ˈkʌstəm/"
+          },
+          "level": "B1",
+          "patterns": [
+            {
+              "pattern": "the custom of doing something",
+              "example": "The custom of giving gifts at New Year is found in many cultures."
+            },
+            {
+              "pattern": "it is the custom (for somebody) to do something",
+              "example": "In Uzbekistan, it is the custom for guests to be offered tea as soon as they arrive."
+            }
+          ],
+          "extraExamples": [
+            "Wedding customs vary widely from one region of the country to another.",
+            "Some customs survive only because older people continue to practise them."
+          ],
+          "senses": [
+            {
+              "definition": "the place at a border, port or airport where officials check goods and luggage, or the government department that does this",
+              "pos": "noun",
+              "label": "customs, plural",
+              "examples": [
+                "It took us over an hour to get through customs at the airport.",
+                "Customs officers seized a large shipment of illegal ivory."
+              ]
+            },
+            {
+              "definition": "something that a particular person usually does",
+              "label": "formal",
+              "examples": [
+                "It was my grandfather's custom to walk in the park every morning."
+              ]
+            },
+            {
+              "definition": "the fact of regularly buying goods or services from a particular shop or company",
+              "label": "British, formal",
+              "examples": [
+                "Small shops are losing custom to large online retailers."
+              ]
+            },
+            {
+              "definition": "made or done specially for a particular customer",
+              "pos": "adjective",
+              "label": "especially North American",
+              "examples": [
+                "The company builds custom furniture for hotels and offices."
+              ]
+            }
+          ],
+          "usage": "A custom is a practice shared by a community; a habit is something one person does regularly, and a tradition is a custom that has been passed down for a long time. Do not confuse custom with costume (special clothes), and remember that customs (plural) at an airport is a different meaning.",
+          "family": [
+            {
+              "word": "customary",
+              "pos": "adjective"
+            },
+            {
+              "word": "accustomed",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -54,7 +148,70 @@
           "example": "Some argue that public money should be spent to preserve historic buildings rather than to build new ones.",
           "synonyms": [
             "safeguard",
-            "maintain"
+            "conserve"
+          ],
+          "ipa": {
+            "uk": "/prɪˈzɜːv/",
+            "us": "/prɪˈzɜːrv/"
+          },
+          "level": "B2",
+          "forms": "preserves, preserving, preserved",
+          "patterns": [
+            {
+              "pattern": "preserve something",
+              "example": "The new law aims to preserve the character of the old city."
+            },
+            {
+              "pattern": "preserve something for somebody/something",
+              "example": "Wetlands must be preserved for future generations."
+            },
+            {
+              "pattern": "be well/perfectly preserved",
+              "example": "The ancient manuscripts are remarkably well preserved."
+            }
+          ],
+          "extraExamples": [
+            "Digital archives make it easier to preserve recordings of endangered languages.",
+            "Strict planning rules have helped to preserve the historic centre of Bukhara."
+          ],
+          "senses": [
+            {
+              "definition": "to make sure that a situation or quality continues and does not end",
+              "examples": [
+                "Both sides want to preserve peace in the region."
+              ]
+            },
+            {
+              "definition": "to stop food from going bad, for example by drying it or adding salt or sugar",
+              "examples": [
+                "In the past, farmers preserved meat by salting and smoking it."
+              ]
+            },
+            {
+              "definition": "an activity, job or area that only a particular group of people is involved in",
+              "pos": "noun",
+              "examples": [
+                "University education was once the preserve of the wealthy."
+              ]
+            },
+            {
+              "definition": "jam or a similar sweet food made from fruit boiled with sugar",
+              "pos": "noun",
+              "examples": [
+                "She makes apricot preserves every summer."
+              ]
+            }
+          ],
+          "usage": "Preserve stresses keeping something unchanged and protected; conserve is very close but is preferred for natural resources such as energy and water, while maintain means keeping something at the same level or in good condition. Do not confuse preserve with reserve, which means to keep something for later use or to book it.",
+          "family": [
+            {
+              "word": "preservation",
+              "pos": "noun"
+            },
+            {
+              "word": "preservative",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -72,6 +229,33 @@
           "synonyms": [
             "national character",
             "sense of nationhood"
+          ],
+          "ipa": {
+            "uk": "/ˌnæʃnəl aɪˈdentəti/",
+            "us": "/ˌnæʃnəl aɪˈdentəti/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a (strong) sense of national identity",
+              "example": "Sporting success can give citizens a strong sense of national identity."
+            }
+          ],
+          "extraExamples": [
+            "Some politicians fear that globalisation will weaken national identity.",
+            "A shared language is often seen as the foundation of national identity."
+          ],
+          "senses": [],
+          "usage": "National identity is about how people feel they belong to their nation; nationality is the legal status of being a citizen. In essays it often appears with verbs such as shape, strengthen, weaken and preserve.",
+          "family": [
+            {
+              "word": "nation",
+              "pos": "noun"
+            },
+            {
+              "word": "identify",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -89,6 +273,37 @@
           "synonyms": [
             "internationalisation",
             "global integration"
+          ],
+          "ipa": {
+            "uk": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+            "us": "/ˌɡloʊbələˈzeɪʃn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "the globalisation of something",
+              "example": "The globalisation of the film industry means that the same blockbusters are shown in almost every country."
+            }
+          ],
+          "extraExamples": [
+            "Supporters of globalisation argue that it has lifted millions of people out of poverty.",
+            "Critics claim that globalisation benefits large corporations more than ordinary workers."
+          ],
+          "senses": [],
+          "usage": "Globalisation is usually uncountable and is used for the overall process; American English spells it globalization. It is a neutral term, whereas phrases such as cultural imperialism or homogenisation express a negative view of the same trend.",
+          "family": [
+            {
+              "word": "global",
+              "pos": "adjective"
+            },
+            {
+              "word": "globalise",
+              "pos": "verb"
+            },
+            {
+              "word": "globalised",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -106,6 +321,37 @@
           "synonyms": [
             "varied",
             "heterogeneous"
+          ],
+          "ipa": {
+            "uk": "/daɪˈvɜːs/",
+            "us": "/daɪˈvɜːrs/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a diverse range/group of something",
+              "example": "The festival attracts a diverse range of performers from across the world."
+            },
+            {
+              "pattern": "culturally/ethnically/linguistically diverse",
+              "example": "London is one of the most linguistically diverse cities in Europe."
+            }
+          ],
+          "extraExamples": [
+            "Universities benefit from having students from diverse backgrounds.",
+            "The region's diverse landscape includes deserts, mountains and fertile valleys."
+          ],
+          "senses": [],
+          "usage": "Use diverse to describe a group or place that contains a lot of variety; use various before a plural noun simply to mean 'several different' (various reasons, not diverse reasons in neutral contexts). Heterogeneous is more formal and technical.",
+          "family": [
+            {
+              "word": "diversity",
+              "pos": "noun"
+            },
+            {
+              "word": "diversify",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -113,7 +359,7 @@
           "pos": "adjective",
           "stage": 1,
           "definition": "belonging to the people who originally lived in a place, before others arrived",
-          "uz": "mahalliy, tub (aholiga oid)",
+          "uz": "tub, mahalliy (azaldan shu yerda yashab kelgan aholiga oid)",
           "collocations": [
             "indigenous peoples",
             "indigenous languages",
@@ -123,6 +369,42 @@
           "synonyms": [
             "native",
             "aboriginal"
+          ],
+          "ipa": {
+            "uk": "/ɪnˈdɪdʒənəs/",
+            "us": "/ɪnˈdɪdʒənəs/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "indigenous to somewhere",
+              "example": "The Ainu people are indigenous to the northern islands of Japan."
+            },
+            {
+              "pattern": "indigenous + noun",
+              "example": "Indigenous communities often have detailed knowledge of local plants and animals."
+            }
+          ],
+          "extraExamples": [
+            "Several countries have passed laws to protect the land rights of indigenous peoples.",
+            "Indigenous traditions are increasingly taught in schools alongside national history."
+          ],
+          "senses": [
+            {
+              "definition": "(of plants and animals) growing or living naturally in a place, rather than having been brought there",
+              "examples": [
+                "The tulip is indigenous to the mountains of Central Asia.",
+                "Indigenous species are often threatened when foreign plants are introduced."
+              ]
+            }
+          ],
+          "usage": "Indigenous is the respectful, formal word for the original inhabitants of a place and is preferred in academic writing; native can sound old-fashioned or offensive when used as a noun for people ('the natives'). Aboriginal with a capital A refers specifically to the first peoples of Australia.",
+          "family": [
+            {
+              "word": "indigenously",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -140,6 +422,33 @@
           "synonyms": [
             "multi-ethnic",
             "pluralistic"
+          ],
+          "ipa": {
+            "uk": "/ˌmʌltiˈkʌltʃərəl/",
+            "us": "/ˌmʌltiˈkʌltʃərəl/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "multicultural + noun",
+              "example": "Teachers in multicultural classrooms need training in how to support pupils who speak other languages."
+            }
+          ],
+          "extraExamples": [
+            "Toronto is often described as one of the most multicultural cities in the world.",
+            "A multicultural workforce can bring a wider range of ideas to a company."
+          ],
+          "senses": [],
+          "usage": "Multicultural describes a society or place where people of several cultures live together; diverse is more general and can describe any variety, and cosmopolitan suggests an international, sophisticated atmosphere. The related noun multiculturalism refers to the policy or belief that different cultures should coexist with equal respect.",
+          "family": [
+            {
+              "word": "multiculturalism",
+              "pos": "noun"
+            },
+            {
+              "word": "culture",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -157,6 +466,42 @@
           "synonyms": [
             "standardisation",
             "uniformity"
+          ],
+          "ipa": {
+            "uk": "/həˌmɒdʒənaɪˈzeɪʃn/",
+            "us": "/həˌmɑːdʒənəˈzeɪʃn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "the homogenisation of something",
+              "example": "The homogenisation of city centres means that high streets in different countries now look almost identical."
+            }
+          ],
+          "extraExamples": [
+            "Some linguists warn that the dominance of English is leading to the homogenisation of global communication.",
+            "Cultural homogenisation can make travel less rewarding, as every destination begins to look the same."
+          ],
+          "senses": [
+            {
+              "definition": "the process of treating milk so that the cream is broken up and spread evenly instead of rising to the top",
+              "label": "technical",
+              "examples": [
+                "Homogenisation gives milk a smooth, even texture."
+              ]
+            }
+          ],
+          "usage": "Homogenisation is a formal, usually critical word for the loss of variety; standardisation is more neutral and is often used for rules, products or tests. American English spells it homogenization.",
+          "family": [
+            {
+              "word": "homogenise",
+              "pos": "verb"
+            },
+            {
+              "word": "homogeneous",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -174,6 +519,54 @@
           "synonyms": [
             "integrate",
             "adapt"
+          ],
+          "ipa": {
+            "uk": "/əˈsɪməleɪt/",
+            "us": "/əˈsɪməleɪt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "assimilates, assimilating, assimilated",
+          "patterns": [
+            {
+              "pattern": "assimilate (into something)",
+              "example": "Children usually assimilate into a new culture much faster than their parents."
+            },
+            {
+              "pattern": "assimilate somebody (into something)",
+              "example": "The country has successfully assimilated several waves of migrants into its workforce."
+            },
+            {
+              "pattern": "be assimilated into something",
+              "example": "Over time, the newcomers were assimilated into the local community."
+            }
+          ],
+          "extraExamples": [
+            "Second-generation immigrants are often fully assimilated and speak only the majority language.",
+            "Some minorities have resisted attempts to make them assimilate."
+          ],
+          "senses": [
+            {
+              "definition": "to take in information or ideas and understand them fully",
+              "examples": [
+                "Students need time to assimilate large amounts of new information.",
+                "It took the team months to assimilate the results of the survey."
+              ]
+            },
+            {
+              "definition": "(of the body or a plant) to absorb food or nutrients",
+              "label": "biology",
+              "examples": [
+                "Some vitamins are assimilated more easily when eaten with fat."
+              ]
+            }
+          ],
+          "usage": "Assimilate suggests that newcomers become like the majority and may lose their own culture; integrate suggests that they take part fully in society while keeping their own identity, so the two are not interchangeable in essays about immigration. Adapt is more general and simply means change to suit new conditions.",
+          "family": [
+            {
+              "word": "assimilation",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -191,6 +584,38 @@
           "synonyms": [
             "regenerate",
             "rejuvenate"
+          ],
+          "ipa": {
+            "uk": "/ˌriːˈvaɪtəlaɪz/",
+            "us": "/ˌriːˈvaɪtəlaɪz/"
+          },
+          "level": "C2",
+          "forms": "revitalises, revitalising, revitalised",
+          "patterns": [
+            {
+              "pattern": "revitalise something",
+              "example": "The city council hopes the new arts centre will revitalise the old industrial district."
+            },
+            {
+              "pattern": "be revitalised by something",
+              "example": "The village was revitalised by the return of young families."
+            }
+          ],
+          "extraExamples": [
+            "Festivals can revitalise interest in traditional music among young people.",
+            "Tax incentives were introduced to revitalise the declining town centre."
+          ],
+          "senses": [],
+          "usage": "Revitalise is used for places, economies, traditions or organisations that have become weak; regenerate is the usual word for improving run-down urban areas, and rejuvenate suggests making something feel young or fresh again. American English spells it revitalize.",
+          "family": [
+            {
+              "word": "revitalisation",
+              "pos": "noun"
+            },
+            {
+              "word": "vital",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -208,6 +633,50 @@
           "synonyms": [
             "non-physical",
             "abstract"
+          ],
+          "ipa": {
+            "uk": "/ɪnˈtændʒəbl/",
+            "us": "/ɪnˈtændʒəbl/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "intangible + noun",
+              "example": "UNESCO keeps a list of intangible heritage that includes music, crafts and rituals."
+            }
+          ],
+          "extraExamples": [
+            "Unlike monuments, intangible traditions disappear quickly if nobody practises them.",
+            "Storytelling is an intangible art form that depends entirely on human memory."
+          ],
+          "senses": [
+            {
+              "definition": "difficult to describe, measure or define, although it clearly exists",
+              "examples": [
+                "Travel brings intangible benefits such as greater confidence and tolerance.",
+                "There was an intangible sense of excitement in the city before the festival."
+              ]
+            },
+            {
+              "definition": "things of value that have no physical form, such as a company's reputation, brand or patents",
+              "pos": "noun",
+              "label": "business, usually intangibles",
+              "examples": [
+                "Investors increasingly pay attention to intangibles such as brand loyalty."
+              ]
+            }
+          ],
+          "usage": "Intangible is the opposite of tangible (able to be touched or clearly seen). It is formal and appears in fixed phrases such as intangible cultural heritage and intangible benefits; abstract is used more for ideas and concepts than for practices.",
+          "family": [
+            {
+              "word": "tangible",
+              "pos": "adjective"
+            },
+            {
+              "word": "intangibly",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -225,6 +694,33 @@
           "synonyms": [
             "intercultural",
             "transcultural"
+          ],
+          "ipa": {
+            "uk": "/ˌkrɒs ˈkʌltʃərəl/",
+            "us": "/ˌkrɔːs ˈkʌltʃərəl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "cross-cultural + noun",
+              "example": "Companies that trade abroad often provide cross-cultural training for their staff."
+            }
+          ],
+          "extraExamples": [
+            "The researchers carried out a cross-cultural study of parenting in five countries.",
+            "Misunderstandings in cross-cultural communication often come from different attitudes to politeness."
+          ],
+          "senses": [],
+          "usage": "Cross-cultural is used only before a noun and describes contact or comparison between cultures; multicultural describes a place or society where many cultures exist together. Intercultural is a close, slightly more academic synonym.",
+          "family": [
+            {
+              "word": "culture",
+              "pos": "noun"
+            },
+            {
+              "word": "cultural",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -242,6 +738,53 @@
           "synonyms": [
             "weaken",
             "water down"
+          ],
+          "ipa": {
+            "uk": "/daɪˈluːt/",
+            "us": "/daɪˈluːt/"
+          },
+          "level": "C1",
+          "forms": "dilutes, diluting, diluted",
+          "patterns": [
+            {
+              "pattern": "dilute something",
+              "example": "Mass tourism can dilute the character of a historic town."
+            },
+            {
+              "pattern": "be diluted by something",
+              "example": "The original message of the festival has been diluted by commercial interests."
+            }
+          ],
+          "extraExamples": [
+            "Critics say that adding too many exceptions would dilute the new law.",
+            "Some fear that borrowing foreign words will dilute the purity of the national language."
+          ],
+          "senses": [
+            {
+              "definition": "to make a liquid weaker by adding water or another liquid to it",
+              "examples": [
+                "The concentrate should be diluted with four parts water before drinking.",
+                "Farmers dilute the chemicals before spraying them on crops."
+              ]
+            },
+            {
+              "definition": "(of a liquid) having had water or another liquid added; weak",
+              "pos": "adjective",
+              "examples": [
+                "The experiment uses a dilute solution of hydrochloric acid."
+              ]
+            }
+          ],
+          "usage": "In its figurative meaning, dilute suggests that something loses its strength or distinctive character because other elements are mixed in; weaken is more general, and water down is less formal and often used for plans or laws that are made less strong.",
+          "family": [
+            {
+              "word": "dilution",
+              "pos": "noun"
+            },
+            {
+              "word": "diluted",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -259,6 +802,30 @@
           "synonyms": [
             "long-established",
             "age-old"
+          ],
+          "ipa": {
+            "uk": "/ˈtaɪm ɒnəd/",
+            "us": "/ˈtaɪm ɑːnərd/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "time-honoured + noun",
+              "example": "Bread is still baked in clay ovens using time-honoured methods."
+            }
+          ],
+          "extraExamples": [
+            "The ceremony follows a time-honoured pattern that has hardly changed in centuries.",
+            "Many craftspeople combine time-honoured techniques with modern designs."
+          ],
+          "senses": [],
+          "usage": "Time-honoured is positive and is used only before a noun; old-fashioned and outdated are negative and suggest that something is no longer suitable. Age-old and long-established are close synonyms. American English spells it time-honored.",
+          "family": [
+            {
+              "word": "honour",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -276,6 +843,34 @@
           "synonyms": [
             "cultural domination",
             "cultural hegemony"
+          ],
+          "ipa": {
+            "uk": "/ˌkʌltʃərəl ɪmˈpɪəriəlɪzəm/",
+            "us": "/ˌkʌltʃərəl ɪmˈpɪriəlɪzəm/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "cultural imperialism by somebody",
+              "example": "Some governments limit foreign television in order to resist cultural imperialism by powerful nations."
+            }
+          ],
+          "extraExamples": [
+            "Critics regard the worldwide spread of fast-food chains as an example of cultural imperialism.",
+            "Defenders of global media reject the charge of cultural imperialism, arguing that audiences choose freely what they watch."
+          ],
+          "senses": [],
+          "usage": "Cultural imperialism is a critical term that implies power and pressure; globalisation is neutral and describes increasing connections between countries in general. Use it when presenting one side of an argument, for example 'critics describe this as cultural imperialism'.",
+          "family": [
+            {
+              "word": "imperialism",
+              "pos": "noun"
+            },
+            {
+              "word": "imperialist",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -293,6 +888,36 @@
           "synonyms": [
             "worldly",
             "international"
+          ],
+          "ipa": {
+            "uk": "/ˌkɒzməˈpɒlɪtən/",
+            "us": "/ˌkɑːzməˈpɑːlɪtən/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a cosmopolitan city/atmosphere/population",
+              "example": "Dubai has a cosmopolitan population, with residents from more than two hundred countries."
+            }
+          ],
+          "extraExamples": [
+            "Port cities have always been more cosmopolitan than inland towns.",
+            "Studying abroad gave her a cosmopolitan view of the world."
+          ],
+          "senses": [
+            {
+              "definition": "(of a person) having travelled widely and feeling comfortable with people and ideas from many cultures",
+              "examples": [
+                "Her cosmopolitan parents spoke four languages at home."
+              ]
+            }
+          ],
+          "usage": "Cosmopolitan has a positive tone and suggests sophistication; multicultural is a more neutral, factual description of a society with several cultures. Worldly describes a person with much experience of life, not necessarily of other countries.",
+          "family": [
+            {
+              "word": "cosmopolitanism",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -310,6 +935,41 @@
           "synonyms": [
             "remnant",
             "trace"
+          ],
+          "ipa": {
+            "uk": "/ˈvestɪdʒ/",
+            "us": "/ˈvestɪdʒ/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "the (last) vestiges of something",
+              "example": "The old caravanserai is one of the last vestiges of the Silk Road trade."
+            },
+            {
+              "pattern": "a vestige of something",
+              "example": "The ceremony is a vestige of an older religious tradition."
+            }
+          ],
+          "extraExamples": [
+            "Few vestiges of the original village remain after decades of urban expansion.",
+            "Some vestiges of the colonial legal system can still be found in today's courts."
+          ],
+          "senses": [
+            {
+              "definition": "the smallest amount of a quality or feeling, used especially in negative sentences",
+              "examples": [
+                "The report did not contain a vestige of evidence for its claims."
+              ]
+            }
+          ],
+          "usage": "Vestige is formal and is most often plural in the phrase the last vestiges of; remnant is a more neutral synonym, and trace is the everyday word for a very small sign of something.",
+          "family": [
+            {
+              "word": "vestigial",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -327,6 +987,49 @@
           "synonyms": [
             "guardian",
             "keeper"
+          ],
+          "ipa": {
+            "uk": "/kʌˈstəʊdiən/",
+            "us": "/kʌˈstoʊdiən/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "a custodian of something",
+              "example": "Museums see themselves as custodians of a nation's history."
+            }
+          ],
+          "extraExamples": [
+            "Indigenous groups have been the custodians of these forests for thousands of years.",
+            "Each generation is only the temporary custodian of the planet's natural resources."
+          ],
+          "senses": [
+            {
+              "definition": "a person whose job is to clean and look after a building such as a school",
+              "label": "North American",
+              "examples": [
+                "The school custodian unlocks the gates every morning at seven."
+              ]
+            },
+            {
+              "definition": "a person who has legal responsibility for looking after a child or property",
+              "label": "law",
+              "examples": [
+                "The court named the child's aunt as her legal custodian."
+              ]
+            }
+          ],
+          "usage": "Custodian is a formal word that emphasises responsibility for protecting something valuable for the future; guardian is often used for people, especially children, and keeper is a simpler, more general word.",
+          "family": [
+            {
+              "word": "custody",
+              "pos": "noun"
+            },
+            {
+              "word": "custodial",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -344,6 +1047,45 @@
           "synonyms": [
             "insular",
             "narrow-minded"
+          ],
+          "ipa": {
+            "uk": "/pəˈrəʊkiəl/",
+            "us": "/pəˈroʊkiəl/"
+          },
+          "level": "C2",
+          "register": "formal, disapproving",
+          "patterns": [
+            {
+              "pattern": "parochial + noun",
+              "example": "A parochial outlook can make it difficult for a business to compete internationally."
+            },
+            {
+              "pattern": "be parochial (in something)",
+              "example": "The local newspaper is rather parochial in its coverage, ignoring most world events."
+            }
+          ],
+          "extraExamples": [
+            "Exchange programmes encourage students to look beyond their own parochial concerns.",
+            "The council was criticised for taking a parochial view of a national problem."
+          ],
+          "senses": [
+            {
+              "definition": "connected with a church parish",
+              "examples": [
+                "Many children in the area attend parochial schools run by the local church."
+              ]
+            }
+          ],
+          "usage": "Parochial criticises people for caring only about their own small area; insular is very similar but often describes a whole country or group cut off from others, and narrow-minded is less formal and refers to opinions in general.",
+          "family": [
+            {
+              "word": "parochialism",
+              "pos": "noun"
+            },
+            {
+              "word": "parish",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -359,8 +1101,30 @@
           ],
           "example": "Fashion brands have been accused of cultural appropriation for copying traditional designs without crediting their origins.",
           "synonyms": [
-            "cultural misappropriation",
-            "cultural borrowing"
+            "cultural misappropriation"
+          ],
+          "ipa": {
+            "uk": "/ˌkʌltʃərəl əˌprəʊpriˈeɪʃn/",
+            "us": "/ˌkʌltʃərəl əˌproʊpriˈeɪʃn/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "cultural appropriation of something",
+              "example": "Activists criticised the cultural appropriation of sacred symbols in advertising."
+            }
+          ],
+          "extraExamples": [
+            "The line between cultural appropriation and cultural exchange is not always easy to draw.",
+            "Designers who work closely with local artisans are less likely to face criticism for cultural appropriation."
+          ],
+          "senses": [],
+          "usage": "Cultural appropriation is a critical term; for positive, respectful borrowing between cultures use cultural exchange or cultural appreciation. In an essay, present it as a view held by some people ('what critics call cultural appropriation') unless you are giving your own opinion.",
+          "family": [
+            {
+              "word": "appropriate",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -377,7 +1141,35 @@
           "example": "Urban migration has disrupted the intergenerational transmission of traditional farming skills.",
           "synonyms": [
             "passing down",
-            "generational handover"
+            "intergenerational transfer"
+          ],
+          "ipa": {
+            "uk": "/ˌɪntədʒenəˈreɪʃənl trænzˈmɪʃn/",
+            "us": "/ˌɪntərdʒenəˈreɪʃənl trænzˈmɪʃn/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "the intergenerational transmission of something",
+              "example": "Grandparents play a key role in the intergenerational transmission of family recipes."
+            }
+          ],
+          "extraExamples": [
+            "Small families and busy lifestyles have weakened the intergenerational transmission of minority languages.",
+            "Researchers have also studied the intergenerational transmission of poverty, showing that disadvantage often passes from parents to children."
+          ],
+          "senses": [],
+          "usage": "This is a formal, academic phrase suited to Writing Task 2 and Reading passages; in less formal writing, passing down or handing down from one generation to the next expresses the same idea. It can refer to positive things such as skills and to negative ones such as poverty or trauma.",
+          "family": [
+            {
+              "word": "transmit",
+              "pos": "verb"
+            },
+            {
+              "word": "generation",
+              "pos": "noun"
+            }
           ]
         }
       ]
@@ -403,6 +1195,33 @@
           "synonyms": [
             "rearing",
             "nurture"
+          ],
+          "ipa": {
+            "uk": "/ˈʌpbrɪŋɪŋ/",
+            "us": "/ˈʌpbrɪŋɪŋ/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a strict/religious/happy upbringing",
+              "example": "Despite a strict upbringing, he became a very open-minded adult."
+            },
+            {
+              "pattern": "somebody's upbringing",
+              "example": "Her upbringing on a farm gave her a lifelong respect for hard work."
+            }
+          ],
+          "extraExamples": [
+            "Psychologists disagree about how much personality is shaped by genes and how much by upbringing.",
+            "Children who have a stable upbringing tend to perform better at school."
+          ],
+          "senses": [],
+          "usage": "Upbringing is a noun for the way a child is raised; the verb is bring up (or raise). Uzbek learners often translate tarbiya as education, but education in English usually means schooling and formal learning, so use upbringing for the moral and social training that happens at home.",
+          "family": [
+            {
+              "word": "bring up",
+              "pos": "phrasal verb"
+            }
           ]
         },
         {
@@ -418,8 +1237,25 @@
           ],
           "example": "In many Western countries, the nuclear family has replaced larger households with several generations.",
           "synonyms": [
-            "immediate family",
-            "household"
+            "immediate family"
+          ],
+          "ipa": {
+            "uk": "/ˌnjuːkliə ˈfæməli/",
+            "us": "/ˌnuːkliər ˈfæməli/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "The nuclear family became the typical household in industrial societies.",
+            "Today the nuclear family is just one of many family structures, alongside single-parent and blended families."
+          ],
+          "senses": [],
+          "usage": "Nuclear family is the standard sociological term for parents and their children living together, and it is usually contrasted with extended family. Here nuclear means 'central, core' and has nothing to do with atomic energy.",
+          "family": [
+            {
+              "word": "extended family",
+              "pos": "noun phrase"
+            }
           ]
         },
         {
@@ -437,6 +1273,29 @@
           "synonyms": [
             "wider family",
             "relatives"
+          ],
+          "ipa": {
+            "uk": "/ɪkˌstendɪd ˈfæməli/",
+            "us": "/ɪkˌstendɪd ˈfæməli/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "members of the extended family",
+              "example": "Members of the extended family often help with childcare when both parents work."
+            }
+          ],
+          "extraExamples": [
+            "In rural areas, three generations of an extended family may share the same house.",
+            "The decline of the extended family has left many elderly people living alone."
+          ],
+          "senses": [],
+          "usage": "Extended family refers to the wider circle of relatives beyond parents and children, and it is the opposite of nuclear family. Relatives is the everyday plural noun for the same people, but it does not suggest that they live or function together as one unit.",
+          "family": [
+            {
+              "word": "nuclear family",
+              "pos": "noun phrase"
+            }
           ]
         },
         {
@@ -454,6 +1313,62 @@
           "synonyms": [
             "control",
             "order"
+          ],
+          "ipa": {
+            "uk": "/ˈdɪsəplɪn/",
+            "us": "/ˈdɪsəplɪn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "discipline in something",
+              "example": "Many teachers believe that discipline in schools has become weaker."
+            },
+            {
+              "pattern": "maintain/enforce discipline",
+              "example": "Young teachers sometimes find it hard to maintain discipline in large classes."
+            }
+          ],
+          "extraExamples": [
+            "Some parents rely on rewards rather than punishment as a form of discipline.",
+            "Experts warn that harsh discipline can damage the relationship between parent and child."
+          ],
+          "senses": [
+            {
+              "definition": "the ability to control your own behaviour and keep working towards a goal",
+              "examples": [
+                "Learning a musical instrument requires a great deal of discipline.",
+                "Without self-discipline, online students may fall behind."
+              ]
+            },
+            {
+              "definition": "an area of knowledge or a subject studied at university",
+              "examples": [
+                "Environmental science draws on several disciplines, including biology and chemistry."
+              ]
+            },
+            {
+              "definition": "to punish somebody for bad behaviour, especially officially",
+              "pos": "verb",
+              "examples": [
+                "Two employees were disciplined for breaking safety rules."
+              ]
+            }
+          ],
+          "usage": "Discipline is usually uncountable in the meaning of control and rules; in the meaning of 'academic subject' it is countable (scientific disciplines). The adjective disciplinary means connected with punishment, while disciplined means well controlled.",
+          "family": [
+            {
+              "word": "disciplined",
+              "pos": "adjective"
+            },
+            {
+              "word": "disciplinary",
+              "pos": "adjective"
+            },
+            {
+              "word": "self-discipline",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -471,6 +1386,29 @@
           "synonyms": [
             "example",
             "inspiration"
+          ],
+          "ipa": {
+            "uk": "/ˈrəʊl mɒdl/",
+            "us": "/ˈroʊl mɑːdl/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "a role model for/to somebody",
+              "example": "Successful female scientists can be powerful role models for girls."
+            }
+          ],
+          "extraExamples": [
+            "Many young people now choose online celebrities rather than teachers as their role models.",
+            "Older siblings often serve as role models for younger children in the family."
+          ],
+          "senses": [],
+          "usage": "A role model is someone whose behaviour others copy, usually in a positive way; use set an example to talk about behaving well so that others will copy you. Inspiration is broader and can be a person, an event or an idea.",
+          "family": [
+            {
+              "word": "model",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -488,6 +1426,29 @@
           "synonyms": [
             "day care",
             "nursery care"
+          ],
+          "ipa": {
+            "uk": "/ˈtʃaɪldkeə(r)/",
+            "us": "/ˈtʃaɪldker/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "childcare for somebody",
+              "example": "The company offers free childcare for employees with children under five."
+            }
+          ],
+          "extraExamples": [
+            "Some governments subsidise childcare so that both parents can work full-time.",
+            "A lack of childcare places in rural areas forces many women to give up their jobs."
+          ],
+          "senses": [],
+          "usage": "Childcare is uncountable, so do not say 'a childcare' or 'childcares'. In British English it refers to care provided by nurseries, childminders or relatives, while American English often uses day care; in a general sense it can also mean looking after children as a parent.",
+          "family": [
+            {
+              "word": "childminder",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -503,8 +1464,34 @@
           ],
           "example": "Teenagers who lack parental guidance are more likely to succumb to peer pressure.",
           "synonyms": [
-            "social pressure",
-            "conformity"
+            "social pressure"
+          ],
+          "ipa": {
+            "uk": "/ˈpɪə preʃə(r)/",
+            "us": "/ˈpɪr preʃər/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "peer pressure to do something",
+              "example": "Many teenagers face peer pressure to own the latest smartphone."
+            },
+            {
+              "pattern": "under peer pressure",
+              "example": "Students sometimes start smoking under peer pressure."
+            }
+          ],
+          "extraExamples": [
+            "Peer pressure can also be positive, for example when friends encourage each other to study.",
+            "Schools run programmes that teach pupils how to say no to peer pressure."
+          ],
+          "senses": [],
+          "usage": "Peer pressure is uncountable and usually refers to children and teenagers; your peers are people of the same age or status as you. Conformity is the result (behaving like everyone else), not the pressure itself.",
+          "family": [
+            {
+              "word": "peer",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -520,8 +1507,30 @@
           ],
           "example": "Rapid technological change has widened the generation gap between parents and their children.",
           "synonyms": [
-            "generational divide",
-            "age gap"
+            "generational divide"
+          ],
+          "ipa": {
+            "uk": "/ˌdʒenəˈreɪʃn ɡæp/",
+            "us": "/ˌdʒenəˈreɪʃn ɡæp/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "the generation gap between A and B",
+              "example": "Social media has created a new generation gap between grandparents and grandchildren."
+            }
+          ],
+          "extraExamples": [
+            "Family activities such as cooking together can help to bridge the generation gap.",
+            "The generation gap is most visible in attitudes towards technology and careers."
+          ],
+          "senses": [],
+          "usage": "Generation gap refers to differences in values, tastes and attitudes, not simply in age; an age gap is the difference in age between two particular people, such as a husband and wife. The usual verbs are bridge, close and widen.",
+          "family": [
+            {
+              "word": "generational",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -535,17 +1544,60 @@
             "a nurturing environment",
             "nurture creativity"
           ],
-          "example": "Children who grow up in a nurturing environment usually develop greater self-confidence.",
+          "example": "Good schools nurture children's creativity rather than simply preparing them for exams.",
           "synonyms": [
             "foster",
             "cultivate"
+          ],
+          "ipa": {
+            "uk": "/ˈnɜːtʃə(r)/",
+            "us": "/ˈnɜːrtʃər/"
+          },
+          "level": "C1",
+          "register": "formal",
+          "forms": "nurtures, nurturing, nurtured",
+          "patterns": [
+            {
+              "pattern": "nurture somebody/something",
+              "example": "Parents who read with their children help to nurture a love of books."
+            },
+            {
+              "pattern": "a nurturing environment/relationship",
+              "example": "Children who grow up in a nurturing environment usually develop greater self-confidence."
+            }
+          ],
+          "extraExamples": [
+            "Sports clubs can nurture young talent from an early age.",
+            "The government aims to nurture small businesses through grants and training."
+          ],
+          "senses": [
+            {
+              "definition": "the care, support and education that a child receives while growing up",
+              "pos": "noun",
+              "examples": [
+                "The debate about nature versus nurture asks whether genes or upbringing matter more."
+              ]
+            },
+            {
+              "definition": "to keep a feeling, plan or hope in your mind for a long time and help it to develop",
+              "examples": [
+                "She had nurtured the dream of opening her own restaurant for years."
+              ]
+            }
+          ],
+          "usage": "Nurture is a warm, formal word that suggests long-term care and encouragement; foster is similar but is often used for skills, relationships or attitudes, and cultivate suggests deliberate effort. In the phrase nature versus nurture, nurture means the influence of upbringing and environment.",
+          "family": [
+            {
+              "word": "nurturing",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "formative years",
           "pos": "noun phrase",
           "stage": 2,
-          "definition": "the period of childhood when a person's character and attitudes develop",
+          "definition": "the period of childhood and youth when a person's character and attitudes develop",
           "uz": "shakllanish yillari (bolalik va o'smirlik)",
           "collocations": [
             "during their formative years",
@@ -556,6 +1608,33 @@
           "synonyms": [
             "early years",
             "childhood"
+          ],
+          "ipa": {
+            "uk": "/ˌfɔːmətɪv ˈjɪəz/",
+            "us": "/ˌfɔːrmətɪv ˈjɪrz/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "in/during somebody's formative years",
+              "example": "In her formative years, she lived in three different countries."
+            }
+          ],
+          "extraExamples": [
+            "Experiences during the formative years can affect a person's mental health for decades.",
+            "Spending the formative years in a bilingual home gives children a great advantage."
+          ],
+          "senses": [],
+          "usage": "Formative years is a fixed, slightly formal phrase and is always plural; formative on its own means having an important influence on development (a formative experience). Childhood is the neutral, everyday word.",
+          "family": [
+            {
+              "word": "formative",
+              "pos": "adjective"
+            },
+            {
+              "word": "form",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -563,7 +1642,7 @@
           "pos": "verb",
           "stage": 2,
           "definition": "to gradually make someone have a particular feeling, belief or habit",
-          "uz": "singdirmoq",
+          "uz": "(asta-sekin) singdirmoq, ongiga joylamoq",
           "collocations": [
             "instil discipline",
             "instil values in children",
@@ -573,7 +1652,30 @@
           "synonyms": [
             "impart",
             "implant"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ɪnˈstɪl/",
+            "us": "/ɪnˈstɪl/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "instils, instilling, instilled (American English: instill, instills)",
+          "patterns": [
+            {
+              "pattern": "instil something in/into somebody",
+              "example": "Good coaches instil confidence in young players."
+            },
+            {
+              "pattern": "instil something",
+              "example": "The aim of the programme is to instil respect for the environment."
+            }
+          ],
+          "extraExamples": [
+            "Values instilled in childhood are very difficult to change later in life.",
+            "Many parents try to instil good eating habits by cooking meals at home."
+          ],
+          "senses": [],
+          "usage": "The quality or idea is the object and the person comes after in or into: instil confidence in children, not 'instil children with confidence'. Impart is used more for knowledge and information, whereas instil suggests feelings, values and habits that develop gradually."
         },
         {
           "word": "single-parent household",
@@ -590,6 +1692,28 @@
           "synonyms": [
             "single-parent family",
             "lone-parent family"
+          ],
+          "ipa": {
+            "uk": "/ˌsɪŋɡl ˌpeərənt ˈhaʊshəʊld/",
+            "us": "/ˌsɪŋɡl ˌperənt ˈhaʊshoʊld/"
+          },
+          "level": "B2",
+          "patterns": [],
+          "extraExamples": [
+            "Children raised in single-parent households are not necessarily less successful than other children.",
+            "Many single-parent households struggle to cover the costs of housing and childcare."
+          ],
+          "senses": [],
+          "usage": "Single-parent household and single-parent family mean the same thing; British English also uses lone-parent family, especially in official statistics. Avoid older phrases such as broken home, which many readers find negative or judgemental.",
+          "family": [
+            {
+              "word": "single parent",
+              "pos": "noun phrase"
+            },
+            {
+              "word": "household",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -606,7 +1730,38 @@
           "example": "Overprotective parents may prevent their children from learning how to cope with failure.",
           "synonyms": [
             "overcautious",
-            "possessive"
+            "smothering"
+          ],
+          "ipa": {
+            "uk": "/ˌəʊvəprəˈtektɪv/",
+            "us": "/ˌoʊvərprəˈtektɪv/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "overprotective of/towards somebody",
+              "example": "Some parents become overprotective of their only child."
+            },
+            {
+              "pattern": "overprotective + noun",
+              "example": "An overprotective attitude can stop teenagers from developing independence."
+            }
+          ],
+          "extraExamples": [
+            "Children of overprotective parents may find university life overwhelming at first.",
+            "Being overprotective is understandable, but children also need to learn from small risks."
+          ],
+          "senses": [],
+          "usage": "Overprotective is always critical; protective on its own is neutral or positive. Possessive is different: it describes someone who wants another person's love and attention only for themselves.",
+          "family": [
+            {
+              "word": "protective",
+              "pos": "adjective"
+            },
+            {
+              "word": "overprotection",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -624,6 +1779,45 @@
           "synonyms": [
             "lenient",
             "indulgent"
+          ],
+          "ipa": {
+            "uk": "/pəˈmɪsɪv/",
+            "us": "/pərˈmɪsɪv/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "permissive + noun",
+              "example": "Some psychologists link permissive parenting to poor self-control in teenagers."
+            },
+            {
+              "pattern": "permissive towards somebody/something",
+              "example": "The school has been criticised for being too permissive towards bad behaviour."
+            }
+          ],
+          "extraExamples": [
+            "In permissive households, children are often allowed to decide their own bedtimes.",
+            "A permissive approach can encourage creativity, but it may also lead to a lack of discipline."
+          ],
+          "senses": [
+            {
+              "definition": "allowing a lot of freedom in behaviour, especially sexual behaviour, that many people consider wrong",
+              "label": "often disapproving",
+              "examples": [
+                "The 1960s are often remembered as the beginning of the permissive society."
+              ]
+            }
+          ],
+          "usage": "Permissive usually criticises parents, teachers or laws that are not strict enough; lenient is more neutral and is often used for punishments or judges, and indulgent suggests giving children whatever they want.",
+          "family": [
+            {
+              "word": "permit",
+              "pos": "verb"
+            },
+            {
+              "word": "permissiveness",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -631,7 +1825,7 @@
           "pos": "adjective",
           "stage": 2,
           "definition": "not working in a normal or healthy way, especially in relationships",
-          "uz": "nosog'lom, buzuq (munosabatlari izdan chiqqan)",
+          "uz": "nosog'lom, notinch (munosabatlari izdan chiqqan)",
           "collocations": [
             "dysfunctional families",
             "a dysfunctional home",
@@ -641,6 +1835,41 @@
           "synonyms": [
             "troubled",
             "unhealthy"
+          ],
+          "ipa": {
+            "uk": "/dɪsˈfʌŋkʃənl/",
+            "us": "/dɪsˈfʌŋkʃənl/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "dysfunctional + noun",
+              "example": "Growing up in a dysfunctional household can affect a child's ability to trust others."
+            }
+          ],
+          "extraExamples": [
+            "Social workers provide support to dysfunctional families where children are at risk.",
+            "Several characters in the novel come from deeply dysfunctional backgrounds."
+          ],
+          "senses": [
+            {
+              "definition": "(of a system, organisation or part of the body) not working normally",
+              "examples": [
+                "Critics described the transport system as dysfunctional and badly managed.",
+                "The treatment repairs dysfunctional cells in the liver."
+              ]
+            }
+          ],
+          "usage": "Dysfunctional is a fairly formal word, common in psychology and social science, for families or relationships that are seriously unhealthy; troubled is softer and more general. It is stronger than simply saying a family has problems.",
+          "family": [
+            {
+              "word": "dysfunction",
+              "pos": "noun"
+            },
+            {
+              "word": "function",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -658,6 +1887,29 @@
           "synonyms": [
             "youth crime",
             "juvenile crime"
+          ],
+          "ipa": {
+            "uk": "/ˌdʒuːvənaɪl dɪˈlɪŋkwənsi/",
+            "us": "/ˌdʒuːvənl dɪˈlɪŋkwənsi/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [],
+          "extraExamples": [
+            "Youth clubs and sports programmes are often promoted as a way of preventing juvenile delinquency.",
+            "Researchers found a strong link between school exclusion and juvenile delinquency."
+          ],
+          "senses": [],
+          "usage": "Juvenile delinquency is a formal, slightly dated term used in law and sociology; in everyday and journalistic English, youth crime is more common. A juvenile delinquent is a young person who commits such crimes.",
+          "family": [
+            {
+              "word": "juvenile",
+              "pos": "adjective"
+            },
+            {
+              "word": "delinquent",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -675,6 +1927,30 @@
           "synonyms": [
             "filial piety",
             "filial obligation"
+          ],
+          "ipa": {
+            "uk": "/ˌfɪliəl ˈdjuːti/",
+            "us": "/ˌfɪliəl ˈduːti/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "a sense of filial duty",
+              "example": "He moved back to his home town out of a sense of filial duty."
+            }
+          ],
+          "extraExamples": [
+            "In some countries, filial duty is even written into law, requiring adult children to support their parents.",
+            "Modern working patterns make it harder for young people to fulfil their filial duty."
+          ],
+          "senses": [],
+          "usage": "Filial means relating to a son or daughter, so filial duty is the obligation of children towards their parents; it is formal and suits Task 2 essays on ageing and the family. Filial piety is the related Confucian ideal of deep respect for parents and ancestors.",
+          "family": [
+            {
+              "word": "filial",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -692,13 +1968,31 @@
           "synonyms": [
             "unsupervised children",
             "home-alone children"
+          ],
+          "ipa": {
+            "uk": "/ˈlætʃkiː ˌtʃɪldrən/",
+            "us": "/ˈlætʃkiː ˌtʃɪldrən/"
+          },
+          "level": "C2",
+          "patterns": [],
+          "extraExamples": [
+            "After-school clubs were set up to give latchkey children a safe place to go.",
+            "Some studies suggest that latchkey children become more independent, while others link them to loneliness."
+          ],
+          "senses": [],
+          "usage": "The name comes from the latchkey (house key) that such children carry to let themselves in. The singular is latchkey child, and latchkey kids is a common informal variant.",
+          "family": [
+            {
+              "word": "latchkey",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "surrogate",
           "pos": "adjective",
           "stage": 3,
-          "definition": "taking the place of someone, especially a parent, and performing their role",
+          "definition": "used to describe a person or thing that takes the place of another, especially a parent, and performs their role",
           "uz": "o'rinbosar, o'rnini bosuvchi",
           "collocations": [
             "surrogate parents",
@@ -709,6 +2003,46 @@
           "synonyms": [
             "substitute",
             "stand-in"
+          ],
+          "ipa": {
+            "uk": "/ˈsʌrəɡət/",
+            "us": "/ˈsɜːrəɡət/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "surrogate + noun",
+              "example": "For many lonely teenagers, online communities become a kind of surrogate family."
+            }
+          ],
+          "extraExamples": [
+            "The football coach became a surrogate father to several boys in the team.",
+            "Some economists use house prices as a surrogate measure of local wealth."
+          ],
+          "senses": [
+            {
+              "definition": "a person or thing that takes the place of another",
+              "pos": "noun",
+              "examples": [
+                "Television should not become a surrogate for real conversation with children."
+              ]
+            },
+            {
+              "definition": "a woman who gives birth to a baby for another person or couple who cannot have a child themselves",
+              "pos": "noun",
+              "examples": [
+                "The couple's first child was born to a surrogate.",
+                "Laws on paying a surrogate mother differ greatly between countries."
+              ]
+            }
+          ],
+          "usage": "As an adjective, surrogate is used only before a noun; substitute is the more common everyday word. In news and health contexts, surrogate on its own usually means a surrogate mother, so make the meaning clear from the context.",
+          "family": [
+            {
+              "word": "surrogacy",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -724,8 +2058,39 @@
           ],
           "example": "Migration for work can weaken familial bonds, as relatives see each other only once or twice a year.",
           "synonyms": [
-            "family",
-            "domestic"
+            "family"
+          ],
+          "ipa": {
+            "uk": "/fəˈmɪliəl/",
+            "us": "/fəˈmɪliəl/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "familial + noun",
+              "example": "In many cultures, familial obligations take priority over personal ambitions."
+            }
+          ],
+          "extraExamples": [
+            "Familial support plays a major role in helping elderly people stay in their own homes.",
+            "The study examined how familial expectations influence students' choice of career."
+          ],
+          "senses": [
+            {
+              "definition": "(of a disease or condition) affecting several members of the same family, often because it is inherited",
+              "label": "medical",
+              "examples": [
+                "Some forms of heart disease are familial and can be detected by genetic testing."
+              ]
+            }
+          ],
+          "usage": "Familial is a formal adjective that is used only before a noun; in most contexts the noun family used as an adjective (family ties, family duties) is more natural. Do not confuse it with familiar, which means well known.",
+          "family": [
+            {
+              "word": "family",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -741,8 +2106,35 @@
           ],
           "example": "The family remains the most important agent in the early socialisation of children.",
           "synonyms": [
-            "acculturation",
-            "social development"
+            "enculturation"
+          ],
+          "ipa": {
+            "uk": "/ˌsəʊʃəlaɪˈzeɪʃn/",
+            "us": "/ˌsoʊʃələˈzeɪʃn/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "the socialisation of somebody",
+              "example": "Schools contribute to the socialisation of children by teaching them to cooperate in groups."
+            }
+          ],
+          "extraExamples": [
+            "Sociologists distinguish between primary socialisation in the family and secondary socialisation at school and work.",
+            "Some parents worry that home-schooled children miss out on important socialisation with peers."
+          ],
+          "senses": [],
+          "usage": "Socialisation is a sociology term for learning the norms of society; it does not mean simply meeting friends, which is socialising. American English spells it socialization.",
+          "family": [
+            {
+              "word": "socialise",
+              "pos": "verb"
+            },
+            {
+              "word": "social",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -760,6 +2152,24 @@
           "synonyms": [
             "overparenting",
             "hyper-parenting"
+          ],
+          "ipa": {
+            "uk": "/ˈhelɪkɒptə ˌpeərəntɪŋ/",
+            "us": "/ˈhelɪkɑːptər ˌperəntɪŋ/"
+          },
+          "level": "C2",
+          "patterns": [],
+          "extraExamples": [
+            "University staff report that helicopter parenting now continues even after students leave home.",
+            "Helicopter parenting is often driven by parents' anxiety about their children's future."
+          ],
+          "senses": [],
+          "usage": "The image is of a parent who 'hovers' over a child like a helicopter. The phrase is semi-informal and is common in journalism; in a formal essay you can introduce it as 'so-called helicopter parenting' or use overparenting. A parent who does this is a helicopter parent.",
+          "family": [
+            {
+              "word": "helicopter parent",
+              "pos": "noun phrase"
+            }
           ]
         },
         {
@@ -775,8 +2185,45 @@
           ],
           "example": "Parents should not abdicate responsibility for their children's moral education to schools.",
           "synonyms": [
-            "relinquish",
-            "renounce"
+            "shirk",
+            "relinquish"
+          ],
+          "ipa": {
+            "uk": "/ˈæbdɪkeɪt/",
+            "us": "/ˈæbdɪkeɪt/"
+          },
+          "level": "C2",
+          "register": "formal, disapproving",
+          "forms": "abdicates, abdicating, abdicated",
+          "patterns": [
+            {
+              "pattern": "abdicate responsibility (for something)",
+              "example": "Governments cannot abdicate responsibility for protecting the environment."
+            },
+            {
+              "pattern": "abdicate something to somebody",
+              "example": "Too many parents abdicate the job of teaching manners to schools."
+            }
+          ],
+          "extraExamples": [
+            "By ignoring the problem, the authorities have effectively abdicated their duty to local residents.",
+            "Critics accused the company of abdicating its responsibility to its workers."
+          ],
+          "senses": [
+            {
+              "definition": "to give up the position of being king or queen",
+              "examples": [
+                "King Edward VIII abdicated in 1936 so that he could marry Wallis Simpson.",
+                "The emperor was forced to abdicate the throne after the revolution."
+              ]
+            }
+          ],
+          "usage": "Abdicate responsibility is a strong, critical phrase meaning to fail to do what you should; shirk is similar but suggests laziness, while relinquish means to give something up, often formally and without criticism.",
+          "family": [
+            {
+              "word": "abdication",
+              "pos": "noun"
+            }
           ]
         }
       ]
@@ -801,7 +2248,34 @@
           "example": "Samarkand has become a popular tourist destination thanks to its historic architecture.",
           "synonyms": [
             "holiday destination",
-            "resort"
+            "travel destination"
+          ],
+          "ipa": {
+            "uk": "/ˈtʊərɪst ˌdestɪˈneɪʃn/",
+            "us": "/ˈtʊrɪst ˌdestɪˈneɪʃn/"
+          },
+          "level": "B1",
+          "patterns": [
+            {
+              "pattern": "a popular/major tourist destination",
+              "example": "Thailand remains a major tourist destination for visitors from Europe and China."
+            }
+          ],
+          "extraExamples": [
+            "Improved rail links have turned the mountain region into an attractive tourist destination.",
+            "When a small town becomes a tourist destination, house prices often rise beyond the reach of local people."
+          ],
+          "senses": [],
+          "usage": "A tourist destination is a place people travel to; a tourist attraction is a particular thing to see or do there, such as a museum or monument. A resort is a specific type of destination designed for holidays, often by the sea or in the mountains.",
+          "family": [
+            {
+              "word": "tourism",
+              "pos": "noun"
+            },
+            {
+              "word": "destination",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -819,6 +2293,24 @@
           "synonyms": [
             "large-scale tourism",
             "package tourism"
+          ],
+          "ipa": {
+            "uk": "/ˌmæs ˈtʊərɪzəm/",
+            "us": "/ˌmæs ˈtʊrɪzəm/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "Cheap flights and package holidays made mass tourism possible from the 1960s onwards.",
+            "Some islands have decided to limit mass tourism in order to protect their coral reefs."
+          ],
+          "senses": [],
+          "usage": "Mass tourism refers to the large-scale, often low-cost tourism industry as a whole and is usually discussed critically; overtourism is a newer term for the specific problem of too many visitors in one place. It is uncountable.",
+          "family": [
+            {
+              "word": "tourism",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -836,7 +2328,36 @@
           "synonyms": [
             "income",
             "earnings"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈrevənjuː/",
+            "us": "/ˈrevənuː/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "revenue from something",
+              "example": "Revenue from ticket sales is used to maintain the ancient site."
+            },
+            {
+              "pattern": "generate/raise revenue",
+              "example": "A tourist tax could raise revenue for improving public transport."
+            }
+          ],
+          "extraExamples": [
+            "Advertising revenue has fallen as readers move from print to online news.",
+            "The government relies heavily on oil revenues to fund public services."
+          ],
+          "senses": [
+            {
+              "definition": "the government department in charge of collecting taxes",
+              "label": "British, the Revenue",
+              "examples": [
+                "Self-employed workers must send their tax return to the Revenue every year."
+              ]
+            }
+          ],
+          "usage": "Revenue is the total money received before costs are taken away; profit is what is left after costs. It can be uncountable or plural (revenues) with little difference in meaning, and income is a more general, everyday word."
         },
         {
           "word": "overcrowding",
@@ -853,6 +2374,33 @@
           "synonyms": [
             "congestion",
             "crowding"
+          ],
+          "ipa": {
+            "uk": "/ˌəʊvəˈkraʊdɪŋ/",
+            "us": "/ˌoʊvərˈkraʊdɪŋ/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "overcrowding in/on something",
+              "example": "Overcrowding on trains during the summer season is a major complaint of residents."
+            }
+          ],
+          "extraExamples": [
+            "Overcrowding in prisons makes it harder to rehabilitate offenders.",
+            "Building more affordable homes would reduce overcrowding in poorer districts."
+          ],
+          "senses": [],
+          "usage": "Overcrowding is uncountable and names the problem; the adjective overcrowded describes the place (an overcrowded beach). Congestion is used especially for traffic and roads.",
+          "family": [
+            {
+              "word": "overcrowded",
+              "pos": "adjective"
+            },
+            {
+              "word": "crowd",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -870,6 +2418,28 @@
           "synonyms": [
             "green tourism",
             "nature tourism"
+          ],
+          "ipa": {
+            "uk": "/ˈiːkəʊtʊərɪzəm/",
+            "us": "/ˈiːkoʊtʊrɪzəm/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "Costa Rica is often cited as a country that has used ecotourism to protect its rainforests.",
+            "Critics warn that some companies use the label ecotourism simply as a marketing tool."
+          ],
+          "senses": [],
+          "usage": "Ecotourism is uncountable and refers to responsible travel that supports conservation and local people; sustainable tourism is a broader term that covers all types of tourism. Be careful: not all nature tourism is ecotourism.",
+          "family": [
+            {
+              "word": "ecotourist",
+              "pos": "noun"
+            },
+            {
+              "word": "tourism",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -887,6 +2457,47 @@
           "synonyms": [
             "catering",
             "accommodation services"
+          ],
+          "ipa": {
+            "uk": "/ˌhɒspɪˈtæləti/",
+            "us": "/ˌhɑːspɪˈtæləti/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "the hospitality industry/sector",
+              "example": "The hospitality sector was one of the hardest hit by the pandemic."
+            }
+          ],
+          "extraExamples": [
+            "Many students take part-time jobs in hospitality to pay for their studies.",
+            "Colleges now offer degrees in hospitality management."
+          ],
+          "senses": [
+            {
+              "definition": "friendly and generous behaviour towards guests or visitors",
+              "examples": [
+                "Visitors to Uzbekistan are often surprised by the warm hospitality of local families.",
+                "We thanked our hosts for their kind hospitality."
+              ]
+            },
+            {
+              "definition": "food, drink and entertainment that a company provides for its clients or guests",
+              "examples": [
+                "The firm spends a large amount on corporate hospitality at sporting events."
+              ]
+            }
+          ],
+          "usage": "Hospitality is uncountable in all its meanings. Note the difference between hospitality (the noun) and hospitable (the adjective: a hospitable host), and do not confuse either with hospital.",
+          "family": [
+            {
+              "word": "hospitable",
+              "pos": "adjective"
+            },
+            {
+              "word": "host",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -904,6 +2515,52 @@
           "synonyms": [
             "expand",
             "widen"
+          ],
+          "ipa": {
+            "uk": "/ˈbrɔːdn/",
+            "us": "/ˈbrɔːdn/"
+          },
+          "level": "B2",
+          "forms": "broadens, broadening, broadened",
+          "patterns": [
+            {
+              "pattern": "broaden something",
+              "example": "Reading foreign literature can broaden your understanding of other societies."
+            },
+            {
+              "pattern": "broaden somebody's horizons",
+              "example": "A gap year abroad broadened his horizons and changed his career plans."
+            }
+          ],
+          "extraExamples": [
+            "Volunteering overseas broadens students' experience of the world.",
+            "Travel is often said to broaden the mind."
+          ],
+          "senses": [
+            {
+              "definition": "to include or affect more people or things",
+              "examples": [
+                "The museum has broadened its appeal by adding interactive exhibits.",
+                "The investigation was broadened to include other companies."
+              ]
+            },
+            {
+              "definition": "to become wider",
+              "examples": [
+                "The river broadens as it approaches the sea."
+              ]
+            }
+          ],
+          "usage": "Broaden is most natural with abstract nouns such as horizons, knowledge, outlook and appeal; for physical width, widen is more common (widen a road). Expand is more general and also refers to size and number.",
+          "family": [
+            {
+              "word": "broad",
+              "pos": "adjective"
+            },
+            {
+              "word": "breadth",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -921,6 +2578,29 @@
           "synonyms": [
             "inflow",
             "flood"
+          ],
+          "ipa": {
+            "uk": "/ˈɪnflʌks/",
+            "us": "/ˈɪnflʌks/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "an influx of somebody/something (into somewhere)",
+              "example": "The influx of foreign investment into the region has created thousands of jobs."
+            }
+          ],
+          "extraExamples": [
+            "The town was not prepared for the sudden influx of visitors after the film was released.",
+            "A steady influx of students has changed the character of the old neighbourhood."
+          ],
+          "senses": [],
+          "usage": "Influx is almost always followed by of and suggests a large number arriving at once, sometimes causing problems; inflow is more neutral and is often used for money or liquids. The opposite is exodus (people leaving).",
+          "family": [
+            {
+              "word": "flux",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -938,6 +2618,41 @@
           "synonyms": [
             "periodic",
             "temporary"
+          ],
+          "ipa": {
+            "uk": "/ˈsiːzənl/",
+            "us": "/ˈsiːzənl/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "seasonal + noun",
+              "example": "Hotels on the coast rely on seasonal workers from other regions."
+            }
+          ],
+          "extraExamples": [
+            "Seasonal fluctuations in visitor numbers make it hard for small businesses to plan.",
+            "The graph shows a clear seasonal pattern, with sales peaking every December."
+          ],
+          "senses": [
+            {
+              "definition": "typical of or suitable for a particular time of year",
+              "examples": [
+                "The restaurant changes its menu to use seasonal vegetables.",
+                "Seasonal flu vaccines are offered to elderly people every autumn."
+              ]
+            }
+          ],
+          "usage": "Seasonal is usually used before a noun (seasonal work) and is useful in Task 1 for regular yearly changes; temporary only means 'not permanent', without the idea of a repeated yearly cycle.",
+          "family": [
+            {
+              "word": "season",
+              "pos": "noun"
+            },
+            {
+              "word": "seasonally",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -955,6 +2670,41 @@
           "synonyms": [
             "genuine",
             "original"
+          ],
+          "ipa": {
+            "uk": "/ɔːˈθentɪk/",
+            "us": "/ɔːˈθentɪk/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "authentic + noun",
+              "example": "Visitors can buy authentic handmade carpets directly from the weavers."
+            }
+          ],
+          "extraExamples": [
+            "Experts confirmed that the painting was authentic.",
+            "Homestays offer a more authentic way to experience local life than large hotels."
+          ],
+          "senses": [
+            {
+              "definition": "true and accurate, because it is based on facts or real experience",
+              "examples": [
+                "The diary gives an authentic account of life during the war.",
+                "The film was praised for its authentic portrayal of village life."
+              ]
+            }
+          ],
+          "usage": "Authentic is common in tourism writing about real local culture, food and experiences; genuine is the everyday synonym, especially for objects and feelings. Avoid using original as a synonym when you mean 'not fake', because original usually means 'first' or 'new and creative'.",
+          "family": [
+            {
+              "word": "authenticity",
+              "pos": "noun"
+            },
+            {
+              "word": "authenticate",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -972,6 +2722,32 @@
           "synonyms": [
             "foreign currency",
             "hard currency"
+          ],
+          "ipa": {
+            "uk": "/ˌfɒrən ɪksˈtʃeɪndʒ/",
+            "us": "/ˌfɔːrən ɪksˈtʃeɪndʒ/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "A fall in tourist numbers led to a shortage of foreign exchange for importing fuel.",
+            "Cotton exports were once the country's main source of foreign exchange."
+          ],
+          "senses": [
+            {
+              "definition": "the system of buying and selling the currencies of different countries",
+              "examples": [
+                "The value of the dollar rose sharply on the foreign exchange markets.",
+                "Banks charge a fee for foreign exchange transactions."
+              ]
+            }
+          ],
+          "usage": "Foreign exchange is uncountable and is often shortened to forex or FX in finance. Do not confuse it with an exchange visit or exchange programme, in which students from different countries visit each other.",
+          "family": [
+            {
+              "word": "exchange rate",
+              "pos": "noun phrase"
+            }
           ]
         },
         {
@@ -989,6 +2765,65 @@
           "synonyms": [
             "pressure",
             "burden"
+          ],
+          "ipa": {
+            "uk": "/streɪn/",
+            "us": "/streɪn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a strain on something",
+              "example": "An ageing population places a growing strain on health services."
+            },
+            {
+              "pattern": "put/place a strain on something",
+              "example": "Hosting the Olympics put a huge strain on the city's transport network."
+            },
+            {
+              "pattern": "under strain",
+              "example": "Hospitals in the region are already under strain during the winter months."
+            }
+          ],
+          "extraExamples": [
+            "The arrival of thousands of refugees has caused a severe strain on local schools.",
+            "Rising interest rates are putting a strain on household budgets."
+          ],
+          "senses": [
+            {
+              "definition": "worry and mental pressure caused by a difficult situation",
+              "examples": [
+                "Caring for a sick relative can cause great emotional strain.",
+                "Long working hours put a strain on their marriage."
+              ]
+            },
+            {
+              "definition": "an injury to a muscle caused by stretching it too much",
+              "examples": [
+                "The player is out of the match with a hamstring strain."
+              ]
+            },
+            {
+              "definition": "a particular type of a plant, animal, disease or bacteria",
+              "examples": [
+                "Scientists have identified a new strain of the virus."
+              ]
+            },
+            {
+              "definition": "to make great efforts, or to put too much pressure on something so that it may fail",
+              "pos": "verb",
+              "examples": [
+                "The increase in demand is straining the electricity supply.",
+                "She strained to hear the speaker at the back of the hall."
+              ]
+            }
+          ],
+          "usage": "In the meaning used here, strain is close to pressure but suggests that a system is stretched almost to its limit; burden suggests something heavy that someone has to carry or pay for. The most common pattern is put/place a strain on something.",
+          "family": [
+            {
+              "word": "strained",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1006,6 +2841,29 @@
           "synonyms": [
             "heritage site",
             "protected site"
+          ],
+          "ipa": {
+            "uk": "/ˌwɜːld ˈherɪtɪdʒ saɪt/",
+            "us": "/ˌwɜːrld ˈherɪtɪdʒ saɪt/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "be designated/listed as a World Heritage Site",
+              "example": "The historic centre of Khiva was listed as a World Heritage Site in 1990."
+            }
+          ],
+          "extraExamples": [
+            "Becoming a World Heritage Site brings international prestige but also strict rules on development.",
+            "The Great Barrier Reef is a natural World Heritage Site that is threatened by rising sea temperatures."
+          ],
+          "senses": [],
+          "usage": "World Heritage Site is an official UNESCO title, so it is normally written with capital letters. Heritage site is the general term for any place of historical importance, whether or not it is on the UNESCO list.",
+          "family": [
+            {
+              "word": "heritage",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1021,8 +2879,47 @@
           ],
           "example": "Many traditional festivals have become heavily commercialised to attract foreign tourists.",
           "synonyms": [
-            "monetise",
-            "market"
+            "commodify",
+            "monetise"
+          ],
+          "ipa": {
+            "uk": "/kəˈmɜːʃəlaɪz/",
+            "us": "/kəˈmɜːrʃəlaɪz/"
+          },
+          "level": "C2",
+          "forms": "commercialises, commercialising, commercialised",
+          "patterns": [
+            {
+              "pattern": "commercialise something",
+              "example": "Some argue that it is wrong to commercialise religious festivals."
+            },
+            {
+              "pattern": "become/be (heavily) commercialised",
+              "example": "Christmas has become so commercialised that its original meaning is often forgotten."
+            }
+          ],
+          "extraExamples": [
+            "Local guides worry that the pilgrimage route is being commercialised by large tour operators.",
+            "The more a sport is commercialised, the more expensive it becomes for ordinary fans to watch."
+          ],
+          "senses": [
+            {
+              "definition": "to make a new product or invention available for sale to the public",
+              "examples": [
+                "The university has formed a company to commercialise its research on solar cells."
+              ]
+            }
+          ],
+          "usage": "Commercialise is usually disapproving, especially in the passive (heavily commercialised), when it suggests that money has become more important than tradition or quality; commodify is more academic. In science and business, however, commercialise a technology is neutral.",
+          "family": [
+            {
+              "word": "commercialisation",
+              "pos": "noun"
+            },
+            {
+              "word": "commercial",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1040,13 +2937,31 @@
           "synonyms": [
             "tourist overcrowding",
             "excessive tourism"
+          ],
+          "ipa": {
+            "uk": "/ˌəʊvəˈtʊərɪzəm/",
+            "us": "/ˌoʊvərˈtʊrɪzəm/"
+          },
+          "level": "C2",
+          "patterns": [],
+          "extraExamples": [
+            "Residents protesting against overtourism say that short-term rentals have pushed them out of the city centre.",
+            "Limiting cruise ships is one of the measures used to combat overtourism."
+          ],
+          "senses": [],
+          "usage": "Overtourism is a fairly new, uncountable word for the harm caused by too many visitors; mass tourism describes the large-scale tourism industry itself, which is not always harmful. Overcrowding is more general and can refer to any place.",
+          "family": [
+            {
+              "word": "tourism",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "carrying capacity",
           "pos": "noun phrase",
           "stage": 3,
-          "definition": "the maximum number of visitors a place can receive without being damaged",
+          "definition": "the maximum number of people, animals or visitors that an area can support without being damaged",
           "uz": "sig'im chegarasi (hudud zarar ko'rmay qabul qila oladigan eng ko'p tashrif)",
           "collocations": [
             "exceed the carrying capacity",
@@ -1057,13 +2972,44 @@
           "synonyms": [
             "capacity limit",
             "threshold"
+          ],
+          "ipa": {
+            "uk": "/ˈkæriɪŋ kəˌpæsəti/",
+            "us": "/ˈkæriɪŋ kəˌpæsəti/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "the carrying capacity of something",
+              "example": "Ecologists calculated the carrying capacity of the island for its deer population."
+            }
+          ],
+          "extraExamples": [
+            "Some scientists argue that the Earth's carrying capacity is limited by fresh water rather than food.",
+            "The island limits daily visitor numbers so that they stay within its carrying capacity."
+          ],
+          "senses": [
+            {
+              "definition": "the maximum weight or number of people that a vehicle or structure can carry",
+              "examples": [
+                "The bridge was closed because the lorries exceeded its carrying capacity."
+              ]
+            }
+          ],
+          "usage": "Carrying capacity comes from ecology, where it means the largest population an environment can support; in tourism it means the visitor numbers a site can cope with. It is a technical term that works well in Task 2 essays and Reading passages on conservation.",
+          "family": [
+            {
+              "word": "capacity",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "economic leakage",
           "pos": "noun phrase",
           "stage": 3,
-          "definition": "the loss of tourism income from a country when profits go to foreign companies",
+          "definition": "the part of tourism income that leaves the host country, for example as profits for foreign companies or payments for imported goods",
           "uz": "iqtisodiy sizib chiqish (turizm daromadining xorijga chiqib ketishi)",
           "collocations": [
             "high levels of economic leakage",
@@ -1072,8 +3018,31 @@
           ],
           "example": "Foreign-owned resorts cause high levels of economic leakage, so local people gain little from tourism.",
           "synonyms": [
-            "revenue leakage",
-            "capital outflow"
+            "tourism leakage",
+            "revenue leakage"
+          ],
+          "ipa": {
+            "uk": "/ˌiːkəˌnɒmɪk ˈliːkɪdʒ/",
+            "us": "/ˌiːkəˌnɑːmɪk ˈliːkɪdʒ/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [],
+          "extraExamples": [
+            "Using local food and staff in hotels is one way to reduce economic leakage.",
+            "In some Caribbean islands, economic leakage means that most of each tourist dollar ends up abroad."
+          ],
+          "senses": [],
+          "usage": "Economic leakage is a technical term from tourism studies; leakage alone is often used once the topic is clear. It is useful in essays arguing that tourism does not always benefit local people.",
+          "family": [
+            {
+              "word": "leak",
+              "pos": "verb"
+            },
+            {
+              "word": "economy",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1091,6 +3060,43 @@
           "synonyms": [
             "mutually beneficial",
             "interdependent"
+          ],
+          "ipa": {
+            "uk": "/ˌsɪmbaɪˈɒtɪk/",
+            "us": "/ˌsɪmbaɪˈɑːtɪk/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "a symbiotic relationship between A and B",
+              "example": "There is a symbiotic relationship between universities and the technology firms that grow up around them."
+            },
+            {
+              "pattern": "a symbiotic relationship with somebody/something",
+              "example": "Local farmers have a symbiotic relationship with the hotels that buy their produce."
+            }
+          ],
+          "extraExamples": [
+            "Museums and schools can form symbiotic partnerships that benefit both visitors and pupils.",
+            "The two industries have become symbiotic, each depending on the other for growth."
+          ],
+          "senses": [
+            {
+              "definition": "(of two different kinds of living things) living closely together in a way that benefits both",
+              "label": "biology",
+              "examples": [
+                "Clownfish and sea anemones live in a symbiotic association.",
+                "Certain fungi form symbiotic links with the roots of trees."
+              ]
+            }
+          ],
+          "usage": "Symbiotic comes from biology and is used figuratively for any relationship where both sides depend on and benefit from each other; mutually beneficial is the plain equivalent. It almost always appears in the phrase a symbiotic relationship.",
+          "family": [
+            {
+              "word": "symbiosis",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1108,6 +3114,42 @@
           "synonyms": [
             "temporary",
             "short-lived"
+          ],
+          "ipa": {
+            "uk": "/ˈtrænziənt/",
+            "us": "/ˈtrænʃnt/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "transient + noun",
+              "example": "University towns have a large transient population of students."
+            }
+          ],
+          "extraExamples": [
+            "Most of the jobs created by the festival were transient and disappeared within weeks.",
+            "Fame on social media is often transient."
+          ],
+          "senses": [
+            {
+              "definition": "a person who stays or works in a place for only a short time",
+              "pos": "noun",
+              "examples": [
+                "The hostel provides beds for transients and seasonal workers."
+              ]
+            }
+          ],
+          "usage": "Transient is formal and often describes people who move on quickly or effects that do not last; temporary is the everyday word, and short-lived emphasises that something ended soon after it began.",
+          "family": [
+            {
+              "word": "transience",
+              "pos": "noun"
+            },
+            {
+              "word": "transit",
+              "pos": "noun"
+            }
           ]
         }
       ]
@@ -1133,6 +3175,28 @@
           "synonyms": [
             "convenience food",
             "packaged food"
+          ],
+          "ipa": {
+            "uk": "/ˌprəʊsest ˈfuːd/",
+            "us": "/ˌprɑːsest ˈfuːd/"
+          },
+          "level": "B2",
+          "patterns": [],
+          "extraExamples": [
+            "Diets high in processed food have been linked to obesity and heart disease.",
+            "Some countries now require warning labels on processed food that is high in sugar or salt."
+          ],
+          "senses": [],
+          "usage": "Processed food is usually uncountable (processed food or processed foods for different types). It is often used critically; ultra-processed food is a newer, more specific term for products made mainly from industrial ingredients, while convenience food stresses that the food is quick to prepare.",
+          "family": [
+            {
+              "word": "process",
+              "pos": "verb"
+            },
+            {
+              "word": "processing",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1148,8 +3212,29 @@
           ],
           "example": "Climate change and droughts threaten food security in many parts of Africa and Asia.",
           "synonyms": [
-            "food supply",
-            "food availability"
+            "secure food supply"
+          ],
+          "ipa": {
+            "uk": "/ˈfuːd sɪˌkjʊərəti/",
+            "us": "/ˈfuːd sɪˌkjʊrəti/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "Investing in irrigation is essential for long-term food security in dry regions.",
+            "Wars and trade restrictions can quickly undermine global food security."
+          ],
+          "senses": [],
+          "usage": "Food security is about having enough food that people can reach and afford; food safety is about food being clean and safe to eat, so do not mix them up. The opposite is food insecurity.",
+          "family": [
+            {
+              "word": "food insecurity",
+              "pos": "noun phrase"
+            },
+            {
+              "word": "secure",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1167,6 +3252,33 @@
           "synonyms": [
             "harvest",
             "agricultural output"
+          ],
+          "ipa": {
+            "uk": "/ˈkrɒp jiːld/",
+            "us": "/ˈkrɑːp jiːld/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "crop yields of + amount",
+              "example": "Crop yields of over eight tonnes per hectare are now common in the region."
+            }
+          ],
+          "extraExamples": [
+            "Rising temperatures are expected to reduce crop yields in many tropical countries.",
+            "The chart compares crop yields in five countries between 1990 and 2020."
+          ],
+          "senses": [],
+          "usage": "Crop yield usually means the amount produced per unit of land (per hectare), so it measures productivity; harvest refers to the gathering of crops or the total amount gathered in a season. The plural crop yields is very common in Task 1 and Task 2 writing.",
+          "family": [
+            {
+              "word": "yield",
+              "pos": "verb"
+            },
+            {
+              "word": "crop",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1180,10 +3292,58 @@
             "organic produce",
             "organic food"
           ],
-          "example": "Although organic produce is healthier, it is often too expensive for low-income families.",
+          "example": "Although organic produce is often considered healthier, it is usually too expensive for low-income families.",
           "synonyms": [
             "chemical-free",
-            "natural"
+            "pesticide-free"
+          ],
+          "ipa": {
+            "uk": "/ɔːˈɡænɪk/",
+            "us": "/ɔːrˈɡænɪk/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "organic + noun",
+              "example": "Organic farming usually produces lower yields but supports more wildlife."
+            }
+          ],
+          "extraExamples": [
+            "Sales of organic vegetables have doubled over the past decade.",
+            "Supermarkets charge a premium for food labelled as organic."
+          ],
+          "senses": [
+            {
+              "definition": "produced by or coming from living things",
+              "examples": [
+                "Adding organic matter such as compost improves the structure of the soil.",
+                "Organic waste can be turned into fertiliser."
+              ]
+            },
+            {
+              "definition": "(in chemistry) containing carbon",
+              "label": "technical",
+              "examples": [
+                "Organic chemistry is the study of carbon compounds."
+              ]
+            },
+            {
+              "definition": "happening or developing naturally and gradually, rather than being forced or planned",
+              "examples": [
+                "The company has grown through organic growth rather than by buying other businesses."
+              ]
+            }
+          ],
+          "usage": "Organic food is produced according to official rules that limit artificial chemicals, so it is not the same as natural, which has no fixed legal meaning. Use organic before a noun (organic produce) or after be when talking about labels and certification.",
+          "family": [
+            {
+              "word": "organically",
+              "pos": "adverb"
+            },
+            {
+              "word": "organism",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1201,6 +3361,29 @@
           "synonyms": [
             "insecticide",
             "agrochemical"
+          ],
+          "ipa": {
+            "uk": "/ˈpestɪsaɪd/",
+            "us": "/ˈpestɪsaɪd/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "spray something with pesticide(s)",
+              "example": "The fields are sprayed with pesticides several times a year."
+            }
+          ],
+          "extraExamples": [
+            "Traces of pesticide were found in samples of drinking water.",
+            "Some pesticides have been banned because they kill bees as well as harmful insects."
+          ],
+          "senses": [],
+          "usage": "Pesticide is the general term for chemicals that kill pests; an insecticide kills insects, a herbicide kills weeds and a fungicide kills fungi. Do not confuse pesticides with fertilisers, which help plants to grow.",
+          "family": [
+            {
+              "word": "pest",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1216,8 +3399,25 @@
           ],
           "example": "Livestock farming is responsible for a significant share of global greenhouse gas emissions.",
           "synonyms": [
-            "farm animals",
-            "cattle"
+            "farm animals"
+          ],
+          "ipa": {
+            "uk": "/ˈlaɪvstɒk/",
+            "us": "/ˈlaɪvstɑːk/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "Nomadic herders move their livestock to the mountains each summer.",
+            "Drought killed thousands of livestock across the region."
+          ],
+          "senses": [],
+          "usage": "Livestock is a collective noun with no plural form, so do not say 'livestocks'; it can take a singular or plural verb. Cattle refers only to cows and bulls, while livestock includes sheep, goats, pigs, poultry and other farm animals.",
+          "family": [
+            {
+              "word": "stock",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1235,6 +3435,33 @@
           "synonyms": [
             "undernourishment",
             "undernutrition"
+          ],
+          "ipa": {
+            "uk": "/ˌmælnjuːˈtrɪʃn/",
+            "us": "/ˌmælnuːˈtrɪʃn/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "suffer from malnutrition",
+              "example": "Nearly a third of the children in the camp were suffering from malnutrition."
+            }
+          ],
+          "extraExamples": [
+            "Malnutrition in early childhood can permanently affect brain development.",
+            "Free school meals are a simple way of reducing malnutrition among poor pupils."
+          ],
+          "senses": [],
+          "usage": "Malnutrition covers both too little food and an unbalanced diet, and in some health reports it even includes obesity; undernourishment refers only to not getting enough food. Hunger and starvation are less technical and more emotional words.",
+          "family": [
+            {
+              "word": "malnourished",
+              "pos": "adjective"
+            },
+            {
+              "word": "nutrition",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1250,15 +3477,36 @@
           ],
           "example": "Supermarkets could reduce food waste by donating unsold products to charities.",
           "synonyms": [
-            "food loss",
             "wasted food"
+          ],
+          "ipa": {
+            "uk": "/ˈfuːd weɪst/",
+            "us": "/ˈfuːd weɪst/"
+          },
+          "level": "B2",
+          "patterns": [],
+          "extraExamples": [
+            "In many rich countries, households produce more food waste than shops and restaurants combined.",
+            "Some cities collect food waste separately and turn it into compost or biogas."
+          ],
+          "senses": [],
+          "usage": "Food waste is uncountable. In reports, food loss usually refers to food lost earlier in the supply chain, for example during harvest or transport, while food waste refers to food thrown away by shops, restaurants and households.",
+          "family": [
+            {
+              "word": "waste",
+              "pos": "verb"
+            },
+            {
+              "word": "wasteful",
+              "pos": "adjective"
+            }
           ]
         },
         {
           "word": "intensive farming",
           "pos": "noun phrase",
           "stage": 2,
-          "definition": "a method of farming that uses large amounts of chemicals, machinery and animals to produce as much as possible",
+          "definition": "a way of farming that aims to produce as much food as possible from the land or animals available, using large amounts of chemicals, machinery or animal feed",
           "uz": "intensiv dehqonchilik (maksimal hosil uchun kimyo va texnikadan keng foydalanish)",
           "collocations": [
             "intensive farming methods",
@@ -1269,13 +3517,35 @@
           "synonyms": [
             "factory farming",
             "industrial agriculture"
+          ],
+          "ipa": {
+            "uk": "/ɪnˌtensɪv ˈfɑːmɪŋ/",
+            "us": "/ɪnˌtensɪv ˈfɑːrmɪŋ/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "Intensive farming has made food cheaper, but it has also polluted many rivers with fertiliser.",
+            "Animal welfare groups campaign against intensive farming of chickens and pigs."
+          ],
+          "senses": [],
+          "usage": "Intensive farming is the opposite of extensive or organic farming. Factory farming is a more critical term used mainly for keeping large numbers of animals indoors, so it is narrower than intensive farming.",
+          "family": [
+            {
+              "word": "intensify",
+              "pos": "verb"
+            },
+            {
+              "word": "intensively",
+              "pos": "adverb"
+            }
           ]
         },
         {
           "word": "genetically modified",
           "pos": "adjective",
           "stage": 2,
-          "definition": "having genes that have been changed by scientists to produce desired features",
+          "definition": "(of a plant or animal) having had its genes changed by scientists, for example to make it resistant to disease or pests",
           "uz": "genetik modifikatsiyalangan (GMO)",
           "collocations": [
             "genetically modified crops",
@@ -1286,6 +3556,37 @@
           "synonyms": [
             "GM",
             "bioengineered"
+          ],
+          "ipa": {
+            "uk": "/dʒəˌnetɪkli ˈmɒdɪfaɪd/",
+            "us": "/dʒəˌnetɪkli ˈmɑːdɪfaɪd/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "genetically modified + noun",
+              "example": "Some countries ban the import of genetically modified food."
+            },
+            {
+              "pattern": "be genetically modified to do something",
+              "example": "This variety of rice has been genetically modified to contain more vitamin A."
+            }
+          ],
+          "extraExamples": [
+            "Opponents fear that genetically modified plants could spread their genes to wild species.",
+            "Most of the soya grown in the Americas is genetically modified."
+          ],
+          "senses": [],
+          "usage": "Genetically modified is often shortened to GM (GM crops), and a genetically modified organism is a GMO. Genetically engineered is a close synonym; the topic is controversial, so in essays present both the benefits and the concerns.",
+          "family": [
+            {
+              "word": "genetic modification",
+              "pos": "noun phrase"
+            },
+            {
+              "word": "gene",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1303,6 +3604,44 @@
           "synonyms": [
             "self-reliant",
             "independent"
+          ],
+          "ipa": {
+            "uk": "/ˌself səˈfɪʃnt/",
+            "us": "/ˌself səˈfɪʃnt/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "self-sufficient in something",
+              "example": "The country became self-sufficient in wheat in the 1990s."
+            },
+            {
+              "pattern": "become self-sufficient",
+              "example": "Rooftop solar panels help some households become self-sufficient in electricity."
+            }
+          ],
+          "extraExamples": [
+            "Island communities have always had to be largely self-sufficient.",
+            "Few modern cities could ever be self-sufficient in food."
+          ],
+          "senses": [
+            {
+              "definition": "(of a person) able to manage alone without needing help or company from others",
+              "examples": [
+                "Living alone at university taught him to be more self-sufficient."
+              ]
+            }
+          ],
+          "usage": "Self-sufficient is usually followed by in + the thing produced (self-sufficient in energy). Self-reliant is used more for people and their character, while independent is the general word.",
+          "family": [
+            {
+              "word": "self-sufficiency",
+              "pos": "noun"
+            },
+            {
+              "word": "sufficient",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1320,6 +3659,38 @@
           "synonyms": [
             "grant",
             "financial support"
+          ],
+          "ipa": {
+            "uk": "/ˈsʌbsədi/",
+            "us": "/ˈsʌbsədi/"
+          },
+          "level": "C1",
+          "forms": "subsidies",
+          "patterns": [
+            {
+              "pattern": "a subsidy for/on something",
+              "example": "The government has removed the subsidy on petrol."
+            },
+            {
+              "pattern": "a subsidy to somebody",
+              "example": "Subsidies to cotton farmers have been cut in half."
+            }
+          ],
+          "extraExamples": [
+            "Without a public subsidy, the rural bus service would have to close.",
+            "Economists argue that fossil fuel subsidies encourage wasteful energy use."
+          ],
+          "senses": [],
+          "usage": "A subsidy reduces the price of something or helps an industry continue; a grant is money given for a particular project, often to a person or organisation. The verb is subsidise (American English subsidize).",
+          "family": [
+            {
+              "word": "subsidise",
+              "pos": "verb"
+            },
+            {
+              "word": "subsidised",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1336,15 +3707,33 @@
           "example": "As cities expand, the amount of arable land available for food production is shrinking.",
           "synonyms": [
             "cultivable",
-            "farmable"
-          ]
+            "tillable"
+          ],
+          "ipa": {
+            "uk": "/ˈærəbl/",
+            "us": "/ˈærəbl/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [
+            {
+              "pattern": "arable + noun",
+              "example": "Only about ten per cent of the country's territory is arable land."
+            }
+          ],
+          "extraExamples": [
+            "Soil erosion is reducing the area of arable land each year.",
+            "The farm switched from dairy cattle to arable crops such as barley and oilseed rape."
+          ],
+          "senses": [],
+          "usage": "Arable is used only before a noun and refers to land used for growing crops, as opposed to pasture, which is land for animals to graze on. Arable farming is crop farming."
         },
         {
           "word": "food miles",
           "pos": "noun phrase",
           "stage": 2,
           "definition": "the distance that food travels from where it is produced to where it is eaten",
-          "uz": "oziq-ovqat masofasi (mahsulotning dalada iste'molchigacha bosib o'tgan yo'li)",
+          "uz": "oziq-ovqat masofasi (mahsulotning daladan iste'molchigacha bosib o'tgan yo'li)",
           "collocations": [
             "reduce food miles",
             "high food miles",
@@ -1352,9 +3741,20 @@
           ],
           "example": "Buying from local markets is one simple way for consumers to reduce food miles.",
           "synonyms": [
-            "transport distance",
-            "food transport"
-          ]
+            "food transport distance"
+          ],
+          "ipa": {
+            "uk": "/ˈfuːd maɪlz/",
+            "us": "/ˈfuːd maɪlz/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "Strawberries flown in from another continent in winter have very high food miles.",
+            "Critics point out that food miles alone do not measure the full environmental cost of food."
+          ],
+          "senses": [],
+          "usage": "Food miles is always plural and is used as a measure of environmental impact. Note that low food miles do not always mean low emissions, because heated greenhouses or inefficient small farms can produce more carbon than long-distance shipping."
         },
         {
           "word": "staple",
@@ -1371,6 +3771,54 @@
           "synonyms": [
             "basic food",
             "mainstay"
+          ],
+          "ipa": {
+            "uk": "/ˈsteɪpl/",
+            "us": "/ˈsteɪpl/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a staple of something",
+              "example": "Bread is a staple of the Uzbek diet."
+            },
+            {
+              "pattern": "staple + noun",
+              "example": "Maize is the staple food for millions of people in southern Africa."
+            }
+          ],
+          "extraExamples": [
+            "Potatoes became a staple in Europe only after they were brought from South America.",
+            "When drought destroyed the harvest, the price of staples such as rice and flour doubled."
+          ],
+          "senses": [
+            {
+              "definition": "something that is regularly used or is a typical, important part of something",
+              "examples": [
+                "Cooking competitions have become a staple of evening television.",
+                "Plov is a staple of family celebrations in Uzbekistan."
+              ]
+            },
+            {
+              "definition": "a small piece of bent wire that is pushed through sheets of paper to hold them together",
+              "examples": [
+                "The report was held together with a single staple."
+              ]
+            },
+            {
+              "definition": "to fasten sheets of paper together with a staple",
+              "pos": "verb",
+              "examples": [
+                "Please staple your answer sheets together before handing them in."
+              ]
+            }
+          ],
+          "usage": "Staple is often used like an adjective before a noun (staple food, staple crop, staple diet). As a noun meaning 'basic food' it is countable (staples such as rice and wheat); mainstay is a more general word for the most important part of something.",
+          "family": [
+            {
+              "word": "stapler",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1388,6 +3836,37 @@
           "synonyms": [
             "home-grown",
             "local"
+          ],
+          "ipa": {
+            "uk": "/ˌləʊkəli ˈsɔːst/",
+            "us": "/ˌloʊkəli ˈsɔːrst/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "locally sourced + noun",
+              "example": "The school canteen now serves locally sourced fruit and vegetables."
+            },
+            {
+              "pattern": "be locally sourced",
+              "example": "All the meat in the restaurant is locally sourced."
+            }
+          ],
+          "extraExamples": [
+            "Consumers are often willing to pay more for locally sourced products.",
+            "Using locally sourced building materials can reduce the carbon footprint of a project."
+          ],
+          "senses": [],
+          "usage": "Locally sourced emphasises where a business obtains its ingredients or materials; home-grown is less formal and often means grown in your own garden or country. The verb source (something) means to obtain it from a particular place.",
+          "family": [
+            {
+              "word": "source",
+              "pos": "verb"
+            },
+            {
+              "word": "local",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1405,13 +3884,39 @@
           "synonyms": [
             "single-crop farming",
             "mono-cropping"
+          ],
+          "ipa": {
+            "uk": "/ˈmɒnəʊkʌltʃə(r)/",
+            "us": "/ˈmɑːnoʊkʌltʃər/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [],
+          "extraExamples": [
+            "Decades of cotton monoculture have exhausted the soil in parts of Central Asia.",
+            "Palm oil monoculture has replaced large areas of tropical rainforest."
+          ],
+          "senses": [
+            {
+              "definition": "a society or culture in which everyone shares the same values, beliefs or way of life",
+              "examples": [
+                "Some critics fear that global media are creating a cultural monoculture."
+              ]
+            }
+          ],
+          "usage": "Monoculture is the opposite of crop rotation and of biodiversity; it is common in Reading passages on agriculture and ecology. In its cultural meaning it is usually critical and close to homogenisation.",
+          "family": [
+            {
+              "word": "culture",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "agribusiness",
           "pos": "noun",
           "stage": 3,
-          "definition": "farming and food production run as a large industry by powerful companies",
+          "definition": "farming and food production run as a large industry, or a large company that works in this industry",
           "uz": "agrobiznes (yirik qishloq xo'jaligi korporatsiyalari)",
           "collocations": [
             "large agribusinesses",
@@ -1422,6 +3927,28 @@
           "synonyms": [
             "industrial agriculture",
             "agro-industry"
+          ],
+          "ipa": {
+            "uk": "/ˈæɡrɪbɪznəs/",
+            "us": "/ˈæɡrɪbɪznəs/"
+          },
+          "level": "C2",
+          "patterns": [],
+          "extraExamples": [
+            "Agribusiness now controls most stages of the food chain, from seeds to supermarkets.",
+            "Critics accuse agribusiness of putting profits before animal welfare and the environment."
+          ],
+          "senses": [],
+          "usage": "Agribusiness is uncountable when it means the industry and countable when it means a company (large agribusinesses). It often carries a critical tone in essays that contrast big companies with small family farms.",
+          "family": [
+            {
+              "word": "agriculture",
+              "pos": "noun"
+            },
+            {
+              "word": "business",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1439,6 +3966,24 @@
           "synonyms": [
             "small-scale farmer",
             "peasant farmer"
+          ],
+          "ipa": {
+            "uk": "/ˈsmɔːlhəʊldə(r)/",
+            "us": "/ˈsmɔːlhoʊldər/"
+          },
+          "level": "C2",
+          "patterns": [],
+          "extraExamples": [
+            "Many smallholders grow just enough food to feed their own families.",
+            "Mobile banking has made it easier for smallholders to sell their crops at fair prices."
+          ],
+          "senses": [],
+          "usage": "Smallholder is often used before another noun (smallholder farmers, smallholder agriculture) in development and economics texts. Peasant farmer is an older term that can sound negative, so small-scale farmer is a safer synonym.",
+          "family": [
+            {
+              "word": "smallholding",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1456,6 +4001,35 @@
           "synonyms": [
             "restore",
             "renew"
+          ],
+          "ipa": {
+            "uk": "/rɪˈplenɪʃ/",
+            "us": "/rɪˈplenɪʃ/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "forms": "replenishes, replenishing, replenished",
+          "patterns": [
+            {
+              "pattern": "replenish something",
+              "example": "Heavy rain in spring helps to replenish underground water supplies."
+            },
+            {
+              "pattern": "replenish something with something",
+              "example": "Gardeners replenish the soil with compost every autumn."
+            }
+          ],
+          "extraExamples": [
+            "Fish stocks need years to replenish once fishing has been stopped.",
+            "Aid agencies are working to replenish food stores before the winter."
+          ],
+          "senses": [],
+          "usage": "Replenish means to bring a supply back to its former level after it has been used; it is formal and common with stocks, reserves, supplies and nutrients. Restore is more general and can mean returning anything to a former condition, and refill is the everyday word for containers.",
+          "family": [
+            {
+              "word": "replenishment",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1473,6 +4047,30 @@
           "synonyms": [
             "agricultural",
             "rural"
+          ],
+          "ipa": {
+            "uk": "/əˈɡreəriən/",
+            "us": "/əˈɡreriən/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "agrarian + noun",
+              "example": "Agrarian reform gave land to thousands of families who had worked as labourers."
+            }
+          ],
+          "extraExamples": [
+            "Before industrialisation, most of Europe was an agrarian society.",
+            "Agrarian communities depended heavily on the timing of the rains."
+          ],
+          "senses": [],
+          "usage": "Agrarian is formal and is used mainly in history, politics and economics for societies, economies and reforms based on farming; agricultural is the more common word for farming activities and products (agricultural machinery). Rural refers to the countryside in general.",
+          "family": [
+            {
+              "word": "agriculture",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1490,6 +4088,24 @@
           "synonyms": [
             "cultured meat",
             "cultivated meat"
+          ],
+          "ipa": {
+            "uk": "/ˌlæb ɡrəʊn ˈmiːt/",
+            "us": "/ˌlæb ɡroʊn ˈmiːt/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "Singapore became the first country to approve the sale of lab-grown meat.",
+            "Many consumers remain sceptical about the taste and safety of lab-grown meat."
+          ],
+          "senses": [],
+          "usage": "Lab-grown meat is the common everyday term; scientists and companies prefer cultivated meat or cultured meat, which sound more neutral. Do not confuse it with plant-based meat, which is made from plants rather than animal cells.",
+          "family": [
+            {
+              "word": "laboratory",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1507,6 +4123,58 @@
           "synonyms": [
             "enrich",
             "supplement"
+          ],
+          "ipa": {
+            "uk": "/ˈfɔːtɪfaɪ/",
+            "us": "/ˈfɔːrtɪfaɪ/"
+          },
+          "level": "C2",
+          "forms": "fortifies, fortifying, fortified",
+          "patterns": [
+            {
+              "pattern": "fortify something with something",
+              "example": "Many countries fortify salt with iodine to prevent thyroid problems."
+            },
+            {
+              "pattern": "be fortified with something",
+              "example": "Most breakfast cereals are fortified with iron and B vitamins."
+            }
+          ],
+          "extraExamples": [
+            "Fortified milk has helped to reduce vitamin D deficiency among children.",
+            "Experts recommend fortifying flour as a cheap way of improving public health."
+          ],
+          "senses": [
+            {
+              "definition": "to make a place stronger against attack, for example by building walls",
+              "examples": [
+                "The ancient city was fortified with thick mud-brick walls.",
+                "Soldiers fortified the border with trenches and towers."
+              ]
+            },
+            {
+              "definition": "to make somebody feel physically or mentally stronger",
+              "examples": [
+                "Fortified by a hot meal, the climbers continued up the mountain."
+              ]
+            },
+            {
+              "definition": "to make a feeling, belief or argument stronger",
+              "examples": [
+                "The new evidence fortified her belief that the policy was working."
+              ]
+            }
+          ],
+          "usage": "In food contexts, fortify means adding nutrients that improve the food's nutritional value; enrich is often used in the same way, especially for flour and bread. The noun is fortification, which also means a defensive wall or building.",
+          "family": [
+            {
+              "word": "fortification",
+              "pos": "noun"
+            },
+            {
+              "word": "fortress",
+              "pos": "noun"
+            }
           ]
         }
       ]
@@ -1532,13 +4200,40 @@
           "synonyms": [
             "energy use",
             "power usage"
+          ],
+          "ipa": {
+            "uk": "/ˈenədʒi kənˌsʌmpʃn/",
+            "us": "/ˈenərdʒi kənˌsʌmpʃn/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "energy consumption in/by somebody/something",
+              "example": "Energy consumption in the transport sector rose by 15% between 2000 and 2010."
+            }
+          ],
+          "extraExamples": [
+            "The line graph shows that energy consumption per person was highest in the USA.",
+            "Smart meters help families see their energy consumption in real time."
+          ],
+          "senses": [],
+          "usage": "Energy consumption is uncountable and is very useful in Task 1 descriptions of charts; energy use is a less formal synonym. Use the verb consume (energy) or use, not 'spend energy', when talking about electricity or fuel.",
+          "family": [
+            {
+              "word": "consume",
+              "pos": "verb"
+            },
+            {
+              "word": "consumer",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "solar power",
           "pos": "noun phrase",
           "stage": 1,
-          "definition": "electricity produced from the energy of the sun",
+          "definition": "energy, especially electricity, that is produced from the light or heat of the sun",
           "uz": "quyosh energiyasi",
           "collocations": [
             "solar power plants",
@@ -1549,6 +4244,28 @@
           "synonyms": [
             "solar energy",
             "photovoltaic power"
+          ],
+          "ipa": {
+            "uk": "/ˌsəʊlə ˈpaʊə(r)/",
+            "us": "/ˌsoʊlər ˈpaʊər/"
+          },
+          "level": "B2",
+          "patterns": [],
+          "extraExamples": [
+            "Solar power now supplies a significant share of the country's electricity in summer.",
+            "Remote villages without grid connections can use small-scale solar power for lighting and phone charging."
+          ],
+          "senses": [],
+          "usage": "Solar power and solar energy are usually interchangeable; photovoltaic (PV) refers specifically to panels that turn sunlight directly into electricity. Both are uncountable, so say solar power, not 'a solar power'.",
+          "family": [
+            {
+              "word": "solar",
+              "pos": "adjective"
+            },
+            {
+              "word": "solar panel",
+              "pos": "noun phrase"
+            }
           ]
         },
         {
@@ -1566,6 +4283,37 @@
           "synonyms": [
             "low-energy",
             "power-saving"
+          ],
+          "ipa": {
+            "uk": "/ˌenədʒi ɪˈfɪʃnt/",
+            "us": "/ˌenərdʒi ɪˈfɪʃnt/"
+          },
+          "level": "B2",
+          "patterns": [
+            {
+              "pattern": "energy-efficient + noun",
+              "example": "Replacing old bulbs with energy-efficient lighting can cut electricity bills considerably."
+            },
+            {
+              "pattern": "be energy-efficient",
+              "example": "New homes must now be far more energy-efficient than those built twenty years ago."
+            }
+          ],
+          "extraExamples": [
+            "Energy-efficient buildings stay warm in winter and cool in summer with very little heating or air conditioning.",
+            "Labels on fridges show customers how energy-efficient each model is."
+          ],
+          "senses": [],
+          "usage": "Energy-efficient is written with a hyphen before a noun (energy-efficient appliances) and often without one after a verb (the house is energy efficient). The noun is energy efficiency, which is common in Task 2 essays about reducing emissions.",
+          "family": [
+            {
+              "word": "energy efficiency",
+              "pos": "noun phrase"
+            },
+            {
+              "word": "efficient",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1573,7 +4321,7 @@
           "pos": "verb",
           "stage": 1,
           "definition": "to use something carefully so that it is not wasted",
-          "uz": "tejamoq, asrab-avaylamoq",
+          "uz": "tejamoq, tejab ishlatmoq",
           "collocations": [
             "conserve energy",
             "conserve water",
@@ -1582,7 +4330,50 @@
           "example": "Public awareness campaigns can persuade people to conserve energy at home.",
           "synonyms": [
             "save",
-            "protect"
+            "economise on"
+          ],
+          "ipa": {
+            "uk": "/kənˈsɜːv/",
+            "us": "/kənˈsɜːrv/"
+          },
+          "level": "C1",
+          "forms": "conserves, conserving, conserved",
+          "patterns": [
+            {
+              "pattern": "conserve something",
+              "example": "Farmers are being taught new irrigation methods to conserve water."
+            }
+          ],
+          "extraExamples": [
+            "Turning off lights in empty rooms is an easy way to conserve electricity.",
+            "During the drought, residents were asked to conserve water by not washing their cars."
+          ],
+          "senses": [
+            {
+              "definition": "to protect something such as the natural environment or a historic building from harm or destruction",
+              "examples": [
+                "The project aims to conserve the last remaining areas of tugai forest.",
+                "Funding is needed to conserve the paintings in the old palace."
+              ]
+            },
+            {
+              "definition": "jam made from fruit boiled with sugar, especially in large pieces",
+              "pos": "noun",
+              "examples": [
+                "The shop sells homemade apricot conserve."
+              ]
+            }
+          ],
+          "usage": "Conserve is more formal than save and is typical with energy, water, fuel and resources; preserve is preferred for keeping traditions and buildings unchanged. Note that conservative (politically cautious) is a different word from conservation (protecting nature).",
+          "family": [
+            {
+              "word": "conservation",
+              "pos": "noun"
+            },
+            {
+              "word": "conservationist",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1600,6 +4391,29 @@
           "synonyms": [
             "diminishing",
             "shrinking"
+          ],
+          "ipa": {
+            "uk": "/ˈdwɪndlɪŋ/",
+            "us": "/ˈdwɪndlɪŋ/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "dwindling + noun",
+              "example": "Rural schools are closing because of dwindling numbers of pupils."
+            }
+          ],
+          "extraExamples": [
+            "Fishermen are competing for dwindling stocks of cod in the North Sea.",
+            "The country's dwindling gas reserves have forced it to import more energy."
+          ],
+          "senses": [],
+          "usage": "Dwindling suggests a slow, steady decrease that may end with almost nothing left; declining and decreasing are more neutral. The verb dwindle is often followed by to (dwindle to a few hundred) or away.",
+          "family": [
+            {
+              "word": "dwindle",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1617,6 +4431,33 @@
           "synonyms": [
             "electricity grid",
             "electricity network"
+          ],
+          "ipa": {
+            "uk": "/ˈpaʊə ɡrɪd/",
+            "us": "/ˈpaʊər ɡrɪd/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "connect something to the power grid",
+              "example": "The new wind farm was connected to the power grid last month."
+            }
+          ],
+          "extraExamples": [
+            "Extreme heat placed such a heavy load on the power grid that parts of the city lost electricity.",
+            "Upgrading the power grid is essential if more renewable energy is to be used."
+          ],
+          "senses": [],
+          "usage": "Power grid is common in American English and international news; British English often says the National Grid or the electricity grid. Off-grid describes homes or communities that produce their own electricity.",
+          "family": [
+            {
+              "word": "grid",
+              "pos": "noun"
+            },
+            {
+              "word": "off-grid",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1632,8 +4473,25 @@
           ],
           "example": "Relying on a single foreign supplier of gas can threaten a nation's energy security.",
           "synonyms": [
-            "energy independence",
-            "supply security"
+            "security of supply"
+          ],
+          "ipa": {
+            "uk": "/ˈenədʒi sɪˌkjʊərəti/",
+            "us": "/ˈenərdʒi sɪˌkjʊrəti/"
+          },
+          "level": "C1",
+          "patterns": [],
+          "extraExamples": [
+            "Investing in domestic wind and solar power would strengthen the country's energy security.",
+            "The war in the region raised serious concerns about Europe's energy security."
+          ],
+          "senses": [],
+          "usage": "Energy security means having a reliable and affordable supply; energy independence means producing all your energy yourself, which is a stronger and different idea. The structure is parallel to food security.",
+          "family": [
+            {
+              "word": "secure",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1651,6 +4509,32 @@
           "synonyms": [
             "nuclear energy",
             "atomic energy"
+          ],
+          "ipa": {
+            "uk": "/ˌnjuːkliə ˈpaʊə(r)/",
+            "us": "/ˌnuːkliər ˈpaʊər/"
+          },
+          "level": "B2",
+          "patterns": [],
+          "extraExamples": [
+            "France generates the majority of its electricity from nuclear power.",
+            "After the Fukushima accident, several countries decided to reduce their reliance on nuclear power."
+          ],
+          "senses": [
+            {
+              "definition": "a country that has nuclear weapons",
+              "examples": [
+                "Talks between the world's nuclear powers aim to reduce the number of warheads.",
+                "The treaty aims to stop more countries from becoming nuclear powers."
+              ]
+            }
+          ],
+          "usage": "In the energy meaning, nuclear power is uncountable and is a synonym of nuclear energy; in the political meaning, a nuclear power is countable and refers to a state. Use nuclear power station (British) or nuclear power plant for the building.",
+          "family": [
+            {
+              "word": "nuclear",
+              "pos": "adjective"
+            }
           ]
         },
         {
@@ -1668,6 +4552,42 @@
           "synonyms": [
             "discontinue",
             "wind down"
+          ],
+          "ipa": {
+            "uk": "/ˌfeɪz ˈaʊt/",
+            "us": "/ˌfeɪz ˈaʊt/"
+          },
+          "level": "C1",
+          "forms": "phases out, phasing out, phased out",
+          "patterns": [
+            {
+              "pattern": "phase out something by + year",
+              "example": "The city plans to phase out diesel buses by 2030."
+            },
+            {
+              "pattern": "phase out something",
+              "example": "Many countries have agreed to phase out single-use plastic bags."
+            },
+            {
+              "pattern": "be phased out",
+              "example": "Petrol cars will be phased out gradually rather than banned overnight."
+            }
+          ],
+          "extraExamples": [
+            "Germany decided to phase out nuclear power after the Fukushima disaster in 2011.",
+            "Incandescent light bulbs were phased out in the European Union to save energy."
+          ],
+          "senses": [],
+          "usage": "Phase out stresses that something is stopped step by step, not suddenly; its opposite is phase in (introduce gradually). It is separable, so both phase coal out and phase out coal are correct, but with a pronoun you must say phase it out. The noun is a phase-out.",
+          "family": [
+            {
+              "word": "phase-out",
+              "pos": "noun"
+            },
+            {
+              "word": "phase in",
+              "pos": "phrasal verb"
+            }
           ]
         },
         {
@@ -1685,6 +4605,33 @@
           "synonyms": [
             "irregular",
             "sporadic"
+          ],
+          "ipa": {
+            "uk": "/ˌɪntəˈmɪtənt/",
+            "us": "/ˌɪntərˈmɪtənt/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "intermittent + noun",
+              "example": "Villages in the mountains suffer from intermittent power cuts."
+            }
+          ],
+          "extraExamples": [
+            "Because wind is intermittent, grids need backup sources such as batteries or hydropower.",
+            "The patient complained of intermittent pain in his lower back."
+          ],
+          "senses": [],
+          "usage": "Intermittent describes something that stops and starts repeatedly over a period; sporadic suggests events that are scattered and unpredictable, and occasional simply means not frequent. In energy writing, intermittent renewables are those that depend on the weather.",
+          "family": [
+            {
+              "word": "intermittently",
+              "pos": "adverb"
+            },
+            {
+              "word": "intermittency",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1702,6 +4649,33 @@
           "synonyms": [
             "shortage",
             "lack"
+          ],
+          "ipa": {
+            "uk": "/ˈskeəsəti/",
+            "us": "/ˈskersəti/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "a scarcity of something",
+              "example": "A scarcity of skilled workers has slowed the construction of new power plants."
+            }
+          ],
+          "extraExamples": [
+            "Water scarcity is expected to worsen as temperatures rise and populations grow.",
+            "Prices tend to rise in times of scarcity."
+          ],
+          "senses": [],
+          "usage": "Scarcity is more formal than shortage and often describes a long-term or natural lack, especially of resources (water scarcity); shortage is used for a temporary lack in supply (a shortage of teachers). The adjective is scarce.",
+          "family": [
+            {
+              "word": "scarce",
+              "pos": "adjective"
+            },
+            {
+              "word": "scarcely",
+              "pos": "adverb"
+            }
           ]
         },
         {
@@ -1719,13 +4693,36 @@
           "synonyms": [
             "fuel mix",
             "energy portfolio"
+          ],
+          "ipa": {
+            "uk": "/ˈenədʒi mɪks/",
+            "us": "/ˈenərdʒi mɪks/"
+          },
+          "level": "C1",
+          "patterns": [
+            {
+              "pattern": "the share of something in the energy mix",
+              "example": "The share of coal in the energy mix fell from 40% to 25% over the decade."
+            }
+          ],
+          "extraExamples": [
+            "The pie charts compare the energy mix of three countries in 2020.",
+            "Hydropower plays a major role in Norway's energy mix."
+          ],
+          "senses": [],
+          "usage": "Energy mix is a singular noun phrase used with the (the energy mix of a country) and is very useful for describing pie charts in Task 1. Fuel mix is sometimes used for electricity generation only.",
+          "family": [
+            {
+              "word": "mix",
+              "pos": "noun"
+            }
           ]
         },
         {
           "word": "geopolitical",
           "pos": "adjective",
           "stage": 3,
-          "definition": "relating to the way geography and resources affect relations between countries",
+          "definition": "relating to international politics, especially the way that geography and natural resources affect relations between countries",
           "uz": "geosiyosiy",
           "collocations": [
             "geopolitical tensions",
@@ -1734,8 +4731,32 @@
           ],
           "example": "Control over oil and gas supplies gives some states considerable geopolitical leverage.",
           "synonyms": [
-            "political",
+            "geostrategic",
             "strategic"
+          ],
+          "ipa": {
+            "uk": "/ˌdʒiːəʊpəˈlɪtɪkl/",
+            "us": "/ˌdʒiːoʊpəˈlɪtɪkl/"
+          },
+          "level": "C2",
+          "register": "formal",
+          "patterns": [
+            {
+              "pattern": "geopolitical + noun",
+              "example": "Geopolitical tensions in the Middle East often cause oil prices to rise."
+            }
+          ],
+          "extraExamples": [
+            "Central Asia's location between Europe and China gives it great geopolitical importance.",
+            "Shipping routes have become a source of geopolitical rivalry between major powers."
+          ],
+          "senses": [],
+          "usage": "Geopolitical is used before a noun in formal writing about international relations, especially energy, trade and security; political is much more general. The noun geopolitics refers to the study or practice of these relations.",
+          "family": [
+            {
+              "word": "geopolitics",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1752,6 +4773,25 @@
           "example": "Countries that depend entirely on oil exports may suffer from the so-called resource curse.",
           "synonyms": [
             "paradox of plenty"
+          ],
+          "ipa": {
+            "uk": "/rɪˈsɔːs kɜːs/",
+            "us": "/ˈriːsɔːrs kɜːrs/"
+          },
+          "level": "C2",
+          "register": "technical",
+          "patterns": [],
+          "extraExamples": [
+            "Norway avoided the resource curse by saving its oil income in a national fund.",
+            "Economists explain the resource curse partly through corruption and a lack of investment in other industries."
+          ],
+          "senses": [],
+          "usage": "The resource curse is an economics term, usually used with the; paradox of plenty is an alternative name. It is useful in Task 2 essays about natural resources, economic development and governance.",
+          "family": [
+            {
+              "word": "resource",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1769,6 +4809,33 @@
           "synonyms": [
             "unexploited",
             "unused"
+          ],
+          "ipa": {
+            "uk": "/ˌʌnˈtæpt/",
+            "us": "/ˌʌnˈtæpt/"
+          },
+          "level": "C2",
+          "patterns": [
+            {
+              "pattern": "untapped + noun",
+              "example": "There are huge untapped reserves of natural gas beneath the desert."
+            },
+            {
+              "pattern": "remain untapped",
+              "example": "Much of the country's hydropower potential remains untapped."
+            }
+          ],
+          "extraExamples": [
+            "Older workers are an untapped source of experience for many companies.",
+            "Rural tourism is an untapped market that could create jobs in poorer regions."
+          ],
+          "senses": [],
+          "usage": "Untapped is positive in tone and suggests that something valuable could be used in future, especially potential, resources, talent or markets; unused is neutral and can simply mean 'not used'. The verb tap (into) means to start using a resource.",
+          "family": [
+            {
+              "word": "tap",
+              "pos": "verb"
+            }
           ]
         },
         {
@@ -1786,6 +4853,42 @@
           "synonyms": [
             "wasteful",
             "extravagant"
+          ],
+          "ipa": {
+            "uk": "/ˈprɒflɪɡət/",
+            "us": "/ˈprɑːflɪɡət/"
+          },
+          "level": "C2",
+          "register": "formal, disapproving",
+          "patterns": [
+            {
+              "pattern": "profligate + noun",
+              "example": "Profligate government spending led to a huge national debt."
+            },
+            {
+              "pattern": "profligate with something",
+              "example": "Rich countries have been profligate with resources that took millions of years to form."
+            }
+          ],
+          "extraExamples": [
+            "Air conditioning in empty offices is a profligate waste of electricity.",
+            "The company's profligate approach to spending eventually drove it into bankruptcy."
+          ],
+          "senses": [
+            {
+              "definition": "a person who spends money or uses resources in a wasteful way",
+              "pos": "noun",
+              "examples": [
+                "He was known as a profligate who spent his whole inheritance in a few years."
+              ]
+            }
+          ],
+          "usage": "Profligate is a strong, formal word that criticises extreme waste; wasteful is the neutral everyday equivalent, and extravagant often refers to spending too much on luxuries. The noun is profligacy.",
+          "family": [
+            {
+              "word": "profligacy",
+              "pos": "noun"
+            }
           ]
         },
         {
@@ -1803,7 +4906,29 @@
           "synonyms": [
             "waste",
             "fritter away"
-          ]
+          ],
+          "ipa": {
+            "uk": "/ˈskwɒndə(r)/",
+            "us": "/ˈskwɑːndər/"
+          },
+          "level": "C2",
+          "forms": "squanders, squandering, squandered",
+          "patterns": [
+            {
+              "pattern": "squander something",
+              "example": "The team squandered a two-goal lead in the final minutes."
+            },
+            {
+              "pattern": "squander something on something",
+              "example": "The government was accused of squandering millions on projects that were never finished."
+            }
+          ],
+          "extraExamples": [
+            "Leaving the heating on all day squanders energy and money.",
+            "Many countries squandered their oil wealth instead of investing in education."
+          ],
+          "senses": [],
+          "usage": "Squander is stronger than waste and suggests foolishness; it is common with money, resources, wealth, talent and opportunities. Fritter away is informal and means wasting something gradually on small, unimportant things."
         },
         {
           "word": "energy poverty",
@@ -1820,6 +4945,28 @@
           "synonyms": [
             "fuel poverty",
             "energy deprivation"
+          ],
+          "ipa": {
+            "uk": "/ˈenədʒi ˌpɒvəti/",
+            "us": "/ˈenərdʒi ˌpɑːvərti/"
+          },
+          "level": "C2",
+          "patterns": [],
+          "extraExamples": [
+            "Energy poverty forces some elderly people to choose between heating their homes and buying food.",
+            "In parts of sub-Saharan Africa, energy poverty means that families still cook on open fires."
+          ],
+          "senses": [],
+          "usage": "Energy poverty is used internationally and covers a lack of access to electricity or modern cooking fuel; fuel poverty is the usual British term for households that cannot afford to heat their homes. Both are uncountable.",
+          "family": [
+            {
+              "word": "poverty",
+              "pos": "noun"
+            },
+            {
+              "word": "poor",
+              "pos": "adjective"
+            }
           ]
         }
       ]

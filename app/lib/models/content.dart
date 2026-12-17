@@ -37,6 +37,55 @@ enum TopicCategory {
   final String titleUz;
 }
 
+/// A grammar pattern of a word with an example, e.g. "hinder somebody from
+/// doing something".
+class WordPattern {
+  const WordPattern(this.pattern, this.example);
+
+  factory WordPattern.fromJson(Map<String, dynamic> j) =>
+      WordPattern(j['pattern'] as String, j['example'] as String);
+
+  final String pattern;
+  final String example;
+}
+
+/// Another meaning of a word, beyond the main (IELTS) one.
+class WordSense {
+  const WordSense({
+    required this.definition,
+    required this.examples,
+    this.pos,
+    this.label,
+  });
+
+  factory WordSense.fromJson(Map<String, dynamic> j) => WordSense(
+        definition: j['definition'] as String,
+        examples: _strings(j['examples']),
+        pos: j['pos'] as String?,
+        label: j['label'] as String?,
+      );
+
+  final String definition;
+  final List<String> examples;
+
+  /// Set when this meaning has another part of speech (e.g. "noun").
+  final String? pos;
+
+  /// Register or subject label, e.g. "formal", "law", "informal".
+  final String? label;
+}
+
+/// A related word from the same family, e.g. "hindrance (noun)".
+class WordRelative {
+  const WordRelative(this.word, this.pos);
+
+  factory WordRelative.fromJson(Map<String, dynamic> j) =>
+      WordRelative(j['word'] as String, j['pos'] as String);
+
+  final String word;
+  final String pos;
+}
+
 class Word {
   Word({
     required this.word,
@@ -48,19 +97,51 @@ class Word {
     required this.example,
     required this.synonyms,
     required this.topicId,
+    this.ipaUk,
+    this.ipaUs,
+    this.level,
+    this.register,
+    this.forms,
+    this.patterns = const [],
+    this.extraExamples = const [],
+    this.senses = const [],
+    this.usage,
+    this.family = const [],
   });
 
-  factory Word.fromJson(Map<String, dynamic> j, String topicId) => Word(
-        word: j['word'] as String,
-        pos: j['pos'] as String,
-        stage: j['stage'] as int,
-        definition: j['definition'] as String,
-        uz: j['uz'] as String,
-        collocations: _strings(j['collocations']),
-        example: j['example'] as String,
-        synonyms: _strings(j['synonyms']),
-        topicId: topicId,
-      );
+  factory Word.fromJson(Map<String, dynamic> j, String topicId) {
+    final ipa = j['ipa'] as Map<String, dynamic>?;
+    return Word(
+      word: j['word'] as String,
+      pos: j['pos'] as String,
+      stage: j['stage'] as int,
+      definition: j['definition'] as String,
+      uz: j['uz'] as String,
+      collocations: _strings(j['collocations']),
+      example: j['example'] as String,
+      synonyms: _strings(j['synonyms']),
+      topicId: topicId,
+      ipaUk: ipa?['uk'] as String?,
+      ipaUs: ipa?['us'] as String?,
+      level: j['level'] as String?,
+      register: j['register'] as String?,
+      forms: j['forms'] as String?,
+      patterns: [
+        for (final p in (j['patterns'] as List? ?? const []))
+          WordPattern.fromJson(p as Map<String, dynamic>),
+      ],
+      extraExamples: _strings(j['extraExamples']),
+      senses: [
+        for (final s in (j['senses'] as List? ?? const []))
+          WordSense.fromJson(s as Map<String, dynamic>),
+      ],
+      usage: j['usage'] as String?,
+      family: [
+        for (final f in (j['family'] as List? ?? const []))
+          WordRelative.fromJson(f as Map<String, dynamic>),
+      ],
+    );
+  }
 
   final String word;
   final String pos;
@@ -71,6 +152,34 @@ class Word {
   final String example;
   final List<String> synonyms;
   final String topicId;
+
+  /// British and American pronunciation in IPA, e.g. "/ˈhɪndə(r)/".
+  final String? ipaUk;
+  final String? ipaUs;
+
+  /// CEFR level of the main meaning: B2, C1 or C2.
+  final String? level;
+
+  /// Register of the main meaning, e.g. "formal".
+  final String? register;
+
+  /// Inflected forms, e.g. "hinders, hindering, hindered".
+  final String? forms;
+
+  /// Grammar patterns of the main meaning, each with an example.
+  final List<WordPattern> patterns;
+
+  /// More examples of the main meaning.
+  final List<String> extraExamples;
+
+  /// Other meanings of the word, each with examples.
+  final List<WordSense> senses;
+
+  /// When to use this word rather than a close word or synonym.
+  final String? usage;
+
+  /// Words from the same family.
+  final List<WordRelative> family;
 
   /// Stable key used to store spaced-repetition progress.
   String get key => '$topicId/$word';

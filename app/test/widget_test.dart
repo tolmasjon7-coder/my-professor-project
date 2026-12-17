@@ -19,6 +19,7 @@ import 'package:english_with_me/screens/vocabulary_screen.dart';
 import 'package:english_with_me/widgets/common.dart';
 import 'package:english_with_me/widgets/fx.dart';
 import 'package:english_with_me/zoom.dart';
+import 'package:flutter/gestures.dart';
 import 'package:flutter/services.dart';
 import 'package:english_with_me/models/content.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -130,11 +131,44 @@ void main() {
       final quiz = QuizGenerator(pool, random: Random(1)).build(pool, count: 40);
       expect(quiz, isNotEmpty);
       for (final q in quiz) {
+        if (q.item.prompt.startsWith('Which meaning')) {
+          expect(q.item.options, contains(q.item.answer));
+          continue;
+        }
         expect(q.item.isCorrect(q.word.word), isTrue);
         if (q.item.isChoice) {
           expect(q.item.options.toSet().length, q.item.options.length);
           expect(q.item.options, contains(q.word.word));
         }
+      }
+    });
+
+    test('words with several meanings get a meaning-in-context question', () {
+      final w = Word(
+        word: 'address',
+        pos: 'verb',
+        stage: 1,
+        definition: 'to deal with a problem',
+        uz: 'hal qilmoq',
+        collocations: ['address the issue', 'address concerns', 'fail to address'],
+        example: 'Governments must address the housing shortage.',
+        synonyms: ['tackle'],
+        topicId: 't',
+        senses: const [
+          WordSense(
+              definition: 'to make a formal speech to a group',
+              examples: ['The minister addressed the conference.']),
+        ],
+      );
+      final quiz = QuizGenerator([w], random: Random(2)).build([w, w, w]);
+      final meaning =
+          quiz.where((q) => q.item.prompt.startsWith('Which meaning'));
+      expect(meaning, isNotEmpty);
+      for (final q in meaning) {
+        expect(q.item.options, contains(q.item.answer));
+        expect(
+            ['to deal with a problem', 'to make a formal speech to a group'],
+            contains(q.item.answer));
       }
     });
   });
@@ -551,6 +585,21 @@ void main() {
     await tester.sendKeyUpEvent(LogicalKeyboardKey.controlLeft);
     await tester.pumpAndSettle();
     expect(zoom.value, 1);
+
+    // Ctrl + mouse wheel: one step per notch, only while Ctrl is held.
+    const up = PointerScrollEvent(scrollDelta: Offset(0, -120));
+    const down = PointerScrollEvent(scrollDelta: Offset(0, 120));
+    expect(AppBinding.takesScroll(up), isFalse);
+    await tester.sendKeyDownEvent(LogicalKeyboardKey.controlLeft);
+    expect(AppBinding.takesScroll(up), isTrue);
+    AppBinding.onCtrlScroll!(up);
+    await tester.pumpAndSettle();
+    expect(zoom.value, closeTo(1.1, 0.001));
+    AppBinding.onCtrlScroll!(down);
+    AppBinding.onCtrlScroll!(down);
+    await tester.pumpAndSettle();
+    expect(zoom.value, closeTo(0.9, 0.001));
+    await tester.sendKeyUpEvent(LogicalKeyboardKey.controlLeft);
   });
 
   testWidgets('phone at maximum zoom: every page still fits',
@@ -646,7 +695,7 @@ void main() {
       final quiz = QuizGenerator(content.wordsFor(Stage.s1))
           .build(quizWords, count: 6)
           .map((q) => q.item)
-          .where((i) => i.isChoice)
+          .where((i) => i.isChoice && !i.prompt.startsWith('Which meaning'))
           .toList();
       await open(ExerciseScreen(
           title: 'Quiz', instructions: '', items: quiz.take(1).toList()));

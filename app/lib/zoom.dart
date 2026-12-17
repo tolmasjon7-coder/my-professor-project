@@ -36,9 +36,46 @@ class ZoomController extends ValueNotifier<double> {
   void reset() => set(1);
 }
 
+/// App binding that lets Ctrl (or Cmd) + mouse wheel zoom the app.
+///
+/// Scrollable pages claim wheel events before any ancestor sees them, so the
+/// shortcut is caught here, before the event is dispatched to widgets.
+class AppBinding extends WidgetsFlutterBinding {
+  AppBinding._();
+
+  static bool _created = false;
+
+  /// Creates the binding. Call once, first thing in `main`.
+  static void ensureInitialized() {
+    if (_created) return;
+    _created = true;
+    AppBinding._();
+  }
+
+  /// Called for a wheel event while Ctrl or Cmd is held; set by [AppZoom].
+  static void Function(PointerScrollEvent event)? onCtrlScroll;
+
+  /// True when Ctrl or Cmd is held and a zoom handler is listening.
+  static bool takesScroll(PointerEvent event) {
+    if (event is! PointerScrollEvent || onCtrlScroll == null) return false;
+    final kb = HardwareKeyboard.instance;
+    return kb.isControlPressed || kb.isMetaPressed;
+  }
+
+  @override
+  void dispatchEvent(PointerEvent event, HitTestResult? hitTestResult) {
+    if (takesScroll(event)) {
+      onCtrlScroll!(event as PointerScrollEvent);
+      return;
+    }
+    super.dispatchEvent(event, hitTestResult);
+  }
+}
+
 /// Scales the whole interface (text, icons, spacing) by the zoom level,
 /// like zoom in a web browser. Supports two-finger pinch on touch screens,
-/// trackpad pinch, and Ctrl + / Ctrl − / Ctrl 0 on a keyboard.
+/// trackpad pinch, Ctrl + mouse wheel, and Ctrl + / Ctrl − / Ctrl 0 on a
+/// keyboard.
 class AppZoom extends StatefulWidget {
   const AppZoom({super.key, required this.controller, required this.child});
 
@@ -61,12 +98,27 @@ class _AppZoomState extends State<AppZoom> {
   void initState() {
     super.initState();
     HardwareKeyboard.instance.addHandler(_onKey);
+    AppBinding.onCtrlScroll = onCtrlScroll;
   }
 
   @override
   void dispose() {
     HardwareKeyboard.instance.removeHandler(_onKey);
+    if (AppBinding.onCtrlScroll == onCtrlScroll) AppBinding.onCtrlScroll = null;
     super.dispose();
+  }
+
+  double _wheel = 0;
+
+  /// One zoom step per wheel notch; small trackpad deltas add up first.
+  void onCtrlScroll(PointerScrollEvent e) {
+    final dy = e.scrollDelta.dy;
+    if (dy == 0) return;
+    if (_wheel.sign != dy.sign) _wheel = 0;
+    _wheel += dy;
+    if (_wheel.abs() < 40) return;
+    _wheel = 0;
+    dy < 0 ? widget.controller.zoomIn() : widget.controller.zoomOut();
   }
 
   bool _onKey(KeyEvent event) {
@@ -224,7 +276,8 @@ Future<void> showZoomPanel(BuildContext context) {
             const SizedBox(height: 4),
             Text(
               'Make everything bigger or smaller. You can also pinch with '
-              'two fingers, or press Ctrl + and Ctrl − on a keyboard.',
+              'two fingers, hold Ctrl and turn the mouse wheel, or press Ctrl + '
+              'and Ctrl − on a keyboard.',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                   color: Theme.of(context).colorScheme.onSurfaceVariant),
             ),
