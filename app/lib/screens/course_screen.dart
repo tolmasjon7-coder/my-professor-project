@@ -462,8 +462,11 @@ class _WeekSection extends StatelessWidget {
                         letterSpacing: 1.2,
                         color: theme.colorScheme.onSurfaceVariant)),
                 const SizedBox(width: 8),
-                Flexible(child: Tag(bandText)),
-                const Spacer(),
+                Expanded(
+                  child: Align(
+                      alignment: Alignment.centerLeft, child: Tag(bandText)),
+                ),
+                const SizedBox(width: 8),
                 if (done == 7)
                   const Icon(Icons.check_circle_rounded,
                       color: AppColors.success, size: 20)
