@@ -9,6 +9,8 @@ import 'package:english_with_me/main.dart';
 import 'package:english_with_me/screens/app_shell.dart';
 import 'package:english_with_me/screens/reading_list_screen.dart';
 import 'package:english_with_me/widgets/common.dart';
+import 'package:english_with_me/zoom.dart';
+import 'package:flutter/services.dart';
 import 'package:english_with_me/models/content.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -161,14 +163,15 @@ void main() {
     expect(academicReadingBand(5), 3.5);
   });
 
-  Future<ProgressStore> startApp(WidgetTester tester, Size size) async {
+  Future<ProgressStore> startApp(WidgetTester tester, Size size,
+      {ZoomController? zoom}) async {
     tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     SharedPreferences.setMockInitialValues({});
     final progress = await tester.runAsync(ProgressStore.load);
-    await tester.pumpWidget(
-        EnglishWithMeApp(content: _content(), progress: progress!));
+    await tester.pumpWidget(EnglishWithMeApp(
+        content: _content(), progress: progress!, zoom: zoom));
     await tester.pumpAndSettle();
     return progress;
   }
@@ -242,6 +245,77 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Words & collocations for Academic writing'),
         findsOneWidget);
+  });
+
+  test('zoom steps and limits', () {
+    final z = ZoomController();
+    z.zoomIn();
+    expect(z.value, 1.1);
+    z.set(5);
+    expect(z.value, ZoomController.max);
+    z.zoomIn();
+    expect(z.value, ZoomController.max);
+    z.set(0.1);
+    expect(z.value, ZoomController.min);
+    z.reset();
+    expect(z.percent, 100);
+  });
+
+  testWidgets('zoom button, panel and keyboard shortcuts', (tester) async {
+    final zoom = ZoomController();
+    await startApp(tester, const Size(1366, 900), zoom: zoom);
+    double width() => MediaQuery.sizeOf(
+        tester.element(find.byType(AppShell))).width;
+    expect(width(), 1366);
+
+    await tester.tap(find.byType(ZoomButton).first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Zoom in').last);
+    await tester.pumpAndSettle();
+    expect(zoom.value, 1.1);
+    expect(width(), closeTo(1366 / 1.1, 0.01));
+
+    await tester.sendKeyDownEvent(LogicalKeyboardKey.controlLeft);
+    await tester.sendKeyEvent(LogicalKeyboardKey.equal);
+    await tester.sendKeyUpEvent(LogicalKeyboardKey.controlLeft);
+    await tester.pumpAndSettle();
+    expect(zoom.value, closeTo(1.2, 0.001));
+
+    await tester.sendKeyDownEvent(LogicalKeyboardKey.controlLeft);
+    await tester.sendKeyEvent(LogicalKeyboardKey.digit0);
+    await tester.sendKeyUpEvent(LogicalKeyboardKey.controlLeft);
+    await tester.pumpAndSettle();
+    expect(zoom.value, 1);
+  });
+
+  testWidgets('phone at maximum zoom: every page still fits',
+      (tester) async {
+    final zoom = ZoomController(null, ZoomController.max);
+    await startApp(tester, const Size(393, 851), zoom: zoom);
+    final mq = MediaQuery.of(tester.element(find.byType(AppShell)));
+    expect(mq.size.width, greaterThanOrEqualTo(AppZoom.minLayoutWidth - 0.01));
+    expect(mq.textScaler.scale(10), greaterThan(10));
+    for (final t in [...AppTab.values.skip(1), AppTab.home]) {
+      await tester.tap(find.byIcon(t.icon).hitTestable().first);
+      await tester.pumpAndSettle();
+    }
+    await tester.tap(find.byIcon(AppTab.reading.icon).hitTestable().first);
+    await tester.pumpAndSettle();
+    final first = _content().passagesFor(Stage.s1).first;
+    await tester.scrollUntilVisible(find.text(first.title), 300,
+        scrollable: find
+            .descendant(
+                of: find.byType(ReadingListScreen),
+                matching: find.byType(Scrollable))
+            .first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(first.title));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    await tester.tap(find.text('Questions'));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.textContaining('Questions 1–'), findsOneWidget);
   });
 }
 

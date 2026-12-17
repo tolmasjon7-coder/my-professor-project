@@ -4,6 +4,7 @@ import '../app_scope.dart';
 import '../models/content.dart';
 import '../widgets/common.dart';
 import 'vocabulary_screen.dart';
+import '../zoom.dart';
 
 /// Spaced-repetition review: see the word, try to recall it, then reveal.
 class FlashcardsScreen extends StatefulWidget {
@@ -38,6 +39,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(done ? 'Review complete' : '${_index + 1} / ${_queue.length}'),
+        actions: const [ZoomButton(), SizedBox(width: 8)],
       ),
       body: done ? _summary(context) : _card(context, _queue[_index]),
     );

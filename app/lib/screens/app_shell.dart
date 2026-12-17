@@ -10,6 +10,7 @@ import 'progress_screen.dart';
 import 'reading_list_screen.dart';
 import 'vocabulary_screen.dart';
 import 'writing_screen.dart';
+import '../zoom.dart';
 
 enum AppTab {
   home('Home', Icons.home_outlined, Icons.home_rounded),
@@ -39,8 +40,7 @@ void goToTab(BuildContext context, AppTab tab, Widget Function() fallback) {
     Navigator.of(context).popUntil((r) => r.isFirst);
     tabs.value = tab;
   } else {
-    Navigator.of(context)
-        .push(MaterialPageRoute(builder: (_) => fallback()));
+    Navigator.of(context).push(MaterialPageRoute(builder: (_) => fallback()));
   }
 }
 
@@ -85,8 +85,7 @@ class _AppShellState extends State<AppShell> {
                 decoration: const BoxDecoration(gradient: AppColors.pageWash),
                 child: Row(
                   children: [
-                    _Sidebar(
-                        selected: tab, onSelect: (t) => _tab.value = t),
+                    _Sidebar(selected: tab, onSelect: (t) => _tab.value = t),
                     Expanded(child: body),
                   ],
                 ),
@@ -102,7 +101,9 @@ class _AppShellState extends State<AppShell> {
               extendBody: true,
               body: body,
               bottomNavigationBar: _FloatingNavBar(
-                  selected: tab, onSelect: (t) => _tab.value = t),
+                selected: tab,
+                onSelect: (t) => _tab.value = t,
+              ),
             ),
           );
         },
@@ -143,7 +144,8 @@ class _FloatingNavBar extends StatelessWidget {
                   color: theme.colorScheme.surface.withValues(alpha: 0.88),
                   borderRadius: BorderRadius.circular(36),
                   border: Border.all(
-                      color: Colors.white.withValues(alpha: 0.7)),
+                    color: Colors.white.withValues(alpha: 0.7),
+                  ),
                 ),
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -152,11 +154,17 @@ class _FloatingNavBar extends StatelessWidget {
                       if (t == selected)
                         Flexible(
                           child: _NavItem(
-                              tab: t, selected: true, onTap: () => onSelect(t)),
+                            tab: t,
+                            selected: true,
+                            onTap: () => onSelect(t),
+                          ),
                         )
                       else
                         _NavItem(
-                            tab: t, selected: false, onTap: () => onSelect(t)),
+                          tab: t,
+                          selected: false,
+                          onTap: () => onSelect(t),
+                        ),
                   ],
                 ),
               ),
@@ -169,8 +177,11 @@ class _FloatingNavBar extends StatelessWidget {
 }
 
 class _NavItem extends StatelessWidget {
-  const _NavItem(
-      {required this.tab, required this.selected, required this.onTap});
+  const _NavItem({
+    required this.tab,
+    required this.selected,
+    required this.onTap,
+  });
 
   final AppTab tab;
   final bool selected;
@@ -199,19 +210,24 @@ class _NavItem extends StatelessWidget {
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Icon(selected ? tab.selectedIcon : tab.icon,
-                  color: selected
-                      ? Colors.white
-                      : theme.colorScheme.onSurfaceVariant),
+              Icon(
+                selected ? tab.selectedIcon : tab.icon,
+                color: selected
+                    ? Colors.white
+                    : theme.colorScheme.onSurfaceVariant,
+              ),
               if (selected) ...[
                 const SizedBox(width: 6),
                 Flexible(
-                  child: Text(tab.label,
-                      maxLines: 1,
-                      overflow: TextOverflow.fade,
-                      softWrap: false,
-                      style: theme.textTheme.labelLarge
-                          ?.copyWith(color: Colors.white)),
+                  child: Text(
+                    tab.label,
+                    maxLines: 1,
+                    overflow: TextOverflow.fade,
+                    softWrap: false,
+                    style: theme.textTheme.labelLarge?.copyWith(
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ],
             ],
@@ -243,117 +259,162 @@ class _Sidebar extends StatelessWidget {
         borderRadius: BorderRadius.circular(28),
         boxShadow: softShadow(context),
       ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Row(
-            children: [
-              Container(
-                width: 40,
-                height: 40,
-                decoration: BoxDecoration(
-                  gradient: const LinearGradient(
-                    colors: [Color(0xFFFF9A56), AppColors.accent],
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                  ),
-                  borderRadius: BorderRadius.circular(13),
-                ),
-                child: const Icon(Icons.auto_stories_rounded,
-                    color: Colors.white, size: 22),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text('English with me',
-                        style: theme.textTheme.titleMedium),
-                    Text('IELTS Academic',
-                        style: theme.textTheme.bodySmall?.copyWith(
-                            color: theme.colorScheme.onSurfaceVariant)),
-                  ],
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 28),
-          Padding(
-            padding: const EdgeInsets.only(left: 10, bottom: 8),
-            child: Text('MENU',
-                style: theme.textTheme.labelSmall?.copyWith(
-                    letterSpacing: 1.2,
-                    color: theme.colorScheme.onSurfaceVariant)),
-          ),
-          Expanded(
-            child: ListView(
-              padding: EdgeInsets.zero,
-              children: [
-                for (final t in AppTab.values)
-                  _SidebarItem(
-                      tab: t,
-                      selected: t == selected,
-                      onTap: () => onSelect(t)),
-              ],
-            ),
-          ),
-          ListenableBuilder(
-            listenable: progress,
-            builder: (context, _) => Container(
-              padding: const EdgeInsets.all(16),
-              decoration: BoxDecoration(
-                gradient: AppColors.heroGradient,
-                borderRadius: BorderRadius.circular(22),
-              ),
+      child: LayoutBuilder(
+        builder: (context, c) => SingleChildScrollView(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(minHeight: c.maxHeight),
+            child: IntrinsicHeight(
               child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Row(
                     children: [
-                      const Icon(Icons.local_fire_department_rounded,
-                          color: AppColors.ink, size: 20),
-                      const SizedBox(width: 6),
-                      Flexible(
-                        child: Text('${progress.streak}-day streak',
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: theme.textTheme.labelLarge
-                                ?.copyWith(color: AppColors.ink)),
+                      Container(
+                        width: 40,
+                        height: 40,
+                        decoration: BoxDecoration(
+                          gradient: const LinearGradient(
+                            colors: [Color(0xFFFF9A56), AppColors.accent],
+                            begin: Alignment.topLeft,
+                            end: Alignment.bottomRight,
+                          ),
+                          borderRadius: BorderRadius.circular(13),
+                        ),
+                        child: const Icon(
+                          Icons.auto_stories_rounded,
+                          color: Colors.white,
+                          size: 22,
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              'English with me',
+                              style: theme.textTheme.titleMedium,
+                            ),
+                            Text(
+                              'IELTS Academic',
+                              style: theme.textTheme.bodySmall?.copyWith(
+                                color: theme.colorScheme.onSurfaceVariant,
+                              ),
+                            ),
+                          ],
+                        ),
                       ),
                     ],
                   ),
-                  const SizedBox(height: 10),
-                  Text('Band ${progress.stage.short}',
-                      style: theme.textTheme.headlineSmall
-                          ?.copyWith(color: AppColors.ink)),
-                  Text('Current stage',
-                      style: theme.textTheme.bodySmall
-                          ?.copyWith(color: AppColors.inkSoft)),
-                  const SizedBox(height: 12),
-                  SizedBox(
-                    width: double.infinity,
-                    child: FilledButton(
-                      style: FilledButton.styleFrom(
-                        backgroundColor: AppColors.ink,
-                        padding: const EdgeInsets.symmetric(vertical: 12),
+                  const SizedBox(height: 28),
+                  Padding(
+                    padding: const EdgeInsets.only(left: 10, bottom: 8),
+                    child: Text(
+                      'MENU',
+                      style: theme.textTheme.labelSmall?.copyWith(
+                        letterSpacing: 1.2,
+                        color: theme.colorScheme.onSurfaceVariant,
                       ),
-                      onPressed: () => showStagePicker(context),
-                      child: const Text('Change stage'),
+                    ),
+                  ),
+                  for (final t in AppTab.values)
+                    _SidebarItem(
+                      tab: t,
+                      selected: t == selected,
+                      onTap: () => onSelect(t),
+                    ),
+                  const Spacer(),
+                  const SizedBox(height: 12),
+                  Padding(
+                    padding: const EdgeInsets.only(left: 10, bottom: 4),
+                    child: Text(
+                      'ZOOM',
+                      style: theme.textTheme.labelSmall?.copyWith(
+                        letterSpacing: 1.2,
+                        color: theme.colorScheme.onSurfaceVariant,
+                      ),
+                    ),
+                  ),
+                  const ZoomControl(),
+                  const SizedBox(height: 12),
+                  ListenableBuilder(
+                    listenable: progress,
+                    builder: (context, _) => Container(
+                      padding: const EdgeInsets.all(16),
+                      decoration: BoxDecoration(
+                        gradient: AppColors.heroGradient,
+                        borderRadius: BorderRadius.circular(22),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Row(
+                            children: [
+                              const Icon(
+                                Icons.local_fire_department_rounded,
+                                color: AppColors.ink,
+                                size: 20,
+                              ),
+                              const SizedBox(width: 6),
+                              Flexible(
+                                child: Text(
+                                  '${progress.streak}-day streak',
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: theme.textTheme.labelLarge?.copyWith(
+                                    color: AppColors.ink,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                          const SizedBox(height: 10),
+                          Text(
+                            'Band ${progress.stage.short}',
+                            style: theme.textTheme.headlineSmall?.copyWith(
+                              color: AppColors.ink,
+                            ),
+                          ),
+                          Text(
+                            'Current stage',
+                            style: theme.textTheme.bodySmall?.copyWith(
+                              color: AppColors.inkSoft,
+                            ),
+                          ),
+                          const SizedBox(height: 12),
+                          SizedBox(
+                            width: double.infinity,
+                            child: FilledButton(
+                              style: FilledButton.styleFrom(
+                                backgroundColor: AppColors.ink,
+                                padding: const EdgeInsets.symmetric(
+                                  vertical: 12,
+                                ),
+                              ),
+                              onPressed: () => showStagePicker(context),
+                              child: const Text('Change stage'),
+                            ),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ],
               ),
             ),
           ),
-        ],
+        ),
       ),
     );
   }
 }
 
 class _SidebarItem extends StatelessWidget {
-  const _SidebarItem(
-      {required this.tab, required this.selected, required this.onTap});
+  const _SidebarItem({
+    required this.tab,
+    required this.selected,
+    required this.onTap,
+  });
 
   final AppTab tab;
   final bool selected;
@@ -374,10 +435,12 @@ class _SidebarItem extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
             child: Row(
               children: [
-                Icon(selected ? tab.selectedIcon : tab.icon,
-                    color: selected
-                        ? AppColors.accent
-                        : theme.colorScheme.onSurfaceVariant),
+                Icon(
+                  selected ? tab.selectedIcon : tab.icon,
+                  color: selected
+                      ? AppColors.accent
+                      : theme.colorScheme.onSurfaceVariant,
+                ),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Text(

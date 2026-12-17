@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_scope.dart';
 import '../models/content.dart';
 import '../theme.dart';
+import '../zoom.dart';
 
 /// Limits content width so pages look good on a wide Windows screen, and
 /// leaves room for the floating navigation bar on phones.
@@ -48,7 +49,7 @@ class SectionPage extends StatelessWidget {
     final pushed = ModalRoute.of(context)?.canPop ?? false;
     if (pushed) {
       return Scaffold(
-        appBar: AppBar(title: Text(title)),
+        appBar: AppBar(title: Text(title), actions: const [ZoomButton(), SizedBox(width: 8)]),
         body: PageBody(children: children),
       );
     }
@@ -76,33 +77,54 @@ class PageHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final titles = Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (eyebrow != null)
+          Text(eyebrow!,
+              style: theme.textTheme.bodyMedium
+                  ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+        Text(title, style: theme.textTheme.headlineMedium),
+        if (subtitle != null) ...[
+          const SizedBox(height: 2),
+          Text(subtitle!,
+              style: theme.textTheme.bodyMedium
+                  ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+        ],
+      ],
+    );
+    const controls = Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        ZoomButton(),
+        SizedBox(width: 8),
+        Flexible(child: StageChip()),
+      ],
+    );
     return Padding(
       padding: const EdgeInsets.only(top: 14, bottom: 14),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                if (eyebrow != null)
-                  Text(eyebrow!,
-                      style: theme.textTheme.bodyMedium
-                          ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
-                Text(title, style: theme.textTheme.headlineMedium),
-                if (subtitle != null) ...[
-                  const SizedBox(height: 2),
-                  Text(subtitle!,
-                      style: theme.textTheme.bodyMedium
-                          ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
-                ],
-              ],
-            ),
-          ),
-          const SizedBox(width: 12),
-          const StageChip(),
-        ],
-      ),
+      child: LayoutBuilder(builder: (context, c) {
+        // With large text, put the controls above the title.
+        final textScale = MediaQuery.textScalerOf(context).scale(10) / 10;
+        if (c.maxWidth / textScale < 330) {
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Align(alignment: Alignment.centerRight, child: controls),
+              const SizedBox(height: 8),
+              titles,
+            ],
+          );
+        }
+        return Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(child: titles),
+            const SizedBox(width: 12),
+            controls,
+          ],
+        );
+      }),
     );
   }
 }
@@ -136,8 +158,12 @@ class StageChip extends StatelessWidget {
                       color: AppColors.accent, shape: BoxShape.circle),
                 ),
                 const SizedBox(width: 8),
-                Text('Band ${progress.stage.short}',
-                    style: theme.textTheme.labelLarge),
+                Flexible(
+                  child: Text('Band ${progress.stage.short}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: theme.textTheme.labelLarge),
+                ),
                 const Icon(Icons.expand_more, size: 20),
               ],
             ),
@@ -414,6 +440,8 @@ class Tag extends StatelessWidget {
         borderRadius: BorderRadius.circular(20),
       ),
       child: Text(text,
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
           style: TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w500,

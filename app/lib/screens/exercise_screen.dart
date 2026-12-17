@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../zoom.dart';
 
 /// Runs a list of auto-checked items one at a time with instant feedback.
 /// Used for Writing exercises and for vocabulary quizzes.
@@ -79,6 +80,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
         title: Text(_finished
             ? widget.title
             : '${widget.title} · ${_index + 1}/${widget.items.length}'),
+        actions: const [ZoomButton(), SizedBox(width: 8)],
       ),
       body: _finished ? _summary(context) : _question(context),
     );

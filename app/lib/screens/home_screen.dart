@@ -215,12 +215,17 @@ class _HeroCard extends StatelessWidget {
             Text('Your goal',
                 style: theme.textTheme.bodyMedium
                     ?.copyWith(color: AppColors.inkSoft)),
-            Text(
-              'Band ${stage.short}',
-              style: theme.textTheme.displaySmall?.copyWith(
-                  color: AppColors.ink,
-                  fontWeight: FontWeight.w800,
-                  fontSize: wide ? 46 : 40),
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: Alignment.centerLeft,
+              child: Text(
+                'Band ${stage.short}',
+                maxLines: 1,
+                style: theme.textTheme.displaySmall?.copyWith(
+                    color: AppColors.ink,
+                    fontWeight: FontWeight.w800,
+                    fontSize: wide ? 46 : 40),
+              ),
             ),
             const SizedBox(height: 4),
             Text(stage.long,
@@ -237,18 +242,38 @@ class _HeroCard extends StatelessWidget {
               borderRadius: BorderRadius.circular(22),
               border: Border.all(color: Colors.white.withValues(alpha: 0.6)),
             ),
-            child: Row(
-              children: [
-                for (var i = 0; i < stats.length; i++) ...[
-                  if (i > 0)
-                    Container(
-                        width: 1,
-                        height: 34,
-                        color: AppColors.ink.withValues(alpha: 0.08)),
-                  Expanded(child: _Stat(stat: stats[i])),
+            child: LayoutBuilder(builder: (context, sc) {
+              // With large text, show the four stats as a 2 × 2 grid.
+              final textScale =
+                  MediaQuery.textScalerOf(context).scale(10) / 10;
+              if (sc.maxWidth / 4 / textScale >= 72) {
+                return Row(
+                  children: [
+                    for (var i = 0; i < stats.length; i++) ...[
+                      if (i > 0)
+                        Container(
+                            width: 1,
+                            height: 34,
+                            color: AppColors.ink.withValues(alpha: 0.08)),
+                      Expanded(child: _Stat(stat: stats[i])),
+                    ],
+                  ],
+                );
+              }
+              return Column(
+                children: [
+                  for (var r = 0; r < stats.length; r += 2) ...[
+                    if (r > 0) const SizedBox(height: 12),
+                    Row(
+                      children: [
+                        for (var i = r; i < r + 2 && i < stats.length; i++)
+                          Expanded(child: _Stat(stat: stats[i])),
+                      ],
+                    ),
+                  ],
                 ],
-              ],
-            ),
+              );
+            }),
           ),
         );
         if (wide) {
@@ -281,6 +306,8 @@ class _Stat extends StatelessWidget {
     return Column(
       children: [
         Text(stat.$1,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
             style: theme.textTheme.labelSmall
                 ?.copyWith(color: AppColors.inkSoft)),
         const SizedBox(height: 2),
@@ -291,6 +318,8 @@ class _Stat extends StatelessWidget {
                   color: AppColors.ink, fontWeight: FontWeight.w700)),
         ),
         Text(stat.$3,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
             style: theme.textTheme.labelSmall
                 ?.copyWith(color: AppColors.muted)),
       ],

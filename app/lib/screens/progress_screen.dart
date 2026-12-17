@@ -143,8 +143,10 @@ class _WeekCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Expanded(
+                flex: 2,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -171,9 +173,12 @@ class _WeekCard extends StatelessWidget {
                   ],
                 ),
               ),
-              Tag('$activeDays / 7 days active',
-                  color: AppColors.accentInk,
-                  background: AppColors.accentSoft),
+              const SizedBox(width: 8),
+              Flexible(
+                child: Tag('$activeDays / 7 days active',
+                    color: AppColors.accentInk,
+                    background: AppColors.accentSoft),
+              ),
             ],
           ),
           const SizedBox(height: 20),

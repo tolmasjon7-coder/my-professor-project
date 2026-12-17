@@ -4,6 +4,7 @@ import '../app_scope.dart';
 import '../models/content.dart';
 import '../widgets/common.dart';
 import 'writing_screen.dart';
+import '../zoom.dart';
 
 class LessonScreen extends StatelessWidget {
   const LessonScreen({super.key, required this.lesson});
@@ -21,7 +22,7 @@ class LessonScreen extends StatelessWidget {
         .toList();
 
     return Scaffold(
-      appBar: AppBar(title: Text(lesson.title)),
+      appBar: AppBar(title: Text(lesson.title), actions: const [ZoomButton(), SizedBox(width: 8)]),
       body: PageBody(
         children: [
           Wrap(spacing: 8, children: [

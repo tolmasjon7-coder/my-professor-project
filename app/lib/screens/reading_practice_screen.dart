@@ -6,6 +6,7 @@ import '../app_scope.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../zoom.dart';
 
 /// One IELTS Academic passage with its question groups, a 20-minute timer,
 /// automatic marking, explanations and evidence highlighted in the passage.
@@ -93,7 +94,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
 
     if (wide) {
       return Scaffold(
-        appBar: AppBar(title: Text(p.title), actions: [timer]),
+        appBar: AppBar(title: Text(p.title), actions: [timer, const ZoomButton(), const SizedBox(width: 8)]),
         body: Row(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -109,7 +110,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
       child: Scaffold(
         appBar: AppBar(
           title: Text(p.title),
-          actions: [timer],
+          actions: [timer, const ZoomButton(), const SizedBox(width: 8)],
           bottom: const TabBar(
             tabs: [Tab(text: 'Passage'), Tab(text: 'Questions')],
           ),
