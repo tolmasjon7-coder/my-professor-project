@@ -6,6 +6,8 @@ import '../app_scope.dart';
 import '../models/content.dart';
 import '../widgets/common.dart';
 
+/// One IELTS Academic passage with its question groups, a 20-minute timer,
+/// automatic marking, explanations and evidence highlighted in the passage.
 class ReadingPracticeScreen extends StatefulWidget {
   const ReadingPracticeScreen({super.key, required this.passage});
 
@@ -16,24 +18,28 @@ class ReadingPracticeScreen extends StatefulWidget {
 }
 
 class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
+  static const timeLimit = Duration(minutes: 20);
+
   final Map<int, String> _answers = {};
   final Map<int, TextEditingController> _gapControllers = {};
   bool _checked = false;
   final _stopwatch = Stopwatch()..start();
-  late final Timer _ticker =
-      Timer.periodic(const Duration(seconds: 1), (_) => setState(() {}));
+  Timer? _ticker;
 
   Passage get p => widget.passage;
+  late final List<ReadingQuestion> _questions = p.questions;
 
   @override
   void initState() {
     super.initState();
-    _ticker; // start ticking
+    _ticker = Timer.periodic(const Duration(seconds: 1), (_) {
+      if (mounted && !_checked) setState(() {});
+    });
   }
 
   @override
   void dispose() {
-    _ticker.cancel();
+    _ticker?.cancel();
     for (final c in _gapControllers.values) {
       c.dispose();
     }
@@ -41,8 +47,8 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
   }
 
   int get _score => [
-        for (var i = 0; i < p.questions.length; i++)
-          if (p.questions[i].isCorrect(_answers[i])) 1
+        for (var i = 0; i < _questions.length; i++)
+          if (_questions[i].isCorrect(_answers[i])) 1
       ].length;
 
   Future<void> _check() async {
@@ -50,7 +56,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
     setState(() => _checked = true);
     await AppScope.of(context)
         .progress
-        .saveReadingScore(p.id, _score, p.questions.length);
+        .saveReadingScore(p.id, _score, _questions.length);
   }
 
   void _reset() {
@@ -69,11 +75,18 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
   @override
   Widget build(BuildContext context) {
     final wide = MediaQuery.sizeOf(context).width > 900;
+    final remaining = timeLimit - _stopwatch.elapsed;
+    final theme = Theme.of(context);
     final timer = Center(
       child: Padding(
         padding: const EdgeInsets.only(right: 16),
-        child: Text(formatDuration(_stopwatch.elapsed),
-            style: Theme.of(context).textTheme.titleMedium),
+        child: Text(
+          remaining.isNegative
+              ? '+${formatDuration(-remaining)}'
+              : formatDuration(remaining),
+          style: theme.textTheme.titleMedium?.copyWith(
+              color: remaining.isNegative ? theme.colorScheme.error : null),
+        ),
       ),
     );
 
@@ -107,13 +120,50 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
     );
   }
 
+  /// Splits [text] into spans, highlighting every evidence quote.
+  List<TextSpan> _highlight(String text, Color color) {
+    if (!_checked) return [TextSpan(text: text)];
+    final lower = text.toLowerCase();
+    final ranges = <(int, int)>[];
+    for (final q in _questions) {
+      final e = q.evidence.trim().toLowerCase();
+      if (e.length < 4) continue;
+      final i = lower.indexOf(e);
+      if (i >= 0) ranges.add((i, i + e.length));
+    }
+    if (ranges.isEmpty) return [TextSpan(text: text)];
+    ranges.sort((a, b) => a.$1.compareTo(b.$1));
+    final spans = <TextSpan>[];
+    var pos = 0;
+    for (final (start, end) in ranges) {
+      if (end <= pos) continue;
+      final s = start < pos ? pos : start;
+      if (s > pos) spans.add(TextSpan(text: text.substring(pos, s)));
+      spans.add(TextSpan(
+          text: text.substring(s, end),
+          style: TextStyle(backgroundColor: color)));
+      pos = end;
+    }
+    if (pos < text.length) spans.add(TextSpan(text: text.substring(pos)));
+    return spans;
+  }
+
   Widget _passageView(BuildContext context) {
     final theme = Theme.of(context);
-    final letters = 'ABCDEFGHIJ';
+    final mark = Colors.amber.withValues(alpha: 0.35);
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
         Text(p.title, style: theme.textTheme.titleLarge),
+        const SizedBox(height: 4),
+        Text('${p.topic} · ${p.skill}', style: theme.textTheme.bodySmall),
+        if (_checked)
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text('Highlighted = evidence for the answers',
+                style: theme.textTheme.bodySmall
+                    ?.copyWith(color: theme.colorScheme.primary)),
+          ),
         const SizedBox(height: 12),
         for (var i = 0; i < p.paragraphs.length; i++)
           Padding(
@@ -121,14 +171,14 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
             child: SelectableText.rich(
               TextSpan(children: [
                 TextSpan(
-                  text: '${letters[i]}  ',
+                  text: '${String.fromCharCode(65 + i)}  ',
                   style: TextStyle(
                       fontWeight: FontWeight.bold,
                       color: theme.colorScheme.primary),
                 ),
-                TextSpan(text: p.paragraphs[i]),
+                ..._highlight(p.paragraphs[i], mark),
               ]),
-              style: theme.textTheme.bodyLarge?.copyWith(height: 1.5),
+              style: theme.textTheme.bodyLarge?.copyWith(height: 1.55),
             ),
           ),
       ],
@@ -137,50 +187,89 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
 
   Widget _questionsView(BuildContext context) {
     final theme = Theme.of(context);
-    return ListView(
-      padding: const EdgeInsets.all(16),
-      children: [
-        if (_checked)
-          Card(
-            color: theme.colorScheme.primaryContainer,
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Text(
-                'Score: $_score / ${p.questions.length}   ·   '
-                'Time: ${formatDuration(_stopwatch.elapsed)}',
-                style: theme.textTheme.titleMedium,
-              ),
+    var number = 0;
+    final children = <Widget>[];
+    if (_checked) {
+      final band = academicReadingBand(
+          (_score * 40 / _questions.length).round());
+      children.add(Card(
+        color: theme.colorScheme.primaryContainer,
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('Score: $_score / ${_questions.length}',
+                  style: theme.textTheme.titleLarge),
+              Text('Time: ${formatDuration(_stopwatch.elapsed)} · '
+                  'Estimated band ≈ ${band.toStringAsFixed(1)}'),
+              Text('(Taxminiy: 40 savolga o\'girilgan natija)',
+                  style: theme.textTheme.bodySmall),
+            ],
+          ),
+        ),
+      ));
+    }
+    for (final g in p.groups) {
+      final first = number + 1;
+      final last = number + g.questions.length;
+      children.add(Padding(
+        padding: const EdgeInsets.only(top: 12, bottom: 4),
+        child: Text(first == last ? 'Question $first' : 'Questions $first–$last',
+            style: theme.textTheme.titleMedium),
+      ));
+      children.add(Text(g.instructions,
+          style: theme.textTheme.bodyMedium
+              ?.copyWith(fontStyle: FontStyle.italic)));
+      if (g.showsOptionList) {
+        children.add(Card(
+          color: theme.colorScheme.surfaceContainerHigh,
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                for (final o in g.options)
+                  Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 2),
+                    child: Text(o),
+                  ),
+              ],
             ),
           ),
-        for (var i = 0; i < p.questions.length; i++) _question(context, i),
-        const SizedBox(height: 8),
-        if (!_checked)
-          FilledButton(
+        ));
+      }
+      for (final q in g.questions) {
+        children.add(_question(context, g, q, number));
+        number++;
+      }
+    }
+    children.add(const SizedBox(height: 8));
+    children.add(!_checked
+        ? FilledButton(
             onPressed: _answers.isEmpty ? null : _check,
-            child: const Text('Check answers'),
+            child: Text(
+                'Check answers (${_answers.values.where((a) => a.trim().isNotEmpty).length}/${_questions.length})'),
           )
-        else
-          OutlinedButton(onPressed: _reset, child: const Text('Try again')),
-        const SizedBox(height: 24),
-      ],
-    );
+        : OutlinedButton(onPressed: _reset, child: const Text('Try again')));
+    children.add(const SizedBox(height: 32));
+    return ListView(padding: const EdgeInsets.all(16), children: children);
   }
 
-  Widget _question(BuildContext context, int i) {
-    final q = p.questions[i];
+  Widget _question(
+      BuildContext context, QuestionGroup g, ReadingQuestion q, int i) {
     final theme = Theme.of(context);
     final given = _answers[i];
     final correct = q.isCorrect(given);
 
-    Widget input;
-    switch (q.type) {
-      case QuestionType.tfng:
-      case QuestionType.mcq:
-        input = RadioGroup<String>(
+    void answer(String? v) {
+      if (!_checked && v != null) setState(() => _answers[i] = v);
+    }
+
+    final Widget input = switch (g.type) {
+      GroupType.tfng || GroupType.ynng || GroupType.mcq => RadioGroup<String>(
           groupValue: given,
-          onChanged: (v) {
-            if (!_checked && v != null) setState(() => _answers[i] = v);
-          },
+          onChanged: answer,
           child: Column(
             children: [
               for (final o in q.options)
@@ -193,23 +282,40 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
                 ),
             ],
           ),
-        );
-      case QuestionType.gap:
-        final controller =
-            _gapControllers.putIfAbsent(i, () => TextEditingController());
-        input = TextField(
-          controller: controller,
+        ),
+      GroupType.match => DropdownButtonFormField<String>(
+          initialValue: given,
+          isExpanded: true,
+          decoration: const InputDecoration(
+            border: OutlineInputBorder(),
+            isDense: true,
+            hintText: 'Choose',
+          ),
+          items: [
+            for (final o in q.options)
+              DropdownMenuItem(
+                value: o,
+                child: Text(o, maxLines: 2, overflow: TextOverflow.ellipsis),
+              ),
+          ],
+          onChanged: _checked ? null : answer,
+        ),
+      GroupType.gap => TextField(
+          controller:
+              _gapControllers.putIfAbsent(i, () => TextEditingController()),
           enabled: !_checked,
+          autocorrect: false,
           decoration: const InputDecoration(
             hintText: 'Your answer',
             border: OutlineInputBorder(),
             isDense: true,
           ),
           onChanged: (v) => setState(() => _answers[i] = v),
-        );
-    }
+        ),
+    };
 
     return Card(
+      key: ValueKey('q$i-$_checked'),
       child: Padding(
         padding: const EdgeInsets.all(12),
         child: Column(
@@ -226,7 +332,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
                       color: correct ? Colors.green : theme.colorScheme.error),
               ],
             ),
-            const SizedBox(height: 6),
+            const SizedBox(height: 8),
             input,
             if (_checked) ...[
               const Divider(),

@@ -5,39 +5,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/content.dart';
 
-/// A saved Writing attempt.
-class Draft {
-  Draft({
-    required this.promptId,
-    required this.text,
-    required this.words,
-    required this.savedAt,
-    required this.minutes,
-  });
-
-  factory Draft.fromJson(Map<String, dynamic> j) => Draft(
-        promptId: j['promptId'] as String,
-        text: j['text'] as String,
-        words: j['words'] as int,
-        savedAt: DateTime.parse(j['savedAt'] as String),
-        minutes: (j['minutes'] as int?) ?? 0,
-      );
-
-  final String promptId;
-  final String text;
-  final int words;
-  final DateTime savedAt;
-  final int minutes;
-
-  Map<String, dynamic> toJson() => {
-        'promptId': promptId,
-        'text': text,
-        'words': words,
-        'savedAt': savedAt.toIso8601String(),
-        'minutes': minutes,
-      };
-}
-
 /// Keeps all learner progress on the device (works offline).
 ///
 /// Vocabulary uses a Leitner-style spaced-repetition system: a word moves up
@@ -48,12 +15,8 @@ class ProgressStore extends ChangeNotifier {
     _stage = Stage.fromNumber(_prefs.getInt('stage') ?? 1);
     _srs = _decodeMap(_prefs.getString('srs'));
     _reading = _decodeMap(_prefs.getString('reading'));
-    final rawDrafts = _prefs.getString('drafts');
-    _drafts = rawDrafts == null
-        ? []
-        : (jsonDecode(rawDrafts) as List)
-            .map((d) => Draft.fromJson(d as Map<String, dynamic>))
-            .toList();
+    _exercises = _decodeMap(_prefs.getString('exercises'));
+    _lessonsDone = (_prefs.getStringList('lessonsDone') ?? const []).toSet();
   }
 
   static const intervals = [0, 1, 3, 7, 16, 35];
@@ -63,7 +26,8 @@ class ProgressStore extends ChangeNotifier {
   late Stage _stage;
   late Map<String, dynamic> _srs;
   late Map<String, dynamic> _reading;
-  late List<Draft> _drafts;
+  late Map<String, dynamic> _exercises;
+  late Set<String> _lessonsDone;
 
   static Future<ProgressStore> load() async =>
       ProgressStore._(await SharedPreferences.getInstance());
@@ -150,25 +114,47 @@ class ProgressStore extends ChangeNotifier {
     notifyListeners();
   }
 
-  // ---- Writing ------------------------------------------------------------
+  // ---- Writing lessons and exercises -------------------------------------
 
-  List<Draft> get drafts => List.unmodifiable(_drafts);
+  bool lessonDone(String id) => _lessonsDone.contains(id);
 
-  List<Draft> draftsFor(String promptId) =>
-      _drafts.where((d) => d.promptId == promptId).toList();
+  int lessonsDoneCount(Iterable<String> ids) =>
+      ids.where(_lessonsDone.contains).length;
 
-  String? workInProgress(String promptId) =>
-      _prefs.getString('wip_$promptId');
-
-  Future<void> saveWorkInProgress(String promptId, String text) =>
-      _prefs.setString('wip_$promptId', text);
-
-  Future<void> saveDraft(Draft d) async {
-    _drafts.insert(0, d);
-    await _prefs.setString(
-        'drafts', jsonEncode(_drafts.map((d) => d.toJson()).toList()));
-    await _prefs.remove('wip_${d.promptId}');
+  Future<void> markLessonDone(String id) async {
+    if (!_lessonsDone.add(id)) return;
+    await _prefs.setStringList('lessonsDone', _lessonsDone.toList());
     await _markActive();
     notifyListeners();
+  }
+
+  int? exerciseBest(String id) => _exercises[id]?['best'] as int?;
+
+  Future<void> saveExerciseScore(String id, int score, int total) async {
+    final prev = exerciseBest(id) ?? -1;
+    if (score > prev) {
+      _exercises[id] = {'best': score, 'total': total};
+      await _prefs.setString('exercises', jsonEncode(_exercises));
+    }
+    await _markActive();
+    notifyListeners();
+  }
+
+  // ---- Vocabulary quizzes -------------------------------------------------
+
+  int get quizAnswered => _prefs.getInt('quizAnswered') ?? 0;
+  int get quizCorrect => _prefs.getInt('quizCorrect') ?? 0;
+
+  /// Records a quiz answer. A wrong answer sends the word back to box 0;
+  /// a right answer on a due word counts as a successful review.
+  Future<void> recordQuizAnswer(Word w, {required bool correct}) async {
+    await _prefs.setInt('quizAnswered', quizAnswered + 1);
+    if (correct) await _prefs.setInt('quizCorrect', quizCorrect + 1);
+    if (!correct || isDue(w)) {
+      await review(w, known: correct);
+    } else {
+      await _markActive();
+      notifyListeners();
+    }
   }
 }

@@ -13,7 +13,22 @@ class ProgressScreen extends StatelessWidget {
     final progress = scope.progress;
     final content = scope.content;
     final theme = Theme.of(context);
-    final prompts = {for (final p in content.writing.prompts) p.id: p};
+
+    Widget bar(String label, int done, int total) => Padding(
+          padding: const EdgeInsets.symmetric(vertical: 6),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('$label: $done / $total'),
+              const SizedBox(height: 4),
+              LinearProgressIndicator(value: total == 0 ? 0 : done / total),
+            ],
+          ),
+        );
+
+    final quizPct = progress.quizAnswered == 0
+        ? null
+        : (progress.quizCorrect * 100 / progress.quizAnswered).round();
 
     return Scaffold(
       appBar: AppBar(title: const Text('Progress')),
@@ -23,69 +38,54 @@ class ProgressScreen extends StatelessWidget {
             child: ListTile(
               leading: const Icon(Icons.local_fire_department),
               title: Text('${progress.streak}-day streak'),
-              subtitle: const Text('Har kuni ozgina mashq qilish eng yaxshi natija beradi'),
+              subtitle: const Text(
+                  'Har kuni ozgina mashq qilish eng yaxshi natija beradi'),
             ),
           ),
-          const SectionTitle('Vocabulary mastered'),
-          for (final s in Stage.values)
-            Builder(builder: (context) {
-              final words = content.wordsFor(s);
-              final mastered = progress.masteredCount(words);
-              return Padding(
-                padding: const EdgeInsets.symmetric(vertical: 6),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text('Stage ${s.short}: $mastered / ${words.length}'),
-                    const SizedBox(height: 4),
-                    LinearProgressIndicator(
-                      value: words.isEmpty ? 0 : mastered / words.length,
-                    ),
-                  ],
-                ),
-              );
-            }),
-          const SectionTitle('Reading best scores'),
-          for (final p in content.passages)
-            ListTile(
-              contentPadding: EdgeInsets.zero,
-              title: Text(p.title),
-              subtitle: Text('Stage ${Stage.fromNumber(p.stage).short}'),
-              trailing: Text(
-                progress.bestScore(p.id) == null
-                    ? '—'
-                    : '${progress.bestScore(p.id)} / ${p.questions.length}',
-                style: theme.textTheme.titleMedium,
-              ),
-            ),
-          const SectionTitle('Essays written'),
-          if (progress.drafts.isEmpty)
-            const Text('No essays yet. Start one in the Writing section.'),
-          for (final d in progress.drafts)
+          if (quizPct != null)
             Card(
               child: ListTile(
-                title: Text(prompts[d.promptId]?.type ?? d.promptId),
-                subtitle: Text(
-                    '${d.words} words · ${d.minutes} min · '
-                    '${d.savedAt.day.toString().padLeft(2, '0')}.'
-                    '${d.savedAt.month.toString().padLeft(2, '0')}.${d.savedAt.year}'),
-                trailing: const Icon(Icons.chevron_right),
-                onTap: () => Navigator.of(context).push(MaterialPageRoute(
-                  builder: (_) => Scaffold(
-                    appBar: AppBar(title: const Text('Your essay')),
-                    body: PageBody(children: [
-                      if (prompts[d.promptId] != null)
-                        Text(prompts[d.promptId]!.prompt,
-                            style: theme.textTheme.titleMedium),
-                      const SizedBox(height: 12),
-                      SelectableText(d.text,
-                          style: theme.textTheme.bodyLarge
-                              ?.copyWith(height: 1.5)),
-                    ]),
-                  ),
-                )),
+                leading: const Icon(Icons.quiz),
+                title: Text('Vocabulary quizzes: $quizPct% correct'),
+                subtitle: Text('${progress.quizAnswered} answers in total'),
               ),
             ),
+          for (final s in Stage.values) ...[
+            SectionTitle('Stage ${s.short}', subtitle: s.long),
+            bar('Words mastered', progress.masteredCount(content.wordsFor(s)),
+                content.wordsFor(s).length),
+            bar(
+                'Reading passages done',
+                content.passagesFor(s)
+                    .where((p) => progress.bestScore(p.id) != null)
+                    .length,
+                content.passagesFor(s).length),
+            bar(
+                'Writing lessons learned',
+                progress.lessonsDoneCount(content.lessonsFor(s).map((l) => l.id)),
+                content.lessonsFor(s).length),
+            bar(
+                'Writing exercise sets done',
+                content.exercisesFor(s)
+                    .where((x) => progress.exerciseBest(x.id) != null)
+                    .length,
+                content.exercisesFor(s).length),
+          ],
+          const SectionTitle('Reading scores'),
+          for (final p in content.passages)
+            if (progress.bestScore(p.id) != null)
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                title: Text(p.title),
+                subtitle: Text('Stage ${Stage.fromNumber(p.stage).short}'),
+                trailing: Text(
+                  '${progress.bestScore(p.id)} / ${p.questions.length}',
+                  style: theme.textTheme.titleMedium,
+                ),
+              ),
+          if (content.passages.every((p) => progress.bestScore(p.id) == null))
+            const Text('No passages completed yet.'),
+          const SizedBox(height: 24),
         ],
       ),
     );

@@ -1,0 +1,2281 @@
+{
+  "topics": [
+    {
+      "id": "sport",
+      "title": "Sport & Leisure",
+      "titleUz": "Sport va bo'sh vaqt",
+      "category": "task2",
+      "words": [
+        {
+          "word": "spectator",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who watches a sports event or public show rather than taking part",
+          "uz": "tomoshabin (musobaqa yoki tomoshada)",
+          "collocations": [
+            "spectator sports",
+            "thousands of spectators",
+            "attract spectators"
+          ],
+          "example": "Football remains the most popular spectator sport in many countries, drawing huge crowds every weekend.",
+          "synonyms": [
+            "viewer",
+            "onlooker"
+          ]
+        },
+        {
+          "word": "recreational",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "done for enjoyment and relaxation in free time, not as work or serious competition",
+          "uz": "dam olish (hordiq) uchun mo'ljallangan, ko'ngilochar",
+          "collocations": [
+            "recreational facilities",
+            "recreational activities",
+            "for recreational purposes"
+          ],
+          "example": "Local councils should provide more recreational facilities for teenagers, such as parks and sports centres.",
+          "synonyms": [
+            "leisure",
+            "non-competitive"
+          ]
+        },
+        {
+          "word": "participation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the act of taking part in an activity or event",
+          "uz": "ishtirok etish, qatnashish",
+          "collocations": [
+            "participation in sport",
+            "encourage participation",
+            "participation rates"
+          ],
+          "example": "Participation in team sports tends to fall sharply among girls during their teenage years.",
+          "synonyms": [
+            "involvement",
+            "engagement"
+          ]
+        },
+        {
+          "word": "amateur",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "doing a sport or activity for pleasure rather than as a paid job",
+          "uz": "havaskor (pul uchun emas, qiziqish uchun shug'ullanuvchi)",
+          "collocations": [
+            "amateur athletes",
+            "amateur clubs",
+            "at amateur level"
+          ],
+          "example": "Many professional players began their careers in small amateur clubs run by volunteers.",
+          "synonyms": [
+            "non-professional",
+            "hobbyist"
+          ]
+        },
+        {
+          "word": "sponsorship",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "money given by a company to a team, event or person in return for advertising",
+          "uz": "homiylik",
+          "collocations": [
+            "corporate sponsorship",
+            "sponsorship deals",
+            "attract sponsorship"
+          ],
+          "example": "Corporate sponsorship has turned many sports into highly profitable global industries.",
+          "synonyms": [
+            "backing",
+            "funding"
+          ]
+        },
+        {
+          "word": "pastime",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an activity that someone does regularly for pleasure in their free time",
+          "uz": "bo'sh vaqtdagi sevimli mashg'ulot, ermak",
+          "collocations": [
+            "a popular pastime",
+            "a national pastime",
+            "a favourite pastime"
+          ],
+          "example": "Reading, once a common pastime among young people, now competes with social media for their attention.",
+          "synonyms": [
+            "hobby",
+            "leisure activity"
+          ]
+        },
+        {
+          "word": "competitive",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "involving a contest between people or teams; also, having a strong desire to win",
+          "uz": "raqobatli, musobaqali; g'alabaga intiluvchan",
+          "collocations": [
+            "competitive sport",
+            "highly competitive",
+            "a competitive spirit"
+          ],
+          "example": "Competitive sport can teach children how to cope with both success and failure.",
+          "synonyms": [
+            "rival",
+            "ambitious"
+          ]
+        },
+        {
+          "word": "stamina",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the physical or mental strength to keep doing something for a long time",
+          "uz": "chidamlilik, bardosh",
+          "collocations": [
+            "build stamina",
+            "improve stamina",
+            "physical stamina"
+          ],
+          "example": "Regular swimming helps children build stamina and strengthens the heart and lungs.",
+          "synonyms": [
+            "endurance",
+            "staying power"
+          ]
+        },
+        {
+          "word": "grassroots",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "at the level of ordinary local people and clubs rather than the top professional level",
+          "uz": "quyi (oddiy xalq) darajasidagi, ommaviy",
+          "collocations": [
+            "grassroots sport",
+            "at grassroots level",
+            "grassroots clubs"
+          ],
+          "example": "A larger share of broadcasting revenue should be invested in grassroots sport rather than elite academies.",
+          "synonyms": [
+            "community-level",
+            "local"
+          ]
+        },
+        {
+          "word": "elite",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "belonging to the highest level of skill or performance in a field",
+          "uz": "eng yuqori (professional) darajadagi, saralangan",
+          "collocations": [
+            "elite athletes",
+            "elite sport",
+            "at elite level"
+          ],
+          "example": "Elite athletes often train for more than thirty hours a week, leaving little time for education.",
+          "synonyms": [
+            "top-level",
+            "world-class"
+          ]
+        },
+        {
+          "word": "performance-enhancing drugs",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "banned substances that athletes take to improve their results unfairly",
+          "uz": "natijani sun'iy oshiruvchi taqiqlangan vositalar, doping",
+          "collocations": [
+            "use performance-enhancing drugs",
+            "ban performance-enhancing drugs",
+            "test for performance-enhancing drugs"
+          ],
+          "example": "Athletes who are caught using performance-enhancing drugs should face lifetime bans.",
+          "synonyms": [
+            "doping",
+            "banned substances"
+          ]
+        },
+        {
+          "word": "commercialisation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process of organising something mainly in order to make a profit",
+          "uz": "tijoratlashuv, foyda manbaiga aylantirish",
+          "collocations": [
+            "the commercialisation of sport",
+            "growing commercialisation",
+            "excessive commercialisation"
+          ],
+          "example": "Critics argue that the commercialisation of football has priced many loyal fans out of the stadiums.",
+          "synonyms": [
+            "marketisation",
+            "monetisation"
+          ]
+        },
+        {
+          "word": "sportsmanship",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "fair, honest and respectful behaviour towards opponents in sport",
+          "uz": "sportchilarga xos halollik va hurmat, olijanoblik",
+          "collocations": [
+            "good sportsmanship",
+            "a sense of sportsmanship",
+            "promote sportsmanship"
+          ],
+          "example": "School sport should reward good sportsmanship as much as it rewards winning.",
+          "synonyms": [
+            "fair play",
+            "fairness"
+          ]
+        },
+        {
+          "word": "hone",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to improve a skill gradually through regular practice",
+          "uz": "(mahoratni) charxlamoq, sayqallamoq",
+          "collocations": [
+            "hone skills",
+            "hone one's technique",
+            "skills honed over years"
+          ],
+          "example": "Young players need regular competitive matches in order to hone their skills.",
+          "synonyms": [
+            "refine",
+            "sharpen"
+          ]
+        },
+        {
+          "word": "camaraderie",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a feeling of friendship and mutual trust among people who spend time or work together",
+          "uz": "do'stona hamjihatlik, birodarlik ruhi",
+          "collocations": [
+            "a sense of camaraderie",
+            "build camaraderie",
+            "the camaraderie of team sport"
+          ],
+          "example": "Team sports offer a sense of camaraderie that solitary forms of exercise rarely provide.",
+          "synonyms": [
+            "fellowship",
+            "solidarity"
+          ]
+        },
+        {
+          "word": "national prestige",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the respect and admiration that a country gains from other nations",
+          "uz": "milliy obro'-e'tibor, davlat nufuzi",
+          "collocations": [
+            "enhance national prestige",
+            "a source of national prestige",
+            "for reasons of national prestige"
+          ],
+          "example": "Governments often fund Olympic training programmes largely for reasons of national prestige.",
+          "synonyms": [
+            "international standing",
+            "national pride"
+          ]
+        },
+        {
+          "word": "escapism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "an activity that helps people forget the problems and routine of everyday life",
+          "uz": "kundalik tashvishlardan chalg'ish (qochish)",
+          "collocations": [
+            "a form of escapism",
+            "pure escapism",
+            "offer escapism"
+          ],
+          "example": "For many fans, supporting a football club offers a welcome form of escapism from the pressures of daily life.",
+          "synonyms": [
+            "distraction",
+            "diversion"
+          ]
+        },
+        {
+          "word": "a level playing field",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which everyone competes under the same fair conditions",
+          "uz": "hamma uchun teng sharoit",
+          "collocations": [
+            "create a level playing field",
+            "ensure a level playing field",
+            "compete on a level playing field"
+          ],
+          "example": "Strict drug testing is essential to ensure a level playing field for all competitors.",
+          "synonyms": [
+            "fair competition",
+            "equal footing"
+          ]
+        },
+        {
+          "word": "vicarious",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "experienced indirectly by watching or reading about what other people do",
+          "uz": "boshqalar orqali his qilinadigan, bilvosita",
+          "collocations": [
+            "vicarious pleasure",
+            "a vicarious thrill",
+            "vicarious experience"
+          ],
+          "example": "Watching sport on television offers only a vicarious thrill and is no substitute for actual exercise.",
+          "synonyms": [
+            "second-hand",
+            "indirect"
+          ]
+        },
+        {
+          "word": "lionise",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to treat someone as a hero or a very important person, often excessively",
+          "uz": "ulug'lamoq, qahramonga aylantirmoq",
+          "collocations": [
+            "be lionised by the media",
+            "be lionised as",
+            "lionise sports stars"
+          ],
+          "example": "Footballers are lionised by the media, so their behaviour off the pitch inevitably influences young fans.",
+          "synonyms": [
+            "idolise",
+            "glorify"
+          ]
+        },
+        {
+          "word": "cathartic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "helping someone release strong emotions such as stress or anger, and so feel better",
+          "uz": "ruhiy yengillik beruvchi, ichki zo'riqishni chiqaruvchi",
+          "collocations": [
+            "a cathartic experience",
+            "a cathartic release",
+            "deeply cathartic"
+          ],
+          "example": "For many office workers, an intense game of squash after work is a cathartic way to release stress.",
+          "synonyms": [
+            "therapeutic",
+            "liberating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "population",
+      "title": "Population & Ageing",
+      "titleUz": "Aholi va qarish",
+      "category": "task2",
+      "words": [
+        {
+          "word": "birth rate",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the number of babies born in a year for every thousand people in a population",
+          "uz": "tug'ilish darajasi (koeffitsienti)",
+          "collocations": [
+            "a falling birth rate",
+            "a low birth rate",
+            "boost the birth rate"
+          ],
+          "example": "Several European countries offer financial incentives to families in an attempt to boost the birth rate.",
+          "synonyms": [
+            "fertility rate"
+          ]
+        },
+        {
+          "word": "elderly",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "a polite word for old, used to describe people",
+          "uz": "keksa, yoshi ulug'",
+          "collocations": [
+            "elderly people",
+            "elderly relatives",
+            "care for the elderly"
+          ],
+          "example": "In many cultures, adult children are expected to look after their elderly parents.",
+          "synonyms": [
+            "aged",
+            "senior"
+          ]
+        },
+        {
+          "word": "pension",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a regular payment made to a person who has stopped working because of their age",
+          "uz": "pensiya, nafaqa",
+          "collocations": [
+            "the state pension",
+            "pension schemes",
+            "draw a pension"
+          ],
+          "example": "The cost of the state pension is rising as more people live well beyond retirement age.",
+          "synonyms": [
+            "retirement income",
+            "old-age benefit"
+          ]
+        },
+        {
+          "word": "retirement age",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the age at which people normally stop working and can receive a pension",
+          "uz": "pensiya yoshi",
+          "collocations": [
+            "raise the retirement age",
+            "reach retirement age",
+            "the official retirement age"
+          ],
+          "example": "Many governments have decided to raise the retirement age in order to keep pension systems affordable.",
+          "synonyms": [
+            "pensionable age"
+          ]
+        },
+        {
+          "word": "overpopulation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a situation in which too many people live in a particular area for its resources",
+          "uz": "aholining haddan ortiq ko'payib ketishi",
+          "collocations": [
+            "the problem of overpopulation",
+            "overpopulation in cities",
+            "a consequence of overpopulation"
+          ],
+          "example": "Overpopulation in some megacities has placed severe pressure on housing and public transport.",
+          "synonyms": [
+            "overcrowding",
+            "population pressure"
+          ]
+        },
+        {
+          "word": "migration",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the movement of large numbers of people from one place or country to another",
+          "uz": "migratsiya, ko'chish",
+          "collocations": [
+            "rural-urban migration",
+            "large-scale migration",
+            "economic migration"
+          ],
+          "example": "Rural-urban migration has left many villages with a shrinking and ageing population.",
+          "synonyms": [
+            "relocation",
+            "movement"
+          ]
+        },
+        {
+          "word": "demographic",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to the size and structure of a population, such as its age or birth rates",
+          "uz": "demografik (aholi tarkibiga oid)",
+          "collocations": [
+            "demographic change",
+            "a demographic shift",
+            "demographic trends"
+          ],
+          "example": "This demographic shift will place unprecedented pressure on health and social care services.",
+          "synonyms": [
+            "population-related"
+          ]
+        },
+        {
+          "word": "ageing population",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a population in which the proportion of older people is steadily increasing",
+          "uz": "qarib borayotgan aholi",
+          "collocations": [
+            "an ageing population",
+            "cope with an ageing population",
+            "the challenges of an ageing population"
+          ],
+          "example": "Japan is often cited as an example of a country struggling to cope with an ageing population.",
+          "synonyms": [
+            "greying population",
+            "older population"
+          ]
+        },
+        {
+          "word": "dependency ratio",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the number of people too young or too old to work compared with the number of working-age people",
+          "uz": "qaramlik koeffitsienti (ishlamaydiganlarning ishlaydiganlarga nisbati)",
+          "collocations": [
+            "a rising dependency ratio",
+            "the old-age dependency ratio",
+            "reduce the dependency ratio"
+          ],
+          "example": "As the dependency ratio rises, a shrinking workforce must support a growing number of retirees.",
+          "synonyms": [
+            "ratio of dependants to workers"
+          ]
+        },
+        {
+          "word": "longevity",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the fact of living for a long time",
+          "uz": "uzoq umr ko'rish",
+          "collocations": [
+            "increased longevity",
+            "human longevity",
+            "the secret of longevity"
+          ],
+          "example": "Greater longevity means that many people now spend two or three decades in retirement.",
+          "synonyms": [
+            "long life",
+            "lifespan"
+          ]
+        },
+        {
+          "word": "family planning",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the practice of controlling how many children a couple has and when, usually by contraception",
+          "uz": "oilani rejalashtirish",
+          "collocations": [
+            "access to family planning",
+            "family planning services",
+            "family planning programmes"
+          ],
+          "example": "Improved access to family planning has contributed to falling birth rates in many developing countries.",
+          "synonyms": [
+            "birth control",
+            "contraception"
+          ]
+        },
+        {
+          "word": "demographic time bomb",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a serious future problem caused by a population growing older, with too few young people to support it",
+          "uz": "demografik \"bomba\" (aholi qarishi bilan bog'liq kelajakdagi inqiroz)",
+          "collocations": [
+            "a looming demographic time bomb",
+            "defuse the demographic time bomb",
+            "face a demographic time bomb"
+          ],
+          "example": "Without reform, many pension systems face a demographic time bomb within the next few decades.",
+          "synonyms": [
+            "demographic crisis"
+          ]
+        },
+        {
+          "word": "replacement level",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the birth rate at which a population exactly replaces itself from one generation to the next",
+          "uz": "aholining o'z o'rnini to'ldirish darajasi (tug'ilish bo'yicha)",
+          "collocations": [
+            "below replacement level",
+            "fall below replacement level",
+            "replacement-level fertility"
+          ],
+          "example": "In many wealthy nations, fertility has fallen well below replacement level, so populations will shrink without immigration.",
+          "synonyms": [
+            "replacement rate"
+          ]
+        },
+        {
+          "word": "intergenerational",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to or happening between different generations of people",
+          "uz": "avlodlararo",
+          "collocations": [
+            "intergenerational fairness",
+            "intergenerational conflict",
+            "intergenerational support"
+          ],
+          "example": "Raising taxes on young workers to fund generous pensions raises serious questions of intergenerational fairness.",
+          "synonyms": [
+            "cross-generational",
+            "between generations"
+          ]
+        },
+        {
+          "word": "fiscally unsustainable",
+          "pos": "adjective phrase",
+          "stage": 3,
+          "definition": "too expensive for a government to keep paying for in the long term",
+          "uz": "moliyaviy jihatdan barqaror bo'lmagan (davlat byudjeti ko'tara olmaydigan)",
+          "collocations": [
+            "become fiscally unsustainable",
+            "fiscally unsustainable pension systems",
+            "prove fiscally unsustainable"
+          ],
+          "example": "Pension schemes funded by today's workers may become fiscally unsustainable as the ratio of workers to retirees falls.",
+          "synonyms": [
+            "financially unviable",
+            "unaffordable"
+          ]
+        },
+        {
+          "word": "infirm",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "physically weak or ill, especially because of old age",
+          "uz": "zaif, nimjon (keksalik tufayli)",
+          "collocations": [
+            "the elderly and infirm",
+            "old and infirm",
+            "frail and infirm"
+          ],
+          "example": "Residential care homes provide essential support for the elderly and infirm who can no longer live independently.",
+          "synonyms": [
+            "frail",
+            "feeble"
+          ]
+        },
+        {
+          "word": "depopulation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a large fall in the number of people living in an area",
+          "uz": "aholi sonining keskin kamayishi, aholisizlanish",
+          "collocations": [
+            "rural depopulation",
+            "the threat of depopulation",
+            "accelerate depopulation"
+          ],
+          "example": "Rural depopulation has left many villages in southern Europe almost deserted.",
+          "synonyms": [
+            "population decline",
+            "desertion"
+          ]
+        },
+        {
+          "word": "multigenerational household",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a home in which three or more generations of a family live together",
+          "uz": "bir necha avlod birga yashaydigan xonadon",
+          "collocations": [
+            "live in multigenerational households",
+            "the decline of multigenerational households",
+            "traditional multigenerational households"
+          ],
+          "example": "In Uzbekistan, multigenerational households remain common, so grandparents often help to raise their grandchildren.",
+          "synonyms": [
+            "extended family household",
+            "extended family"
+          ]
+        },
+        {
+          "word": "tax base",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the total amount of income, property and activity that a government is able to tax",
+          "uz": "soliq bazasi (soliq solinadigan daromad va faoliyat hajmi)",
+          "collocations": [
+            "a shrinking tax base",
+            "erode the tax base",
+            "broaden the tax base"
+          ],
+          "example": "An ageing population means a shrinking tax base at the very moment when spending on healthcare is rising.",
+          "synonyms": [
+            "revenue base",
+            "taxable base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "title": "Space & Exploration",
+      "titleUz": "Koinot va tadqiqotlar",
+      "category": "task2",
+      "words": [
+        {
+          "word": "satellite",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an object sent into space to travel around the Earth, used for communication or collecting information",
+          "uz": "sun'iy yo'ldosh",
+          "collocations": [
+            "communication satellites",
+            "launch a satellite",
+            "satellite navigation"
+          ],
+          "example": "Weather forecasting and mobile navigation both depend on satellites circling the Earth.",
+          "synonyms": [
+            "spacecraft",
+            "orbiter"
+          ]
+        },
+        {
+          "word": "orbit",
+          "pos": "noun / verb",
+          "stage": 1,
+          "definition": "the curved path of an object around a planet or star; to move along such a path",
+          "uz": "orbita; orbita bo'ylab aylanmoq",
+          "collocations": [
+            "in orbit",
+            "orbit the Earth",
+            "low Earth orbit"
+          ],
+          "example": "Thousands of pieces of old equipment now orbit the Earth at extremely high speeds.",
+          "synonyms": [
+            "circle",
+            "revolve around"
+          ]
+        },
+        {
+          "word": "astronaut",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who is trained to travel and work in space",
+          "uz": "kosmonavt, astronavt",
+          "collocations": [
+            "train as an astronaut",
+            "astronauts on board the space station",
+            "send astronauts to"
+          ],
+          "example": "Sending astronauts to Mars would cost far more than sending robotic missions.",
+          "synonyms": [
+            "cosmonaut",
+            "space traveller"
+          ]
+        },
+        {
+          "word": "launch",
+          "pos": "verb / noun",
+          "stage": 1,
+          "definition": "to send a rocket or spacecraft into the sky or into space; the act of doing this",
+          "uz": "(raketa) uchirmoq; uchirish",
+          "collocations": [
+            "launch a rocket",
+            "a successful launch",
+            "launch costs"
+          ],
+          "example": "Reusable rockets have greatly reduced launch costs over the past decade.",
+          "synonyms": [
+            "send up",
+            "lift-off"
+          ]
+        },
+        {
+          "word": "mission",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a journey into space that is planned to achieve a particular aim",
+          "uz": "(kosmik) missiya, parvoz",
+          "collocations": [
+            "a space mission",
+            "a crewed mission",
+            "a mission to Mars"
+          ],
+          "example": "A crewed mission to Mars would take several months in each direction.",
+          "synonyms": [
+            "expedition",
+            "voyage"
+          ]
+        },
+        {
+          "word": "colonise",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to send people to live permanently in a new place and take control of it",
+          "uz": "o'zlashtirib joylashmoq, mustamlakaga aylantirmoq",
+          "collocations": [
+            "colonise Mars",
+            "colonise other planets",
+            "attempts to colonise"
+          ],
+          "example": "Some scientists believe that humans may eventually need to colonise other planets to ensure the survival of our species.",
+          "synonyms": [
+            "settle",
+            "populate"
+          ]
+        },
+        {
+          "word": "outer space",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the area beyond the Earth's atmosphere where the planets and stars are",
+          "uz": "ochiq koinot, kosmik fazo",
+          "collocations": [
+            "travel into outer space",
+            "explore outer space",
+            "objects in outer space"
+          ],
+          "example": "Private companies are beginning to offer wealthy tourists short trips into outer space.",
+          "synonyms": [
+            "space",
+            "the cosmos"
+          ]
+        },
+        {
+          "word": "spin-off",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a useful product or benefit that develops unexpectedly from research into something else",
+          "uz": "qo'shimcha (yon) natija, kutilmagan foydali mahsulot",
+          "collocations": [
+            "technological spin-offs",
+            "commercial spin-offs",
+            "a spin-off from space research"
+          ],
+          "example": "Many everyday technologies, from water filters to medical imaging tools, have been described as spin-offs from space research.",
+          "synonyms": [
+            "by-product",
+            "offshoot"
+          ]
+        },
+        {
+          "word": "probe",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a spacecraft without people on board that is sent to collect information about space",
+          "uz": "kosmik zond (uchuvchisiz tadqiqot apparati)",
+          "collocations": [
+            "a space probe",
+            "send a probe to",
+            "robotic probes"
+          ],
+          "example": "Robotic probes have sent back detailed images of planets far beyond the reach of human astronauts.",
+          "synonyms": [
+            "uncrewed spacecraft",
+            "robotic explorer"
+          ]
+        },
+        {
+          "word": "space debris",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "old satellites, rocket parts and other waste objects left orbiting the Earth",
+          "uz": "kosmik chiqindilar",
+          "collocations": [
+            "the growing problem of space debris",
+            "remove space debris",
+            "collide with space debris"
+          ],
+          "example": "The growing quantity of space debris poses a serious risk to working satellites.",
+          "synonyms": [
+            "space junk",
+            "orbital debris"
+          ]
+        },
+        {
+          "word": "extraterrestrial",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "coming from or existing outside the planet Earth",
+          "uz": "Yerdan tashqaridagi, o'zga sayyoraviy",
+          "collocations": [
+            "extraterrestrial life",
+            "extraterrestrial intelligence",
+            "the search for extraterrestrial life"
+          ],
+          "example": "The discovery of even simple extraterrestrial life would transform our understanding of biology.",
+          "synonyms": [
+            "alien",
+            "otherworldly"
+          ]
+        },
+        {
+          "word": "habitable",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "suitable for people or other living things to live in",
+          "uz": "yashash uchun yaroqli",
+          "collocations": [
+            "habitable planets",
+            "potentially habitable",
+            "the habitable zone"
+          ],
+          "example": "Astronomers have identified a number of potentially habitable planets orbiting distant stars.",
+          "synonyms": [
+            "inhabitable",
+            "liveable"
+          ]
+        },
+        {
+          "word": "commercial spaceflight",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "space travel and rocket launches carried out by private companies for profit",
+          "uz": "tijorat kosmik parvozlari (xususiy kompaniyalar tomonidan)",
+          "collocations": [
+            "the rise of commercial spaceflight",
+            "regulate commercial spaceflight",
+            "commercial spaceflight companies"
+          ],
+          "example": "The rise of commercial spaceflight has made access to orbit cheaper than ever before.",
+          "synonyms": [
+            "private space travel",
+            "space tourism"
+          ]
+        },
+        {
+          "word": "venture",
+          "pos": "verb / noun",
+          "stage": 2,
+          "definition": "to go somewhere unknown or dangerous; a new project that involves risk",
+          "uz": "tavakkal qilib bormoq; tavakkalli loyiha",
+          "collocations": [
+            "venture into space",
+            "a costly venture",
+            "a risky venture"
+          ],
+          "example": "Venturing into deep space exposes astronauts to dangerous levels of radiation.",
+          "synonyms": [
+            "undertaking",
+            "enterprise"
+          ]
+        },
+        {
+          "word": "cosmos",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the universe, especially when seen as an ordered and complete system",
+          "uz": "koinot, olam",
+          "collocations": [
+            "our place in the cosmos",
+            "explore the cosmos",
+            "the origins of the cosmos"
+          ],
+          "example": "Space exploration helps humanity to understand its place in the cosmos.",
+          "synonyms": [
+            "universe",
+            "creation"
+          ]
+        },
+        {
+          "word": "frontier",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the limit of what is known or has been explored in a particular area",
+          "uz": "chegara, hali o'zlashtirilmagan soha",
+          "collocations": [
+            "the final frontier",
+            "push back the frontiers of",
+            "a new frontier"
+          ],
+          "example": "Space is often described as the final frontier of human exploration.",
+          "synonyms": [
+            "boundary",
+            "limit"
+          ]
+        },
+        {
+          "word": "astronomical",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "extremely large, especially when describing amounts of money",
+          "uz": "astronomik (aql bovar qilmas darajada katta)",
+          "collocations": [
+            "astronomical costs",
+            "astronomical sums",
+            "an astronomical price"
+          ],
+          "example": "Critics question whether the astronomical sums spent on lunar missions can ever be justified.",
+          "synonyms": [
+            "colossal",
+            "enormous"
+          ]
+        },
+        {
+          "word": "militarisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process of preparing something for military use or bringing weapons into it",
+          "uz": "harbiylashtirish",
+          "collocations": [
+            "the militarisation of space",
+            "prevent the militarisation of",
+            "growing militarisation"
+          ],
+          "example": "Many experts fear that the militarisation of space could lead to a dangerous new arms race.",
+          "synonyms": [
+            "weaponisation",
+            "arming"
+          ]
+        },
+        {
+          "word": "opportunity cost",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the value of the other things you lose when you choose to spend money or time on one thing",
+          "uz": "boy berilgan imkoniyat narxi (muqobil xarajat)",
+          "collocations": [
+            "the opportunity cost of",
+            "a high opportunity cost",
+            "weigh the opportunity cost"
+          ],
+          "example": "The opportunity cost of a Mars mission is enormous, since the same money could fund thousands of new schools.",
+          "synonyms": [
+            "trade-off",
+            "alternative cost"
+          ]
+        },
+        {
+          "word": "uncharted",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "not yet explored, mapped or experienced",
+          "uz": "o'rganilmagan, xaritaga tushirilmagan",
+          "collocations": [
+            "uncharted territory",
+            "uncharted regions of",
+            "uncharted waters"
+          ],
+          "example": "Deep-space missions take scientists into uncharted territory, where some unforeseen risks are inevitable.",
+          "synonyms": [
+            "unexplored",
+            "unknown"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-linking",
+      "title": "Linking & cohesion",
+      "titleUz": "Bog'lovchi vositalar va izchillik",
+      "category": "academic",
+      "words": [
+        {
+          "word": "consequently",
+          "pos": "linking adverb",
+          "stage": 1,
+          "definition": "introduces a result of what was said before; usually starts a new sentence and is followed by a comma",
+          "uz": "shuning uchun, natijada",
+          "collocations": [
+            "Consequently, + result clause",
+            "and consequently",
+            "has consequently + past participle"
+          ],
+          "example": "Housing in city centres has become unaffordable. Consequently, many young families are moving to the suburbs.",
+          "synonyms": [
+            "as a result",
+            "therefore"
+          ]
+        },
+        {
+          "word": "nevertheless",
+          "pos": "linking adverb",
+          "stage": 1,
+          "definition": "introduces a point that is still true despite what was just said; usually at the start of a sentence followed by a comma",
+          "uz": "shunga qaramay, baribir",
+          "collocations": [
+            "Nevertheless, + clause",
+            "but nevertheless",
+            "is nevertheless + adjective"
+          ],
+          "example": "Online courses are cheaper and more flexible. Nevertheless, many employers still value traditional degrees more highly.",
+          "synonyms": [
+            "nonetheless",
+            "even so"
+          ]
+        },
+        {
+          "word": "furthermore",
+          "pos": "linking adverb",
+          "stage": 1,
+          "definition": "adds a further point that supports the same argument; placed at the start of a sentence with a comma",
+          "uz": "bundan tashqari, qolaversa",
+          "collocations": [
+            "Furthermore, + clause",
+            "Furthermore, there is evidence that",
+            "Furthermore, it is worth noting that"
+          ],
+          "example": "Cycling reduces traffic congestion. Furthermore, it lowers air pollution in urban areas.",
+          "synonyms": [
+            "moreover",
+            "in addition"
+          ]
+        },
+        {
+          "word": "whereas",
+          "pos": "conjunction",
+          "stage": 1,
+          "definition": "contrasts two facts inside one sentence; it joins two full clauses, usually with a comma before it",
+          "uz": "holbuki, ... esa",
+          "collocations": [
+            "X, whereas Y",
+            "Whereas some people ..., others ...",
+            "whereas in the past"
+          ],
+          "example": "Older people often read printed newspapers, whereas younger generations rely mainly on social media for news.",
+          "synonyms": [
+            "while",
+            "whilst"
+          ]
+        },
+        {
+          "word": "in addition to",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "adds another point; it must be followed by a noun or an -ing form, not a full clause",
+          "uz": "...dan tashqari, ...ga qo'shimcha ravishda",
+          "collocations": [
+            "In addition to + -ing",
+            "in addition to this",
+            "in addition to the cost of"
+          ],
+          "example": "In addition to improving fitness, team sports help children to develop social skills.",
+          "synonyms": [
+            "as well as",
+            "besides"
+          ]
+        },
+        {
+          "word": "for instance",
+          "pos": "linking phrase",
+          "stage": 1,
+          "definition": "introduces an example; it can start a sentence with a comma or sit inside a sentence between commas",
+          "uz": "masalan",
+          "collocations": [
+            "For instance, + clause",
+            "..., for instance, ...",
+            "take, for instance, + noun"
+          ],
+          "example": "Some jobs are highly vulnerable to automation. For instance, many routine clerical tasks can now be done by software.",
+          "synonyms": [
+            "for example",
+            "to illustrate"
+          ]
+        },
+        {
+          "word": "in this respect",
+          "pos": "linking phrase",
+          "stage": 2,
+          "definition": "refers back to one particular aspect that has just been mentioned; often at the start of a sentence with a comma",
+          "uz": "bu jihatdan, shu ma'noda",
+          "collocations": [
+            "In this respect, + clause",
+            "in this respect alone",
+            "differ in this respect"
+          ],
+          "example": "Finland invests heavily in teacher training, and in this respect it offers a useful model for other countries.",
+          "synonyms": [
+            "in this regard",
+            "on this point"
+          ]
+        },
+        {
+          "word": "this trend",
+          "pos": "noun phrase (reference)",
+          "stage": 2,
+          "definition": "a summarising phrase that refers back to a pattern of change just described, so you do not repeat it",
+          "uz": "bu tendensiya (yuqorida aytilgan o'zgarish)",
+          "collocations": [
+            "This trend is likely to continue",
+            "reverse this trend",
+            "this trend can be explained by"
+          ],
+          "example": "More and more employees are choosing to work from home, and this trend is likely to continue.",
+          "synonyms": [
+            "this development",
+            "this pattern"
+          ]
+        },
+        {
+          "word": "such measures",
+          "pos": "noun phrase (reference)",
+          "stage": 2,
+          "definition": "refers back to actions or policies just described; 'such' is followed directly by a plural noun with no article",
+          "uz": "bunday choralar",
+          "collocations": [
+            "Such measures would + verb",
+            "the introduction of such measures",
+            "such measures alone"
+          ],
+          "example": "Taxes on sugary drinks and clearer food labels have been proposed. Such measures would encourage healthier choices without banning any products.",
+          "synonyms": [
+            "these steps",
+            "these policies"
+          ]
+        },
+        {
+          "word": "conversely",
+          "pos": "linking adverb",
+          "stage": 2,
+          "definition": "introduces a situation that is the opposite of the one just described; usually after a full stop or semicolon, followed by a comma",
+          "uz": "aksincha, teskari holatda",
+          "collocations": [
+            "; conversely, + clause",
+            "Conversely, + clause",
+            "and conversely"
+          ],
+          "example": "A strong economy raises tax revenue; conversely, a recession reduces the money available for public services.",
+          "synonyms": [
+            "on the other hand",
+            "in contrast"
+          ]
+        },
+        {
+          "word": "to this end",
+          "pos": "linking phrase",
+          "stage": 2,
+          "definition": "introduces an action taken in order to achieve the aim just mentioned; usually followed by a comma",
+          "uz": "shu maqsadda",
+          "collocations": [
+            "To this end, + clause",
+            "To this end, governments should",
+            "and, to this end,"
+          ],
+          "example": "The city aims to halve road deaths within a decade. To this end, it has lowered speed limits in residential areas.",
+          "synonyms": [
+            "with this aim",
+            "for this purpose"
+          ]
+        },
+        {
+          "word": "in turn",
+          "pos": "linking phrase",
+          "stage": 2,
+          "definition": "shows the next step in a chain of results; often used with 'which' or placed between commas",
+          "uz": "o'z navbatida",
+          "collocations": [
+            "which in turn + verb",
+            "this, in turn, + verb",
+            "in turn leads to"
+          ],
+          "example": "Better education leads to higher incomes, which in turn improve public health.",
+          "synonyms": [
+            "as a result",
+            "subsequently"
+          ]
+        },
+        {
+          "word": "notwithstanding",
+          "pos": "preposition",
+          "stage": 3,
+          "definition": "a formal word meaning 'despite'; it is followed by a noun phrase, or can come after the noun",
+          "uz": "...ga qaramay, ...ga qaramasdan",
+          "collocations": [
+            "notwithstanding the cost",
+            "these drawbacks notwithstanding",
+            "notwithstanding concerns about"
+          ],
+          "example": "Notwithstanding the high initial cost, solar panels can pay for themselves within several years.",
+          "synonyms": [
+            "despite",
+            "in spite of"
+          ]
+        },
+        {
+          "word": "by the same token",
+          "pos": "linking phrase",
+          "stage": 3,
+          "definition": "introduces a second point that follows from the same reasoning as the first; usually followed by a comma",
+          "uz": "xuddi shu mantiqqa ko'ra, shunga o'xshab",
+          "collocations": [
+            "By the same token, + clause",
+            "and, by the same token,",
+            "then, by the same token,"
+          ],
+          "example": "If parents take credit for their children's success, then, by the same token, they should share responsibility for their failures.",
+          "synonyms": [
+            "similarly",
+            "likewise"
+          ]
+        },
+        {
+          "word": "that is not to say",
+          "pos": "linking phrase",
+          "stage": 3,
+          "definition": "stops the reader from drawing too extreme a conclusion from your previous point; usually followed by a that-clause",
+          "uz": "bu ... degani emas",
+          "collocations": [
+            "That is not to say that + clause",
+            "That is not to say, however, that",
+            "That is not to say that ... is worthless"
+          ],
+          "example": "Online learning cannot fully replace the classroom. That is not to say that it has no place in modern education.",
+          "synonyms": [
+            "this does not mean that",
+            "this is not to suggest that"
+          ]
+        },
+        {
+          "word": "insofar as",
+          "pos": "conjunction",
+          "stage": 3,
+          "definition": "means 'to the extent that'; it is followed by a full clause and limits how far a statement is true",
+          "uz": "qanchalik ... bo'lsa, shunchalik; ...gan darajada",
+          "collocations": [
+            "insofar as + clause",
+            "only insofar as",
+            "except insofar as"
+          ],
+          "example": "Tourism benefits local communities only insofar as the profits remain in the region.",
+          "synonyms": [
+            "to the extent that",
+            "in that"
+          ]
+        },
+        {
+          "word": "hence",
+          "pos": "adverb",
+          "stage": 3,
+          "definition": "a formal word meaning 'for this reason'; it is often followed by a noun phrase without a verb",
+          "uz": "demak, shu sababli",
+          "collocations": [
+            "hence the need for",
+            "and hence",
+            "hence the popularity of"
+          ],
+          "example": "Fresh water is becoming scarce in many regions; hence the urgent need for more efficient irrigation.",
+          "synonyms": [
+            "therefore",
+            "thus"
+          ]
+        },
+        {
+          "word": "the latter",
+          "pos": "noun phrase (reference)",
+          "stage": 3,
+          "definition": "refers to the second of two things just mentioned; 'the former' refers to the first",
+          "uz": "keyingisi (aytilgan ikki narsadan ikkinchisi)",
+          "collocations": [
+            "the latter is",
+            "the latter group",
+            "the former ..., the latter ..."
+          ],
+          "example": "Governments can either build more roads or improve public transport; the latter is far more sustainable in the long term.",
+          "synonyms": [
+            "the second",
+            "the last-mentioned"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-hedging",
+      "title": "Hedging & stance",
+      "titleUz": "Ehtiyotkor ifoda va munosabat",
+      "category": "academic",
+      "words": [
+        {
+          "word": "tend to",
+          "pos": "verb phrase",
+          "stage": 1,
+          "definition": "followed by an infinitive, it says that something is usually true, which softens a generalisation",
+          "uz": "odatda ... qilmoq, ...ga moyil bo'lmoq",
+          "collocations": [
+            "tend to + verb",
+            "there tends to be",
+            "tend to be + adjective"
+          ],
+          "example": "Children who read regularly tend to perform better in all school subjects.",
+          "synonyms": [
+            "be inclined to",
+            "usually"
+          ]
+        },
+        {
+          "word": "arguably",
+          "pos": "adverb",
+          "stage": 1,
+          "definition": "presents your opinion as one that can be supported with reasons, while accepting that others may disagree; placed before the claim",
+          "uz": "ehtimol, aytish mumkinki",
+          "collocations": [
+            "arguably the most + adjective",
+            "is arguably",
+            "Arguably, + clause"
+          ],
+          "example": "Climate change is arguably the greatest challenge facing humanity today.",
+          "synonyms": [
+            "possibly",
+            "it may be argued"
+          ]
+        },
+        {
+          "word": "to a large extent",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "means 'mostly but not completely'; useful for stating how far you agree with a statement",
+          "uz": "katta darajada, ko'p jihatdan",
+          "collocations": [
+            "agree to a large extent",
+            "To a large extent, + clause",
+            "depend to a large extent on"
+          ],
+          "example": "I agree to a large extent that governments should pay for university education.",
+          "synonyms": [
+            "largely",
+            "to a great extent"
+          ]
+        },
+        {
+          "word": "likely to",
+          "pos": "adjective phrase",
+          "stage": 1,
+          "definition": "used after 'be' and followed by an infinitive to say that something will probably happen",
+          "uz": "... ehtimoli katta, ehtimol ... qiladi",
+          "collocations": [
+            "be likely to + verb",
+            "more likely to",
+            "highly likely to"
+          ],
+          "example": "Young people who cannot afford housing are more likely to delay starting a family.",
+          "synonyms": [
+            "expected to",
+            "liable to"
+          ]
+        },
+        {
+          "word": "generally speaking",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "introduces a broad statement that is true in most cases; placed at the start of a sentence with a comma",
+          "uz": "umuman olganda",
+          "collocations": [
+            "Generally speaking, + clause",
+            "Generally speaking, people who",
+            "generally speaking, this is true"
+          ],
+          "example": "Generally speaking, people in rural areas have less access to specialist healthcare.",
+          "synonyms": [
+            "on the whole",
+            "in general"
+          ]
+        },
+        {
+          "word": "in many cases",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "limits a claim so that it does not sound true of every situation; often at the start with a comma",
+          "uz": "ko'p hollarda",
+          "collocations": [
+            "In many cases, + clause",
+            "this is true in many cases",
+            "in many cases, though not all"
+          ],
+          "example": "In many cases, unpaid internships benefit employers far more than the students themselves.",
+          "synonyms": [
+            "often",
+            "frequently"
+          ]
+        },
+        {
+          "word": "it could be argued that",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "introduces a view cautiously, often one you do not fully share; it is followed by a full clause",
+          "uz": "... deb ta'kidlash mumkin",
+          "collocations": [
+            "It could be argued that + clause",
+            "it could be argued that ..., but",
+            "While it could be argued that ..., "
+          ],
+          "example": "It could be argued that banning cars from city centres would harm local businesses.",
+          "synonyms": [
+            "one might argue that",
+            "some would say that"
+          ]
+        },
+        {
+          "word": "admittedly",
+          "pos": "adverb",
+          "stage": 2,
+          "definition": "admits a point that weakens your own argument before you reply to it; usually followed by a comma and later by 'but' or 'however'",
+          "uz": "tan olish kerakki",
+          "collocations": [
+            "Admittedly, ... but ...",
+            "Admittedly, + clause",
+            "is admittedly + adjective"
+          ],
+          "example": "Admittedly, electric cars are still expensive to buy, but their running costs are considerably lower.",
+          "synonyms": [
+            "granted",
+            "it is true that"
+          ]
+        },
+        {
+          "word": "appear to",
+          "pos": "verb phrase",
+          "stage": 2,
+          "definition": "followed by an infinitive, it presents a claim as based on evidence rather than certain fact",
+          "uz": "...ga o'xshaydi, ... ko'rinadi",
+          "collocations": [
+            "appear to + verb",
+            "appear to have + past participle",
+            "would appear to"
+          ],
+          "example": "Stricter speed limits appear to have reduced the number of serious road accidents in several cities.",
+          "synonyms": [
+            "seem to",
+            "look as if"
+          ]
+        },
+        {
+          "word": "in all likelihood",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "means 'very probably'; it can start a sentence or sit between commas after the auxiliary verb",
+          "uz": "katta ehtimol bilan",
+          "collocations": [
+            "In all likelihood, + clause",
+            "will, in all likelihood, + verb",
+            "in all likelihood continue to"
+          ],
+          "example": "Without stricter regulation, the number of online scams will, in all likelihood, continue to rise.",
+          "synonyms": [
+            "very probably",
+            "most likely"
+          ]
+        },
+        {
+          "word": "a degree of",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "means 'some, but not complete'; followed by an uncountable noun to avoid an absolute claim",
+          "uz": "ma'lum darajada, qaysidir darajada",
+          "collocations": [
+            "there is a degree of truth in",
+            "a degree of risk",
+            "a degree of uncertainty"
+          ],
+          "example": "There is a degree of truth in the claim that social media isolates teenagers, but it can also connect them.",
+          "synonyms": [
+            "some",
+            "a measure of"
+          ]
+        },
+        {
+          "word": "from my perspective",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "states your personal position in a formal way; usually at the start of a sentence with a comma",
+          "uz": "mening nuqtai nazarimdan",
+          "collocations": [
+            "From my perspective, + clause",
+            "from my perspective, the main benefit",
+            "viewed from my perspective"
+          ],
+          "example": "From my perspective, the advantages of studying abroad are far greater than the difficulties.",
+          "synonyms": [
+            "in my view",
+            "from my standpoint"
+          ]
+        },
+        {
+          "word": "it is conceivable that",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "says that something is possible to imagine, though not certain; followed by a full clause, often about the future",
+          "uz": "... bo'lishi ehtimoldan xoli emas",
+          "collocations": [
+            "It is conceivable that + clause",
+            "Although it is conceivable that",
+            "it is conceivable that ... could"
+          ],
+          "example": "It is conceivable that driverless cars will one day make private car ownership unnecessary.",
+          "synonyms": [
+            "it is possible that",
+            "it may well be that"
+          ]
+        },
+        {
+          "word": "ostensibly",
+          "pos": "adverb",
+          "stage": 3,
+          "definition": "means 'according to what is claimed', suggesting the real reason may be different; often before 'to' or a past participle",
+          "uz": "go'yoki, tashqaridan qaraganda",
+          "collocations": [
+            "ostensibly to + verb",
+            "ostensibly designed to",
+            "ostensibly in order to"
+          ],
+          "example": "The tax was introduced ostensibly to protect public health, although critics saw it mainly as a way of raising revenue.",
+          "synonyms": [
+            "supposedly",
+            "apparently"
+          ]
+        },
+        {
+          "word": "with some justification",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "shows that you think a claim is partly reasonable; usually placed between commas after a reporting verb",
+          "uz": "ma'lum asos bilan, qisman haqli ravishda",
+          "collocations": [
+            "claim, with some justification, that",
+            "argue, with some justification, that",
+            "criticised, with some justification, for"
+          ],
+          "example": "Environmental groups claim, with some justification, that airlines have done too little to cut emissions.",
+          "synonyms": [
+            "with good reason",
+            "quite rightly"
+          ]
+        },
+        {
+          "word": "it would be simplistic to",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "rejects an explanation that is too simple; followed by a verb such as 'assume', 'suggest' or 'blame'",
+          "uz": "... deb hisoblash haddan tashqari soddalik bo'lardi",
+          "collocations": [
+            "It would be simplistic to assume that",
+            "it would be simplistic to suggest that",
+            "it would be simplistic to blame"
+          ],
+          "example": "It would be simplistic to blame rising obesity solely on fast-food advertising.",
+          "synonyms": [
+            "it is an oversimplification to",
+            "it would be naive to"
+          ]
+        },
+        {
+          "word": "to all intents and purposes",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "means 'in effect', even if not officially or completely; usually placed between commas",
+          "uz": "amalda, aslida",
+          "collocations": [
+            "To all intents and purposes, + clause",
+            "is, to all intents and purposes,",
+            "have, to all intents and purposes, disappeared"
+          ],
+          "example": "In many rural areas, public bus services have, to all intents and purposes, disappeared.",
+          "synonyms": [
+            "in effect",
+            "virtually"
+          ]
+        },
+        {
+          "word": "it remains to be seen whether",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "shows that the result of something is still uncertain; followed by a clause about the future",
+          "uz": "... yoki yo'qligini hali vaqt ko'rsatadi",
+          "collocations": [
+            "It remains to be seen whether + clause",
+            "it remains to be seen whether this will",
+            "it remains to be seen whether such policies"
+          ],
+          "example": "It remains to be seen whether these new regulations will have any real effect on online behaviour.",
+          "synonyms": [
+            "it is not yet clear whether",
+            "time will tell whether"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-cause",
+      "title": "Cause & effect",
+      "titleUz": "Sabab va oqibat",
+      "category": "academic",
+      "words": [
+        {
+          "word": "lead to",
+          "pos": "verb phrase",
+          "stage": 1,
+          "definition": "to cause a result; followed by a noun or -ing form (past form 'led to')",
+          "uz": "olib kelmoq, sabab bo'lmoq",
+          "collocations": [
+            "lead to an increase in",
+            "can lead to",
+            "inevitably lead to"
+          ],
+          "example": "Spending long hours on screens can lead to poor sleep and difficulty concentrating.",
+          "synonyms": [
+            "result in",
+            "cause"
+          ]
+        },
+        {
+          "word": "result in",
+          "pos": "verb phrase",
+          "stage": 1,
+          "definition": "to cause a particular outcome; the cause is the subject and the effect follows 'in' (compare 'result from', where the order is reversed)",
+          "uz": "...ga olib kelmoq, ... bilan yakunlanmoq",
+          "collocations": [
+            "result in a decline in",
+            "could result in",
+            "result in job losses"
+          ],
+          "example": "Greater automation in factories could result in large-scale job losses.",
+          "synonyms": [
+            "bring about",
+            "produce"
+          ]
+        },
+        {
+          "word": "due to",
+          "pos": "preposition",
+          "stage": 1,
+          "definition": "means 'because of'; it is followed by a noun phrase, not a full clause (use 'due to the fact that' before a clause)",
+          "uz": "... tufayli, ... sababli",
+          "collocations": [
+            "due to the fact that",
+            "largely due to",
+            "due to a lack of"
+          ],
+          "example": "Many small shops have closed due to competition from online retailers.",
+          "synonyms": [
+            "because of",
+            "owing to"
+          ]
+        },
+        {
+          "word": "contribute to",
+          "pos": "verb phrase",
+          "stage": 1,
+          "definition": "to be one of several causes of something; followed by a noun or -ing form",
+          "uz": "...ga hissa qo'shmoq, ... sabablaridan biri bo'lmoq",
+          "collocations": [
+            "can contribute to",
+            "factors contributing to",
+            "contribute to the rise in"
+          ],
+          "example": "Poor diet and a lack of exercise both contribute to heart disease.",
+          "synonyms": [
+            "play a part in",
+            "add to"
+          ]
+        },
+        {
+          "word": "a major factor",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "one of the most important causes or influences; usually followed by 'in' or 'behind' and a noun",
+          "uz": "asosiy omil (sabab)",
+          "collocations": [
+            "a major factor in",
+            "is a major factor behind",
+            "a major factor contributing to"
+          ],
+          "example": "Rising rents are a major factor in the growing number of homeless people.",
+          "synonyms": [
+            "a key cause",
+            "a significant influence"
+          ]
+        },
+        {
+          "word": "give rise to",
+          "pos": "verb phrase",
+          "stage": 2,
+          "definition": "a formal way to say 'cause', often for problems, feelings or debates; followed by a noun",
+          "uz": "yuzaga keltirmoq, keltirib chiqarmoq",
+          "collocations": [
+            "give rise to concerns",
+            "has given rise to",
+            "may give rise to"
+          ],
+          "example": "The rapid growth of social media has given rise to serious concerns about privacy.",
+          "synonyms": [
+            "generate",
+            "cause"
+          ]
+        },
+        {
+          "word": "stem from",
+          "pos": "verb phrase",
+          "stage": 2,
+          "definition": "to be the result of something; the effect is the subject ('X stems from Y') and it is not used in the passive",
+          "uz": "...dan kelib chiqmoq",
+          "collocations": [
+            "stem from a lack of",
+            "largely stem from",
+            "problems stemming from"
+          ],
+          "example": "Many of the difficulties facing rural schools stem from a shortage of qualified teachers.",
+          "synonyms": [
+            "arise from",
+            "originate in"
+          ]
+        },
+        {
+          "word": "attributable to",
+          "pos": "adjective phrase",
+          "stage": 2,
+          "definition": "used after 'be' to name the cause: 'X is attributable to Y', where Y is a noun or -ing form; often with 'largely' or 'partly'",
+          "uz": "... sababli yuzaga kelgan, ...ga bog'liq",
+          "collocations": [
+            "be largely attributable to",
+            "be directly attributable to",
+            "deaths attributable to"
+          ],
+          "example": "Much of the rise in childhood obesity is attributable to diets high in sugar and processed food.",
+          "synonyms": [
+            "caused by",
+            "the result of"
+          ]
+        },
+        {
+          "word": "trigger",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to cause something, usually negative, to start suddenly; it takes a direct object or is used in the passive",
+          "uz": "qo'zg'atmoq, boshlab yubormoq",
+          "collocations": [
+            "trigger a crisis",
+            "trigger widespread protests",
+            "be triggered by"
+          ],
+          "example": "A sharp rise in fuel prices can trigger a wider increase in the cost of living.",
+          "synonyms": [
+            "spark",
+            "set off"
+          ]
+        },
+        {
+          "word": "knock-on effect",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "an indirect result that one event has on another; usually 'have a knock-on effect on'",
+          "uz": "zanjirli (bilvosita) ta'sir",
+          "collocations": [
+            "have a knock-on effect on",
+            "a significant knock-on effect",
+            "knock-on effects for"
+          ],
+          "example": "The closure of a large factory has a knock-on effect on local shops and services.",
+          "synonyms": [
+            "ripple effect",
+            "chain reaction"
+          ]
+        },
+        {
+          "word": "fuel",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make a feeling, trend or demand grow stronger; often used in the passive ('be fuelled by')",
+          "uz": "kuchaytirmoq, avj oldirmoq",
+          "collocations": [
+            "fuel demand for",
+            "fuel concerns about",
+            "be fuelled by"
+          ],
+          "example": "Low interest rates have fuelled demand for housing, pushing prices even higher.",
+          "synonyms": [
+            "drive",
+            "intensify"
+          ]
+        },
+        {
+          "word": "conducive to",
+          "pos": "adjective phrase",
+          "stage": 3,
+          "definition": "used after 'be' or after a noun to say that a situation helps something good to happen; followed by a noun or -ing form",
+          "uz": "...ga qulay sharoit yaratadigan, ...ga yordam beradigan",
+          "collocations": [
+            "be conducive to learning",
+            "an environment conducive to",
+            "hardly conducive to"
+          ],
+          "example": "Overcrowded classrooms are hardly conducive to effective learning.",
+          "synonyms": [
+            "favourable to",
+            "helpful for"
+          ]
+        },
+        {
+          "word": "engender",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "a formal verb meaning to cause a feeling or situation to develop; takes a direct object",
+          "uz": "(his-tuyg'u, vaziyatni) uyg'otmoq, vujudga keltirmoq",
+          "collocations": [
+            "engender trust",
+            "engender a sense of",
+            "engender resentment"
+          ],
+          "example": "Policies that are seen as unfair are more likely to engender resentment than cooperation.",
+          "synonyms": [
+            "generate",
+            "breed"
+          ]
+        },
+        {
+          "word": "vicious circle",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which one problem causes another, which then makes the first problem worse",
+          "uz": "berk aylana (bir-birini kuchaytiruvchi muammolar zanjiri)",
+          "collocations": [
+            "trapped in a vicious circle",
+            "break the vicious circle",
+            "create a vicious circle of"
+          ],
+          "example": "Poverty and poor education often form a vicious circle in which each problem reinforces the other.",
+          "synonyms": [
+            "downward spiral",
+            "cycle of decline"
+          ]
+        },
+        {
+          "word": "catalyst for",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "something that causes an important change or makes it happen faster; usually 'act as / be a catalyst for' + noun",
+          "uz": "... uchun turtki (katalizator)",
+          "collocations": [
+            "act as a catalyst for",
+            "a catalyst for change",
+            "serve as a catalyst for"
+          ],
+          "example": "The financial crisis acted as a catalyst for stricter banking regulation.",
+          "synonyms": [
+            "stimulus",
+            "spur"
+          ]
+        },
+        {
+          "word": "underlie",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to be the real, often hidden, cause of something; frequently used as 'underlying' before a noun",
+          "uz": "asosida yotmoq",
+          "collocations": [
+            "underlie the problem",
+            "the factors underlying",
+            "underlying causes"
+          ],
+          "example": "Economic insecurity is one of the factors underlying the rise in anxiety among young adults.",
+          "synonyms": [
+            "lie behind",
+            "be at the root of"
+          ]
+        },
+        {
+          "word": "in the wake of",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "means 'after and as a result of', usually an important or negative event; followed by a noun",
+          "uz": "... ortidan, ... oqibatida",
+          "collocations": [
+            "in the wake of the crisis",
+            "in the wake of the pandemic",
+            "introduced in the wake of"
+          ],
+          "example": "Many governments tightened building regulations in the wake of a series of deadly fires.",
+          "synonyms": [
+            "following",
+            "as a consequence of"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-argument",
+      "title": "Argument & opinion",
+      "titleUz": "Dalil va fikr bildirish",
+      "category": "academic",
+      "words": [
+        {
+          "word": "opponent",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who disagrees with an idea or policy and argues against it; usually 'opponents of' + noun",
+          "uz": "muxolif, qarshi chiquvchi",
+          "collocations": [
+            "opponents of",
+            "opponents argue that",
+            "fierce opponents"
+          ],
+          "example": "Opponents of the plan claim that it would destroy valuable farmland.",
+          "synonyms": [
+            "critic",
+            "objector"
+          ]
+        },
+        {
+          "word": "advocate",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to publicly support an idea or policy; it takes a direct object or an -ing form (no preposition in British English)",
+          "uz": "qo'llab-quvvatlamoq, yoqlamoq",
+          "collocations": [
+            "advocate the use of",
+            "strongly advocate",
+            "advocate introducing"
+          ],
+          "example": "Many health experts advocate introducing a tax on sugary drinks.",
+          "synonyms": [
+            "support",
+            "champion"
+          ]
+        },
+        {
+          "word": "in favour of",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "supporting an idea or choice; followed by a noun or -ing form",
+          "uz": "...ni yoqlab, ... tarafdori",
+          "collocations": [
+            "be in favour of",
+            "arguments in favour of",
+            "strongly in favour of"
+          ],
+          "example": "There are strong arguments in favour of making public transport free for students.",
+          "synonyms": [
+            "supportive of",
+            "for"
+          ]
+        },
+        {
+          "word": "valid point",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a reasonable and logical argument that deserves to be taken seriously",
+          "uz": "asosli fikr (dalil)",
+          "collocations": [
+            "make a valid point",
+            "raise a valid point",
+            "a perfectly valid point"
+          ],
+          "example": "Critics make a valid point when they say that exams reward memory rather than understanding.",
+          "synonyms": [
+            "a fair point",
+            "a reasonable argument"
+          ]
+        },
+        {
+          "word": "drawback",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a disadvantage or problem that makes something less attractive",
+          "uz": "kamchilik, salbiy tomon",
+          "collocations": [
+            "a major drawback",
+            "the main drawback of",
+            "despite its drawbacks"
+          ],
+          "example": "The main drawback of working from home is the lack of contact with colleagues.",
+          "synonyms": [
+            "disadvantage",
+            "downside"
+          ]
+        },
+        {
+          "word": "convinced that",
+          "pos": "adjective phrase",
+          "stage": 1,
+          "definition": "used after 'be' to say you are completely sure of something; followed by a that-clause",
+          "uz": "...ga amin, ...ga ishonch hosil qilgan",
+          "collocations": [
+            "I am convinced that",
+            "be firmly convinced that",
+            "remain convinced that"
+          ],
+          "example": "I am convinced that learning a foreign language early in life brings lasting benefits.",
+          "synonyms": [
+            "certain that",
+            "persuaded that"
+          ]
+        },
+        {
+          "word": "proponent",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a person who supports and argues for an idea or policy; usually 'proponents of' + noun or -ing",
+          "uz": "tarafdor, himoyachi",
+          "collocations": [
+            "proponents of",
+            "proponents argue that",
+            "leading proponents of"
+          ],
+          "example": "Proponents of nuclear power argue that it provides reliable, low-carbon electricity.",
+          "synonyms": [
+            "supporter",
+            "advocate"
+          ]
+        },
+        {
+          "word": "contend",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to state an opinion firmly in an argument; followed by a that-clause",
+          "uz": "da'vo qilmoq, qat'iy ta'kidlamoq",
+          "collocations": [
+            "contend that",
+            "some economists contend that",
+            "critics contend that"
+          ],
+          "example": "Some economists contend that raising the minimum wage reduces the number of jobs for young people.",
+          "synonyms": [
+            "maintain",
+            "assert"
+          ]
+        },
+        {
+          "word": "it is widely held that",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "an impersonal way to report a common belief, often before you challenge it; followed by a full clause",
+          "uz": "... deb keng tarqalgan fikr mavjud",
+          "collocations": [
+            "It is widely held that + clause",
+            "Although it is widely held that",
+            "it is widely held that ..., but"
+          ],
+          "example": "It is widely held that a university degree guarantees a well-paid job, but this is no longer always the case.",
+          "synonyms": [
+            "it is commonly believed that",
+            "many people believe that"
+          ]
+        },
+        {
+          "word": "outweigh",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to be greater or more important than something else; often 'the benefits outweigh the costs' (not used in continuous forms)",
+          "uz": "...dan ustun bo'lmoq, ...dan ortiq bo'lmoq",
+          "collocations": [
+            "far outweigh",
+            "the benefits outweigh the costs",
+            "outweigh the drawbacks"
+          ],
+          "example": "In my opinion, the benefits of international tourism far outweigh its negative effects.",
+          "synonyms": [
+            "exceed",
+            "override"
+          ]
+        },
+        {
+          "word": "a compelling case",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a very strong and convincing argument; usually 'there is / make a compelling case for (or against)' + noun or -ing",
+          "uz": "ishonarli dalil, kuchli asos",
+          "collocations": [
+            "make a compelling case for",
+            "there is a compelling case for",
+            "a compelling case against"
+          ],
+          "example": "There is a compelling case for investing more public money in preventive healthcare.",
+          "synonyms": [
+            "a convincing argument",
+            "a strong case"
+          ]
+        },
+        {
+          "word": "refute",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to prove with evidence that a claim or argument is wrong; takes a direct object",
+          "uz": "(dalil bilan) rad etmoq",
+          "collocations": [
+            "refute the claim that",
+            "refute an argument",
+            "be difficult to refute"
+          ],
+          "example": "Recent surveys refute the claim that young people have no interest in politics.",
+          "synonyms": [
+            "disprove",
+            "rebut"
+          ]
+        },
+        {
+          "word": "untenable",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "impossible to defend against criticism; used of positions, arguments or situations",
+          "uz": "asossiz, himoya qilib bo'lmaydigan",
+          "collocations": [
+            "an untenable position",
+            "become untenable",
+            "increasingly untenable"
+          ],
+          "example": "The view that climate change is simply a natural cycle has become increasingly untenable.",
+          "synonyms": [
+            "indefensible",
+            "unsustainable"
+          ]
+        },
+        {
+          "word": "cogent",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "clear, logical and convincing; used of arguments, reasons and explanations",
+          "uz": "puxta, mantiqan ishonarli",
+          "collocations": [
+            "a cogent argument",
+            "cogent reasons",
+            "present a cogent case for"
+          ],
+          "example": "Supporters of a four-day working week have put forward a cogent argument based on productivity.",
+          "synonyms": [
+            "convincing",
+            "persuasive"
+          ]
+        },
+        {
+          "word": "it stands to reason",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "says that a conclusion is logical and obvious; usually followed by a that-clause",
+          "uz": "mantiqan olganda, ... ekanligi tabiiy",
+          "collocations": [
+            "It stands to reason that + clause",
+            "so it stands to reason that",
+            "It stands to reason, then, that"
+          ],
+          "example": "If cities become more expensive, it stands to reason that fewer young people will be able to live in them.",
+          "synonyms": [
+            "it is logical that",
+            "it follows that"
+          ]
+        },
+        {
+          "word": "concede",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to admit, often unwillingly, that an opposing point is true; usually followed by a that-clause",
+          "uz": "tan olmoq (qarshi tomon fikrini)",
+          "collocations": [
+            "concede that",
+            "must concede that",
+            "readily concede"
+          ],
+          "example": "Even critics of home schooling concede that it can work well for some children.",
+          "synonyms": [
+            "acknowledge",
+            "admit"
+          ]
+        },
+        {
+          "word": "predicated on",
+          "pos": "adjective phrase",
+          "stage": 3,
+          "definition": "used after 'be' to say that an argument or policy is based on a particular assumption; followed by a noun",
+          "uz": "...ga asoslangan (taxminga tayangan)",
+          "collocations": [
+            "be predicated on the assumption that",
+            "predicated on the belief that",
+            "largely predicated on"
+          ],
+          "example": "The policy is predicated on the assumption that people will change their habits if prices rise.",
+          "synonyms": [
+            "based on",
+            "founded on"
+          ]
+        },
+        {
+          "word": "lend weight to",
+          "pos": "verb phrase",
+          "stage": 3,
+          "definition": "to make an argument, claim or theory seem more likely to be true; followed by a noun",
+          "uz": "(fikrga) qo'shimcha asos bermoq, kuchaytirmoq",
+          "collocations": [
+            "lend weight to the argument that",
+            "lend weight to the view that",
+            "lend weight to claims"
+          ],
+          "example": "Recent research lends weight to the argument that bilingualism benefits cognitive development.",
+          "synonyms": [
+            "support",
+            "strengthen"
+          ]
+        }
+      ]
+    }
+  ]
+}

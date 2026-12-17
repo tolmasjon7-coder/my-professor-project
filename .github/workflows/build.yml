@@ -24,6 +24,7 @@ jobs:
           channel: stable
           flutter-version: ${{ env.FLUTTER_VERSION }}
           cache: true
+      - run: python3 tool/validate_content.py --all
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test

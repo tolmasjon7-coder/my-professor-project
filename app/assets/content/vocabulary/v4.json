@@ -1,0 +1,2307 @@
+{
+  "topics": [
+    {
+      "id": "t1-trends",
+      "title": "Task 1: Describing change",
+      "titleUz": "1-topshiriq: o'zgarishni tasvirlash",
+      "category": "task1",
+      "words": [
+        {
+          "word": "rise",
+          "pos": "verb / noun",
+          "stage": 1,
+          "definition": "to go up in number, amount or level; intransitive ('prices rose', never 'were risen'), unlike 'raise', which needs an object",
+          "uz": "ko'tarilmoq, oshmoq (o'timsiz fe'l); o'sish",
+          "collocations": [
+            "rise sharply",
+            "rise from 20% to 35%",
+            "rise steadily over the period",
+            "a sharp rise in"
+          ],
+          "example": "The number of international students rose from 12,000 in 2005 to 31,000 in 2015, a rise of over 150%.",
+          "synonyms": [
+            "increase",
+            "climb"
+          ]
+        },
+        {
+          "word": "decline",
+          "pos": "verb / noun",
+          "stage": 1,
+          "definition": "to become smaller or lower; as a noun, a fall in amount or level (the verb is intransitive: 'sales declined', not 'were declined')",
+          "uz": "kamaymoq, pasaymoq; pasayish",
+          "collocations": [
+            "decline steadily",
+            "decline by 15%",
+            "a gradual decline in",
+            "be in decline"
+          ],
+          "example": "Coal's share of electricity generation declined from 40% to just 12% between 1990 and 2020.",
+          "synonyms": [
+            "decrease",
+            "fall"
+          ]
+        },
+        {
+          "word": "fluctuate",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to go up and down repeatedly without a clear overall direction; intransitive",
+          "uz": "goh oshib, goh kamayib turmoq; tebranib turmoq",
+          "collocations": [
+            "fluctuate between 40 and 60",
+            "fluctuate around 5%",
+            "fluctuate considerably",
+            "fluctuating figures"
+          ],
+          "example": "Monthly visitor numbers fluctuated between 2,000 and 3,500 throughout the first half of the year.",
+          "synonyms": [
+            "vary",
+            "oscillate"
+          ]
+        },
+        {
+          "word": "peak",
+          "pos": "verb / noun",
+          "stage": 1,
+          "definition": "to reach the highest point before falling; as a noun, that highest point (the verb is intransitive: 'peaked at', not 'was peaked')",
+          "uz": "eng yuqori nuqtaga chiqmoq; cho'qqi",
+          "collocations": [
+            "peak at 75%",
+            "peak in 2010",
+            "reach a peak of",
+            "after peaking at"
+          ],
+          "example": "Car sales peaked at 2.4 million in 2007 and then fell sharply during the financial crisis.",
+          "synonyms": [
+            "reach a high",
+            "top out"
+          ]
+        },
+        {
+          "word": "level off",
+          "pos": "phrasal verb",
+          "stage": 1,
+          "definition": "to stop rising or falling and stay at about the same level; intransitive",
+          "uz": "(o'sish yoki pasayishdan keyin) bir darajada to'xtab qolmoq",
+          "collocations": [
+            "level off at around 30%",
+            "begin to level off",
+            "level off after 2015",
+            "levelled off in the final years"
+          ],
+          "example": "After a decade of rapid growth, the population levelled off at around 8 million in the late 1990s.",
+          "synonyms": [
+            "level out",
+            "even out"
+          ]
+        },
+        {
+          "word": "downward trend",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a general movement towards lower figures over a period of time",
+          "uz": "pasayish tendensiyasi",
+          "collocations": [
+            "follow a downward trend",
+            "a clear downward trend",
+            "reverse the downward trend",
+            "a long-term downward trend in"
+          ],
+          "example": "Fertility rates in all five countries followed a downward trend between 1960 and 2010.",
+          "synonyms": [
+            "a falling trend",
+            "a general decrease"
+          ]
+        },
+        {
+          "word": "surge",
+          "pos": "verb / noun",
+          "stage": 2,
+          "definition": "to increase suddenly and by a large amount; as a noun, such an increase (the verb is intransitive)",
+          "uz": "keskin va to'satdan oshmoq; keskin o'sish",
+          "collocations": [
+            "surge to a record high",
+            "surge by 40%",
+            "a surge in demand for",
+            "a sudden surge in"
+          ],
+          "example": "Online sales surged from $70 million to $105 million in a single year, reaching a record high in 2020.",
+          "synonyms": [
+            "soar",
+            "jump"
+          ]
+        },
+        {
+          "word": "plummet",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to fall very quickly and by a large amount; intransitive ('profits plummeted', never 'were plummeted')",
+          "uz": "keskin tushib ketmoq, qulab tushmoq",
+          "collocations": [
+            "plummet to a low of",
+            "plummet by 60%",
+            "plummet from 80% to 25%",
+            "prices plummeted"
+          ],
+          "example": "The number of tourists plummeted from 4.2 million to just 900,000 in 2020.",
+          "synonyms": [
+            "plunge",
+            "drop sharply"
+          ]
+        },
+        {
+          "word": "plateau",
+          "pos": "verb / noun",
+          "stage": 2,
+          "definition": "to stay at the same level after a period of growth; as a noun, a period when a figure stays stable (the verb is intransitive)",
+          "uz": "(o'sishdan keyin) o'zgarmay qolmoq; barqaror davr",
+          "collocations": [
+            "plateau at around 60%",
+            "reach a plateau",
+            "plateau for several years",
+            "remain on a plateau"
+          ],
+          "example": "Smartphone ownership rose rapidly until 2016 and then plateaued at approximately 85%.",
+          "synonyms": [
+            "flatten out",
+            "remain stable"
+          ]
+        },
+        {
+          "word": "rebound",
+          "pos": "verb / noun",
+          "stage": 2,
+          "definition": "to rise again after a fall; as a noun, a recovery towards an earlier level (the verb is intransitive)",
+          "uz": "(pasayishdan so'ng) qayta ko'tarilmoq, tiklanmoq; tiklanish",
+          "collocations": [
+            "rebound strongly",
+            "rebound to pre-2020 levels",
+            "a sharp rebound in",
+            "rebound from a low of"
+          ],
+          "example": "Air passenger numbers rebounded to 3.8 million in 2022, almost reaching their pre-pandemic level.",
+          "synonyms": [
+            "recover",
+            "bounce back"
+          ]
+        },
+        {
+          "word": "dip",
+          "pos": "verb / noun",
+          "stage": 2,
+          "definition": "to fall slightly, usually only for a short time; as a noun, such a small temporary fall (the verb is intransitive)",
+          "uz": "biroz (vaqtincha) tushmoq; qisqa pasayish",
+          "collocations": [
+            "dip slightly",
+            "dip below 10%",
+            "a brief dip in",
+            "a slight dip in 2012"
+          ],
+          "example": "Unemployment dipped to 4.1% in 2018 before climbing back to 5% the following year.",
+          "synonyms": [
+            "drop",
+            "decrease slightly"
+          ]
+        },
+        {
+          "word": "stabilise",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to stop changing and stay at a steady level; used intransitively in Task 1 ('prices stabilised')",
+          "uz": "barqarorlashmoq",
+          "collocations": [
+            "stabilise at around 20%",
+            "begin to stabilise",
+            "stabilise after 2010",
+            "finally stabilised"
+          ],
+          "example": "After several years of volatility, the price of wheat stabilised at roughly $250 per tonne.",
+          "synonyms": [
+            "steady",
+            "settle"
+          ]
+        },
+        {
+          "word": "bottom out",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "to reach the lowest point of a fall and stop falling, usually just before a recovery; intransitive",
+          "uz": "eng past nuqtaga yetib, pasayishdan to'xtamoq",
+          "collocations": [
+            "bottom out at 2%",
+            "bottom out in 2009",
+            "appear to have bottomed out",
+            "bottom out before recovering"
+          ],
+          "example": "House prices bottomed out at an average of $152,000 in 2009 and recovered steadily thereafter.",
+          "synonyms": [
+            "hit a low",
+            "reach a trough"
+          ]
+        },
+        {
+          "word": "taper off",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "to decrease gradually until it almost stops; often used for growth that slowly loses speed",
+          "uz": "asta-sekin kamayib, so'nib bormoq",
+          "collocations": [
+            "taper off gradually",
+            "begin to taper off",
+            "growth tapered off",
+            "taper off towards the end of the period"
+          ],
+          "example": "Growth in mobile subscriptions was rapid until 2012 but tapered off as the market became saturated.",
+          "synonyms": [
+            "dwindle",
+            "ease off"
+          ]
+        },
+        {
+          "word": "edge up",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "to increase very slowly and by small amounts; intransitive",
+          "uz": "oz-ozdan, sekin-asta oshmoq",
+          "collocations": [
+            "edge up to 3.5%",
+            "edge up slightly",
+            "continue to edge up",
+            "edge up year on year"
+          ],
+          "example": "The average retirement age edged up from 62.1 to 63.4 over the twenty-year period.",
+          "synonyms": [
+            "creep up",
+            "inch up"
+          ]
+        },
+        {
+          "word": "slump",
+          "pos": "verb / noun",
+          "stage": 3,
+          "definition": "to fall suddenly and heavily, often staying low for some time; as a noun, such a fall",
+          "uz": "keskin tushib ketmoq; keskin va uzoq pasayish",
+          "collocations": [
+            "slump to a low of",
+            "slump by a third",
+            "a slump in sales",
+            "suffer a slump"
+          ],
+          "example": "Exports slumped by almost a third in 2009, falling to $1.1 trillion.",
+          "synonyms": [
+            "collapse",
+            "plunge"
+          ]
+        },
+        {
+          "word": "spike",
+          "pos": "noun / verb",
+          "stage": 3,
+          "definition": "a sudden, sharp and short-lived rise that quickly falls back; as a verb, to rise in this way",
+          "uz": "qisqa muddatli keskin sakrash; keskin sakramoq",
+          "collocations": [
+            "a sharp spike in",
+            "spike briefly to",
+            "a one-off spike",
+            "spike in 2008"
+          ],
+          "example": "There was a sharp spike in electricity demand at 6 p.m., when consumption briefly reached 42 gigawatts.",
+          "synonyms": [
+            "sudden jump",
+            "upsurge"
+          ]
+        },
+        {
+          "word": "reversal",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a change of direction so that a trend starts moving the opposite way",
+          "uz": "(tendensiyaning) teskari tomonga burilishi",
+          "collocations": [
+            "a reversal of this trend",
+            "a sharp reversal",
+            "mark a reversal in",
+            "a complete reversal"
+          ],
+          "example": "The final decade saw a reversal of this trend, with the rural population increasing for the first time since 1950.",
+          "synonyms": [
+            "turnaround",
+            "U-turn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-degree",
+      "title": "Task 1: Degree & speed",
+      "titleUz": "1-topshiriq: o'zgarish darajasi va tezligi",
+      "category": "task1",
+      "words": [
+        {
+          "word": "sharply",
+          "pos": "adverb",
+          "stage": 1,
+          "definition": "suddenly and by a large amount",
+          "uz": "keskin",
+          "collocations": [
+            "rise sharply",
+            "fall sharply",
+            "increase sharply in",
+            "drop sharply to"
+          ],
+          "example": "The price of oil fell sharply from $110 to $50 per barrel between mid-2014 and early 2015.",
+          "synonyms": [
+            "abruptly",
+            "rapidly"
+          ]
+        },
+        {
+          "word": "steadily",
+          "pos": "adverb",
+          "stage": 1,
+          "definition": "at a regular, even rate over a period of time, without sudden changes",
+          "uz": "bir maromda, barqaror tarzda",
+          "collocations": [
+            "rise steadily",
+            "decline steadily",
+            "grow steadily over the period",
+            "increase slowly but steadily"
+          ],
+          "example": "The proportion of households with internet access grew steadily from 45% in 2003 to 89% in 2018.",
+          "synonyms": [
+            "consistently",
+            "at a constant rate"
+          ]
+        },
+        {
+          "word": "slightly",
+          "pos": "adverb",
+          "stage": 1,
+          "definition": "by a small amount",
+          "uz": "biroz, ozgina",
+          "collocations": [
+            "rise slightly",
+            "slightly higher than",
+            "fall slightly to",
+            "only slightly"
+          ],
+          "example": "Average temperatures in July were slightly higher than in August, at 24°C and 23.5°C respectively.",
+          "synonyms": [
+            "a little",
+            "fractionally"
+          ]
+        },
+        {
+          "word": "significantly",
+          "pos": "adverb",
+          "stage": 1,
+          "definition": "by an amount large enough to be important or easy to notice",
+          "uz": "sezilarli darajada, ancha",
+          "collocations": [
+            "increase significantly",
+            "significantly higher than",
+            "fall significantly",
+            "differ significantly"
+          ],
+          "example": "Spending on healthcare increased significantly, almost doubling from $2.1 billion to $4 billion.",
+          "synonyms": [
+            "markedly",
+            "noticeably"
+          ]
+        },
+        {
+          "word": "gradually",
+          "pos": "adverb",
+          "stage": 1,
+          "definition": "slowly and in small stages over a long period",
+          "uz": "asta-sekin",
+          "collocations": [
+            "decline gradually",
+            "rise gradually",
+            "gradually increase to",
+            "gradually level off"
+          ],
+          "example": "The share of workers in agriculture gradually decreased from 30% to 18% over the fifty years.",
+          "synonyms": [
+            "progressively",
+            "slowly"
+          ]
+        },
+        {
+          "word": "dramatic",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "very large, sudden and noticeable (used to describe a change)",
+          "uz": "keskin, juda katta (o'zgarish)",
+          "collocations": [
+            "a dramatic increase in",
+            "a dramatic fall",
+            "the most dramatic change",
+            "rise dramatically"
+          ],
+          "example": "The chart shows a dramatic increase in solar power capacity, from 5 to 140 gigawatts.",
+          "synonyms": [
+            "sharp",
+            "striking"
+          ]
+        },
+        {
+          "word": "marginally",
+          "pos": "adverb",
+          "stage": 2,
+          "definition": "by a very small, almost unimportant amount",
+          "uz": "juda oz, arzimas darajada",
+          "collocations": [
+            "marginally higher than",
+            "rise marginally",
+            "fall marginally to",
+            "only marginally"
+          ],
+          "example": "Male participation was marginally higher than female participation, at 51% compared with 49%.",
+          "synonyms": [
+            "fractionally",
+            "slightly"
+          ]
+        },
+        {
+          "word": "considerably",
+          "pos": "adverb",
+          "stage": 2,
+          "definition": "by a large amount; much",
+          "uz": "ancha, sezilarli darajada",
+          "collocations": [
+            "considerably higher than",
+            "increase considerably",
+            "vary considerably",
+            "considerably fewer"
+          ],
+          "example": "Rents in the capital were considerably higher than in other cities, averaging €1,450 a month.",
+          "synonyms": [
+            "markedly",
+            "a great deal"
+          ]
+        },
+        {
+          "word": "substantially",
+          "pos": "adverb",
+          "stage": 2,
+          "definition": "by a large amount that makes a real difference",
+          "uz": "salmoqli darajada, katta miqdorda",
+          "collocations": [
+            "increase substantially",
+            "substantially lower than",
+            "fall substantially",
+            "a substantial rise in"
+          ],
+          "example": "Water consumption per person fell substantially after meters were introduced, from 180 to 125 litres a day.",
+          "synonyms": [
+            "greatly",
+            "to a large extent"
+          ]
+        },
+        {
+          "word": "steeply",
+          "pos": "adverb",
+          "stage": 2,
+          "definition": "very quickly and by a large amount, so that the line on the graph looks steep",
+          "uz": "tik, keskin (grafikdagi tik chiziq kabi)",
+          "collocations": [
+            "rise steeply",
+            "fall steeply",
+            "climb steeply after",
+            "a steep decline in"
+          ],
+          "example": "After 2015, sales of electric cars climbed steeply, reaching 1.2 million by 2020.",
+          "synonyms": [
+            "rapidly",
+            "abruptly"
+          ]
+        },
+        {
+          "word": "modest",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "fairly small; not large or dramatic (used for increases, falls and figures)",
+          "uz": "uncha katta bo'lmagan, kichikroq",
+          "collocations": [
+            "a modest increase in",
+            "a modest rise of 3%",
+            "modest growth",
+            "a more modest gain"
+          ],
+          "example": "Germany recorded only a modest rise of 2% in tourist arrivals, compared with 15% in Spain.",
+          "synonyms": [
+            "moderate",
+            "small"
+          ]
+        },
+        {
+          "word": "accelerate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to happen or increase at a faster rate; intransitive in Task 1 ('growth accelerated')",
+          "uz": "tezlashmoq",
+          "collocations": [
+            "growth accelerated",
+            "accelerate sharply after",
+            "begin to accelerate",
+            "an accelerating rise in"
+          ],
+          "example": "The rate of urbanisation accelerated after 1990, with the urban population growing by 3% a year.",
+          "synonyms": [
+            "speed up",
+            "quicken"
+          ]
+        },
+        {
+          "word": "negligible",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "so small that it is not important and can almost be ignored",
+          "uz": "arzimas, e'tiborga olmasa ham bo'ladigan",
+          "collocations": [
+            "a negligible change",
+            "negligible growth",
+            "remain negligible",
+            "a negligible proportion of"
+          ],
+          "example": "Nuclear power made a negligible contribution to the total until 1975, at less than 1%.",
+          "synonyms": [
+            "insignificant",
+            "minimal"
+          ]
+        },
+        {
+          "word": "precipitous",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "very sudden and steep, especially of a fall",
+          "uz": "o'ta keskin va to'satdan (tushish)",
+          "collocations": [
+            "a precipitous fall in",
+            "a precipitous drop",
+            "fall precipitously",
+            "a precipitous decline"
+          ],
+          "example": "The final year saw a precipitous drop in cinema attendance, from 170 million to just 44 million.",
+          "synonyms": [
+            "abrupt",
+            "steep"
+          ]
+        },
+        {
+          "word": "exponential",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "increasing faster and faster, so that the curve becomes steeper over time",
+          "uz": "tobora tezlashib boruvchi (o'sish), eksponensial",
+          "collocations": [
+            "exponential growth",
+            "grow exponentially",
+            "an exponential increase in",
+            "a near-exponential rise"
+          ],
+          "example": "Global data storage showed exponential growth, doubling roughly every two years from 2010 onwards.",
+          "synonyms": [
+            "accelerating",
+            "explosive"
+          ]
+        },
+        {
+          "word": "incremental",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "increasing by small amounts, one step at a time",
+          "uz": "bosqichma-bosqich, oz-ozdan oshib boruvchi",
+          "collocations": [
+            "incremental growth",
+            "incremental increases",
+            "incremental gains",
+            "a series of incremental rises"
+          ],
+          "example": "The minimum wage saw a series of incremental rises, from £6.31 in 2013 to £8.21 in 2019.",
+          "synonyms": [
+            "gradual",
+            "step-by-step"
+          ]
+        },
+        {
+          "word": "appreciably",
+          "pos": "adverb",
+          "stage": 3,
+          "definition": "by an amount large enough to be noticed or measured",
+          "uz": "sezilarli, ko'zga tashlanadigan darajada",
+          "collocations": [
+            "appreciably higher",
+            "not change appreciably",
+            "rise appreciably",
+            "appreciably lower than"
+          ],
+          "example": "Despite the new policy, the proportion of cyclists did not change appreciably, remaining at around 6%.",
+          "synonyms": [
+            "noticeably",
+            "markedly"
+          ]
+        },
+        {
+          "word": "decelerate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to keep growing but at a slower rate; intransitive ('growth decelerated')",
+          "uz": "sekinlashmoq (o'sish sur'ati pasaymoq)",
+          "collocations": [
+            "growth decelerated",
+            "decelerate sharply",
+            "decelerate markedly after",
+            "a decelerating rate of"
+          ],
+          "example": "Population growth decelerated from 2.5% a year in the 1970s to just 0.8% by 2010.",
+          "synonyms": [
+            "slow down",
+            "slacken"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-comparison",
+      "title": "Task 1: Comparing data",
+      "titleUz": "1-topshiriq: ma'lumotlarni taqqoslash",
+      "category": "task1",
+      "words": [
+        {
+          "word": "fewer than",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "a smaller number than; use with plural countable nouns ('fewer cars'), and 'less than' with uncountable nouns ('less water')",
+          "uz": "...dan kamroq (sanaladigan otlar bilan)",
+          "collocations": [
+            "fewer than 1,000",
+            "far fewer than",
+            "slightly fewer than",
+            "fewer than half"
+          ],
+          "example": "Fewer than 1,000 people visited the museum in January, compared with 4,500 in July.",
+          "synonyms": [
+            "not as many as",
+            "a smaller number than"
+          ]
+        },
+        {
+          "word": "by contrast",
+          "pos": "linking phrase",
+          "stage": 1,
+          "definition": "used at the start of a sentence to introduce a figure or trend that is very different from the one just mentioned",
+          "uz": "bundan farqli o'laroq, aksincha",
+          "collocations": [
+            "By contrast, the figure for",
+            "by contrast with",
+            "X, by contrast, fell"
+          ],
+          "example": "Bus use in the capital almost doubled over the decade. By contrast, the number of bus passengers in other cities fell by 15%.",
+          "synonyms": [
+            "in contrast",
+            "on the other hand"
+          ]
+        },
+        {
+          "word": "compared with",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "used when you measure one figure against another to show how they differ",
+          "uz": "...ga nisbatan, ...ga qaraganda",
+          "collocations": [
+            "compared with 2010",
+            "45%, compared with 30% in",
+            "when compared with",
+            "relatively low compared with"
+          ],
+          "example": "Women made up 62% of university graduates in 2020, compared with only 38% in 1980.",
+          "synonyms": [
+            "compared to",
+            "in comparison with"
+          ]
+        },
+        {
+          "word": "twice as many",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "double the number of something; follow it with 'as', and use 'twice as much' with uncountable nouns",
+          "uz": "ikki baravar ko'p",
+          "collocations": [
+            "twice as many X as Y",
+            "almost twice as many",
+            "more than twice as many",
+            "twice as many as in 2000"
+          ],
+          "example": "Almost twice as many students enrolled in science courses as in arts courses, at 4,800 and 2,500 respectively.",
+          "synonyms": [
+            "double the number of",
+            "two times as many"
+          ]
+        },
+        {
+          "word": "the highest proportion",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the largest share or percentage of a whole, compared with the other groups",
+          "uz": "eng katta ulush",
+          "collocations": [
+            "the highest proportion of",
+            "by far the highest proportion",
+            "have the highest proportion",
+            "record the highest proportion"
+          ],
+          "example": "Italy had the highest proportion of residents aged over 65, at 23%.",
+          "synonyms": [
+            "the largest share",
+            "the greatest percentage"
+          ]
+        },
+        {
+          "word": "similarly",
+          "pos": "adverb (linking)",
+          "stage": 1,
+          "definition": "in the same way; used to show that a second figure followed the same pattern",
+          "uz": "xuddi shunday, shunga o'xshab",
+          "collocations": [
+            "Similarly, the number of",
+            "Similarly, the figure for",
+            "a similarly sharp fall"
+          ],
+          "example": "Sales of laptops fell by 8% in 2022. Similarly, demand for tablets dropped by 6%.",
+          "synonyms": [
+            "likewise",
+            "in the same way"
+          ]
+        },
+        {
+          "word": "outnumber",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to be greater in number than another group; transitive, with no 'than' ('women outnumbered men')",
+          "uz": "son jihatdan ...dan ko'p bo'lmoq",
+          "collocations": [
+            "outnumber X by two to one",
+            "be outnumbered by",
+            "consistently outnumber",
+            "far outnumber"
+          ],
+          "example": "Female students outnumbered male students by roughly three to two in every year shown.",
+          "synonyms": [
+            "exceed in number",
+            "be more numerous than"
+          ]
+        },
+        {
+          "word": "respectively",
+          "pos": "adverb",
+          "stage": 2,
+          "definition": "in the same order as the things you have just mentioned",
+          "uz": "mos ravishda",
+          "collocations": [
+            "at 40% and 25% respectively",
+            "rose to 12 and 18 million respectively",
+            "accounted for 30% and 45% respectively"
+          ],
+          "example": "France and Germany received 89 million and 39 million international visitors respectively in 2019.",
+          "synonyms": [
+            "in that order",
+            "correspondingly"
+          ]
+        },
+        {
+          "word": "exceed",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to be greater than a particular number or amount; transitive, with no 'than' after it",
+          "uz": "...dan oshib ketmoq, ortiq bo'lmoq",
+          "collocations": [
+            "exceed X for the first time",
+            "exceed 50%",
+            "far exceed",
+            "slightly exceed"
+          ],
+          "example": "In 2015, renewable output exceeded coal output for the first time, at 32% compared with 30%.",
+          "synonyms": [
+            "surpass",
+            "be greater than"
+          ]
+        },
+        {
+          "word": "lag behind",
+          "pos": "phrasal verb",
+          "stage": 2,
+          "definition": "to have lower figures or develop more slowly than another group",
+          "uz": "orqada qolmoq",
+          "collocations": [
+            "lag behind X",
+            "continue to lag behind",
+            "lag behind by 10 percentage points",
+            "lagged behind throughout"
+          ],
+          "example": "Rural areas lagged behind cities in broadband access, with 61% of homes connected compared with 92%.",
+          "synonyms": [
+            "trail",
+            "fall behind"
+          ]
+        },
+        {
+          "word": "overtake",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to rise above another figure that was previously higher, so that the lines on the graph cross",
+          "uz": "quvib o'tmoq, o'zib ketmoq",
+          "collocations": [
+            "overtake X as the most popular",
+            "be overtaken by",
+            "overtake X in 2012",
+            "overtaking X"
+          ],
+          "example": "By 2012, smartphones had overtaken laptops as the most common device for going online.",
+          "synonyms": [
+            "surpass",
+            "outstrip"
+          ]
+        },
+        {
+          "word": "the gap between",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the difference between two figures or groups",
+          "uz": "... o'rtasidagi farq (tafovut)",
+          "collocations": [
+            "the gap between X and Y widened",
+            "the gap between X and Y narrowed",
+            "close the gap between",
+            "the gap between men and women"
+          ],
+          "example": "The gap between male and female earnings narrowed from 27% in 1997 to 15% in 2022.",
+          "synonyms": [
+            "the difference between",
+            "the disparity between"
+          ]
+        },
+        {
+          "word": "dwarf",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to be so much larger than something else that the other seems very small",
+          "uz": "(kattaligi bilan) boshqasini juda kichik qilib ko'rsatmoq",
+          "collocations": [
+            "dwarf all other categories",
+            "be dwarfed by",
+            "dwarf the figure for",
+            "completely dwarfed"
+          ],
+          "example": "Spending on housing, at $1,200 a month, dwarfed all other categories of household expenditure.",
+          "synonyms": [
+            "overshadow",
+            "eclipse"
+          ]
+        },
+        {
+          "word": "on a par with",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "at the same level as something else",
+          "uz": "... bilan teng darajada",
+          "collocations": [
+            "on a par with X",
+            "roughly on a par with",
+            "broadly on a par with",
+            "remain on a par with"
+          ],
+          "example": "By 2020, female employment in the sector was roughly on a par with male employment, at around 48%.",
+          "synonyms": [
+            "equal to",
+            "level with"
+          ]
+        },
+        {
+          "word": "converge",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "(of two or more lines or figures) to move closer together until they meet or become similar; intransitive",
+          "uz": "bir-biriga yaqinlashmoq, bir nuqtada uchrashmoq",
+          "collocations": [
+            "converge at around 40%",
+            "gradually converge",
+            "the two lines converge in",
+            "converging trends"
+          ],
+          "example": "The literacy rates of boys and girls gradually converged, reaching 96% and 95% by 2015.",
+          "synonyms": [
+            "come together",
+            "draw level"
+          ]
+        },
+        {
+          "word": "diverge",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "(of two or more lines or figures) to move further apart and become increasingly different; intransitive",
+          "uz": "bir-biridan uzoqlashmoq, ajralib ketmoq",
+          "collocations": [
+            "diverge sharply after",
+            "begin to diverge",
+            "diverge markedly",
+            "diverging trends"
+          ],
+          "example": "The two countries' birth rates were similar in 1980 but diverged sharply over the next three decades.",
+          "synonyms": [
+            "separate",
+            "move apart"
+          ]
+        },
+        {
+          "word": "the reverse was true",
+          "pos": "clause",
+          "stage": 3,
+          "definition": "used to say that a second group showed the opposite pattern to the one just described",
+          "uz": "buning aksi kuzatildi (teskari holat bo'ldi)",
+          "collocations": [
+            "the reverse was true for",
+            "the reverse was true in",
+            "but the reverse was true",
+            "whereas the reverse was true"
+          ],
+          "example": "Car ownership rose steadily in rural areas, but the reverse was true in the capital, where it fell by 12%.",
+          "synonyms": [
+            "the opposite was the case",
+            "the converse applied"
+          ]
+        },
+        {
+          "word": "mirror",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to follow almost exactly the same pattern as another trend",
+          "uz": "xuddi shunday o'zgarmoq, aynan takrorlamoq",
+          "collocations": [
+            "closely mirror",
+            "mirror the trend in",
+            "be mirrored by",
+            "largely mirror"
+          ],
+          "example": "Sales of e-books closely mirrored those of tablets, with both peaking in 2014.",
+          "synonyms": [
+            "parallel",
+            "reflect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-proportion",
+      "title": "Task 1: Proportions & approximation",
+      "titleUz": "1-topshiriq: ulushlar va taxminiy raqamlar",
+      "category": "task1",
+      "words": [
+        {
+          "word": "approximately",
+          "pos": "adverb",
+          "stage": 1,
+          "definition": "close to a particular figure but not exactly it",
+          "uz": "taxminan",
+          "collocations": [
+            "approximately 40%",
+            "approximately half of",
+            "approximately two million",
+            "at approximately"
+          ],
+          "example": "Approximately 60% of the respondents said they used public transport at least once a week.",
+          "synonyms": [
+            "roughly",
+            "about"
+          ]
+        },
+        {
+          "word": "just under",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "a little less than a particular figure",
+          "uz": "...dan sal kamroq",
+          "collocations": [
+            "just under half",
+            "just under 30%",
+            "fall to just under",
+            "just under a quarter of"
+          ],
+          "example": "Just under half of all households, 48%, owned a pet in 2021.",
+          "synonyms": [
+            "slightly less than",
+            "almost"
+          ]
+        },
+        {
+          "word": "a third",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "one of three equal parts of something, about 33%",
+          "uz": "uchdan bir (qism)",
+          "collocations": [
+            "a third of",
+            "roughly a third",
+            "just over a third",
+            "fall by a third"
+          ],
+          "example": "Roughly a third of the budget, 34%, was spent on staff salaries.",
+          "synonyms": [
+            "one-third",
+            "one in three"
+          ]
+        },
+        {
+          "word": "account for",
+          "pos": "phrasal verb",
+          "stage": 1,
+          "definition": "to form a particular part or percentage of a total; use it in the active ('accounted for 40%', not 'was accounted for')",
+          "uz": "(umumiy miqdorning) ... qismini tashkil qilmoq",
+          "collocations": [
+            "account for 40% of",
+            "together account for",
+            "account for the largest share",
+            "account for just under half"
+          ],
+          "example": "Cars accounted for 72% of all journeys to work, while buses carried only 9% of commuters.",
+          "synonyms": [
+            "represent",
+            "form"
+          ]
+        },
+        {
+          "word": "percentage",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an amount expressed as a part of 100; use 'percentage' as a noun ('the percentage of') and 'per cent' or '%' after a number",
+          "uz": "foiz ulushi, foiz miqdori",
+          "collocations": [
+            "the percentage of",
+            "a higher percentage of",
+            "the percentage rose to",
+            "by five percentage points"
+          ],
+          "example": "The percentage of adults who smoked fell from 28% to 14% between 1990 and 2020.",
+          "synonyms": [
+            "proportion",
+            "share"
+          ]
+        },
+        {
+          "word": "the majority",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "more than half of a group",
+          "uz": "ko'pchilik, aksariyat",
+          "collocations": [
+            "the majority of",
+            "the majority of respondents",
+            "the majority of the population",
+            "the majority were"
+          ],
+          "example": "The majority of visitors, 58%, came from within the country.",
+          "synonyms": [
+            "most",
+            "more than half"
+          ]
+        },
+        {
+          "word": "the vast majority",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "almost all of a group, usually well over 80%",
+          "uz": "mutlaq ko'pchilik, deyarli hammasi",
+          "collocations": [
+            "the vast majority of",
+            "account for the vast majority",
+            "the vast majority of households",
+            "the vast majority (over 90%)"
+          ],
+          "example": "The vast majority of households, 94%, owned at least one mobile phone.",
+          "synonyms": [
+            "almost all",
+            "the overwhelming majority"
+          ]
+        },
+        {
+          "word": "constitute",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to form a particular part or amount of a whole (formal)",
+          "uz": "tashkil etmoq",
+          "collocations": [
+            "constitute 25% of",
+            "constitute the largest share",
+            "constitute just over half",
+            "together constitute"
+          ],
+          "example": "Students aged over 25 constituted just over a fifth of the total intake in 2020.",
+          "synonyms": [
+            "form",
+            "represent"
+          ]
+        },
+        {
+          "word": "make up",
+          "pos": "phrasal verb",
+          "stage": 2,
+          "definition": "to form a particular part or percentage of a total",
+          "uz": "tashkil qilmoq",
+          "collocations": [
+            "make up 30% of",
+            "together make up",
+            "make up the remainder",
+            "make up the bulk of"
+          ],
+          "example": "Wind and solar power generated 120 terawatt hours, making up nearly 20% of the total.",
+          "synonyms": [
+            "account for",
+            "form"
+          ]
+        },
+        {
+          "word": "a small minority",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a small part of a group, much less than half",
+          "uz": "kichik bir qism, ozchilik",
+          "collocations": [
+            "only a small minority of",
+            "a small minority of respondents",
+            "remain a small minority",
+            "a small minority (under 5%)"
+          ],
+          "example": "Only a small minority of employees, around 4%, cycled to work.",
+          "synonyms": [
+            "a small proportion",
+            "a handful"
+          ]
+        },
+        {
+          "word": "well over",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "much more than a particular number or amount",
+          "uz": "...dan ancha ko'p",
+          "collocations": [
+            "well over half",
+            "well over 1 million",
+            "rise to well over",
+            "well over twice"
+          ],
+          "example": "Well over half of the electricity, 68%, was generated from fossil fuels.",
+          "synonyms": [
+            "considerably more than",
+            "far more than"
+          ]
+        },
+        {
+          "word": "one in five",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "20% of a group, expressed as one out of every five; useful for varying percentages",
+          "uz": "har beshtadan biri",
+          "collocations": [
+            "one in five adults",
+            "roughly one in five",
+            "almost one in five",
+            "one in five households"
+          ],
+          "example": "In 2018, roughly one in five adults, 21%, reported doing no exercise at all.",
+          "synonyms": [
+            "a fifth",
+            "20%"
+          ]
+        },
+        {
+          "word": "a fraction of",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "a very small part or amount of something, often compared with a much larger figure",
+          "uz": "juda kichik qismi",
+          "collocations": [
+            "only a fraction of",
+            "a fraction of the figure for",
+            "a fraction of the total",
+            "just a fraction of"
+          ],
+          "example": "Spending on public libraries was only a fraction of the figure for sports facilities, at $2 million compared with $45 million.",
+          "synonyms": [
+            "a tiny proportion of",
+            "a small part of"
+          ]
+        },
+        {
+          "word": "comprise",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to consist of particular parts, or to form a part of a whole; never 'comprise of'",
+          "uz": "iborat bo'lmoq; tashkil etmoq",
+          "collocations": [
+            "comprise 60% of",
+            "comprise three age groups",
+            "comprise the largest share",
+            "comprise just over 40% of"
+          ],
+          "example": "People over 65 comprised just over a quarter of the town's population in 2021, up from 16% in 1991.",
+          "synonyms": [
+            "consist of",
+            "make up"
+          ]
+        },
+        {
+          "word": "the lion's share",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the largest part of something, much bigger than any other part",
+          "uz": "eng katta (asosiy) ulush",
+          "collocations": [
+            "the lion's share of",
+            "take the lion's share",
+            "account for the lion's share",
+            "receive the lion's share"
+          ],
+          "example": "The capital attracted the lion's share of foreign investment, at 41% of the national total.",
+          "synonyms": [
+            "the bulk",
+            "the largest share"
+          ]
+        },
+        {
+          "word": "a mere",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "only; used before a figure to stress how small it is",
+          "uz": "atigi, bor-yo'g'i",
+          "collocations": [
+            "a mere 3%",
+            "a mere 200 units",
+            "fall to a mere",
+            "a mere one in ten"
+          ],
+          "example": "Rail freight accounted for a mere 9% of goods transported, compared with 76% by road.",
+          "synonyms": [
+            "only",
+            "just"
+          ]
+        },
+        {
+          "word": "the remainder",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the part that is left after the other parts have been mentioned",
+          "uz": "qolgan qismi",
+          "collocations": [
+            "the remainder of",
+            "with the remainder",
+            "the remainder came from",
+            "the remainder (12%)"
+          ],
+          "example": "Coal and gas supplied 70% of the country's energy, with the remainder coming from nuclear and renewable sources.",
+          "synonyms": [
+            "the rest",
+            "the balance"
+          ]
+        },
+        {
+          "word": "in the region of",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "approximately; used before a number",
+          "uz": "taxminan, ... atrofida",
+          "collocations": [
+            "in the region of 20%",
+            "in the region of 3 million",
+            "remain in the region of",
+            "somewhere in the region of"
+          ],
+          "example": "Annual sales remained in the region of 50,000 units throughout the 1990s.",
+          "synonyms": [
+            "around",
+            "roughly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-process",
+      "title": "Task 1: Processes & cycles",
+      "titleUz": "1-topshiriq: jarayonlar va sikllar",
+      "category": "task1",
+      "words": [
+        {
+          "word": "begin with",
+          "pos": "verb phrase",
+          "stage": 1,
+          "definition": "used to state the first step of a process ('The process begins with...')",
+          "uz": "... bilan boshlanmoq",
+          "collocations": [
+            "the process begins with",
+            "begin with the collection of",
+            "begins with the harvesting of"
+          ],
+          "example": "The process begins with the collection of used glass bottles from recycling bins.",
+          "synonyms": [
+            "start with",
+            "commence with"
+          ]
+        },
+        {
+          "word": "is collected",
+          "pos": "passive verb phrase",
+          "stage": 1,
+          "definition": "is gathered together from one or more places; the passive keeps the material as the subject",
+          "uz": "yig'iladi, to'planadi",
+          "collocations": [
+            "is collected from",
+            "is collected in a tank",
+            "is collected by lorry",
+            "rainwater is collected"
+          ],
+          "example": "Rainwater is collected from the roof and stored in an underground tank.",
+          "synonyms": [
+            "is gathered",
+            "is picked up"
+          ]
+        },
+        {
+          "word": "is heated",
+          "pos": "passive verb phrase",
+          "stage": 1,
+          "definition": "is made hot or hotter as one stage of a process",
+          "uz": "isitiladi, qizdiriladi",
+          "collocations": [
+            "is heated to 1,500°C",
+            "is heated in a furnace",
+            "is heated until it melts",
+            "milk is heated"
+          ],
+          "example": "The crushed glass is heated to around 1,500°C until it melts into a liquid.",
+          "synonyms": [
+            "is warmed",
+            "is brought to a high temperature"
+          ]
+        },
+        {
+          "word": "is transported",
+          "pos": "passive verb phrase",
+          "stage": 1,
+          "definition": "is moved from one place to another, usually by vehicle, conveyor belt or pipe",
+          "uz": "tashiladi, olib boriladi",
+          "collocations": [
+            "is transported to",
+            "is transported by lorry",
+            "is transported by pipeline",
+            "is transported to the factory"
+          ],
+          "example": "The harvested sugar cane is transported by truck to a processing plant.",
+          "synonyms": [
+            "is carried",
+            "is delivered"
+          ]
+        },
+        {
+          "word": "once",
+          "pos": "conjunction",
+          "stage": 1,
+          "definition": "as soon as; after something has happened ('Once the clay is shaped, ...')",
+          "uz": "... bo'lgach, ... bilanoq",
+          "collocations": [
+            "once dried",
+            "once the mixture has cooled",
+            "once this stage is complete",
+            "once cooled"
+          ],
+          "example": "Once the bricks have been shaped, they are placed in a drying oven for 24 to 48 hours.",
+          "synonyms": [
+            "as soon as",
+            "after"
+          ]
+        },
+        {
+          "word": "the final stage",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the last step in a process",
+          "uz": "yakuniy bosqich",
+          "collocations": [
+            "in the final stage",
+            "at the final stage",
+            "the final stage involves",
+            "the final stage of the process"
+          ],
+          "example": "In the final stage, the bottled juice is packaged and delivered to supermarkets.",
+          "synonyms": [
+            "the last step",
+            "the concluding phase"
+          ]
+        },
+        {
+          "word": "subsequently",
+          "pos": "adverb",
+          "stage": 2,
+          "definition": "after that; at a later stage",
+          "uz": "so'ngra, keyinchalik",
+          "collocations": [
+            "is subsequently heated",
+            "subsequently transported",
+            "and subsequently",
+            "is subsequently sold"
+          ],
+          "example": "The tea leaves are dried in the sun and subsequently rolled by machine.",
+          "synonyms": [
+            "afterwards",
+            "then"
+          ]
+        },
+        {
+          "word": "is fed into",
+          "pos": "passive verb phrase",
+          "stage": 2,
+          "definition": "is put into a machine or system so that it can be processed",
+          "uz": "(mashinaga) solinadi, uzatiladi",
+          "collocations": [
+            "is fed into a crusher",
+            "is fed into a machine",
+            "is fed into a kiln",
+            "is fed into the system"
+          ],
+          "example": "The raw material is fed into a large crusher, where it is broken into small pieces.",
+          "synonyms": [
+            "is loaded into",
+            "is put into"
+          ]
+        },
+        {
+          "word": "is filtered",
+          "pos": "passive verb phrase",
+          "stage": 2,
+          "definition": "is passed through a filter so that dirt or solid pieces are removed",
+          "uz": "filtrlanadi, suzib tozalanadi",
+          "collocations": [
+            "is filtered to remove",
+            "is filtered through sand",
+            "is filtered and stored",
+            "is filtered twice"
+          ],
+          "example": "The water is filtered through layers of sand and gravel to remove impurities.",
+          "synonyms": [
+            "is purified",
+            "is strained"
+          ]
+        },
+        {
+          "word": "prior to",
+          "pos": "preposition",
+          "stage": 2,
+          "definition": "before (more formal); often followed by a noun or an -ing form",
+          "uz": "...dan oldin",
+          "collocations": [
+            "prior to packaging",
+            "prior to delivery",
+            "prior to being sold",
+            "immediately prior to"
+          ],
+          "example": "The fish are cleaned and frozen prior to being transported to markets.",
+          "synonyms": [
+            "before",
+            "ahead of"
+          ]
+        },
+        {
+          "word": "following this",
+          "pos": "linking phrase",
+          "stage": 2,
+          "definition": "used to introduce the next step in a sequence",
+          "uz": "shundan so'ng",
+          "collocations": [
+            "Following this, the mixture is",
+            "following this stage",
+            "immediately following this"
+          ],
+          "example": "Following this, the dough is shaped into loaves and left to rise for an hour.",
+          "synonyms": [
+            "after this",
+            "next"
+          ]
+        },
+        {
+          "word": "the cycle repeats",
+          "pos": "clause",
+          "stage": 2,
+          "definition": "used to show that a natural or man-made process returns to its first stage and starts again",
+          "uz": "sikl (aylanish) takrorlanadi",
+          "collocations": [
+            "and the cycle repeats",
+            "the cycle repeats itself",
+            "at which point the cycle repeats",
+            "the cycle repeats every year"
+          ],
+          "example": "The adult frog lays its eggs in the pond, and the cycle repeats.",
+          "synonyms": [
+            "the process begins again",
+            "the cycle starts anew"
+          ]
+        },
+        {
+          "word": "undergo",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to go through a process or change; transitive but not used in the passive ('the grapes undergo...', not 'is undergone')",
+          "uz": "(jarayondan) o'tmoq",
+          "collocations": [
+            "undergo fermentation",
+            "undergo a chemical treatment",
+            "undergo several stages of",
+            "undergo quality checks"
+          ],
+          "example": "The grapes then undergo fermentation in steel tanks for up to two weeks.",
+          "synonyms": [
+            "go through",
+            "be subjected to"
+          ]
+        },
+        {
+          "word": "culminate in",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "to end with a particular final stage or result",
+          "uz": "... bilan yakunlanmoq",
+          "collocations": [
+            "the process culminates in",
+            "culminate in the production of",
+            "culminate in packaging",
+            "culminating in"
+          ],
+          "example": "The twelve-stage process culminates in the packaging of the finished chocolate bars.",
+          "synonyms": [
+            "end with",
+            "conclude with"
+          ]
+        },
+        {
+          "word": "whereupon",
+          "pos": "conjunction",
+          "stage": 3,
+          "definition": "after which, and as a direct result (formal; joins two stages in one sentence)",
+          "uz": "shundan keyin darhol, shunda",
+          "collocations": [
+            "whereupon it is cooled",
+            "whereupon the process",
+            "whereupon the steam is"
+          ],
+          "example": "The steam rises to the top of the tower, whereupon it cools and condenses into water.",
+          "synonyms": [
+            "after which",
+            "at which point"
+          ]
+        },
+        {
+          "word": "is extracted",
+          "pos": "passive verb phrase",
+          "stage": 3,
+          "definition": "is removed or taken out from something, often by a machine or chemical process",
+          "uz": "ajratib olinadi, chiqarib olinadi",
+          "collocations": [
+            "is extracted from",
+            "is extracted by pressing",
+            "oil is extracted",
+            "the juice is extracted"
+          ],
+          "example": "The oil is extracted from the crushed olives using a hydraulic press.",
+          "synonyms": [
+            "is removed",
+            "is drawn out"
+          ]
+        },
+        {
+          "word": "cyclical",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "happening as a repeated cycle, with no fixed beginning or end",
+          "uz": "davriy, siklik (aylanma)",
+          "collocations": [
+            "a cyclical process",
+            "cyclical in nature",
+            "a cyclical pattern",
+            "entirely cyclical"
+          ],
+          "example": "Overall, the water cycle is a continuous, cyclical process driven by the heat of the sun.",
+          "synonyms": [
+            "circular",
+            "recurring"
+          ]
+        },
+        {
+          "word": "by-product",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "something extra that is produced during a process in addition to the main product",
+          "uz": "qo'shimcha (yon) mahsulot",
+          "collocations": [
+            "a by-product of",
+            "a useful by-product",
+            "by-products such as",
+            "the main by-product"
+          ],
+          "example": "Heat produced as a by-product of the process is used to warm nearby greenhouses.",
+          "synonyms": [
+            "side product",
+            "secondary product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-maps",
+      "title": "Task 1: Maps & development",
+      "titleUz": "1-topshiriq: xaritalar va o'zgarishlar",
+      "category": "task1",
+      "words": [
+        {
+          "word": "was demolished",
+          "pos": "passive verb phrase",
+          "stage": 1,
+          "definition": "was completely knocked down (used for buildings and structures)",
+          "uz": "buzib tashlandi",
+          "collocations": [
+            "was demolished to make room for",
+            "was demolished and replaced by",
+            "the old factory was demolished"
+          ],
+          "example": "The old hospital was demolished in 2005, and a shopping centre was built on the site.",
+          "synonyms": [
+            "was knocked down",
+            "was pulled down"
+          ]
+        },
+        {
+          "word": "was replaced by",
+          "pos": "passive verb phrase",
+          "stage": 1,
+          "definition": "had something new put in its place",
+          "uz": "o'rniga ... qurildi, ... bilan almashtirildi",
+          "collocations": [
+            "was replaced by a car park",
+            "was replaced by housing",
+            "the farmland was replaced by"
+          ],
+          "example": "The forest to the east of the village was replaced by a golf course.",
+          "synonyms": [
+            "was succeeded by",
+            "was supplanted by"
+          ]
+        },
+        {
+          "word": "was constructed",
+          "pos": "passive verb phrase",
+          "stage": 1,
+          "definition": "was built",
+          "uz": "qurildi",
+          "collocations": [
+            "a new bridge was constructed",
+            "was constructed on the site of",
+            "was constructed in 2010"
+          ],
+          "example": "A new bridge was constructed across the river, linking the town centre to the southern suburbs.",
+          "synonyms": [
+            "was built",
+            "was erected"
+          ]
+        },
+        {
+          "word": "to the north of",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "in an area further north than a particular place on the map",
+          "uz": "...ning shimolida",
+          "collocations": [
+            "to the north of the river",
+            "directly to the north of",
+            "just to the north of",
+            "lies to the north of"
+          ],
+          "example": "A large car park was built to the north of the main shopping street.",
+          "synonyms": [
+            "north of",
+            "above (on the map)"
+          ]
+        },
+        {
+          "word": "expand",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to become larger in size or area; often intransitive in Task 1 ('the town expanded')",
+          "uz": "kengaymoq, kattalashmoq",
+          "collocations": [
+            "the town expanded",
+            "expand significantly",
+            "expand to the east",
+            "expand into the surrounding farmland"
+          ],
+          "example": "Between 1990 and 2020, the town expanded considerably, spreading into the farmland to the south.",
+          "synonyms": [
+            "grow",
+            "spread"
+          ]
+        },
+        {
+          "word": "remain unchanged",
+          "pos": "verb phrase",
+          "stage": 1,
+          "definition": "to stay the same without any change",
+          "uz": "o'zgarishsiz qolmoq",
+          "collocations": [
+            "remained unchanged",
+            "remain unchanged throughout",
+            "the rest of the site remained unchanged"
+          ],
+          "example": "The road layout in the town centre remained unchanged, apart from a new roundabout.",
+          "synonyms": [
+            "stay the same",
+            "be unaltered"
+          ]
+        },
+        {
+          "word": "was converted into",
+          "pos": "passive verb phrase",
+          "stage": 2,
+          "definition": "was changed so that it could be used for a different purpose",
+          "uz": "...ga aylantirildi (boshqa maqsadga moslashtirildi)",
+          "collocations": [
+            "was converted into flats",
+            "was converted into a museum",
+            "was converted into a car park"
+          ],
+          "example": "The old railway station was converted into a museum, while the tracks were removed to create a cycle path.",
+          "synonyms": [
+            "was turned into",
+            "was transformed into"
+          ]
+        },
+        {
+          "word": "adjacent to",
+          "pos": "adjective phrase",
+          "stage": 2,
+          "definition": "next to or touching",
+          "uz": "...ning yonida, ... bilan yonma-yon",
+          "collocations": [
+            "adjacent to the school",
+            "directly adjacent to",
+            "the land adjacent to",
+            "the area adjacent to the river"
+          ],
+          "example": "A new sports centre was built adjacent to the school, on what had previously been a field.",
+          "synonyms": [
+            "next to",
+            "alongside"
+          ]
+        },
+        {
+          "word": "was relocated",
+          "pos": "passive verb phrase",
+          "stage": 2,
+          "definition": "was moved to a different place",
+          "uz": "boshqa joyga ko'chirildi",
+          "collocations": [
+            "was relocated to the outskirts",
+            "was relocated to the north",
+            "was relocated closer to"
+          ],
+          "example": "The bus station was relocated to the edge of the town to reduce traffic in the centre.",
+          "synonyms": [
+            "was moved",
+            "was transferred"
+          ]
+        },
+        {
+          "word": "make way for",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "to be removed so that something else can be built or used in its place",
+          "uz": "...ga joy bo'shatmoq",
+          "collocations": [
+            "to make way for",
+            "be demolished to make way for",
+            "make way for new housing"
+          ],
+          "example": "Several shops were knocked down to make way for a wider road.",
+          "synonyms": [
+            "make room for",
+            "give way to"
+          ]
+        },
+        {
+          "word": "was cleared",
+          "pos": "passive verb phrase",
+          "stage": 2,
+          "definition": "had its trees, buildings or other features removed so that the land was empty",
+          "uz": "(daraxt, binolardan) tozalandi, bo'shatildi",
+          "collocations": [
+            "was cleared to make way for",
+            "was cleared of trees",
+            "was cleared for development"
+          ],
+          "example": "The woodland in the north-east was cleared to create space for a housing estate.",
+          "synonyms": [
+            "was levelled",
+            "was flattened"
+          ]
+        },
+        {
+          "word": "was extended",
+          "pos": "passive verb phrase",
+          "stage": 2,
+          "definition": "was made longer or larger",
+          "uz": "uzaytirildi, kengaytirildi",
+          "collocations": [
+            "was extended to the east",
+            "was extended by 2 km",
+            "the runway was extended",
+            "was extended southwards"
+          ],
+          "example": "The railway line was extended westwards to connect the new industrial estate.",
+          "synonyms": [
+            "was lengthened",
+            "was enlarged"
+          ]
+        },
+        {
+          "word": "flanked by",
+          "pos": "adjective phrase",
+          "stage": 3,
+          "definition": "having something on both sides",
+          "uz": "ikki tomonidan ... bilan o'ralgan",
+          "collocations": [
+            "flanked by shops",
+            "flanked by trees",
+            "a road flanked by",
+            "flanked by two car parks"
+          ],
+          "example": "The main avenue, flanked by restaurants and shops, leads directly to the waterfront.",
+          "synonyms": [
+            "bordered by",
+            "lined with"
+          ]
+        },
+        {
+          "word": "give way to",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "to be replaced by something else, especially gradually over time",
+          "uz": "o'rnini ...ga bo'shatib bermoq",
+          "collocations": [
+            "give way to housing",
+            "had given way to",
+            "gradually give way to"
+          ],
+          "example": "By 2020, most of the farmland had given way to residential development.",
+          "synonyms": [
+            "be replaced by",
+            "be superseded by"
+          ]
+        },
+        {
+          "word": "encroach on",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "to spread gradually into an area and take over part of it",
+          "uz": "(asta-sekin) ... hududiga yoyilib, bosib olmoq",
+          "collocations": [
+            "encroach on farmland",
+            "encroach on the green belt",
+            "gradually encroach on",
+            "encroach on the countryside"
+          ],
+          "example": "Over the period, new housing estates increasingly encroached on the surrounding farmland.",
+          "synonyms": [
+            "spread into",
+            "intrude on"
+          ]
+        },
+        {
+          "word": "in place of",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "instead of; where something else used to be",
+          "uz": "... o'rniga",
+          "collocations": [
+            "in place of the old factory",
+            "built in place of",
+            "in place of the former"
+          ],
+          "example": "A modern apartment block now stands in place of the old cinema.",
+          "synonyms": [
+            "instead of",
+            "on the site of"
+          ]
+        },
+        {
+          "word": "bisect",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to divide an area into two parts, for example by a road or railway running through it",
+          "uz": "ikkiga bo'lmoq (kesib o'tmoq)",
+          "collocations": [
+            "be bisected by a motorway",
+            "bisect the town",
+            "a road bisects",
+            "bisect the site from north to south"
+          ],
+          "example": "By 2010, the village was bisected by a new motorway running from east to west.",
+          "synonyms": [
+            "divide",
+            "cut through"
+          ]
+        },
+        {
+          "word": "was redeveloped",
+          "pos": "passive verb phrase",
+          "stage": 3,
+          "definition": "was rebuilt or changed to make it more modern or to give it a new use",
+          "uz": "qayta qurildi, yangidan obodonlashtirildi",
+          "collocations": [
+            "was redeveloped as",
+            "was redeveloped into",
+            "the waterfront was redeveloped"
+          ],
+          "example": "The derelict dock area was redeveloped as a mixed residential and commercial district.",
+          "synonyms": [
+            "was regenerated",
+            "was rebuilt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1-overview",
+      "title": "Task 1: Overview & reporting",
+      "titleUz": "1-topshiriq: umumiy xulosa va ma'lumot berish",
+      "category": "task1",
+      "words": [
+        {
+          "word": "overall",
+          "pos": "adverb (linking)",
+          "stage": 1,
+          "definition": "used to introduce a general summary of the main trends, without specific figures",
+          "uz": "umuman olganda",
+          "collocations": [
+            "Overall, it is clear that",
+            "Overall, the figures show",
+            "the overall trend",
+            "overall consumption"
+          ],
+          "example": "Overall, passenger numbers rose at all three airports, with Airport A remaining by far the busiest.",
+          "synonyms": [
+            "in general",
+            "on the whole"
+          ]
+        },
+        {
+          "word": "illustrate",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to show information in visual form; used in the introduction to say what a graph shows",
+          "uz": "ko'rsatmoq, tasvirlab bermoq",
+          "collocations": [
+            "the graph illustrates",
+            "illustrate changes in",
+            "illustrate the proportion of",
+            "illustrates how"
+          ],
+          "example": "The line graph illustrates changes in the consumption of three types of fast food between 1970 and 2000.",
+          "synonyms": [
+            "show",
+            "present"
+          ]
+        },
+        {
+          "word": "compare",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to show two or more things together so that their differences can be seen",
+          "uz": "taqqoslamoq, solishtirmoq",
+          "collocations": [
+            "the chart compares",
+            "compare X in terms of Y",
+            "compare the number of",
+            "compares five countries"
+          ],
+          "example": "The bar chart compares the amount of household waste recycled in five European countries in 2010 and 2020.",
+          "synonyms": [
+            "contrast",
+            "set side by side"
+          ]
+        },
+        {
+          "word": "in terms of",
+          "pos": "prepositional phrase",
+          "stage": 1,
+          "definition": "used to show which aspect or measure you are talking about",
+          "uz": "... jihatidan, ... bo'yicha",
+          "collocations": [
+            "in terms of sales",
+            "in terms of percentage",
+            "in terms of the number of",
+            "ranked first in terms of"
+          ],
+          "example": "Japan led the group in terms of life expectancy, at 84 years.",
+          "synonyms": [
+            "regarding",
+            "with respect to"
+          ]
+        },
+        {
+          "word": "it is clear that",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "used to introduce a main feature that can easily be seen in the data",
+          "uz": "...ligi aniq ko'rinib turibdi",
+          "collocations": [
+            "Overall, it is clear that",
+            "it is clear that the most",
+            "it is clear that X dominated"
+          ],
+          "example": "Overall, it is clear that the use of coal declined, while renewable energy became increasingly important.",
+          "synonyms": [
+            "it is apparent that",
+            "clearly"
+          ]
+        },
+        {
+          "word": "the figure for",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the number or amount that relates to a particular group, place or time",
+          "uz": "... ko'rsatkichi, ...ga tegishli raqam",
+          "collocations": [
+            "the figure for women",
+            "the figure for 2020",
+            "while the figure for",
+            "the figures for both countries"
+          ],
+          "example": "Around 70% of men in Canada were employed, while the figure for women was 61%.",
+          "synonyms": [
+            "the number for",
+            "the corresponding statistic"
+          ]
+        },
+        {
+          "word": "it is evident that",
+          "pos": "phrase",
+          "stage": 2,
+          "definition": "a more formal way to introduce a clear and important trend in an overview",
+          "uz": "...ligi yaqqol ko'rinadi",
+          "collocations": [
+            "Overall, it is evident that",
+            "it is evident that X dominated",
+            "it is evident that the main"
+          ],
+          "example": "Overall, it is evident that private car use dominated throughout the period, despite a slight fall after 2010.",
+          "synonyms": [
+            "it is apparent that",
+            "evidently"
+          ]
+        },
+        {
+          "word": "the most striking feature",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the most noticeable or surprising point in the data",
+          "uz": "eng ko'zga tashlanadigan jihat",
+          "collocations": [
+            "the most striking feature is",
+            "the most striking feature of the graph",
+            "perhaps the most striking feature"
+          ],
+          "example": "The most striking feature of the graph is the dramatic rise in solar power after 2015.",
+          "synonyms": [
+            "the most notable feature",
+            "the most remarkable point"
+          ]
+        },
+        {
+          "word": "depict",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to show or represent something in a picture, map or diagram",
+          "uz": "tasvirlamoq",
+          "collocations": [
+            "the diagram depicts",
+            "depict the process of",
+            "depict changes in",
+            "the maps depict"
+          ],
+          "example": "The two maps depict the changes that took place in a coastal village between 1995 and the present day.",
+          "synonyms": [
+            "portray",
+            "represent"
+          ]
+        },
+        {
+          "word": "breakdown",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a division of a total into its separate parts or categories",
+          "uz": "taqsimot, tarkibiy qismlarga bo'lingan ma'lumot",
+          "collocations": [
+            "a breakdown of",
+            "provide a breakdown of",
+            "give a breakdown of spending by",
+            "a detailed breakdown"
+          ],
+          "example": "The pie charts provide a breakdown of household expenditure in a typical family in 1990 and 2020.",
+          "synonyms": [
+            "division",
+            "distribution"
+          ]
+        },
+        {
+          "word": "by far",
+          "pos": "adverb phrase",
+          "stage": 2,
+          "definition": "by a very large amount; used to strengthen superlatives and comparatives",
+          "uz": "katta farq bilan, hammasidan ancha",
+          "collocations": [
+            "by far the largest",
+            "by far the most popular",
+            "by far the highest",
+            "was by far"
+          ],
+          "example": "Tourism was by far the largest source of income, generating 45% of the island's revenue.",
+          "synonyms": [
+            "easily",
+            "far and away"
+          ]
+        },
+        {
+          "word": "experience",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to have a particular change happen; useful for making a country or group the subject ('Brazil experienced a rise')",
+          "uz": "(o'zgarishni) boshdan kechirmoq; ...da (o'sish) kuzatilmoq",
+          "collocations": [
+            "experience a sharp rise in",
+            "experience a decline",
+            "experience the fastest growth",
+            "experienced little change"
+          ],
+          "example": "Brazil experienced the fastest growth in internet use, from 3% to 70% of the population.",
+          "synonyms": [
+            "see",
+            "go through"
+          ]
+        },
+        {
+          "word": "witness",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "(of a period or place) to be the time or place when a change happens ('the 1990s witnessed a sharp rise')",
+          "uz": "(davr) ...ga guvoh bo'lmoq; ...da kuzatilmoq",
+          "collocations": [
+            "the decade witnessed",
+            "witness a dramatic rise",
+            "witness a steady decline in",
+            "the period witnessed"
+          ],
+          "example": "The 1990s witnessed a threefold increase in the number of mobile phone users.",
+          "synonyms": [
+            "see",
+            "experience"
+          ]
+        },
+        {
+          "word": "with the exception of",
+          "pos": "prepositional phrase",
+          "stage": 3,
+          "definition": "except for; used to point out the one item that did not follow the general pattern",
+          "uz": "... bundan mustasno",
+          "collocations": [
+            "with the exception of X",
+            "with the exception of 2010",
+            "all categories rose, with the exception of"
+          ],
+          "example": "With the exception of coal, all energy sources showed an upward trend over the period.",
+          "synonyms": [
+            "except for",
+            "apart from"
+          ]
+        },
+        {
+          "word": "notably",
+          "pos": "adverb",
+          "stage": 3,
+          "definition": "especially; used to draw attention to the most important example",
+          "uz": "ayniqsa, xususan",
+          "collocations": [
+            "most notably",
+            "notably in",
+            "rose notably",
+            "notably higher"
+          ],
+          "example": "Several countries saw falling birth rates, most notably Italy, where the rate dropped to 1.2.",
+          "synonyms": [
+            "particularly",
+            "especially"
+          ]
+        },
+        {
+          "word": "predominant",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "largest, most common or most important in a group",
+          "uz": "ustun, asosiy (eng ko'p tarqalgan)",
+          "collocations": [
+            "the predominant source of",
+            "the predominant mode of transport",
+            "remain predominant",
+            "predominantly urban"
+          ],
+          "example": "Gas remained the predominant source of heating throughout the period, used by over 80% of homes.",
+          "synonyms": [
+            "dominant",
+            "main"
+          ]
+        },
+        {
+          "word": "reveal",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to show something that is not immediately obvious",
+          "uz": "ochib bermoq, ko'rsatib bermoq",
+          "collocations": [
+            "the data reveal",
+            "reveal a marked difference",
+            "reveal a clear pattern",
+            "the figures reveal that"
+          ],
+          "example": "The data reveal a marked difference between urban and rural areas, with internet access at 95% and 62% respectively.",
+          "synonyms": [
+            "show",
+            "indicate"
+          ]
+        },
+        {
+          "word": "trajectory",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the general path or direction that a trend follows over time",
+          "uz": "(o'zgarishning) umumiy yo'nalishi, traektoriyasi",
+          "collocations": [
+            "follow a similar trajectory",
+            "an upward trajectory",
+            "a downward trajectory",
+            "the overall trajectory"
+          ],
+          "example": "Sales of both brands followed a similar trajectory, rising until 2015 and declining thereafter.",
+          "synonyms": [
+            "path",
+            "course"
+          ]
+        }
+      ]
+    }
+  ]
+}

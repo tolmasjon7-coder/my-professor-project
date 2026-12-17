@@ -1,4 +1,5 @@
-/// Data models for the learning content stored in `assets/content/*.json`.
+/// Data models for the learning content in `assets/content/` (see
+/// CONTENT_SCHEMA.md).
 library;
 
 /// The three learning stages of the programme.
@@ -15,6 +16,23 @@ enum Stage {
 
   static Stage fromNumber(int n) =>
       Stage.values.firstWhere((s) => s.number == n, orElse: () => Stage.s1);
+}
+
+List<String> _strings(Object? v) => v == null ? [] : List<String>.from(v as List);
+
+// ---------------------------------------------------------------------------
+// Vocabulary
+// ---------------------------------------------------------------------------
+
+enum TopicCategory {
+  task2('Essay topics', 'Task 2 mavzulari'),
+  task1('Task 1 language', 'Grafik va jarayonlar tili'),
+  academic('Academic language', 'Akademik ifodalar');
+
+  const TopicCategory(this.title, this.titleUz);
+
+  final String title;
+  final String titleUz;
 }
 
 class Word {
@@ -36,9 +54,9 @@ class Word {
         stage: j['stage'] as int,
         definition: j['definition'] as String,
         uz: j['uz'] as String,
-        collocations: List<String>.from(j['collocations'] as List),
+        collocations: _strings(j['collocations']),
         example: j['example'] as String,
-        synonyms: List<String>.from(j['synonyms'] as List),
+        synonyms: _strings(j['synonyms']),
         topicId: topicId,
       );
 
@@ -61,6 +79,7 @@ class Topic {
     required this.id,
     required this.title,
     required this.titleUz,
+    required this.category,
     required this.words,
   });
 
@@ -70,6 +89,7 @@ class Topic {
       id: id,
       title: j['title'] as String,
       titleUz: j['titleUz'] as String,
+      category: TopicCategory.values.byName((j['category'] as String?) ?? 'task2'),
       words: (j['words'] as List)
           .map((w) => Word.fromJson(w as Map<String, dynamic>, id))
           .toList(),
@@ -79,17 +99,27 @@ class Topic {
   final String id;
   final String title;
   final String titleUz;
+  final TopicCategory category;
   final List<Word> words;
 
   List<Word> wordsFor(Stage stage) =>
       words.where((w) => w.stage == stage.number).toList();
+
+  /// Adds words from another file's topic with the same id.
+  void absorb(Topic other) {
+    final known = {for (final w in words) w.word.toLowerCase()};
+    words.addAll(other.words.where((w) => known.add(w.word.toLowerCase())));
+  }
 }
 
-enum QuestionType { tfng, mcq, gap }
+// ---------------------------------------------------------------------------
+// Reading
+// ---------------------------------------------------------------------------
+
+enum GroupType { tfng, ynng, mcq, match, gap }
 
 class ReadingQuestion {
   ReadingQuestion({
-    required this.type,
     required this.prompt,
     required this.options,
     required this.answer,
@@ -98,23 +128,25 @@ class ReadingQuestion {
     required this.explanation,
   });
 
-  factory ReadingQuestion.fromJson(Map<String, dynamic> j) {
-    final type = QuestionType.values.byName(j['type'] as String);
+  factory ReadingQuestion.fromJson(
+      Map<String, dynamic> j, GroupType type, List<String> groupOptions) {
+    final List<String> options = switch (type) {
+      GroupType.tfng => const ['True', 'False', 'Not Given'],
+      GroupType.ynng => const ['Yes', 'No', 'Not Given'],
+      GroupType.mcq => _strings(j['options']),
+      GroupType.match => groupOptions,
+      GroupType.gap => const [],
+    };
     return ReadingQuestion(
-      type: type,
       prompt: j['prompt'] as String,
-      options: type == QuestionType.tfng
-          ? const ['True', 'False', 'Not Given']
-          : List<String>.from((j['options'] as List?) ?? const []),
+      options: options,
       answer: j['answer'] as String,
-      accept: List<String>.from(
-          (j['accept'] as List?) ?? [j['answer'] as String]),
+      accept: j['accept'] == null ? [j['answer'] as String] : _strings(j['accept']),
       evidence: (j['evidence'] as String?) ?? '',
       explanation: j['explanation'] as String,
     );
   }
 
-  final QuestionType type;
   final String prompt;
   final List<String> options;
   final String answer;
@@ -122,11 +154,59 @@ class ReadingQuestion {
   final String evidence;
   final String explanation;
 
+  static String _norm(String s) => s
+      .trim()
+      .toLowerCase()
+      .replaceAll('’', "'")
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .replaceAll(RegExp(r'[.,;:!?]$'), '');
+
   bool isCorrect(String? given) {
-    if (given == null) return false;
-    final g = given.trim().toLowerCase();
-    return accept.any((a) => a.trim().toLowerCase() == g);
+    if (given == null || given.trim().isEmpty) return false;
+    final g = _norm(given);
+    return _norm(answer) == g || accept.any((a) => _norm(a) == g);
   }
+}
+
+class QuestionGroup {
+  QuestionGroup({
+    required this.type,
+    required this.instructions,
+    required this.options,
+    required this.questions,
+  });
+
+  factory QuestionGroup.fromJson(Map<String, dynamic> j) {
+    final type = GroupType.values.byName(j['type'] as String);
+    final options = _strings(j['options']);
+    return QuestionGroup(
+      type: type,
+      instructions: j['instructions'] as String,
+      options: options,
+      questions: (j['questions'] as List)
+          .map((q) =>
+              ReadingQuestion.fromJson(q as Map<String, dynamic>, type, options))
+          .toList(),
+    );
+  }
+
+  final GroupType type;
+  final String instructions;
+  final List<String> options;
+  final List<ReadingQuestion> questions;
+
+  /// True when the shared options are a list to read (headings, endings,
+  /// word boxes) rather than single letters.
+  bool get showsOptionList =>
+      type == GroupType.match && options.any((o) => o.length > 1);
+
+  String get label => switch (type) {
+        GroupType.tfng => 'True / False / Not Given',
+        GroupType.ynng => 'Yes / No / Not Given',
+        GroupType.mcq => 'Multiple choice',
+        GroupType.match => 'Matching',
+        GroupType.gap => 'Completion',
+      };
 }
 
 class Passage {
@@ -134,103 +214,189 @@ class Passage {
     required this.id,
     required this.stage,
     required this.title,
+    required this.topic,
     required this.skill,
     required this.paragraphs,
-    required this.questions,
+    required this.groups,
   });
 
   factory Passage.fromJson(Map<String, dynamic> j) => Passage(
         id: j['id'] as String,
         stage: j['stage'] as int,
         title: j['title'] as String,
+        topic: j['topic'] as String,
         skill: j['skill'] as String,
-        paragraphs: List<String>.from(j['paragraphs'] as List),
-        questions: (j['questions'] as List)
-            .map((q) => ReadingQuestion.fromJson(q as Map<String, dynamic>))
+        paragraphs: _strings(j['paragraphs']),
+        groups: (j['groups'] as List)
+            .map((g) => QuestionGroup.fromJson(g as Map<String, dynamic>))
             .toList(),
       );
 
   final String id;
   final int stage;
   final String title;
+  final String topic;
   final String skill;
   final List<String> paragraphs;
-  final List<ReadingQuestion> questions;
+  final List<QuestionGroup> groups;
+
+  List<ReadingQuestion> get questions =>
+      [for (final g in groups) ...g.questions];
+
+  int get wordCount =>
+      paragraphs.fold(0, (n, p) => n + p.split(RegExp(r'\s+')).length);
+
+  Set<String> get groupLabels => {for (final g in groups) g.label};
 }
 
-class Criterion {
-  Criterion({
-    required this.id,
-    required this.name,
-    required this.uz,
-    required this.checks,
-  });
+/// IELTS Academic Reading raw score (out of 40) to band.
+double academicReadingBand(int correctOutOf40) {
+  const table = [
+    (39, 9.0), (37, 8.5), (35, 8.0), (33, 7.5), (30, 7.0), (27, 6.5),
+    (23, 6.0), (19, 5.5), (15, 5.0), (13, 4.5), (10, 4.0),
+  ];
+  for (final (min, band) in table) {
+    if (correctOutOf40 >= min) return band;
+  }
+  return 3.5;
+}
 
-  factory Criterion.fromJson(Map<String, dynamic> j) => Criterion(
-        id: j['id'] as String,
-        name: j['name'] as String,
-        uz: j['uz'] as String,
-        checks: (j['checks'] as Map<String, dynamic>).map(
-          (k, v) => MapEntry(int.parse(k), List<String>.from(v as List)),
-        ),
+// ---------------------------------------------------------------------------
+// Writing (learning)
+// ---------------------------------------------------------------------------
+
+class LessonExample {
+  LessonExample({this.label, required this.text, this.note});
+
+  factory LessonExample.fromJson(Map<String, dynamic> j) => LessonExample(
+        label: j['label'] as String?,
+        text: j['text'] as String,
+        note: j['note'] as String?,
       );
 
-  final String id;
-  final String name;
-  final String uz;
-  final Map<int, List<String>> checks;
+  final String? label;
+  final String text;
+  final String? note;
 }
 
-class WritingPrompt {
-  WritingPrompt({
-    required this.id,
-    required this.stage,
-    required this.type,
-    required this.topic,
-    required this.prompt,
-    required this.plan,
-    required this.usefulWords,
+class LessonSection {
+  LessonSection({
+    required this.heading,
+    this.text,
+    this.uz,
+    required this.bullets,
+    required this.examples,
   });
 
-  factory WritingPrompt.fromJson(Map<String, dynamic> j) => WritingPrompt(
+  factory LessonSection.fromJson(Map<String, dynamic> j) => LessonSection(
+        heading: j['heading'] as String,
+        text: j['text'] as String?,
+        uz: j['uz'] as String?,
+        bullets: _strings(j['bullets']),
+        examples: ((j['examples'] as List?) ?? const [])
+            .map((e) => LessonExample.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+
+  final String heading;
+  final String? text;
+  final String? uz;
+  final List<String> bullets;
+  final List<LessonExample> examples;
+}
+
+class Lesson {
+  Lesson({
+    required this.id,
+    required this.stage,
+    required this.task,
+    required this.title,
+    required this.titleUz,
+    required this.summary,
+    required this.sections,
+  });
+
+  factory Lesson.fromJson(Map<String, dynamic> j) => Lesson(
         id: j['id'] as String,
         stage: j['stage'] as int,
-        type: j['type'] as String,
-        topic: j['topic'] as String,
-        prompt: j['prompt'] as String,
-        plan: List<String>.from(j['plan'] as List),
-        usefulWords: List<String>.from(j['usefulWords'] as List),
+        task: j['task'] as String,
+        title: j['title'] as String,
+        titleUz: j['titleUz'] as String,
+        summary: j['summary'] as String,
+        sections: (j['sections'] as List)
+            .map((s) => LessonSection.fromJson(s as Map<String, dynamic>))
+            .toList(),
       );
 
   final String id;
   final int stage;
-  final String type;
-  final String topic;
-  final String prompt;
-  final List<String> plan;
-  final List<String> usefulWords;
+  final String task;
+  final String title;
+  final String titleUz;
+  final String summary;
+  final List<LessonSection> sections;
 }
 
-class WritingContent {
-  WritingContent({
-    required this.criteria,
-    required this.stageTips,
-    required this.prompts,
+class ExerciseItem {
+  ExerciseItem({
+    required this.prompt,
+    required this.options,
+    required this.answer,
+    required this.accept,
+    required this.explanation,
   });
 
-  factory WritingContent.fromJson(Map<String, dynamic> j) => WritingContent(
-        criteria: (j['criteria'] as List)
-            .map((c) => Criterion.fromJson(c as Map<String, dynamic>))
-            .toList(),
-        stageTips: (j['stageTips'] as Map<String, dynamic>).map(
-          (k, v) => MapEntry(int.parse(k), List<String>.from(v as List)),
-        ),
-        prompts: (j['prompts'] as List)
-            .map((p) => WritingPrompt.fromJson(p as Map<String, dynamic>))
+  factory ExerciseItem.fromJson(Map<String, dynamic> j) => ExerciseItem(
+        prompt: j['prompt'] as String,
+        options: _strings(j['options']),
+        answer: j['answer'] as String,
+        accept: j['accept'] == null ? [j['answer'] as String] : _strings(j['accept']),
+        explanation: j['explanation'] as String,
+      );
+
+  final String prompt;
+  final List<String> options;
+  final String answer;
+  final List<String> accept;
+  final String explanation;
+
+  bool get isChoice => options.isNotEmpty;
+
+  bool isCorrect(String? given) {
+    if (given == null) return false;
+    String n(String s) => s.trim().toLowerCase().replaceAll('’', "'")
+        .replaceAll(RegExp(r'\s+'), ' ').replaceAll(RegExp(r'[.!]$'), '');
+    final g = n(given);
+    if (isChoice) return g == n(answer);
+    return n(answer) == g || accept.any((a) => n(a) == g);
+  }
+}
+
+class Exercise {
+  Exercise({
+    required this.id,
+    required this.stage,
+    required this.task,
+    required this.title,
+    required this.instructions,
+    required this.items,
+  });
+
+  factory Exercise.fromJson(Map<String, dynamic> j) => Exercise(
+        id: j['id'] as String,
+        stage: j['stage'] as int,
+        task: j['task'] as String,
+        title: j['title'] as String,
+        instructions: j['instructions'] as String,
+        items: (j['items'] as List)
+            .map((i) => ExerciseItem.fromJson(i as Map<String, dynamic>))
             .toList(),
       );
 
-  final List<Criterion> criteria;
-  final Map<int, List<String>> stageTips;
-  final List<WritingPrompt> prompts;
+  final String id;
+  final int stage;
+  final String task;
+  final String title;
+  final String instructions;
+  final List<ExerciseItem> items;
 }

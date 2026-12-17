@@ -1,0 +1,266 @@
+{
+  "passages": [
+    {
+      "id": "r0-urban-green",
+      "stage": 1,
+      "title": "The Value of Urban Green Spaces",
+      "topic": "Cities",
+      "skill": "Paraphrase recognition (True / False / Not Given)",
+      "paragraphs": [
+        "For much of the twentieth century, city planners regarded parks as a pleasant luxury rather than a necessity. Land in urban centres was expensive, and it was often considered more profitable to build offices, roads or housing than to leave space open. In recent decades, however, this attitude has begun to change, as researchers have gathered evidence that green spaces bring measurable benefits to the people who live near them.",
+        "One of the most widely studied benefits concerns temperature. Cities tend to be noticeably warmer than the surrounding countryside, partly because concrete and asphalt absorb heat during the day and release it slowly at night. Trees and grass counteract this effect: they provide shade, and they cool the air as water evaporates from their leaves. As a result, neighbourhoods with plenty of vegetation are usually cooler during heatwaves than those dominated by buildings.",
+        "Green spaces also appear to support mental health. Several studies have found that people who live close to parks report lower levels of stress, although researchers are careful to point out that this does not prove that parks are the cause. People who are already healthier and wealthier may simply be more likely to choose homes in greener areas. To address this problem, some studies have followed the same individuals over time, comparing how they feel before and after moving to a greener neighbourhood.",
+        "Not everyone benefits equally. In many cities, parks are concentrated in affluent districts, while poorer neighbourhoods have little access to green space. Some local authorities have responded by converting small, unused plots of land into 'pocket parks', which require relatively little investment. Critics argue that such projects are too small to make a real difference, but supporters claim that even modest areas of greenery can encourage residents to spend more time outdoors.",
+        "Finally, there is growing interest in the economic value of urban nature. Properties located near well-maintained parks often sell for higher prices, which can increase the tax income of local governments. Ironically, this rise in value may eventually force lower-income residents out of the very areas that were improved for their benefit, a process sometimes described as 'green gentrification'."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "In the past, city planners generally considered parks to be essential.",
+              "answer": "False",
+              "evidence": "city planners regarded parks as a pleasant luxury rather than a necessity",
+              "explanation": "'Essential' = 'a necessity'. The passage says planners did NOT see parks as a necessity, so the statement contradicts the text."
+            },
+            {
+              "prompt": "Vegetation helps to lower air temperature through the evaporation of water.",
+              "answer": "True",
+              "evidence": "they cool the air as water evaporates from their leaves",
+              "explanation": "'Lower air temperature' paraphrases 'cool the air'; 'vegetation' paraphrases 'trees and grass'."
+            },
+            {
+              "prompt": "Research has proved that living near a park reduces stress.",
+              "answer": "False",
+              "evidence": "researchers are careful to point out that this does not prove that parks are the cause",
+              "explanation": "The writer explicitly says the link is NOT proved. Watch out for strong words like 'proved' in statements."
+            },
+            {
+              "prompt": "Most people who move to greener neighbourhoods do so for health reasons.",
+              "answer": "Not Given",
+              "evidence": "some studies have followed the same individuals over time, comparing how they feel before and after moving",
+              "explanation": "The passage mentions people moving, but says nothing about WHY most of them move. No information = Not Given."
+            },
+            {
+              "prompt": "Pocket parks are relatively inexpensive to create.",
+              "answer": "True",
+              "evidence": "'pocket parks', which require relatively little investment",
+              "explanation": "'Relatively inexpensive' = 'require relatively little investment'."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "What does the writer suggest about 'green gentrification'?",
+              "options": [
+                "It increases the number of parks in poor districts.",
+                "It may harm the people that park improvements were meant to help.",
+                "It reduces the tax income of local governments.",
+                "It is caused by the poor maintenance of parks."
+              ],
+              "answer": "It may harm the people that park improvements were meant to help.",
+              "evidence": "this rise in value may eventually force lower-income residents out of the very areas that were improved for their benefit",
+              "explanation": "'Harm the people... meant to help' paraphrases 'force lower-income residents out of the very areas that were improved for their benefit'. Option C is the opposite of the text (tax income increases)."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentence. Choose ONE WORD ONLY from the passage for the answer.",
+          "questions": [
+            {
+              "prompt": "In many cities, parks are found mainly in ______ districts.",
+              "accept": [
+                "affluent"
+              ],
+              "answer": "affluent",
+              "evidence": "parks are concentrated in affluent districts",
+              "explanation": "'Found mainly in' paraphrases 'concentrated in'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r0-honeybees",
+      "stage": 2,
+      "title": "The Puzzle of Declining Bee Colonies",
+      "topic": "Environment",
+      "skill": "Identifying the writer's claims and hedging language",
+      "paragraphs": [
+        "In the winter of 2006, beekeepers in the United States began reporting an alarming phenomenon: hives in which the adult worker bees had simply vanished, leaving behind the queen, the developing young and plentiful stores of honey. The condition was given the name Colony Collapse Disorder, and it quickly attracted the attention of the media, partly because honeybees play such a significant role in the pollination of crops.",
+        "Early explanations were often dramatic, ranging from mobile phone signals to genetically modified crops. Over time, however, scientists have reached a broad consensus that no single factor is responsible. Instead, bee losses appear to result from a combination of stresses that interact with and amplify one another. A colony weakened by one problem becomes far more susceptible to the next.",
+        "Among the most frequently cited of these stresses is the Varroa mite, a parasite that feeds on bees and, crucially, transmits viruses between them. Originally confined to Asia, the mite has spread to almost every continent, and colonies that are left untreated are likely to collapse within a few years. Pesticides represent a second concern. A class of chemicals known as neonicotinoids has been shown in laboratory experiments to impair the ability of bees to navigate, although the extent to which this occurs in real fields remains a subject of debate.",
+        "A third factor is the loss of diverse food sources. Large-scale agriculture tends to replace varied meadows with vast areas of a single crop, which flowers for only a few weeks each year. Bees that depend on such landscapes may experience periods of plenty followed by periods of scarcity, leaving them poorly nourished and less able to resist disease.",
+        "It is worth noting that the total number of managed honeybee colonies worldwide has not fallen; in fact, it has risen, largely because beekeepers replace lost colonies by splitting healthy ones. This has led some commentators to argue that concern about bees has been exaggerated. Others counter that this replacement is costly and that wild pollinators, which receive no such human assistance, may be in a far more precarious position."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "In affected hives, the queen bee was also missing.",
+              "answer": "False",
+              "evidence": "the adult worker bees had simply vanished, leaving behind the queen",
+              "explanation": "The queen was 'left behind', so she was NOT missing."
+            },
+            {
+              "prompt": "Scientists now generally agree that bee losses have several interacting causes.",
+              "answer": "True",
+              "evidence": "bee losses appear to result from a combination of stresses that interact with and amplify one another",
+              "explanation": "'Generally agree' = 'broad consensus'; 'several interacting causes' = 'a combination of stresses that interact'."
+            },
+            {
+              "prompt": "The Varroa mite is dangerous partly because it spreads viruses.",
+              "answer": "True",
+              "evidence": "a parasite that feeds on bees and, crucially, transmits viruses between them",
+              "explanation": "'Spreads viruses' = 'transmits viruses'. The word 'crucially' shows this is a key reason for the danger."
+            },
+            {
+              "prompt": "Field studies have confirmed that neonicotinoids affect bee navigation as much as laboratory studies suggest.",
+              "answer": "False",
+              "evidence": "the extent to which this occurs in real fields remains a subject of debate",
+              "explanation": "The field effect is still 'a subject of debate', so it has NOT been confirmed. Band 7+ readers notice hedging like 'remains a subject of debate'."
+            },
+            {
+              "prompt": "Neonicotinoids are banned in most European countries.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The passage never mentions laws or bans. Do not use your own background knowledge: if the text does not say it, the answer is Not Given."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "According to the final paragraph, why has the number of managed colonies increased?",
+              "options": [
+                "Bee diseases have become less common.",
+                "Beekeepers create new colonies from healthy ones.",
+                "Wild pollinators have moved into managed hives.",
+                "Governments have paid farmers to keep bees."
+              ],
+              "answer": "Beekeepers create new colonies from healthy ones.",
+              "evidence": "beekeepers replace lost colonies by splitting healthy ones",
+              "explanation": "'Create new colonies from healthy ones' paraphrases 'splitting healthy ones'."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentence. Choose ONE WORD ONLY from the passage for the answer.",
+          "questions": [
+            {
+              "prompt": "Wild pollinators may be in a more ______ position than managed bees.",
+              "accept": [
+                "precarious"
+              ],
+              "answer": "precarious",
+              "evidence": "may be in a far more precarious position",
+              "explanation": "'Precarious' means uncertain and dangerous. It is a useful Band 8 word for Writing Task 2 too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r0-language-death",
+      "stage": 3,
+      "title": "When a Language Falls Silent",
+      "topic": "Culture",
+      "skill": "Following complex arguments and writer's attitude",
+      "paragraphs": [
+        "Linguists estimate that roughly seven thousand languages are spoken in the world today, yet the distribution of speakers is strikingly uneven. A handful of major languages account for the overwhelming majority of the global population, while the great majority of languages are spoken by communities numbering only in the hundreds or thousands. It is among these smaller languages that the threat of extinction is most acute; some estimates suggest that as many as half of all living languages could cease to be spoken by the end of this century.",
+        "Language death is rarely the result of a community being physically wiped out, although this has happened. Far more commonly, it is a gradual process of shift, in which parents who are bilingual choose, often for entirely rational reasons, to raise their children in the dominant language of the region. That language may offer access to education, employment and social mobility, whereas the heritage language may carry associations of poverty or marginalisation. Within two or three generations, the older language may be confined to a few elderly speakers.",
+        "Why should this matter beyond the communities concerned? One argument is scientific. Each language represents a distinct solution to the problem of human communication, and the study of linguistic diversity has repeatedly overturned assumptions about what is universal in human cognition. When a language disappears without having been documented, that evidence is lost permanently. A second argument concerns knowledge: languages spoken by small communities frequently encode detailed understanding of local ecosystems, such as the medicinal uses of plants, which may not be easily translated.",
+        "Yet it would be naive to portray revitalisation as straightforward. Efforts to revive endangered languages depend overwhelmingly on the commitment of the speakers themselves, and outsiders who insist on preservation risk overlooking the very real pressures that led to the shift in the first place. The partial revival of Welsh, often cited as a success, owed much to sustained political will and public funding, conditions that few endangered-language communities enjoy.",
+        "Perhaps the most reasonable position, then, is one that acknowledges both the loss involved in language death and the autonomy of the people whose language it is. Documentation can at least ensure that a record survives, while support for community-led programmes allows speakers, rather than external experts, to decide what their linguistic future should be."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "The majority of the world's languages have a very large number of speakers.",
+              "answer": "False",
+              "evidence": "the great majority of languages are spoken by communities numbering only in the hundreds or thousands",
+              "explanation": "Only 'a handful' of languages have most speakers; 'the great majority of languages' have very few speakers. The statement contradicts this."
+            },
+            {
+              "prompt": "The writer believes that parents who stop using a heritage language are usually acting irrationally.",
+              "answer": "False",
+              "evidence": "parents who are bilingual choose, often for entirely rational reasons, to raise their children in the dominant language",
+              "explanation": "The writer says their reasons are often 'entirely rational', the opposite of 'irrationally'."
+            },
+            {
+              "prompt": "The study of rare languages has challenged ideas about what all human minds have in common.",
+              "answer": "True",
+              "evidence": "the study of linguistic diversity has repeatedly overturned assumptions about what is universal in human cognition",
+              "explanation": "'Challenged ideas' = 'overturned assumptions'; 'what all human minds have in common' = 'what is universal in human cognition'. This is a Band 8–9 level paraphrase."
+            },
+            {
+              "prompt": "Welsh is now spoken by a larger number of people than at any time in its history.",
+              "answer": "Not Given",
+              "evidence": "The partial revival of Welsh, often cited as a success",
+              "explanation": "The passage calls the revival 'partial' and a 'success' but gives no historical speaker numbers."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "What is the writer's main point in the fourth paragraph?",
+              "options": [
+                "Language revival is impossible without outside experts.",
+                "The revival of Welsh proves that any language can be saved.",
+                "Language revival is difficult and depends on speakers and favourable conditions.",
+                "Public funding is the only factor that matters in language revival."
+              ],
+              "answer": "Language revival is difficult and depends on speakers and favourable conditions.",
+              "evidence": "Efforts to revive endangered languages depend overwhelmingly on the commitment of the speakers themselves",
+              "explanation": "Option D is too extreme ('the only factor'); option B contradicts 'conditions that few... communities enjoy'. At Band 8+, reject options with extreme words."
+            },
+            {
+              "prompt": "Which best describes the writer's overall attitude?",
+              "options": [
+                "Balanced: recognising the loss while respecting communities' choices.",
+                "Strongly in favour of forcing communities to preserve their languages.",
+                "Indifferent to whether languages survive.",
+                "Convinced that documentation is pointless."
+              ],
+              "answer": "Balanced: recognising the loss while respecting communities' choices.",
+              "evidence": "acknowledges both the loss involved in language death and the autonomy of the people whose language it is",
+              "explanation": "'Acknowledges both... and...' signals a balanced position. 'Autonomy' = respecting their choices."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentence. Choose ONE WORD ONLY from the passage for the answer.",
+          "questions": [
+            {
+              "prompt": "Smaller languages often contain knowledge about local ______, such as medicinal plants.",
+              "accept": [
+                "ecosystems",
+                "ecosystem"
+              ],
+              "answer": "ecosystems",
+              "evidence": "encode detailed understanding of local ecosystems, such as the medicinal uses of plants",
+              "explanation": "'Contain knowledge about' paraphrases 'encode detailed understanding of'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

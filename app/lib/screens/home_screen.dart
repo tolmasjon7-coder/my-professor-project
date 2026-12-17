@@ -6,7 +6,7 @@ import '../widgets/common.dart';
 import 'progress_screen.dart';
 import 'reading_list_screen.dart';
 import 'vocabulary_screen.dart';
-import 'writing_list_screen.dart';
+import 'writing_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -40,7 +40,7 @@ class HomeScreen extends StatelessWidget {
           ),
           body: PageBody(
             children: [
-              Text('IELTS Reading & Writing',
+              Text('IELTS Academic Reading & Writing',
                   style: theme.textTheme.headlineSmall),
               const SizedBox(height: 4),
               Text(
@@ -67,15 +67,16 @@ class HomeScreen extends StatelessWidget {
                     icon: Icons.menu_book,
                     title: 'Reading',
                     subtitle:
-                        '${_plural(content.passagesFor(stage).length, 'passage')} · paraphrase & question types',
+                        '${_plural(content.passagesFor(stage).length, 'passage')} · all IELTS question types',
                     onTap: () => _open(context, const ReadingListScreen()),
                   ),
                   _ModuleCard(
                     icon: Icons.edit_note,
                     title: 'Writing',
                     subtitle:
-                        '${_plural(content.promptsFor(stage).length, 'Task 2 essay')} · timer · self-check',
-                    onTap: () => _open(context, const WritingListScreen()),
+                        '${_plural(content.lessonsFor(stage).length, 'lesson')} · '
+                        '${_plural(content.exercisesFor(stage).length, 'exercise set')} · Task 1 & 2',
+                    onTap: () => _open(context, const WritingScreen()),
                   ),
                   _ModuleCard(
                     icon: Icons.style,

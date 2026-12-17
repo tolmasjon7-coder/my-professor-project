@@ -1,0 +1,570 @@
+{
+  "passages": [
+    {
+      "id": "r2b-deep-sea-mining",
+      "stage": 2,
+      "title": "The Debate over Deep-Sea Mining",
+      "topic": "Environment",
+      "skill": "Matching headings and the writer's claims",
+      "paragraphs": [
+        "For most of human history, the deep ocean floor was regarded as remote, dark and largely irrelevant to economic life. Lying several kilometres below the surface, the vast abyssal plains were assumed to be little more than featureless expanses of mud. Scientific expeditions in the late nineteenth century, however, revealed that parts of this seabed are scattered with potato-sized lumps of rock, now known as polymetallic nodules, which contain valuable metals such as manganese, nickel, cobalt and copper. For much of the twentieth century, the technical difficulty and cost of recovering them kept deep-sea mining largely theoretical. Today, rising demand for the metals used in batteries and electrical networks has revived interest, and whether such mining should go ahead has become one of the most contentious questions in ocean policy.",
+        "Supporters of the industry present it as an essential part of the transition away from fossil fuels. Electric vehicles, wind turbines and large-scale energy storage all require substantial quantities of metals, and some analysts predict that supplies from land-based mines will struggle to keep pace. Advocates also point out that mining on land carries serious costs of its own: forests are cleared, rivers may be polluted, and in some regions extraction has been associated with poor working conditions and conflict. Nodules, by contrast, rest loosely on the surface of the sediment, so collecting them would not require explosives, deep excavation or the removal of large volumes of waste rock. On this view, the seabed offers a way of obtaining critical materials with a smaller footprint than conventional mining.",
+        "Many marine scientists are unconvinced. Their principal objection is not that deep-sea mining would be uniquely destructive, but that too little is known to judge its consequences with any confidence. The deep sea is among the least explored environments on Earth, and biological surveys of nodule fields regularly find organisms that have never been formally described. Without an understanding of which species live there, how widely they are distributed and how they interact, it is difficult to predict whether removing habitat in one area would merely reduce local populations or drive some species to extinction.",
+        "The nodules themselves are a central part of the problem. They form extraordinarily slowly, growing by only a few millimetres over a million years, and they provide one of the few hard surfaces in an otherwise soft, muddy landscape. Sponges, corals and other animals that need something solid to attach to depend on them. Once nodules are collected, this habitat cannot be expected to return on any timescale meaningful to humans. Evidence from small-scale experiments supports this concern: in areas of seabed that were deliberately disturbed several decades ago, the tracks left by equipment remain clearly visible, and animal communities do not appear to have fully recovered.",
+        "Disturbance would also extend well beyond the strip of seabed being mined. Collecting machines are expected to stir up clouds of fine sediment, and further plumes may be created if waste water is discharged after the nodules have been separated from it on a surface vessel. In the still waters of the deep ocean, such particles could drift for considerable distances before settling, potentially smothering filter-feeding animals far from the original site. Noise and artificial light, both largely absent from the deep sea, are further sources of concern, although their effects on deep-sea organisms remain poorly understood.",
+        "Questions of governance add another layer of complexity. Much of the seabed of greatest commercial interest lies in international waters, beyond the jurisdiction of any single country. Under international law, the mineral resources of this area are regarded as the 'common heritage of mankind', and an intergovernmental authority is responsible both for permitting their exploitation and for protecting the marine environment from its harmful effects. Critics argue that these two responsibilities sit uneasily together, and that a body charged with enabling an industry may find it difficult to act as its strictest regulator. A number of governments, along with some large manufacturers, have called for a pause until the science is better established, while others argue that clear rules would be preferable to continued uncertainty.",
+        "Finally, the economic case may be less secure than it first appears. Battery technology is changing rapidly, and some widely used battery types already avoid nickel and cobalt altogether. Improved recycling could also reduce demand for newly mined metals over the coming decades. If either trend accelerates, the commercial rationale for operating at great depth and expense could weaken considerably. None of this settles the debate, but it suggests that the choice is not simply between deep-sea mining and a failed energy transition. Whether the seabed is eventually mined may depend as much on decisions made in laboratories and factories as on those made by regulators."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. There are more headings than paragraphs.",
+          "options": [
+            "i  A habitat that cannot be quickly replaced",
+            "ii  Effects that may spread well beyond the mining site",
+            "iii  Doubts about future demand for seabed metals",
+            "iv  A case built on comparison with mining on land",
+            "v  The gaps in current scientific knowledge",
+            "vi  A possible conflict between two roles",
+            "vii  New machines designed to reduce damage",
+            "viii  Early attempts at commercial extraction"
+          ],
+          "questions": [
+            {
+              "prompt": "Paragraph B",
+              "answer": "iv  A case built on comparison with mining on land",
+              "evidence": "Advocates also point out that mining on land carries serious costs of its own",
+              "explanation": "The supporters' argument rests on contrasting seabed nodules with land mining ('by contrast', 'a smaller footprint than conventional mining'). Heading iii is a trap: the paragraph mentions rising demand, but expresses no doubt about it; that idea belongs to paragraph G."
+            },
+            {
+              "prompt": "Paragraph C",
+              "answer": "v  The gaps in current scientific knowledge",
+              "evidence": "too little is known to judge its consequences with any confidence",
+              "explanation": "'Gaps in knowledge' paraphrases 'too little is known', 'least explored' and 'never been formally described'. The paragraph is about uncertainty, not about the damage itself."
+            },
+            {
+              "prompt": "Paragraph D",
+              "answer": "i  A habitat that cannot be quickly replaced",
+              "evidence": "this habitat cannot be expected to return on any timescale meaningful to humans",
+              "explanation": "'Cannot be quickly replaced' paraphrases 'cannot be expected to return on any timescale meaningful to humans', supported by the slow growth of nodules and the slow recovery of disturbed areas."
+            },
+            {
+              "prompt": "Paragraph E",
+              "answer": "ii  Effects that may spread well beyond the mining site",
+              "evidence": "Disturbance would also extend well beyond the strip of seabed being mined.",
+              "explanation": "The topic sentence ('extend well beyond the strip of seabed being mined') matches 'spread well beyond the mining site'; the sediment plumes 'drift for considerable distances'. Heading vii is a distractor: collecting machines are mentioned only as a cause of plumes, not as new technology to reduce damage."
+            },
+            {
+              "prompt": "Paragraph F",
+              "answer": "vi  A possible conflict between two roles",
+              "evidence": "Critics argue that these two responsibilities sit uneasily together",
+              "explanation": "'Two roles' = 'two responsibilities' (permitting exploitation and protecting the environment); 'conflict' paraphrases 'sit uneasily together'."
+            }
+          ]
+        },
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES, NO or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "The main worry of many marine scientists is that deep-sea mining would cause more damage than any other kind of mining.",
+              "answer": "No",
+              "evidence": "Their principal objection is not that deep-sea mining would be uniquely destructive, but that too little is known to judge its consequences with any confidence.",
+              "explanation": "'Main worry' = 'principal objection'. The writer says the objection is NOT that it is 'uniquely destructive' (more damaging than anything else) but that too little is known, so the statement contradicts the text."
+            },
+            {
+              "prompt": "Some people doubt whether a single organisation can effectively both promote seabed mining and control it.",
+              "answer": "Yes",
+              "evidence": "a body charged with enabling an industry may find it difficult to act as its strictest regulator",
+              "explanation": "'Promote' paraphrases 'enabling an industry'; 'control' paraphrases 'act as its strictest regulator'; 'some people doubt' reflects 'Critics argue... may find it difficult'."
+            },
+            {
+              "prompt": "Mining companies have generally been reluctant to share their environmental data with independent scientists.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The passage discusses scientists' lack of knowledge and the role of governments and manufacturers, but it never mentions companies sharing or withholding data. Do not infer a reason for the knowledge gap that the writer does not state."
+            },
+            {
+              "prompt": "The writer believes that without deep-sea mining the shift to renewable energy is bound to fail.",
+              "answer": "No",
+              "evidence": "the choice is not simply between deep-sea mining and a failed energy transition",
+              "explanation": "The writer explicitly rejects this either/or view, pointing to new battery types and recycling as alternatives. The statement is the opposite of the writer's claim."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "Because nodules rest loosely on the sediment, gathering them would not involve the use of ______ or deep digging.",
+              "answer": "explosives",
+              "accept": [
+                "explosives"
+              ],
+              "evidence": "collecting them would not require explosives, deep excavation or the removal of large volumes of waste rock",
+              "explanation": "'Gathering' = 'collecting'; 'deep digging' = 'deep excavation'. The missing item from the same list is 'explosives'."
+            },
+            {
+              "prompt": "Surveys of nodule fields often discover creatures that have never been ______.",
+              "answer": "formally described",
+              "accept": [
+                "formally described",
+                "described"
+              ],
+              "evidence": "biological surveys of nodule fields regularly find organisms that have never been formally described",
+              "explanation": "'Often discover creatures' paraphrases 'regularly find organisms'. The words after 'never been' complete the sentence."
+            },
+            {
+              "prompt": "Nodules are important to animals such as sponges because they are among the few ______ in a mostly muddy environment.",
+              "answer": "hard surfaces",
+              "accept": [
+                "hard surfaces"
+              ],
+              "evidence": "they provide one of the few hard surfaces in an otherwise soft, muddy landscape",
+              "explanation": "'Mostly muddy environment' paraphrases 'otherwise soft, muddy landscape'. Note the plural: 'among the few hard surfaces'."
+            },
+            {
+              "prompt": "Under international law, the minerals of the seabed outside national control are treated as the ______ of mankind.",
+              "answer": "common heritage",
+              "accept": [
+                "common heritage"
+              ],
+              "evidence": "the mineral resources of this area are regarded as the 'common heritage of mankind'",
+              "explanation": "'Outside national control' paraphrases 'beyond the jurisdiction of any single country'; 'are treated as' = 'are regarded as'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2b-placebo-effect",
+      "stage": 2,
+      "title": "The Puzzle of the Placebo Effect",
+      "topic": "Health & Medicine",
+      "skill": "Matching features and the writer's attitude",
+      "paragraphs": [
+        "In medical research, a placebo is a treatment that contains no active ingredient: a sugar pill, an injection of salt water, or even a sham procedure that imitates surgery without actually performing it. The word itself comes from Latin and means 'I shall please'. Placebos are traditionally used as a benchmark in clinical trials, allowing researchers to determine whether a new drug performs better than an inactive substitute. Yet patients who receive placebos frequently report that they feel better, and this observation has puzzled doctors for generations. If a pill contains nothing of medical value, how can it apparently relieve symptoms?",
+        "Part of the answer, according to statisticians, is that much of what is called the placebo effect is not an effect of the placebo at all. Many illnesses fluctuate or improve naturally over time, and people tend to seek treatment, or to join clinical trials, when their symptoms are at their worst. Because extreme states tend to be followed by less extreme ones, a phenomenon known as regression to the mean, such patients are likely to feel somewhat better later regardless of what they receive. Statisticians therefore argue that the only reliable way to isolate a genuine placebo effect is to compare patients given a placebo with a group who receive no treatment whatsoever, a comparison that relatively few trials include. Where such comparisons have been made, the differences have often turned out to be smaller than popular accounts suggest.",
+        "Nevertheless, it would be a mistake to conclude that the effect is entirely illusory. Neuroscientists have shown that, at least in the case of pain, placebos can produce measurable changes in the body. When people expect relief, the brain appears to release its own natural painkillers, chemicals that act on the same receptors as opioid drugs. Strikingly, drugs that block these receptors can reduce or even eliminate placebo pain relief, which suggests that the effect has a genuine biological basis rather than simply reflecting what patients choose to report. Brain imaging has also indicated that expectation alters activity in regions involved in processing pain.",
+        "Two psychological mechanisms are generally thought to be at work. The first is expectation: patients who believe that a treatment will help are more likely to experience improvement. The second is conditioning, a form of learning in which the body comes to associate a particular routine, such as swallowing a tablet, with the effects of an active drug taken in the past. Expectations can be shaped by what patients are told, by their previous experiences of treatment and even by the appearance of the medicine itself. The context of treatment matters too. Some studies suggest that injections tend to produce stronger placebo responses than pills, and that a confident, sympathetic practitioner may enhance the effect, although findings of this kind vary considerably between studies.",
+        "Importantly, placebos seem to work far better for some complaints than for others. Their influence is most evident for symptoms that patients experience subjectively, such as pain, nausea and fatigue. Even here, responses differ widely from one person to another, and researchers have so far struggled to predict who will respond and who will not. There is little convincing evidence that a placebo can shrink a tumour, repair a damaged joint or cure an infection. For this reason, clinicians stress that a patient who feels better after a placebo has not necessarily become healthier, and they warn that enthusiasm for the effect should never lead to effective treatment being withheld.",
+        "The placebo also has a darker counterpart. In what is known as the nocebo effect, negative expectations produce unpleasant symptoms. Participants in clinical trials who receive placebos sometimes report side effects such as headaches or dizziness, apparently because they have been warned that the real drug might cause them. This creates a dilemma for doctors: patients have a right to be informed about possible side effects, yet the information itself may make those effects more likely to occur. Some researchers have suggested that the way risks are explained, rather than whether they are mentioned at all, could ease this tension, for instance by stressing how many patients experience no side effects.",
+        "Perhaps the most intriguing recent development concerns so-called open-label placebos, in which patients are told openly that they are receiving an inactive pill. Conventional wisdom held that deception was essential, since a placebo should only work if the patient believes it to be real. However, a number of small trials have reported that some patients, particularly those with certain long-term conditions, describe improvements even when they know the truth. Ethicists have welcomed this line of research, since prescribing placebos deceptively undermines the trust on which medical care depends. Most researchers agree, however, that larger and more rigorous trials will be needed before firm conclusions can be drawn."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "In clinical trials, the performance of a new drug is judged against that of an inactive substitute.",
+              "answer": "True",
+              "evidence": "allowing researchers to determine whether a new drug performs better than an inactive substitute",
+              "explanation": "'Judged against' paraphrases 'used as a benchmark' and 'determine whether a new drug performs better than'. The phrase 'inactive substitute' refers to the placebo."
+            },
+            {
+              "prompt": "Most clinical trials include a group of patients who receive no treatment of any kind.",
+              "answer": "False",
+              "evidence": "a comparison that relatively few trials include",
+              "explanation": "'No treatment of any kind' = 'no treatment whatsoever'. The passage says relatively FEW trials include such a group, which contradicts 'most'."
+            },
+            {
+              "prompt": "Drugs that prevent the body's natural painkillers from working can weaken the pain relief produced by placebos.",
+              "answer": "True",
+              "evidence": "drugs that block these receptors can reduce or even eliminate placebo pain relief",
+              "explanation": "'Prevent the body's natural painkillers from working' paraphrases 'block these receptors' (the receptors the natural painkillers act on); 'weaken' = 'reduce'."
+            },
+            {
+              "prompt": "Older participants in clinical trials are more likely than younger ones to experience nocebo side effects.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Paragraph F explains that warnings about side effects may cause nocebo symptoms, but age is never mentioned. Nothing in the passage compares older and younger participants."
+            },
+            {
+              "prompt": "So far, open-label placebos have mainly been tested in large-scale trials.",
+              "answer": "False",
+              "evidence": "a number of small trials have reported that some patients",
+              "explanation": "The evidence comes from 'small trials', and researchers say 'larger and more rigorous trials will be needed', so the statement contradicts the passage."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Match each statement with the correct group of people. You may use any option more than once, and some options may not be used.",
+          "options": [
+            "statisticians",
+            "neuroscientists",
+            "clinicians",
+            "ethicists",
+            "trial participants"
+          ],
+          "questions": [
+            {
+              "prompt": "Feeling better after taking a placebo does not necessarily mean that a patient's health has improved.",
+              "answer": "clinicians",
+              "evidence": "clinicians stress that a patient who feels better after a placebo has not necessarily become healthier",
+              "explanation": "'Health has improved' paraphrases 'become healthier'. This view is attributed to clinicians in paragraph E."
+            },
+            {
+              "prompt": "Improvements seen in patients given a placebo may partly reflect the natural course of their illness.",
+              "answer": "statisticians",
+              "evidence": "Many illnesses fluctuate or improve naturally over time",
+              "explanation": "Paragraph B gives the statisticians' explanation: illnesses 'improve naturally', and regression to the mean makes patients feel better 'regardless of what they receive'."
+            },
+            {
+              "prompt": "Giving patients placebos without telling them can damage their confidence in medical care.",
+              "answer": "ethicists",
+              "evidence": "prescribing placebos deceptively undermines the trust on which medical care depends",
+              "explanation": "'Without telling them' = 'deceptively'; 'damage their confidence' = 'undermines the trust'. This is the ethicists' reason for welcoming open-label research. 'Trial participants' is a distractor: they report symptoms but express no view."
+            },
+            {
+              "prompt": "The pain relief produced by placebos involves real physical changes rather than simply what patients say they feel.",
+              "answer": "neuroscientists",
+              "evidence": "Neuroscientists have shown that, at least in the case of pain, placebos can produce measurable changes in the body.",
+              "explanation": "'Real physical changes' paraphrases 'measurable changes in the body' and 'a genuine biological basis'; 'what patients say they feel' = 'what patients choose to report'."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "According to statisticians, why might patients in a trial improve even if they receive only a placebo?",
+              "options": [
+                "They are given more attention than usual by medical staff.",
+                "Placebos often contain small amounts of active ingredients.",
+                "They usually enter trials when their symptoms are unusually severe.",
+                "They wish to please the researchers who are conducting the trial."
+              ],
+              "answer": "They usually enter trials when their symptoms are unusually severe.",
+              "evidence": "people tend to seek treatment, or to join clinical trials, when their symptoms are at their worst",
+              "explanation": "'Unusually severe' = 'at their worst'; extreme states are followed by less extreme ones, so improvement is likely anyway. Attention from staff is mentioned only in paragraph D (a 'sympathetic practitioner'), and placebos by definition contain 'no active ingredient'."
+            },
+            {
+              "prompt": "What does the writer say about conditioning?",
+              "options": [
+                "It involves the body linking a familiar routine with the effects of earlier medication.",
+                "It has a stronger influence on patients than expectation does.",
+                "It only occurs when a treatment is given by injection.",
+                "It explains why sympathetic practitioners achieve better results."
+              ],
+              "answer": "It involves the body linking a familiar routine with the effects of earlier medication.",
+              "evidence": "the body comes to associate a particular routine, such as swallowing a tablet, with the effects of an active drug taken in the past",
+              "explanation": "'Linking' = 'associate'; 'earlier medication' = 'an active drug taken in the past'. The writer never compares the strength of conditioning and expectation, and injections and practitioners are discussed as separate contextual factors."
+            },
+            {
+              "prompt": "Why does the writer mention tumours, damaged joints and infections?",
+              "options": [
+                "to show that placebos can sometimes cause physical harm",
+                "to list conditions for which placebos are often prescribed",
+                "to illustrate the importance of a confident practitioner",
+                "to give examples where an objective benefit from placebos is doubtful"
+              ],
+              "answer": "to give examples where an objective benefit from placebos is doubtful",
+              "evidence": "There is little convincing evidence that a placebo can shrink a tumour, repair a damaged joint or cure an infection.",
+              "explanation": "These are physical, measurable conditions contrasted with subjective symptoms such as pain; 'doubtful' paraphrases 'little convincing evidence'. Harm from placebos is the nocebo effect in paragraph F, not this example."
+            },
+            {
+              "prompt": "Which of the following best describes the writer's attitude towards research on open-label placebos?",
+              "options": [
+                "dismissive, because deception is necessary for a placebo to work",
+                "interested, but aware that the evidence is still limited",
+                "confident that they will soon be widely prescribed",
+                "concerned that they raise serious ethical problems"
+              ],
+              "answer": "interested, but aware that the evidence is still limited",
+              "evidence": "Perhaps the most intriguing recent development concerns so-called open-label placebos",
+              "explanation": "'Most intriguing' shows interest, while 'small trials' and 'larger and more rigorous trials will be needed' show caution. The need for deception is called 'conventional wisdom', which the new research challenges, and it is deceptive placebos, not open-label ones, that raise ethical problems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2b-invasive-species",
+      "stage": 2,
+      "title": "Managing Invasive Species",
+      "topic": "Ecology",
+      "skill": "Locating information and the writer's claims",
+      "paragraphs": [
+        "Human beings have been moving plants and animals around the world for thousands of years, sometimes deliberately and sometimes by accident. Crops and livestock accompanied migrating farmers; rats travelled in the holds of ships; ornamental plants were carried across oceans to decorate gardens. Most of these introduced species never establish themselves in the wild, and of those that do, only a minority spread aggressively enough to cause serious harm. This minority, however, can have dramatic consequences. Species described as invasive may outcompete native wildlife for food and space, prey on animals that have no evolved defences against them, spread disease, and damage agriculture, fisheries and infrastructure. They are widely regarded as one of the leading drivers of biodiversity loss worldwide.",
+        "Islands provide some of the clearest illustrations of the danger. Species that evolved in isolation, without mammalian predators, often lack the instinctive behaviour needed to escape them. Many island birds nest on the ground, and some have lost the ability to fly altogether. When rats, cats or stoats arrive, such species can decline with alarming speed, and a large share of the bird extinctions recorded in recent centuries have occurred on islands. Yet islands are also where conservationists have achieved their most notable successes. Because an island is a bounded space, it is possible, with enough effort, to remove every individual of an invasive species, and rodents have now been eradicated from hundreds of islands around the world, including some of considerable size. Seabird colonies on such islands have frequently begun to recover in the years that followed.",
+        "On continents, complete eradication is rarely achievable once a species has become widespread, and managers must usually settle for control: reducing numbers to a level at which the damage is tolerable. This is an open-ended commitment, since populations tend to rebound as soon as efforts are relaxed. For this reason, ecologists consistently emphasise that prevention is far more cost-effective than cure. Inspecting cargo, regulating the trade in live animals and plants, and treating the ballast water that ships take on in one port and discharge in another can all reduce the chance of new arrivals. Where prevention fails, the next best option is early detection, because a newly established population confined to a small area may still be eliminated before it spreads.",
+        "One of the more controversial tools available is biological control, in which a natural enemy of the invader, typically a predator, parasite or disease from its native range, is deliberately released. The approach has a mixed history. In the early twentieth century, prickly pear cactus, which had spread across vast areas of farmland in eastern Australia, was brought under control largely through the introduction of a moth whose larvae feed on it. Some years later, however, the cane toad was introduced into Australia in the hope that it would control beetles damaging sugar cane. It had little effect on the beetles, and instead spread across much of the north of the continent, where it poisons many of the native predators that attempt to eat it. Modern programmes therefore involve years of testing to confirm that a proposed agent will attack only its intended target.",
+        "Even when the methods are effective, the management of invasive species frequently provokes public disagreement. Programmes that involve killing animals, particularly appealing mammals such as deer, squirrels or wild horses, can attract strong opposition from people who regard them as cruel or unnecessary. Conservation managers argue that failing to act also has victims, namely the native species that decline as a result, but these losses are often far less visible to the public. Some programmes have tried to reduce conflict by involving local communities from the outset, or by favouring methods such as fertility control, though such alternatives are usually slower and more expensive.",
+        "Within the scientific community, too, there is debate about how invasive species should be viewed. A minority of ecologists argue that the distinction between 'native' and 'non-native' has been given too much weight, and that species should be judged by their effects rather than their origins. They point out that some introduced species provide food or shelter for native wildlife, and that in heavily altered landscapes, removing them may do more harm than good. Critics of this position respond that it underestimates how often apparently harmless introductions later become destructive, sometimes decades after their arrival.",
+        "Climate change is likely to complicate the picture further. As temperatures rise, many species are shifting their ranges towards the poles or to higher altitudes, and some of these newcomers will inevitably disrupt existing ecosystems. It is not obvious whether a species that has moved without direct human help should be treated in the same way as one that arrived in a ship's hold. What seems clear is that managing invasive species will remain a matter of difficult judgements about which changes to resist, which to accept, and how to use limited resources most wisely."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "questions": [
+            {
+              "prompt": "a reason why efforts to limit an invasive population can never simply stop",
+              "answer": "C",
+              "evidence": "This is an open-ended commitment, since populations tend to rebound as soon as efforts are relaxed.",
+              "explanation": "'Can never simply stop' paraphrases 'an open-ended commitment'; the reason is that populations 'rebound as soon as efforts are relaxed'."
+            },
+            {
+              "prompt": "an explanation of why certain animals are poorly equipped to deal with newly arrived predators",
+              "answer": "B",
+              "evidence": "Species that evolved in isolation, without mammalian predators, often lack the instinctive behaviour needed to escape them.",
+              "explanation": "'Poorly equipped' paraphrases 'lack the instinctive behaviour needed to escape'. Paragraph A mentions 'no evolved defences' only in passing, without explaining why; paragraph B gives the reason (evolution in isolation)."
+            },
+            {
+              "prompt": "a question about how species that spread without human assistance should be regarded",
+              "answer": "G",
+              "evidence": "It is not obvious whether a species that has moved without direct human help should be treated in the same way as one that arrived in a ship's hold.",
+              "explanation": "'Without human assistance' = 'without direct human help'; the uncertainty ('It is not obvious whether') is the question. Paragraph F also discusses how species 'should be viewed', but concerns introduced species, not ones that move on their own."
+            },
+            {
+              "prompt": "an example of a species introduction that did not achieve its intended purpose",
+              "answer": "D",
+              "evidence": "It had little effect on the beetles",
+              "explanation": "The cane toad was introduced 'in the hope that it would control beetles', but 'had little effect' on them, so it failed in its intended purpose."
+            },
+            {
+              "prompt": "a suggestion that the damage caused by doing nothing may go unnoticed by many people",
+              "answer": "E",
+              "evidence": "these losses are often far less visible to the public",
+              "explanation": "'Doing nothing' = 'failing to act'; 'go unnoticed by many people' paraphrases 'far less visible to the public'."
+            }
+          ]
+        },
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES, NO or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "The majority of species that humans introduce to new places go on to cause serious damage.",
+              "answer": "No",
+              "evidence": "Most of these introduced species never establish themselves in the wild, and of those that do, only a minority spread aggressively enough to cause serious harm.",
+              "explanation": "The writer says most introduced species never even establish themselves, and only 'a minority' of the rest cause serious harm, which contradicts 'the majority'."
+            },
+            {
+              "prompt": "Treating ships' ballast water is the single most effective way of preventing new introductions.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Ballast water treatment is listed as one of several preventive measures that 'can all reduce the chance of new arrivals', but the writer never ranks them, so we cannot say which is most effective."
+            },
+            {
+              "prompt": "Alternatives to killing animals, such as fertility control, generally take longer and cost more.",
+              "answer": "Yes",
+              "evidence": "such alternatives are usually slower and more expensive",
+              "explanation": "'Generally' = 'usually'; 'take longer' = 'slower'; 'cost more' = 'more expensive'."
+            },
+            {
+              "prompt": "Most ecologists now accept that a species' origin matters less than its effects.",
+              "answer": "No",
+              "evidence": "A minority of ecologists argue that the distinction between 'native' and 'non-native' has been given too much weight",
+              "explanation": "This view is held by 'a minority of ecologists', not most, and the writer notes that critics reject it. The word 'most' makes the statement contradict the text."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "Biological control involves releasing a natural enemy of an invasive species, such as a predator, a parasite or a ______, taken from its native range.",
+              "answer": "disease",
+              "accept": [
+                "disease"
+              ],
+              "evidence": "typically a predator, parasite or disease from its native range",
+              "explanation": "The summary repeats the list of natural enemies; 'releasing' paraphrases 'is deliberately released'. The missing third item is 'disease'."
+            },
+            {
+              "prompt": "In eastern Australia, prickly pear was brought under control mainly by the larvae of a ______.",
+              "answer": "moth",
+              "accept": [
+                "moth"
+              ],
+              "evidence": "was brought under control largely through the introduction of a moth whose larvae feed on it",
+              "explanation": "'Mainly' = 'largely'. The larvae that feed on the cactus belong to a moth."
+            },
+            {
+              "prompt": "The cane toad was supposed to reduce the number of ______ that were harming sugar cane, but it failed to do so.",
+              "answer": "beetles",
+              "accept": [
+                "beetles"
+              ],
+              "evidence": "in the hope that it would control beetles damaging sugar cane",
+              "explanation": "'Harming' = 'damaging'; 'was supposed to' paraphrases 'in the hope that it would'. 'Predators' is a trap: the toad poisons native predators, but it was not meant to reduce them."
+            },
+            {
+              "prompt": "As a result, today's programmes include years of ______ to make sure an agent attacks nothing except its target.",
+              "answer": "testing",
+              "accept": [
+                "testing"
+              ],
+              "evidence": "Modern programmes therefore involve years of testing to confirm that a proposed agent will attack only its intended target.",
+              "explanation": "'Today's programmes' = 'modern programmes'; 'attacks nothing except its target' = 'attack only its intended target'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2b-passive-cooling",
+      "stage": 2,
+      "title": "Keeping Cool without Machines",
+      "topic": "Architecture",
+      "skill": "Paraphrase recognition and summary completion",
+      "paragraphs": [
+        "Long before the invention of mechanical air conditioning, people living in some of the hottest regions on Earth found ways to make their homes bearable during the summer months. They had no access to electricity, yet many of the buildings they produced remained noticeably cooler inside than out. Many of these methods were refined over generations through trial and error, long before the physics behind them was formally understood. Today, partly because the demand for air conditioning is rising steeply, and with it the consumption of energy, architects and engineers are re-examining these traditional techniques, which are collectively known as passive cooling because they rely on design rather than on powered machinery.",
+        "Among the most striking examples is the wind catcher, a tower that rises above the roof of a building and is open near the top on one or more sides. Wind catchers are associated particularly with the Iranian plateau and the Gulf region, where they have been built for centuries. Their basic principle is simple: the tower captures moving air above roof level, where breezes are stronger and carry less dust, and channels it down into the rooms below. When the wind drops, the tower can work in reverse, since warm indoor air rises and escapes through the top, drawing in replacement air from elsewhere in the building. In some houses, the incoming air was passed over water, for instance in a basement pool or an underground channel, so that evaporation could lower its temperature further.",
+        "The courtyard performs a complementary role. Enclosed on all sides by rooms, a deep courtyard receives direct sunlight for only part of the day, and much of its floor and walls remain in shade. At night, cool air settles into this sheltered space and is then gradually released into the surrounding rooms. Many courtyards also contained trees, plants and fountains, which not only provided pleasure but also cooled the air through evaporation. Because the rooms around it could open onto the courtyard rather than onto the street, the household was also shielded from much of the hot, dusty wind. In this sense, the courtyard functioned as a kind of private microclimate, protected from the heat and dust of the street outside.",
+        "Perhaps the most widespread technique of all involves the material from which walls are made. In hot, dry regions, buildings were frequently constructed with very thick walls of mud brick, rammed earth or stone. Such materials have what engineers call high thermal mass: they absorb heat slowly and release it slowly. During the day, heat from the sun takes many hours to pass through the wall, so the interior stays relatively cool; at night, when the outside air has cooled, the stored heat is gradually given off, and opening the building to night breezes helps to carry it away. The strategy depends on a significant difference between daytime and night-time temperatures, which is characteristic of desert climates.",
+        "This dependence explains why traditional architecture in hot, humid regions often looks quite different. Where nights remain warm and the air is heavy with moisture, thick walls offer little benefit, because they have no opportunity to lose the heat they have absorbed. In parts of South-East Asia, for example, traditional houses were commonly built from lightweight timber and raised above the ground on posts, with large openings and steep roofs that allowed air to move freely through the building. Here, the priority was not to store coolness but to maximise ventilation and shade.",
+        "Smaller details contributed too. Narrow, winding streets in many old cities kept much of the ground in shadow throughout the day. Wooden lattice screens over windows reduced glare while still admitting breezes, and in some cultures also allowed occupants to look out without being seen. Light-coloured exterior surfaces reflected a portion of the sun's radiation. In many households, daily life itself moved around the building according to the season and the time of day, with families retreating to the coolest rooms in the afternoon and, in some regions, sleeping on flat roofs during the hottest months.",
+        "Enthusiasm for these methods should nevertheless be tempered by realism. Passive techniques generally make buildings more comfortable rather than genuinely cold, and they may struggle during the extreme heatwaves that are becoming more frequent. Many were designed for low-density settlements and for ways of life that have largely disappeared; a wind catcher, for example, is less effective when surrounded by tall modern buildings that block the wind. Thick walls and small windows can also make interiors rather dark, and earthen materials require regular maintenance. For these reasons, most specialists see traditional designs not as a replacement for modern technology but as a source of principles that can reduce the need for it. Combining shading, ventilation and thermal mass with efficient mechanical systems is likely to prove more realistic than abandoning air conditioning altogether."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "The growing amount of energy used for air conditioning has contributed to renewed interest in traditional cooling methods.",
+              "answer": "True",
+              "evidence": "partly because the demand for air conditioning is rising steeply, and with it the consumption of energy, architects and engineers are re-examining these traditional techniques",
+              "explanation": "'Renewed interest' paraphrases 're-examining'; 'has contributed to' reflects 'partly because'; 'energy used' = 'consumption of energy'. The passage gives rising energy consumption as one cause of the re-examination."
+            },
+            {
+              "prompt": "Wind catchers were first developed in the Gulf region.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The passage says wind catchers are 'associated particularly with the Iranian plateau and the Gulf region' and 'have been built for centuries', but it never says where they were first invented."
+            },
+            {
+              "prompt": "A wind catcher can continue to move air through a building even when there is no breeze.",
+              "answer": "True",
+              "evidence": "When the wind drops, the tower can work in reverse",
+              "explanation": "'When there is no breeze' = 'when the wind drops'. Warm air escapes through the top and draws in replacement air, so air still moves through the building."
+            },
+            {
+              "prompt": "A deep courtyard is exposed to direct sunlight throughout the day.",
+              "answer": "False",
+              "evidence": "a deep courtyard receives direct sunlight for only part of the day",
+              "explanation": "'Throughout the day' contradicts 'for only part of the day'; much of the courtyard also 'remain[s] in shade'."
+            },
+            {
+              "prompt": "Thick walls of earth or stone work best in climates where daytime and night-time temperatures are similar.",
+              "answer": "False",
+              "evidence": "The strategy depends on a significant difference between daytime and night-time temperatures",
+              "explanation": "The passage says thick walls need a 'significant difference' between day and night temperatures, the opposite of 'similar'. Paragraph E confirms they offer little benefit where nights stay warm."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "Why, in some houses, was incoming air passed over water?",
+              "options": [
+                "to remove dust brought in from outside",
+                "to increase the speed at which the air moved",
+                "to provide moisture for plants in the courtyard",
+                "to reduce the temperature of the air through evaporation"
+              ],
+              "answer": "to reduce the temperature of the air through evaporation",
+              "evidence": "so that evaporation could lower its temperature further",
+              "explanation": "'Reduce the temperature' = 'lower its temperature'. Dust is mentioned only as a reason for catching air above roof level, and plants appear in paragraph C, not in connection with the wind catcher."
+            },
+            {
+              "prompt": "The writer describes the courtyard as 'a kind of private microclimate' mainly because",
+              "options": [
+                "it was used only by members of the household.",
+                "conditions inside it differed from those in the street outside.",
+                "it was often planted with species from other climates.",
+                "it was open to the sky at all times."
+              ],
+              "answer": "conditions inside it differed from those in the street outside.",
+              "evidence": "the courtyard functioned as a kind of private microclimate, protected from the heat and dust of the street outside",
+              "explanation": "A microclimate is an area with its own conditions; the courtyard was shaded, cooled by evaporation and 'protected from the heat and dust of the street'. The word 'private' tempts learners towards the first option, but the point is about temperature, not who used it."
+            },
+            {
+              "prompt": "What is the main purpose of paragraph E?",
+              "options": [
+                "to explain why one cooling strategy is unsuitable in certain climates",
+                "to describe in detail how timber houses were constructed",
+                "to argue that houses in South-East Asia were more efficient than desert houses",
+                "to suggest that traditional builders ignored local conditions"
+              ],
+              "answer": "to explain why one cooling strategy is unsuitable in certain climates",
+              "evidence": "Where nights remain warm and the air is heavy with moisture, thick walls offer little benefit",
+              "explanation": "The paragraph begins 'This dependence explains why...' and shows that thick walls do not suit humid climates. The timber houses are a brief example, not a detailed description, and no comparison of efficiency is made; in fact, builders adapted to local conditions."
+            },
+            {
+              "prompt": "What is the writer's main conclusion about traditional cooling methods?",
+              "options": [
+                "They could eventually make air conditioning unnecessary.",
+                "They are now mainly of historical interest.",
+                "They are likely to be most useful in combination with modern technology.",
+                "They work best in densely built modern cities."
+              ],
+              "answer": "They are likely to be most useful in combination with modern technology.",
+              "evidence": "Combining shading, ventilation and thermal mass with efficient mechanical systems is likely to prove more realistic than abandoning air conditioning altogether.",
+              "explanation": "'In combination with' = 'combining... with efficient mechanical systems'. The writer rejects 'abandoning air conditioning altogether', still sees value in the old principles, and notes that tall surrounding buildings make wind catchers less effective."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete the summary using the list of words below. Choose the correct word for each gap. There are more words than gaps.",
+          "options": [
+            "warm",
+            "dry",
+            "lightweight",
+            "solid",
+            "ventilation",
+            "insulation",
+            "privacy",
+            "sunlight",
+            "moisture"
+          ],
+          "questions": [
+            {
+              "prompt": "In hot, humid regions, thick walls are of limited value because the nights stay too ______ for the stored heat to escape.",
+              "answer": "warm",
+              "evidence": "Where nights remain warm and the air is heavy with moisture, thick walls offer little benefit",
+              "explanation": "'Stay' = 'remain'; 'for the stored heat to escape' paraphrases 'no opportunity to lose the heat they have absorbed'. 'Dry' is wrong because these regions are humid."
+            },
+            {
+              "prompt": "Traditional houses in parts of South-East Asia were therefore often ______ wooden structures raised on posts.",
+              "answer": "lightweight",
+              "evidence": "traditional houses were commonly built from lightweight timber and raised above the ground on posts",
+              "explanation": "'Wooden' = 'timber'; 'raised on posts' = 'raised above the ground on posts'. 'Solid' suggests the heavy, thick construction that the paragraph says is unsuitable here."
+            },
+            {
+              "prompt": "Their large openings and steep roofs were intended to encourage ______ rather than to keep coolness in.",
+              "answer": "ventilation",
+              "evidence": "the priority was not to store coolness but to maximise ventilation and shade",
+              "explanation": "'Rather than to keep coolness in' paraphrases 'not to store coolness'; the aim was to 'maximise ventilation'. 'Insulation' is the opposite idea: holding heat or coolness in."
+            },
+            {
+              "prompt": "In some cultures, wooden lattice screens over windows also offered ______, since people inside could look out without being seen.",
+              "answer": "privacy",
+              "evidence": "in some cultures also allowed occupants to look out without being seen",
+              "explanation": "Being able to see out without being seen is a description of privacy. 'Sunlight' is wrong because the screens 'reduced glare'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

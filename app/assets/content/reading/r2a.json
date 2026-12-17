@@ -1,0 +1,580 @@
+{
+  "passages": [
+    {
+      "id": "r2a-antibiotic-resistance",
+      "stage": 2,
+      "title": "The Growing Threat of Antibiotic Resistance",
+      "topic": "Health",
+      "skill": "Matching headings and identifying the writer's views",
+      "paragraphs": [
+        "When penicillin entered widespread use in the 1940s, it seemed to many that humanity had finally gained the upper hand over bacterial disease. Infections that had routinely killed wounded soldiers, women in childbirth and young children could suddenly be cured within days, and over the following decades a succession of new antibiotics was introduced. Yet the optimism of that period now looks somewhat premature. Across the world, bacteria are becoming resistant to the drugs designed to kill them, and public health authorities increasingly describe this trend as one of the most serious medical challenges of the century.",
+        "Resistance itself is not a new phenomenon, nor is it, strictly speaking, created by antibiotics. Bacteria reproduce extremely rapidly, and random genetic mutations mean that, in any large population, a few individuals may happen to survive exposure to a particular drug. When an antibiotic is applied, susceptible bacteria die while these survivors multiply, so that within a short time the resistant strain may come to dominate. Bacteria can also pass genes directly to one another, sometimes across species boundaries, which allows resistance to spread far faster than inheritance alone would permit. Indeed, genes that confer resistance have been found in bacteria preserved in ancient permafrost, long before any antibiotic was manufactured. What modern medicine has done is to accelerate a natural process on an enormous scale.",
+        "The most obvious accelerant is overuse. Antibiotics are frequently prescribed for coughs, colds and sore throats, most of which are caused by viruses, against which these drugs are entirely ineffective. In some countries antibiotics can be bought without a prescription, and patients may treat themselves on the basis of guesswork. The problem extends well beyond human medicine. In intensive farming, antibiotics have long been given to livestock, not only to treat sick animals but, in some cases, to prevent disease in crowded conditions or to make animals grow faster. The European Union banned the use of antibiotics as growth promoters in 2006, but practices vary considerably elsewhere, and resistant bacteria that emerge on farms may reach people through food, water or direct contact.",
+        "The consequences are not confined to rare or exotic illnesses. Common conditions such as urinary tract infections and pneumonia are becoming harder to treat in many regions, and doctors are sometimes forced to turn to older drugs with more severe side effects. Perhaps less widely appreciated is the threat to procedures that have nothing to do with infection in the first place. Hip replacements, caesarean sections, organ transplants and cancer chemotherapy all depend on the ability to prevent or control bacterial infection. If that ability were seriously weakened, operations now regarded as routine could carry considerably greater risk.",
+        "One might expect the pharmaceutical industry to respond by developing new drugs, but the pipeline has been disappointingly thin. Few genuinely new classes of antibiotic have reached patients since the 1980s, and several large companies have withdrawn from the field. The reasons are largely economic. Developing a new antibiotic is expensive and slow, yet once a promising drug is approved, doctors are encouraged to hold it in reserve for cases where nothing else works, precisely in order to delay resistance. A product that is deliberately used as little as possible is unlikely to generate the sales that investors expect. In response, some governments have begun to experiment with paying companies a fixed annual sum for access to new antibiotics, regardless of how many doses are actually used.",
+        "Many experts argue, however, that new drugs alone cannot solve the problem, since bacteria will eventually adapt to any compound. Greater emphasis is therefore being placed on 'stewardship': using existing antibiotics more carefully. This includes rapid diagnostic tests that allow doctors to distinguish bacterial from viral infections before prescribing, as well as clearer guidance on which drug to use and for how long. Even long-standing advice has been re-examined. Patients have traditionally been told to finish every course of antibiotics, but some specialists now question whether unnecessarily long courses might in fact encourage resistance, and suggest that shorter treatment may be adequate for certain infections. The debate is far from settled.",
+        "Prevention offers another, less dramatic, line of defence. Every infection that is avoided is one that does not need treating, and so improvements in sanitation, hospital hygiene and vaccination can reduce the demand for antibiotics considerably. Researchers are also revisiting older ideas, such as the use of viruses that attack bacteria, known as bacteriophages, although it remains unclear how widely such treatments could be used. What seems certain is that no single measure will be sufficient. Antibiotic resistance is, in the end, a problem of collective behaviour: each unnecessary prescription offers a small private benefit while imposing a cost that is shared by everyone, and that cost may not become visible for many years."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs.",
+          "options": [
+            "i  An ancient biological process speeded up by human activity",
+            "ii  Why the market fails to reward new discoveries",
+            "iii  Risks to treatments that seem unrelated to infection",
+            "iv  The spread of resistance among wild animal populations",
+            "v  Making better use of the drugs already available",
+            "vi  Practices in medicine and agriculture that drive resistance",
+            "vii  A shared problem and the value of avoiding infection",
+            "viii  How science finally defeated bacterial disease",
+            "ix  Government plans to replace antibiotics altogether"
+          ],
+          "questions": [
+            {
+              "prompt": "Paragraph B",
+              "answer": "i  An ancient biological process speeded up by human activity",
+              "evidence": "What modern medicine has done is to accelerate a natural process on an enormous scale.",
+              "explanation": "'Ancient' reflects the resistance genes found in 'ancient permafrost'; 'speeded up by human activity' paraphrases 'modern medicine has... accelerate[d] a natural process'. The paragraph explains how resistance arises naturally, not who causes it."
+            },
+            {
+              "prompt": "Paragraph C",
+              "answer": "vi  Practices in medicine and agriculture that drive resistance",
+              "evidence": "The most obvious accelerant is overuse.",
+              "explanation": "The paragraph covers overuse in human medicine (prescriptions for viral infections) and in 'intensive farming'. Heading iv is a trap: the paragraph is about farm livestock, not wild animals."
+            },
+            {
+              "prompt": "Paragraph D",
+              "answer": "iii  Risks to treatments that seem unrelated to infection",
+              "evidence": "Perhaps less widely appreciated is the threat to procedures that have nothing to do with infection in the first place.",
+              "explanation": "'Treatments that seem unrelated to infection' paraphrases 'procedures that have nothing to do with infection', such as hip replacements and chemotherapy."
+            },
+            {
+              "prompt": "Paragraph E",
+              "answer": "ii  Why the market fails to reward new discoveries",
+              "evidence": "A product that is deliberately used as little as possible is unlikely to generate the sales that investors expect.",
+              "explanation": "The paragraph says 'the reasons are largely economic': new antibiotics are held in reserve, so they earn little. Heading ix is wrong because governments are trying to support new antibiotics, not replace them."
+            },
+            {
+              "prompt": "Paragraph F",
+              "answer": "v  Making better use of the drugs already available",
+              "evidence": "Greater emphasis is therefore being placed on 'stewardship': using existing antibiotics more carefully.",
+              "explanation": "'Making better use of the drugs already available' paraphrases 'using existing antibiotics more carefully'."
+            },
+            {
+              "prompt": "Paragraph G",
+              "answer": "vii  A shared problem and the value of avoiding infection",
+              "evidence": "Antibiotic resistance is, in the end, a problem of collective behaviour",
+              "explanation": "The paragraph combines prevention ('every infection that is avoided...') with the idea of a cost 'shared by everyone', matching 'a shared problem'. Bacteriophages are only one detail, so they cannot be the heading."
+            }
+          ]
+        },
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES, NO or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "The confidence that followed the introduction of penicillin was, to some extent, misplaced.",
+              "answer": "Yes",
+              "evidence": "Yet the optimism of that period now looks somewhat premature.",
+              "explanation": "'Confidence' = 'optimism'; 'to some extent, misplaced' = 'somewhat premature'. The writer clearly holds this view."
+            },
+            {
+              "prompt": "Bacterial resistance first appeared as a result of the use of antibiotics.",
+              "answer": "No",
+              "evidence": "genes that confer resistance have been found in bacteria preserved in ancient permafrost, long before any antibiotic was manufactured",
+              "explanation": "The writer says resistance existed 'long before any antibiotic was manufactured' and is not 'created by antibiotics'. Antibiotics only accelerate it, so the statement contradicts the writer."
+            },
+            {
+              "prompt": "Resistance that develops on farms is a greater risk to human health than resistance caused by medical prescriptions.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The writer says farm bacteria 'may reach people', but never compares the size of the farm risk with the risk from human medicine. No comparison = Not Given."
+            },
+            {
+              "prompt": "Antibiotic resistance mainly threatens the treatment of unusual diseases.",
+              "answer": "No",
+              "evidence": "The consequences are not confined to rare or exotic illnesses.",
+              "explanation": "'Unusual diseases' = 'rare or exotic illnesses'. The writer says the problem is NOT limited to them and gives common examples such as pneumonia."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "According to paragraph E, why have pharmaceutical companies been reluctant to develop new antibiotics?",
+              "options": [
+                "Regulators take too long to approve new drugs.",
+                "Bacteria become resistant to new drugs within a few months.",
+                "New drugs are prescribed as rarely as possible, which limits income.",
+                "Governments have fixed the price of antibiotics at a low level."
+              ],
+              "answer": "New drugs are prescribed as rarely as possible, which limits income.",
+              "evidence": "A product that is deliberately used as little as possible is unlikely to generate the sales that investors expect.",
+              "explanation": "'Prescribed as rarely as possible' = 'deliberately used as little as possible'; 'limits income' = 'unlikely to generate the sales'. The passage says development is slow, not approval; the government payments are a response, not a cause."
+            },
+            {
+              "prompt": "What does the writer say about the advice to finish every course of antibiotics?",
+              "options": [
+                "It has been proved to increase resistance.",
+                "It is being reconsidered by some specialists.",
+                "It is ignored by most patients.",
+                "It applies mainly to viral infections."
+              ],
+              "answer": "It is being reconsidered by some specialists.",
+              "evidence": "some specialists now question whether unnecessarily long courses might in fact encourage resistance",
+              "explanation": "'Reconsidered' paraphrases 'question' and 're-examined'. Option A is too strong: the writer says 'the debate is far from settled', so nothing has been proved."
+            },
+            {
+              "prompt": "In the final paragraph, the writer suggests that antibiotic resistance is hard to tackle because",
+              "options": [
+                "each prescription benefits an individual while its cost is shared and delayed.",
+                "vaccination and sanitation are too expensive for most countries.",
+                "treatments using bacteriophages have proved ineffective.",
+                "hospitals have failed to improve their standards of hygiene."
+              ],
+              "answer": "each prescription benefits an individual while its cost is shared and delayed.",
+              "evidence": "each unnecessary prescription offers a small private benefit while imposing a cost that is shared by everyone, and that cost may not become visible for many years",
+              "explanation": "'Benefits an individual' = 'small private benefit'; 'shared and delayed' = 'shared by everyone' and 'may not become visible for many years'. The passage says only that it is 'unclear' how widely phages could be used, not that they have failed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2a-nudge",
+      "stage": 2,
+      "title": "Behavioural Economics and the 'Nudge'",
+      "topic": "Economics and society",
+      "skill": "Writer's views, sentence endings and summary completion",
+      "paragraphs": [
+        "For much of the twentieth century, economic theory rested on a convenient simplification. People, it was assumed, make choices by weighing costs and benefits carefully and selecting whichever option best serves their own interests. This idealised decision-maker, sometimes referred to as 'economic man', was never intended as a literal portrait of human beings, but it allowed economists to build elegant mathematical models of markets and behaviour. From the 1970s onwards, however, psychologists began to document, in a series of careful experiments, the many ways in which real people depart from this ideal.",
+        "The deviations they identified were not random errors but systematic tendencies. People tend to prefer whatever option is already in place, even when switching would cost them nothing; they give more weight to immediate rewards than to larger benefits in the future; and they typically feel the pain of a loss more intensely than the pleasure of an equivalent gain. Because these tendencies are predictable, they can, at least in principle, be anticipated, and this insight helped to give rise to the field now known as behavioural economics.",
+        "The idea reached a wide audience through a book published in 2008 by the economist Richard Thaler and the legal scholar Cass Sunstein, who popularised the term 'nudge'. A nudge, in their sense, is any feature of the way a choice is presented that alters behaviour in a predictable direction without forbidding any option or significantly changing financial incentives. Placing fruit at eye level in a school canteen, rather than banning sweets, is a frequently cited example. The authors described their philosophy as 'libertarian paternalism': paternalistic because it attempts to steer people towards better outcomes, libertarian because everyone remains free to choose otherwise.",
+        "Perhaps the most influential application concerns default options. When employees must actively sign up for a workplace pension, many never get round to doing so, not because they have decided against saving but simply because they keep postponing the decision. When enrolment happens automatically and employees must actively choose to leave, participation tends to rise sharply. Several countries have built this principle into their pension systems, and it is widely regarded as one of the clearest successes of behavioural policy. Similar reasoning lies behind 'opt-out' systems of organ donation, under which adults are presumed to consent unless they have recorded an objection, although whether such systems actually increase the number of donations remains contested, partly because the wishes of families continue to play an important role in practice.",
+        "Governments were quick to see the appeal. Nudges are typically cheap, they do not require new legislation, and they avoid the political difficulties associated with taxes and bans. Around 2010 the British government set up a dedicated team to apply behavioural insights to public policy, and many other countries and international organisations later followed its example. Many of these interventions have been evaluated through controlled trials, which have become a characteristic feature of the approach. Such units have tested, among other things, rewording tax reminder letters to mention that most people pay on time, a technique that appears to have encouraged prompter payment.",
+        "The approach has nevertheless attracted criticism from several directions. Some philosophers object that nudging is manipulative, since it works precisely by exploiting tendencies of which people are largely unaware; a measure that would lose its force if openly explained, they argue, is hard to reconcile with respect for individual autonomy. Others question how large the effects really are. Early demonstrations were often striking, but some recent reviews have suggested that, once the tendency of journals to publish mainly successful results is taken into account, the average effect of a nudge may be considerably smaller than was first reported. Defenders reply, reasonably enough, that even modest effects can be worthwhile when an intervention costs almost nothing to apply across millions of people.",
+        "A more fundamental objection is that enthusiasm for nudges may divert attention from the deeper causes of social problems. If people save too little for retirement because their wages are low, or eat poorly because healthy food is expensive or unavailable nearby, then rearranging the options in front of them addresses the symptom rather than the cause. On this view, the danger is not that nudges do harm but that they allow policymakers to appear active while avoiding more costly and controversial reforms. This criticism has considerable force, although it need not lead to abandoning the approach altogether. Nudges are perhaps best understood as a useful supplement to conventional policy rather than a substitute for it: a set of tools for fine-tuning decisions at the margin, not for transforming the conditions in which those decisions are made."
+      ],
+      "groups": [
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES, NO or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "The concept of 'economic man' was originally meant to describe people exactly as they are.",
+              "answer": "No",
+              "evidence": "was never intended as a literal portrait of human beings",
+              "explanation": "'Describe people exactly as they are' = 'a literal portrait of human beings'. The writer says it was NEVER intended as this, so the statement contradicts the passage."
+            },
+            {
+              "prompt": "The departures from rational behaviour identified by psychologists are regular enough to be foreseen.",
+              "answer": "Yes",
+              "evidence": "Because these tendencies are predictable, they can, at least in principle, be anticipated",
+              "explanation": "'Regular enough' reflects 'systematic tendencies' and 'predictable'; 'foreseen' = 'anticipated'."
+            },
+            {
+              "prompt": "Removing sweets from school canteens is less effective than changing the position of healthy food.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The fruit example is mentioned only as an illustration of a nudge. The writer never compares how effective banning sweets and moving fruit actually are."
+            },
+            {
+              "prompt": "Automatic enrolment in pension schemes is generally regarded as a successful policy.",
+              "answer": "Yes",
+              "evidence": "it is widely regarded as one of the clearest successes of behavioural policy",
+              "explanation": "'Generally regarded as' = 'widely regarded as'; 'successful policy' = 'one of the clearest successes of behavioural policy'."
+            },
+            {
+              "prompt": "Opt-out systems have clearly increased the number of organs donated.",
+              "answer": "No",
+              "evidence": "whether such systems actually increase the number of donations remains contested",
+              "explanation": "If the effect 'remains contested', it has not 'clearly' increased donations. The strong word 'clearly' contradicts the writer's cautious claim."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "According to the writer, why do many employees fail to join a pension scheme when they have to sign up themselves?",
+              "options": [
+                "They believe that saving for retirement is unnecessary.",
+                "They do not trust the schemes their employers offer.",
+                "They keep delaying the decision.",
+                "They cannot afford the contributions."
+              ],
+              "answer": "They keep delaying the decision.",
+              "evidence": "not because they have decided against saving but simply because they keep postponing the decision",
+              "explanation": "'Keep delaying' = 'keep postponing'. Option A is the trap: the writer says it is NOT because they have decided against saving. Trust and cost are not mentioned."
+            },
+            {
+              "prompt": "What does the writer say about the reworded tax reminder letters?",
+              "options": [
+                "They seem to have led people to pay sooner.",
+                "They were introduced as part of new tax legislation.",
+                "They were the first project of the British team.",
+                "They were copied by many other countries."
+              ],
+              "answer": "They seem to have led people to pay sooner.",
+              "evidence": "a technique that appears to have encouraged prompter payment",
+              "explanation": "'Seem to have' = 'appears to have'; 'pay sooner' = 'prompter payment'. Nudges 'do not require new legislation', and it was the teams, not the letters, that other countries followed."
+            },
+            {
+              "prompt": "Why do some philosophers regard nudging as manipulative?",
+              "options": [
+                "It is introduced without the approval of voters.",
+                "It takes away people's freedom to choose.",
+                "It has very little effect on behaviour.",
+                "It depends on tendencies that people are mostly unaware of."
+              ],
+              "answer": "It depends on tendencies that people are mostly unaware of.",
+              "evidence": "it works precisely by exploiting tendencies of which people are largely unaware",
+              "explanation": "'Depends on' = 'works... by exploiting'; 'mostly unaware' = 'largely unaware'. B is wrong because nudges leave everyone 'free to choose otherwise', and C is a different criticism made by 'others'."
+            },
+            {
+              "prompt": "How do supporters of nudges respond to doubts about the size of their effects?",
+              "options": [
+                "They insist that the early demonstrations were accurate.",
+                "They argue that small effects are valuable when an intervention is cheap and widely applied.",
+                "They accept that nudges should be replaced by taxes and bans.",
+                "They point to the success of opt-out organ donation."
+              ],
+              "answer": "They argue that small effects are valuable when an intervention is cheap and widely applied.",
+              "evidence": "even modest effects can be worthwhile when an intervention costs almost nothing to apply across millions of people",
+              "explanation": "'Small' = 'modest'; 'valuable' = 'worthwhile'; 'cheap and widely applied' = 'costs almost nothing to apply across millions of people'. Defenders do not claim the early results were accurate."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete the summary of paragraph G using the list of words below. There are more words than gaps.",
+          "options": [
+            "origins",
+            "earnings",
+            "damage",
+            "replacement",
+            "symptoms",
+            "prices",
+            "supplement",
+            "delays",
+            "savings"
+          ],
+          "questions": [
+            {
+              "prompt": "Some critics claim that the popularity of nudges may draw attention away from the underlying ______ of social problems.",
+              "answer": "origins",
+              "evidence": "may divert attention from the deeper causes of social problems",
+              "explanation": "'Underlying origins' paraphrases 'deeper causes'. 'Symptoms' is a trap: the passage contrasts symptoms with causes."
+            },
+            {
+              "prompt": "For instance, people may fail to save enough because their ______ are too low.",
+              "answer": "earnings",
+              "evidence": "If people save too little for retirement because their wages are low",
+              "explanation": "'Earnings' is a synonym of 'wages'. 'Savings' makes the sentence circular, and low 'prices' would not stop people saving."
+            },
+            {
+              "prompt": "According to this view, the danger is not that nudges cause ______, but that they let politicians avoid more difficult reforms.",
+              "answer": "damage",
+              "evidence": "the danger is not that nudges do harm",
+              "explanation": "'Cause damage' paraphrases 'do harm'."
+            },
+            {
+              "prompt": "The writer concludes that nudges should complement conventional policy rather than serve as a ______ for it.",
+              "answer": "replacement",
+              "evidence": "a useful supplement to conventional policy rather than a substitute for it",
+              "explanation": "'Replacement' = 'substitute'. 'Supplement' is the trap: the writer says nudges ARE a supplement, which is the meaning of 'complement' earlier in the sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2a-ice-cores",
+      "stage": 2,
+      "title": "Ice Cores: Reading the Climate History of the Planet",
+      "topic": "Earth science",
+      "skill": "Scanning for information and following a scientific argument",
+      "paragraphs": [
+        "In the interior of Antarctica and Greenland, the snow that falls does not melt, even in summer. Instead, each year's layer is buried beneath the next, and over thousands of years the accumulated weight compresses the lower layers, first into a granular material known as firn and eventually into solid ice. These ice sheets are therefore not only vast stores of frozen water but also archives, in which the climate of the distant past has been recorded layer by layer. By drilling down through them and extracting long cylinders of ice, scientists have been able to reconstruct the history of the planet's climate in remarkable detail.",
+        "The most valuable information is held in two forms. The first is the ice itself, whose chemical composition reflects the temperature at the time the snow fell. Water molecules containing heavier forms of oxygen and hydrogen condense and fall out of the atmosphere somewhat more readily than lighter ones, so the proportion of heavy molecules in polar snow tends to be lower in colder periods. By measuring these proportions, researchers can estimate how temperatures changed over time. The second source is the air. As firn turns into ice, small bubbles of the atmosphere become sealed inside, preserving actual samples of the air that existed when the ice formed. No other natural archive offers such a direct record of past atmospheric composition.",
+        "Dating the ice is not as simple as it might appear. Where snowfall is heavy, as in parts of Greenland, seasonal differences in the snow produce visible annual layers that can be counted rather like tree rings. In much of East Antarctica, by contrast, so little snow falls that individual years cannot be distinguished, and scientists must rely instead on models of how the ice accumulates and flows, checked against known reference points. Major volcanic eruptions, for example, deposit ash and sulphur compounds that appear as distinctive layers in cores, allowing records from different locations to be matched. A further complication is that air bubbles are not sealed until the snow has been buried to a considerable depth, which means that the trapped air is always somewhat younger than the ice that surrounds it.",
+        "Despite these difficulties, the results have been striking. For many years the longest continuous record, obtained from East Antarctica, extended back roughly 800,000 years. It shows that the Earth has passed through a regular sequence of long ice ages separated by shorter, warmer interglacial periods. Throughout this time, the concentration of carbon dioxide in the atmosphere rose and fell closely in step with temperature, varying between about 180 and 300 parts per million. Present-day concentrations, which now exceed 400 parts per million, lie well outside this natural range.",
+        "The relationship between carbon dioxide and temperature has, however, been the subject of some debate. Certain Antarctic records appear to show that, at the end of some ice ages, temperatures began to rise several centuries before carbon dioxide levels did. Some commentators have taken this as evidence that carbon dioxide does not drive climate change. Most climate scientists interpret the pattern differently: they argue that the initial warming was triggered by gradual changes in the Earth's orbit, and that carbon dioxide released from the oceans then amplified that warming and spread it across the globe. Later analyses, which combined records from many locations, have suggested that the delay may in any case have been shorter than first thought.",
+        "Ice cores have also overturned the assumption that major climate shifts must unfold slowly. Records from Greenland reveal that during the last ice age, temperatures in the region repeatedly jumped by several degrees within a few decades, before gradually cooling again. Such abrupt changes appear to have been linked to shifts in ocean circulation, and they have prompted concern that the modern climate system might also contain thresholds beyond which change could accelerate unexpectedly.",
+        "The archive is not limited to natural events. The amount of lead in Greenland ice rises noticeably during the period of the Roman Empire, reflecting pollution from ancient mining and smelting, and far more steeply in the twentieth century with the widespread use of leaded petrol, before falling once that fuel was phased out. Records of this kind provide an unusually precise measure of how human activity has altered the atmosphere over two millennia.",
+        "Scientists are now attempting to extend the record further. International teams have searched Antarctica for sites where ice well over a million years old may survive near the bedrock, in the hope of explaining why, roughly a million years ago, the rhythm of ice ages changed from cycles of around 40,000 years to cycles of around 100,000 years. At the same time, the archive is being lost elsewhere: mountain glaciers in the Alps, the Andes and other regions are melting, and with them records that can never be recovered. Some glaciologists have therefore begun collecting cores from threatened glaciers so that they can be stored in permanently cold conditions for future researchers, whose techniques may reveal information that cannot be extracted today."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "In the interior of Antarctica and Greenland, some of the snow melts during the summer months.",
+              "answer": "False",
+              "evidence": "the snow that falls does not melt, even in summer",
+              "explanation": "The passage says the snow does NOT melt 'even in summer', which directly contradicts the statement."
+            },
+            {
+              "prompt": "Snow that falls during colder periods contains a smaller proportion of heavy water molecules.",
+              "answer": "True",
+              "evidence": "the proportion of heavy molecules in polar snow tends to be lower in colder periods",
+              "explanation": "'A smaller proportion' paraphrases 'the proportion... tends to be lower'. This is the basis of the temperature record."
+            },
+            {
+              "prompt": "Annual layers are easier to identify in East Antarctic ice than in Greenland ice.",
+              "answer": "False",
+              "evidence": "so little snow falls that individual years cannot be distinguished",
+              "explanation": "Annual layers are visible in parts of Greenland but 'cannot be distinguished' in much of East Antarctica, so the comparison is the wrong way round."
+            },
+            {
+              "prompt": "Volcanic ash is more useful than sulphur compounds for matching cores from different locations.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Both ash and sulphur compounds are mentioned together as markers, but the passage never says which is more useful."
+            },
+            {
+              "prompt": "Over the 800,000 years covered by the East Antarctic record, natural carbon dioxide levels never reached 400 parts per million.",
+              "answer": "True",
+              "evidence": "varying between about 180 and 300 parts per million",
+              "explanation": "Natural levels varied between about 180 and 300 ppm, and today's levels above 400 'lie well outside this natural range', so they never reached 400 before the modern era."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Which paragraph contains the following information? Choose the correct letter, A–H. You may use any letter more than once.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "questions": [
+            {
+              "prompt": "evidence of pollution produced by an ancient civilisation",
+              "answer": "G",
+              "evidence": "reflecting pollution from ancient mining and smelting",
+              "explanation": "Paragraph G links lead in Greenland ice to 'the period of the Roman Empire', an ancient civilisation."
+            },
+            {
+              "prompt": "the reason why the gas in a core is not the same age as the ice around it",
+              "answer": "C",
+              "evidence": "the trapped air is always somewhat younger than the ice that surrounds it",
+              "explanation": "'Gas' = 'trapped air'; the reason is that bubbles are 'not sealed until the snow has been buried to a considerable depth'. Paragraph B mentions bubbles too, but not their age."
+            },
+            {
+              "prompt": "a description of how snow is gradually turned into ice",
+              "answer": "A",
+              "evidence": "first into a granular material known as firn and eventually into solid ice",
+              "explanation": "Paragraph A describes the stages: snow is compressed into firn and 'eventually into solid ice'."
+            },
+            {
+              "prompt": "a reference to a change in the length of climate cycles",
+              "answer": "H",
+              "evidence": "the rhythm of ice ages changed from cycles of around 40,000 years to cycles of around 100,000 years",
+              "explanation": "'Change in the length of climate cycles' paraphrases 'the rhythm of ice ages changed' from 40,000-year to 100,000-year cycles. Paragraph D mentions ice ages but not a change in their length."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "According to paragraph B, what makes ice cores unique among natural records?",
+              "options": [
+                "They preserve real samples of the atmosphere from the past.",
+                "They record temperature more precisely than any other source.",
+                "They contain heavier forms of oxygen than other archives.",
+                "They can be dated more easily than tree rings."
+              ],
+              "answer": "They preserve real samples of the atmosphere from the past.",
+              "evidence": "No other natural archive offers such a direct record of past atmospheric composition.",
+              "explanation": "'Unique' paraphrases 'no other natural archive'; 'real samples of the atmosphere' = 'actual samples of the air'. The passage makes no claim that the temperature record is the most precise."
+            },
+            {
+              "prompt": "How does the writer present the debate about carbon dioxide and temperature?",
+              "options": [
+                "The delay shows that carbon dioxide has little influence on climate.",
+                "Changes in the Earth's orbit are no longer thought to affect ice ages.",
+                "Most scientists believe carbon dioxide intensified warming that began for another reason.",
+                "Later analyses proved that there was no delay at all."
+              ],
+              "answer": "Most scientists believe carbon dioxide intensified warming that began for another reason.",
+              "evidence": "carbon dioxide released from the oceans then amplified that warming and spread it across the globe",
+              "explanation": "'Intensified' = 'amplified'; 'began for another reason' = 'triggered by gradual changes in the Earth's orbit'. Option A is only the view of 'some commentators', and D is too strong: the delay 'may... have been shorter'."
+            },
+            {
+              "prompt": "What does the writer suggest about the abrupt changes recorded in Greenland ice?",
+              "options": [
+                "They were caused mainly by volcanic activity.",
+                "They took place gradually over many centuries.",
+                "They occurred only after the last ice age had ended.",
+                "They raise the possibility that today's climate could also change suddenly."
+              ],
+              "answer": "They raise the possibility that today's climate could also change suddenly.",
+              "evidence": "they have prompted concern that the modern climate system might also contain thresholds beyond which change could accelerate unexpectedly",
+              "explanation": "'Today's climate' = 'the modern climate system'; 'change suddenly' = 'accelerate unexpectedly'. The changes happened 'within a few decades' and 'during the last ice age', so B and C are wrong."
+            },
+            {
+              "prompt": "What is the writer's main purpose in the final paragraph?",
+              "options": [
+                "to criticise the slow progress in finding older ice",
+                "to describe efforts to extend the record and to protect ice that is disappearing",
+                "to explain why ice ages became longer about a million years ago",
+                "to argue that current methods of analysing ice are unreliable"
+              ],
+              "answer": "to describe efforts to extend the record and to protect ice that is disappearing",
+              "evidence": "Scientists are now attempting to extend the record further.",
+              "explanation": "The paragraph covers two efforts: searching for older ice and storing cores from melting glaciers. It says scientists hope to explain the change in ice-age cycles, but it does not explain it (C), and it never calls today's methods unreliable (D)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2a-remote-work",
+      "stage": 2,
+      "title": "Remote Work and the Question of Productivity",
+      "topic": "Work and business",
+      "skill": "Locating information, writer's claims and summary completion",
+      "paragraphs": [
+        "Before 2020, working from home was, for most employees, an occasional privilege rather than a normal arrangement. The COVID-19 pandemic changed that almost overnight, as offices closed and millions of people discovered that much of their work could be carried out from a kitchen table. When restrictions were lifted, many organisations did not simply return to their previous practices, and the question of whether remote work makes people more or less productive moved from the margins of management research to the centre of public debate. Several years later, the evidence remains surprisingly difficult to interpret, and confident claims on either side should be treated with some caution.",
+        "Part of the difficulty is that productivity itself is hard to measure in many modern jobs. In a factory, output can be counted; in an office, where work consists largely of writing, analysing, advising and coordinating, it is far less obvious what should be counted. Many studies have therefore relied on surveys in which employees rate their own performance. Such surveys commonly suggest that people feel more productive at home, but managers, when asked the same question, often give a less favourable assessment. Neither group is necessarily wrong: employees may notice the time they save by avoiding interruptions, while managers may notice the informal exchanges that no longer take place.",
+        "More rigorous evidence comes from studies that measure output directly. One frequently discussed experiment, conducted some years before the pandemic, randomly assigned call-centre staff at a large travel company who had volunteered to take part to work either from home or in the office. Those working remotely handled more calls, partly because they took fewer breaks and sick days and partly because their surroundings were quieter. Yet a considerable number of the home workers later chose to return to the office when given the option, apparently because they felt isolated. Call-centre work, moreover, is highly standardised and easy to monitor, so it is unclear how far such findings apply to jobs that depend on creativity or collaboration.",
+        "Collaboration is where the strongest doubts arise. Some analyses of digital communication within large companies have suggested that, when staff moved to fully remote work, contact between different teams declined while communication within existing groups became more concentrated. If this is correct, remote work may be well suited to completing clearly defined tasks but less suited to the unplanned encounters through which new ideas sometimes emerge. Newer employees may be particularly affected, since much professional knowledge is acquired not through formal training but by watching and overhearing more experienced colleagues.",
+        "Supporters of remote work point to a different set of benefits. Eliminating the daily commute returns a significant amount of time to employees, and research suggests that some of this time is spent on additional work. Remote arrangements also allow firms to recruit from a much wider geographical area and may help to retain staff who would otherwise leave, including parents of young children, people with caring responsibilities and people with disabilities. Surveys suggest, too, that many workers value flexibility so highly that they would accept a somewhat lower salary in exchange for the right to work from home for at least part of the week.",
+        "Partly as a result of these competing considerations, many organisations have settled on hybrid arrangements, in which employees spend some days in the office and others at home. There is some evidence that such arrangements can reduce the number of staff who resign without obvious harm to performance, but hybrid working brings its own complications. If colleagues attend on different days, the office may offer few of the benefits of face-to-face contact that justified the journey in the first place, and there is concern that those who come in more often may be favoured when promotions are decided, regardless of the quality of their work.",
+        "It may be that the question of whether remote work is productive is simply too broad to be answered. The effect almost certainly depends on the nature of the task, the experience of the individual, the quality of their home environment and, perhaps above all, the way in which an organisation manages people it cannot see. Firms that judged employees mainly by their visible presence in the office are likely to have found the transition more difficult than those that already assessed staff by results. Seen in this light, the debate about remote work is less about location than about how work is organised and evaluated, and the most useful research will probably be that which asks not whether remote work succeeds, but under what conditions it does so."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "Complete each sentence with the correct ending from the list. There are more endings than sentences.",
+          "options": [
+            "notice different aspects of the working day.",
+            "learn by observing more experienced colleagues.",
+            "would accept less pay in return for flexibility.",
+            "may be favoured when promotions are decided.",
+            "are more productive than those who stay at home.",
+            "prefer to work in the office every day.",
+            "rely mainly on formal training programmes."
+          ],
+          "questions": [
+            {
+              "prompt": "Employees and their managers may disagree about productivity at home because the two groups",
+              "answer": "notice different aspects of the working day.",
+              "evidence": "employees may notice the time they save by avoiding interruptions, while managers may notice the informal exchanges that no longer take place",
+              "explanation": "Employees notice the time saved; managers notice the lost informal exchanges, so each group 'notices different aspects' of work. The writer says 'neither group is necessarily wrong'."
+            },
+            {
+              "prompt": "Newer employees may be particularly affected by remote work because they often",
+              "answer": "learn by observing more experienced colleagues.",
+              "evidence": "much professional knowledge is acquired not through formal training but by watching and overhearing more experienced colleagues",
+              "explanation": "'Learn by observing' paraphrases 'acquired... by watching and overhearing'. The ending about 'formal training' is the opposite of what the passage says."
+            },
+            {
+              "prompt": "According to surveys, many workers value flexibility so much that they",
+              "answer": "would accept less pay in return for flexibility.",
+              "evidence": "they would accept a somewhat lower salary in exchange for the right to work from home for at least part of the week",
+              "explanation": "'Less pay' = 'a somewhat lower salary'; 'in return for' = 'in exchange for'."
+            },
+            {
+              "prompt": "Under hybrid arrangements, staff who come into the office more often",
+              "answer": "may be favoured when promotions are decided.",
+              "evidence": "those who come in more often may be favoured when promotions are decided, regardless of the quality of their work",
+              "explanation": "This matches the passage directly. The ending 'are more productive' is a trap: the writer says they may be favoured 'regardless of the quality of their work'."
+            }
+          ]
+        },
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES, NO or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "Before the pandemic, working from home was a regular arrangement for most employees.",
+              "answer": "No",
+              "evidence": "working from home was, for most employees, an occasional privilege rather than a normal arrangement",
+              "explanation": "'Regular arrangement' = 'normal arrangement'. The writer says it was only 'an occasional privilege', so the statement contradicts the passage."
+            },
+            {
+              "prompt": "The findings of the call-centre experiment are certain to apply to jobs that require creativity.",
+              "answer": "No",
+              "evidence": "it is unclear how far such findings apply to jobs that depend on creativity or collaboration",
+              "explanation": "The writer says 'it is unclear how far such findings apply' to creative jobs, because call-centre work is 'highly standardised'. 'Certain to apply' contradicts 'unclear'."
+            },
+            {
+              "prompt": "Some of the time employees save by not commuting is used for work.",
+              "answer": "Yes",
+              "evidence": "research suggests that some of this time is spent on additional work",
+              "explanation": "'Not commuting' = 'eliminating the daily commute'; 'used for work' = 'spent on additional work'."
+            },
+            {
+              "prompt": "Remote work has allowed most companies to reduce what they spend on office space.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Paragraph E lists benefits of remote work (time, recruitment, keeping staff), but office costs are never mentioned. This is a common real-world argument, so it is a tempting trap."
+            },
+            {
+              "prompt": "Organisations that already evaluated staff by their output probably adapted to remote work more easily.",
+              "answer": "Yes",
+              "evidence": "Firms that judged employees mainly by their visible presence in the office are likely to have found the transition more difficult than those that already assessed staff by results.",
+              "explanation": "'Evaluated staff by their output' = 'assessed staff by results'; 'probably' matches 'are likely to'. The writer says firms that judged by presence found it MORE difficult, so results-based firms adapted more easily."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "In an experiment carried out before the pandemic, call-centre employees working from home handled more calls, partly because their working environment was ______.",
+              "answer": "quieter",
+              "accept": [
+                "quieter"
+              ],
+              "evidence": "partly because their surroundings were quieter",
+              "explanation": "'Working environment' paraphrases 'surroundings'. 'Breaks' does not fit: the gap needs an adjective describing the environment."
+            },
+            {
+              "prompt": "However, many of them later went back to the office, seemingly because they felt ______.",
+              "answer": "isolated",
+              "accept": [
+                "isolated"
+              ],
+              "evidence": "apparently because they felt isolated",
+              "explanation": "'Went back to the office' = 'chose to return to the office'; 'seemingly' = 'apparently'."
+            },
+            {
+              "prompt": "Because call-centre tasks are standardised and simple to ______, the results may not apply to creative jobs.",
+              "answer": "monitor",
+              "accept": [
+                "monitor"
+              ],
+              "evidence": "highly standardised and easy to monitor",
+              "explanation": "'Simple to monitor' paraphrases 'easy to monitor'."
+            },
+            {
+              "prompt": "Studies of digital communication suggest that fully remote work reduced contact between different ______.",
+              "answer": "teams",
+              "accept": [
+                "teams"
+              ],
+              "evidence": "contact between different teams declined",
+              "explanation": "'Reduced' paraphrases 'declined' (active verb instead of intransitive verb). 'Groups' is wrong: communication within existing groups became more concentrated, not reduced."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

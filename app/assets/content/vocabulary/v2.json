@@ -1,0 +1,1885 @@
+{
+  "topics": [
+    {
+      "id": "globalisation",
+      "title": "Globalisation & Economy",
+      "titleUz": "Globallashuv va iqtisodiyot",
+      "category": "task2",
+      "words": [
+        {
+          "word": "multinational corporation",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a large company that has offices or factories in many different countries",
+          "uz": "transmilliy korporatsiya",
+          "collocations": [
+            "powerful multinational corporations",
+            "multinational corporations operate in",
+            "dominated by multinational corporations"
+          ],
+          "example": "Multinational corporations often move production to countries where wages are lower.",
+          "synonyms": [
+            "global company",
+            "transnational corporation"
+          ]
+        },
+        {
+          "word": "free trade",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "trade between countries without import taxes or other limits",
+          "uz": "erkin savdo",
+          "collocations": [
+            "free trade agreement",
+            "promote free trade",
+            "the benefits of free trade"
+          ],
+          "example": "Supporters of free trade argue that it lowers prices and widens choice for consumers.",
+          "synonyms": [
+            "open trade",
+            "trade liberalisation"
+          ]
+        },
+        {
+          "word": "outsource",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to pay another company, often in another country, to do work that a firm used to do itself",
+          "uz": "autsorsingga bermoq (ishni boshqa, ko'pincha xorijiy kompaniyaga topshirmoq)",
+          "collocations": [
+            "outsource production",
+            "outsource jobs overseas",
+            "outsourced to developing countries"
+          ],
+          "example": "Many Western firms have outsourced their manufacturing to Asia in order to cut costs.",
+          "synonyms": [
+            "subcontract",
+            "contract out"
+          ]
+        },
+        {
+          "word": "living standards",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the level of income, comfort and access to services that people in a country have",
+          "uz": "turmush darajasi",
+          "collocations": [
+            "raise living standards",
+            "rising living standards",
+            "improve living standards"
+          ],
+          "example": "Globalisation has helped to raise living standards in many parts of East Asia.",
+          "synonyms": [
+            "standard of living",
+            "quality of life"
+          ]
+        },
+        {
+          "word": "interdependent",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "depending on each other, so that a change in one affects the other",
+          "uz": "o'zaro bog'liq, bir-biriga tayangan",
+          "collocations": [
+            "increasingly interdependent",
+            "interdependent economies",
+            "an interdependent world"
+          ],
+          "example": "Because national economies are now so interdependent, a crisis in one country can quickly spread to others.",
+          "synonyms": [
+            "interconnected",
+            "mutually dependent"
+          ]
+        },
+        {
+          "word": "income inequality",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the uneven way in which income is shared among people in a society",
+          "uz": "daromadlar tengsizligi",
+          "collocations": [
+            "widen income inequality",
+            "reduce income inequality",
+            "growing income inequality"
+          ],
+          "example": "Critics claim that globalisation has led to growing income inequality within wealthy nations.",
+          "synonyms": [
+            "wealth gap",
+            "income gap"
+          ]
+        },
+        {
+          "word": "cheap labour",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "workers who are paid low wages",
+          "uz": "arzon ishchi kuchi",
+          "collocations": [
+            "access to cheap labour",
+            "exploit cheap labour",
+            "a source of cheap labour"
+          ],
+          "example": "Companies are attracted to developing countries mainly because of their access to cheap labour.",
+          "synonyms": [
+            "low-wage workers",
+            "low-cost workforce"
+          ]
+        },
+        {
+          "word": "domestic",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "relating to a country's own economy or affairs rather than to foreign countries",
+          "uz": "mahalliy, ichki (mamlakat ichidagi)",
+          "collocations": [
+            "domestic industries",
+            "the domestic market",
+            "gross domestic product"
+          ],
+          "example": "Cheap imports can make it difficult for domestic industries to compete.",
+          "synonyms": [
+            "national",
+            "internal"
+          ]
+        },
+        {
+          "word": "cultural homogenisation",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the process by which different cultures become more and more alike and local traditions disappear",
+          "uz": "madaniyatlarning bir xillashuvi",
+          "collocations": [
+            "lead to cultural homogenisation",
+            "fears of cultural homogenisation",
+            "the threat of cultural homogenisation"
+          ],
+          "example": "The spread of global fast-food chains has raised fears of cultural homogenisation.",
+          "synonyms": [
+            "cultural uniformity",
+            "cultural standardisation"
+          ]
+        },
+        {
+          "word": "protectionism",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the policy of helping a country's own industries by taxing or limiting imports",
+          "uz": "proteksionizm (mahalliy ishlab chiqarishni import cheklovlari bilan himoya qilish siyosati)",
+          "collocations": [
+            "economic protectionism",
+            "a rise in protectionism",
+            "resort to protectionism"
+          ],
+          "example": "During economic downturns, governments are often tempted to resort to protectionism.",
+          "synonyms": [
+            "trade barriers",
+            "economic nationalism"
+          ]
+        },
+        {
+          "word": "tariff",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a tax that a government charges on goods coming into the country",
+          "uz": "bojxona to'lovi, import boji",
+          "collocations": [
+            "impose tariffs on",
+            "import tariffs",
+            "lift tariffs"
+          ],
+          "example": "If a government imposes tariffs on foreign goods, consumers usually end up paying higher prices.",
+          "synonyms": [
+            "import duty",
+            "levy"
+          ]
+        },
+        {
+          "word": "exploitation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the unfair treatment of people, especially workers, in order to make a profit from them",
+          "uz": "ekspluatatsiya, mehnatdan nohaq foydalanish",
+          "collocations": [
+            "exploitation of workers",
+            "labour exploitation",
+            "vulnerable to exploitation"
+          ],
+          "example": "Without strong labour laws, factory workers in poorer countries are vulnerable to exploitation.",
+          "synonyms": [
+            "abuse",
+            "mistreatment"
+          ]
+        },
+        {
+          "word": "disparity",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a large and often unfair difference between two groups or things",
+          "uz": "tafovut, nomutanosiblik",
+          "collocations": [
+            "economic disparities",
+            "widen the disparity between",
+            "regional disparities"
+          ],
+          "example": "Global trade has widened the disparity between skilled and unskilled workers.",
+          "synonyms": [
+            "gap",
+            "imbalance"
+          ]
+        },
+        {
+          "word": "economic integration",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the process by which countries' economies become more closely connected through trade and investment",
+          "uz": "iqtisodiy integratsiya",
+          "collocations": [
+            "deeper economic integration",
+            "regional economic integration",
+            "promote economic integration"
+          ],
+          "example": "Regional economic integration, as seen in the European Union, has made trade between members much easier.",
+          "synonyms": [
+            "economic union",
+            "market integration"
+          ]
+        },
+        {
+          "word": "foreign direct investment",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "money that a company puts into businesses or factories in another country",
+          "uz": "to'g'ridan-to'g'ri xorijiy investitsiya",
+          "collocations": [
+            "attract foreign direct investment",
+            "inflows of foreign direct investment",
+            "foreign direct investment in"
+          ],
+          "example": "Many developing countries offer tax breaks to attract foreign direct investment.",
+          "synonyms": [
+            "overseas investment",
+            "inward investment"
+          ]
+        },
+        {
+          "word": "sovereignty",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the full right and power of a country to govern itself without outside control",
+          "uz": "suverenitet, davlat mustaqilligi",
+          "collocations": [
+            "national sovereignty",
+            "erode sovereignty",
+            "economic sovereignty"
+          ],
+          "example": "Some argue that international trade agreements erode national sovereignty by limiting what governments can do.",
+          "synonyms": [
+            "autonomy",
+            "self-government"
+          ]
+        },
+        {
+          "word": "race to the bottom",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "a situation in which countries compete for business by lowering wages, taxes or standards",
+          "uz": "pastga qarab poyga (raqobat uchun ish haqi, soliq va standartlarni pasaytirish)",
+          "collocations": [
+            "a race to the bottom on wages",
+            "trigger a race to the bottom",
+            "a global race to the bottom"
+          ],
+          "example": "Competition for foreign investment can trigger a race to the bottom on wages and working conditions.",
+          "synonyms": [
+            "downward spiral"
+          ]
+        },
+        {
+          "word": "inequitable",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "unfair because people are not treated equally or do not get an equal share",
+          "uz": "adolatsiz, teng taqsimlanmagan",
+          "collocations": [
+            "inequitable distribution of wealth",
+            "deeply inequitable",
+            "inequitable access to"
+          ],
+          "example": "The benefits of globalisation have been inequitable, with most gains going to the wealthiest groups.",
+          "synonyms": [
+            "unjust",
+            "unequal"
+          ]
+        },
+        {
+          "word": "trickle down",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "(of wealth) to pass gradually from rich people to the rest of society",
+          "uz": "(boylik) asta-sekin pastga, kambag'al qatlamga yetib bormoq",
+          "collocations": [
+            "trickle down to",
+            "fail to trickle down",
+            "trickle-down economics"
+          ],
+          "example": "Critics argue that the wealth created by globalisation rarely trickles down to the poorest workers.",
+          "synonyms": [
+            "filter down",
+            "spread"
+          ]
+        },
+        {
+          "word": "hegemony",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the dominance of one country, group or culture over others",
+          "uz": "gegemoniya, hukmronlik",
+          "collocations": [
+            "cultural hegemony",
+            "Western hegemony",
+            "economic hegemony"
+          ],
+          "example": "Some critics see the global popularity of Hollywood films as a form of American cultural hegemony.",
+          "synonyms": [
+            "dominance",
+            "supremacy"
+          ]
+        },
+        {
+          "word": "volatility",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the tendency to change suddenly and unpredictably",
+          "uz": "keskin o'zgaruvchanlik (bozor, narxlarda)",
+          "collocations": [
+            "market volatility",
+            "price volatility",
+            "financial volatility"
+          ],
+          "example": "Economies that depend heavily on exports are more exposed to volatility in global markets.",
+          "synonyms": [
+            "instability",
+            "unpredictability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Media & Advertising",
+      "titleUz": "Media va reklama",
+      "category": "task2",
+      "words": [
+        {
+          "word": "mass media",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the main ways of giving news and information to large numbers of people, such as television, newspapers and the internet",
+          "uz": "ommaviy axborot vositalari (OAV)",
+          "collocations": [
+            "the mass media",
+            "mass media coverage",
+            "the influence of the mass media"
+          ],
+          "example": "The mass media play a central role in shaping public opinion on political issues.",
+          "synonyms": [
+            "the press",
+            "news media"
+          ]
+        },
+        {
+          "word": "coverage",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the reporting of a particular event or subject in the news",
+          "uz": "(OAVda) yoritish",
+          "collocations": [
+            "media coverage",
+            "extensive coverage",
+            "news coverage of"
+          ],
+          "example": "Extensive media coverage of the floods encouraged people to donate to relief efforts.",
+          "synonyms": [
+            "reporting",
+            "reportage"
+          ]
+        },
+        {
+          "word": "target audience",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the particular group of people that an advertisement or programme is meant to reach",
+          "uz": "maqsadli auditoriya",
+          "collocations": [
+            "reach a target audience",
+            "the target audience for",
+            "a young target audience"
+          ],
+          "example": "Advertisers use social media data to reach their target audience more precisely.",
+          "synonyms": [
+            "target market",
+            "intended audience"
+          ]
+        },
+        {
+          "word": "consumerism",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the belief that buying more goods is good, and the lifestyle based on this",
+          "uz": "iste'molchilik (ko'proq narsa sotib olishga intilish madaniyati)",
+          "collocations": [
+            "rampant consumerism",
+            "promote consumerism",
+            "a culture of consumerism"
+          ],
+          "example": "Advertising is often blamed for promoting a culture of consumerism among young people.",
+          "synonyms": [
+            "materialism",
+            "commercialism"
+          ]
+        },
+        {
+          "word": "persuasive",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "good at making people believe or do something",
+          "uz": "ishontiruvchi, ta'sirli",
+          "collocations": [
+            "persuasive techniques",
+            "highly persuasive",
+            "persuasive advertising"
+          ],
+          "example": "Advertisers use persuasive techniques, such as celebrity faces and catchy slogans, to influence buyers.",
+          "synonyms": [
+            "convincing",
+            "compelling"
+          ]
+        },
+        {
+          "word": "misleading",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "giving people a wrong idea or impression",
+          "uz": "chalg'ituvchi, noto'g'ri tasavvur beruvchi",
+          "collocations": [
+            "misleading claims",
+            "deliberately misleading",
+            "misleading information"
+          ],
+          "example": "Companies that make misleading claims about their products should face heavy fines.",
+          "synonyms": [
+            "deceptive",
+            "inaccurate"
+          ]
+        },
+        {
+          "word": "impartial",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "not supporting any side in an argument and treating all views fairly",
+          "uz": "xolis, betaraf",
+          "collocations": [
+            "impartial reporting",
+            "remain impartial",
+            "an impartial source of information"
+          ],
+          "example": "Public broadcasters are expected to remain impartial when reporting on elections.",
+          "synonyms": [
+            "unbiased",
+            "neutral"
+          ]
+        },
+        {
+          "word": "invasion of privacy",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an action that interferes with someone's private life without their permission",
+          "uz": "shaxsiy hayotga tajovuz (aralashish)",
+          "collocations": [
+            "a serious invasion of privacy",
+            "an invasion of privacy",
+            "constitute an invasion of privacy"
+          ],
+          "example": "Many celebrities regard the constant presence of photographers as a serious invasion of privacy.",
+          "synonyms": [
+            "intrusion",
+            "breach of privacy"
+          ]
+        },
+        {
+          "word": "sensationalism",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the use of shocking or exaggerated stories to attract readers or viewers",
+          "uz": "shov-shuvbozlik (yangiliklarni bo'rttirib berish)",
+          "collocations": [
+            "media sensationalism",
+            "accused of sensationalism",
+            "resort to sensationalism"
+          ],
+          "example": "In the race for clicks, some news outlets resort to sensationalism rather than careful reporting.",
+          "synonyms": [
+            "exaggeration",
+            "hype"
+          ]
+        },
+        {
+          "word": "disinformation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "false information that is spread on purpose to deceive people",
+          "uz": "dezinformatsiya (ataylab tarqatilgan yolg'on ma'lumot)",
+          "collocations": [
+            "spread disinformation",
+            "a disinformation campaign",
+            "combat disinformation"
+          ],
+          "example": "Social media companies must do more to combat disinformation during election campaigns.",
+          "synonyms": [
+            "propaganda",
+            "fake news"
+          ]
+        },
+        {
+          "word": "manipulate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to influence or control someone in a clever and unfair way",
+          "uz": "(ayyorlik bilan) boshqarmoq, manipulyatsiya qilmoq",
+          "collocations": [
+            "manipulate public opinion",
+            "easily manipulated",
+            "manipulate consumers into"
+          ],
+          "example": "Some advertisements manipulate consumers into believing that they need products they will never use.",
+          "synonyms": [
+            "exploit",
+            "sway"
+          ]
+        },
+        {
+          "word": "editorial independence",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the freedom of journalists and editors to decide what to publish without pressure from owners or the government",
+          "uz": "tahririy mustaqillik",
+          "collocations": [
+            "maintain editorial independence",
+            "threaten editorial independence",
+            "guarantee editorial independence"
+          ],
+          "example": "When a newspaper is owned by a powerful businessman, its editorial independence may be threatened.",
+          "synonyms": [
+            "press freedom",
+            "journalistic autonomy"
+          ]
+        },
+        {
+          "word": "scrutiny",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "careful and detailed examination of something or someone",
+          "uz": "sinchiklab tekshirish, qattiq nazorat",
+          "collocations": [
+            "public scrutiny",
+            "come under scrutiny",
+            "close scrutiny"
+          ],
+          "example": "Politicians' private lives have come under increasing scrutiny from the press.",
+          "synonyms": [
+            "examination",
+            "inspection"
+          ]
+        },
+        {
+          "word": "unsolicited",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "sent or given without being asked for",
+          "uz": "so'ralmagan, istalmagan",
+          "collocations": [
+            "unsolicited advertising",
+            "unsolicited emails",
+            "unsolicited marketing calls"
+          ],
+          "example": "Many people find unsolicited advertising on their phones intrusive and annoying.",
+          "synonyms": [
+            "unwanted",
+            "unrequested"
+          ]
+        },
+        {
+          "word": "endorse",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to say publicly that you support or approve of a product, person or idea, often in an advertisement",
+          "uz": "ma'qullamoq, (reklamada) tavsiya qilmoq",
+          "collocations": [
+            "endorse a product",
+            "celebrity endorsements",
+            "officially endorsed"
+          ],
+          "example": "Young people are more likely to buy a product if it is endorsed by a famous athlete.",
+          "synonyms": [
+            "promote",
+            "back"
+          ]
+        },
+        {
+          "word": "impressionable",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "easily influenced by other people or by what one sees and hears",
+          "uz": "ta'sirga tez beriluvchan",
+          "collocations": [
+            "impressionable young minds",
+            "impressionable children",
+            "at an impressionable age"
+          ],
+          "example": "Advertising junk food to impressionable children should be strictly regulated.",
+          "synonyms": [
+            "suggestible",
+            "easily influenced"
+          ]
+        },
+        {
+          "word": "veracity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the quality of being true or accurate",
+          "uz": "haqqoniylik, to'g'rilik",
+          "collocations": [
+            "the veracity of",
+            "question the veracity of",
+            "check the veracity of"
+          ],
+          "example": "Readers should question the veracity of stories that are shared online without a reliable source.",
+          "synonyms": [
+            "accuracy",
+            "truthfulness"
+          ]
+        },
+        {
+          "word": "propagate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to spread ideas, beliefs or information to many people",
+          "uz": "tarqatmoq, targ'ib qilmoq",
+          "collocations": [
+            "propagate misinformation",
+            "propagate stereotypes",
+            "widely propagated"
+          ],
+          "example": "Fashion advertisements can propagate unrealistic stereotypes about body image.",
+          "synonyms": [
+            "spread",
+            "promote"
+          ]
+        },
+        {
+          "word": "polarisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the division of a society into two groups with completely opposite opinions",
+          "uz": "qutblanish (jamiyatning qarama-qarshi guruhlarga bo'linishi)",
+          "collocations": [
+            "political polarisation",
+            "deepen polarisation",
+            "growing polarisation"
+          ],
+          "example": "Highly partisan news channels may deepen the polarisation of public opinion.",
+          "synonyms": [
+            "division",
+            "divisiveness"
+          ]
+        },
+        {
+          "word": "covert",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "hidden or secret, so that people do not notice it",
+          "uz": "yashirin, pinhona",
+          "collocations": [
+            "covert advertising",
+            "covert marketing",
+            "a covert form of"
+          ],
+          "example": "Product placement in films is a covert form of advertising that viewers may not even notice.",
+          "synonyms": [
+            "hidden",
+            "concealed"
+          ]
+        },
+        {
+          "word": "accountability",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the fact of being responsible for your actions and having to explain them to the public",
+          "uz": "hisobdorlik, javobgarlik",
+          "collocations": [
+            "public accountability",
+            "a lack of accountability",
+            "ensure accountability"
+          ],
+          "example": "A free press plays a vital role in ensuring the accountability of those in power.",
+          "synonyms": [
+            "responsibility",
+            "answerability"
+          ]
+        },
+        {
+          "word": "conspicuous consumption",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "spending money on expensive things mainly to show other people how rich you are",
+          "uz": "ko'z-ko'z qilish uchun iste'mol (boylikni namoyish qilish maqsadida xarid)",
+          "collocations": [
+            "encourage conspicuous consumption",
+            "a culture of conspicuous consumption",
+            "conspicuous consumption of luxury goods"
+          ],
+          "example": "Advertising for luxury brands deliberately encourages conspicuous consumption.",
+          "synonyms": [
+            "ostentation",
+            "status spending"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cities",
+      "title": "Cities & Housing",
+      "titleUz": "Shaharlar va uy-joy",
+      "category": "task2",
+      "words": [
+        {
+          "word": "urbanisation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the process by which more and more people move from the countryside to live in towns and cities",
+          "uz": "urbanizatsiya, shaharlashuv",
+          "collocations": [
+            "rapid urbanisation",
+            "the process of urbanisation",
+            "urbanisation has led to"
+          ],
+          "example": "Rapid urbanisation has put enormous pressure on housing and public services in developing countries.",
+          "synonyms": [
+            "urban growth",
+            "urban expansion"
+          ]
+        },
+        {
+          "word": "affordable housing",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "homes that people on average or low incomes can afford to rent or buy",
+          "uz": "hamyonbop (arzon) uy-joy",
+          "collocations": [
+            "build more affordable housing",
+            "provide affordable housing",
+            "access to affordable housing"
+          ],
+          "example": "Local governments should build more affordable housing so that key workers can live near their jobs.",
+          "synonyms": [
+            "low-cost housing",
+            "social housing"
+          ]
+        },
+        {
+          "word": "overcrowded",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "having too many people for the space available",
+          "uz": "haddan tashqari gavjum, odam tiqilib ketgan",
+          "collocations": [
+            "overcrowded cities",
+            "severely overcrowded",
+            "overcrowded housing"
+          ],
+          "example": "Families living in overcrowded housing are more likely to suffer from stress and illness.",
+          "synonyms": [
+            "congested",
+            "packed"
+          ]
+        },
+        {
+          "word": "housing shortage",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a situation in which there are not enough homes for the people who need them",
+          "uz": "uy-joy tanqisligi",
+          "collocations": [
+            "an acute housing shortage",
+            "tackle the housing shortage",
+            "a chronic housing shortage"
+          ],
+          "example": "An acute housing shortage has pushed rents beyond the reach of many young people.",
+          "synonyms": [
+            "lack of housing",
+            "housing crisis"
+          ]
+        },
+        {
+          "word": "green space",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "an area of grass, trees or plants in a town, such as a park, that the public can use",
+          "uz": "yashil hudud (bog', park)",
+          "collocations": [
+            "public green spaces",
+            "access to green space",
+            "preserve green space"
+          ],
+          "example": "Access to green space has been shown to improve the mental health of city residents.",
+          "synonyms": [
+            "parkland",
+            "open space"
+          ]
+        },
+        {
+          "word": "high-rise",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "(of a building) very tall, with many floors",
+          "uz": "ko'p qavatli, baland",
+          "collocations": [
+            "high-rise buildings",
+            "high-rise apartments",
+            "high-rise blocks"
+          ],
+          "example": "High-rise apartments allow cities to house more people on a limited amount of land.",
+          "synonyms": [
+            "multi-storey",
+            "tower-block"
+          ]
+        },
+        {
+          "word": "homelessness",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the state of having no home",
+          "uz": "uysizlik, boshpanasizlik",
+          "collocations": [
+            "tackle homelessness",
+            "rising homelessness",
+            "the causes of homelessness"
+          ],
+          "example": "Rising rents are one of the main causes of homelessness in large cities.",
+          "synonyms": [
+            "rough sleeping"
+          ]
+        },
+        {
+          "word": "urban sprawl",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the uncontrolled spread of a city into the countryside around it",
+          "uz": "shaharning tartibsiz kengayishi",
+          "collocations": [
+            "uncontrolled urban sprawl",
+            "curb urban sprawl",
+            "urban sprawl into the countryside"
+          ],
+          "example": "Strict planning rules are needed to curb urban sprawl and protect farmland.",
+          "synonyms": [
+            "suburban sprawl",
+            "unplanned expansion"
+          ]
+        },
+        {
+          "word": "gentrification",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process by which a poor area changes as wealthier people move in, often forcing original residents out",
+          "uz": "gentrifikatsiya (boy aholining kelishi bilan eski mahallaning qimmatlashuvi va kambag'allarning siqib chiqarilishi)",
+          "collocations": [
+            "the gentrification of",
+            "rapid gentrification",
+            "resist gentrification"
+          ],
+          "example": "The gentrification of old working-class districts has made them unaffordable for long-term residents.",
+          "synonyms": [
+            "upmarket redevelopment"
+          ]
+        },
+        {
+          "word": "densely populated",
+          "pos": "adjective phrase",
+          "stage": 2,
+          "definition": "having a large number of people living in a small area",
+          "uz": "aholisi zich joylashgan",
+          "collocations": [
+            "densely populated cities",
+            "densely populated areas",
+            "one of the most densely populated"
+          ],
+          "example": "In densely populated cities, diseases can spread much faster than in rural areas.",
+          "synonyms": [
+            "crowded",
+            "heavily populated"
+          ]
+        },
+        {
+          "word": "amenities",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "useful places and services in an area, such as shops, schools, parks and clinics",
+          "uz": "qulayliklar (do'kon, maktab, park kabi xizmat joylari)",
+          "collocations": [
+            "local amenities",
+            "basic amenities",
+            "access to amenities"
+          ],
+          "example": "New housing estates are often built without basic amenities such as schools and health centres.",
+          "synonyms": [
+            "facilities",
+            "services"
+          ]
+        },
+        {
+          "word": "regeneration",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process of improving a run-down area by building new homes, businesses and facilities",
+          "uz": "(eski hududni) qayta tiklash, yangilash",
+          "collocations": [
+            "urban regeneration",
+            "regeneration projects",
+            "inner-city regeneration"
+          ],
+          "example": "Urban regeneration projects can bring jobs and investment back to neglected neighbourhoods.",
+          "synonyms": [
+            "renewal",
+            "revitalisation"
+          ]
+        },
+        {
+          "word": "inner city",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the central part of a city, often associated with poverty and poor housing",
+          "uz": "shaharning markaziy (ko'pincha qashshoq) qismi",
+          "collocations": [
+            "inner-city areas",
+            "inner-city schools",
+            "deprived inner cities"
+          ],
+          "example": "Crime rates tend to be higher in deprived inner cities than in the suburbs.",
+          "synonyms": [
+            "city centre",
+            "urban core"
+          ]
+        },
+        {
+          "word": "zoning",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the system of dividing a city into areas and deciding what each area can be used for",
+          "uz": "zonalash (shahar hududlarini foydalanish turiga ko'ra rejalash)",
+          "collocations": [
+            "zoning laws",
+            "zoning regulations",
+            "strict zoning"
+          ],
+          "example": "Stricter zoning regulations could prevent factories from being built next to schools and homes.",
+          "synonyms": [
+            "land-use planning"
+          ]
+        },
+        {
+          "word": "dilapidated",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "(of a building) old and in very bad condition because it has not been looked after",
+          "uz": "eskirib, xarob bo'lgan",
+          "collocations": [
+            "dilapidated buildings",
+            "dilapidated housing",
+            "in a dilapidated state"
+          ],
+          "example": "Thousands of families still live in dilapidated buildings that are unsafe in winter.",
+          "synonyms": [
+            "run-down",
+            "crumbling"
+          ]
+        },
+        {
+          "word": "community cohesion",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the extent to which people in a local area get on well and feel they belong together",
+          "uz": "jamoaviy birdamlik, mahalla ahilligi",
+          "collocations": [
+            "strengthen community cohesion",
+            "undermine community cohesion",
+            "a sense of community cohesion"
+          ],
+          "example": "Well-designed public spaces can strengthen community cohesion by bringing neighbours together.",
+          "synonyms": [
+            "social unity",
+            "solidarity"
+          ]
+        },
+        {
+          "word": "squalid",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "very dirty, unpleasant and unhealthy, usually because of poverty",
+          "uz": "iflos va qashshoq, achinarli ahvoldagi",
+          "collocations": [
+            "squalid conditions",
+            "squalid slums",
+            "squalid housing"
+          ],
+          "example": "Migrants arriving in megacities often end up living in squalid conditions on the urban fringe.",
+          "synonyms": [
+            "filthy",
+            "wretched"
+          ]
+        },
+        {
+          "word": "anonymity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the state of not being known or recognised by the people around you",
+          "uz": "begonalik, anonimlik (hech kim hech kimni tanimasligi)",
+          "collocations": [
+            "the anonymity of city life",
+            "a sense of anonymity",
+            "urban anonymity"
+          ],
+          "example": "The anonymity of city life can leave elderly people feeling isolated and lonely.",
+          "synonyms": [
+            "impersonality",
+            "namelessness"
+          ]
+        },
+        {
+          "word": "liveability",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "how pleasant, safe and convenient a place is to live in",
+          "uz": "yashash uchun qulaylik darajasi",
+          "collocations": [
+            "improve liveability",
+            "urban liveability",
+            "liveability rankings"
+          ],
+          "example": "Cities such as Vienna regularly top global liveability rankings because of their excellent public services.",
+          "synonyms": [
+            "quality of life",
+            "habitability"
+          ]
+        },
+        {
+          "word": "mixed-use development",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a building project that combines homes, shops and offices in the same area",
+          "uz": "aralash maqsadli qurilish (uy, do'kon va ofislar bir hududda)",
+          "collocations": [
+            "promote mixed-use development",
+            "a mixed-use development",
+            "mixed-use developments that combine"
+          ],
+          "example": "Mixed-use developments reduce the need to travel because residents can work and shop close to home.",
+          "synonyms": [
+            "multi-purpose development"
+          ]
+        },
+        {
+          "word": "property speculation",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "buying land or buildings mainly to sell them later at a much higher price",
+          "uz": "ko'chmas mulk chayqovchiligi (spekulyatsiyasi)",
+          "collocations": [
+            "curb property speculation",
+            "fuelled by property speculation",
+            "rampant property speculation"
+          ],
+          "example": "Soaring house prices in many capitals have been fuelled by property speculation rather than genuine demand.",
+          "synonyms": [
+            "real-estate speculation",
+            "profiteering"
+          ]
+        },
+        {
+          "word": "residential segregation",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the separation of different income, ethnic or social groups into different neighbourhoods",
+          "uz": "turar-joy segregatsiyasi (guruhlarning alohida mahallalarga ajralishi)",
+          "collocations": [
+            "residential segregation by income",
+            "reinforce residential segregation",
+            "patterns of residential segregation"
+          ],
+          "example": "Gated communities may reinforce residential segregation by income and reduce contact between social groups.",
+          "synonyms": [
+            "spatial segregation",
+            "social separation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "titleUz": "Transport",
+      "category": "task2",
+      "words": [
+        {
+          "word": "public transport",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "buses, trains and other vehicles that anyone can use by paying a fare",
+          "uz": "jamoat transporti",
+          "collocations": [
+            "use public transport",
+            "invest in public transport",
+            "an efficient public transport system"
+          ],
+          "example": "If governments invest in public transport, fewer people will need to drive to work.",
+          "synonyms": [
+            "mass transit",
+            "public transit"
+          ]
+        },
+        {
+          "word": "traffic congestion",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a situation in which there are so many vehicles on the roads that traffic moves very slowly",
+          "uz": "transport tirbandligi",
+          "collocations": [
+            "ease traffic congestion",
+            "severe traffic congestion",
+            "reduce traffic congestion"
+          ],
+          "example": "Severe traffic congestion costs city economies billions in lost working hours every year.",
+          "synonyms": [
+            "traffic jams",
+            "heavy traffic"
+          ]
+        },
+        {
+          "word": "commute",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to travel regularly between home and the place where you work or study",
+          "uz": "(har kuni) ishga qatnamoq",
+          "collocations": [
+            "commute to work",
+            "a long commute",
+            "the daily commute"
+          ],
+          "example": "Millions of people commute to work by car, even when good train services are available.",
+          "synonyms": [
+            "travel to work"
+          ]
+        },
+        {
+          "word": "pedestrian",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who is walking, especially in a street, rather than travelling in a vehicle",
+          "uz": "piyoda",
+          "collocations": [
+            "pedestrian zones",
+            "pedestrian safety",
+            "pedestrian crossings"
+          ],
+          "example": "Turning city centres into pedestrian zones can make shopping streets safer and more pleasant.",
+          "synonyms": [
+            "walker",
+            "person on foot"
+          ]
+        },
+        {
+          "word": "fuel-efficient",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "using relatively little fuel to travel a certain distance",
+          "uz": "yoqilg'ini tejaydigan",
+          "collocations": [
+            "fuel-efficient vehicles",
+            "more fuel-efficient",
+            "fuel-efficient engines"
+          ],
+          "example": "Tax incentives could encourage drivers to switch to more fuel-efficient vehicles.",
+          "synonyms": [
+            "economical",
+            "low-consumption"
+          ]
+        },
+        {
+          "word": "car ownership",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the fact of having your own car; the number of people who have cars",
+          "uz": "avtomobilga egalik",
+          "collocations": [
+            "rising car ownership",
+            "levels of car ownership",
+            "discourage car ownership"
+          ],
+          "example": "Rising car ownership in developing countries has led to more air pollution and road accidents.",
+          "synonyms": [
+            "vehicle ownership"
+          ]
+        },
+        {
+          "word": "road safety",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the protection of drivers, cyclists and pedestrians from accidents on roads",
+          "uz": "yo'l harakati xavfsizligi",
+          "collocations": [
+            "improve road safety",
+            "road safety campaigns",
+            "road safety measures"
+          ],
+          "example": "Lower speed limits near schools are a simple way to improve road safety.",
+          "synonyms": [
+            "traffic safety"
+          ]
+        },
+        {
+          "word": "accessible",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "easy to reach, enter or use, including for people with disabilities",
+          "uz": "oson yetib boriladigan, hamma uchun qulay",
+          "collocations": [
+            "easily accessible",
+            "accessible to all",
+            "accessible by public transport"
+          ],
+          "example": "New hospitals should be built in places that are easily accessible by public transport.",
+          "synonyms": [
+            "reachable",
+            "convenient"
+          ]
+        },
+        {
+          "word": "road pricing",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a system in which drivers pay to use certain roads, especially at busy times",
+          "uz": "yo'ldan foydalanganlik uchun haq olish tizimi",
+          "collocations": [
+            "introduce road pricing",
+            "road pricing schemes",
+            "a system of road pricing"
+          ],
+          "example": "Road pricing schemes in cities such as Singapore have significantly reduced peak-hour traffic.",
+          "synonyms": [
+            "congestion charging",
+            "road tolls"
+          ]
+        },
+        {
+          "word": "exhaust fumes",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the harmful gases that come out of a vehicle's engine",
+          "uz": "chiqindi gazlar (avtomobil dvigatelidan chiqadigan)",
+          "collocations": [
+            "toxic exhaust fumes",
+            "inhale exhaust fumes",
+            "exhaust fumes from vehicles"
+          ],
+          "example": "Children who live near busy roads inhale exhaust fumes every day, which can damage their lungs.",
+          "synonyms": [
+            "vehicle emissions",
+            "fumes"
+          ]
+        },
+        {
+          "word": "car-dependent",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "designed in a way that makes it necessary to use a car for most journeys",
+          "uz": "avtomobilga qaram (mashinasiz yashash qiyin bo'lgan)",
+          "collocations": [
+            "car-dependent suburbs",
+            "car-dependent lifestyles",
+            "highly car-dependent"
+          ],
+          "example": "Car-dependent suburbs make it difficult for elderly people who can no longer drive to live independently.",
+          "synonyms": [
+            "car-reliant",
+            "car-centric"
+          ]
+        },
+        {
+          "word": "high-speed rail",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a railway system on which trains travel much faster than ordinary trains",
+          "uz": "tezyurar temir yo'l",
+          "collocations": [
+            "a high-speed rail network",
+            "invest in high-speed rail",
+            "high-speed rail links"
+          ],
+          "example": "A high-speed rail network could replace many short domestic flights.",
+          "synonyms": [
+            "bullet train"
+          ]
+        },
+        {
+          "word": "cycle lane",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a part of a road or path that is marked for bicycles only",
+          "uz": "velosiped yo'lagi",
+          "collocations": [
+            "dedicated cycle lanes",
+            "build cycle lanes",
+            "a network of cycle lanes"
+          ],
+          "example": "Cities like Copenhagen have shown that a network of cycle lanes can transform how people travel.",
+          "synonyms": [
+            "bike lane",
+            "cycle path"
+          ]
+        },
+        {
+          "word": "deter",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make someone decide not to do something by making it difficult or unpleasant",
+          "uz": "(biror ishdan) qaytarmoq, to'xtatmoq",
+          "collocations": [
+            "deter drivers from",
+            "act as a deterrent",
+            "effectively deter"
+          ],
+          "example": "High parking charges can deter drivers from bringing their cars into the city centre.",
+          "synonyms": [
+            "discourage",
+            "dissuade"
+          ]
+        },
+        {
+          "word": "integrated transport system",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a network in which buses, trains and other services are connected by shared timetables and tickets",
+          "uz": "yagona (integratsiyalashgan) transport tizimi",
+          "collocations": [
+            "develop an integrated transport system",
+            "a fully integrated transport system",
+            "the lack of an integrated transport system"
+          ],
+          "example": "A fully integrated transport system allows passengers to switch easily between buses, trams and trains.",
+          "synonyms": [
+            "joined-up transport network"
+          ]
+        },
+        {
+          "word": "modal shift",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a change from one type of transport to another, for example from cars to trains",
+          "uz": "transport turini almashtirish (masalan, avtomobildan poyezdga o'tish)",
+          "collocations": [
+            "encourage a modal shift",
+            "a modal shift from cars to",
+            "achieve a modal shift"
+          ],
+          "example": "Cheaper fares alone may not achieve a modal shift from private cars to public transport.",
+          "synonyms": [
+            "shift in travel behaviour"
+          ]
+        },
+        {
+          "word": "gridlock",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a situation in which traffic is so heavy that vehicles cannot move at all",
+          "uz": "to'liq tirbandlik (harakat butunlay to'xtab qolishi)",
+          "collocations": [
+            "urban gridlock",
+            "cause gridlock",
+            "daily gridlock"
+          ],
+          "example": "Without major investment in public transport, the city faces daily gridlock within a decade.",
+          "synonyms": [
+            "standstill",
+            "logjam"
+          ]
+        },
+        {
+          "word": "ridership",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the number of people who use a particular public transport service",
+          "uz": "yo'lovchilar soni (jamoat transportidan foydalanuvchilar)",
+          "collocations": [
+            "boost ridership",
+            "falling ridership",
+            "public transport ridership"
+          ],
+          "example": "Free travel for students has helped to boost ridership on the city's buses.",
+          "synonyms": [
+            "passenger numbers",
+            "patronage"
+          ]
+        },
+        {
+          "word": "decarbonise",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to reduce or remove the carbon dioxide produced by an activity or sector",
+          "uz": "uglerod chiqindilarini kamaytirmoq (yo'qotmoq)",
+          "collocations": [
+            "decarbonise transport",
+            "decarbonise the economy",
+            "efforts to decarbonise"
+          ],
+          "example": "Electric buses and trains are essential if countries are to decarbonise transport.",
+          "synonyms": [
+            "make carbon-neutral",
+            "green"
+          ]
+        },
+        {
+          "word": "prohibitively expensive",
+          "pos": "adjective phrase",
+          "stage": 3,
+          "definition": "so expensive that most people cannot pay for it",
+          "uz": "haddan tashqari qimmat (ko'pchilikning qurbi yetmaydigan)",
+          "collocations": [
+            "remain prohibitively expensive",
+            "prohibitively expensive to build",
+            "prohibitively expensive for many commuters"
+          ],
+          "example": "Underground railways are prohibitively expensive to build in many developing cities.",
+          "synonyms": [
+            "unaffordable",
+            "exorbitant"
+          ]
+        },
+        {
+          "word": "overhaul",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a thorough change or repair of a system to make it work better",
+          "uz": "tubdan isloh qilish, to'liq yangilash",
+          "collocations": [
+            "a major overhaul of",
+            "overhaul the transport network",
+            "in need of an overhaul"
+          ],
+          "example": "The country's outdated rail network is in urgent need of an overhaul.",
+          "synonyms": [
+            "revamp",
+            "restructuring"
+          ]
+        },
+        {
+          "word": "autonomous vehicle",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a vehicle that can drive itself without a human controlling it",
+          "uz": "avtonom (haydovchisiz) transport vositasi",
+          "collocations": [
+            "the rise of autonomous vehicles",
+            "fully autonomous vehicles",
+            "autonomous vehicles could"
+          ],
+          "example": "Fully autonomous vehicles could reduce accidents caused by human error, but they raise difficult legal questions.",
+          "synonyms": [
+            "self-driving car",
+            "driverless vehicle"
+          ]
+        },
+        {
+          "word": "negative externalities",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "harmful effects of an activity that are suffered by people who are not directly involved in it",
+          "uz": "salbiy tashqi ta'sirlar (bevosita ishtirok etmaganlar ko'radigan zarar)",
+          "collocations": [
+            "the negative externalities of driving",
+            "negative externalities such as pollution",
+            "account for negative externalities"
+          ],
+          "example": "Fuel taxes are one way of making motorists pay for the negative externalities of driving, such as noise and pollution.",
+          "synonyms": [
+            "social costs",
+            "hidden costs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science & Research",
+      "titleUz": "Fan va tadqiqot",
+      "category": "task2",
+      "words": [
+        {
+          "word": "conduct research",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "to plan and carry out a scientific study",
+          "uz": "tadqiqot o'tkazmoq",
+          "collocations": [
+            "conduct research into",
+            "conduct research in",
+            "conduct research on"
+          ],
+          "example": "Universities need stable funding in order to conduct research into long-term problems such as ageing.",
+          "synonyms": [
+            "carry out research",
+            "undertake research"
+          ]
+        },
+        {
+          "word": "funding",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "money that a government or organisation provides for a particular purpose",
+          "uz": "moliyalashtirish, mablag'",
+          "collocations": [
+            "research funding",
+            "government funding",
+            "secure funding"
+          ],
+          "example": "Many promising projects are abandoned because scientists cannot secure funding.",
+          "synonyms": [
+            "financing",
+            "investment"
+          ]
+        },
+        {
+          "word": "animal testing",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the use of animals in experiments to check whether medicines or products are safe",
+          "uz": "hayvonlar ustida tajriba o'tkazish",
+          "collocations": [
+            "ban animal testing",
+            "the ethics of animal testing",
+            "opponents of animal testing"
+          ],
+          "example": "Opponents of animal testing argue that computer models can now replace many experiments.",
+          "synonyms": [
+            "animal experimentation",
+            "vivisection"
+          ]
+        },
+        {
+          "word": "space exploration",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the use of spacecraft and technology to discover more about space",
+          "uz": "koinotni tadqiq etish",
+          "collocations": [
+            "invest in space exploration",
+            "the cost of space exploration",
+            "space exploration programmes"
+          ],
+          "example": "Some people argue that the money spent on space exploration should be used to solve problems on Earth.",
+          "synonyms": [
+            "space research"
+          ]
+        },
+        {
+          "word": "medical advances",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "new developments that improve the diagnosis and treatment of disease",
+          "uz": "tibbiyotdagi yutuqlar",
+          "collocations": [
+            "recent medical advances",
+            "thanks to medical advances",
+            "medical advances in"
+          ],
+          "example": "Thanks to medical advances, life expectancy has risen dramatically over the last century.",
+          "synonyms": [
+            "medical progress",
+            "medical innovations"
+          ]
+        },
+        {
+          "word": "ethical",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "relating to whether something is morally right or wrong",
+          "uz": "axloqiy, etik",
+          "collocations": [
+            "ethical concerns",
+            "ethical issues",
+            "raise ethical questions"
+          ],
+          "example": "Genetic engineering raises serious ethical questions about how far humans should alter nature.",
+          "synonyms": [
+            "moral",
+            "principled"
+          ]
+        },
+        {
+          "word": "practical applications",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "ways in which a discovery or idea can be used in real life",
+          "uz": "amaliy qo'llanilishi",
+          "collocations": [
+            "have practical applications",
+            "practical applications of",
+            "few practical applications"
+          ],
+          "example": "Research that seems abstract today may have important practical applications in the future.",
+          "synonyms": [
+            "real-world uses",
+            "practical uses"
+          ]
+        },
+        {
+          "word": "empirical",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "based on observation, measurement or experiment rather than on theory alone",
+          "uz": "empirik, tajriba va kuzatuvga asoslangan",
+          "collocations": [
+            "empirical evidence",
+            "empirical research",
+            "empirical data"
+          ],
+          "example": "There is little empirical evidence to support the claim that violent video games cause crime.",
+          "synonyms": [
+            "observational",
+            "experimental"
+          ]
+        },
+        {
+          "word": "peer review",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the checking of a scientist's work by other experts in the same field before it is published",
+          "uz": "ekspert taqrizi (hamkasb olimlar tomonidan tekshiruv)",
+          "collocations": [
+            "subject to peer review",
+            "the peer review process",
+            "peer-reviewed journals"
+          ],
+          "example": "Findings published in peer-reviewed journals are generally more reliable than claims made in the media.",
+          "synonyms": [
+            "expert evaluation",
+            "refereeing"
+          ]
+        },
+        {
+          "word": "replicate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to repeat an experiment or study and get the same results",
+          "uz": "(tajriba natijasini) takrorlamoq, qayta hosil qilmoq",
+          "collocations": [
+            "replicate the results",
+            "fail to replicate",
+            "replicate a study"
+          ],
+          "example": "A finding should not be accepted until other scientists have been able to replicate the results.",
+          "synonyms": [
+            "reproduce",
+            "repeat"
+          ]
+        },
+        {
+          "word": "fundamental research",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "research done to increase knowledge, without an immediate practical or commercial goal",
+          "uz": "fundamental tadqiqot",
+          "collocations": [
+            "invest in fundamental research",
+            "fundamental research into",
+            "the value of fundamental research"
+          ],
+          "example": "Governments should continue to invest in fundamental research, even when its benefits are not immediately obvious.",
+          "synonyms": [
+            "basic research",
+            "pure research"
+          ]
+        },
+        {
+          "word": "vested interests",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a strong personal, often financial, reason for wanting a particular result",
+          "uz": "shaxsiy (moddiy) manfaatdorlik",
+          "collocations": [
+            "powerful vested interests",
+            "have a vested interest in",
+            "free from vested interests"
+          ],
+          "example": "Research funded by tobacco companies may be influenced by powerful vested interests.",
+          "synonyms": [
+            "self-interest",
+            "ulterior motives"
+          ]
+        },
+        {
+          "word": "hypothesis",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "an idea that is suggested as a possible explanation and that can be tested",
+          "uz": "gipoteza, ilmiy faraz",
+          "collocations": [
+            "test a hypothesis",
+            "support the hypothesis",
+            "formulate a hypothesis"
+          ],
+          "example": "The results of the trial did not support the hypothesis that the drug reduces memory loss.",
+          "synonyms": [
+            "theory",
+            "proposition"
+          ]
+        },
+        {
+          "word": "groundbreaking",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "completely new and making an important change in a field",
+          "uz": "yangi yo'l ochuvchi, inqilobiy",
+          "collocations": [
+            "groundbreaking research",
+            "groundbreaking discoveries",
+            "truly groundbreaking"
+          ],
+          "example": "Groundbreaking research in genetics has made it possible to treat some inherited diseases.",
+          "synonyms": [
+            "pioneering",
+            "innovative"
+          ]
+        },
+        {
+          "word": "tangible benefits",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "clear, real advantages that can be seen or measured",
+          "uz": "aniq, ko'zga ko'rinadigan foyda",
+          "collocations": [
+            "deliver tangible benefits",
+            "few tangible benefits",
+            "tangible benefits for society"
+          ],
+          "example": "Taxpayers are more willing to fund science when it delivers tangible benefits for society.",
+          "synonyms": [
+            "concrete benefits",
+            "real gains"
+          ]
+        },
+        {
+          "word": "unforeseen consequences",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "results that nobody expected or planned for",
+          "uz": "kutilmagan oqibatlar",
+          "collocations": [
+            "have unforeseen consequences",
+            "the risk of unforeseen consequences",
+            "unforeseen consequences for"
+          ],
+          "example": "Releasing genetically modified organisms into the wild could have unforeseen consequences for entire ecosystems.",
+          "synonyms": [
+            "unintended consequences",
+            "side effects"
+          ]
+        },
+        {
+          "word": "corroborate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to provide further evidence that supports a statement or finding",
+          "uz": "(qo'shimcha dalil bilan) tasdiqlamoq",
+          "collocations": [
+            "corroborate the findings",
+            "corroborated by",
+            "further evidence to corroborate"
+          ],
+          "example": "Several independent studies have corroborated the findings on the health risks of air pollution.",
+          "synonyms": [
+            "confirm",
+            "substantiate"
+          ]
+        },
+        {
+          "word": "pursuit of knowledge",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the effort to discover and understand more about the world",
+          "uz": "bilimga intilish",
+          "collocations": [
+            "the pursuit of knowledge",
+            "the pursuit of knowledge for its own sake",
+            "dedicated to the pursuit of knowledge"
+          ],
+          "example": "Many scientists believe that the pursuit of knowledge for its own sake is valuable, regardless of profit.",
+          "synonyms": [
+            "quest for knowledge",
+            "intellectual curiosity"
+          ]
+        },
+        {
+          "word": "tamper with",
+          "pos": "phrasal verb",
+          "stage": 3,
+          "definition": "to interfere with something in a way that may damage it",
+          "uz": "(zararli tarzda) aralashmoq, buzmoq",
+          "collocations": [
+            "tamper with nature",
+            "tamper with genes",
+            "should not tamper with"
+          ],
+          "example": "Opponents of genetic engineering argue that scientists should not tamper with nature.",
+          "synonyms": [
+            "interfere with",
+            "meddle with"
+          ]
+        },
+        {
+          "word": "serendipity",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the fact of making a useful discovery by chance",
+          "uz": "tasodifiy omadli kashfiyot (baxtli tasodif)",
+          "collocations": [
+            "by serendipity",
+            "the role of serendipity in",
+            "scientific serendipity"
+          ],
+          "example": "Many major discoveries, such as penicillin, owed as much to serendipity as to careful planning.",
+          "synonyms": [
+            "chance",
+            "happy accident"
+          ]
+        },
+        {
+          "word": "dissemination",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the act of spreading information or knowledge to many people",
+          "uz": "tarqatish (bilim, ilmiy natijalarni)",
+          "collocations": [
+            "the dissemination of knowledge",
+            "dissemination of research findings",
+            "wider dissemination"
+          ],
+          "example": "The internet has greatly speeded up the dissemination of research findings among scientists.",
+          "synonyms": [
+            "spread",
+            "circulation"
+          ]
+        }
+      ]
+    }
+  ]
+}

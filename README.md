@@ -1,6 +1,6 @@
 # English with me
 
-IELTS **Reading** va **Writing** bo'yicha B2 darajadan Band 9 gacha bosqichma-bosqich o'rgatadigan dastur.
+IELTS **Academic** **Reading** va **Writing** bo'yicha B2 darajadan Band 9 gacha bosqichma-bosqich o'rgatadigan dastur.
 Android telefon va Windows kompyuterda ishlaydi (Flutter, bitta kod).
 
 ## Bosqichlar
@@ -13,27 +13,29 @@ Android telefon va Windows kompyuterda ishlaydi (Flutter, bitta kod).
 
 ## Bo'limlar
 
-- **Reading:** IELTS uslubidagi matnlar (True/False/Not Given, Multiple Choice, Sentence Completion), har bir javobga dalil va paraphrase tushuntirishi. Telefonda "Passage | Questions" tablari, kompyuterda yonma-yon ko'rinish.
-- **Writing:** Task 2 savollari, 40 daqiqalik taymer, so'z hisoblagich, avtomatik saqlash, 4 mezon bo'yicha self-check.
-- **Vocabulary & Collocations:** mavzular bo'yicha so'zlar (ta'rif, o'zbekcha ma'no, collocationlar, misol, sinonimlar). Spaced repetition bilan takrorlash. Oxford va Cambridge lug'atlarida ochish tugmalari.
-- **Progress:** o'zlashtirilgan so'zlar, Reading natijalari, yozilgan insholar, kunlik streak.
+- **Reading:** IELTS Academic uslubidagi matnlar va barcha savol turlari: True/False/Not Given, Yes/No/Not Given, Matching Headings, Matching Information, Matching Features, Sentence Endings, Summary Completion, Sentence Completion, Multiple Choice. Har bir matnga 20 daqiqalik taymer beriladi. Javobni tekshirgach dalil matnda belgilanadi, paraphrase tushuntiriladi va taxminiy band ko'rsatiladi.
+- **Writing:** essay topshirilmaydi, dastur yozishni o'rgatadi. Task 1 va Task 2 darslari band ladder misollari bilan (bir fikr Band 6, 7, 8 va 9 darajada) beriladi. Collocation, so'z shakllari, linking, hedging, xatolarni tuzatish va "yuqori band variantini tanlash" bo'yicha mashqlar darhol tekshiriladi.
+- **Vocabulary & Collocations:** Task 2 mavzulari, Task 1 tili (trendlar, taqqoslash, jarayon, xarita) va akademik ifodalar. Har bir so'zda ta'rif, o'zbekcha ma'no, collocationlar, misol va sinonimlar bor. Spaced repetition kartochkalari va 5 xil quiz (gapni to'ldirish, collocation, ma'no, o'zbekcha → inglizcha, yozib berish) bilan yodlanadi.
+- **Progress:** streak, o'zlashtirilgan so'zlar, Reading natijalari, o'rganilgan darslar va mashqlar.
 
 ## Kontent
 
-Barcha kontent `app/assets/content/` papkasida, JSON formatda:
+Barcha kontent `app/assets/content/` papkasida, JSON formatda. Dastur har bir papkadagi barcha `.json` fayllarni o'qiydi:
 
-- `vocabulary.json`: mavzular va so'zlar
-- `reading.json`: matnlar va savollar
-- `writing.json`: mezonlar, maslahatlar va savollar
+- `vocabulary/`: mavzular va so'zlar
+- `reading/`: matnlar va savollar
+- `writing/`: darslar va mashqlar
 
-Kontent o'zimiz tomonimizdan yozilgan. Oxford/Cambridge lug'atlari so'z va collocation tanlashda yo'nalish sifatida ishlatiladi, ularning matnlari ko'chirilmaydi.
+Format `app/CONTENT_SCHEMA.md` faylida yozilgan. Har bir fayl `python3 app/tool/validate_content.py --all` bilan tekshiriladi. Kontent o'zimiz tomonimizdan yozilgan: Oxford/Cambridge lug'atlari so'z va collocation tanlashda yo'nalish sifatida ishlatiladi, ularning matnlari ko'chirilmaydi.
 
 ## Dasturni yuklab olish
 
-Har safar kod GitHub'ga yuklanganda **Actions → Build app** avtomatik ishga tushadi va ikkita fayl tayyorlaydi:
+Eng oxirgi versiya doim **Releases → latest** sahifasida turadi:
 
-- `english-with-me-android`: telefonga o'rnatiladigan `.apk`
-- `english-with-me-windows`: Windows uchun papka (`english_with_me.exe` ni ishga tushiring)
+- Telefon: [english-with-me.apk](https://github.com/tolmasjon7-coder/my-professor-project/releases/download/latest/english-with-me.apk)
+- Windows: [english-with-me-windows.zip](https://github.com/tolmasjon7-coder/my-professor-project/releases/download/latest/english-with-me-windows.zip) (zipni oching va `english_with_me.exe` ni ishga tushiring)
+
+Har safar kod GitHub'ga yuklanganda **Actions → Build app** ikkala faylni avtomatik qayta yig'ib, shu sahifani yangilaydi.
 
 ## Dasturchilar uchun
 

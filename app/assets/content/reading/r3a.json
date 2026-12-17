@@ -1,0 +1,599 @@
+{
+  "passages": [
+    {
+      "id": "r3a-replication-crisis",
+      "stage": 3,
+      "title": "The Replication Crisis: Psychology Looks in the Mirror",
+      "topic": "Science and Research",
+      "skill": "Writer's claims vs reported views (Yes / No / Not Given) and matching positions",
+      "paragraphs": [
+        "For a discipline that has devoted much of its energy to cataloguing the ways in which human judgement goes astray, psychology was remarkably slow to turn its gaze upon itself. Throughout the second half of the twentieth century, findings published in respected journals were generally treated as settled contributions to knowledge: cited, summarised in textbooks and, in some cases, translated into advice for teachers, managers and policymakers. That confidence was shaken in the early 2010s, when a series of large, coordinated attempts to repeat well-known experiments produced results that were, to put it mildly, disappointing. In one widely discussed project, fewer than half of the sampled studies yielded a statistically significant result when they were run again, and the effects that did reappear were, on average, noticeably smaller than those originally reported.",
+        "It would be tempting to read this as evidence of widespread dishonesty, and a handful of high-profile cases of fabricated data did little to discourage that interpretation. Yet most researchers who have examined the problem regard outright fraud as a sideshow. The more troubling explanation is that perfectly conscientious scientists, following the accepted conventions of their field, were systematically producing unreliable results. Many studies relied on small samples, which gives them limited power to detect genuine effects and, paradoxically, means that those effects which do reach statistical significance are likely to be exaggerated. Added to this was the latitude researchers enjoyed in analysing their data: which participants to exclude, which measures to report, when to stop collecting observations. Each decision might be defensible in isolation, but taken together they allowed analysts, often without any awareness of doing so, to steer towards a publishable outcome.",
+        "Publication practices compounded the difficulty. Journals have historically been far more receptive to novel, positive findings than to null results or to straightforward repetitions of earlier work, so that the published record came to resemble a highlights reel rather than a complete account. A researcher whose experiment failed to show the predicted effect had little incentive to write it up; one whose experiment succeeded could expect citations, grants and, eventually, promotion. For those who locate the root of the crisis here, the conclusion is uncomfortable: the problem lies less in individual conduct than in an academic reward system that prizes striking claims over durable ones.",
+        "Not everyone accepts that the situation is as dire as the headline figures imply. A number of psychologists have argued that a failed replication is not necessarily evidence that the original finding was false. Human behaviour, they point out, is sensitive to context in a way that the behaviour of electrons is not; an experiment on social attitudes conducted with students in one country and one decade may simply not mean the same thing when transplanted to a different population years later. On this view, the so-called crisis partly reflects a naive expectation that psychological effects should travel unchanged across time and culture. Critics of this defence respond that it comes dangerously close to making claims unfalsifiable: if every failure can be attributed to some unmeasured difference in circumstances, no finding could ever be overturned.",
+        "A third camp maintains that both sides of this argument miss a deeper point. In their view, the trouble with much psychological research is not primarily statistical but theoretical. Hypotheses in some areas of the discipline have been formulated so loosely that almost any pattern of results could be presented as confirming them, and few theories specify in advance how large an effect should be or under what conditions it should vanish. Tightening statistical procedures, these scholars contend, will make the literature more reliable without making it more meaningful; what is required is theory precise enough to be genuinely at risk of refutation.",
+        "Meanwhile, practical reforms have spread with notable speed. Pre-registration, in which researchers publicly record their hypotheses and analysis plans before collecting data, is intended to limit the flexibility that allowed questionable results to flourish. Some journals now offer a format in which a study is accepted for publication on the strength of its question and design, before any results exist, thereby removing the incentive to produce a particular outcome. Sharing of data and materials has become far more common, and collaborative projects pooling participants from many laboratories now allow effects to be estimated with a precision that no single team could achieve. Others have proposed that the conventional threshold for declaring a result statistically significant should be made considerably stricter, although this suggestion remains contested, not least because it would demand still larger and more expensive samples.",
+        "It would be a mistake, however, to treat these innovations as a complete cure. Pre-registration can be done perfunctorily, with plans so vague that they constrain little, and there is evidence that published studies do not always follow the plans they registered. Nor is it obvious that the incentives which produced the problem have been dismantled; hiring and promotion committees in many institutions continue to count publications in prestigious journals rather than examine whether the work they contain is sound. Reform at the level of method, in other words, may be undermined if the institutional culture remains unchanged.",
+        "There is, finally, an irony worth dwelling on. Psychology is hardly the only field to have discovered that a disturbing proportion of its published findings cannot be reproduced; similar concerns have been raised in parts of medicine, economics and biology. What distinguishes psychology is not the severity of its problem but the candour with which it has confronted it. A discipline that spent decades documenting confirmation bias in others has, belatedly, applied that insight to its own practices, and in doing so has arguably become a model for sciences that have yet to undertake the same uncomfortable audit. Whether that self-scrutiny will be sustained once the sense of emergency fades is, perhaps, the most important open question of all."
+      ],
+      "groups": [
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "questions": [
+            {
+              "prompt": "Deliberate falsification of data was the main reason why so many findings could not be reproduced.",
+              "answer": "No",
+              "evidence": "most researchers who have examined the problem regard outright fraud as a sideshow",
+              "explanation": "'Deliberate falsification of data' = 'outright fraud'; 'the main reason' is the opposite of 'a sideshow'. The writer endorses this view ('The more troubling explanation is...'), so the statement contradicts the writer. Do not be misled by the 'high-profile cases of fabricated data': they existed, but they were not the main cause."
+            },
+            {
+              "prompt": "When a small study does produce a statistically significant result, the effect it reports is likely to be larger than the true effect.",
+              "answer": "Yes",
+              "evidence": "those effects which do reach statistical significance are likely to be exaggerated",
+              "explanation": "'Larger than the true effect' paraphrases 'exaggerated', and 'a small study' refers back to 'small samples'. The writer presents this as a fact ('paradoxically, means that...'), so the answer is Yes."
+            },
+            {
+              "prompt": "Journals ought now to give replication studies priority over original research.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Paragraph C says journals have historically preferred novel findings to repetitions, and paragraph F describes new publication formats, but the writer never recommends that replications should be favoured over original work. Describing a past bias is not the same as proposing its reversal."
+            },
+            {
+              "prompt": "Changes to research methods may achieve little unless the way academics are rewarded also changes.",
+              "answer": "Yes",
+              "evidence": "Reform at the level of method, in other words, may be undermined if the institutional culture remains unchanged.",
+              "explanation": "'Changes to research methods' = 'reform at the level of method'; 'achieve little' = 'be undermined'; 'the way academics are rewarded' = 'institutional culture' (hiring and promotion committees counting prestigious publications)."
+            },
+            {
+              "prompt": "The replication problem is more serious in psychology than in other scientific fields.",
+              "answer": "No",
+              "evidence": "What distinguishes psychology is not the severity of its problem but the candour with which it has confronted it.",
+              "explanation": "The writer explicitly denies that severity is what makes psychology different; what is different is its honesty ('candour'). The tempting answer Not Given ignores this direct contrast 'not X but Y'."
+            },
+            {
+              "prompt": "Psychology's current willingness to examine its own practices is likely to last.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The writer calls this 'the most important open question of all': they raise the issue but deliberately give no prediction. When a writer says something is uncertain, a statement claiming it is 'likely' is neither confirmed nor contradicted, so the answer is Not Given, not No."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Look at the following statements and the list of positions below. Match each statement with the correct position. NB Not all of the positions are used.",
+          "options": [
+            "A  those who blame the academic reward system",
+            "B  those who stress that behaviour depends on context",
+            "C  those who regard the problem as essentially theoretical",
+            "D  those who favour a stricter threshold for statistical significance",
+            "E  those who attribute the crisis mainly to fraud"
+          ],
+          "questions": [
+            {
+              "prompt": "Their view has been criticised for potentially placing findings beyond any possibility of refutation.",
+              "answer": "B  those who stress that behaviour depends on context",
+              "evidence": "Critics of this defence respond that it comes dangerously close to making claims unfalsifiable",
+              "explanation": "'Placing findings beyond any possibility of refutation' paraphrases 'making claims unfalsifiable'. 'This defence' refers back to the argument that behaviour 'is sensitive to context'. Note that the statement describes the criticism of position B, not the critics' own position."
+            },
+            {
+              "prompt": "Improving statistical practice would increase the dependability of research without deepening its insight.",
+              "answer": "C  those who regard the problem as essentially theoretical",
+              "evidence": "Tightening statistical procedures, these scholars contend, will make the literature more reliable without making it more meaningful",
+              "explanation": "'Dependability' = 'reliable'; 'deepening its insight' = 'more meaningful'. These scholars are the 'third camp' who see the problem as 'not primarily statistical but theoretical'. D is tempting because it is also about statistics, but D proposes a statistical fix rather than doubting its value."
+            },
+            {
+              "prompt": "Their proposal would make research more costly to carry out.",
+              "answer": "D  those who favour a stricter threshold for statistical significance",
+              "evidence": "it would demand still larger and more expensive samples",
+              "explanation": "'More costly' paraphrases 'more expensive samples'; 'it' refers to the suggestion that the significance threshold 'should be made considerably stricter'."
+            },
+            {
+              "prompt": "Researchers' behaviour owes less to personal integrity than to what their careers reward.",
+              "answer": "A  those who blame the academic reward system",
+              "evidence": "the problem lies less in individual conduct than in an academic reward system that prizes striking claims over durable ones",
+              "explanation": "'Personal integrity' paraphrases 'individual conduct' and 'what their careers reward' paraphrases 'academic reward system'. E is a trap: the word 'integrity' may suggest fraud, but no group in the passage holds that fraud is the main cause; most researchers call it 'a sideshow'."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "What point does the writer make in the first paragraph?",
+              "options": [
+                "Psychologists had long suspected that many published findings were unreliable.",
+                "The large replication projects confirmed most findings, although with smaller effects.",
+                "It is ironic that psychology was late to apply its insights about error to its own work.",
+                "Advice based on psychological research was withdrawn after the replication projects."
+              ],
+              "answer": "It is ironic that psychology was late to apply its insights about error to its own work.",
+              "evidence": "For a discipline that has devoted much of its energy to cataloguing the ways in which human judgement goes astray, psychology was remarkably slow to turn its gaze upon itself.",
+              "explanation": "The contrast between studying 'the ways in which human judgement goes astray' and being 'slow to turn its gaze upon itself' is ironic. A is wrong because findings were 'treated as settled'; B is wrong because 'fewer than half' succeeded; D is never stated."
+            },
+            {
+              "prompt": "According to the writer, one weakness of pre-registration is that",
+              "options": [
+                "researchers may register plans that are too imprecise to restrict their choices.",
+                "it obliges journals to accept studies before any results are available.",
+                "it discourages researchers from sharing their data and materials.",
+                "it has been adopted by only a small number of journals."
+              ],
+              "answer": "researchers may register plans that are too imprecise to restrict their choices.",
+              "evidence": "Pre-registration can be done perfunctorily, with plans so vague that they constrain little",
+              "explanation": "'Too imprecise' = 'so vague'; 'restrict their choices' = 'constrain'. B confuses pre-registration with a different reform, the journal format described in paragraph F, which the writer presents as a strength, not a weakness. C contradicts the passage and D is not stated."
+            },
+            {
+              "prompt": "What is the writer's main purpose in the passage?",
+              "options": [
+                "to argue that fraud in psychology is more widespread than is generally admitted",
+                "to show that the scale of the replication crisis has been greatly exaggerated",
+                "to make the case for adopting a stricter standard of statistical significance",
+                "to evaluate competing explanations of a problem and the adequacy of the responses to it"
+              ],
+              "answer": "to evaluate competing explanations of a problem and the adequacy of the responses to it",
+              "evidence": "It would be a mistake, however, to treat these innovations as a complete cure.",
+              "explanation": "The passage sets out several explanations (bad practice, incentives, context, weak theory) and then judges whether reforms are enough. B is only one view the writer reports in paragraph D; C is a proposal the writer calls 'contested'; A contradicts paragraph B."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3a-beyond-gdp",
+      "stage": 3,
+      "title": "Beyond GDP: Can Well-being Be Measured?",
+      "topic": "Economics and Society",
+      "skill": "Matching headings with near-miss distractors and writer's views",
+      "paragraphs": [
+        "Few numbers carry as much political weight as gross domestic product. A fraction of a percentage point in its quarterly growth rate can decide the fate of governments, shape the headlines of an entire news cycle and determine whether an economy is officially said to be in recession. Yet over the past few decades, an unusually broad coalition of economists, statisticians, environmentalists and politicians has argued that this single figure has come to occupy a place in public life that it was never designed to fill, and that societies which steer by it are, in effect, navigating with an instrument calibrated for a different purpose.",
+        "The irony is that this criticism was anticipated by some of the very people who built the system of national accounts. When the modern framework for measuring national income was developed in the 1930s and 1940s, partly to help governments grasp the depth of the Depression and later to plan wartime production, at least one of its principal architects cautioned that the welfare of a nation could hardly be deduced from a measure of its income. GDP was conceived as a tool for gauging the volume of market activity, and for that purpose it remains remarkably effective. The difficulty arose later, as a statistic intended to describe output gradually came to be treated as a proxy for progress itself.",
+        "The gaps between what GDP records and what people value are by now familiar. Because it measures transactions, it largely ignores work that is not paid for, such as caring for children or elderly relatives, even though such work is plainly essential to a society's functioning. It takes no account of the depletion of natural resources: a country that clears its forests for timber appears, in the short term, to have become richer. More perversely, expenditure incurred to repair damage, whether rebuilding after a flood or treating illnesses caused by polluted air, is added to the total, so that a disaster can register as a contribution to growth. And because GDP is an aggregate, it is silent on how income is distributed; an economy can expand while most of its citizens see no improvement at all.",
+        "One response has been to construct composite indices that combine income with other dimensions of human welfare. The best known, the Human Development Index, introduced by the United Nations in 1990, blends measures of life expectancy, education and income into a single score, and it succeeded in demonstrating that countries with similar incomes can differ markedly in health and schooling. But composite indices raise an awkward question that their elegance tends to conceal. To combine life expectancy with years of schooling, one must decide how much each counts relative to the other, and those weights embody value judgements that are seldom debated openly. A ranking that appears to be a neutral statement of fact may, on closer inspection, rest on choices that reasonable people would make differently.",
+        "A more radical alternative is simply to ask people how their lives are going. Surveys of subjective well-being, in which respondents rate their satisfaction with life on a numerical scale, have become a staple of social research, and their findings are often striking. Within any given country, richer people tend to report higher life satisfaction than poorer ones; yet some researchers have argued that, as countries have grown wealthier over long periods, average reported happiness has risen far less than income, a pattern whose interpretation remains fiercely disputed. Advocates of these measures contend that they capture what ultimately matters, while sidestepping the paternalism of experts deciding on citizens' behalf which aspects of life deserve weight.",
+        "Sceptics are not persuaded. People adapt remarkably quickly to changes in their circumstances, so that a lasting improvement in living conditions may produce only a temporary rise in reported satisfaction, while a population accustomed to hardship may report a contentment that outsiders would find hard to credit. Responses are also sensitive to cultural norms about how readily one should profess happiness, which complicates international comparison. There is, moreover, a political hazard. A government that adopted reported happiness as its principal target might find it easier to influence the mood of its citizens, through messaging or by discouraging complaint, than to improve the conditions of their lives.",
+        "Faced with these difficulties, a number of statistical agencies and governments have favoured a dashboard approach: rather than collapse well-being into one figure, they publish a set of indicators covering health, housing, environmental quality, social connection and so on, alongside conventional economic data. This avoids arbitrary weighting and preserves information that composite scores discard. Its weakness is precisely its comprehensiveness. A dozen indicators moving in different directions do not produce a headline, and in the competition for political attention a single number that rises or falls has an advantage that no table, however carefully assembled, can easily match.",
+        "It is tempting to conclude that the search for an alternative to GDP has been a failure, but that would be to misunderstand what is at stake. The aim was never to find a better number to worship; replacing one dominant statistic with another would merely relocate the problem. The more defensible ambition is to restore GDP to its proper scale, as a valuable measure of one thing rather than an implicit verdict on everything, and to ensure that decisions are informed by a range of evidence about how people actually live. Judged by that standard, the debate has achieved something real, even if the quarterly growth figure still dominates the evening news."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has eight paragraphs, A–H. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs.",
+          "options": [
+            "i  Breadth at the expense of impact",
+            "ii  Correcting the measure to account for environmental loss",
+            "iii  A warning from the system's own designers",
+            "iv  Letting citizens judge their own lives",
+            "v  Proof that wealth no longer brings happiness",
+            "vi  What the headline figure omits or counts perversely",
+            "vii  Why governments have abandoned single indicators",
+            "viii  The concealed value choices behind a single score",
+            "ix  Reasons to doubt what people report"
+          ],
+          "questions": [
+            {
+              "prompt": "Paragraph B",
+              "answer": "iii  A warning from the system's own designers",
+              "evidence": "at least one of its principal architects cautioned that the welfare of a nation could hardly be deduced from a measure of its income",
+              "explanation": "'Designers' = 'principal architects'; 'a warning' = 'cautioned'. The paragraph's point is that the criticism of GDP 'was anticipated by some of the very people who built' it."
+            },
+            {
+              "prompt": "Paragraph C",
+              "answer": "vi  What the headline figure omits or counts perversely",
+              "evidence": "More perversely, expenditure incurred to repair damage, whether rebuilding after a flood or treating illnesses caused by polluted air, is added to the total",
+              "explanation": "The paragraph lists what GDP 'ignores' (unpaid work, resource depletion, distribution) and what it wrongly adds ('More perversely...'). Heading ii is a near miss: the paragraph mentions natural resources, but says GDP 'takes no account' of them; nothing has been corrected."
+            },
+            {
+              "prompt": "Paragraph D",
+              "answer": "viii  The concealed value choices behind a single score",
+              "evidence": "those weights embody value judgements that are seldom debated openly",
+              "explanation": "'Concealed' paraphrases 'their elegance tends to conceal' and 'seldom debated openly'; 'value choices' = 'value judgements'; 'a single score' is what composite indices produce. The success of the Human Development Index is only a supporting detail."
+            },
+            {
+              "prompt": "Paragraph E",
+              "answer": "iv  Letting citizens judge their own lives",
+              "evidence": "A more radical alternative is simply to ask people how their lives are going.",
+              "explanation": "'Letting citizens judge' = 'ask people how their lives are going' and avoiding 'experts deciding on citizens' behalf'. Heading v is a trap: the paragraph says the link between growth and happiness is 'fiercely disputed', which is the opposite of 'proof'."
+            },
+            {
+              "prompt": "Paragraph F",
+              "answer": "ix  Reasons to doubt what people report",
+              "evidence": "Sceptics are not persuaded.",
+              "explanation": "The whole paragraph gives reasons for scepticism about self-reported satisfaction: adaptation, cultural norms and political manipulation. 'Doubt' paraphrases 'sceptics are not persuaded'."
+            },
+            {
+              "prompt": "Paragraph G",
+              "answer": "i  Breadth at the expense of impact",
+              "evidence": "Its weakness is precisely its comprehensiveness.",
+              "explanation": "'Breadth' = 'comprehensiveness'; 'at the expense of impact' = a dashboard does 'not produce a headline' and loses the 'competition for political attention'. Heading vii is a near miss: some agencies 'have favoured' dashboards, but nothing says governments have abandoned single numbers; indeed, GDP still 'dominates the evening news'."
+            }
+          ]
+        },
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the views of the writer in the passage? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "questions": [
+            {
+              "prompt": "GDP is an unsatisfactory measure even of the amount of market activity in an economy.",
+              "answer": "No",
+              "evidence": "GDP was conceived as a tool for gauging the volume of market activity, and for that purpose it remains remarkably effective.",
+              "explanation": "'The amount of market activity' = 'the volume of market activity'. The writer says GDP is 'remarkably effective' for this purpose, which contradicts 'unsatisfactory'. The writer's criticism is of how GDP is used, not of what it measures."
+            },
+            {
+              "prompt": "It is unreasonable that spending on recovering from harm can make an economy appear to grow.",
+              "answer": "Yes",
+              "evidence": "More perversely, expenditure incurred to repair damage, whether rebuilding after a flood or treating illnesses caused by polluted air, is added to the total",
+              "explanation": "'Unreasonable' reflects the writer's evaluative word 'perversely'; 'spending on recovering from harm' = 'expenditure incurred to repair damage'; 'appear to grow' = 'a disaster can register as a contribution to growth'."
+            },
+            {
+              "prompt": "The Human Development Index gives greater weight to education than to life expectancy.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The writer says that composite indices must weight their components and that these weights involve value judgements, but never says how the Human Development Index actually weights education and life expectancy. A general point about weighting is not information about a specific weighting."
+            },
+            {
+              "prompt": "Making subjective well-being the main goal of policy could tempt a government to manage how people feel rather than how they live.",
+              "answer": "Yes",
+              "evidence": "A government that adopted reported happiness as its principal target might find it easier to influence the mood of its citizens, through messaging or by discouraging complaint, than to improve the conditions of their lives.",
+              "explanation": "'The main goal of policy' = 'principal target'; 'manage how people feel' = 'influence the mood of its citizens'; 'how they live' = 'the conditions of their lives'. The writer presents this as a real 'political hazard'."
+            },
+            {
+              "prompt": "The effort to develop alternatives to GDP has produced nothing of lasting value.",
+              "answer": "No",
+              "evidence": "Judged by that standard, the debate has achieved something real",
+              "explanation": "The writer raises this idea only to reject it: 'It is tempting to conclude that the search... has been a failure, but that would be to misunderstand what is at stake.' Do not confuse a view the writer mentions with a view the writer holds."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "Supporters of measuring subjective well-being argue that it avoids the ______ involved when experts decide for citizens which aspects of life are important.",
+              "answer": "paternalism",
+              "accept": [
+                "paternalism"
+              ],
+              "evidence": "sidestepping the paternalism of experts deciding on citizens' behalf which aspects of life deserve weight",
+              "explanation": "'Avoids' = 'sidestepping'; 'decide for citizens' = 'deciding on citizens' behalf'; 'are important' = 'deserve weight'. Only a noun fits after 'the'."
+            },
+            {
+              "prompt": "Critics point out that international comparisons are complicated because answers are affected by ______ concerning how openly people should express happiness.",
+              "answer": "cultural norms",
+              "accept": [
+                "cultural norms"
+              ],
+              "evidence": "Responses are also sensitive to cultural norms about how readily one should profess happiness, which complicates international comparison.",
+              "explanation": "'Answers are affected by' = 'Responses are also sensitive to'; 'how openly people should express happiness' = 'how readily one should profess happiness'. 'Norms' alone loses the key idea of culture, so both words are needed."
+            },
+            {
+              "prompt": "Instead of a single figure, some statistical agencies prefer a ______ approach, publishing a range of separate indicators.",
+              "answer": "dashboard",
+              "accept": [
+                "dashboard"
+              ],
+              "evidence": "a number of statistical agencies and governments have favoured a dashboard approach",
+              "explanation": "'Prefer' = 'have favoured'; 'a range of separate indicators' = 'a set of indicators'. The word 'approach' is already in the sentence, so the answer is only 'dashboard'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3a-machine-translation",
+      "stage": 3,
+      "title": "Lost in Computation? Machine Translation and the Question of Meaning",
+      "topic": "Technology and Language",
+      "skill": "Locating information and following a philosophical argument",
+      "paragraphs": [
+        "In the 1950s, shortly after the first electronic computers had been put to work breaking codes and calculating trajectories, a number of researchers announced that the automatic translation of human languages was only a few years away. The confidence was understandable. If an encrypted message could be converted into plain text by a sufficiently clever procedure, why should Russian not be converted into English in the same way? A public demonstration in which a computer rendered a few dozen carefully chosen sentences into English attracted considerable publicity, and funding followed. Little more than a decade later, however, an influential report commissioned by the United States government concluded that progress had fallen far short of expectations, and support for the field declined sharply for years afterwards.",
+        "The early systems failed largely because they treated translation as a matter of looking words up and rearranging them according to grammatical rules written by hand. Language proved far too irregular for this approach. Words carry multiple senses whose selection depends on context, idioms resist literal decomposition, and the rules needed to cope with every exception multiplied faster than linguists could write them. A sentence about a bank could concern a river or a financial institution, and nothing in the grammar alone could tell the machine which.",
+        "The breakthrough, when it came, involved abandoning the attempt to tell machines how language works. From around the late 1980s, researchers began instead to feed computers large collections of texts that had already been translated by humans, the proceedings of bilingual parliaments being an early and valuable source, and to let the systems infer statistical correspondences between them. The more recent generation of neural systems takes this logic considerably further, learning from vast quantities of text to represent each word in terms of the contexts in which it typically occurs. The underlying intuition, which linguists had articulated long before computers could exploit it, is that much of a word's meaning can be inferred from the words that habitually surround it. The results have been transformative: for widely used language pairs, the output of current systems is frequently fluent and, for many routine purposes, entirely adequate.",
+        "This success has revived an old philosophical quarrel. A well-known thought experiment, devised decades before the current generation of systems, imagines a person who speaks no Chinese sitting in a closed room, receiving Chinese characters through a slot and returning appropriate replies by following an elaborate rulebook. To those outside, the room appears to understand Chinese; the person inside understands nothing. Sceptics argue that translation systems occupy exactly this position: they manipulate symbols with extraordinary sophistication, but the symbols are not connected to any experience of the world they describe, and without such grounding there can be no understanding in the full sense.",
+        "Their opponents find this argument less decisive than it first appears. If a system consistently produces translations that bilingual experts cannot distinguish from human work, they ask, what is the content of the claim that it nonetheless does not understand? Some go further, suggesting that human understanding may itself be less mysterious than the thought experiment assumes, and that the sharp division between genuine comprehension and mere manipulation of symbols is a philosophical prejudice rather than an established fact. A third position, perhaps the most widely held among researchers, treats understanding as a matter of degree: current systems possess some of its components, such as sensitivity to context, while lacking others, such as the ability to check what they say against the world.",
+        "Whatever one concludes about the philosophy, the practical limitations are real and instructive. Systems trained on large quantities of text inherit the assumptions embedded in it. Languages such as Turkish, Hungarian and Uzbek use a single third-person pronoun regardless of gender, and when sentences from such languages are rendered into English, systems have been observed to supply 'he' for doctors and engineers and 'she' for nurses, a pattern that reflects the statistics of the training data rather than anything in the source text. Developers have since introduced measures to reduce this tendency, but the episode illustrates how fluency can mask the absence of any principled basis for a choice.",
+        "A related danger lies in the very fluency that makes modern output so impressive. Earlier systems produced translations whose awkwardness signalled their unreliability; a reader could see at once that something had gone wrong. Neural systems, by contrast, can produce sentences that read smoothly while misrepresenting the original, occasionally omitting a negation or inventing a detail. In contexts where accuracy is critical, such as medical instructions or legal documents, a confident error may be more dangerous than an obvious one. Performance also remains markedly uneven: for the many languages in which relatively little digitised text exists, quality lags far behind that achieved for the world's dominant languages.",
+        "None of this makes machine translation a failure; by any reasonable standard it is one of the more remarkable technical achievements of recent decades, and it has made information accessible to millions of people who would otherwise have been excluded from it. But the question of whether machines understand meaning may be less useful than a more modest one: under what conditions can their output be trusted? Answering it requires human judgement about purpose, risk and context, the very capacities whose presence in machines remains in dispute. For the moment, at least, the most valuable skill a human translator can offer may be not to compete with the machine but to know when it should not be believed."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "questions": [
+            {
+              "prompt": "an example showing that grammatical knowledge cannot by itself decide which meaning is intended",
+              "answer": "B",
+              "evidence": "A sentence about a bank could concern a river or a financial institution, and nothing in the grammar alone could tell the machine which.",
+              "explanation": "'Grammatical knowledge cannot by itself decide' = 'nothing in the grammar alone could tell'; 'which meaning is intended' = 'a river or a financial institution'. Paragraph F also contains an example of ambiguity (pronouns), but its point is bias in training data, not the limits of grammar."
+            },
+            {
+              "prompt": "a reference to the kind of material from which an earlier generation of data-driven systems learned",
+              "answer": "C",
+              "evidence": "the proceedings of bilingual parliaments being an early and valuable source",
+              "explanation": "'The kind of material' = 'the proceedings of bilingual parliaments', 'texts that had already been translated by humans'; 'an earlier generation of data-driven systems' = the statistical systems of the late 1980s, before 'the more recent generation of neural systems'."
+            },
+            {
+              "prompt": "an explanation of why mistakes in recent translation output may be harder to notice",
+              "answer": "G",
+              "evidence": "Earlier systems produced translations whose awkwardness signalled their unreliability; a reader could see at once that something had gone wrong.",
+              "explanation": "Old errors were obvious because the text was awkward; new errors hide inside sentences that 'read smoothly'. Paragraph F mentions that fluency can 'mask' a problem, but it explains why a choice lacks a basis, not why readers fail to notice errors."
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "The idea that a word's meaning is reflected in its usual linguistic surroundings existed before computers could make use of it.",
+              "answer": "True",
+              "evidence": "The underlying intuition, which linguists had articulated long before computers could exploit it, is that much of a word's meaning can be inferred from the words that habitually surround it.",
+              "explanation": "'Usual linguistic surroundings' = 'the words that habitually surround it'; 'existed before computers could make use of it' = 'articulated long before computers could exploit it'."
+            },
+            {
+              "prompt": "Uzbek has separate third-person pronouns for men and women.",
+              "answer": "False",
+              "evidence": "Languages such as Turkish, Hungarian and Uzbek use a single third-person pronoun regardless of gender",
+              "explanation": "The passage states the opposite: Uzbek uses 'a single' pronoun 'regardless of gender' (as Uzbek speakers know, 'u' means both 'he' and 'she'). That is exactly why English output has to guess."
+            },
+            {
+              "prompt": "Neural translation systems make a larger number of errors overall than earlier systems did.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Paragraph G compares how visible the errors are (earlier errors were obvious; neural errors 'read smoothly'), not how many errors each type of system makes. A difference in detectability is not a difference in frequency."
+            },
+            {
+              "prompt": "Machine translation performs worse for languages with limited amounts of digitised text.",
+              "answer": "True",
+              "evidence": "for the many languages in which relatively little digitised text exists, quality lags far behind that achieved for the world's dominant languages",
+              "explanation": "'Limited amounts of digitised text' = 'relatively little digitised text exists'; 'performs worse' = 'quality lags far behind'."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete the summary using the list of words below. Choose ONE word for each gap. There are more words than gaps.",
+          "options": [
+            "instructions",
+            "connection",
+            "bias",
+            "degrees",
+            "symbols",
+            "discovery",
+            "fluency",
+            "experience"
+          ],
+          "questions": [
+            {
+              "prompt": "A well-known thought experiment describes someone who produces suitable replies in a language they do not know merely by obeying a set of ______.",
+              "answer": "instructions",
+              "evidence": "returning appropriate replies by following an elaborate rulebook",
+              "explanation": "'A set of instructions' paraphrases 'an elaborate rulebook'; 'obeying' = 'following'. 'Symbols' is a trap: the person manipulates symbols but follows rules, and one cannot 'obey' symbols."
+            },
+            {
+              "prompt": "Sceptics claim that the symbols a translation system processes have no ______ to experience of the real world, so it cannot truly understand.",
+              "answer": "connection",
+              "evidence": "the symbols are not connected to any experience of the world they describe",
+              "explanation": "'Have no connection to' paraphrases 'are not connected to'. 'Experience' is a distractor: it appears later in the same sentence, so it cannot fill this gap."
+            },
+            {
+              "prompt": "Some of their opponents believe that the strict separation between real comprehension and symbol manipulation is a ______ rather than a proven fact.",
+              "answer": "bias",
+              "evidence": "the sharp division between genuine comprehension and mere manipulation of symbols is a philosophical prejudice rather than an established fact",
+              "explanation": "'Bias' paraphrases 'prejudice'; 'proven fact' = 'established fact'. 'Discovery' contradicts the meaning, because a discovery would be an established fact."
+            },
+            {
+              "prompt": "A view common among researchers holds that understanding is not all-or-nothing but comes in ______.",
+              "answer": "degrees",
+              "evidence": "A third position, perhaps the most widely held among researchers, treats understanding as a matter of degree",
+              "explanation": "'Comes in degrees' paraphrases 'a matter of degree'; 'a view common among researchers' = 'perhaps the most widely held among researchers'."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "According to the third position described in paragraph E, current translation systems",
+              "options": [
+                "understand meaning in essentially the same way as humans do.",
+                "have some elements of understanding but lack others.",
+                "are able to check their output against the real world.",
+                "cannot meaningfully be described as understanding anything."
+              ],
+              "answer": "have some elements of understanding but lack others.",
+              "evidence": "current systems possess some of its components, such as sensitivity to context, while lacking others, such as the ability to check what they say against the world",
+              "explanation": "'Elements' = 'components'. C reverses the passage: checking against the world is what systems lack. A is closer to the second group of opponents, and D is the sceptics' position."
+            },
+            {
+              "prompt": "Why does the writer mention the translation of pronouns from languages such as Turkish and Uzbek?",
+              "options": [
+                "to show that these languages are harder for machines to translate than English",
+                "to argue that developers have ignored the problem of bias",
+                "to suggest that systems have learned the social roles of men and women",
+                "to illustrate that fluent output may rest on no sound reason for a choice"
+              ],
+              "answer": "to illustrate that fluent output may rest on no sound reason for a choice",
+              "evidence": "the episode illustrates how fluency can mask the absence of any principled basis for a choice",
+              "explanation": "'No sound reason for a choice' = 'the absence of any principled basis for a choice'. B contradicts the passage ('Developers have since introduced measures'). C is a trap: the systems reproduce 'the statistics of the training data', which is not the same as learning anything about society."
+            },
+            {
+              "prompt": "Which of the following best describes the writer's attitude to machine translation?",
+              "options": [
+                "dismissive of its practical value compared with human translation",
+                "confident that it will soon make human translators unnecessary",
+                "impressed by its achievements but wary of trusting it uncritically",
+                "chiefly interested in settling whether machines truly understand"
+              ],
+              "answer": "impressed by its achievements but wary of trusting it uncritically",
+              "evidence": "by any reasonable standard it is one of the more remarkable technical achievements of recent decades",
+              "explanation": "The writer praises the technology ('remarkable technical achievements') but stresses knowing 'when it should not be believed'. D is wrong because the writer calls the question of understanding 'less useful' than the question of trust; A and B contradict paragraph H."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3a-rewilding",
+      "stage": 3,
+      "title": "Rewilding: Restoring Nature or Rewriting It?",
+      "topic": "Environment",
+      "skill": "Following an argument: sentence endings and the writer's attitude",
+      "paragraphs": [
+        "Few ideas in conservation have travelled as fast, or been stretched as far, as rewilding. The term emerged in North America towards the end of the twentieth century, where it referred to a fairly specific programme: protecting large core areas of habitat, linking them with corridors so that animals could move between them, and restoring the large carnivores whose absence was thought to have unbalanced entire ecosystems. Since then it has been adopted on other continents, applied to projects ranging from vast wilderness reserves to a few hectares of former farmland, and invested with hopes that range from reversing biodiversity loss to revitalising rural economies. A word that can mean so much risks meaning rather little.",
+        "At its heart, however, lies a genuine departure from earlier conservation practice. Traditional nature management in much of Europe has aimed to maintain particular habitats in a particular state, such as a heath kept open by grazing and burning or a meadow mown at a set time of year, often to protect species that depend on those conditions. Rewilding advocates regard this as a form of gardening on a grand scale. They propose instead to restore the processes that shape ecosystems, such as grazing by large herbivores, predation, flooding and natural disturbance, and then largely to step back, accepting whatever landscape emerges. The emphasis shifts from preserving a picture to setting a system in motion.",
+        "The most frequently cited example is the return of wolves to a large national park in the western United States in the mid-1990s. Popular accounts describe a dramatic chain of consequences: wolves reduced or redistributed the elk population, browsing pressure on riverside trees eased, vegetation recovered and riverbanks stabilised. The story has been enormously influential, yet ecologists continue to debate how much of the observed change can be attributed to wolves, as opposed to other factors such as drought, hunting by humans and the activity of other predators. That a single case should carry so much rhetorical weight while its interpretation remains contested is itself revealing.",
+        "A more cautionary tale comes from the Netherlands, where a reserve created on land reclaimed from the sea was stocked with deer, cattle and horses and left largely without intervention, in the expectation that their grazing would generate a varied, open landscape. For a time the reserve was celebrated internationally. But with no large predators and limited room to disperse, herbivore numbers grew until food ran short in hard winters, and the deaths of large numbers of animals from starvation provoked public outrage and, eventually, a change of management policy involving culling. Critics concluded that a fenced reserve cannot simply be left to nature, because the fence itself is a profoundly unnatural constraint.",
+        "Underlying such controversies is the problem of the baseline. To restore something, one must know what it is being restored to, and nature offers no obvious reference point. Should a European landscape resemble its state before industrialisation, before the spread of agriculture, or before humans arrived at all? Each answer implies a different ecosystem. There is even disagreement about what the pre-agricultural lowlands of Europe looked like: some researchers have argued that grazing animals maintained a mosaic of woodland and open ground, while others maintain that closed forest predominated. Since rewilding projects that introduce large herbivores are often justified by the first view, the debate is far from academic.",
+        "Some advocates respond that the search for a fixed baseline is misguided, since ecosystems have always been in flux and the climate in which any historical landscape existed has gone. On this account, rewilding should be judged not by its fidelity to the past but by whether it produces ecosystems that are diverse, resilient and capable of sustaining themselves with minimal human management. This is a coherent position, but it concedes something important: if the goal is no longer to recreate what was, then rewilding is less a form of restoration than a form of design, and choices about which species to reintroduce, and where, become questions of human preference.",
+        "Those preferences are not shared equally. Farmers who lose livestock to returning predators, or who see land taken out of production, may experience rewilding as something imposed on them by distant urban enthusiasts, and the history of conservation includes examples of local people being excluded from land in the name of protecting it. Projects that have succeeded in winning local support, among which the return of beavers to several British river systems after an absence of centuries is sometimes cited, have generally done so through prolonged negotiation rather than by appeal to an abstract ideal of wildness.",
+        "None of this invalidates rewilding; it simply demands that its proponents be more candid about what they are doing. Restoring ecological processes can benefit both wildlife and people, as in the reduction of flood risk downstream of beaver dams that some studies have suggested. But such projects are acts of human choice exercised upon a landscape that humans have shaped for millennia. The wild that results is, in a real sense, a cultivated wildness. Acknowledging this need not diminish its value; it may, on the contrary, make rewilding easier to defend, by locating its justification in public deliberation rather than in an appeal to a nature that no longer exists, if indeed it ever did."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "When it was first used, the term 'rewilding' had a more precise meaning than it has today.",
+              "answer": "True",
+              "evidence": "where it referred to a fairly specific programme",
+              "explanation": "'A more precise meaning' paraphrases 'a fairly specific programme'; the contrast with today is given by 'Since then it has been... applied to projects ranging from...' and 'A word that can mean so much risks meaning rather little'."
+            },
+            {
+              "prompt": "Supporters of rewilding intend to manage closely the landscapes that develop once natural processes are restored.",
+              "answer": "False",
+              "evidence": "and then largely to step back, accepting whatever landscape emerges",
+              "explanation": "'Largely to step back' and 'accepting whatever landscape emerges' are the opposite of managing closely. Close management is what rewilders criticise as 'gardening on a grand scale'."
+            },
+            {
+              "prompt": "Ecologists now agree that wolves were the main cause of the recovery of riverside vegetation.",
+              "answer": "False",
+              "evidence": "ecologists continue to debate how much of the observed change can be attributed to wolves",
+              "explanation": "'Continue to debate' contradicts 'now agree'. The trap is the confident 'popular accounts', which describe a simple chain of cause and effect; the passage separates these from the scientific view."
+            },
+            {
+              "prompt": "The reserve in the Netherlands was the first rewilding project to be established in Europe.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The passage says the reserve 'was celebrated internationally', but fame is not the same as being first. Nothing is said about when other European projects began."
+            },
+            {
+              "prompt": "The death of many animals in the Dutch reserve eventually led to a change in how it was managed.",
+              "answer": "True",
+              "evidence": "the deaths of large numbers of animals from starvation provoked public outrage and, eventually, a change of management policy involving culling",
+              "explanation": "'Eventually led to a change in how it was managed' = 'provoked... eventually, a change of management policy'. 'The death of many animals' = 'the deaths of large numbers of animals'."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete each sentence with the correct ending, A–H, from the box below. There are more endings than sentences.",
+          "options": [
+            "A  nature provides no self-evident point of reference to return to.",
+            "B  it affects the case for releasing large grazing animals.",
+            "C  rewilding is closer to design than to restoration.",
+            "D  their organisers engaged in lengthy negotiation.",
+            "E  historical climates can no longer be reconstructed.",
+            "F  their organisers emphasised the value of untouched wilderness.",
+            "G  scientists have shown that dense forest once covered the region.",
+            "H  farmers have been fully compensated for their losses."
+          ],
+          "questions": [
+            {
+              "prompt": "Choosing a baseline for restoration is problematic because",
+              "answer": "A  nature provides no self-evident point of reference to return to.",
+              "evidence": "To restore something, one must know what it is being restored to, and nature offers no obvious reference point.",
+              "explanation": "'No self-evident point of reference' = 'no obvious reference point'. E is a near miss: paragraph F says the past climate 'has gone', not that it cannot be reconstructed, and that argument belongs to the advocates in F, not to the explanation in E."
+            },
+            {
+              "prompt": "The disagreement about the appearance of Europe's pre-agricultural lowlands matters because",
+              "answer": "B  it affects the case for releasing large grazing animals.",
+              "evidence": "Since rewilding projects that introduce large herbivores are often justified by the first view, the debate is far from academic.",
+              "explanation": "'Matters' = 'is far from academic'; 'the case for' = 'are often justified by'; 'large grazing animals' = 'large herbivores'. G is wrong because the passage presents forest cover as disputed, not 'shown'."
+            },
+            {
+              "prompt": "Rejecting a fixed historical baseline is a coherent position, but it implies that",
+              "answer": "C  rewilding is closer to design than to restoration.",
+              "evidence": "rewilding is less a form of restoration than a form of design",
+              "explanation": "'Coherent... but it implies' paraphrases 'This is a coherent position, but it concedes something important'; 'closer to design than to restoration' = 'less a form of restoration than a form of design'. A does not fit after 'but': the lack of a reference point is the advocates' own starting assumption, not an awkward consequence of their view."
+            },
+            {
+              "prompt": "Rewilding projects that have gained local acceptance have usually done so because",
+              "answer": "D  their organisers engaged in lengthy negotiation.",
+              "evidence": "have generally done so through prolonged negotiation rather than by appeal to an abstract ideal of wildness",
+              "explanation": "'Local acceptance' = 'local support'; 'lengthy negotiation' = 'prolonged negotiation'. F is the distractor: appealing to 'an abstract ideal of wildness' is exactly what successful projects did not rely on."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "What does the writer suggest about the word 'rewilding' in paragraph A?",
+              "options": [
+                "It was first used to describe projects in Europe.",
+                "Its wide application has made it imprecise.",
+                "It has always referred mainly to the return of predators.",
+                "Its popularity among conservationists has declined."
+              ],
+              "answer": "Its wide application has made it imprecise.",
+              "evidence": "A word that can mean so much risks meaning rather little.",
+              "explanation": "'Wide application' = 'stretched as far' and the range of projects listed; 'imprecise' = 'risks meaning rather little'. A is wrong (it 'emerged in North America'); C ignores the later broadening; D contradicts 'travelled as fast'."
+            },
+            {
+              "prompt": "What is the writer's point about the story of the wolves in paragraph C?",
+              "options": [
+                "It proves that predators are essential to healthy ecosystems.",
+                "It has been rejected by most ecologists as a myth.",
+                "Its influence is out of proportion to the certainty of its interpretation.",
+                "It is less well known than the case of the Dutch reserve."
+              ],
+              "answer": "Its influence is out of proportion to the certainty of its interpretation.",
+              "evidence": "That a single case should carry so much rhetorical weight while its interpretation remains contested is itself revealing.",
+              "explanation": "'Influence' = 'rhetorical weight'; 'out of proportion to the certainty of its interpretation' = it carries great weight 'while its interpretation remains contested'. B goes too far: ecologists debate how much change is due to wolves; they have not dismissed the story as a myth."
+            },
+            {
+              "prompt": "According to the critics mentioned in paragraph D, the Dutch reserve showed that",
+              "options": [
+                "enclosing an area is already a significant form of human interference.",
+                "large herbivores are unsuitable for rewilding projects.",
+                "land reclaimed from the sea cannot support wildlife.",
+                "culling should be avoided in conservation areas."
+              ],
+              "answer": "enclosing an area is already a significant form of human interference.",
+              "evidence": "the fence itself is a profoundly unnatural constraint",
+              "explanation": "'Enclosing an area' = 'a fenced reserve'; 'significant human interference' = 'a profoundly unnatural constraint'. The critics blame the fence, not the animals (B) or the land (C); and culling was in fact introduced, so D is not their conclusion."
+            },
+            {
+              "prompt": "Which of the following best summarises the writer's attitude to rewilding?",
+              "options": [
+                "opposed to it, because it ignores the interests of farmers",
+                "enthusiastic, because it returns nature to its original condition",
+                "supportive, provided that it is honestly presented as a product of human choice",
+                "neutral, since the scientific evidence is still incomplete"
+              ],
+              "answer": "supportive, provided that it is honestly presented as a product of human choice",
+              "evidence": "None of this invalidates rewilding; it simply demands that its proponents be more candid about what they are doing.",
+              "explanation": "The writer defends rewilding ('None of this invalidates rewilding') on a condition: proponents must be 'more candid' that projects are 'acts of human choice'. B contradicts the writer's doubt that an original nature 'ever' existed; A and D ignore the writer's clear, conditional support."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

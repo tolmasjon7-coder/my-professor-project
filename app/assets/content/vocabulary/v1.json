@@ -1,0 +1,2332 @@
+{
+  "topics": [
+    {
+      "id": "environment",
+      "title": "Environment",
+      "titleUz": "Atrof-muhit",
+      "category": "task2",
+      "words": [
+        {
+          "word": "biodiversity",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the variety of plants, animals and other living things found in a particular area",
+          "uz": "biologik xilma-xillik",
+          "collocations": [
+            "loss of biodiversity",
+            "protect / preserve biodiversity",
+            "rich biodiversity",
+            "a threat to biodiversity"
+          ],
+          "example": "The rapid expansion of farmland is one of the main causes of the loss of biodiversity worldwide.",
+          "synonyms": [
+            "biological diversity",
+            "variety of species"
+          ]
+        },
+        {
+          "word": "renewable energy",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "power produced from natural sources, such as the sun and wind, that do not run out",
+          "uz": "qayta tiklanadigan energiya",
+          "collocations": [
+            "invest in renewable energy",
+            "switch to renewable energy",
+            "renewable energy sources",
+            "a shift towards renewable energy"
+          ],
+          "example": "A large-scale switch to renewable energy would reduce our dependence on imported oil and gas.",
+          "synonyms": [
+            "clean energy",
+            "green energy"
+          ]
+        },
+        {
+          "word": "fossil fuels",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "fuels such as coal, oil and gas that were formed underground over millions of years",
+          "uz": "qazilma yoqilg'ilar (ko'mir, neft, gaz)",
+          "collocations": [
+            "burn fossil fuels",
+            "dependence on fossil fuels",
+            "phase out fossil fuels",
+            "fossil fuel consumption"
+          ],
+          "example": "Burning fossil fuels to generate electricity remains the largest single source of greenhouse gases.",
+          "synonyms": [
+            "hydrocarbons",
+            "non-renewable fuels"
+          ]
+        },
+        {
+          "word": "carbon footprint",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the total amount of carbon dioxide released into the air by the activities of a person, company or country",
+          "uz": "uglerod izi (faoliyat natijasida chiqariladigan CO2 miqdori)",
+          "collocations": [
+            "reduce your carbon footprint",
+            "a large carbon footprint",
+            "shrink the carbon footprint of",
+            "measure the carbon footprint"
+          ],
+          "example": "Choosing locally grown food is a simple way for households to reduce their carbon footprint.",
+          "synonyms": [
+            "environmental impact",
+            "carbon output"
+          ]
+        },
+        {
+          "word": "deforestation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the cutting down of large areas of forest, usually so that the land can be used for something else",
+          "uz": "o'rmonlarni kesib yo'q qilish",
+          "collocations": [
+            "large-scale deforestation",
+            "halt / combat deforestation",
+            "rates of deforestation",
+            "deforestation in the Amazon"
+          ],
+          "example": "Large-scale deforestation in tropical regions releases vast quantities of stored carbon into the atmosphere.",
+          "synonyms": [
+            "forest clearance",
+            "logging"
+          ]
+        },
+        {
+          "word": "environmental degradation",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the gradual damage to air, water, soil and wildlife, caused mainly by human activity",
+          "uz": "atrof-muhitning yomonlashuvi (buzilishi)",
+          "collocations": [
+            "cause environmental degradation",
+            "widespread environmental degradation",
+            "accelerate environmental degradation",
+            "the costs of environmental degradation"
+          ],
+          "example": "The shrinking of the Aral Sea is a stark example of environmental degradation caused by poorly planned irrigation.",
+          "synonyms": [
+            "ecological damage",
+            "environmental decline"
+          ]
+        },
+        {
+          "word": "finite",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "existing only in a limited amount and therefore able to run out",
+          "uz": "cheklangan, tugaydigan (miqdori chegaralangan)",
+          "collocations": [
+            "finite resources",
+            "a finite supply of",
+            "finite reserves"
+          ],
+          "example": "Since oil is a finite resource, economies that depend on it must diversify sooner or later.",
+          "synonyms": [
+            "limited",
+            "exhaustible"
+          ]
+        },
+        {
+          "word": "curb",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to control or limit something harmful so that it does not grow or spread",
+          "uz": "jilovlamoq, cheklamoq",
+          "collocations": [
+            "curb emissions",
+            "curb air pollution",
+            "measures to curb",
+            "curb the use of"
+          ],
+          "example": "Stricter fuel standards are needed to curb air pollution in rapidly growing cities.",
+          "synonyms": [
+            "restrain",
+            "rein in"
+          ]
+        },
+        {
+          "word": "habitat loss",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the destruction of the natural places where particular animals and plants live",
+          "uz": "yashash muhitining yo'qolishi (yo'q qilinishi)",
+          "collocations": [
+            "suffer from habitat loss",
+            "driven by habitat loss",
+            "widespread habitat loss",
+            "habitat loss and fragmentation"
+          ],
+          "example": "Habitat loss caused by urban sprawl is pushing many species towards extinction.",
+          "synonyms": [
+            "habitat destruction",
+            "loss of natural habitats"
+          ]
+        },
+        {
+          "word": "offset",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to balance a negative effect with an action that has an opposite, positive effect",
+          "uz": "o'rnini qoplamoq, muvozanatlashtirmoq",
+          "collocations": [
+            "offset carbon emissions",
+            "offset the impact of",
+            "partly offset",
+            "be offset by"
+          ],
+          "example": "Airlines claim that planting trees can offset the emissions produced by their flights, but critics remain sceptical.",
+          "synonyms": [
+            "counterbalance",
+            "compensate for"
+          ]
+        },
+        {
+          "word": "anthropogenic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "caused by human activity rather than by natural processes",
+          "uz": "inson faoliyati natijasida yuzaga kelgan (antropogen)",
+          "collocations": [
+            "anthropogenic climate change",
+            "anthropogenic emissions",
+            "anthropogenic factors"
+          ],
+          "example": "There is overwhelming scientific consensus that the warming observed since 1950 is largely anthropogenic.",
+          "synonyms": [
+            "human-induced",
+            "man-made"
+          ]
+        },
+        {
+          "word": "stewardship",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the responsible care and management of something that has been entrusted to you",
+          "uz": "mas'uliyat bilan asrash, oqilona boshqarish (tabiatni)",
+          "collocations": [
+            "environmental stewardship",
+            "responsible stewardship",
+            "stewardship of natural resources"
+          ],
+          "example": "Environmental stewardship should be taught as a civic duty rather than as an optional lifestyle choice.",
+          "synonyms": [
+            "guardianship",
+            "custodianship"
+          ]
+        },
+        {
+          "word": "tipping point",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the moment at which a series of small changes becomes large enough to cause a major change that is hard to reverse",
+          "uz": "burilish nuqtasi (ortga qaytib bo'lmas chegara)",
+          "collocations": [
+            "reach a tipping point",
+            "pass / cross a tipping point",
+            "climate tipping points"
+          ],
+          "example": "Scientists warn that the Arctic may be approaching a tipping point beyond which ice loss becomes self-reinforcing.",
+          "synonyms": [
+            "point of no return",
+            "threshold"
+          ]
+        },
+        {
+          "word": "decarbonisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process of reducing the amount of carbon dioxide that an economy or industry produces",
+          "uz": "uglerod chiqindilarini kamaytirish (dekarbonizatsiya)",
+          "collocations": [
+            "the decarbonisation of the economy",
+            "rapid decarbonisation",
+            "decarbonisation targets"
+          ],
+          "example": "The decarbonisation of heavy industry will require substantial public investment in new technologies.",
+          "synonyms": [
+            "carbon reduction",
+            "transition to net zero"
+          ]
+        },
+        {
+          "word": "pristine",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "still in its original natural condition and not spoiled by people",
+          "uz": "tabiiy holatini saqlagan, buzilmagan, musaffo",
+          "collocations": [
+            "pristine wilderness",
+            "pristine beaches",
+            "remain pristine",
+            "in pristine condition"
+          ],
+          "example": "Mass tourism threatens to destroy the very pristine landscapes that attract visitors in the first place.",
+          "synonyms": [
+            "unspoiled",
+            "untouched"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "titleUz": "Ta'lim",
+      "category": "task2",
+      "words": [
+        {
+          "word": "literacy",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the ability to read and write",
+          "uz": "savodxonlik",
+          "collocations": [
+            "literacy rates",
+            "adult literacy",
+            "improve literacy",
+            "literacy and numeracy"
+          ],
+          "example": "Literacy rates have risen dramatically in countries that made primary education free.",
+          "synonyms": [
+            "reading ability"
+          ]
+        },
+        {
+          "word": "vocational",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "connected with the practical skills needed for a particular job or trade",
+          "uz": "kasbiy, kasb-hunarga oid",
+          "collocations": [
+            "vocational training",
+            "vocational courses",
+            "vocational qualifications",
+            "vocational education"
+          ],
+          "example": "Vocational training can offer school leavers a practical alternative to a university degree.",
+          "synonyms": [
+            "occupational",
+            "career-oriented"
+          ]
+        },
+        {
+          "word": "extracurricular activities",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "activities such as sport, music or clubs that students do in addition to their normal lessons",
+          "uz": "darsdan tashqari mashg'ulotlar",
+          "collocations": [
+            "take part in extracurricular activities",
+            "a wide range of extracurricular activities",
+            "participation in extracurricular activities"
+          ],
+          "example": "Participation in extracurricular activities helps children develop teamwork and leadership skills.",
+          "synonyms": [
+            "after-school activities",
+            "co-curricular activities"
+          ]
+        },
+        {
+          "word": "critical thinking",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the ability to analyse information carefully and reach your own reasoned judgements",
+          "uz": "tanqidiy fikrlash",
+          "collocations": [
+            "develop critical thinking",
+            "critical thinking skills",
+            "encourage critical thinking"
+          ],
+          "example": "Schools should place greater emphasis on critical thinking rather than on memorising facts.",
+          "synonyms": [
+            "analytical thinking",
+            "reasoning"
+          ]
+        },
+        {
+          "word": "tuition fees",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the money that students pay to a college or university for their teaching",
+          "uz": "o'qish to'lovi (kontrakt puli)",
+          "collocations": [
+            "pay tuition fees",
+            "abolish tuition fees",
+            "rising tuition fees",
+            "tuition fees for higher education"
+          ],
+          "example": "Rising tuition fees may discourage talented students from low-income families from applying to university.",
+          "synonyms": [
+            "course fees",
+            "education costs"
+          ]
+        },
+        {
+          "word": "well-rounded",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "having a wide range of skills, interests and experiences rather than being good at only one thing",
+          "uz": "har tomonlama rivojlangan, barkamol",
+          "collocations": [
+            "a well-rounded education",
+            "well-rounded individuals",
+            "become well-rounded"
+          ],
+          "example": "A well-rounded education should include the arts and physical education as well as academic subjects.",
+          "synonyms": [
+            "all-round",
+            "balanced"
+          ]
+        },
+        {
+          "word": "lifelong learning",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the continued gaining of new knowledge and skills throughout a person's life",
+          "uz": "umrbod ta'lim (butun hayot davomida o'qish)",
+          "collocations": [
+            "promote lifelong learning",
+            "a culture of lifelong learning",
+            "opportunities for lifelong learning"
+          ],
+          "example": "In a rapidly changing job market, lifelong learning is no longer optional but essential.",
+          "synonyms": [
+            "continuing education",
+            "adult education"
+          ]
+        },
+        {
+          "word": "standardised testing",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "assessing all students with the same exams, which are marked in the same way",
+          "uz": "standartlashtirilgan testlar (hamma uchun bir xil imtihon)",
+          "collocations": [
+            "rely on standardised testing",
+            "an overemphasis on standardised testing",
+            "the pressure of standardised testing"
+          ],
+          "example": "Critics argue that an overemphasis on standardised testing forces teachers to teach to the test.",
+          "synonyms": [
+            "high-stakes testing",
+            "uniform examinations"
+          ]
+        },
+        {
+          "word": "rigorous",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "very thorough, careful and demanding",
+          "uz": "qat'iy, puxta, talabchan",
+          "collocations": [
+            "rigorous training",
+            "academically rigorous",
+            "rigorous standards",
+            "a rigorous selection process"
+          ],
+          "example": "Teacher training programmes should be more rigorous to ensure that only capable graduates enter the profession.",
+          "synonyms": [
+            "thorough",
+            "demanding"
+          ]
+        },
+        {
+          "word": "equip",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to give someone the knowledge and skills they need for a particular task or situation",
+          "uz": "(bilim, ko'nikma bilan) qurollantirmoq, tayyorlamoq",
+          "collocations": [
+            "equip students with",
+            "be well equipped to",
+            "equip young people for"
+          ],
+          "example": "Universities have a duty to equip graduates with the skills that employers actually need.",
+          "synonyms": [
+            "prepare",
+            "provide"
+          ]
+        },
+        {
+          "word": "learner autonomy",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the ability of students to take responsibility for and control of their own learning",
+          "uz": "o'quvchining mustaqil o'qish qobiliyati (o'quv mustaqilligi)",
+          "collocations": [
+            "promote learner autonomy",
+            "foster learner autonomy",
+            "a high degree of learner autonomy"
+          ],
+          "example": "Online courses demand a high degree of learner autonomy, which many younger students have not yet developed.",
+          "synonyms": [
+            "independent learning",
+            "self-directed learning"
+          ]
+        },
+        {
+          "word": "inculcate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to fix ideas, values or habits firmly in someone's mind by teaching them repeatedly",
+          "uz": "singdirmoq (qadriyat, odatni ongga)",
+          "collocations": [
+            "inculcate values",
+            "inculcate a sense of",
+            "inculcate discipline in"
+          ],
+          "example": "Schools play a vital role in inculcating a sense of civic responsibility in young people.",
+          "synonyms": [
+            "instil",
+            "impart"
+          ]
+        },
+        {
+          "word": "intellectual curiosity",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a strong desire to learn, to understand and to explore new ideas",
+          "uz": "bilimga chanqoqlik, intellektual qiziquvchanlik",
+          "collocations": [
+            "stimulate intellectual curiosity",
+            "stifle intellectual curiosity",
+            "nurture intellectual curiosity"
+          ],
+          "example": "Excessive exam pressure can stifle the intellectual curiosity that motivates genuine learning.",
+          "synonyms": [
+            "inquisitiveness",
+            "thirst for knowledge"
+          ]
+        },
+        {
+          "word": "didactic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "teaching mainly by giving instructions and facts, with little active involvement from learners",
+          "uz": "didaktik, ko'rsatma berishga asoslangan (o'qituvchi markazidagi)",
+          "collocations": [
+            "didactic teaching methods",
+            "a didactic approach",
+            "overly didactic"
+          ],
+          "example": "A purely didactic approach, in which pupils simply listen and copy, rarely encourages independent thought.",
+          "synonyms": [
+            "teacher-centred",
+            "instructive"
+          ]
+        },
+        {
+          "word": "commodification",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process of treating something, such as education, as a product to be bought and sold for profit",
+          "uz": "tovarga aylantirish (masalan, ta'limni savdo mahsulotiga aylantirish)",
+          "collocations": [
+            "the commodification of education",
+            "the commodification of knowledge",
+            "resist the commodification of"
+          ],
+          "example": "Critics warn that the commodification of higher education turns students into customers rather than learners.",
+          "synonyms": [
+            "commercialisation",
+            "marketisation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Technology",
+      "titleUz": "Texnologiya",
+      "category": "task2",
+      "words": [
+        {
+          "word": "cutting-edge",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "the most modern and advanced available",
+          "uz": "eng zamonaviy, ilg'or",
+          "collocations": [
+            "cutting-edge technology",
+            "cutting-edge research",
+            "cutting-edge equipment"
+          ],
+          "example": "Hospitals equipped with cutting-edge technology can diagnose diseases far earlier than before.",
+          "synonyms": [
+            "state-of-the-art",
+            "advanced"
+          ]
+        },
+        {
+          "word": "breakthrough",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "an important discovery or development that solves a problem or makes progress possible",
+          "uz": "katta yutuq, kashfiyot",
+          "collocations": [
+            "a major breakthrough",
+            "a technological breakthrough",
+            "achieve a breakthrough",
+            "a breakthrough in"
+          ],
+          "example": "Recent breakthroughs in battery technology have made electric cars far more practical.",
+          "synonyms": [
+            "advance",
+            "discovery"
+          ]
+        },
+        {
+          "word": "screen time",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the amount of time a person spends using devices with screens, such as phones and computers",
+          "uz": "ekran oldida o'tkaziladigan vaqt",
+          "collocations": [
+            "excessive screen time",
+            "limit screen time",
+            "reduce children's screen time"
+          ],
+          "example": "Paediatricians recommend that parents limit the screen time of children under five.",
+          "synonyms": [
+            "device use",
+            "time spent online"
+          ]
+        },
+        {
+          "word": "streamline",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to make a process or system simpler and more efficient",
+          "uz": "soddalashtirmoq, samaraliroq qilmoq",
+          "collocations": [
+            "streamline the process",
+            "streamline operations",
+            "streamline public services"
+          ],
+          "example": "Online systems have streamlined the process of applying for passports and visas.",
+          "synonyms": [
+            "simplify",
+            "rationalise"
+          ]
+        },
+        {
+          "word": "misinformation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "false or inaccurate information, especially when it spreads widely",
+          "uz": "noto'g'ri ma'lumot, yolg'on axborot",
+          "collocations": [
+            "spread misinformation",
+            "the spread of misinformation",
+            "combat misinformation",
+            "online misinformation"
+          ],
+          "example": "Social media platforms have been criticised for failing to stop the spread of misinformation during health crises.",
+          "synonyms": [
+            "false information",
+            "fake news"
+          ]
+        },
+        {
+          "word": "digital divide",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the gap between people who have access to modern technology and the internet and those who do not",
+          "uz": "raqamli tengsizlik (texnologiyadan foydalanish imkoniyatidagi farq)",
+          "collocations": [
+            "bridge the digital divide",
+            "widen the digital divide",
+            "the digital divide between rural and urban areas"
+          ],
+          "example": "Providing affordable internet in rural areas would help to bridge the digital divide.",
+          "synonyms": [
+            "technology gap",
+            "digital inequality"
+          ]
+        },
+        {
+          "word": "displace",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to take the place of someone or something and force them out",
+          "uz": "siqib chiqarmoq, o'rnini egallamoq",
+          "collocations": [
+            "displace workers",
+            "be displaced by machines",
+            "displace human labour"
+          ],
+          "example": "Self-service technology is steadily displacing cashiers and other low-skilled workers.",
+          "synonyms": [
+            "replace",
+            "supplant"
+          ]
+        },
+        {
+          "word": "double-edged sword",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "something that has both clear advantages and serious disadvantages",
+          "uz": "ikki tomonlama qilich (ham foydali, ham zararli narsa)",
+          "collocations": [
+            "a double-edged sword",
+            "prove to be a double-edged sword",
+            "something of a double-edged sword"
+          ],
+          "example": "Social media is a double-edged sword: it connects people but can also fuel isolation and anxiety.",
+          "synonyms": [
+            "mixed blessing"
+          ]
+        },
+        {
+          "word": "harness",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to control and use a force, resource or ability in order to achieve something useful",
+          "uz": "(kuch, imkoniyatdan) foydalanmoq, xizmatga qo'ymoq",
+          "collocations": [
+            "harness the power of",
+            "harness technology",
+            "harness the potential of"
+          ],
+          "example": "Developing countries could harness mobile technology to deliver education to remote communities.",
+          "synonyms": [
+            "exploit",
+            "utilise"
+          ]
+        },
+        {
+          "word": "data breach",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "an incident in which private information is stolen or exposed without permission",
+          "uz": "ma'lumotlarning sizib chiqishi (o'g'irlanishi)",
+          "collocations": [
+            "a major data breach",
+            "suffer a data breach",
+            "the risk of data breaches"
+          ],
+          "example": "A single data breach can expose the personal details of millions of customers.",
+          "synonyms": [
+            "security breach",
+            "data leak"
+          ]
+        },
+        {
+          "word": "echo chamber",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation, especially online, in which people only meet opinions that match their own",
+          "uz": "aks-sado xonasi (faqat o'ziga o'xshash fikrlar eshitiladigan muhit)",
+          "collocations": [
+            "online echo chambers",
+            "trapped in an echo chamber",
+            "create echo chambers"
+          ],
+          "example": "Personalised news feeds can trap users in echo chambers that reinforce their existing beliefs.",
+          "synonyms": [
+            "filter bubble"
+          ]
+        },
+        {
+          "word": "algorithmic bias",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "unfair results produced by computer systems because of flawed data or design",
+          "uz": "algoritmik noxolislik (algoritmlarning kamsituvchi natijalari)",
+          "collocations": [
+            "address algorithmic bias",
+            "the risk of algorithmic bias",
+            "algorithmic bias in recruitment"
+          ],
+          "example": "Algorithmic bias in recruitment software may unfairly reject applicants from minority backgrounds.",
+          "synonyms": [
+            "machine bias",
+            "AI bias"
+          ]
+        },
+        {
+          "word": "pervasive",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "present and strongly felt in every part of something",
+          "uz": "hamma joyga singib ketgan, keng tarqalgan",
+          "collocations": [
+            "pervasive influence",
+            "increasingly pervasive",
+            "a pervasive problem"
+          ],
+          "example": "The pervasive influence of smartphones has transformed the way young people form friendships.",
+          "synonyms": [
+            "widespread",
+            "all-pervading"
+          ]
+        },
+        {
+          "word": "dehumanising",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "treating people as machines or objects rather than as individuals with feelings",
+          "uz": "insoniy qadr-qimmatni kamsituvchi, odamni mashinaga aylantiruvchi",
+          "collocations": [
+            "a dehumanising effect",
+            "dehumanising treatment",
+            "deeply dehumanising"
+          ],
+          "example": "Some argue that replacing nurses with robots would have a dehumanising effect on patient care.",
+          "synonyms": [
+            "degrading",
+            "impersonal"
+          ]
+        },
+        {
+          "word": "unfettered",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "not limited or controlled by rules or restrictions",
+          "uz": "cheklanmagan, nazoratsiz",
+          "collocations": [
+            "unfettered access",
+            "unfettered freedom",
+            "unfettered growth"
+          ],
+          "example": "Giving children unfettered access to the internet exposes them to inappropriate content.",
+          "synonyms": [
+            "unrestricted",
+            "unchecked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "titleUz": "Sog'liq",
+      "category": "task2",
+      "words": [
+        {
+          "word": "balanced diet",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a variety of foods eaten in the right amounts to keep the body healthy",
+          "uz": "muvozanatli ovqatlanish (ratsion)",
+          "collocations": [
+            "maintain a balanced diet",
+            "eat a balanced diet",
+            "a balanced diet and regular exercise"
+          ],
+          "example": "A balanced diet and regular exercise remain the most effective ways to prevent heart disease.",
+          "synonyms": [
+            "healthy diet",
+            "sensible diet"
+          ]
+        },
+        {
+          "word": "life expectancy",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the average number of years that a person is likely to live",
+          "uz": "o'rtacha umr ko'rish davomiyligi",
+          "collocations": [
+            "average life expectancy",
+            "increase life expectancy",
+            "life expectancy at birth",
+            "a rise in life expectancy"
+          ],
+          "example": "Improvements in sanitation and vaccination have dramatically increased life expectancy over the past century.",
+          "synonyms": [
+            "lifespan",
+            "longevity"
+          ]
+        },
+        {
+          "word": "chronic",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "lasting for a long time or returning again and again, used especially about illness",
+          "uz": "surunkali",
+          "collocations": [
+            "chronic disease",
+            "chronic illness",
+            "chronic pain",
+            "chronic stress"
+          ],
+          "example": "The growing number of people living with chronic diseases such as diabetes is placing enormous pressure on hospitals.",
+          "synonyms": [
+            "long-term",
+            "persistent"
+          ]
+        },
+        {
+          "word": "nutritious",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "containing the substances that the body needs to grow and stay healthy",
+          "uz": "to'yimli, foydali (oziq moddalarga boy)",
+          "collocations": [
+            "nutritious food",
+            "nutritious meals",
+            "cheap and nutritious"
+          ],
+          "example": "Schools should provide free nutritious meals to ensure that no child learns on an empty stomach.",
+          "synonyms": [
+            "nourishing",
+            "wholesome"
+          ]
+        },
+        {
+          "word": "epidemic",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a disease or harmful condition that spreads quickly and affects many people at the same time",
+          "uz": "epidemiya, keng tarqalgan kasallik (muammo)",
+          "collocations": [
+            "an obesity epidemic",
+            "a global epidemic",
+            "the spread of an epidemic",
+            "reach epidemic proportions"
+          ],
+          "example": "Type 2 diabetes has reached epidemic proportions in many high-income countries.",
+          "synonyms": [
+            "outbreak",
+            "widespread disease"
+          ]
+        },
+        {
+          "word": "contract",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to catch or develop a disease",
+          "uz": "(kasallikni) yuqtirib olmoq, chalinmoq",
+          "collocations": [
+            "contract a disease",
+            "contract an infection",
+            "contract a virus"
+          ],
+          "example": "Children who are not vaccinated are far more likely to contract measles.",
+          "synonyms": [
+            "catch",
+            "develop"
+          ]
+        },
+        {
+          "word": "alleviate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make pain, suffering or a problem less severe",
+          "uz": "yengillashtirmoq, kamaytirmoq",
+          "collocations": [
+            "alleviate pain",
+            "alleviate symptoms",
+            "alleviate pressure on",
+            "help to alleviate"
+          ],
+          "example": "Building more community clinics would help to alleviate pressure on overcrowded hospitals.",
+          "synonyms": [
+            "relieve",
+            "ease"
+          ]
+        },
+        {
+          "word": "mortality rate",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the number of deaths in a particular group or period, usually per thousand people",
+          "uz": "o'lim darajasi (ko'rsatkichi)",
+          "collocations": [
+            "infant mortality rate",
+            "reduce the mortality rate",
+            "a high mortality rate"
+          ],
+          "example": "Access to clean water has sharply reduced the infant mortality rate in many developing nations.",
+          "synonyms": [
+            "death rate"
+          ]
+        },
+        {
+          "word": "underlying",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "existing beneath the surface and being the real cause of something, although not obvious",
+          "uz": "zamirida yotgan, asosiy (sabab); avvaldan mavjud (kasallik)",
+          "collocations": [
+            "underlying health conditions",
+            "underlying causes",
+            "underlying factors"
+          ],
+          "example": "Patients with underlying health conditions are more vulnerable to complications from influenza.",
+          "synonyms": [
+            "pre-existing",
+            "fundamental"
+          ]
+        },
+        {
+          "word": "deteriorate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to become gradually worse",
+          "uz": "yomonlashmoq",
+          "collocations": [
+            "health deteriorates",
+            "deteriorate rapidly",
+            "deteriorating mental health"
+          ],
+          "example": "Without proper support, the mental health of isolated elderly people can deteriorate rapidly.",
+          "synonyms": [
+            "decline",
+            "worsen"
+          ]
+        },
+        {
+          "word": "predisposition",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a natural tendency, often inherited, to develop a particular illness or behave in a particular way",
+          "uz": "moyillik (ko'pincha irsiy)",
+          "collocations": [
+            "genetic predisposition",
+            "a predisposition to",
+            "a predisposition towards"
+          ],
+          "example": "While some people have a genetic predisposition to obesity, lifestyle remains the decisive factor.",
+          "synonyms": [
+            "tendency",
+            "inclination"
+          ]
+        },
+        {
+          "word": "antimicrobial resistance",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the ability of bacteria and other germs to survive the medicines designed to kill them",
+          "uz": "mikroblarning dori vositalariga chidamliligi (antibiotiklarga rezistentlik)",
+          "collocations": [
+            "tackle antimicrobial resistance",
+            "the threat of antimicrobial resistance",
+            "rising antimicrobial resistance"
+          ],
+          "example": "The overuse of antibiotics in farming is accelerating antimicrobial resistance, which threatens the foundations of modern medicine.",
+          "synonyms": [
+            "drug resistance",
+            "antibiotic resistance"
+          ]
+        },
+        {
+          "word": "inextricably linked",
+          "pos": "phrase",
+          "stage": 3,
+          "definition": "so closely connected that the two things cannot be separated",
+          "uz": "bir-biri bilan uzviy bog'liq",
+          "collocations": [
+            "inextricably linked to",
+            "inextricably linked with",
+            "remain inextricably linked"
+          ],
+          "example": "Physical and mental health are inextricably linked, so treating one while ignoring the other is rarely effective.",
+          "synonyms": [
+            "closely intertwined",
+            "inseparable"
+          ]
+        },
+        {
+          "word": "overburdened",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "having more work or responsibility than can be dealt with properly",
+          "uz": "haddan tashqari yuklangan",
+          "collocations": [
+            "overburdened healthcare systems",
+            "overburdened hospitals",
+            "overburdened staff"
+          ],
+          "example": "Investing in prevention could relieve overburdened healthcare systems in the long term.",
+          "synonyms": [
+            "overstretched",
+            "overloaded"
+          ]
+        },
+        {
+          "word": "exorbitant",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "much higher than is reasonable or fair, used especially about prices and costs",
+          "uz": "haddan tashqari qimmat, juda baland (narx, xarajat)",
+          "collocations": [
+            "exorbitant costs",
+            "exorbitant prices",
+            "exorbitant fees"
+          ],
+          "example": "In countries without universal health coverage, exorbitant medical bills can push entire families into poverty.",
+          "synonyms": [
+            "extortionate",
+            "prohibitive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Work & Employment",
+      "titleUz": "Ish va bandlik",
+      "category": "task2",
+      "words": [
+        {
+          "word": "job satisfaction",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the feeling of pleasure and fulfilment that people get from their work",
+          "uz": "ishdan qoniqish",
+          "collocations": [
+            "high job satisfaction",
+            "improve job satisfaction",
+            "a source of job satisfaction"
+          ],
+          "example": "Many surveys show that job satisfaction depends more on recognition than on salary.",
+          "synonyms": [
+            "work satisfaction",
+            "fulfilment at work"
+          ]
+        },
+        {
+          "word": "work-life balance",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a sensible division of time and energy between your job and your personal life",
+          "uz": "ish va shaxsiy hayot o'rtasidagi muvozanat",
+          "collocations": [
+            "a healthy work-life balance",
+            "achieve a work-life balance",
+            "improve work-life balance"
+          ],
+          "example": "Flexible schedules allow working parents to achieve a healthier work-life balance.",
+          "synonyms": [
+            "balance between work and family life"
+          ]
+        },
+        {
+          "word": "remote working",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "doing your job from home or another place away from the employer's office",
+          "uz": "masofaviy ishlash (masofadan turib ishlash)",
+          "collocations": [
+            "the rise of remote working",
+            "a shift to remote working",
+            "the benefits of remote working"
+          ],
+          "example": "The rise of remote working has reduced commuting time but blurred the line between home and office.",
+          "synonyms": [
+            "working from home",
+            "teleworking"
+          ]
+        },
+        {
+          "word": "career prospects",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the chances of success and promotion in a person's future working life",
+          "uz": "kasbiy istiqbollar, martaba imkoniyatlari",
+          "collocations": [
+            "improve career prospects",
+            "good career prospects",
+            "limited career prospects"
+          ],
+          "example": "A postgraduate degree can significantly improve a graduate's career prospects.",
+          "synonyms": [
+            "career opportunities",
+            "job prospects"
+          ]
+        },
+        {
+          "word": "workforce",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "all the people who work in a particular company, industry or country",
+          "uz": "ishchi kuchi, mehnat resurslari",
+          "collocations": [
+            "a skilled workforce",
+            "enter the workforce",
+            "a diverse workforce",
+            "an ageing workforce"
+          ],
+          "example": "An ageing workforce will place growing pressure on pension systems in many developed countries.",
+          "synonyms": [
+            "labour force",
+            "employees"
+          ]
+        },
+        {
+          "word": "productivity",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the rate at which a worker, company or country produces goods or services",
+          "uz": "mehnat unumdorligi, samaradorlik",
+          "collocations": [
+            "boost productivity",
+            "increase productivity",
+            "a drop in productivity",
+            "workplace productivity"
+          ],
+          "example": "Several trials suggest that a four-day working week does not necessarily reduce productivity.",
+          "synonyms": [
+            "efficiency",
+            "output"
+          ]
+        },
+        {
+          "word": "made redundant",
+          "pos": "phrase",
+          "stage": 1,
+          "definition": "having lost your job because your employer no longer needs your position",
+          "uz": "(shtat qisqarishi sababli) ishdan bo'shatilgan",
+          "collocations": [
+            "be made redundant",
+            "workers made redundant",
+            "made redundant due to cuts"
+          ],
+          "example": "Thousands of factory workers were made redundant when production moved overseas.",
+          "synonyms": [
+            "laid off",
+            "dismissed"
+          ]
+        },
+        {
+          "word": "transferable skills",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "abilities, such as communication or teamwork, that are useful in many different jobs",
+          "uz": "universal ko'nikmalar (turli ishlarda qo'llanadigan)",
+          "collocations": [
+            "develop transferable skills",
+            "valuable transferable skills",
+            "a range of transferable skills"
+          ],
+          "example": "Volunteering helps young people gain transferable skills such as leadership and problem-solving.",
+          "synonyms": [
+            "soft skills",
+            "portable skills"
+          ]
+        },
+        {
+          "word": "job security",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the confidence that you will be able to keep your job in the future",
+          "uz": "ish o'rnining barqarorligi (kafolatlanganligi)",
+          "collocations": [
+            "a lack of job security",
+            "offer job security",
+            "greater job security"
+          ],
+          "example": "Many young people now value job security more highly than a high starting salary.",
+          "synonyms": [
+            "employment security",
+            "job stability"
+          ]
+        },
+        {
+          "word": "burnout",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a state of physical and emotional exhaustion caused by long-term stress at work",
+          "uz": "kasbiy charchash (emotsional kuyish), holdan toyish",
+          "collocations": [
+            "suffer from burnout",
+            "lead to burnout",
+            "prevent burnout",
+            "burnout among teachers"
+          ],
+          "example": "Long working hours without adequate rest are a leading cause of burnout among medical staff.",
+          "synonyms": [
+            "exhaustion",
+            "fatigue"
+          ]
+        },
+        {
+          "word": "incentive",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "something, such as money or a reward, that encourages people to do something",
+          "uz": "rag'bat, rag'batlantiruvchi omil",
+          "collocations": [
+            "financial incentives",
+            "provide an incentive",
+            "a strong incentive to",
+            "tax incentives"
+          ],
+          "example": "Companies can offer financial incentives to encourage employees to cycle to work.",
+          "synonyms": [
+            "motivation",
+            "inducement"
+          ]
+        },
+        {
+          "word": "lucrative",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "producing a large amount of money or profit",
+          "uz": "serdaromad, foydali",
+          "collocations": [
+            "a lucrative career",
+            "highly lucrative",
+            "a lucrative profession",
+            "lucrative contracts"
+          ],
+          "example": "Many graduates abandon their passion in favour of a more lucrative career in finance.",
+          "synonyms": [
+            "well-paid",
+            "profitable"
+          ]
+        },
+        {
+          "word": "gig economy",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a labour market in which people do short-term or freelance jobs instead of having permanent employment",
+          "uz": "vaqtinchalik ishlar iqtisodiyoti (frilans, bir martalik buyurtmalar)",
+          "collocations": [
+            "the rise of the gig economy",
+            "workers in the gig economy",
+            "regulate the gig economy"
+          ],
+          "example": "Workers in the gig economy often lack basic rights such as sick pay and paid holidays.",
+          "synonyms": [
+            "freelance economy",
+            "platform economy"
+          ]
+        },
+        {
+          "word": "entrepreneurial",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "willing to start new businesses and take financial risks in order to make a profit",
+          "uz": "tadbirkorlik ruhidagi, tashabbuskor",
+          "collocations": [
+            "entrepreneurial spirit",
+            "entrepreneurial skills",
+            "entrepreneurial activity"
+          ],
+          "example": "Governments can nurture an entrepreneurial spirit by making it easier and cheaper to register a business.",
+          "synonyms": [
+            "enterprising",
+            "business-minded"
+          ]
+        },
+        {
+          "word": "labour shortage",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a situation in which there are not enough workers available to fill the jobs",
+          "uz": "ishchi kuchi yetishmovchiligi",
+          "collocations": [
+            "a severe labour shortage",
+            "address labour shortages",
+            "labour shortages in healthcare"
+          ],
+          "example": "Many European countries rely on immigration to address labour shortages in agriculture and care work.",
+          "synonyms": [
+            "skills shortage",
+            "worker shortage"
+          ]
+        },
+        {
+          "word": "monotonous",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "boring because it is always the same and never changes",
+          "uz": "bir xil, zerikarli",
+          "collocations": [
+            "monotonous tasks",
+            "monotonous work",
+            "repetitive and monotonous"
+          ],
+          "example": "Automation is ideal for monotonous tasks that give workers little sense of achievement.",
+          "synonyms": [
+            "repetitive",
+            "tedious"
+          ]
+        },
+        {
+          "word": "precarious",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "not secure or stable, and likely to get worse",
+          "uz": "beqaror, xavf ostidagi, ishonchsiz",
+          "collocations": [
+            "precarious employment",
+            "a precarious position",
+            "precarious working conditions"
+          ],
+          "example": "The spread of zero-hours contracts has left millions of people in precarious employment.",
+          "synonyms": [
+            "insecure",
+            "unstable"
+          ]
+        },
+        {
+          "word": "remuneration",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the payment someone receives for their work, including salary and other benefits",
+          "uz": "mehnat haqi, ish haqi (va imtiyozlar)",
+          "collocations": [
+            "fair remuneration",
+            "remuneration packages",
+            "adequate remuneration"
+          ],
+          "example": "Nurses argue that their remuneration does not reflect the level of responsibility they carry.",
+          "synonyms": [
+            "pay",
+            "compensation"
+          ]
+        },
+        {
+          "word": "exploitative",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "treating workers unfairly by giving them very little in return for their work",
+          "uz": "ekspluatatsiya qiluvchi, mehnatdan nohaq foydalanuvchi",
+          "collocations": [
+            "exploitative working conditions",
+            "exploitative practices",
+            "highly exploitative"
+          ],
+          "example": "Consumers who buy cheap clothing may unknowingly support exploitative working conditions in overseas factories.",
+          "synonyms": [
+            "abusive",
+            "unfair"
+          ]
+        },
+        {
+          "word": "intrinsic motivation",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the desire to do something because it is personally satisfying rather than for a reward",
+          "uz": "ichki motivatsiya (ishning o'zidan zavq olish)",
+          "collocations": [
+            "foster intrinsic motivation",
+            "undermine intrinsic motivation",
+            "a source of intrinsic motivation"
+          ],
+          "example": "Excessive reliance on bonuses can undermine employees' intrinsic motivation.",
+          "synonyms": [
+            "inner drive",
+            "self-motivation"
+          ]
+        },
+        {
+          "word": "career trajectory",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the path that a person's working life follows over time, including progress and changes",
+          "uz": "martaba yo'li, kasbiy o'sish yo'nalishi",
+          "collocations": [
+            "a steady career trajectory",
+            "alter your career trajectory",
+            "an upward career trajectory"
+          ],
+          "example": "Taking several years out to raise children can have a lasting impact on a woman's career trajectory.",
+          "synonyms": [
+            "career path",
+            "professional path"
+          ]
+        },
+        {
+          "word": "commensurate",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "matching something in size, amount or level, used especially about pay and responsibility",
+          "uz": "mos, munosib (hajmi yoki darajasiga ko'ra)",
+          "collocations": [
+            "commensurate with experience",
+            "a salary commensurate with",
+            "commensurate with responsibilities"
+          ],
+          "example": "Teachers' salaries should be commensurate with the vital role they play in society.",
+          "synonyms": [
+            "equivalent",
+            "in line with"
+          ]
+        },
+        {
+          "word": "presenteeism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the habit of working while ill, or staying at work longer than necessary, in order to appear committed",
+          "uz": "kasal bo'lsa ham ishga chiqish yoki ishda keragidan ortiq qolish odati",
+          "collocations": [
+            "a culture of presenteeism",
+            "tackle presenteeism",
+            "the costs of presenteeism"
+          ],
+          "example": "A culture of presenteeism can lower productivity because exhausted employees make more mistakes.",
+          "synonyms": [
+            "working while sick"
+          ]
+        },
+        {
+          "word": "disillusioned",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "disappointed because someone or something is not as good as you had believed",
+          "uz": "hafsalasi pir bo'lgan, umidi so'ngan",
+          "collocations": [
+            "become disillusioned with",
+            "disillusioned employees",
+            "increasingly disillusioned"
+          ],
+          "example": "Many young graduates become disillusioned with jobs that fail to make use of their skills.",
+          "synonyms": [
+            "disenchanted",
+            "disappointed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crime",
+      "title": "Crime & Law",
+      "titleUz": "Jinoyat va qonun",
+      "category": "task2",
+      "words": [
+        {
+          "word": "offender",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person who has committed a crime",
+          "uz": "jinoyatchi, huquqbuzar",
+          "collocations": [
+            "young offenders",
+            "repeat offenders",
+            "first-time offenders",
+            "punish offenders"
+          ],
+          "example": "First-time offenders who commit minor crimes may benefit more from education than from prison.",
+          "synonyms": [
+            "criminal",
+            "lawbreaker"
+          ]
+        },
+        {
+          "word": "deterrent",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "something that makes people decide not to do something because of its possible consequences",
+          "uz": "(jinoyatdan) qaytaruvchi, cho'chituvchi omil",
+          "collocations": [
+            "an effective deterrent",
+            "act as a deterrent",
+            "a deterrent to crime"
+          ],
+          "example": "Supporters of long prison sentences claim that they act as a powerful deterrent.",
+          "synonyms": [
+            "disincentive",
+            "discouragement"
+          ]
+        },
+        {
+          "word": "imprisonment",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the punishment of being kept in prison",
+          "uz": "qamoq jazosi, ozodlikdan mahrum qilish",
+          "collocations": [
+            "life imprisonment",
+            "a term of imprisonment",
+            "alternatives to imprisonment"
+          ],
+          "example": "For non-violent crimes, alternatives to imprisonment are often cheaper and more effective.",
+          "synonyms": [
+            "jail",
+            "custody"
+          ]
+        },
+        {
+          "word": "rehabilitation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the process of helping offenders change their behaviour so that they can return to normal life in society",
+          "uz": "reabilitatsiya, (jinoyatchini) tuzatib jamiyatga qaytarish",
+          "collocations": [
+            "the rehabilitation of offenders",
+            "focus on rehabilitation",
+            "rehabilitation programmes"
+          ],
+          "example": "Prisons should focus on rehabilitation rather than punishment if they are to reduce crime in the long term.",
+          "synonyms": [
+            "reform",
+            "reintegration"
+          ]
+        },
+        {
+          "word": "law enforcement",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the work of the police and other bodies in making sure that people obey the law",
+          "uz": "huquqni muhofaza qilish (organlari)",
+          "collocations": [
+            "law enforcement agencies",
+            "law enforcement officers",
+            "effective law enforcement"
+          ],
+          "example": "Law enforcement agencies are increasingly using technology to track criminal networks.",
+          "synonyms": [
+            "policing",
+            "the police"
+          ]
+        },
+        {
+          "word": "petty crime",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "minor crimes, such as shoplifting or vandalism, that are not very serious",
+          "uz": "mayda jinoyat (huquqbuzarlik)",
+          "collocations": [
+            "commit petty crime",
+            "petty crime such as shoplifting",
+            "an increase in petty crime"
+          ],
+          "example": "Youth unemployment is often linked to an increase in petty crime in urban areas.",
+          "synonyms": [
+            "minor offences",
+            "misdemeanours"
+          ]
+        },
+        {
+          "word": "crime rate",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the number of crimes committed in a particular place or period",
+          "uz": "jinoyatchilik darajasi",
+          "collocations": [
+            "a rising crime rate",
+            "reduce the crime rate",
+            "high crime rates"
+          ],
+          "example": "There is little evidence that harsher sentences alone lead to a lower crime rate.",
+          "synonyms": [
+            "level of crime",
+            "incidence of crime"
+          ]
+        },
+        {
+          "word": "community service",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "unpaid work for the public that an offender must do as a punishment instead of going to prison",
+          "uz": "jamoat ishlari (jazo sifatida)",
+          "collocations": [
+            "sentenced to community service",
+            "hours of community service",
+            "community service orders"
+          ],
+          "example": "Teenagers who vandalise public property should be sentenced to community service rather than detention.",
+          "synonyms": [
+            "community sentence",
+            "unpaid work"
+          ]
+        },
+        {
+          "word": "reoffend",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to commit another crime after being punished for an earlier one",
+          "uz": "qayta jinoyat sodir etmoq",
+          "collocations": [
+            "likely to reoffend",
+            "the risk of reoffending",
+            "prevent prisoners from reoffending"
+          ],
+          "example": "Prisoners who gain qualifications while serving their sentence are much less likely to reoffend.",
+          "synonyms": [
+            "relapse into crime",
+            "return to crime"
+          ]
+        },
+        {
+          "word": "custodial sentence",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a punishment in which a person is sent to prison",
+          "uz": "ozodlikdan mahrum qilish hukmi",
+          "collocations": [
+            "receive a custodial sentence",
+            "a lengthy custodial sentence",
+            "non-custodial sentences"
+          ],
+          "example": "Judges are increasingly reluctant to impose custodial sentences on non-violent offenders.",
+          "synonyms": [
+            "prison sentence",
+            "jail term"
+          ]
+        },
+        {
+          "word": "punitive",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "intended as a punishment, often a severe one",
+          "uz": "jazolovchi, jazoga yo'naltirilgan",
+          "collocations": [
+            "punitive measures",
+            "a punitive approach",
+            "punitive justice systems"
+          ],
+          "example": "A purely punitive approach to drug use tends to fill prisons without tackling addiction.",
+          "synonyms": [
+            "punishing",
+            "harsh"
+          ]
+        },
+        {
+          "word": "root cause",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the most basic reason why a problem exists or happens",
+          "uz": "asl sabab, tub sabab",
+          "collocations": [
+            "address the root causes of",
+            "tackle the root causes",
+            "identify the root cause"
+          ],
+          "example": "To reduce youth crime, governments must address its root causes, such as poverty and poor education.",
+          "synonyms": [
+            "fundamental cause",
+            "source"
+          ]
+        },
+        {
+          "word": "lenient",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "less strict or severe in punishing someone than expected",
+          "uz": "yumshoq, kechirimli (jazo berishda)",
+          "collocations": [
+            "lenient sentences",
+            "too lenient",
+            "a lenient approach",
+            "be lenient with"
+          ],
+          "example": "Victims' families often feel that the sentences handed down to violent criminals are too lenient.",
+          "synonyms": [
+            "soft",
+            "mild"
+          ]
+        },
+        {
+          "word": "capital punishment",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "punishment by death for a very serious crime",
+          "uz": "o'lim jazosi",
+          "collocations": [
+            "abolish capital punishment",
+            "the use of capital punishment",
+            "support for capital punishment"
+          ],
+          "example": "Opponents of capital punishment point out that innocent people have been executed by mistake.",
+          "synonyms": [
+            "the death penalty",
+            "execution"
+          ]
+        },
+        {
+          "word": "surveillance",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the careful watching of people or places, often by the police or by using cameras",
+          "uz": "kuzatuv, nazorat (kuzatib turish)",
+          "collocations": [
+            "CCTV surveillance",
+            "mass surveillance",
+            "under surveillance",
+            "surveillance cameras"
+          ],
+          "example": "The expansion of CCTV surveillance has helped police to solve crimes, but it raises concerns about privacy.",
+          "synonyms": [
+            "monitoring",
+            "observation"
+          ]
+        },
+        {
+          "word": "juvenile",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "relating to young people who are not yet adults, especially in law",
+          "uz": "voyaga yetmaganlarga oid (o'smirlar)",
+          "collocations": [
+            "juvenile delinquency",
+            "juvenile offenders",
+            "the juvenile justice system"
+          ],
+          "example": "Juvenile offenders should be held in separate facilities so that they are not influenced by hardened criminals.",
+          "synonyms": [
+            "young",
+            "adolescent"
+          ]
+        },
+        {
+          "word": "recidivism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the tendency of a person who has been convicted of a crime to commit crimes again",
+          "uz": "retsidiv, qayta jinoyat sodir etish holati",
+          "collocations": [
+            "recidivism rates",
+            "reduce recidivism",
+            "high levels of recidivism"
+          ],
+          "example": "Norway's emphasis on education in prisons is often credited with its remarkably low recidivism rates.",
+          "synonyms": [
+            "reoffending",
+            "repeat offending"
+          ]
+        },
+        {
+          "word": "retribution",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "punishment that is seen as deserved because of the harm someone has caused",
+          "uz": "qasos, munosib jazo (qilmishiga yarasha)",
+          "collocations": [
+            "seek retribution",
+            "a form of retribution",
+            "retribution rather than rehabilitation"
+          ],
+          "example": "Justice systems that prioritise retribution rather than rehabilitation rarely succeed in reducing crime.",
+          "synonyms": [
+            "vengeance",
+            "punishment"
+          ]
+        },
+        {
+          "word": "draconian",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "extremely harsh or severe, used especially about laws and punishments",
+          "uz": "o'ta qattiq, shafqatsiz (qonun, jazo)",
+          "collocations": [
+            "draconian laws",
+            "draconian measures",
+            "draconian penalties"
+          ],
+          "example": "Draconian penalties for minor drug offences have filled prisons without reducing drug use.",
+          "synonyms": [
+            "severe",
+            "oppressive"
+          ]
+        },
+        {
+          "word": "miscarriage of justice",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which a court punishes someone for a crime that they did not commit",
+          "uz": "sud xatosi, adolatsiz hukm (aybsiz odamning jazolanishi)",
+          "collocations": [
+            "a serious miscarriage of justice",
+            "victims of miscarriages of justice",
+            "prevent miscarriages of justice"
+          ],
+          "example": "The risk of a miscarriage of justice is one of the strongest arguments against capital punishment.",
+          "synonyms": [
+            "wrongful conviction"
+          ]
+        },
+        {
+          "word": "restorative justice",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "an approach in which offenders meet their victims and try to repair the harm they have caused",
+          "uz": "tiklovchi adolat (jinoyatchi bilan jabrlanuvchini muloqotga keltirib, zararni qoplashga asoslangan yondashuv)",
+          "collocations": [
+            "restorative justice programmes",
+            "the principles of restorative justice",
+            "a restorative justice approach"
+          ],
+          "example": "Restorative justice programmes give victims a voice and help offenders understand the impact of their actions.",
+          "synonyms": [
+            "reparative justice"
+          ]
+        },
+        {
+          "word": "incarceration",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the state of being kept in prison",
+          "uz": "qamoqda saqlash, ozodlikdan mahrum etish",
+          "collocations": [
+            "mass incarceration",
+            "rates of incarceration",
+            "the cost of incarceration"
+          ],
+          "example": "Mass incarceration places a heavy financial burden on taxpayers while doing little to make communities safer.",
+          "synonyms": [
+            "imprisonment",
+            "confinement"
+          ]
+        },
+        {
+          "word": "proportionate",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "matching the seriousness of something, so neither too great nor too small",
+          "uz": "mutanosib, (qilmishga) yarasha",
+          "collocations": [
+            "proportionate to the crime",
+            "a proportionate response",
+            "disproportionate punishment"
+          ],
+          "example": "Punishments must be proportionate to the crime if the public is to trust the justice system.",
+          "synonyms": [
+            "appropriate",
+            "fitting"
+          ]
+        },
+        {
+          "word": "deprivation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a lack of the basic things people need, such as money, housing or education",
+          "uz": "qashshoqlik, muhtojlik (asosiy ehtiyojlardan mahrumlik)",
+          "collocations": [
+            "social deprivation",
+            "areas of high deprivation",
+            "economic deprivation"
+          ],
+          "example": "Crime tends to be concentrated in areas of high deprivation, where young people have few legitimate opportunities.",
+          "synonyms": [
+            "poverty",
+            "hardship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "title": "Government & Society",
+      "titleUz": "Davlat va jamiyat",
+      "category": "task2",
+      "words": [
+        {
+          "word": "infrastructure",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the basic systems and structures a country needs, such as roads, transport, water and power supplies",
+          "uz": "infratuzilma",
+          "collocations": [
+            "invest in infrastructure",
+            "transport infrastructure",
+            "public infrastructure",
+            "ageing infrastructure"
+          ],
+          "example": "Investment in transport infrastructure can stimulate economic growth in neglected regions.",
+          "synonyms": [
+            "public works",
+            "facilities"
+          ]
+        },
+        {
+          "word": "legislation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a law, or a set of laws, made by a government or parliament",
+          "uz": "qonunchilik, qonunlar",
+          "collocations": [
+            "introduce legislation",
+            "pass legislation",
+            "strict legislation",
+            "legislation to protect"
+          ],
+          "example": "The government should introduce legislation to ban smoking in all enclosed public places.",
+          "synonyms": [
+            "laws",
+            "regulations"
+          ]
+        },
+        {
+          "word": "welfare",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "help, especially money, that the state gives to people who are poor, ill or unemployed",
+          "uz": "ijtimoiy yordam, ijtimoiy ta'minot",
+          "collocations": [
+            "welfare benefits",
+            "the welfare state",
+            "welfare spending",
+            "social welfare"
+          ],
+          "example": "Some argue that generous welfare benefits discourage people from looking for work.",
+          "synonyms": [
+            "social security",
+            "state benefits"
+          ]
+        },
+        {
+          "word": "regulate",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to control an activity or industry by means of rules",
+          "uz": "tartibga solmoq, nazorat qilmoq",
+          "collocations": [
+            "strictly regulate",
+            "regulate the industry",
+            "tightly regulated",
+            "regulate the use of"
+          ],
+          "example": "Governments should strictly regulate the advertising of unhealthy food to children.",
+          "synonyms": [
+            "control",
+            "oversee"
+          ]
+        },
+        {
+          "word": "allocate",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to give an amount of money or resources to someone for a particular purpose",
+          "uz": "ajratmoq (mablag', resurs)",
+          "collocations": [
+            "allocate funds",
+            "allocate resources",
+            "allocate a larger share of the budget to"
+          ],
+          "example": "Governments must decide how to allocate limited funds between healthcare, education and defence.",
+          "synonyms": [
+            "assign",
+            "distribute"
+          ]
+        },
+        {
+          "word": "taxation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the system by which a government collects money from people and businesses",
+          "uz": "soliqqa tortish, soliq tizimi",
+          "collocations": [
+            "higher taxation",
+            "progressive taxation",
+            "a fair system of taxation"
+          ],
+          "example": "Revenue from the taxation of sugary drinks could be used to fund health education programmes.",
+          "synonyms": [
+            "taxes",
+            "levies"
+          ]
+        },
+        {
+          "word": "public interest",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the benefit or well-being of society as a whole",
+          "uz": "jamiyat manfaati",
+          "collocations": [
+            "in the public interest",
+            "act in the public interest",
+            "serve the public interest"
+          ],
+          "example": "Journalists argue that revealing government secrets is sometimes in the public interest.",
+          "synonyms": [
+            "common good",
+            "public good"
+          ]
+        },
+        {
+          "word": "policymaker",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a person, especially in government, who is responsible for planning and deciding on important issues",
+          "uz": "siyosatni belgilovchi shaxs, qaror qabul qiluvchi rasmiy",
+          "collocations": [
+            "urge policymakers to",
+            "senior policymakers",
+            "local and national policymakers"
+          ],
+          "example": "Policymakers must balance economic growth against the need to protect the environment.",
+          "synonyms": [
+            "legislator",
+            "decision-maker"
+          ]
+        },
+        {
+          "word": "subsidise",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to pay part of the cost of something so that it is cheaper for the public",
+          "uz": "subsidiyalamoq, xarajatining bir qismini davlat hisobidan qoplamoq",
+          "collocations": [
+            "heavily subsidised",
+            "subsidise public transport",
+            "government-subsidised housing"
+          ],
+          "example": "Subsidising public transport would encourage commuters to leave their cars at home.",
+          "synonyms": [
+            "fund",
+            "finance"
+          ]
+        },
+        {
+          "word": "safeguard",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to protect something or someone from harm, damage or loss",
+          "uz": "himoya qilmoq, muhofaza qilmoq",
+          "collocations": [
+            "safeguard the rights of",
+            "safeguard public health",
+            "safeguard against"
+          ],
+          "example": "Strong data protection laws are needed to safeguard the privacy of citizens.",
+          "synonyms": [
+            "protect",
+            "preserve"
+          ]
+        },
+        {
+          "word": "intervention",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "action taken by a government or authority to change or improve a situation",
+          "uz": "aralashuv (davlat aralashuvi)",
+          "collocations": [
+            "government intervention",
+            "state intervention",
+            "early intervention",
+            "targeted intervention"
+          ],
+          "example": "Without government intervention, market forces alone are unlikely to provide affordable housing.",
+          "synonyms": [
+            "involvement",
+            "interference"
+          ]
+        },
+        {
+          "word": "accountable",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "required to explain your actions and to accept responsibility for them",
+          "uz": "javobgar, hisobdor",
+          "collocations": [
+            "hold politicians accountable",
+            "be held accountable for",
+            "democratically accountable"
+          ],
+          "example": "A free press plays a vital role in holding politicians accountable for their decisions.",
+          "synonyms": [
+            "answerable",
+            "responsible"
+          ]
+        },
+        {
+          "word": "bureaucracy",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a complicated system of official rules and procedures that often causes delays",
+          "uz": "byurokratiya, ortiqcha rasmiyatchilik",
+          "collocations": [
+            "excessive bureaucracy",
+            "reduce bureaucracy",
+            "layers of bureaucracy",
+            "government bureaucracy"
+          ],
+          "example": "Excessive bureaucracy discourages many people from starting their own businesses.",
+          "synonyms": [
+            "red tape",
+            "administration"
+          ]
+        },
+        {
+          "word": "social cohesion",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the trust, shared values and sense of belonging that hold a society together",
+          "uz": "ijtimoiy birdamlik, jamiyat jipsligi",
+          "collocations": [
+            "promote social cohesion",
+            "undermine social cohesion",
+            "strengthen social cohesion"
+          ],
+          "example": "Public spaces such as parks and libraries can strengthen social cohesion by bringing different groups together.",
+          "synonyms": [
+            "social unity",
+            "solidarity"
+          ]
+        },
+        {
+          "word": "curtail",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to reduce or limit something, especially rights, freedoms or spending",
+          "uz": "qisqartirmoq, cheklamoq",
+          "collocations": [
+            "curtail freedom of speech",
+            "curtail public spending",
+            "severely curtailed",
+            "curtail the power of"
+          ],
+          "example": "Critics fear that the new security laws could curtail freedom of speech.",
+          "synonyms": [
+            "restrict",
+            "cut back"
+          ]
+        },
+        {
+          "word": "transparency",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the quality of being open and honest about decisions and about how money is spent",
+          "uz": "shaffoflik, oshkoralik",
+          "collocations": [
+            "greater transparency",
+            "a lack of transparency",
+            "transparency and accountability",
+            "financial transparency"
+          ],
+          "example": "Publishing all public spending online increases transparency and reduces opportunities for corruption.",
+          "synonyms": [
+            "openness",
+            "clarity"
+          ]
+        },
+        {
+          "word": "paternalistic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "limiting people's freedom of choice in a way that is claimed to be for their own good",
+          "uz": "paternalistik (odamlar nomidan, go'yo ularning foydasi uchun qaror qabul qiluvchi)",
+          "collocations": [
+            "paternalistic policies",
+            "a paternalistic approach",
+            "overly paternalistic"
+          ],
+          "example": "Taxes on unhealthy food are sometimes dismissed as paternalistic, yet they could save thousands of lives.",
+          "synonyms": [
+            "interventionist",
+            "protective"
+          ]
+        },
+        {
+          "word": "social mobility",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the ability of people to move to a higher social or economic position than their parents",
+          "uz": "ijtimoiy harakatchanlik (yuqoriroq ijtimoiy mavqega ko'tarilish imkoniyati)",
+          "collocations": [
+            "promote social mobility",
+            "upward social mobility",
+            "a barrier to social mobility"
+          ],
+          "example": "Free access to high-quality education is the most powerful driver of social mobility.",
+          "synonyms": [
+            "upward mobility",
+            "class mobility"
+          ]
+        },
+        {
+          "word": "marginalised",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "treated as unimportant and excluded from power, opportunities or society",
+          "uz": "chetga surilgan, e'tibordan chetda qolgan",
+          "collocations": [
+            "marginalised communities",
+            "marginalised groups",
+            "socially marginalised"
+          ],
+          "example": "Public policy should ensure that the voices of marginalised communities are heard.",
+          "synonyms": [
+            "excluded",
+            "disadvantaged"
+          ]
+        },
+        {
+          "word": "erode",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to gradually weaken or destroy something, such as trust, rights or power",
+          "uz": "asta-sekin yemirmoq, zaiflashtirmoq",
+          "collocations": [
+            "erode public trust",
+            "erode confidence in",
+            "be gradually eroded"
+          ],
+          "example": "Repeated corruption scandals have eroded public trust in political institutions.",
+          "synonyms": [
+            "undermine",
+            "weaken"
+          ]
+        },
+        {
+          "word": "civil liberties",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the basic rights of individuals, such as freedom of speech and privacy, which the state should respect",
+          "uz": "fuqarolik erkinliklari",
+          "collocations": [
+            "protect civil liberties",
+            "an infringement of civil liberties",
+            "restrict civil liberties"
+          ],
+          "example": "Mass surveillance programmes are often criticised as an infringement of civil liberties.",
+          "synonyms": [
+            "civil rights",
+            "individual freedoms"
+          ]
+        },
+        {
+          "word": "egalitarian",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "based on the belief that all people are equal and deserve the same rights and opportunities",
+          "uz": "tenglikka asoslangan, teng huquqlilik tarafdori",
+          "collocations": [
+            "an egalitarian society",
+            "egalitarian principles",
+            "more egalitarian"
+          ],
+          "example": "Scandinavian countries are often cited as examples of relatively egalitarian societies.",
+          "synonyms": [
+            "equal",
+            "fair"
+          ]
+        },
+        {
+          "word": "fiscal",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to government money, especially taxes and public spending",
+          "uz": "fiskal, davlat moliyasiga (soliq va xarajatlarga) oid",
+          "collocations": [
+            "fiscal policy",
+            "fiscal responsibility",
+            "fiscal constraints"
+          ],
+          "example": "Fiscal constraints mean that governments cannot fund every worthwhile project at the same time.",
+          "synonyms": [
+            "financial",
+            "budgetary"
+          ]
+        },
+        {
+          "word": "redistribution",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the transfer of wealth from richer to poorer people, usually through taxes and benefits",
+          "uz": "(boylikni) qayta taqsimlash",
+          "collocations": [
+            "wealth redistribution",
+            "the redistribution of income",
+            "redistribution through taxation"
+          ],
+          "example": "Progressive taxes allow for some redistribution of wealth from the richest to the poorest.",
+          "synonyms": [
+            "reallocation",
+            "wealth transfer"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "passages": [
+    {
+      "id": "r1a-vertical-farming",
+      "stage": 1,
+      "title": "Farming in the Sky: The Promise and Problems of Vertical Farms",
+      "topic": "Food and Technology",
+      "skill": "Matching headings: identifying the main idea of a paragraph",
+      "paragraphs": [
+        "For most of human history, the majority of people lived in the countryside, close to the land that fed them. That pattern has now been reversed. Since the early years of this century, more than half of the world's population has lived in towns and cities, and this proportion is expected to keep rising. Yet the food that urban residents eat is still largely grown far away, often in another region or even on another continent, and it must be transported, stored and refrigerated before it reaches a shop. Some planners and entrepreneurs have therefore asked a simple question: why not grow food where the people are?",
+        "One of the most ambitious answers is the vertical farm. Instead of spreading crops across open fields, a vertical farm stacks them in layers, sometimes many metres high, inside a warehouse, a disused factory or even a converted shipping container. Most of these facilities do not use soil at all. In hydroponic systems, plant roots sit in water enriched with dissolved nutrients, while in aeroponic systems the roots hang in the air and are sprayed with a fine nutrient mist. Sunlight is replaced by rows of LED lamps, and computer-controlled sensors constantly adjust temperature, humidity and carbon dioxide levels to suit the crop.",
+        "Supporters of the approach point to several clear advantages. Because the growing environment is sealed off from the outside world, production is unaffected by drought, floods or frost, and harvests can continue throughout the year. Pests find it difficult to get in, so growers rarely need chemical pesticides. Water use is also remarkably low: the water that is not absorbed by the plants is collected, filtered and recirculated rather than draining away into the ground, so a vertical farm needs only a small fraction of the water used to grow the same crop outdoors. Finally, by stacking crops on top of one another, a farm can produce a large harvest from a very small area of land.",
+        "The greatest weakness of vertical farming, however, is its appetite for energy. A field of lettuce receives its light free of charge from the sun, whereas an indoor farm must pay for every hour of artificial lighting. Although modern LEDs are far more efficient than older types of lamp, they still give off heat, and this heat must be removed by ventilation and air-conditioning, which consume further electricity. As a result, energy is usually one of the largest running costs for an indoor farm. Its environmental record also depends heavily on where that electricity comes from: a farm powered mainly by fossil fuels may be responsible for more greenhouse gas emissions than the conventional farms it was intended to replace.",
+        "Energy costs also explain why vertical farms grow such a narrow range of crops. The typical products are leafy greens such as lettuce and spinach, herbs like basil, and microgreens, all of which grow quickly, stay small and sell for a relatively high price. Staple foods are a different matter. Crops such as wheat and rice need a great deal of light to produce grain, take months to mature and are sold cheaply in enormous quantities. Growing them indoors is technically possible, but at present the electricity required would make the final product far too expensive for ordinary consumers.",
+        "These economic pressures have become very visible in recent years. During the late 2010s and early 2020s, investors poured large sums of money into vertical farming start-ups, many of which promised to transform the global food system. When energy prices rose sharply and investors became more cautious, however, a number of well-known companies were forced to close facilities, cut staff or seek protection from their creditors. Analysts generally interpret these failures not as proof that the technology does not work, but as evidence that some businesses expanded too quickly before they had found a profitable model.",
+        "It is worth remembering that vertical farms represent only one form of urban agriculture. Far simpler approaches, such as rooftop greenhouses, community gardens and allotments, have existed for generations. These low-technology projects rarely produce enough food to feed a city, but they offer other benefits: they give residents access to fresh produce, create green space and bring neighbours together. Most experts therefore see urban farming of every kind as a complement to conventional agriculture rather than a replacement for it. Cities will continue to depend on the countryside for most of their calories, but growing some food closer to home may make urban food supplies more varied and more resilient."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+          "options": [
+            "i  Commercial setbacks in a young industry",
+            "ii  Growing food without soil or sunlight",
+            "iii  How shoppers feel about food grown indoors",
+            "iv  The benefits of a closed growing space",
+            "v  Smaller-scale alternatives and their wider value",
+            "vi  The high price of artificial light and climate control",
+            "vii  Government plans to make cities self-sufficient in food",
+            "viii  Why the choice of crops is restricted",
+            "ix  Reducing the distance that food travels"
+          ],
+          "questions": [
+            {
+              "prompt": "Paragraph B",
+              "answer": "ii  Growing food without soil or sunlight",
+              "evidence": "Most of these facilities do not use soil at all.",
+              "explanation": "Paragraph B describes how a vertical farm works: roots in water or mist instead of soil, and LED lamps instead of sunlight ('Sunlight is replaced by rows of LED lamps'). Heading ix is tempting because of paragraph A, but B is about the design, not transport."
+            },
+            {
+              "prompt": "Paragraph C",
+              "answer": "iv  The benefits of a closed growing space",
+              "evidence": "Because the growing environment is sealed off from the outside world, production is unaffected by drought, floods or frost",
+              "explanation": "'Advantages' = 'benefits' and 'sealed off from the outside world' = 'closed'. Every point in C (all-year harvests, few pests, little water, small area) is an advantage of the enclosed environment."
+            },
+            {
+              "prompt": "Paragraph D",
+              "answer": "vi  The high price of artificial light and climate control",
+              "evidence": "energy is usually one of the largest running costs for an indoor farm",
+              "explanation": "The whole paragraph is about the cost of lighting and of removing heat with 'ventilation and air-conditioning' (= climate control). Fossil fuels are mentioned only as one detail, so this is not a paragraph about transport (ix)."
+            },
+            {
+              "prompt": "Paragraph E",
+              "answer": "viii  Why the choice of crops is restricted",
+              "evidence": "Energy costs also explain why vertical farms grow such a narrow range of crops.",
+              "explanation": "The topic sentence gives the main idea: 'a narrow range of crops' = 'the choice of crops is restricted'. The rest of the paragraph explains why staple foods like wheat and rice are not grown."
+            },
+            {
+              "prompt": "Paragraph F",
+              "answer": "i  Commercial setbacks in a young industry",
+              "evidence": "a number of well-known companies were forced to close facilities, cut staff or seek protection from their creditors",
+              "explanation": "Closing facilities and cutting staff are 'commercial setbacks', and 'start-ups' shows the industry is young. Investors are mentioned, but not shoppers (iii) or governments (vii)."
+            },
+            {
+              "prompt": "Paragraph G",
+              "answer": "v  Smaller-scale alternatives and their wider value",
+              "evidence": "These low-technology projects rarely produce enough food to feed a city, but they offer other benefits",
+              "explanation": "Rooftop greenhouses, community gardens and allotments are 'smaller-scale alternatives', and their social benefits (green space, bringing neighbours together) are their 'wider value'. Heading vii is wrong: the paragraph says cities will still depend on the countryside."
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "The majority of vertical farms grow their plants in soil.",
+              "answer": "False",
+              "evidence": "Most of these facilities do not use soil at all.",
+              "explanation": "'The majority of' = 'most', but the passage says most do NOT use soil, so the statement contradicts the text."
+            },
+            {
+              "prompt": "In aeroponic systems, nutrients reach the plant roots in the form of a spray.",
+              "answer": "True",
+              "evidence": "in aeroponic systems the roots hang in the air and are sprayed with a fine nutrient mist",
+              "explanation": "'In the form of a spray' paraphrases 'are sprayed with a fine nutrient mist'. Be careful not to confuse this with hydroponic systems, where roots sit in water."
+            },
+            {
+              "prompt": "Vertical farms are certain to cause lower greenhouse gas emissions than traditional farms.",
+              "answer": "False",
+              "evidence": "a farm powered mainly by fossil fuels may be responsible for more greenhouse gas emissions than the conventional farms it was intended to replace",
+              "explanation": "'Traditional farms' = 'conventional farms'. The passage says a vertical farm may produce MORE emissions, so it is not 'certain' that they produce less. Strong words like 'certain' and 'always' often signal FALSE."
+            },
+            {
+              "prompt": "Lettuce from vertical farms has been shown to contain more vitamins than lettuce grown in fields.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Lettuce is mentioned in paragraphs D and E, but only in connection with light, energy and price. The passage says nothing about its nutritional value, so the information is not given."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "According to paragraph C, why do vertical farms use relatively little water?",
+              "options": [
+                "Water is reused instead of being lost into the soil.",
+                "The crops they grow need less water than other crops.",
+                "The plants are watered only with a fine mist.",
+                "Rain is collected from the roofs of the buildings."
+              ],
+              "answer": "Water is reused instead of being lost into the soil.",
+              "evidence": "the water that is not absorbed by the plants is collected, filtered and recirculated rather than draining away into the ground",
+              "explanation": "'Reused' = 'recirculated' and 'lost into the soil' = 'draining away into the ground'. Mist is used only in aeroponic systems, so the third option is too general, and rainwater is never mentioned."
+            },
+            {
+              "prompt": "What is the main reason why staple crops are not grown in vertical farms?",
+              "options": [
+                "They grow too tall to fit between the layers.",
+                "They are easily damaged by indoor pests.",
+                "The lighting costs would make them too expensive to sell.",
+                "Indoor technology is not able to produce grain."
+              ],
+              "answer": "The lighting costs would make them too expensive to sell.",
+              "evidence": "at present the electricity required would make the final product far too expensive for ordinary consumers",
+              "explanation": "Staple crops need 'a great deal of light', and the electricity for this would make them 'far too expensive'. The last option is wrong because growing them indoors 'is technically possible'; height and pests are not given as reasons."
+            },
+            {
+              "prompt": "How do analysts generally explain the failure of some vertical farming companies?",
+              "options": [
+                "The technology turned out to be unreliable.",
+                "Consumers refused to buy food grown indoors.",
+                "Governments stopped providing financial support.",
+                "Some firms grew too fast before they were profitable."
+              ],
+              "answer": "Some firms grew too fast before they were profitable.",
+              "evidence": "some businesses expanded too quickly before they had found a profitable model",
+              "explanation": "'Grew too fast' = 'expanded too quickly'. The first option is the opposite of what analysts say: the failures are 'not ... proof that the technology does not work'. Consumers and governments are not mentioned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1a-bicycle-history",
+      "stage": 1,
+      "title": "From Running Machine to Safety Bicycle",
+      "topic": "History of Technology",
+      "skill": "Matching information: scanning paragraphs for specific details",
+      "paragraphs": [
+        "Few inventions are as familiar, or as apparently simple, as the bicycle. Two wheels, a frame, a chain and a pair of pedals seem so obvious that it is easy to imagine the machine appearing fully formed. In fact, the bicycle evolved slowly over most of the nineteenth century, through a series of designs that were often uncomfortable, sometimes dangerous and, in some cases, quickly forgotten.",
+        "The story usually begins in 1817, when Karl Drais, a German inventor, demonstrated what he called a 'running machine'. It consisted of two wooden wheels in line, joined by a wooden frame, with a seat for the rider and a simple handlebar for steering. There were no pedals: riders sat on the machine and pushed themselves along with their feet, rather like a child on a modern balance bike. Some historians have suggested that Drais was looking for an alternative to the horse after a series of poor harvests had made animal feed expensive, although this explanation remains a matter of debate. The machine enjoyed a brief period of fashion, but riders often used pavements to avoid rutted roads, which led authorities in some cities to restrict its use.",
+        "The next major step came in France in the 1860s, when pedals and cranks were attached directly to the front wheel. The identity of the person who first had this idea is still disputed, but the resulting machines, known as velocipedes, quickly became popular in Paris and beyond. They were not comfortable to ride. Their wooden wheels had iron rims, and on the cobbled streets of the period every bump was transmitted to the rider, earning the machine the nickname 'boneshaker' in English.",
+        "Because the pedals turned the front wheel directly, one complete turn of the pedals moved the machine forward by exactly one circumference of that wheel. Designers soon realised that a larger front wheel would carry the rider further with each turn, and therefore faster. By the 1870s this logic had produced the high-wheeler, now often called the penny-farthing, whose front wheel could be well over a metre in diameter while the rear wheel was tiny. Improvements such as solid rubber tyres and wire spokes made these machines lighter and smoother than the boneshaker, and they were capable of impressive speeds. Their drawback was safety. The rider sat high above the front wheel, and if the wheel struck a stone or a hole, he could be thrown forwards over the handlebars, often head first. Riding one demanded strength, skill and courage, and the high-wheeler was largely the preserve of athletic young men who could afford it.",
+        "The solution was the so-called safety bicycle, which appeared in England in the 1880s. Its decisive innovation was the chain drive, which connected the pedals to the rear wheel by means of a chain running over two toothed wheels. Since speed no longer depended on the size of the wheel, both wheels could be of moderate and similar size, and the rider sat much closer to the ground. Only a few years later, a Scottish-born veterinary surgeon working in Belfast developed a practical air-filled tyre, initially for his young son's tricycle. Once these pneumatic tyres were fitted to safety bicycles, the ride became far more comfortable, and the basic form of the modern bicycle was essentially complete.",
+        "The result was a cycling boom during the 1890s in Europe and North America. As mass production lowered prices, the bicycle became available to a much wider section of society, including many office clerks, factory workers and, significantly, women. For women in particular, the bicycle offered a new degree of independent mobility, and it contributed to changes in clothing, as long, heavy skirts gave way to more practical garments. Many commentators at the time regarded the sight of women cycling alone as a sign of wider social change.",
+        "The bicycle's influence also extended into other technologies. The bicycle industry refined the mass production of ball bearings, lightweight steel tubing and wire-spoked wheels, and these techniques were later taken up by the makers of early cars and aircraft. Indeed, Wilbur and Orville Wright ran a bicycle business before turning their attention to powered flight. During the twentieth century, cars replaced bicycles as the main means of transport in many wealthy countries, although cycling remained central to daily life in places such as the Netherlands and much of Asia. Today, concerns about traffic congestion, air pollution and public health, together with the arrival of electric bicycles, have given this two-century-old invention a new lease of life."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": ["A", "B", "C", "D", "E", "F", "G"],
+          "questions": [
+            {
+              "prompt": "an explanation of how the size of a wheel affected a machine's speed",
+              "answer": "D",
+              "evidence": "Designers soon realised that a larger front wheel would carry the rider further with each turn, and therefore faster.",
+              "explanation": "Paragraph D explains that one turn of the pedals moved the bicycle forward by one circumference of the front wheel, so a bigger wheel meant more speed. Paragraph E mentions wheel size too, but only to say that speed NO LONGER depended on it."
+            },
+            {
+              "prompt": "an example of people who moved from making bicycles into a different field",
+              "answer": "G",
+              "evidence": "Wilbur and Orville Wright ran a bicycle business before turning their attention to powered flight.",
+              "explanation": "'Moved ... into a different field' paraphrases 'turning their attention to powered flight'; the Wrights had earlier run 'a bicycle business'."
+            },
+            {
+              "prompt": "a reference to official limits being placed on an early machine",
+              "answer": "B",
+              "evidence": "which led authorities in some cities to restrict its use",
+              "explanation": "'Official limits' = 'authorities ... restrict its use'. This refers to Drais's running machine, the earliest design in the passage."
+            },
+            {
+              "prompt": "a mention of changes in what people wore",
+              "answer": "F",
+              "evidence": "it contributed to changes in clothing, as long, heavy skirts gave way to more practical garments",
+              "explanation": "'What people wore' = 'clothing' and 'garments'. Paragraph F links women's cycling to more practical clothes."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "Riders of Drais's machine moved forward by pushing against the ground with their ______.",
+              "answer": "feet",
+              "accept": ["feet", "their feet"],
+              "evidence": "riders sat on the machine and pushed themselves along with their feet",
+              "explanation": "'Moved forward by pushing' paraphrases 'pushed themselves along'. There were no pedals, so the riders used their feet."
+            },
+            {
+              "prompt": "One reason the velocipede gave such a rough ride was that its wooden wheels had ______.",
+              "answer": "iron rims",
+              "accept": ["iron rims"],
+              "evidence": "Their wooden wheels had iron rims",
+              "explanation": "'Rough ride' paraphrases 'not comfortable to ride' and 'every bump was transmitted to the rider'. The answer needs both words: 'rims' alone does not explain the problem."
+            },
+            {
+              "prompt": "If the front wheel of a high-wheeler hit an obstacle, the rider might be thrown over the ______.",
+              "answer": "handlebars",
+              "accept": ["handlebars", "the handlebars"],
+              "evidence": "he could be thrown forwards over the handlebars, often head first",
+              "explanation": "'Hit an obstacle' paraphrases 'struck a stone or a hole'. The grammar (after 'over the') needs a noun, and 'handlebars' is the word in the passage."
+            },
+            {
+              "prompt": "The first practical air-filled tyre was originally made for a child's ______.",
+              "answer": "tricycle",
+              "accept": ["tricycle"],
+              "evidence": "developed a practical air-filled tyre, initially for his young son's tricycle",
+              "explanation": "'Originally' = 'initially' and 'a child's' = 'his young son's'. The tyre was not first made for a safety bicycle; it was fitted to bicycles later."
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "Historians agree about why Drais developed his running machine.",
+              "answer": "False",
+              "evidence": "this explanation remains a matter of debate",
+              "explanation": "The passage gives one possible reason (expensive animal feed) but says it 'remains a matter of debate', so historians do NOT agree."
+            },
+            {
+              "prompt": "High-wheelers gave a less bumpy ride than velocipedes.",
+              "answer": "True",
+              "evidence": "made these machines lighter and smoother than the boneshaker",
+              "explanation": "'Less bumpy' paraphrases 'smoother', and 'velocipedes' were nicknamed 'the boneshaker' in paragraph C, so the statement agrees with the text."
+            },
+            {
+              "prompt": "Racing cyclists were at first unwilling to use the safety bicycle.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Paragraph E describes the safety bicycle's design, but racing and the attitudes of racing cyclists are never mentioned. Do not use your own knowledge."
+            },
+            {
+              "prompt": "Lower prices in the 1890s meant that people who were not rich could also own a bicycle.",
+              "answer": "True",
+              "evidence": "As mass production lowered prices, the bicycle became available to a much wider section of society",
+              "explanation": "'Lower prices' = 'lowered prices', and 'people who were not rich' paraphrases 'a much wider section of society', with examples such as clerks and factory workers."
+            },
+            {
+              "prompt": "Electric bicycles now sell in larger numbers than ordinary bicycles.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Paragraph G says electric bicycles have helped to revive cycling, but it does not compare their sales with those of ordinary bicycles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1a-sleep-memory",
+      "stage": 1,
+      "title": "Why Sleep Matters for Learning",
+      "topic": "Education and Psychology",
+      "skill": "Summary completion with a word box: predicting the type of word needed",
+      "paragraphs": [
+        "Every examination season, many students make the same calculation: if there are not enough hours in the day to revise, the obvious solution is to take some hours from the night. Staying up late, or even studying through the night, can seem like a sensible sacrifice. A growing body of research in neuroscience and psychology, however, suggests that this strategy is likely to backfire, because sleep is not simply a period of rest for the brain but an essential stage in the process of learning itself.",
+        "To understand why, it helps to know how memories are formed. When we learn something new, such as a list of vocabulary or the steps of a chemical reaction, the information is initially stored in a fragile form. For it to last, it must be stabilised and linked to existing knowledge, a process that psychologists call consolidation. For much of the twentieth century, sleep was thought to help memory only in a passive way: a sleeping person is not exposed to new information, so fewer new experiences interfere with what was learned during the day. This explanation is still considered partly correct, but researchers now believe that the sleeping brain also plays a much more active role.",
+        "A key part of this role involves the hippocampus, a structure deep within the brain that is essential for forming new memories of facts and events. Experiments with rats have shown that patterns of activity recorded in the hippocampus while an animal explored a maze are later repeated, often at a much faster speed, while it sleeps. Many scientists interpret this 'replay' as evidence that the brain is rehearsing recent experiences. According to a widely accepted model, this repeated reactivation gradually strengthens the memories and helps to transfer them to the outer layer of the brain, the cortex, where they can be stored for the long term and integrated with older knowledge.",
+        "Not all sleep is the same. Over the course of a night, the brain passes through cycles lasting roughly ninety minutes, each containing lighter sleep, deep slow-wave sleep and rapid eye movement (REM) sleep, the stage most closely associated with vivid dreaming. Slow-wave sleep is concentrated in the first half of the night, while periods of REM sleep become longer towards the morning. Research suggests that the different stages may support different kinds of memory. Deep sleep appears to be particularly important for factual knowledge, whereas REM sleep has been linked to emotional memories and, more tentatively, to the ability to find creative solutions to problems. One practical consequence is that a student who goes to bed late and wakes early may lose a disproportionate share of REM sleep.",
+        "Sleep matters before learning as well as after it. Studies in which volunteers are kept awake for a whole night have found that, the following day, they are considerably less able to form new memories than people who have slept normally. It seems that a tired hippocampus struggles to take in new information, as if its capacity had been temporarily used up. A student who stays up all night before an examination may therefore not only fail to consolidate what was studied, but also perform less well in the examination itself, since concentration and attention are also impaired by lack of sleep.",
+        "Teenagers face a particular difficulty. During adolescence, the body's internal clock shifts later, so that many young people do not feel sleepy until late in the evening and find it hard to wake early. This change is biological rather than simply a matter of bad habits. When early school start times are combined with a late natural bedtime, the result is often chronic sleep loss. Most sleep experts recommend that teenagers sleep for at least eight hours a night, yet surveys in many countries suggest that a large proportion regularly sleep less than this.",
+        "What, then, should students do? The research points towards some straightforward advice. Spreading revision over several days, with sleep in between, is likely to be more effective than cramming everything into one long session. Reviewing important material in the evening and then sleeping may help it to be consolidated overnight. Short daytime naps may also offer some benefit, although they cannot fully replace a good night's sleep. Above all, the evidence suggests that sleep should be treated not as time stolen from studying, but as part of the study process."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "Researchers now reject the idea that sleep protects memories by preventing interference from new experiences.",
+              "answer": "False",
+              "evidence": "This explanation is still considered partly correct",
+              "explanation": "The older 'passive' explanation is about fewer new experiences interfering with memory. The passage says it is 'still considered partly correct', so researchers have not rejected it; they have added the idea of an active role."
+            },
+            {
+              "prompt": "The replaying of brain activity during sleep has been observed in animals.",
+              "answer": "True",
+              "evidence": "Experiments with rats have shown that patterns of activity recorded in the hippocampus while an animal explored a maze are later repeated",
+              "explanation": "'Observed in animals' paraphrases 'experiments with rats have shown', and 'replaying' = 'repeated'."
+            },
+            {
+              "prompt": "During sleep, the activity recorded in the maze is repeated more slowly than it originally happened.",
+              "answer": "False",
+              "evidence": "often at a much faster speed, while it sleeps",
+              "explanation": "The passage says the replay happens 'at a much faster speed', which is the opposite of 'more slowly'."
+            },
+            {
+              "prompt": "Students who dream more tend to achieve better examination results.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "Dreaming is mentioned in paragraph D as a feature of REM sleep, but there is no information about how much students dream or any link with exam results."
+            },
+            {
+              "prompt": "Missing a night's sleep can make it harder for people to concentrate.",
+              "answer": "True",
+              "evidence": "concentration and attention are also impaired by lack of sleep",
+              "explanation": "'Make it harder to concentrate' paraphrases 'concentration ... impaired', and 'missing a night's sleep' paraphrases 'stays up all night' and 'lack of sleep'."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete the summary of paragraphs D and E using the list of words below. There are more words than gaps.",
+          "options": [
+            "cycles",
+            "stages",
+            "earlier",
+            "later",
+            "factual",
+            "emotional",
+            "creative",
+            "physical",
+            "create",
+            "recall"
+          ],
+          "questions": [
+            {
+              "prompt": "During the night, the sleeping brain goes through a series of repeated ______, each lasting about an hour and a half.",
+              "answer": "cycles",
+              "evidence": "the brain passes through cycles lasting roughly ninety minutes",
+              "explanation": "'About an hour and a half' = 'roughly ninety minutes'. 'Stages' is a trap: each cycle CONTAINS several stages, so it is the cycles, not the stages, that last ninety minutes."
+            },
+            {
+              "prompt": "Deep sleep occurs mainly in the ______ part of the night.",
+              "answer": "earlier",
+              "evidence": "Slow-wave sleep is concentrated in the first half of the night",
+              "explanation": "'Deep sleep' = 'slow-wave sleep' and 'the earlier part' = 'the first half'. 'Later' describes REM sleep, which becomes longer 'towards the morning'."
+            },
+            {
+              "prompt": "This kind of sleep seems to be especially useful for remembering ______ information.",
+              "answer": "factual",
+              "evidence": "Deep sleep appears to be particularly important for factual knowledge",
+              "explanation": "'Especially useful' paraphrases 'particularly important', and 'information' replaces 'knowledge'. 'Physical' is not mentioned in the passage."
+            },
+            {
+              "prompt": "REM sleep, on the other hand, has been connected with ______ memories.",
+              "answer": "emotional",
+              "evidence": "REM sleep has been linked to emotional memories",
+              "explanation": "'Connected with' = 'linked to'. 'Creative' is a trap: REM sleep is linked 'more tentatively' to creative problem-solving, not to creative memories."
+            },
+            {
+              "prompt": "After a whole night without sleep, people find it more difficult to ______ new memories.",
+              "answer": "create",
+              "evidence": "they are considerably less able to form new memories than people who have slept normally",
+              "explanation": "'Create' paraphrases 'form', and 'more difficult' paraphrases 'less able'. The gap needs a verb that goes with 'new memories'; 'recall' does not fit because new memories have not yet been made."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "According to the model described in paragraph C, what does the repeated reactivation of memories during sleep do?",
+              "options": [
+                "It removes memories that are no longer needed.",
+                "It moves memories to the cortex for long-term storage.",
+                "It stops new information entering the hippocampus.",
+                "It produces the vivid dreams of REM sleep."
+              ],
+              "answer": "It moves memories to the cortex for long-term storage.",
+              "evidence": "helps to transfer them to the outer layer of the brain, the cortex, where they can be stored for the long term",
+              "explanation": "'Moves' = 'transfer' and 'long-term storage' = 'stored for the long term'. The model says reactivation STRENGTHENS memories, so the first option is the opposite; dreams are discussed in paragraph D, not as a result of replay."
+            },
+            {
+              "prompt": "Why might a student who goes to bed late and gets up early lose a large amount of REM sleep?",
+              "options": [
+                "REM sleep only begins after eight hours of sleep.",
+                "Going to bed late reduces the amount of deep sleep.",
+                "Most REM sleep happens towards the end of the night.",
+                "An alarm clock usually wakes people during a dream."
+              ],
+              "answer": "Most REM sleep happens towards the end of the night.",
+              "evidence": "periods of REM sleep become longer towards the morning",
+              "explanation": "Because REM periods are longest 'towards the morning', waking early cuts off the part of the night richest in REM sleep. The passage never says REM begins only after eight hours, and alarm clocks are not mentioned."
+            },
+            {
+              "prompt": "What does the writer say about the sleeping patterns of teenagers?",
+              "options": [
+                "They are mainly the result of poor self-discipline.",
+                "They usually improve when schools start earlier.",
+                "They are similar to those of younger children.",
+                "They are caused partly by a natural change in the body."
+              ],
+              "answer": "They are caused partly by a natural change in the body.",
+              "evidence": "This change is biological rather than simply a matter of bad habits.",
+              "explanation": "'A natural change in the body' paraphrases 'the body's internal clock shifts later' and 'biological'. The first option is wrong because the writer says it is NOT simply bad habits; early school start times make the problem worse, not better."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1a-desalination",
+      "stage": 1,
+      "title": "Turning Seawater into Drinking Water",
+      "topic": "Environment and Resources",
+      "skill": "Matching sentence endings: using grammar and meaning together",
+      "paragraphs": [
+        "Water covers most of the Earth's surface, yet a large and growing number of people live in places where fresh water is scarce. The problem is not the total quantity of water on the planet but its quality: around 97 per cent of it is salt water in the oceans, and most of the remaining fresh water is locked up in ice sheets and glaciers or lies deep underground. As populations grow and droughts become more frequent in some regions, governments are increasingly turning to desalination, the removal of salt from seawater or brackish groundwater, to meet demand.",
+        "The basic principle has been understood for a very long time. When salt water is heated and evaporates, the salt is left behind, and if the vapour is cooled it condenses as fresh water. For centuries, ships' crews occasionally used simple stills based on this idea to produce drinking water at sea, and the same principle underlies the first large-scale desalination plants built in the twentieth century. These thermal plants, which boil seawater in a series of chambers at progressively lower pressures, are reliable and less sensitive to the quality of the incoming water, but they require very large amounts of heat.",
+        "Today, most new plants use a different method, known as reverse osmosis. Instead of boiling the water, this technique pushes it at very high pressure through a membrane with extremely small pores. Water molecules can pass through the membrane, but most of the dissolved salt cannot, so fresh water emerges on one side while a concentrated salt solution remains on the other. Because it does not involve heating, reverse osmosis generally uses considerably less energy than thermal desalination, and improvements in membrane materials and in devices that recover energy from the high-pressure waste stream have reduced its energy needs further over recent decades.",
+        "Desalination is now well established in many dry parts of the world. Countries in the Middle East and North Africa, where rainfall is low and energy has historically been cheap, operate some of the largest plants, and several of them depend on desalinated water for a large share of their drinking water. Desalination plants are also found in Australia, Spain, the United States and many island nations, often built in response to severe droughts. For coastal cities, the main attraction is reliability: unlike rivers and reservoirs, the sea will not run dry.",
+        "Nevertheless, the technology has significant drawbacks. The most obvious is cost. Even with modern membranes, desalination requires far more energy than pumping and treating water from a river or lake, and the plants themselves are expensive to build and maintain. If the electricity comes from fossil fuels, desalination also adds to greenhouse gas emissions, which in turn contribute to the climate change that is making droughts more severe in some regions.",
+        "The environmental effects on the sea are a further concern. Alongside the fresh water, every plant produces brine, a liquid considerably saltier than seawater, which may also contain chemicals used to clean the equipment and to prevent the build-up of deposits. Because brine is denser than seawater, it tends to sink and spread across the sea floor, where it can harm organisms that live on the bottom if it is not properly dispersed. In addition, the pipes that draw seawater into a plant can trap fish and suck in eggs, larvae and plankton.",
+        "Engineers and scientists are working on several of these problems. Brine can be released through diffusers, which mix it rapidly with the surrounding seawater so that it is diluted before it reaches the sea floor. Some plants are powered partly or wholly by renewable energy, such as solar or wind power, and researchers are investigating whether valuable minerals could be extracted from brine, turning a waste product into a resource. Intake systems can also be fitted with screens and designed to draw water in slowly, which reduces the harm to marine life.",
+        "Most water specialists agree that desalination is a valuable tool, but not a complete solution. Because it remains relatively expensive, it usually makes most sense after cheaper options, such as repairing leaking pipes, reducing waste and recycling treated wastewater, have been explored. Used in this way, desalination can provide a secure supply of water for regions where nature alone cannot meet human needs."
+      ],
+      "groups": [
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer.",
+          "questions": [
+            {
+              "prompt": "According to the writer, why is fresh water scarce in many places?",
+              "options": [
+                "The total amount of water on Earth is falling.",
+                "Most of the planet's water is either salty or hard to reach.",
+                "Melting ice sheets are adding fresh water to the oceans.",
+                "Pollution has made most rivers unsafe to use."
+              ],
+              "answer": "Most of the planet's water is either salty or hard to reach.",
+              "evidence": "around 97 per cent of it is salt water in the oceans, and most of the remaining fresh water is locked up in ice sheets and glaciers or lies deep underground",
+              "explanation": "'Salty' = 'salt water in the oceans' and 'hard to reach' paraphrases 'locked up in ice sheets' and 'deep underground'. The first option is wrong because the problem is 'not the total quantity of water'."
+            },
+            {
+              "prompt": "What does the writer say about thermal desalination plants?",
+              "options": [
+                "They were first developed in the last few years.",
+                "They are unable to treat water of poor quality.",
+                "They need a great deal of heat in order to work.",
+                "They are now more common than reverse osmosis plants."
+              ],
+              "answer": "They need a great deal of heat in order to work.",
+              "evidence": "they require very large amounts of heat",
+              "explanation": "'A great deal of heat' = 'very large amounts of heat'. Thermal plants are 'less sensitive to the quality of the incoming water', so the second option is wrong, and 'most new plants' use reverse osmosis, not thermal methods."
+            },
+            {
+              "prompt": "Why are desalination plants especially attractive to coastal cities?",
+              "options": [
+                "Their source of water cannot dry up.",
+                "They are cheaper to run than reservoirs.",
+                "They use less energy than treating river water.",
+                "They help to protect the coast from flooding."
+              ],
+              "answer": "Their source of water cannot dry up.",
+              "evidence": "unlike rivers and reservoirs, the sea will not run dry",
+              "explanation": "'Cannot dry up' paraphrases 'will not run dry'. The second and third options contradict paragraph E, which says desalination is expensive and uses far more energy than river water."
+            },
+            {
+              "prompt": "What is the writer's overall conclusion about desalination?",
+              "options": [
+                "It should eventually replace all other water sources.",
+                "It causes too much damage to be used on a large scale.",
+                "It will soon cost less than water from rivers and lakes.",
+                "It is best used once cheaper measures have been considered."
+              ],
+              "answer": "It is best used once cheaper measures have been considered.",
+              "evidence": "it usually makes most sense after cheaper options, such as repairing leaking pipes, reducing waste and recycling treated wastewater, have been explored",
+              "explanation": "'Best used once cheaper measures have been considered' paraphrases 'makes most sense after cheaper options ... have been explored'. The writer calls it 'not a complete solution', so it should not replace everything, but it is still 'a valuable tool'."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete each sentence with the correct ending from the list below. There are more endings than sentences.",
+          "options": [
+            "it does not require the water to be heated.",
+            "it is heavier than ordinary seawater and sinks.",
+            "they make the brine less concentrated before it settles.",
+            "small sea creatures can be pulled in with the water.",
+            "it removes all chemicals from the water.",
+            "they allow valuable minerals to be recovered.",
+            "it is always powered by renewable energy."
+          ],
+          "questions": [
+            {
+              "prompt": "Reverse osmosis usually consumes less energy than thermal desalination because",
+              "answer": "it does not require the water to be heated.",
+              "evidence": "Because it does not involve heating, reverse osmosis generally uses considerably less energy than thermal desalination",
+              "explanation": "'Does not require the water to be heated' paraphrases 'does not involve heating'. Renewable energy is mentioned in paragraph G, but not as the reason reverse osmosis is efficient, and 'always' is not stated."
+            },
+            {
+              "prompt": "Brine can damage life on the seabed because",
+              "answer": "it is heavier than ordinary seawater and sinks.",
+              "evidence": "Because brine is denser than seawater, it tends to sink and spread across the sea floor",
+              "explanation": "'Heavier' paraphrases 'denser', and 'the seabed' = 'the sea floor'. The brine may contain chemicals, so the ending about removing chemicals is the opposite of the passage."
+            },
+            {
+              "prompt": "Diffusers help to protect marine life on the bottom of the sea because",
+              "answer": "they make the brine less concentrated before it settles.",
+              "evidence": "which mix it rapidly with the surrounding seawater so that it is diluted before it reaches the sea floor",
+              "explanation": "'Less concentrated' = 'diluted' and 'before it settles' = 'before it reaches the sea floor'. Mineral recovery is a separate research idea, not the function of diffusers."
+            },
+            {
+              "prompt": "The intake pipes of a desalination plant can be harmful because",
+              "answer": "small sea creatures can be pulled in with the water.",
+              "evidence": "the pipes that draw seawater into a plant can trap fish and suck in eggs, larvae and plankton",
+              "explanation": "'Pulled in' paraphrases 'suck in', and 'small sea creatures' is a general term for 'eggs, larvae and plankton'."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "Desalination can be used to remove salt from the sea and from slightly salty ______.",
+              "answer": "groundwater",
+              "accept": ["groundwater"],
+              "evidence": "the removal of salt from seawater or brackish groundwater",
+              "explanation": "'Slightly salty' is the meaning of 'brackish'. Only one word is allowed, so the answer is 'groundwater'."
+            },
+            {
+              "prompt": "In thermal plants, seawater is boiled in a sequence of ______, with the pressure falling at each step.",
+              "answer": "chambers",
+              "accept": ["chambers"],
+              "evidence": "boil seawater in a series of chambers at progressively lower pressures",
+              "explanation": "'A sequence of' = 'a series of' and 'the pressure falling at each step' = 'progressively lower pressures'."
+            },
+            {
+              "prompt": "In reverse osmosis, high pressure forces water through a ______ which most salt cannot pass through.",
+              "answer": "membrane",
+              "accept": ["membrane"],
+              "evidence": "this technique pushes it at very high pressure through a membrane with extremely small pores",
+              "explanation": "'Forces' paraphrases 'pushes'. The word 'pores' is in the same sentence, but water passes through the membrane, so 'membrane' is the correct noun."
+            },
+            {
+              "prompt": "Outside the Middle East and North Africa, many plants were built after periods of serious ______.",
+              "answer": "droughts",
+              "accept": ["droughts", "drought"],
+              "evidence": "often built in response to severe droughts",
+              "explanation": "'Serious' = 'severe' and 'built after' paraphrases 'built in response to'."
+            },
+            {
+              "prompt": "As well as salt, brine may contain ______ that are used to clean the equipment.",
+              "answer": "chemicals",
+              "accept": ["chemicals"],
+              "evidence": "which may also contain chemicals used to clean the equipment",
+              "explanation": "The passage says brine 'may also contain chemicals used to clean the equipment'; the question keeps the same idea with 'as well as salt'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

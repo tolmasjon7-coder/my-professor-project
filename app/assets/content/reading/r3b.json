@@ -1,0 +1,599 @@
+{
+  "passages": [
+    {
+      "id": "r3b-agriculture-origins",
+      "stage": 3,
+      "title": "Why Did Humans Begin to Farm?",
+      "topic": "History and archaeology",
+      "skill": "Matching headings with near-miss distractors and identifying the writer's views",
+      "paragraphs": [
+        "For most of their existence, anatomically modern humans have lived by hunting, fishing and gathering. Then, within a few thousand years of the end of the last glacial period, people in several apparently unconnected regions, among them south-west Asia, parts of China, Mesoamerica, the Andes and the highlands of New Guinea, began to cultivate plants and manage animals. It is this pattern, rather than farming itself, that makes the question of origins so tantalising. A coincidence on such a scale seems to demand a common cause; yet the cases differ so much in their crops, landscapes and social arrangements that any single cause looks suspiciously tidy.",
+        "The oldest family of explanations treated agriculture as a discovery. The phrase 'Neolithic Revolution', popularised in the first half of the twentieth century, implied a sudden, liberating leap: once people grasped that seeds could be sown, they settled, produced surpluses and eventually built cities. It is an appealing story, but little of it has survived scrutiny. Foragers knew the plants they depended on intimately, and the notion that they were ignorant of how seeds become plants is hard to credit. The archaeological record also indicates that the domestication of cereals unfolded over many centuries, perhaps millennia, rather than in a flash of insight. The 'revolution', in other words, is visible only from a great distance; seen up close, it dissolves into a long and uneven transition.",
+        "More awkward still for the narrative of progress is the evidence of human remains. Skeletons from many early farming communities show, on average, shorter stature, more dental decay and more signs of childhood malnutrition than those of the foragers who preceded them. Living at close quarters with one another and with domestic animals appears to have encouraged infectious disease, and farming often demanded more labour per calorie than foraging did. Some writers have even called the adoption of agriculture a catastrophe. That verdict is probably too sweeping, since farming could support far larger populations, but it has made one question impossible to dodge: if the early farmers got the worse side of the bargain, why did they not simply return to their old way of life?",
+        "One answer is that people were not choosing at all; they were being pushed. On this view, growing numbers, or the dwindling of large game at the end of the Ice Age, forced foragers to extract more food from the same territory. They turned to resources they had previously disdained, such as small seeds that were laborious to process, and eventually began to cultivate them. Farming, then, was a strategy of last resort. In some regions there is evidence of a widening diet before domestication, with more small animals, fish and wild grains being eaten, which fits this account well. Elsewhere, however, the earliest cultivation seems to have taken place in comparatively rich environments, and the communities concerned do not always appear to have been under strain. Necessity, it seems, was not invariably the mother of this particular invention.",
+        "Other explanations look to the climate. The glacial period was not only colder than the present but far more volatile, with swings that would have made investing effort in a particular plot of land a reckless gamble. The relative stability of the warmer Holocene that followed removed that obstacle. A more specific variant holds that a sharp return to cold, dry conditions near the end of the glacial period, which interrupted the general warming for more than a thousand years, pushed already settled communities in the Levant to cultivate cereals they had once gathered wild. The chronology here is disputed. In general, climate seems better at explaining when farming became possible than why anyone took it up: it opened the door without pushing anyone through it.",
+        "Social explanations shift attention from hunger to ambition. In relatively prosperous, settled societies, it is argued, aspiring leaders may have sought to accumulate surpluses to host feasts, cement alliances and win prestige, so that food was first produced for display rather than for subsistence. Some early domesticated plants, it has been suggested, were valued for brewing or as containers rather than as staple foods. Monumental stone enclosures in south-eastern Anatolia, apparently erected by people who still hunted and gathered, lend the argument some weight: large gatherings for ritual purposes would have required reliable supplies of food, and may thus have encouraged cultivation rather than followed from it. Critics reply that prestige leaves few direct traces, which makes such hypotheses difficult to test.",
+        "A final approach dispenses with motives altogether. Domestication, its proponents argue, was neither an invention nor a decision but the unintended outcome of a long relationship between people and certain plants. When foragers harvested wild cereals, for instance, they would inadvertently have favoured plants whose seeds remained attached to the stalk instead of scattering, since these were the easiest to gather and resow. Over generations such plants came to depend on human beings to disperse their seed, while human beings came to depend on them. Neither partner intended the arrangement. This account has the virtue of explaining why domestication was so gradual, but critics observe that it describes how the process unfolded rather than why people intensified their relationship with plants in the first place, and why only in some places.",
+        "Faced with these rivals, it is tempting to conclude that each is partly right. That conclusion is probably correct, but it can also be a way of avoiding difficult work, since many factors mattered in almost every historical change. The more demanding task is to specify which combinations operated where. A stable climate, for example, may have been a necessary background in every region where farming arose, while the immediate pressures, whether demographic, social or ecological, differed from region to region. There is an irony here: the independent emergence of farming in so many places, which once seemed to promise a universal explanation, may turn out to be the strongest evidence against one."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has eight paragraphs, A–H. Choose the correct heading for paragraphs B–G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+          "options": [
+            "i  Domestication as an unplanned partnership",
+            "ii  How a cold spell put an end to early cultivation",
+            "iii  A gradual process mistaken for a sudden breakthrough",
+            "iv  Farming as a reluctant answer to shortage",
+            "v  The health advantages of settled village life",
+            "vi  Conditions that allowed, but did not compel, cultivation",
+            "vii  Food produced for display and alliance",
+            "viii  Why foragers misunderstood the plants they gathered",
+            "ix  A puzzling decline in well-being"
+          ],
+          "questions": [
+            {
+              "prompt": "Paragraph B",
+              "answer": "iii  A gradual process mistaken for a sudden breakthrough",
+              "evidence": "the domestication of cereals unfolded over many centuries, perhaps millennia, rather than in a flash of insight",
+              "explanation": "The paragraph argues that the 'revolution' (= sudden breakthrough) was really a 'long and uneven transition' (= gradual process). Heading viii is a trap: the writer says the idea that foragers misunderstood plants is 'hard to credit', so the paragraph rejects it rather than explains it."
+            },
+            {
+              "prompt": "Paragraph C",
+              "answer": "ix  A puzzling decline in well-being",
+              "evidence": "if the early farmers got the worse side of the bargain, why did they not simply return to their old way of life?",
+              "explanation": "Shorter stature, decay, malnutrition and disease = a decline in well-being; the closing question ('why did they not simply return') is the puzzle. Heading v uses the paragraph's topic (health, settled life) but reverses its meaning: the evidence shows disadvantages, not advantages."
+            },
+            {
+              "prompt": "Paragraph D",
+              "answer": "iv  Farming as a reluctant answer to shortage",
+              "evidence": "Farming, then, was a strategy of last resort.",
+              "explanation": "'Reluctant answer' paraphrases 'strategy of last resort' and 'being pushed'; 'shortage' summarises growing numbers and dwindling game. The paragraph's final doubt about necessity is a qualification, not a new main idea."
+            },
+            {
+              "prompt": "Paragraph E",
+              "answer": "vi  Conditions that allowed, but did not compel, cultivation",
+              "evidence": "it opened the door without pushing anyone through it",
+              "explanation": "Climate explains 'when farming became possible' (= allowed) but not 'why anyone took it up' (= did not compel). Heading ii is a near miss: the cold spell is said to have pushed communities TO cultivate, not to have ended cultivation, and it is only one variant within the paragraph."
+            },
+            {
+              "prompt": "Paragraph F",
+              "answer": "vii  Food produced for display and alliance",
+              "evidence": "food was first produced for display rather than for subsistence",
+              "explanation": "'For display and alliance' paraphrases 'host feasts, cement alliances and win prestige' and 'for display'. The Anatolian enclosures and the critics' reply are supporting detail within this main idea."
+            },
+            {
+              "prompt": "Paragraph G",
+              "answer": "i  Domestication as an unplanned partnership",
+              "evidence": "Neither partner intended the arrangement.",
+              "explanation": "'Unplanned' = 'unintended outcome' / 'neither partner intended'; 'partnership' = the mutual dependence of people and plants ('came to depend on human beings ... came to depend on them')."
+            }
+          ]
+        },
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "questions": [
+            {
+              "prompt": "Early foragers were probably unaware that crops could be grown from seed.",
+              "answer": "No",
+              "evidence": "the notion that they were ignorant of how seeds become plants is hard to credit",
+              "explanation": "'Hard to credit' means 'difficult to believe', so the writer rejects the idea that foragers were ignorant (= unaware). The statement contradicts the writer's view."
+            },
+            {
+              "prompt": "Describing the shift to farming as a catastrophe overstates the case against it.",
+              "answer": "Yes",
+              "evidence": "That verdict is probably too sweeping, since farming could support far larger populations",
+              "explanation": "'Overstates the case' paraphrases 'too sweeping'. Note that the writer still accepts the health evidence; the writer only says the word 'catastrophe' goes too far."
+            },
+            {
+              "prompt": "Hypotheses based on prestige are more convincing than those based on population pressure.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The writer reports criticisms of both the population-pressure and the prestige hypotheses but never ranks them against each other. Do not infer a comparison the writer does not make."
+            },
+            {
+              "prompt": "The co-evolutionary account cannot explain why domestication took so long.",
+              "answer": "No",
+              "evidence": "This account has the virtue of explaining why domestication was so gradual",
+              "explanation": "'Took so long' = 'so gradual', and the writer says this is precisely what the account DOES explain. Its weakness, according to critics, is explaining WHY people intensified the relationship, which is a different point."
+            },
+            {
+              "prompt": "A stable climate may have been a precondition for farming wherever it developed.",
+              "answer": "Yes",
+              "evidence": "A stable climate, for example, may have been a necessary background in every region where farming arose",
+              "explanation": "'Precondition' = 'necessary background'; 'wherever it developed' = 'in every region where farming arose'. Both the statement and the passage are hedged with 'may have been', so they match."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "Compared with foraging, early farming often required more ______ for each calorie it provided.",
+              "accept": [
+                "labour",
+                "labor"
+              ],
+              "answer": "labour",
+              "evidence": "farming often demanded more labour per calorie than foraging did",
+              "explanation": "'Required ... for each calorie' paraphrases 'demanded ... per calorie'. The answer is 'labour', a noun that fits after 'more'."
+            },
+            {
+              "prompt": "Before plants were domesticated, people in some regions appear to have had a ______ diet, eating more small animals, fish and wild grains.",
+              "accept": [
+                "widening"
+              ],
+              "answer": "widening",
+              "evidence": "In some regions there is evidence of a widening diet before domestication",
+              "explanation": "'Before plants were domesticated' = 'before domestication'. A 'widening' diet is one that includes a broader range of foods, which the prompt illustrates with small animals, fish and wild grains."
+            },
+            {
+              "prompt": "Some early domesticated plants may have been prized for making drinks or for use as ______.",
+              "accept": [
+                "containers"
+              ],
+              "answer": "containers",
+              "evidence": "were valued for brewing or as containers rather than as staple foods",
+              "explanation": "'Prized' = 'valued'; 'making drinks' = 'brewing'. 'Staple foods' is wrong: the passage says these plants were valued rather than as staple foods."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3b-geoengineering-ethics",
+      "stage": 3,
+      "title": "Engineering the Sky: The Ethics of Climate Intervention",
+      "topic": "Environment and ethics",
+      "skill": "Writer's claims, summary completion with a word box and the writer's purpose",
+      "paragraphs": [
+        "Geoengineering, the deliberate large-scale manipulation of the climate system, is usually divided into two quite different enterprises. The first, carbon dioxide removal, seeks to draw the gas back out of the atmosphere, whether by planting forests, by accelerating the natural weathering of rocks or by machines that capture it directly from the air. The second, solar geoengineering, would leave greenhouse gases where they are and instead reflect a small fraction of incoming sunlight back into space. It is the second that provokes the fiercest ethical controversy, and with good reason: carbon removal treats the cause of warming, however slowly and expensively, whereas solar geoengineering treats a symptom.",
+        "The best-known proposal would imitate large volcanic eruptions. When a powerful eruption injects sulphur into the stratosphere, the resulting fine particles reflect sunlight, and global temperatures fall measurably for a year or two afterwards. Deliberately sustaining such a veil, using high-flying aircraft, could in principle offset a substantial part of the warming caused by greenhouse gases, and the direct costs are widely estimated to be small compared with those of rapidly cutting emissions. That cheapness is at once the idea's chief attraction and its chief danger. A measure that is expensive and slow tends to require broad cooperation; one that is cheap and fast could be undertaken by a small number of actors, or even by one.",
+        "The most familiar objection is the so-called moral hazard: the worry that the mere prospect of a technological fix will weaken the resolve to reduce emissions, much as insurance is sometimes said to encourage carelessness. The argument is plausible, but the evidence for it among the general public is thin, and the limited survey research on the question has produced mixed results; some studies have even found that learning about geoengineering makes people more concerned about climate change rather than less. The more credible danger lies elsewhere. It is not ordinary citizens who are most likely to seize on a promised fix but those with a commercial or political interest in delay, for whom the possibility of future intervention offers a convenient reason to postpone costly action today.",
+        "A second objection concerns what solar geoengineering would fail to do. Because it masks warming rather than removing its cause, carbon dioxide would continue to accumulate, and the oceans would go on absorbing it and becoming more acidic, with serious consequences for marine life. Worse, the masking would have to be maintained. If the injections were halted abruptly, whether through war, economic collapse or political upheaval, the warming they had suppressed could return within a few years rather than over decades, a scenario known as termination shock. A programme begun by one generation would therefore bind its successors to continue it, possibly for a century or more, raising questions of intergenerational fairness that few political institutions are designed to answer.",
+        "Then there is the question of who would gain and who would lose. Reducing sunlight does not simply reverse the effects of greenhouse gases; it alters the climate in different ways, and climate models suggest that it could change rainfall patterns, including the monsoons on which a large share of the world's population depends, although the models disagree about the details. The populations most exposed to such risks are often those that have contributed least to the problem. Yet the irony cuts both ways. These same populations also stand to suffer most from unchecked warming, so a blanket refusal even to consider intervention is not self-evidently the choice that best protects them.",
+        "Governance compounds every other difficulty. A world in which a single government, or conceivably a wealthy individual, could alter the global climate is a world in which someone must decide what temperature to aim for, and the ideal setting for one country may be harmful for its neighbour. No existing international agreement appears adequate to regulate such decisions, and the genuine consent of everyone affected, which ethicists often regard as the standard for imposing risk on others, is impossible to obtain when everyone on the planet is affected. The prospect of unilateral deployment, triggered perhaps by a devastating heatwave in a single powerful nation, is one that many analysts regard as more realistic than carefully negotiated global action.",
+        "Given all this, some argue that even research should be avoided. Their concern is that experiments create expertise, institutions and careers with a stake in continuation, so that a technology studied today becomes difficult to abandon tomorrow. Defenders of research respond that ignorance is not the same as safety: if a desperate government were to attempt deployment during a crisis, it would be far better to understand the risks in advance than to discover them in the process. Outdoor experiments have proved especially contentious, and at least one small-scale test has been called off following objections from indigenous and environmental organisations. Most research to date has therefore taken place inside computer models, which can reveal possibilities but cannot settle how the real atmosphere would respond.",
+        "Much of the confusion stems from the habit of describing solar geoengineering as 'Plan B', a phrase that implies an alternative to cutting emissions. It could never be that. At most, it might serve as a supplement, temporarily shaving the peak off warming while emissions are reduced and carbon is removed. On that understanding, carefully governed and transparent research seems defensible, provided it is never allowed to serve as a reason for delay. There is, however, something uncomfortable in this position. The strongest argument for studying solar geoengineering is the world's failure to do what would make it unnecessary, and a research programme justified by that failure should not be mistaken for a solution to it."
+      ],
+      "groups": [
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "questions": [
+            {
+              "prompt": "The low cost of solar geoengineering is wholly to its advantage.",
+              "answer": "No",
+              "evidence": "That cheapness is at once the idea's chief attraction and its chief danger.",
+              "explanation": "The writer calls cheapness both an 'attraction' and a 'danger', because a cheap measure 'could be undertaken by a small number of actors'. 'Wholly to its advantage' therefore contradicts the writer."
+            },
+            {
+              "prompt": "There is convincing evidence that members of the public lose interest in cutting emissions once they learn about geoengineering.",
+              "answer": "No",
+              "evidence": "the evidence for it among the general public is thin",
+              "explanation": "'Convincing evidence' is the opposite of 'thin' evidence, and some studies found the reverse effect. A No answer often hides behind a strong word such as 'convincing'."
+            },
+            {
+              "prompt": "Solar geoengineering would do nothing to stop the oceans from becoming more acidic.",
+              "answer": "Yes",
+              "evidence": "the oceans would go on absorbing it and becoming more acidic",
+              "explanation": "Because solar geoengineering 'masks warming rather than removing its cause', carbon dioxide keeps accumulating and the oceans 'would go on' becoming more acidic, which is what 'do nothing to stop' means."
+            },
+            {
+              "prompt": "The people most at risk from the side effects of solar geoengineering have often done the least to cause climate change.",
+              "answer": "Yes",
+              "evidence": "The populations most exposed to such risks are often those that have contributed least to the problem.",
+              "explanation": "'Most at risk' = 'most exposed to such risks'; 'done the least to cause climate change' = 'contributed least to the problem'. The hedge 'often' appears in both."
+            },
+            {
+              "prompt": "Wealthy private individuals have already tried to carry out solar geoengineering.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The writer only says a wealthy individual could 'conceivably' alter the climate, a hypothetical possibility. Nothing is said about whether anyone has actually tried, so this is Not Given, not Yes."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete the summary using the list of words below. Choose the correct word or phrase for each gap. There are more words than gaps.",
+          "options": [
+            "temperature",
+            "rainfall",
+            "consent",
+            "compensation",
+            "unilateral",
+            "collective",
+            "abandon",
+            "regulate",
+            "simulations",
+            "field trials"
+          ],
+          "questions": [
+            {
+              "prompt": "If one actor could change the climate, someone would have to choose the target ______ for the whole planet.",
+              "answer": "temperature",
+              "evidence": "someone must decide what temperature to aim for",
+              "explanation": "'Choose the target' paraphrases 'decide what ... to aim for'. 'Rainfall' is tempting because the passage mentions harm to neighbours, but the decision described is about temperature."
+            },
+            {
+              "prompt": "Ethicists often treat the ______ of all those affected as the standard for exposing people to risk, but this cannot be achieved on a global scale.",
+              "answer": "consent",
+              "evidence": "the genuine consent of everyone affected, which ethicists often regard as the standard for imposing risk on others",
+              "explanation": "'Exposing people to risk' = 'imposing risk on others'; 'cannot be achieved' = 'impossible to obtain'. 'Compensation' is never mentioned."
+            },
+            {
+              "prompt": "Many analysts consider ______ action by a single powerful state more likely than coordinated international efforts.",
+              "answer": "unilateral",
+              "evidence": "The prospect of unilateral deployment, triggered perhaps by a devastating heatwave in a single powerful nation",
+              "explanation": "'More likely' = 'more realistic'; 'coordinated international efforts' = 'carefully negotiated global action'. 'Collective' is the opposite of the idea."
+            },
+            {
+              "prompt": "Opponents of research fear that it will create vested interests, making the technology hard to ______ later.",
+              "answer": "abandon",
+              "evidence": "a technology studied today becomes difficult to abandon tomorrow",
+              "explanation": "'Vested interests' paraphrases 'expertise, institutions and careers with a stake in continuation'; 'hard to ... later' = 'difficult to ... tomorrow'. 'Regulate' appears in paragraph F but in a different context."
+            },
+            {
+              "prompt": "Because outdoor tests are contentious, most work so far has relied on ______, which cannot show exactly how the real atmosphere would behave.",
+              "answer": "simulations",
+              "evidence": "Most research to date has therefore taken place inside computer models",
+              "explanation": "'Simulations' is a paraphrase of 'computer models'. 'Field trials' is wrong: these are the outdoor experiments that have been contested and, in one case, called off."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "According to the writer, who is most likely to use the possibility of geoengineering as an excuse for inaction?",
+              "options": [
+                "members of the public who have read about it",
+                "researchers whose careers depend on it",
+                "groups that would benefit from postponing emission cuts",
+                "governments of the countries most exposed to warming"
+              ],
+              "answer": "groups that would benefit from postponing emission cuts",
+              "evidence": "those with a commercial or political interest in delay",
+              "explanation": "'Benefit from postponing' paraphrases 'interest in delay'. The public (A) is the group the moral-hazard argument usually blames, but the writer says this evidence is 'thin'."
+            },
+            {
+              "prompt": "What does the writer mean by saying that 'the irony cuts both ways'?",
+              "options": [
+                "Geoengineering would affect rich and poor countries to the same degree.",
+                "The people who could be harmed by intervention could also be harmed by rejecting it.",
+                "The countries that caused warming will also suffer most from its effects.",
+                "Climate models may overestimate the risks as often as they underestimate them."
+              ],
+              "answer": "The people who could be harmed by intervention could also be harmed by rejecting it.",
+              "evidence": "These same populations also stand to suffer most from unchecked warming",
+              "explanation": "Vulnerable populations face risks from solar geoengineering (altered rainfall) but would also 'suffer most from unchecked warming', so refusing intervention is not automatically safer for them. Option C misreads who suffers most."
+            },
+            {
+              "prompt": "What is the main argument made by those who defend research into solar geoengineering?",
+              "options": [
+                "It is better to understand the dangers before an emergency than during one.",
+                "It will eventually make cutting emissions unnecessary.",
+                "Outdoor experiments are safer than research using computers.",
+                "It provides valuable careers and institutions for scientists."
+              ],
+              "answer": "It is better to understand the dangers before an emergency than during one.",
+              "evidence": "it would be far better to understand the risks in advance than to discover them in the process",
+              "explanation": "'Before an emergency' = 'in advance'; 'during one' = 'in the process' of a desperate deployment in a crisis. Option D repeats the critics' concern about careers, not the defenders' argument."
+            },
+            {
+              "prompt": "What is the writer's main purpose in the passage?",
+              "options": [
+                "to argue that every form of geoengineering should be prohibited",
+                "to explain how particles in the stratosphere cool the planet",
+                "to show that carbon dioxide removal is more practical than solar geoengineering",
+                "to weigh the ethical objections to solar geoengineering and define the limited role that research might play"
+              ],
+              "answer": "to weigh the ethical objections to solar geoengineering and define the limited role that research might play",
+              "evidence": "carefully governed and transparent research seems defensible, provided it is never allowed to serve as a reason for delay",
+              "explanation": "The writer examines a series of objections (moral hazard, termination shock, justice, governance, research) and concludes that research is defensible only as a supplement. The writer does not call for a ban (A), and the science (B) and carbon removal (C) are only background."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3b-eyewitness-memory",
+      "stage": 3,
+      "title": "The Reconstructive Mind: Memory on the Witness Stand",
+      "topic": "Psychology and law",
+      "skill": "Matching information and identifying the writer's attitude",
+      "paragraphs": [
+        "Few pieces of evidence move a jury as powerfully as a witness who points across the courtroom and declares, without hesitation, that the defendant is the person they saw. The persuasive force of such testimony rests on a widely shared assumption about memory: that it works rather like a video recording, storing events as they happened so that they can later be replayed. Decades of psychological research have made this assumption very difficult to sustain. Yet the conclusion sometimes drawn from that research, that eyewitnesses are simply unreliable and their evidence close to worthless, is itself an oversimplification, and arguably an equally dangerous one.",
+        "The idea that remembering is an act of reconstruction rather than retrieval has a long history. In experiments conducted in the first half of the twentieth century, participants read an unfamiliar folk tale from another culture and then reproduced it from memory, sometimes repeatedly over long intervals. With each retelling the story tended to become shorter and more conventional: puzzling details were dropped, and elements that made little sense to the participants were rationalised to fit their own cultural expectations. The conclusion, refined by much later work, is that memory does not store complete records. It retains fragments and the general gist of an experience, and at the moment of recall it rebuilds the rest, filling the gaps with knowledge, expectation and inference.",
+        "If memory is rebuilt each time it is used, it can also be altered by what happens in between. In a well-known line of research, people watched film of a traffic accident and were then asked how fast the cars were going when they 'hit' or, alternatively, 'smashed into' each other. Those given the more dramatic verb not only estimated higher speeds but, when questioned later, were more likely to report having seen broken glass, although there had been none. Subsequent studies have shown that misleading details supplied after an event can be absorbed into a witness's account and reported with complete sincerity. Some researchers have gone further, persuading a minority of adult participants, through repeated suggestion, that they remembered entire childhood episodes which had never occurred.",
+        "The practical consequences became starkly visible when advances in DNA analysis allowed old convictions to be re-examined. In the United States in particular, a series of people convicted of serious crimes were later shown by such testing to be innocent, and mistaken eyewitness identification turned out to have played a part in a large proportion of those cases. What makes these errors so troubling is that the witnesses were, as far as anyone can tell, generally not lying. They were honestly reporting memories that felt entirely genuine to them, which is precisely why cross-examination, a procedure designed to expose deliberate deception, so often failed to reveal the problem.",
+        "Research has also identified conditions under which memory for faces is especially fragile. People are, on average, less accurate at recognising the faces of ethnic groups other than their own, a phenomenon known as the cross-race effect. When a weapon is visible, it tends to draw attention away from the perpetrator's face, so that witnesses may describe the knife or gun in detail but the person holding it only vaguely. Poor lighting, distance and brief exposure all take their toll. The influence of stress is more complicated than either common sense or courtroom rhetoric tends to allow: depending on its intensity and on which aspects of an event are being remembered, high arousal can sharpen some details while obscuring others, so it cannot be treated as uniformly harmful.",
+        "Perhaps the most significant shift in recent research concerns confidence. For many years, the prevailing view among psychologists was that a witness's confidence bore only a weak relationship to accuracy. A more nuanced picture has since emerged. Confidence expressed at the time of an initial identification, provided that the procedure was fair and not suggestive, appears to be a reasonably useful indicator of accuracy. The difficulty is that confidence is highly malleable. A witness who is told, even casually, that they have picked the suspect tends to become more certain, and by the time of a trial, months later, may sincerely express a certainty they did not feel at the outset. The confidence displayed in court, which juries find so compelling, is therefore the least informative kind.",
+        "These findings have prompted a range of procedural reforms. Many researchers recommend that line-ups be conducted by an officer who does not know which person is the suspect, so that no cues can be given, even unintentionally. Witnesses should be warned that the culprit may not be present, which reduces the pressure to choose someone, and their level of confidence should be recorded immediately, before any feedback can contaminate it. Other proposals have proved less straightforward. Presenting faces one at a time rather than all together was for some years widely favoured, because it seemed to reduce mistaken identifications; later analyses suggested that it may also reduce correct ones, and the balance of advantage remains disputed.",
+        "None of this means that memory is badly designed. A system that stored every experience in exhaustive detail would be cumbersome, and the same flexibility that allows memories to be distorted also allows people to extract general lessons from particular events and to imagine situations they have never encountered; remembering the past and imagining the future appear to draw on overlapping networks in the brain. The appropriate response, then, is neither blind trust nor blanket dismissal. Eyewitness memory is better understood as a form of trace evidence, like a fingerprint or a fibre: valuable when collected early and handled carefully, but easily contaminated by those who gather it. In many cases of wrongful conviction, the fault lay less with the witness than with the procedures."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+          "questions": [
+            {
+              "prompt": "In the folk-tale experiments, the story tended to grow more elaborate each time it was retold.",
+              "answer": "False",
+              "evidence": "With each retelling the story tended to become shorter and more conventional",
+              "explanation": "'More elaborate' is the opposite of 'shorter and more conventional', and 'puzzling details were dropped'. The repeated word 'retelling' makes the statement look familiar, but its meaning is reversed."
+            },
+            {
+              "prompt": "The wording of a question led some viewers to recall a detail that had not appeared in the film they watched.",
+              "answer": "True",
+              "evidence": "were more likely to report having seen broken glass, although there had been none",
+              "explanation": "'The wording of a question' = 'hit' versus 'smashed into'; 'a detail that had not appeared' = broken glass 'although there had been none'."
+            },
+            {
+              "prompt": "Most adults can be persuaded to remember childhood events that never took place.",
+              "answer": "False",
+              "evidence": "persuading a minority of adult participants, through repeated suggestion, that they remembered entire childhood episodes which had never occurred",
+              "explanation": "The passage says 'a minority', which contradicts 'most'. Quantity words (most, a minority, all, some) are a common source of False answers."
+            },
+            {
+              "prompt": "The cross-race effect becomes weaker in people who have regular contact with other ethnic groups.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The passage defines the cross-race effect but says nothing about whether contact with other groups changes it. Do not use outside knowledge: if the passage is silent, the answer is Not Given."
+            },
+            {
+              "prompt": "Even a casual remark made to a witness after an identification can affect how certain the witness feels.",
+              "answer": "True",
+              "evidence": "A witness who is told, even casually, that they have picked the suspect tends to become more certain",
+              "explanation": "'A casual remark' = being 'told, even casually'; 'affect how certain the witness feels' = 'tends to become more certain'."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "questions": [
+            {
+              "prompt": "a comparison between a witness's memory and physical material found at a crime scene",
+              "answer": "H",
+              "evidence": "Eyewitness memory is better understood as a form of trace evidence, like a fingerprint or a fibre",
+              "explanation": "'Physical material found at a crime scene' paraphrases 'trace evidence, like a fingerprint or a fibre'. Paragraph D mentions DNA, but only as a way of re-examining convictions, not as a comparison with memory."
+            },
+            {
+              "prompt": "an explanation of why a standard courtroom technique failed to uncover mistakes",
+              "answer": "D",
+              "evidence": "which is precisely why cross-examination, a procedure designed to expose deliberate deception, so often failed to reveal the problem",
+              "explanation": "'Standard courtroom technique' = 'cross-examination'; it failed because witnesses were sincere, and the technique is designed to catch lying, not honest error."
+            },
+            {
+              "prompt": "a reference to an object that diverts attention from a person's appearance",
+              "answer": "E",
+              "evidence": "When a weapon is visible, it tends to draw attention away from the perpetrator's face",
+              "explanation": "'Object' = 'weapon' (knife or gun); 'diverts attention from' = 'draw attention away from'; 'appearance' = 'face'."
+            },
+            {
+              "prompt": "a description of a recommended practice whose benefits have come to seem less clear",
+              "answer": "G",
+              "evidence": "later analyses suggested that it may also reduce correct ones, and the balance of advantage remains disputed",
+              "explanation": "Presenting faces one at a time was 'widely favoured' (= recommended), but its advantage is now 'disputed' (= less clear). The other reforms in G are presented as straightforward, which is why the question specifies benefits that have become uncertain."
+            },
+            {
+              "prompt": "a warning that a common reaction to research findings may be as harmful as the belief it replaced",
+              "answer": "A",
+              "evidence": "is itself an oversimplification, and arguably an equally dangerous one",
+              "explanation": "The 'common reaction' is concluding that eyewitnesses are 'close to worthless'; 'as harmful as' = 'equally dangerous'; the belief it replaced is the 'video recording' view. Paragraph H repeats the balanced position but does not describe it as a danger."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "What does the writer suggest about the confidence that witnesses show in court?",
+              "options": [
+                "It is a reliable sign that the identification procedure was fair.",
+                "It usually matches what the witness felt at the first identification.",
+                "It persuades juries but reveals little about accuracy.",
+                "It is often deliberately exaggerated by witnesses."
+              ],
+              "answer": "It persuades juries but reveals little about accuracy.",
+              "evidence": "The confidence displayed in court, which juries find so compelling, is therefore the least informative kind.",
+              "explanation": "'Persuades juries' = 'juries find so compelling'; 'reveals little about accuracy' = 'the least informative kind'. Option B is contradicted: by the trial a witness 'may sincerely express a certainty they did not feel at the outset'. Option A wrongly links courtroom confidence to a fair procedure; only confidence at a fair initial identification is described as useful."
+            },
+            {
+              "prompt": "Why does the writer mention the connection between remembering the past and imagining the future?",
+              "options": [
+                "to show that the features which make memory fallible also serve useful purposes",
+                "to argue that witnesses deliberately invent details they cannot recall",
+                "to suggest that imaginative people make more accurate witnesses",
+                "to explain why most wrongful convictions occurred"
+              ],
+              "answer": "to show that the features which make memory fallible also serve useful purposes",
+              "evidence": "the same flexibility that allows memories to be distorted also allows people to extract general lessons from particular events and to imagine situations they have never encountered",
+              "explanation": "The point supports the opening claim that 'memory is not badly designed': flexibility causes distortion but also enables learning and imagination. Nothing suggests that imagination improves witness accuracy (C) or explains wrongful convictions (D)."
+            },
+            {
+              "prompt": "Which of the following best describes the writer's attitude to eyewitness testimony?",
+              "options": [
+                "It is so unreliable that courts should stop relying on it.",
+                "It is generally trustworthy as long as the witness is confident.",
+                "It is less dependable than any form of physical evidence.",
+                "It deserves neither uncritical acceptance nor outright rejection, but careful collection."
+              ],
+              "answer": "It deserves neither uncritical acceptance nor outright rejection, but careful collection.",
+              "evidence": "The appropriate response, then, is neither blind trust nor blanket dismissal.",
+              "explanation": "'Uncritical acceptance' = 'blind trust'; 'outright rejection' = 'blanket dismissal'; 'careful collection' = 'collected early and handled carefully'. Option A is the 'oversimplification' the writer criticises in paragraph A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3b-open-source-economics",
+      "stage": 3,
+      "title": "Something for Nothing? The Economics of Open-Source Software",
+      "topic": "Technology and economics",
+      "skill": "Matching features and sentence endings; distinguishing the writer's view from reported views",
+      "paragraphs": [
+        "Economists are trained to be suspicious of free lunches. A good that is costly to produce, the standard reasoning goes, will be supplied only if its producers can expect to be paid for it. Open-source software appears to defy this logic. Programs whose source code anyone may read, modify and redistribute without charge now run a large share of the world's web servers, underpin the most widely used smartphone operating system and form part of the infrastructure of almost every major technology company. Much of this code was written, at least initially, by people who were not paid to write it. For a discipline built on the assumption of self-interest, this has long been something of an embarrassment.",
+        "It helps first to be clear about what is being given away. 'Free' in this context refers primarily to freedom rather than price: open-source licences grant users the right to study, change and share the code. They are not, however, an absence of rules. So-called copyleft licences require that any modified version distributed to others be released under the same terms, so that improvements cannot be enclosed in proprietary products. Permissive licences, by contrast, allow the code to be incorporated into commercial software with few conditions beyond acknowledging its origin. The movement thus rests on a legal architecture, built from copyright itself, that is considerably more deliberate than the image of carefree sharing suggests.",
+        "The earliest explanations emphasised intrinsic motivation. Programming, on this account, is a craft that many people find absorbing for its own sake, and contributing to an open project is no more puzzling than playing in an amateur orchestra or writing an encyclopedia entry for nothing. Surveys of contributors have frequently cited enjoyment and the satisfaction of solving difficult problems as important motives. Some economists were initially uncomfortable with such reasoning, though the discomfort arguably revealed more about the narrowness of their models than about the behaviour of programmers. The account has a clear limitation, however. It explains why people write interesting code, but is less convincing about why anyone would undertake the tedious work, such as writing documentation or fixing obscure faults, on which every successful project depends.",
+        "A second account treats contributions as a form of signalling. Because open-source code is public, it functions as a portfolio that prospective employers can inspect, and because other skilled programmers review it, it offers a more credible demonstration of ability than a qualification or a reference. This account makes a testable prediction: contributions should cluster in prominent projects, where they are most visible, and among programmers early in their careers, who have most to prove. Some evidence is consistent with this, but the theory struggles to explain the many contributors who work under pseudonyms, or who quietly maintain unglamorous components for years without any obvious benefit to their careers.",
+        "A third account starts from the observation that many contributors are themselves users who need a program to do something it does not yet do. Having built the feature for their own purposes, they face a choice between keeping it private and sharing it. Keeping it private is often the more expensive option: a privately modified version gradually drifts away from the main project, and every subsequent update must be adapted by hand. Sharing the change, by contrast, means that others will test it, fix its faults and maintain it alongside the rest of the code. On this view, giving work away is frequently not a sacrifice at all but the cheapest available course of action.",
+        "The fourth account concerns firms, which now employ a large and growing share of the people who contribute to major projects. Their reasons are strategic. A company that earns its money from hardware, cloud services or technical support benefits when the software that complements those products is free, because cheaper complements raise demand for what it actually sells. Open-source projects also allow firms to share the costs of basic infrastructure that none of them could justify building alone, so that companies which compete fiercely in their final products may cooperate on the foundations beneath them. Corporate involvement has brought money and stability to many projects, though some long-standing contributors worry that it has shifted priorities towards the needs of the largest sponsors.",
+        "None of these accounts, however, guarantees that the most important work gets done. Some components used by millions of systems turn out to be maintained by a handful of volunteers with little or no funding. This was dramatically exposed in the mid-2010s, when a serious security flaw was discovered in a widely used encryption library that, it emerged, had been looked after by a very small team on a modest budget; the episode prompted several large technology companies to fund critical projects. A different tension has arisen with large cloud providers, which can offer popular open-source programs to customers as paid services without contributing much in return. Some firms that built businesses around such programs have responded by moving to more restrictive licences, a step that critics argue abandons the principles on which the programs were built.",
+        "Seen in this light, the puzzle of why people give their work away was partly an artefact of an overly narrow model of motivation: most contributors receive something in return, whether pleasure, reputation, a working tool or a strategic advantage. The more serious economic problem lies elsewhere. Creating something new is rewarded with attention; maintaining it is largely invisible, and invisible work is chronically undersupplied. There is an irony in this. Open-source software has succeeded so completely that it has become infrastructure, and infrastructure is precisely the kind of good that markets have always struggled to provide. There is a reasonable case for funding it as such, though who should pay, and through what institutions, remains unsettled."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "Look at the following statements and the list of explanations for open-source contribution below. Match each statement with the correct explanation, A, B, C or D. You may use any letter more than once.",
+          "options": [
+            "A  the intrinsic-motivation account",
+            "B  the signalling account",
+            "C  the user-need account",
+            "D  the corporate-strategy account"
+          ],
+          "questions": [
+            {
+              "prompt": "It likens writing code for open projects to other unpaid leisure activities.",
+              "answer": "A  the intrinsic-motivation account",
+              "evidence": "no more puzzling than playing in an amateur orchestra or writing an encyclopedia entry for nothing",
+              "explanation": "'Other unpaid leisure activities' paraphrases the amateur orchestra and the encyclopedia entry written 'for nothing'."
+            },
+            {
+              "prompt": "It predicts that contributions will be concentrated where they attract the most attention.",
+              "answer": "B  the signalling account",
+              "evidence": "contributions should cluster in prominent projects, where they are most visible",
+              "explanation": "'Concentrated' = 'cluster'; 'attract the most attention' = 'most visible'. This is the 'testable prediction' of the signalling account."
+            },
+            {
+              "prompt": "It cannot easily account for contributors who do not use their real names.",
+              "answer": "B  the signalling account",
+              "evidence": "the theory struggles to explain the many contributors who work under pseudonyms",
+              "explanation": "'Do not use their real names' = 'work under pseudonyms'. If contributing is about building a reputation, anonymous work makes little sense. Be careful: the intrinsic-motivation account also has a weakness, but it concerns tedious tasks, not anonymity."
+            },
+            {
+              "prompt": "It suggests that sharing a modification may cost less than keeping it to oneself.",
+              "answer": "C  the user-need account",
+              "evidence": "giving work away is frequently not a sacrifice at all but the cheapest available course of action",
+              "explanation": "'Cost less' = 'the cheapest available course of action'; 'keeping it to oneself' = 'keeping it private', which the passage calls 'the more expensive option'."
+            },
+            {
+              "prompt": "It explains why commercial rivals might work together.",
+              "answer": "D  the corporate-strategy account",
+              "evidence": "companies which compete fiercely in their final products may cooperate on the foundations beneath them",
+              "explanation": "'Commercial rivals' = 'companies which compete fiercely'; 'work together' = 'cooperate'."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete each sentence with the correct ending from the list below. There are more endings than sentences.",
+          "options": [
+            "improvements to the code cannot be locked inside proprietary products.",
+            "the code can be built into commercial software with few conditions.",
+            "cheaper complementary products increase demand for what they sell.",
+            "large sponsors have taken control of most major projects.",
+            "cloud providers were profiting from their programs while contributing little.",
+            "volunteers had refused to maintain critical components."
+          ],
+          "questions": [
+            {
+              "prompt": "Copyleft licences are designed to ensure that",
+              "answer": "improvements to the code cannot be locked inside proprietary products.",
+              "evidence": "so that improvements cannot be enclosed in proprietary products",
+              "explanation": "'Locked inside' paraphrases 'enclosed in'. The ending about commercial software with few conditions describes permissive licences, the near-miss distractor."
+            },
+            {
+              "prompt": "Companies that sell hardware or technical support may pay staff to work on open-source software because",
+              "answer": "cheaper complementary products increase demand for what they sell.",
+              "evidence": "because cheaper complements raise demand for what it actually sells",
+              "explanation": "'Complementary products' = 'complements'; 'increase demand' = 'raise demand'. The ending about sponsors taking control exaggerates a worry that only 'some long-standing contributors' express."
+            },
+            {
+              "prompt": "Some firms switched to more restrictive licences because",
+              "answer": "cloud providers were profiting from their programs while contributing little.",
+              "evidence": "which can offer popular open-source programs to customers as paid services without contributing much in return",
+              "explanation": "'Profiting from' = 'offer ... as paid services'; 'contributing little' = 'without contributing much in return'. Volunteers never 'refused' to maintain components; they were simply too few and unfunded."
+            }
+          ]
+        },
+        {
+          "type": "ynng",
+          "instructions": "Do the following statements agree with the claims of the writer? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "questions": [
+            {
+              "prompt": "Economists who doubted explanations based on enjoyment were right to do so.",
+              "answer": "No",
+              "evidence": "the discomfort arguably revealed more about the narrowness of their models than about the behaviour of programmers",
+              "explanation": "The writer suggests the economists' discomfort exposed a weakness in their own models, so the writer does not think they were right. The hedge 'arguably' softens the claim but does not reverse it."
+            },
+            {
+              "prompt": "Paid employees now write more open-source code than volunteers do.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The passage says firms employ 'a large and growing share of the people who contribute', but gives no comparison of how much code paid employees and volunteers each write. 'Large and growing' is not the same as 'more than'."
+            },
+            {
+              "prompt": "Maintenance tends to be neglected partly because it attracts little recognition.",
+              "answer": "Yes",
+              "evidence": "Creating something new is rewarded with attention; maintaining it is largely invisible, and invisible work is chronically undersupplied.",
+              "explanation": "'Attracts little recognition' = 'largely invisible'; 'neglected' = 'chronically undersupplied'."
+            },
+            {
+              "prompt": "It is now clear who should pay for the upkeep of open-source infrastructure.",
+              "answer": "No",
+              "evidence": "though who should pay, and through what institutions, remains unsettled",
+              "explanation": "'Remains unsettled' directly contradicts 'it is now clear'. The writer supports funding in principle ('a reasonable case'), which may tempt you to answer Yes, but the question of who pays is open."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct answer A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "What point does the writer make about open-source licences in paragraph B?",
+              "options": [
+                "They are mainly concerned with the price of software.",
+                "They form a deliberately designed legal framework.",
+                "They prevent code from being used in any commercial product.",
+                "They were created as an alternative to copyright law."
+              ],
+              "answer": "They form a deliberately designed legal framework.",
+              "evidence": "The movement thus rests on a legal architecture, built from copyright itself, that is considerably more deliberate than the image of carefree sharing suggests.",
+              "explanation": "'Deliberately designed legal framework' paraphrases 'legal architecture ... considerably more deliberate'. Option C is true only of copyleft licences and false for permissive ones; option D contradicts 'built from copyright itself'."
+            },
+            {
+              "prompt": "What is the writer's view of the claim that giving away software is a puzzle?",
+              "options": [
+                "It shows that programmers are less self-interested than other workers.",
+                "It remains the most important unanswered question in the field.",
+                "It has been fully explained by the corporate-strategy account.",
+                "It largely reflects a limited understanding of what motivates people."
+              ],
+              "answer": "It largely reflects a limited understanding of what motivates people.",
+              "evidence": "the puzzle of why people give their work away was partly an artefact of an overly narrow model of motivation",
+              "explanation": "'A limited understanding of what motivates people' = 'an overly narrow model of motivation'; 'artefact' means it was created by the model rather than by reality. The writer says the real problem 'lies elsewhere' (maintenance), so B is wrong."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

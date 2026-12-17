@@ -1,0 +1,1828 @@
+{
+  "topics": [
+    {
+      "id": "culture",
+      "title": "Culture & Tradition",
+      "titleUz": "Madaniyat va an'analar",
+      "category": "task2",
+      "words": [
+        {
+          "word": "cultural heritage",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the traditions, languages, buildings and objects that a society inherits from earlier generations",
+          "uz": "madaniy meros",
+          "collocations": [
+            "preserve cultural heritage",
+            "a rich cultural heritage",
+            "protect our cultural heritage"
+          ],
+          "example": "Many governments fund museums and festivals in order to preserve their cultural heritage for future generations.",
+          "synonyms": [
+            "cultural legacy",
+            "heritage"
+          ]
+        },
+        {
+          "word": "custom",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a way of behaving or a practice that has been usual in a community for a long time",
+          "uz": "urf-odat, odat",
+          "collocations": [
+            "local customs",
+            "customs and traditions",
+            "an ancient custom"
+          ],
+          "example": "Visitors are often unaware of local customs and may unintentionally cause offence.",
+          "synonyms": [
+            "tradition",
+            "convention"
+          ]
+        },
+        {
+          "word": "preserve",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to keep something in its original state and protect it from harm or loss",
+          "uz": "saqlab qolmoq, asrab-avaylamoq",
+          "collocations": [
+            "preserve traditions",
+            "preserve historic buildings",
+            "efforts to preserve"
+          ],
+          "example": "Some argue that public money should be spent to preserve historic buildings rather than to build new ones.",
+          "synonyms": [
+            "safeguard",
+            "maintain"
+          ]
+        },
+        {
+          "word": "national identity",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the feeling of belonging to a nation and sharing its culture, history and values",
+          "uz": "milliy o'zlik, milliy o'ziga xoslik",
+          "collocations": [
+            "a strong sense of national identity",
+            "shape national identity",
+            "national identity and pride"
+          ],
+          "example": "Traditional music and dance play an important role in shaping national identity.",
+          "synonyms": [
+            "national character",
+            "sense of nationhood"
+          ]
+        },
+        {
+          "word": "globalisation",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the process by which economies and cultures around the world become more connected and similar",
+          "uz": "globallashuv",
+          "collocations": [
+            "the effects of globalisation",
+            "cultural globalisation",
+            "in an era of globalisation"
+          ],
+          "example": "In an era of globalisation, young people in very different countries often wear the same brands and watch the same films.",
+          "synonyms": [
+            "internationalisation",
+            "global integration"
+          ]
+        },
+        {
+          "word": "diverse",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "including many different types of people or things",
+          "uz": "xilma-xil, turli-tuman",
+          "collocations": [
+            "culturally diverse",
+            "a diverse society",
+            "ethnically diverse"
+          ],
+          "example": "Living in a culturally diverse city teaches children to respect people from different backgrounds.",
+          "synonyms": [
+            "varied",
+            "heterogeneous"
+          ]
+        },
+        {
+          "word": "indigenous",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "belonging to the people who originally lived in a place, before others arrived",
+          "uz": "mahalliy, tub (aholiga oid)",
+          "collocations": [
+            "indigenous peoples",
+            "indigenous languages",
+            "indigenous communities"
+          ],
+          "example": "Many indigenous languages are disappearing because children are no longer learning them at home.",
+          "synonyms": [
+            "native",
+            "aboriginal"
+          ]
+        },
+        {
+          "word": "multicultural",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "made up of or involving people from several different cultures",
+          "uz": "ko'p madaniyatli",
+          "collocations": [
+            "a multicultural society",
+            "an increasingly multicultural society",
+            "a multicultural environment"
+          ],
+          "example": "Britain has become an increasingly multicultural society over the past fifty years.",
+          "synonyms": [
+            "multi-ethnic",
+            "pluralistic"
+          ]
+        },
+        {
+          "word": "homogenisation",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the process of making different things become similar or the same",
+          "uz": "bir xillashuv, bir xil holga kelish",
+          "collocations": [
+            "cultural homogenisation",
+            "lead to the homogenisation of",
+            "the homogenisation of global culture"
+          ],
+          "example": "Critics claim that global media companies are driving the homogenisation of world culture.",
+          "synonyms": [
+            "standardisation",
+            "uniformity"
+          ]
+        },
+        {
+          "word": "assimilate",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to become part of a new society by adopting its language, customs and way of life",
+          "uz": "(yangi jamiyatga) singib ketmoq, moslashmoq",
+          "collocations": [
+            "assimilate into society",
+            "fully assimilated",
+            "pressure to assimilate"
+          ],
+          "example": "Immigrants who feel pressure to assimilate may gradually abandon their own language and customs.",
+          "synonyms": [
+            "integrate",
+            "adapt"
+          ]
+        },
+        {
+          "word": "revitalise",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to give new life and energy to something that has become weak",
+          "uz": "qayta jonlantirmoq, yangi hayot baxsh etmoq",
+          "collocations": [
+            "revitalise traditional crafts",
+            "revitalise local communities",
+            "efforts to revitalise"
+          ],
+          "example": "Government grants have helped to revitalise traditional crafts such as pottery and embroidery.",
+          "synonyms": [
+            "regenerate",
+            "rejuvenate"
+          ]
+        },
+        {
+          "word": "intangible",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "existing as an idea, practice or quality rather than as a physical object",
+          "uz": "nomoddiy, moddiy bo'lmagan",
+          "collocations": [
+            "intangible heritage",
+            "intangible cultural heritage",
+            "intangible benefits"
+          ],
+          "example": "Festivals, oral stories and traditional skills form part of a nation's intangible cultural heritage.",
+          "synonyms": [
+            "non-physical",
+            "abstract"
+          ]
+        },
+        {
+          "word": "cross-cultural",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "involving or comparing two or more different cultures",
+          "uz": "madaniyatlararo",
+          "collocations": [
+            "cross-cultural understanding",
+            "cross-cultural communication",
+            "cross-cultural awareness"
+          ],
+          "example": "Student exchange programmes promote cross-cultural understanding between young people.",
+          "synonyms": [
+            "intercultural",
+            "transcultural"
+          ]
+        },
+        {
+          "word": "dilute",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to make something weaker or less distinctive by mixing it with other elements",
+          "uz": "susaytirmoq, o'ziga xosligini kamaytirmoq",
+          "collocations": [
+            "dilute cultural identity",
+            "be diluted by",
+            "dilute local traditions"
+          ],
+          "example": "Some fear that the constant flow of foreign entertainment will dilute local traditions.",
+          "synonyms": [
+            "weaken",
+            "water down"
+          ]
+        },
+        {
+          "word": "time-honoured",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "respected and followed because it has existed for a very long time",
+          "uz": "azaliy, qadimdan e'zozlanib kelinayotgan",
+          "collocations": [
+            "time-honoured traditions",
+            "time-honoured customs",
+            "time-honoured practices"
+          ],
+          "example": "Time-honoured traditions such as family celebrations give people a sense of continuity.",
+          "synonyms": [
+            "long-established",
+            "age-old"
+          ]
+        },
+        {
+          "word": "cultural imperialism",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the spread of one powerful country's culture in a way that weakens or replaces other cultures",
+          "uz": "madaniy imperializm (kuchli davlat madaniyatining boshqalarga singdirilishi)",
+          "collocations": [
+            "a form of cultural imperialism",
+            "accusations of cultural imperialism",
+            "resist cultural imperialism"
+          ],
+          "example": "The global dominance of Hollywood is sometimes described as a form of cultural imperialism.",
+          "synonyms": [
+            "cultural domination",
+            "cultural hegemony"
+          ]
+        },
+        {
+          "word": "cosmopolitan",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "containing or open to people and ideas from many different countries",
+          "uz": "kosmopolit, turli madaniyatlarga ochiq",
+          "collocations": [
+            "a cosmopolitan city",
+            "a cosmopolitan outlook",
+            "increasingly cosmopolitan"
+          ],
+          "example": "Young people in major cities tend to have a more cosmopolitan outlook than their grandparents.",
+          "synonyms": [
+            "worldly",
+            "international"
+          ]
+        },
+        {
+          "word": "vestige",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a small part or trace of something that once existed but has now almost disappeared",
+          "uz": "qoldiq, iz (o'tmishdan qolgan)",
+          "collocations": [
+            "the last vestiges of",
+            "a vestige of the past",
+            "vestiges of tradition"
+          ],
+          "example": "In many rapidly modernising cities, the last vestiges of traditional village life are disappearing.",
+          "synonyms": [
+            "remnant",
+            "trace"
+          ]
+        },
+        {
+          "word": "custodian",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a person or group responsible for protecting and maintaining something valuable",
+          "uz": "qo'riqchi, saqlovchi, vasiy",
+          "collocations": [
+            "custodians of tradition",
+            "act as custodians of",
+            "custodians of cultural heritage"
+          ],
+          "example": "Elderly members of a community often act as custodians of traditional knowledge and stories.",
+          "synonyms": [
+            "guardian",
+            "keeper"
+          ]
+        },
+        {
+          "word": "parochial",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "concerned only with local matters and showing little interest in the wider world",
+          "uz": "tor doirada fikrlaydigan, mahalliychilik ruhidagi",
+          "collocations": [
+            "parochial attitudes",
+            "a parochial outlook",
+            "narrowly parochial"
+          ],
+          "example": "Travelling abroad can help young people overcome parochial attitudes towards other cultures.",
+          "synonyms": [
+            "insular",
+            "narrow-minded"
+          ]
+        },
+        {
+          "word": "cultural appropriation",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the use of elements of a minority culture by members of a dominant culture without understanding or respect",
+          "uz": "madaniy o'zlashtirish (boshqa madaniyat unsurlarini hurmatsiz olish)",
+          "collocations": [
+            "accused of cultural appropriation",
+            "the debate over cultural appropriation",
+            "a form of cultural appropriation"
+          ],
+          "example": "Fashion brands have been accused of cultural appropriation for copying traditional designs without crediting their origins.",
+          "synonyms": [
+            "cultural misappropriation",
+            "cultural borrowing"
+          ]
+        },
+        {
+          "word": "intergenerational transmission",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the passing of knowledge, values or skills from older generations to younger ones",
+          "uz": "avloddan avlodga o'tkazish",
+          "collocations": [
+            "the intergenerational transmission of knowledge",
+            "ensure intergenerational transmission",
+            "disrupt intergenerational transmission"
+          ],
+          "example": "Urban migration has disrupted the intergenerational transmission of traditional farming skills.",
+          "synonyms": [
+            "passing down",
+            "generational handover"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Family & Children",
+      "titleUz": "Oila va bolalar",
+      "category": "task2",
+      "words": [
+        {
+          "word": "upbringing",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the way a child is cared for and taught how to behave while growing up",
+          "uz": "tarbiya (bolalikda olingan)",
+          "collocations": [
+            "a strict upbringing",
+            "a stable upbringing",
+            "a child's upbringing"
+          ],
+          "example": "Parents play a far greater role in a child's upbringing than teachers do.",
+          "synonyms": [
+            "rearing",
+            "nurture"
+          ]
+        },
+        {
+          "word": "nuclear family",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a family consisting of two parents and their children only",
+          "uz": "kichik oila (faqat ota-ona va farzandlardan iborat)",
+          "collocations": [
+            "the traditional nuclear family",
+            "the decline of the nuclear family",
+            "nuclear family structure"
+          ],
+          "example": "In many Western countries, the nuclear family has replaced larger households with several generations.",
+          "synonyms": [
+            "immediate family",
+            "household"
+          ]
+        },
+        {
+          "word": "extended family",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a family that includes grandparents, aunts, uncles and cousins as well as parents and children",
+          "uz": "katta oila (bobo-buvi va qarindoshlar bilan birga)",
+          "collocations": [
+            "live with the extended family",
+            "extended family members",
+            "support from the extended family"
+          ],
+          "example": "In Uzbekistan, it is common for young couples to live with the extended family.",
+          "synonyms": [
+            "wider family",
+            "relatives"
+          ]
+        },
+        {
+          "word": "discipline",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the practice of teaching people to obey rules and behave well, sometimes using punishment",
+          "uz": "tartib-intizom",
+          "collocations": [
+            "parental discipline",
+            "maintain discipline",
+            "strict discipline"
+          ],
+          "example": "Some experts believe that a lack of parental discipline contributes to bad behaviour at school.",
+          "synonyms": [
+            "control",
+            "order"
+          ]
+        },
+        {
+          "word": "role model",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a person whose behaviour others admire and try to copy",
+          "uz": "ibrat namunasi, o'rnak",
+          "collocations": [
+            "a positive role model",
+            "act as role models",
+            "serve as a role model"
+          ],
+          "example": "Parents should act as role models by reading books and limiting their own screen time.",
+          "synonyms": [
+            "example",
+            "inspiration"
+          ]
+        },
+        {
+          "word": "childcare",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the care of young children, especially while their parents are at work",
+          "uz": "bolalarni parvarishlash (bog'cha, enaga xizmati)",
+          "collocations": [
+            "affordable childcare",
+            "childcare facilities",
+            "childcare costs"
+          ],
+          "example": "The high cost of childcare discourages many mothers from returning to work.",
+          "synonyms": [
+            "day care",
+            "nursery care"
+          ]
+        },
+        {
+          "word": "peer pressure",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the influence that people of the same age have on each other to behave in a certain way",
+          "uz": "tengdoshlar bosimi (ta'siri)",
+          "collocations": [
+            "succumb to peer pressure",
+            "resist peer pressure",
+            "negative peer pressure"
+          ],
+          "example": "Teenagers who lack parental guidance are more likely to succumb to peer pressure.",
+          "synonyms": [
+            "social pressure",
+            "conformity"
+          ]
+        },
+        {
+          "word": "generation gap",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the differences in attitudes and values between older and younger people",
+          "uz": "avlodlar o'rtasidagi tafovut",
+          "collocations": [
+            "bridge the generation gap",
+            "a widening generation gap",
+            "the generation gap between parents and children"
+          ],
+          "example": "Rapid technological change has widened the generation gap between parents and their children.",
+          "synonyms": [
+            "generational divide",
+            "age gap"
+          ]
+        },
+        {
+          "word": "nurture",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to care for and support the growth and development of someone or something",
+          "uz": "parvarishlamoq, voyaga yetkazmoq, rivojlantirmoq",
+          "collocations": [
+            "nurture a child's talents",
+            "a nurturing environment",
+            "nurture creativity"
+          ],
+          "example": "Children who grow up in a nurturing environment usually develop greater self-confidence.",
+          "synonyms": [
+            "foster",
+            "cultivate"
+          ]
+        },
+        {
+          "word": "formative years",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the period of childhood when a person's character and attitudes develop",
+          "uz": "shakllanish yillari (bolalik va o'smirlik)",
+          "collocations": [
+            "during their formative years",
+            "in a child's formative years",
+            "the formative years of life"
+          ],
+          "example": "The values that children absorb during their formative years tend to stay with them for life.",
+          "synonyms": [
+            "early years",
+            "childhood"
+          ]
+        },
+        {
+          "word": "instil",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to gradually make someone have a particular feeling, belief or habit",
+          "uz": "singdirmoq",
+          "collocations": [
+            "instil discipline",
+            "instil values in children",
+            "instil a sense of responsibility"
+          ],
+          "example": "Giving children household chores can instil a sense of responsibility from an early age.",
+          "synonyms": [
+            "impart",
+            "implant"
+          ]
+        },
+        {
+          "word": "single-parent household",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a home in which children are raised by only one parent",
+          "uz": "to'liq bo'lmagan oila (farzandlar yolg'iz ota yoki ona bilan yashaydigan)",
+          "collocations": [
+            "grow up in a single-parent household",
+            "children from single-parent households",
+            "the rise in single-parent households"
+          ],
+          "example": "Rising divorce rates have led to a sharp increase in the number of single-parent households.",
+          "synonyms": [
+            "single-parent family",
+            "lone-parent family"
+          ]
+        },
+        {
+          "word": "overprotective",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "too eager to protect someone, especially a child, from danger or difficulty",
+          "uz": "haddan tashqari ehtiyotkor (bolani ortiqcha himoya qiladigan)",
+          "collocations": [
+            "overprotective parents",
+            "overprotective parenting",
+            "an overprotective upbringing"
+          ],
+          "example": "Overprotective parents may prevent their children from learning how to cope with failure.",
+          "synonyms": [
+            "overcautious",
+            "possessive"
+          ]
+        },
+        {
+          "word": "permissive",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "allowing a lot of freedom and setting few rules or limits",
+          "uz": "erkinlikka keng yo'l qo'yuvchi, haddan tashqari yumshoq",
+          "collocations": [
+            "permissive parenting",
+            "a permissive approach",
+            "overly permissive"
+          ],
+          "example": "Permissive parenting may leave children without the boundaries they need to develop self-control.",
+          "synonyms": [
+            "lenient",
+            "indulgent"
+          ]
+        },
+        {
+          "word": "dysfunctional",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "not working in a normal or healthy way, especially in relationships",
+          "uz": "nosog'lom, buzuq (munosabatlari izdan chiqqan)",
+          "collocations": [
+            "dysfunctional families",
+            "a dysfunctional home",
+            "dysfunctional relationships"
+          ],
+          "example": "Children from dysfunctional families often struggle to form stable relationships as adults.",
+          "synonyms": [
+            "troubled",
+            "unhealthy"
+          ]
+        },
+        {
+          "word": "juvenile delinquency",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "crime and antisocial behaviour committed by young people",
+          "uz": "voyaga yetmaganlar jinoyatchiligi",
+          "collocations": [
+            "a rise in juvenile delinquency",
+            "reduce juvenile delinquency",
+            "the causes of juvenile delinquency"
+          ],
+          "example": "A lack of supervision at home is often cited as one of the main causes of juvenile delinquency.",
+          "synonyms": [
+            "youth crime",
+            "juvenile crime"
+          ]
+        },
+        {
+          "word": "filial duty",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the responsibility that children have to respect and look after their parents",
+          "uz": "farzandlik burchi",
+          "collocations": [
+            "a sense of filial duty",
+            "filial duty towards elderly parents",
+            "traditional notions of filial duty"
+          ],
+          "example": "In many Asian cultures, a strong sense of filial duty means that adult children care for their elderly parents at home.",
+          "synonyms": [
+            "filial piety",
+            "filial obligation"
+          ]
+        },
+        {
+          "word": "latchkey children",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "children who spend time alone at home after school because their parents are at work",
+          "uz": "maktabdan so'ng uyda yolg'iz qoladigan bolalar (ota-onasi ishdaligi sababli)",
+          "collocations": [
+            "a generation of latchkey children",
+            "the number of latchkey children",
+            "latchkey children who return to empty homes"
+          ],
+          "example": "The growth of dual-income households has produced a generation of latchkey children.",
+          "synonyms": [
+            "unsupervised children",
+            "home-alone children"
+          ]
+        },
+        {
+          "word": "surrogate",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "taking the place of someone, especially a parent, and performing their role",
+          "uz": "o'rinbosar, o'rnini bosuvchi",
+          "collocations": [
+            "surrogate parents",
+            "a surrogate parent figure",
+            "a surrogate family"
+          ],
+          "example": "When both parents work long hours, grandparents frequently act as surrogate parents.",
+          "synonyms": [
+            "substitute",
+            "stand-in"
+          ]
+        },
+        {
+          "word": "familial",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to a family or its members",
+          "uz": "oilaviy, oilaga oid",
+          "collocations": [
+            "familial bonds",
+            "familial obligations",
+            "familial ties"
+          ],
+          "example": "Migration for work can weaken familial bonds, as relatives see each other only once or twice a year.",
+          "synonyms": [
+            "family",
+            "domestic"
+          ]
+        },
+        {
+          "word": "socialisation",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the process by which children learn the behaviour, values and norms of their society",
+          "uz": "ijtimoiylashuv (jamiyat me'yorlarini o'zlashtirish)",
+          "collocations": [
+            "primary socialisation",
+            "the socialisation of children",
+            "early socialisation"
+          ],
+          "example": "The family remains the most important agent in the early socialisation of children.",
+          "synonyms": [
+            "acculturation",
+            "social development"
+          ]
+        },
+        {
+          "word": "helicopter parenting",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a style of parenting in which parents control and watch over their children's lives too closely",
+          "uz": "vertolyot tarbiyasi (bolani haddan ortiq nazorat qilish)",
+          "collocations": [
+            "the rise of helicopter parenting",
+            "the effects of helicopter parenting",
+            "a culture of helicopter parenting"
+          ],
+          "example": "Critics argue that helicopter parenting deprives young people of the chance to develop independence.",
+          "synonyms": [
+            "overparenting",
+            "hyper-parenting"
+          ]
+        },
+        {
+          "word": "abdicate",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to fail or refuse to accept a responsibility that is yours",
+          "uz": "(mas'uliyatdan) voz kechmoq, bo'yin tovlamoq",
+          "collocations": [
+            "abdicate responsibility",
+            "abdicate their parental responsibilities",
+            "abdicate responsibility for"
+          ],
+          "example": "Parents should not abdicate responsibility for their children's moral education to schools.",
+          "synonyms": [
+            "relinquish",
+            "renounce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tourism",
+      "title": "Tourism & Travel",
+      "titleUz": "Turizm va sayohat",
+      "category": "task2",
+      "words": [
+        {
+          "word": "tourist destination",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a place that many people visit for holidays or sightseeing",
+          "uz": "sayyohlik manzili",
+          "collocations": [
+            "a popular tourist destination",
+            "a major tourist destination",
+            "become a tourist destination"
+          ],
+          "example": "Samarkand has become a popular tourist destination thanks to its historic architecture.",
+          "synonyms": [
+            "holiday destination",
+            "resort"
+          ]
+        },
+        {
+          "word": "mass tourism",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the movement of very large numbers of people on holiday to the same places",
+          "uz": "ommaviy turizm",
+          "collocations": [
+            "the rise of mass tourism",
+            "the negative effects of mass tourism",
+            "the impact of mass tourism"
+          ],
+          "example": "The rise of mass tourism has brought both economic benefits and environmental damage to coastal areas.",
+          "synonyms": [
+            "large-scale tourism",
+            "package tourism"
+          ]
+        },
+        {
+          "word": "revenue",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "money that a government, business or region receives from its activities",
+          "uz": "daromad, tushum",
+          "collocations": [
+            "tourism revenue",
+            "generate revenue",
+            "a major source of revenue"
+          ],
+          "example": "For many small island nations, tourism is a major source of revenue.",
+          "synonyms": [
+            "income",
+            "earnings"
+          ]
+        },
+        {
+          "word": "overcrowding",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the situation when too many people are in one place",
+          "uz": "odam gavjumligi, haddan tashqari tirbandlik",
+          "collocations": [
+            "overcrowding at tourist sites",
+            "reduce overcrowding",
+            "severe overcrowding"
+          ],
+          "example": "Some cities have introduced entry fees to reduce overcrowding in their historic centres.",
+          "synonyms": [
+            "congestion",
+            "crowding"
+          ]
+        },
+        {
+          "word": "ecotourism",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "travel to natural areas that aims to protect the environment and benefit local people",
+          "uz": "ekoturizm (tabiatni asrashga yo'naltirilgan turizm)",
+          "collocations": [
+            "promote ecotourism",
+            "ecotourism projects",
+            "the growth of ecotourism"
+          ],
+          "example": "Well-managed ecotourism projects can fund wildlife conservation and create jobs for local communities.",
+          "synonyms": [
+            "green tourism",
+            "nature tourism"
+          ]
+        },
+        {
+          "word": "hospitality",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "the business of providing food, drink and accommodation to visitors",
+          "uz": "mehmondo'stlik sohasi (mehmonxona va restoran xizmati)",
+          "collocations": [
+            "the hospitality industry",
+            "the hospitality sector",
+            "jobs in hospitality"
+          ],
+          "example": "Tourism creates thousands of jobs in the hospitality industry, from hotel staff to restaurant workers.",
+          "synonyms": [
+            "catering",
+            "accommodation services"
+          ]
+        },
+        {
+          "word": "broaden",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to increase the range of a person's knowledge, experience or understanding",
+          "uz": "kengaytirmoq (dunyoqarashni)",
+          "collocations": [
+            "broaden their horizons",
+            "broaden the mind",
+            "broaden understanding"
+          ],
+          "example": "Travelling to other countries allows young people to broaden their horizons.",
+          "synonyms": [
+            "expand",
+            "widen"
+          ]
+        },
+        {
+          "word": "influx",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "the arrival of a large number of people or things at the same time",
+          "uz": "ko'plab kirib kelish, oqim",
+          "collocations": [
+            "an influx of tourists",
+            "a sudden influx",
+            "a massive influx of visitors"
+          ],
+          "example": "A massive influx of visitors in summer can overwhelm the water supply of small coastal towns.",
+          "synonyms": [
+            "inflow",
+            "flood"
+          ]
+        },
+        {
+          "word": "seasonal",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "happening or needed only during a particular time of the year",
+          "uz": "mavsumiy",
+          "collocations": [
+            "seasonal employment",
+            "seasonal work",
+            "highly seasonal"
+          ],
+          "example": "Because tourism is highly seasonal, many local workers are unemployed for half of the year.",
+          "synonyms": [
+            "periodic",
+            "temporary"
+          ]
+        },
+        {
+          "word": "authentic",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "real and genuine rather than artificial or copied",
+          "uz": "haqiqiy, asl, soxta bo'lmagan",
+          "collocations": [
+            "an authentic experience",
+            "authentic local culture",
+            "authentic cuisine"
+          ],
+          "example": "Many travellers now seek an authentic experience rather than a standard package holiday.",
+          "synonyms": [
+            "genuine",
+            "original"
+          ]
+        },
+        {
+          "word": "foreign exchange",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "money in the currency of other countries, earned through trade or tourism",
+          "uz": "xorijiy valyuta",
+          "collocations": [
+            "earn foreign exchange",
+            "a source of foreign exchange",
+            "foreign exchange earnings"
+          ],
+          "example": "International tourism is a vital source of foreign exchange for many developing economies.",
+          "synonyms": [
+            "foreign currency",
+            "hard currency"
+          ]
+        },
+        {
+          "word": "strain",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "pressure or heavy demand that makes something difficult to function properly",
+          "uz": "zo'riqish, ortiqcha yuklama (bosim)",
+          "collocations": [
+            "put a strain on",
+            "a strain on local resources",
+            "place considerable strain on"
+          ],
+          "example": "Large numbers of tourists place considerable strain on local water and waste systems.",
+          "synonyms": [
+            "pressure",
+            "burden"
+          ]
+        },
+        {
+          "word": "World Heritage Site",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a place officially recognised by UNESCO as having special cultural or natural importance",
+          "uz": "Jahon merosi obyekti (YuNESKO ro'yxatidagi)",
+          "collocations": [
+            "a UNESCO World Heritage Site",
+            "designated as a World Heritage Site",
+            "protect World Heritage Sites"
+          ],
+          "example": "Once a city is designated as a World Heritage Site, visitor numbers often rise dramatically.",
+          "synonyms": [
+            "heritage site",
+            "protected site"
+          ]
+        },
+        {
+          "word": "commercialise",
+          "pos": "verb",
+          "stage": 2,
+          "definition": "to change something so that its main purpose is to make money",
+          "uz": "tijoratlashtirmoq, pul ishlash vositasiga aylantirmoq",
+          "collocations": [
+            "heavily commercialised",
+            "commercialise traditional festivals",
+            "become commercialised"
+          ],
+          "example": "Many traditional festivals have become heavily commercialised to attract foreign tourists.",
+          "synonyms": [
+            "monetise",
+            "market"
+          ]
+        },
+        {
+          "word": "overtourism",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a situation in which too many tourists visit a place, damaging it and the lives of residents",
+          "uz": "haddan ziyod turizm (sayyohlar sonining me'yoridan oshishi)",
+          "collocations": [
+            "the problem of overtourism",
+            "tackle overtourism",
+            "cities suffering from overtourism"
+          ],
+          "example": "Venice and Barcelona are often cited as cities suffering from overtourism.",
+          "synonyms": [
+            "tourist overcrowding",
+            "excessive tourism"
+          ]
+        },
+        {
+          "word": "carrying capacity",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the maximum number of visitors a place can receive without being damaged",
+          "uz": "sig'im chegarasi (hudud zarar ko'rmay qabul qila oladigan eng ko'p tashrif)",
+          "collocations": [
+            "exceed the carrying capacity",
+            "the carrying capacity of",
+            "carrying capacity limits"
+          ],
+          "example": "When visitor numbers exceed the carrying capacity of a national park, its ecosystems begin to deteriorate.",
+          "synonyms": [
+            "capacity limit",
+            "threshold"
+          ]
+        },
+        {
+          "word": "economic leakage",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the loss of tourism income from a country when profits go to foreign companies",
+          "uz": "iqtisodiy sizib chiqish (turizm daromadining xorijga chiqib ketishi)",
+          "collocations": [
+            "high levels of economic leakage",
+            "reduce economic leakage",
+            "economic leakage from tourism"
+          ],
+          "example": "Foreign-owned resorts cause high levels of economic leakage, so local people gain little from tourism.",
+          "synonyms": [
+            "revenue leakage",
+            "capital outflow"
+          ]
+        },
+        {
+          "word": "symbiotic",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "describing a relationship in which both sides benefit from each other",
+          "uz": "o'zaro manfaatli, bir-birini to'ldiruvchi",
+          "collocations": [
+            "a symbiotic relationship",
+            "a symbiotic partnership",
+            "a symbiotic link between"
+          ],
+          "example": "Ideally, tourism and conservation should enjoy a symbiotic relationship, with visitor fees funding environmental protection.",
+          "synonyms": [
+            "mutually beneficial",
+            "interdependent"
+          ]
+        },
+        {
+          "word": "transient",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "lasting or staying only for a short time",
+          "uz": "vaqtinchalik, o'tkinchi",
+          "collocations": [
+            "a transient population",
+            "transient visitors",
+            "transient benefits"
+          ],
+          "example": "The economic benefits of hosting a major event can prove transient once the visitors have left.",
+          "synonyms": [
+            "temporary",
+            "short-lived"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food & Agriculture",
+      "titleUz": "Oziq-ovqat va qishloq xo'jaligi",
+      "category": "task2",
+      "words": [
+        {
+          "word": "processed food",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "food that has been changed industrially, often with added salt, sugar or preservatives",
+          "uz": "qayta ishlangan oziq-ovqat (sanoat usulida tayyorlangan)",
+          "collocations": [
+            "highly processed food",
+            "the consumption of processed food",
+            "rely on processed food"
+          ],
+          "example": "Busy families increasingly rely on processed food instead of cooking fresh meals.",
+          "synonyms": [
+            "convenience food",
+            "packaged food"
+          ]
+        },
+        {
+          "word": "food security",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "a situation in which all people have reliable access to enough safe and nutritious food",
+          "uz": "oziq-ovqat xavfsizligi (yetarli oziq-ovqat bilan ta'minlanganlik)",
+          "collocations": [
+            "ensure food security",
+            "global food security",
+            "threaten food security"
+          ],
+          "example": "Climate change and droughts threaten food security in many parts of Africa and Asia.",
+          "synonyms": [
+            "food supply",
+            "food availability"
+          ]
+        },
+        {
+          "word": "crop yield",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the amount of crops produced from a particular area of land",
+          "uz": "hosildorlik",
+          "collocations": [
+            "increase crop yields",
+            "higher crop yields",
+            "crop yields per hectare"
+          ],
+          "example": "Modern irrigation and better seeds have helped farmers increase crop yields significantly.",
+          "synonyms": [
+            "harvest",
+            "agricultural output"
+          ]
+        },
+        {
+          "word": "organic",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "produced without artificial chemicals such as fertilisers and pesticides",
+          "uz": "organik (kimyoviy vositalarsiz yetishtirilgan)",
+          "collocations": [
+            "organic farming",
+            "organic produce",
+            "organic food"
+          ],
+          "example": "Although organic produce is healthier, it is often too expensive for low-income families.",
+          "synonyms": [
+            "chemical-free",
+            "natural"
+          ]
+        },
+        {
+          "word": "pesticide",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "a chemical used to kill insects and other pests that damage crops",
+          "uz": "pestitsid (zararkunandalarga qarshi kimyoviy vosita)",
+          "collocations": [
+            "the use of pesticides",
+            "chemical pesticides",
+            "pesticide residues"
+          ],
+          "example": "The heavy use of pesticides can contaminate rivers and harm wildlife.",
+          "synonyms": [
+            "insecticide",
+            "agrochemical"
+          ]
+        },
+        {
+          "word": "livestock",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "animals such as cows, sheep and chickens kept on a farm",
+          "uz": "chorva mollari, chorva",
+          "collocations": [
+            "livestock farming",
+            "raise livestock",
+            "livestock production"
+          ],
+          "example": "Livestock farming is responsible for a significant share of global greenhouse gas emissions.",
+          "synonyms": [
+            "farm animals",
+            "cattle"
+          ]
+        },
+        {
+          "word": "malnutrition",
+          "pos": "noun",
+          "stage": 1,
+          "definition": "poor health caused by not eating enough food or the right kinds of food",
+          "uz": "to'yib ovqatlanmaslik, noto'g'ri ovqatlanish",
+          "collocations": [
+            "suffer from malnutrition",
+            "child malnutrition",
+            "widespread malnutrition"
+          ],
+          "example": "Millions of children in developing countries still suffer from malnutrition.",
+          "synonyms": [
+            "undernourishment",
+            "undernutrition"
+          ]
+        },
+        {
+          "word": "food waste",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "food that is thrown away instead of being eaten",
+          "uz": "oziq-ovqat isrofi, chiqindiga tashlangan ovqat",
+          "collocations": [
+            "reduce food waste",
+            "household food waste",
+            "tackle food waste"
+          ],
+          "example": "Supermarkets could reduce food waste by donating unsold products to charities.",
+          "synonyms": [
+            "food loss",
+            "wasted food"
+          ]
+        },
+        {
+          "word": "intensive farming",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a method of farming that uses large amounts of chemicals, machinery and animals to produce as much as possible",
+          "uz": "intensiv dehqonchilik (maksimal hosil uchun kimyo va texnikadan keng foydalanish)",
+          "collocations": [
+            "intensive farming methods",
+            "the effects of intensive farming",
+            "intensive farming practices"
+          ],
+          "example": "Intensive farming methods have increased food production but damaged soil quality.",
+          "synonyms": [
+            "factory farming",
+            "industrial agriculture"
+          ]
+        },
+        {
+          "word": "genetically modified",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "having genes that have been changed by scientists to produce desired features",
+          "uz": "genetik modifikatsiyalangan (GMO)",
+          "collocations": [
+            "genetically modified crops",
+            "genetically modified food",
+            "genetically modified organisms"
+          ],
+          "example": "Supporters argue that genetically modified crops could help feed the world's growing population.",
+          "synonyms": [
+            "GM",
+            "bioengineered"
+          ]
+        },
+        {
+          "word": "self-sufficient",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "able to produce everything you need without help from others",
+          "uz": "o'zini o'zi ta'minlaydigan",
+          "collocations": [
+            "self-sufficient in food",
+            "become self-sufficient",
+            "largely self-sufficient"
+          ],
+          "example": "Few countries are completely self-sufficient in food, so most depend on imports.",
+          "synonyms": [
+            "self-reliant",
+            "independent"
+          ]
+        },
+        {
+          "word": "subsidy",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "money given by a government to reduce costs or support an industry",
+          "uz": "subsidiya (davlat moliyaviy ko'magi)",
+          "collocations": [
+            "agricultural subsidies",
+            "government subsidies",
+            "farm subsidies"
+          ],
+          "example": "Generous agricultural subsidies in rich countries make it difficult for farmers in poorer nations to compete.",
+          "synonyms": [
+            "grant",
+            "financial support"
+          ]
+        },
+        {
+          "word": "arable",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "used or suitable for growing crops",
+          "uz": "ekin ekishga yaroqli (yer)",
+          "collocations": [
+            "arable land",
+            "arable farming",
+            "a shortage of arable land"
+          ],
+          "example": "As cities expand, the amount of arable land available for food production is shrinking.",
+          "synonyms": [
+            "cultivable",
+            "farmable"
+          ]
+        },
+        {
+          "word": "food miles",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the distance that food travels from where it is produced to where it is eaten",
+          "uz": "oziq-ovqat masofasi (mahsulotning dalada iste'molchigacha bosib o'tgan yo'li)",
+          "collocations": [
+            "reduce food miles",
+            "high food miles",
+            "the concept of food miles"
+          ],
+          "example": "Buying from local markets is one simple way for consumers to reduce food miles.",
+          "synonyms": [
+            "transport distance",
+            "food transport"
+          ]
+        },
+        {
+          "word": "staple",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a basic food that forms the main part of people's diet",
+          "uz": "asosiy oziq-ovqat mahsuloti",
+          "collocations": [
+            "staple crops",
+            "a dietary staple",
+            "staple foods such as rice"
+          ],
+          "example": "Rising prices of staple foods such as rice and wheat hit the poorest households hardest.",
+          "synonyms": [
+            "basic food",
+            "mainstay"
+          ]
+        },
+        {
+          "word": "locally sourced",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "produced or obtained in the area where it is sold or used",
+          "uz": "mahalliy yetishtirilgan, mahalliy manbadan olingan",
+          "collocations": [
+            "locally sourced produce",
+            "locally sourced ingredients",
+            "locally sourced food"
+          ],
+          "example": "Restaurants that use locally sourced ingredients support nearby farmers and cut transport emissions.",
+          "synonyms": [
+            "home-grown",
+            "local"
+          ]
+        },
+        {
+          "word": "monoculture",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "the practice of growing only one type of crop on a large area of land",
+          "uz": "monokultura (bitta ekinni doimiy yetishtirish)",
+          "collocations": [
+            "large-scale monoculture",
+            "monoculture farming",
+            "the dangers of monoculture"
+          ],
+          "example": "Large-scale monoculture leaves crops highly vulnerable to a single disease or pest.",
+          "synonyms": [
+            "single-crop farming",
+            "mono-cropping"
+          ]
+        },
+        {
+          "word": "agribusiness",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "farming and food production run as a large industry by powerful companies",
+          "uz": "agrobiznes (yirik qishloq xo'jaligi korporatsiyalari)",
+          "collocations": [
+            "large agribusinesses",
+            "agribusiness corporations",
+            "the power of agribusiness"
+          ],
+          "example": "Small farmers often struggle to compete with large agribusinesses that control prices and supply chains.",
+          "synonyms": [
+            "industrial agriculture",
+            "agro-industry"
+          ]
+        },
+        {
+          "word": "smallholder",
+          "pos": "noun",
+          "stage": 3,
+          "definition": "a farmer who owns or rents a small piece of land",
+          "uz": "kichik fermer (kichik yer egasi)",
+          "collocations": [
+            "smallholder farmers",
+            "smallholder agriculture",
+            "support smallholders"
+          ],
+          "example": "Smallholder farmers produce a large proportion of the food consumed in developing countries.",
+          "synonyms": [
+            "small-scale farmer",
+            "peasant farmer"
+          ]
+        },
+        {
+          "word": "replenish",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to fill something up again or bring it back to its former level",
+          "uz": "qayta to'ldirmoq, tiklamoq",
+          "collocations": [
+            "replenish soil nutrients",
+            "replenish fish stocks",
+            "be replenished naturally"
+          ],
+          "example": "Rotating crops allows farmers to replenish soil nutrients without relying on chemical fertilisers.",
+          "synonyms": [
+            "restore",
+            "renew"
+          ]
+        },
+        {
+          "word": "agrarian",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to farming, land and the people who work on it",
+          "uz": "agrar, qishloq xo'jaligiga oid",
+          "collocations": [
+            "an agrarian society",
+            "an agrarian economy",
+            "agrarian reform"
+          ],
+          "example": "As countries shift from an agrarian economy to an industrial one, young people move to cities in search of work.",
+          "synonyms": [
+            "agricultural",
+            "rural"
+          ]
+        },
+        {
+          "word": "lab-grown meat",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "meat produced from animal cells in a laboratory rather than from slaughtered animals",
+          "uz": "laboratoriyada yetishtirilgan go'sht",
+          "collocations": [
+            "the development of lab-grown meat",
+            "lab-grown meat production",
+            "consumer acceptance of lab-grown meat"
+          ],
+          "example": "Lab-grown meat could dramatically reduce the land and water needed to feed a growing population.",
+          "synonyms": [
+            "cultured meat",
+            "cultivated meat"
+          ]
+        },
+        {
+          "word": "fortify",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to add vitamins or minerals to food to make it more nutritious",
+          "uz": "(vitamin va minerallar bilan) boyitmoq",
+          "collocations": [
+            "fortify staple foods",
+            "fortified with vitamins",
+            "food fortification"
+          ],
+          "example": "Governments can fortify staple foods such as flour with iron to tackle widespread deficiencies.",
+          "synonyms": [
+            "enrich",
+            "supplement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Energy & Resources",
+      "titleUz": "Energiya va resurslar",
+      "category": "task2",
+      "words": [
+        {
+          "word": "energy consumption",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "the amount of energy used by people, buildings or a country",
+          "uz": "energiya iste'moli",
+          "collocations": [
+            "reduce energy consumption",
+            "household energy consumption",
+            "global energy consumption"
+          ],
+          "example": "Simple measures such as better insulation can greatly reduce household energy consumption.",
+          "synonyms": [
+            "energy use",
+            "power usage"
+          ]
+        },
+        {
+          "word": "solar power",
+          "pos": "noun phrase",
+          "stage": 1,
+          "definition": "electricity produced from the energy of the sun",
+          "uz": "quyosh energiyasi",
+          "collocations": [
+            "solar power plants",
+            "generate solar power",
+            "the cost of solar power"
+          ],
+          "example": "The cost of solar power has fallen so sharply that it is now cheaper than coal in many regions.",
+          "synonyms": [
+            "solar energy",
+            "photovoltaic power"
+          ]
+        },
+        {
+          "word": "energy-efficient",
+          "pos": "adjective",
+          "stage": 1,
+          "definition": "using less energy to do the same job",
+          "uz": "energiya tejamkor",
+          "collocations": [
+            "energy-efficient appliances",
+            "energy-efficient buildings",
+            "more energy-efficient"
+          ],
+          "example": "Tax incentives could encourage families to buy energy-efficient appliances.",
+          "synonyms": [
+            "low-energy",
+            "power-saving"
+          ]
+        },
+        {
+          "word": "conserve",
+          "pos": "verb",
+          "stage": 1,
+          "definition": "to use something carefully so that it is not wasted",
+          "uz": "tejamoq, asrab-avaylamoq",
+          "collocations": [
+            "conserve energy",
+            "conserve water",
+            "conserve natural resources"
+          ],
+          "example": "Public awareness campaigns can persuade people to conserve energy at home.",
+          "synonyms": [
+            "save",
+            "protect"
+          ]
+        },
+        {
+          "word": "dwindling",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "becoming gradually smaller in amount or number",
+          "uz": "kamayib borayotgan",
+          "collocations": [
+            "dwindling reserves",
+            "dwindling supplies",
+            "dwindling resources"
+          ],
+          "example": "Dwindling reserves of oil and gas will eventually force countries to find alternatives.",
+          "synonyms": [
+            "diminishing",
+            "shrinking"
+          ]
+        },
+        {
+          "word": "power grid",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "the network of power lines and stations that delivers electricity across a region",
+          "uz": "elektr tarmog'i (energetika tizimi)",
+          "collocations": [
+            "the national power grid",
+            "connect to the power grid",
+            "an overloaded power grid"
+          ],
+          "example": "Many rural villages are still not connected to the national power grid.",
+          "synonyms": [
+            "electricity grid",
+            "electricity network"
+          ]
+        },
+        {
+          "word": "energy security",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "a situation in which a country has reliable and affordable access to the energy it needs",
+          "uz": "energetik xavfsizlik",
+          "collocations": [
+            "ensure energy security",
+            "national energy security",
+            "threaten energy security"
+          ],
+          "example": "Relying on a single foreign supplier of gas can threaten a nation's energy security.",
+          "synonyms": [
+            "energy independence",
+            "supply security"
+          ]
+        },
+        {
+          "word": "nuclear power",
+          "pos": "noun phrase",
+          "stage": 2,
+          "definition": "electricity produced by splitting atoms in a nuclear reactor",
+          "uz": "atom energiyasi",
+          "collocations": [
+            "nuclear power stations",
+            "expand nuclear power",
+            "the risks of nuclear power"
+          ],
+          "example": "Although nuclear power produces almost no carbon emissions, many people are concerned about radioactive waste.",
+          "synonyms": [
+            "nuclear energy",
+            "atomic energy"
+          ]
+        },
+        {
+          "word": "phase out",
+          "pos": "phrasal verb",
+          "stage": 2,
+          "definition": "to stop using something gradually over a period of time",
+          "uz": "bosqichma-bosqich voz kechmoq (to'xtatmoq)",
+          "collocations": [
+            "phase out coal",
+            "gradually phase out",
+            "phase out fossil fuel subsidies"
+          ],
+          "example": "Several European countries plan to phase out coal-fired power stations by 2030.",
+          "synonyms": [
+            "discontinue",
+            "wind down"
+          ]
+        },
+        {
+          "word": "intermittent",
+          "pos": "adjective",
+          "stage": 2,
+          "definition": "stopping and starting at irregular times rather than continuous",
+          "uz": "uzilib-uzilib turadigan, doimiy bo'lmagan",
+          "collocations": [
+            "an intermittent supply",
+            "intermittent sources such as wind",
+            "the intermittent nature of"
+          ],
+          "example": "The intermittent nature of solar and wind power means that better storage technology is essential.",
+          "synonyms": [
+            "irregular",
+            "sporadic"
+          ]
+        },
+        {
+          "word": "scarcity",
+          "pos": "noun",
+          "stage": 2,
+          "definition": "a situation in which there is not enough of something that people need",
+          "uz": "tanqislik, yetishmovchilik",
+          "collocations": [
+            "water scarcity",
+            "resource scarcity",
+            "the growing scarcity of"
+          ],
+          "example": "The growing scarcity of fresh water could become a major source of conflict between nations.",
+          "synonyms": [
+            "shortage",
+            "lack"
+          ]
+        },
+        {
+          "word": "energy mix",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the combination of different sources a country uses to produce its energy",
+          "uz": "energiya manbalari tarkibi (balansi)",
+          "collocations": [
+            "a diversified energy mix",
+            "the national energy mix",
+            "the share of renewables in the energy mix"
+          ],
+          "example": "A diversified energy mix protects a country from sudden rises in the price of any single fuel.",
+          "synonyms": [
+            "fuel mix",
+            "energy portfolio"
+          ]
+        },
+        {
+          "word": "geopolitical",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "relating to the way geography and resources affect relations between countries",
+          "uz": "geosiyosiy",
+          "collocations": [
+            "geopolitical tensions",
+            "geopolitical instability",
+            "geopolitical leverage"
+          ],
+          "example": "Control over oil and gas supplies gives some states considerable geopolitical leverage.",
+          "synonyms": [
+            "political",
+            "strategic"
+          ]
+        },
+        {
+          "word": "resource curse",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "the paradox that countries rich in natural resources often have weaker economic growth and governance",
+          "uz": "resurs la'nati (tabiiy boyligi ko'p davlatlarning iqtisodiy jihatdan ortda qolishi)",
+          "collocations": [
+            "the so-called resource curse",
+            "suffer from the resource curse",
+            "escape the resource curse"
+          ],
+          "example": "Countries that depend entirely on oil exports may suffer from the so-called resource curse.",
+          "synonyms": [
+            "paradox of plenty"
+          ]
+        },
+        {
+          "word": "untapped",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "available but not yet used or developed",
+          "uz": "hali foydalanilmagan, o'zlashtirilmagan",
+          "collocations": [
+            "untapped potential",
+            "untapped reserves",
+            "largely untapped"
+          ],
+          "example": "Central Asia's solar potential remains largely untapped despite its abundant sunshine.",
+          "synonyms": [
+            "unexploited",
+            "unused"
+          ]
+        },
+        {
+          "word": "profligate",
+          "pos": "adjective",
+          "stage": 3,
+          "definition": "using money or resources in a careless and wasteful way",
+          "uz": "isrofgar, behuda sarflovchi",
+          "collocations": [
+            "profligate use of energy",
+            "profligate consumption",
+            "profligate lifestyles"
+          ],
+          "example": "The profligate use of energy in wealthy nations contributes disproportionately to climate change.",
+          "synonyms": [
+            "wasteful",
+            "extravagant"
+          ]
+        },
+        {
+          "word": "squander",
+          "pos": "verb",
+          "stage": 3,
+          "definition": "to waste money, resources or an opportunity in a foolish way",
+          "uz": "sovurmoq, behuda isrof qilmoq",
+          "collocations": [
+            "squander resources",
+            "squander energy",
+            "squander the opportunity"
+          ],
+          "example": "Governments that subsidise cheap petrol effectively squander resources that could fund clean energy.",
+          "synonyms": [
+            "waste",
+            "fritter away"
+          ]
+        },
+        {
+          "word": "energy poverty",
+          "pos": "noun phrase",
+          "stage": 3,
+          "definition": "a situation in which households cannot afford enough energy for heating, lighting and cooking",
+          "uz": "energiya qashshoqligi (uyni isitish va yoritishga qurbi yetmaslik)",
+          "collocations": [
+            "alleviate energy poverty",
+            "households in energy poverty",
+            "tackle energy poverty"
+          ],
+          "example": "Rising electricity prices have pushed millions of households into energy poverty.",
+          "synonyms": [
+            "fuel poverty",
+            "energy deprivation"
+          ]
+        }
+      ]
+    }
+  ]
+}

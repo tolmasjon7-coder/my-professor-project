@@ -1,0 +1,3403 @@
+{
+  "exercises": [
+    {
+      "id": "wx-t2-s1-colloc-env-health",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Topic collocations: environment and health",
+      "instructions": "Choose the word that forms a natural collocation. Some items ask you to type one word.",
+      "items": [
+        {
+          "prompt": "Governments must ______ urgent action to reduce carbon emissions.",
+          "options": [
+            "give",
+            "make",
+            "do",
+            "take"
+          ],
+          "answer": "take",
+          "explanation": "We 'take action' (and 'take steps', 'take measures'). 'Make action' and 'do action' are direct translations and sound unnatural."
+        },
+        {
+          "prompt": "Plastic waste ______ a serious threat to marine life.",
+          "options": [
+            "gives",
+            "makes",
+            "poses",
+            "puts"
+          ],
+          "answer": "poses",
+          "explanation": "The fixed collocation is 'pose a threat / risk / challenge to'. 'Make a threat' means to threaten someone verbally."
+        },
+        {
+          "prompt": "Cycling to work can help people ______ a healthy lifestyle.",
+          "options": [
+            "make",
+            "do",
+            "lead",
+            "take"
+          ],
+          "answer": "lead",
+          "explanation": "We 'lead' (or 'live') a lifestyle. 'Make / do / take a lifestyle' are not used in English."
+        },
+        {
+          "prompt": "Many cities have introduced charges to ______ traffic congestion.",
+          "options": [
+            "loosen",
+            "relax",
+            "ease",
+            "soften"
+          ],
+          "answer": "ease",
+          "explanation": "'Ease congestion' means to make it less severe. 'Loosen', 'soften' and 'relax' do not collocate with 'congestion'."
+        },
+        {
+          "prompt": "Doctors warn that a sedentary lifestyle ______ the risk of heart disease.",
+          "options": [
+            "increases",
+            "raises up",
+            "rises",
+            "grows up"
+          ],
+          "answer": "increases",
+          "explanation": "'Increase the risk' (or 'raise the risk') takes an object. 'Rise' is intransitive, and 'grows up' / 'raises up' add an unnecessary particle."
+        },
+        {
+          "prompt": "Obesity places a heavy ______ on public health systems.",
+          "options": [
+            "heaviness",
+            "burden",
+            "duty",
+            "charge"
+          ],
+          "answer": "burden",
+          "explanation": "'Place a (heavy) burden on' is a strong collocation for costs and responsibilities. 'Heaviness', 'charge' and 'duty' do not fit this pattern."
+        },
+        {
+          "prompt": "Deforestation has a ______ impact on biodiversity.",
+          "options": [
+            "much",
+            "high",
+            "hard",
+            "devastating"
+          ],
+          "answer": "devastating",
+          "explanation": "'Impact' collocates with adjectives such as devastating, significant, profound and lasting. We do not say 'a hard / high / much impact'."
+        },
+        {
+          "prompt": "Fossil fuels are a major ______ to climate change.",
+          "options": [
+            "cause",
+            "factor",
+            "reason",
+            "contributor"
+          ],
+          "answer": "contributor",
+          "explanation": "Only 'contributor' is followed by 'to'. We say 'a major cause of', 'a major factor in' and 'the reason for'."
+        },
+        {
+          "prompt": "Regular exercise ______ the immune system and reduces stress.",
+          "options": [
+            "makes strong",
+            "powers",
+            "strengthens",
+            "strongs"
+          ],
+          "answer": "strengthens",
+          "explanation": "'Strengthen' is the verb form of 'strong'. 'Strongs' does not exist, and 'makes strong' would need the object first: 'makes the immune system stronger'."
+        },
+        {
+          "prompt": "Type 'raise' or 'rise' in the correct form: Campaigns are needed to ______ awareness of the dangers of smoking.",
+          "answer": "raise",
+          "accept": [
+            "raise"
+          ],
+          "explanation": "'Raise' is transitive (it takes an object): raise awareness, raise funds, raise concerns. 'Rise' has no object: prices rise."
+        },
+        {
+          "prompt": "Air pollution has been ______ to a range of respiratory diseases.",
+          "options": [
+            "joined",
+            "tied up",
+            "attached",
+            "linked"
+          ],
+          "answer": "linked",
+          "explanation": "'Be linked to' is the standard academic way to show a connection between a cause and a health problem. 'Joined', 'attached' and 'tied up' do not express this."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s1-colloc-edu-work",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Topic collocations: education, technology and work",
+      "instructions": "Choose the word that forms a natural collocation. Some items ask you to type one word.",
+      "items": [
+        {
+          "prompt": "Type one verb: Students who ______ attention in class tend to achieve higher grades.",
+          "answer": "pay",
+          "accept": [
+            "pay"
+          ],
+          "explanation": "The fixed collocation is 'pay attention (to)'. Uzbek 'e'tibor bermoq' tempts learners to write 'give attention', which sounds unnatural here."
+        },
+        {
+          "prompt": "Online courses allow adults to ______ a degree while working full-time.",
+          "options": [
+            "catch",
+            "win",
+            "reach",
+            "obtain"
+          ],
+          "answer": "obtain",
+          "explanation": "We 'obtain', 'earn' or 'complete' a degree. We 'win' a prize, not a degree."
+        },
+        {
+          "prompt": "Teachers play a crucial ______ in shaping children's values.",
+          "options": [
+            "duty",
+            "role",
+            "work",
+            "job"
+          ],
+          "answer": "role",
+          "explanation": "'Play a (crucial / key / vital) role in' is a core Task 2 collocation. 'Play a job / work / duty' is not English."
+        },
+        {
+          "prompt": "Many young people ______ a career in technology because of the high salaries.",
+          "options": [
+            "do",
+            "pursue",
+            "follow up",
+            "chase after"
+          ],
+          "answer": "pursue",
+          "explanation": "We 'pursue a career' (or 'embark on a career'). 'Follow up' means to take further action on something; 'do a career' is not used."
+        },
+        {
+          "prompt": "Automation may ______ millions of jobs in manufacturing.",
+          "options": [
+            "erase",
+            "delete",
+            "eliminate",
+            "cancel"
+          ],
+          "answer": "eliminate",
+          "explanation": "'Eliminate jobs' means to remove them completely. 'Delete' and 'erase' are used for data or text; 'cancel' is used for events and orders."
+        },
+        {
+          "prompt": "Employees who achieve a healthy work-life ______ are usually more productive.",
+          "options": [
+            "equality",
+            "balance",
+            "middle",
+            "level"
+          ],
+          "answer": "balance",
+          "explanation": "'Work-life balance' is a fixed expression. 'Equality' refers to fair treatment between people, not between work and private life."
+        },
+        {
+          "prompt": "Smartphones have ______ the way people communicate.",
+          "options": [
+            "transformed",
+            "turned",
+            "changed up",
+            "moved"
+          ],
+          "answer": "transformed",
+          "explanation": "'Transform the way (people do something)' is a strong, precise collocation. 'Changed up' is informal, and 'turned' / 'moved' do not fit."
+        },
+        {
+          "prompt": "Schools should ______ students with the skills they need for the modern workplace.",
+          "options": [
+            "give",
+            "equip",
+            "teach",
+            "learn"
+          ],
+          "answer": "equip",
+          "explanation": "The pattern is 'equip / provide somebody with something'. We 'give / teach students skills' without 'with', and 'learn' cannot take a person as its object."
+        },
+        {
+          "prompt": "Unemployed workers may need to ______ new skills in order to find work.",
+          "options": [
+            "catch",
+            "receive",
+            "acquire",
+            "achieve"
+          ],
+          "answer": "acquire",
+          "explanation": "We 'acquire' (or 'develop') skills. We 'achieve' goals or results, not skills."
+        },
+        {
+          "prompt": "The internet gives students ______ to a vast amount of information.",
+          "options": [
+            "access",
+            "entry",
+            "admission",
+            "approach"
+          ],
+          "answer": "access",
+          "explanation": "'Access to information' is the fixed collocation. 'Entry' and 'admission' refer to entering a place or institution."
+        },
+        {
+          "prompt": "Many companies now allow staff to work ______ for part of the week.",
+          "options": [
+            "remotely",
+            "distantly",
+            "long-distance",
+            "far"
+          ],
+          "answer": "remotely",
+          "explanation": "'Work remotely' means to work away from the office, usually from home. 'Distantly' describes relationships or sounds, not working arrangements."
+        },
+        {
+          "prompt": "Rote learning does little to ______ critical thinking.",
+          "options": [
+            "make",
+            "foster",
+            "grow up",
+            "raise up"
+          ],
+          "answer": "foster",
+          "explanation": "'Foster critical thinking / creativity / independence' means to encourage it to develop. 'Grow up' is intransitive and 'raise up' is not used with skills."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s1-word-forms",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Word forms for Task 2 essays",
+      "instructions": "Type the correct form of the word in brackets. Write one word only.",
+      "items": [
+        {
+          "prompt": "Many people believe that the (economy) ______ benefits of tourism outweigh its costs.",
+          "answer": "economic",
+          "accept": [
+            "economic"
+          ],
+          "explanation": "'Economic' means connected with the economy. 'Economical' means saving money, which is a different meaning."
+        },
+        {
+          "prompt": "There has been a significant (grow) ______ in the number of students studying abroad.",
+          "answer": "growth",
+          "accept": [
+            "growth"
+          ],
+          "explanation": "After 'a significant' we need a noun: grow → growth."
+        },
+        {
+          "prompt": "Air pollution is (harm) ______ to both humans and animals.",
+          "answer": "harmful",
+          "accept": [
+            "harmful"
+          ],
+          "explanation": "After 'is' and before 'to' we need an adjective: harm → harmful (harmful to)."
+        },
+        {
+          "prompt": "The (develop) ______ of new technologies has changed the job market.",
+          "answer": "development",
+          "accept": [
+            "development"
+          ],
+          "explanation": "After 'The' and before 'of' we need a noun: develop → development."
+        },
+        {
+          "prompt": "Children who are too (depend) ______ on their parents may struggle to live independently later.",
+          "answer": "dependent",
+          "accept": [
+            "dependent"
+          ],
+          "explanation": "We need an adjective: 'dependent on'. ('Dependant' is a British noun meaning a person who is supported by someone.)"
+        },
+        {
+          "prompt": "Governments should do more to (courage) ______ people to use public transport.",
+          "answer": "encourage",
+          "accept": [
+            "encourage"
+          ],
+          "explanation": "After 'to' we need a verb. The prefix en- turns the noun 'courage' into the verb 'encourage' (encourage somebody to do something)."
+        },
+        {
+          "prompt": "Too much screen time can (negative) ______ affect children's sleep.",
+          "answer": "negatively",
+          "accept": [
+            "negatively"
+          ],
+          "explanation": "An adverb is needed to describe the verb 'affect': negative → negatively."
+        },
+        {
+          "prompt": "The (able) ______ to think critically is essential in higher education.",
+          "answer": "ability",
+          "accept": [
+            "ability"
+          ],
+          "explanation": "After 'The' we need a noun: able → ability (the ability to do something)."
+        },
+        {
+          "prompt": "Some argue that university education should be free and (access) ______ to everyone.",
+          "answer": "accessible",
+          "accept": [
+            "accessible"
+          ],
+          "explanation": "It is joined to the adjective 'free' by 'and', so it must also be an adjective: accessible to everyone."
+        },
+        {
+          "prompt": "Social media can make young people feel (anxiety) ______ about their appearance.",
+          "answer": "anxious",
+          "accept": [
+            "anxious"
+          ],
+          "explanation": "After 'feel' we use an adjective: anxiety → anxious (anxious about something)."
+        },
+        {
+          "prompt": "The (poor) ______ of some rural areas makes it difficult for children to attend school.",
+          "answer": "poverty",
+          "accept": [
+            "poverty"
+          ],
+          "explanation": "After 'The' and before 'of' we need a noun. The noun form of 'poor' is 'poverty', not 'poorness'."
+        },
+        {
+          "prompt": "Strict laws are (effect) ______ only if they are properly enforced.",
+          "answer": "effective",
+          "accept": [
+            "effective"
+          ],
+          "explanation": "After 'are' we need an adjective: effect → effective."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s1-precise-words",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Upgrading vague words",
+      "instructions": "Replace the vague word or phrase in CAPITALS with the most precise and accurate option.",
+      "items": [
+        {
+          "prompt": "Traffic congestion is a BIG problem in many capital cities.",
+          "options": [
+            "wide",
+            "large",
+            "high",
+            "serious"
+          ],
+          "answer": "serious",
+          "explanation": "Problems are 'serious', 'major' or 'pressing'. 'Large' describes physical size, not how severe a problem is."
+        },
+        {
+          "prompt": "Social media has A LOT OF influence on teenagers.",
+          "options": [
+            "many",
+            "considerable",
+            "lots",
+            "much of"
+          ],
+          "answer": "considerable",
+          "explanation": "'Influence' is uncountable, so 'many' is wrong. 'Considerable influence' is precise and formal; 'much of' and 'lots' are ungrammatical here."
+        },
+        {
+          "prompt": "Junk food is BAD for children's health.",
+          "options": [
+            "evil for",
+            "negative for",
+            "wrong for",
+            "detrimental to"
+          ],
+          "answer": "detrimental to",
+          "explanation": "'Detrimental to' means causing harm to. Note the preposition 'to'. 'Negative for' is not a natural collocation, and 'wrong' / 'evil' describe morality."
+        },
+        {
+          "prompt": "Reading for pleasure is GOOD for children's vocabulary.",
+          "options": [
+            "well for",
+            "nice for",
+            "beneficial to",
+            "positive to"
+          ],
+          "answer": "beneficial to",
+          "explanation": "'Beneficial to/for' is precise and academic. 'Nice' is too informal, and 'well' is an adverb."
+        },
+        {
+          "prompt": "Unemployment is one of the THINGS that lead to crime.",
+          "options": [
+            "stuffs",
+            "objects",
+            "items",
+            "factors"
+          ],
+          "answer": "factors",
+          "explanation": "A 'factor' is one of several causes of a situation. 'Stuff' is uncountable and informal; 'items' and 'objects' are physical things."
+        },
+        {
+          "prompt": "Many graduates hope to find a GOOD job in the technology sector.",
+          "options": [
+            "kind",
+            "nice",
+            "much-paid",
+            "well-paid"
+          ],
+          "answer": "well-paid",
+          "explanation": "'Well-paid' says exactly what is good about the job. 'Nice' is vague, and 'much-paid' is not English."
+        },
+        {
+          "prompt": "The government should DO SOMETHING ABOUT homelessness.",
+          "options": [
+            "tackle",
+            "solve up",
+            "make",
+            "do"
+          ],
+          "answer": "tackle",
+          "explanation": "'Tackle a problem' means to make a determined effort to deal with it. 'Solve up' is not English, and 'make' / 'do' are vague."
+        },
+        {
+          "prompt": "The cost of housing has GONE UP A LOT.",
+          "options": [
+            "gone up very",
+            "risen sharply",
+            "increased much",
+            "raised sharply"
+          ],
+          "answer": "risen sharply",
+          "explanation": "'Rise sharply' is precise. 'Raise' needs an object; 'increased much' is unnatural in positive sentences; 'gone up very' is incomplete."
+        },
+        {
+          "prompt": "Many people GET their news from the internet rather than newspapers.",
+          "options": [
+            "obtain",
+            "achieve",
+            "catch",
+            "take"
+          ],
+          "answer": "obtain",
+          "explanation": "'Obtain' is a more formal verb for 'get' information or news. We 'achieve' goals, not news."
+        },
+        {
+          "prompt": "Tourism brings A LOT OF MONEY into the local economy.",
+          "options": [
+            "big money",
+            "lots money",
+            "many money",
+            "substantial revenue"
+          ],
+          "answer": "substantial revenue",
+          "explanation": "'Substantial revenue' is precise and formal. 'Money' is uncountable (not 'many money'), 'lots money' needs 'of', and 'big money' is informal."
+        },
+        {
+          "prompt": "Climate change is a THING that affects every country.",
+          "options": [
+            "an issue",
+            "an object",
+            "a stuff",
+            "a point"
+          ],
+          "answer": "an issue",
+          "explanation": "'Issue' means an important problem that people discuss. 'Stuff' is uncountable, and 'an object' is a physical thing."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s1-linkers",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "However, although, despite and other linkers",
+      "instructions": "Choose the linker that is logical and grammatically correct. Some items ask you to type one word.",
+      "items": [
+        {
+          "prompt": "______ online learning is flexible, many students miss face-to-face contact.",
+          "options": [
+            "Although",
+            "Despite",
+            "In spite of",
+            "However"
+          ],
+          "answer": "Although",
+          "explanation": "'Although' is followed by a full clause (subject + verb). 'Despite' and 'in spite of' need a noun or -ing form, and 'However' starts a new sentence."
+        },
+        {
+          "prompt": "______ the high cost, many families choose private schools.",
+          "options": [
+            "However",
+            "Despite",
+            "Even though",
+            "Although"
+          ],
+          "answer": "Despite",
+          "explanation": "'The high cost' is a noun phrase, so we need 'despite'. 'Although' and 'even though' must be followed by a clause."
+        },
+        {
+          "prompt": "Public transport is cheap. ______, it is often overcrowded.",
+          "options": [
+            "Although",
+            "Whereas",
+            "However",
+            "Despite"
+          ],
+          "answer": "However",
+          "explanation": "'However' links two separate sentences and is followed by a comma. 'Although', 'despite' and 'whereas' cannot begin a sentence like this on their own."
+        },
+        {
+          "prompt": "Which sentence is correctly punctuated?",
+          "options": [
+            "Cars are convenient, however, they pollute the air.",
+            "Cars are convenient, however they pollute the air.",
+            "Cars are convenient; however, they pollute the air.",
+            "Cars are convenient however they pollute the air."
+          ],
+          "answer": "Cars are convenient; however, they pollute the air.",
+          "explanation": "'However' is an adverb, not a conjunction, so it cannot join two clauses with a comma. Use a semicolon or a full stop before it and a comma after it."
+        },
+        {
+          "prompt": "______ the fact that the law was passed, smoking rates did not fall.",
+          "options": [
+            "Although",
+            "Even",
+            "Despite",
+            "However"
+          ],
+          "answer": "Despite",
+          "explanation": "'Despite the fact that' + clause is correct. 'Although the fact that' is wrong because 'although' already introduces a clause."
+        },
+        {
+          "prompt": "Some people prefer to live in cities, ______ others choose the countryside.",
+          "options": [
+            "in contrast",
+            "however",
+            "despite",
+            "whereas"
+          ],
+          "answer": "whereas",
+          "explanation": "'Whereas' is a conjunction, so it can join two clauses after a comma. 'However' and 'in contrast' would create a comma splice; 'despite' needs a noun."
+        },
+        {
+          "prompt": "Exercise improves physical health. ______, it can reduce stress and anxiety.",
+          "options": [
+            "Otherwise",
+            "However",
+            "Nevertheless",
+            "Moreover"
+          ],
+          "answer": "Moreover",
+          "explanation": "The second sentence adds another benefit, so we need an addition linker such as 'Moreover' or 'In addition'. 'However' and 'Nevertheless' signal contrast."
+        },
+        {
+          "prompt": "Many graduates cannot find work. ______, some governments have introduced job schemes for young people.",
+          "options": [
+            "For instance",
+            "As a result",
+            "However",
+            "In contrast"
+          ],
+          "answer": "As a result",
+          "explanation": "The job schemes are a consequence of graduate unemployment, so a result linker is needed."
+        },
+        {
+          "prompt": "Fast food is cheap and convenient. ______, it is often high in salt and fat.",
+          "options": [
+            "As a result",
+            "Similarly",
+            "Therefore",
+            "On the other hand"
+          ],
+          "answer": "On the other hand",
+          "explanation": "The second sentence gives a contrasting disadvantage, so a contrast linker is needed. 'Therefore' and 'As a result' signal consequence."
+        },
+        {
+          "prompt": "Type the missing word: In spite ______ the risks, many people still drive without a seatbelt.",
+          "answer": "of",
+          "accept": [
+            "of"
+          ],
+          "explanation": "'In spite of' always has 'of'. Compare: 'despite the risks' (no 'of')."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "However the city is crowded, it offers many opportunities.",
+            "Despite the city is crowded, it offers many opportunities.",
+            "Although the city is crowded, but it offers many opportunities.",
+            "Although the city is crowded, it offers many opportunities."
+          ],
+          "answer": "Although the city is crowded, it offers many opportunities.",
+          "explanation": "Do not use 'although' and 'but' in the same sentence (Uzbek 'Garchi..., lekin...' pattern). 'Despite' needs a noun, not a clause."
+        },
+        {
+          "prompt": "Some argue that homework is essential; ______, others believe it causes unnecessary stress.",
+          "options": [
+            "despite",
+            "although",
+            "however",
+            "even though"
+          ],
+          "answer": "however",
+          "explanation": "After a semicolon, 'however' + comma introduces the contrasting idea. 'Although' and 'even though' would need to introduce a dependent clause."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s1-accuracy",
+      "stage": 1,
+      "task": "Both",
+      "title": "Accuracy check: articles, prepositions and countable nouns",
+      "instructions": "Choose the correct sentence or type the missing word. These are common errors for Uzbek learners, because Uzbek has no articles.",
+      "items": [
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Education is the key to reducing poverty.",
+            "The education is key for reducing the poverty.",
+            "The education is the key to reducing poverty.",
+            "Education is key to reduce poverty."
+          ],
+          "answer": "Education is the key to reducing poverty.",
+          "explanation": "Uncountable nouns used in a general sense (education, poverty) take no article. In 'the key to', 'to' is a preposition, so it is followed by -ing."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Young people need more advice about money.",
+            "Young people need many advices about money.",
+            "Young people need an advice about money.",
+            "Young people need more advices about money."
+          ],
+          "answer": "Young people need more advice about money.",
+          "explanation": "'Advice' is uncountable: no plural -s, no 'an', and 'much/more', not 'many'. Say 'a piece of advice' for one item."
+        },
+        {
+          "prompt": "Type the missing preposition: Children are more dependent ______ technology than ever before.",
+          "answer": "on",
+          "accept": [
+            "on",
+            "upon"
+          ],
+          "explanation": "'Dependent on' (or the more formal 'upon'). Learners often write 'dependent from' because of Uzbek '-dan'."
+        },
+        {
+          "prompt": "Type the missing preposition: Smoking has a negative effect ______ health.",
+          "answer": "on",
+          "accept": [
+            "on"
+          ],
+          "explanation": "We say 'an effect on' and 'an impact on'."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "The government should invest to public transport.",
+            "The government should invest for public transport.",
+            "The government should invest on public transport.",
+            "The government should invest in public transport."
+          ],
+          "answer": "The government should invest in public transport.",
+          "explanation": "The verb 'invest' is followed by 'in': invest in education, invest in infrastructure."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Unemployment is a serious problem in the many countries.",
+            "The unemployment is a serious problem in many countries.",
+            "Unemployment is a serious problem in many countries.",
+            "Unemployment is serious problem in many countries."
+          ],
+          "answer": "Unemployment is a serious problem in many countries.",
+          "explanation": "A singular countable noun (problem) needs an article: 'a serious problem'. 'Unemployment' in general takes no article."
+        },
+        {
+          "prompt": "Type the missing article (a, an or the), or type 0 if no article is needed: ______ internet has changed how people shop.",
+          "answer": "the",
+          "accept": [
+            "the"
+          ],
+          "explanation": "We say 'the internet' because there is only one, like 'the environment' and 'the government'."
+        },
+        {
+          "prompt": "Type the missing article (a, an or the), or type 0 if no article is needed: Many people believe that ______ honesty is the most important quality in a leader.",
+          "answer": "0",
+          "accept": [
+            "0",
+            "no article",
+            "none",
+            "zero",
+            "-"
+          ],
+          "explanation": "Abstract uncountable nouns used in a general sense take no article: honesty, health, happiness."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "There is fewer traffic on the roads at weekends.",
+            "There is less traffic on the roads at weekends.",
+            "There are less traffics on the roads at weekends.",
+            "There is less traffics on the roads at weekend."
+          ],
+          "answer": "There is less traffic on the roads at weekends.",
+          "explanation": "'Traffic' is uncountable, so it has no plural and takes 'less' (not 'fewer'). British English says 'at weekends'."
+        },
+        {
+          "prompt": "Type the missing preposition: The rise in crime may be the result ______ high unemployment.",
+          "answer": "of",
+          "accept": [
+            "of"
+          ],
+          "explanation": "The noun phrase is 'the result of'. Compare the verb pattern: 'result in' (cause) and 'result from' (be caused by)."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Many student cannot afford to pay for their accommodation.",
+            "Many students cannot afford to pay their accommodations.",
+            "Many students cannot afford to pay for their accommodation.",
+            "Many students cannot afford paying for their accommodation."
+          ],
+          "answer": "Many students cannot afford to pay for their accommodation.",
+          "explanation": "'Afford' is followed by 'to' + verb. In British English 'accommodation' is uncountable. 'Many' needs a plural noun: many students."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "The amount of cars on the roads has increased.",
+            "A number of car on the roads has increased.",
+            "The number of cars on the roads has increased.",
+            "The number of cars on the roads have increased."
+          ],
+          "answer": "The number of cars on the roads has increased.",
+          "explanation": "'The number of' + plural noun takes a singular verb (has). Use 'number' for countable nouns and 'amount' for uncountable nouns."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s1-grammar-range",
+      "stage": 1,
+      "task": "Both",
+      "title": "Grammatical range: relative clauses, conditionals and passives",
+      "instructions": "Choose the correct option or type the missing word. Accurate complex sentences raise your Grammatical Range and Accuracy score.",
+      "items": [
+        {
+          "prompt": "Students ______ study abroad often become more independent.",
+          "options": [
+            "whose",
+            "who",
+            "which",
+            "they"
+          ],
+          "answer": "who",
+          "explanation": "Use 'who' (or 'that') for people. 'Which' is for things, and 'they' would create two clauses without a link."
+        },
+        {
+          "prompt": "Countries ______ economies depend on tourism were badly affected by the pandemic.",
+          "options": [
+            "which",
+            "who's",
+            "that",
+            "whose"
+          ],
+          "answer": "whose",
+          "explanation": "'Whose' shows possession (the countries' economies). 'Who's' means 'who is'."
+        },
+        {
+          "prompt": "Which sentence is punctuated correctly?",
+          "options": [
+            "The new library, which opened last year, is used by thousands of students.",
+            "The new library, that opened last year, is used by thousands of students.",
+            "The new library, which opened last year is used by thousands of students.",
+            "The new library which opened last year, is used by thousands of students."
+          ],
+          "answer": "The new library, which opened last year, is used by thousands of students.",
+          "explanation": "A non-defining relative clause (extra information) needs a comma at both ends, and it cannot use 'that'."
+        },
+        {
+          "prompt": "If governments ______ more in public transport, fewer people would drive.",
+          "options": [
+            "will invest",
+            "invested",
+            "had invest",
+            "invest"
+          ],
+          "answer": "invested",
+          "explanation": "Second conditional (hypothetical present/future): If + past simple, would + verb."
+        },
+        {
+          "prompt": "If the law ______ earlier, many lives could have been saved.",
+          "options": [
+            "had been introduced",
+            "has been introduced",
+            "was introduced",
+            "would be introduced"
+          ],
+          "answer": "had been introduced",
+          "explanation": "Third conditional (imagined past): If + past perfect, could/would have + past participle. Here the past perfect is passive."
+        },
+        {
+          "prompt": "Unless action ______ now, the problem will become worse.",
+          "options": [
+            "is taken",
+            "is take",
+            "takes",
+            "will be taken"
+          ],
+          "answer": "is taken",
+          "explanation": "After 'unless' and 'if' we use a present tense for the future, not 'will'. Action is done by people, so the passive 'is taken' is needed."
+        },
+        {
+          "prompt": "Thousands of trees ______ every year to make room for farmland.",
+          "options": [
+            "are cut down",
+            "are cutting down",
+            "is cut down",
+            "cut down"
+          ],
+          "answer": "are cut down",
+          "explanation": "Trees do not cut themselves, so the present simple passive is needed: are + past participle. 'Thousands of trees' is plural."
+        },
+        {
+          "prompt": "Complete the passive sentence with one word. Active: People produce too much plastic. Passive: Too much plastic is ______.",
+          "answer": "produced",
+          "accept": [
+            "produced"
+          ],
+          "explanation": "Passive = be + past participle: produce → produced."
+        },
+        {
+          "prompt": "A new tax on sugary drinks ______ in several countries in recent years.",
+          "options": [
+            "was introducing",
+            "has introduced",
+            "has been introduced",
+            "is introduced"
+          ],
+          "answer": "has been introduced",
+          "explanation": "'In recent years' signals the present perfect. The tax is introduced by governments, so the passive is needed."
+        },
+        {
+          "prompt": "Type the missing relative word: The reason ______ many students drop out is financial pressure.",
+          "answer": "why",
+          "accept": [
+            "why",
+            "that"
+          ],
+          "explanation": "After 'the reason' we use 'why' (or 'that'). Do not use 'because' or 'which' here."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "The city where I grew up has changed dramatically.",
+            "The city which I grew up has changed dramatically.",
+            "The city where I grew up there has changed dramatically.",
+            "The city that I grew up has changed dramatically."
+          ],
+          "answer": "The city where I grew up has changed dramatically.",
+          "explanation": "'Where' replaces 'in the city', so do not repeat 'there'. 'Which/that' would need 'in': 'the city that I grew up in'."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s1-intro",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Paraphrasing the question and writing a clear thesis",
+      "instructions": "Choose the option that best keeps the meaning of the question or best answers it.",
+      "items": [
+        {
+          "prompt": "Question: 'Some people believe that children should start school at the age of four.' Which paraphrase keeps the meaning?",
+          "options": [
+            "It is widely accepted that children must start school at four.",
+            "Many people believe that children learn best at home until they are four.",
+            "It is sometimes argued that formal education should begin when children are four years old.",
+            "Some people think that four-year-old children should leave school."
+          ],
+          "answer": "It is sometimes argued that formal education should begin when children are four years old.",
+          "explanation": "'Some people believe' = 'it is sometimes argued'. 'Widely accepted' and 'must' make the claim much stronger than the original."
+        },
+        {
+          "prompt": "Question: 'In many countries, the number of people living alone is increasing.' Which paraphrase keeps the meaning?",
+          "options": [
+            "In many countries, people are lonelier than in the past.",
+            "The number of single people in many countries is falling.",
+            "A growing proportion of the population in numerous countries now lives alone.",
+            "In all countries, more people live alone than with their families."
+          ],
+          "answer": "A growing proportion of the population in numerous countries now lives alone.",
+          "explanation": "Living alone is not the same as being lonely; 'all countries' overgeneralises; 'falling' reverses the trend."
+        },
+        {
+          "prompt": "Question: 'Some people think that the government should pay for university education, while others believe students should pay for it themselves.' Which paraphrase keeps the meaning?",
+          "options": [
+            "Opinions differ on whether universities should be run by the government.",
+            "Some people believe that students should pay the government for school.",
+            "Most people agree that university should be free.",
+            "Opinions differ on whether higher education should be funded by the state or by students themselves."
+          ],
+          "answer": "Opinions differ on whether higher education should be funded by the state or by students themselves.",
+          "explanation": "The question is about who pays (funding), not who runs universities, and it presents two views, not general agreement."
+        },
+        {
+          "prompt": "Question: 'Technology has made people less sociable.' Which paraphrase keeps the meaning?",
+          "options": [
+            "Technology has made people more social.",
+            "Technological advances have reduced the extent to which people interact socially.",
+            "Technology has made people completely unable to socialise.",
+            "People no longer use technology to socialise."
+          ],
+          "answer": "Technological advances have reduced the extent to which people interact socially.",
+          "explanation": "'Less sociable' means a reduction, not a total loss ('completely unable'), and not the opposite ('more social')."
+        },
+        {
+          "prompt": "Which is the best paraphrase of 'Many young people today spend too much time on social media'?",
+          "options": [
+            "Many young people today spend a lot of times on social media.",
+            "A considerable number of young people now devote excessive time to social networking platforms.",
+            "Many young people today spend too much time on social media.",
+            "All young people are addicted to social media nowadays."
+          ],
+          "answer": "A considerable number of young people now devote excessive time to social networking platforms.",
+          "explanation": "A good paraphrase changes the words but keeps the meaning. Copying the question earns no credit, 'times' is wrong here, and 'all ... addicted' exaggerates."
+        },
+        {
+          "prompt": "Question: 'Advertising aimed at children should be banned. To what extent do you agree or disagree?' Which is the clearest thesis?",
+          "options": [
+            "I completely agree that advertising targeted at children should be prohibited, as it exploits their inability to judge persuasive messages.",
+            "This essay will discuss advertising and children.",
+            "Advertising is a very important topic in today's world.",
+            "There are many advantages and disadvantages of advertising."
+          ],
+          "answer": "I completely agree that advertising targeted at children should be prohibited, as it exploits their inability to judge persuasive messages.",
+          "explanation": "An 'agree or disagree' thesis must state your position clearly, ideally with the main reason. The other options give no opinion."
+        },
+        {
+          "prompt": "Question: 'Some people believe that community service should be compulsory for secondary school students. Others think it should be voluntary. Discuss both views and give your opinion.' Which is the clearest thesis?",
+          "options": [
+            "I agree that community service is good.",
+            "Community service has advantages and disadvantages, and both are important.",
+            "This essay will talk about both sides.",
+            "While compulsory service may teach civic responsibility, I believe it should remain voluntary, since forced participation is unlikely to build genuine commitment."
+          ],
+          "answer": "While compulsory service may teach civic responsibility, I believe it should remain voluntary, since forced participation is unlikely to build genuine commitment.",
+          "explanation": "A 'discuss both views' thesis acknowledges both sides and states your own opinion. The others give no clear position."
+        },
+        {
+          "prompt": "Question: 'Many people in cities suffer from stress. What are the causes, and what solutions can you suggest?' Which is the clearest thesis?",
+          "options": [
+            "Urban stress stems largely from long working hours and overcrowding, and it could be reduced through flexible working policies and more green public spaces.",
+            "I strongly agree that cities cause stress.",
+            "This essay will discuss the advantages and disadvantages of city life.",
+            "Stress is a big problem and there are many solutions."
+          ],
+          "answer": "Urban stress stems largely from long working hours and overcrowding, and it could be reduced through flexible working policies and more green public spaces.",
+          "explanation": "A problem–solution question has two parts, so the thesis should name the main causes and the main solutions. It does not ask whether you agree."
+        },
+        {
+          "prompt": "Question: 'More people are working from home. Do the advantages of this development outweigh the disadvantages?' Which is the clearest thesis?",
+          "options": [
+            "I agree that people should work from home.",
+            "Working from home is becoming more popular nowadays.",
+            "Working from home has advantages and disadvantages.",
+            "In my view, the flexibility and time saved by working from home outweigh the drawbacks of isolation and blurred boundaries between work and private life."
+          ],
+          "answer": "In my view, the flexibility and time saved by working from home outweigh the drawbacks of isolation and blurred boundaries between work and private life.",
+          "explanation": "An 'outweigh' question needs a direct answer: which side is stronger. Simply listing that there are advantages and disadvantages does not answer it."
+        },
+        {
+          "prompt": "Which is the best topic sentence for a body paragraph arguing that public libraries remain important?",
+          "options": [
+            "Public libraries continue to play a vital role by offering free access to resources for people who cannot afford them.",
+            "There are many libraries in my city.",
+            "Libraries, books and the internet are all things that people use.",
+            "For example, my local library has thousands of books."
+          ],
+          "answer": "Public libraries continue to play a vital role by offering free access to resources for people who cannot afford them.",
+          "explanation": "A topic sentence states the main idea of the paragraph. An example ('For example...') belongs later in the paragraph."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s1-band-up",
+      "stage": 1,
+      "task": "Task 2",
+      "title": "Choose the higher-band version (Band 6 to 7)",
+      "instructions": "Choose the sentence that would score highest for vocabulary and grammar.",
+      "items": [
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Technology is important because it is very good and useful.",
+            "Nowadays, technology is very important and it has many good things.",
+            "Technology has become an integral part of daily life and offers numerous benefits."
+          ],
+          "answer": "Technology has become an integral part of daily life and offers numerous benefits.",
+          "explanation": "'An integral part of daily life' and 'numerous benefits' are precise collocations. 'Good things' and 'very good and useful' are vague and repetitive."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Government should give hospitals more moneys.",
+            "Many people think that the government must give more money to hospitals.",
+            "It is often argued that governments should allocate more funding to healthcare."
+          ],
+          "answer": "It is often argued that governments should allocate more funding to healthcare.",
+          "explanation": "'Allocate funding to' is precise, and 'it is often argued' is an academic way to present a view. 'Money' is uncountable (not 'moneys')."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Pollution is a problem and it is bad and it makes sicknesses.",
+            "Pollution is a major concern because it contributes to a wide range of respiratory illnesses.",
+            "Pollution is a big problem because it makes people ill."
+          ],
+          "answer": "Pollution is a major concern because it contributes to a wide range of respiratory illnesses.",
+          "explanation": "'Major concern' and 'contributes to ... respiratory illnesses' are precise. Repeating 'and' gives a simple, Band 5–6 style."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "If children watch too much TV, they will get bad results in school.",
+            "Children watching TV too much is getting bad marks.",
+            "Children who spend excessive time watching television may perform less well academically."
+          ],
+          "answer": "Children who spend excessive time watching television may perform less well academically.",
+          "explanation": "The best version uses a relative clause, formal vocabulary and a hedge ('may'). 'TV' and 'bad results' are informal and vague."
+        },
+        {
+          "prompt": "Which conclusion is the strongest?",
+          "options": [
+            "In conclusion, I think both sides have good points.",
+            "To sum up, studying abroad is good and bad.",
+            "In conclusion, although both views have some merit, I believe the benefits of studying abroad outweigh the drawbacks."
+          ],
+          "answer": "In conclusion, although both views have some merit, I believe the benefits of studying abroad outweigh the drawbacks.",
+          "explanation": "A strong conclusion restates a clear position. 'Both sides have good points' avoids giving an answer."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Crime is increasing. The reason is unemployment.",
+            "One of the main reasons for rising crime is unemployment, which leaves young people with few legal opportunities.",
+            "Crime is increasing because of unemployment and that is the reason."
+          ],
+          "answer": "One of the main reasons for rising crime is unemployment, which leaves young people with few legal opportunities.",
+          "explanation": "The best version combines the ideas in one complex sentence and explains why. The others are short, repetitive or both."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Fast food is cheap, so many people eats it.",
+            "Fast food is cheap. So, many people eat it.",
+            "Because fast food is inexpensive and convenient, it has become a popular choice for busy families."
+          ],
+          "answer": "Because fast food is inexpensive and convenient, it has become a popular choice for busy families.",
+          "explanation": "Starting a sentence with 'So,' is informal, and 'people eats' is an agreement error. The best version uses a subordinate clause and precise adjectives."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Older people possess a wealth of experience from which younger generations can learn.",
+            "Old people have a lot of experience and young people can learn many things from them.",
+            "Old peoples has experiences that young can learn."
+          ],
+          "answer": "Older people possess a wealth of experience from which younger generations can learn.",
+          "explanation": "'A wealth of experience' is a strong collocation, and 'from which' is an accurate formal relative clause. 'Peoples' and 'has' are errors."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Cities should make more parks because parks are nice.",
+            "Local authorities should create more green spaces, as these improve residents' physical and mental well-being.",
+            "More parks should make by cities because nice."
+          ],
+          "answer": "Local authorities should create more green spaces, as these improve residents' physical and mental well-being.",
+          "explanation": "'Green spaces' and 'physical and mental well-being' are precise. 'Nice' is vague, and the passive 'should make by' is wrong (should be made by)."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Internet is helping the students to finding information.",
+            "The internet benefits students by giving them instant access to a vast range of academic resources.",
+            "The internet helps students. For example, they can find information."
+          ],
+          "answer": "The internet benefits students by giving them instant access to a vast range of academic resources.",
+          "explanation": "'Benefit ... by + -ing' and 'access to a vast range of' are precise. 'Internet' needs 'the', and 'to finding' is wrong."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-colloc-society",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Topic collocations: crime, government and globalisation",
+      "instructions": "Choose the word that forms a natural collocation. Some items ask you to type one word.",
+      "items": [
+        {
+          "prompt": "Harsher sentences may not ______ people from committing crimes.",
+          "options": [
+            "discourage to",
+            "prevent to",
+            "deter",
+            "stop to"
+          ],
+          "answer": "deter",
+          "explanation": "'Deter somebody from doing something' is the key crime collocation. 'Prevent' and 'stop' are also followed by 'from + -ing', never 'to'."
+        },
+        {
+          "prompt": "Young offenders should be given the chance to ______ into society.",
+          "options": [
+            "reenter in",
+            "return back",
+            "reintegrate",
+            "join back"
+          ],
+          "answer": "reintegrate",
+          "explanation": "'Reintegrate into society' means to become part of normal society again after prison. 'Return back' repeats the meaning of 're-'."
+        },
+        {
+          "prompt": "Rehabilitation programmes aim to reduce the rate of ______.",
+          "options": [
+            "recrime",
+            "repeating",
+            "reoffending",
+            "returning"
+          ],
+          "answer": "reoffending",
+          "explanation": "'Reoffending' means committing another crime after being punished. 'Recrime' is not a word."
+        },
+        {
+          "prompt": "Governments must ______ a balance between economic growth and environmental protection.",
+          "options": [
+            "strike",
+            "hit",
+            "put",
+            "do"
+          ],
+          "answer": "strike",
+          "explanation": "'Strike a balance between A and B' is a fixed collocation (you can also 'find' or 'achieve' a balance)."
+        },
+        {
+          "prompt": "The government has ______ strict regulations on the sale of alcohol.",
+          "options": [
+            "laid",
+            "put up",
+            "imposed",
+            "set on"
+          ],
+          "answer": "imposed",
+          "explanation": "We 'impose regulations / restrictions / a ban on something'. 'Put up' means to build or display."
+        },
+        {
+          "prompt": "Public funds should be ______ to the areas where they are most needed.",
+          "options": [
+            "divided out",
+            "spent up",
+            "allocated",
+            "located"
+          ],
+          "answer": "allocated",
+          "explanation": "'Allocate funds / resources to' means to officially give them for a purpose. 'Located' describes where something is."
+        },
+        {
+          "prompt": "Critics argue that globalisation has ______ the gap between rich and poor nations.",
+          "options": [
+            "enlarged",
+            "broadened up",
+            "widened",
+            "extended"
+          ],
+          "answer": "widened",
+          "explanation": "The gap between groups 'widens' or 'narrows'. 'Enlarge' and 'extend' are not used with 'gap' in this sense."
+        },
+        {
+          "prompt": "Type one verb: Multinational corporations often ______ advantage of cheap labour in developing countries.",
+          "answer": "take",
+          "accept": [
+            "take"
+          ],
+          "explanation": "The fixed expression is 'take advantage of'. 'Make / use advantage of' are common learner errors."
+        },
+        {
+          "prompt": "International trade agreements have ______ many barriers to the movement of goods.",
+          "options": [
+            "taken off",
+            "removed",
+            "put out",
+            "broke"
+          ],
+          "answer": "removed",
+          "explanation": "We 'remove' (or 'lower') trade barriers. 'Broke' is the wrong verb form after 'have' (broken), and 'taken off' is used for clothes."
+        },
+        {
+          "prompt": "Local cultures risk being ______ by a dominant global culture.",
+          "options": [
+            "broken",
+            "worn",
+            "eaten",
+            "eroded"
+          ],
+          "answer": "eroded",
+          "explanation": "'Erode' means to weaken gradually, and it collocates with culture, traditions, trust and rights."
+        },
+        {
+          "prompt": "Governments should ______ tougher laws to protect consumers' personal data.",
+          "options": [
+            "do",
+            "make up",
+            "enact",
+            "pass up"
+          ],
+          "answer": "enact",
+          "explanation": "'Enact / pass / introduce a law' are correct. 'Make up' means to invent, and 'pass up' means to miss an opportunity."
+        },
+        {
+          "prompt": "A rise in petty crime is often ______ to social and economic deprivation.",
+          "options": [
+            "resulted",
+            "blamed",
+            "attributed",
+            "caused"
+          ],
+          "answer": "attributed",
+          "explanation": "'Attribute A to B' means to say that B causes A. We say 'blamed on', 'caused by' and 'resulted from', so only 'attributed' fits before 'to'."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-colloc-media-cities",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Topic collocations: media, cities, family and culture",
+      "instructions": "Choose or type the word that forms a natural collocation. For typed answers, the first letter is given.",
+      "items": [
+        {
+          "prompt": "The media can s______ public opinion on political issues. (verb, 5 letters, meaning 'influence the form of')",
+          "answer": "shape",
+          "accept": [
+            "shape",
+            "steer"
+          ],
+          "explanation": "'Shape public opinion' means to influence how people think. 'Steer public opinion' is also accepted; 'sway public opinion' is natural too, but it has only four letters."
+        },
+        {
+          "prompt": "Sensational headlines are designed to ______ readers' attention.",
+          "options": [
+            "attract",
+            "take",
+            "pull",
+            "earn"
+          ],
+          "answer": "attract",
+          "explanation": "We 'attract', 'catch' or 'grab' attention. 'Pull attention' and 'take attention' are not natural."
+        },
+        {
+          "prompt": "Rapid urbanisation has put ______ on housing and infrastructure.",
+          "options": [
+            "pressure",
+            "force",
+            "push",
+            "power"
+          ],
+          "answer": "pressure",
+          "explanation": "'Put / place pressure on' is the standard collocation. 'Put strain on' is also possible."
+        },
+        {
+          "prompt": "Many inner-city areas suffer from o______, with too many people living in too little space. (noun, one word)",
+          "answer": "overcrowding",
+          "accept": [
+            "overcrowding"
+          ],
+          "explanation": "'Overcrowding' is the uncountable noun for having too many people in a place."
+        },
+        {
+          "prompt": "The growth of out-of-town shopping centres has contributed to the ______ of many high streets.",
+          "options": [
+            "decrease",
+            "fall down",
+            "decline",
+            "lowering"
+          ],
+          "answer": "decline",
+          "explanation": "Places and industries 'decline'. 'Decrease' is used for numbers and amounts, not for places."
+        },
+        {
+          "prompt": "In many cultures, adult children are expected to ______ care of their elderly parents.",
+          "options": [
+            "give",
+            "do",
+            "make",
+            "take"
+          ],
+          "answer": "take",
+          "explanation": "'Take care of' is a fixed expression. 'Give care' is possible (e.g. 'give care to patients') but not followed by 'of'."
+        },
+        {
+          "prompt": "Working parents often find it hard to fulfil all their family r______. (plural noun meaning 'duties')",
+          "answer": "responsibilities",
+          "accept": [
+            "responsibilities"
+          ],
+          "explanation": "'Fulfil one's responsibilities / obligations' is a strong collocation. Note British 'fulfil' with one 'l'."
+        },
+        {
+          "prompt": "Traditional festivals help to ______ a sense of cultural identity.",
+          "options": [
+            "store",
+            "save up",
+            "hold up",
+            "preserve"
+          ],
+          "answer": "preserve",
+          "explanation": "'Preserve (or maintain) a sense of identity' is natural. 'Save up' is used for money, and 'store' for physical things or data."
+        },
+        {
+          "prompt": "The decline of the extended family has ______ many elderly people isolated.",
+          "options": [
+            "caused",
+            "made to",
+            "turned",
+            "left"
+          ],
+          "answer": "left",
+          "explanation": "'Leave somebody + adjective' (left them isolated / vulnerable) describes the result. 'Caused' would need 'to be' or a noun ('caused isolation')."
+        },
+        {
+          "prompt": "Social media platforms have been criticised for spreading m______, that is, false or inaccurate information. (noun)",
+          "answer": "misinformation",
+          "accept": [
+            "misinformation"
+          ],
+          "explanation": "'Misinformation' is false information spread by mistake or otherwise; 'spread misinformation' is a common collocation. It is uncountable."
+        },
+        {
+          "prompt": "Cities need to invest in affordable ______ for low-income families.",
+          "options": [
+            "homing",
+            "houses building",
+            "accommodations",
+            "housing"
+          ],
+          "answer": "housing",
+          "explanation": "'Affordable housing' is the fixed phrase. 'Housing' is uncountable, and British English treats 'accommodation' as uncountable too."
+        },
+        {
+          "prompt": "Exposure to other cultures can broaden people's h______. (plural noun)",
+          "answer": "horizons",
+          "accept": [
+            "horizons"
+          ],
+          "explanation": "'Broaden one's horizons' means to widen one's experience and understanding. It is always plural in this expression."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-hedging-tone",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Hedging and academic tone",
+      "instructions": "Choose the option that is most appropriate in a formal IELTS Academic essay.",
+      "items": [
+        {
+          "prompt": "Which is the most appropriately hedged version of 'Video games make children violent'?",
+          "options": [
+            "Video games always make every child violent.",
+            "It is a fact that video games are the main cause of violence.",
+            "Video games make kids super aggressive, no doubt about it.",
+            "There is some evidence that violent video games may increase aggressive behaviour in some children."
+          ],
+          "answer": "There is some evidence that violent video games may increase aggressive behaviour in some children.",
+          "explanation": "Hedging ('some evidence', 'may', 'some children') makes a claim accurate and defensible. Absolute claims are easy for an examiner to challenge."
+        },
+        {
+          "prompt": "Choose the formal version of 'Kids these days are glued to their phones.'",
+          "options": [
+            "Young ones are stuck to their mobiles.",
+            "Kids today are always on their phones.",
+            "Many young people today spend a considerable amount of time on their smartphones.",
+            "Children nowadays use their phones loads."
+          ],
+          "answer": "Many young people today spend a considerable amount of time on their smartphones.",
+          "explanation": "'Kids', 'glued to' and 'loads' are informal. The formal version also avoids the overgeneralisation 'always'."
+        },
+        {
+          "prompt": "Which word makes the claim more cautious? 'Stricter gun laws ______ reduce violent crime.'",
+          "options": [
+            "definitely",
+            "will",
+            "could",
+            "must"
+          ],
+          "answer": "could",
+          "explanation": "Modal verbs such as could, may and might soften a claim. 'Will' and 'must' present it as certain, and 'definitely' needs a verb."
+        },
+        {
+          "prompt": "Choose the most formal option: 'The government should ______ the problem of youth unemployment.'",
+          "options": [
+            "address",
+            "deal with it",
+            "sort out",
+            "fix up"
+          ],
+          "answer": "address",
+          "explanation": "'Address a problem' is formal and precise. Phrasal verbs such as 'sort out' and 'fix up' are informal; 'deal with it' repeats the object."
+        },
+        {
+          "prompt": "Which sentence avoids overgeneralisation?",
+          "options": [
+            "Every elderly person refuses to use the internet.",
+            "All old people hate technology.",
+            "Old people can never learn to use computers.",
+            "Older people tend to be less comfortable with new technology than younger generations."
+          ],
+          "answer": "Older people tend to be less comfortable with new technology than younger generations.",
+          "explanation": "'Tend to' describes a general pattern without claiming it is true for everyone. 'All', 'never' and 'every' overgeneralise."
+        },
+        {
+          "prompt": "Which is the most appropriate way to give your opinion in an essay?",
+          "options": [
+            "I think, you know, this policy is pretty good.",
+            "Personally, I reckon this policy is great.",
+            "Me personally, I think the policy is good.",
+            "In my view, the benefits of this policy outweigh its drawbacks."
+          ],
+          "answer": "In my view, the benefits of this policy outweigh its drawbacks.",
+          "explanation": "'In my view' is a formal opinion phrase. 'You know', 'pretty', 'reckon' and 'me personally' are spoken English."
+        },
+        {
+          "prompt": "Choose the most formal replacement for 'A lot of': '______ research has been conducted on this topic.'",
+          "options": [
+            "Plenty of",
+            "A considerable amount of",
+            "Lots of",
+            "Many"
+          ],
+          "answer": "A considerable amount of",
+          "explanation": "'Research' is uncountable, so 'many' is wrong. 'Lots of' and 'plenty of' are informal; 'a considerable amount of' is formal."
+        },
+        {
+          "prompt": "Choose the more academic option: 'The situation is likely to ______ if investment increases.'",
+          "options": [
+            "improve",
+            "better up",
+            "get better",
+            "become more good"
+          ],
+          "answer": "improve",
+          "explanation": "Single-word verbs (improve) are usually more formal than phrasal or multi-word forms (get better). 'More good' should be 'better'."
+        },
+        {
+          "prompt": "Which sentence is written in an appropriate academic style?",
+          "options": [
+            "It is not clear whether this approach would work in every country.",
+            "It isn't clear if this'd work everywhere.",
+            "Nobody really knows if this'll work, right?",
+            "Who knows if this would work in every country?"
+          ],
+          "answer": "It is not clear whether this approach would work in every country.",
+          "explanation": "Avoid contractions (isn't, this'd), rhetorical questions and conversational tags such as 'right?' in IELTS essays."
+        },
+        {
+          "prompt": "Choose the best hedging word: '______, raising taxes on fuel would encourage people to use public transport.'",
+          "options": [
+            "Obviously",
+            "Certainly",
+            "Arguably",
+            "Undoubtedly"
+          ],
+          "answer": "Arguably",
+          "explanation": "'Arguably' signals that the writer is putting forward a reasonable claim, not a proven fact. The other options increase certainty."
+        },
+        {
+          "prompt": "Which version replaces the phrasal verb with a more formal verb? 'Scientists are looking into the causes of the disease.'",
+          "options": [
+            "Scientists are investigating the causes of the disease.",
+            "Scientists are seeing the causes of the disease.",
+            "Scientists are looking at into the causes of the disease.",
+            "Scientists are checking out the causes of the disease."
+          ],
+          "answer": "Scientists are investigating the causes of the disease.",
+          "explanation": "'Look into' = 'investigate'. 'See' does not mean 'examine', and 'check out' is informal."
+        },
+        {
+          "prompt": "Which is the best way to soften this claim: 'Homework is useless.'?",
+          "options": [
+            "Homework is kind of useless.",
+            "Homework may be of limited value, particularly for younger children.",
+            "Homework is a bit useless, I guess.",
+            "Homework is totally useless for everyone."
+          ],
+          "answer": "Homework may be of limited value, particularly for younger children.",
+          "explanation": "'May be of limited value' softens the claim formally, and 'particularly for younger children' adds precision. 'Kind of' and 'I guess' are informal."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-cohesion",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Cohesion: connectors and referencing",
+      "instructions": "Choose the option that links the ideas logically and accurately. Some items ask you to type one word.",
+      "items": [
+        {
+          "prompt": "Many cities have introduced bike-sharing schemes. ______ schemes have reduced the number of short car journeys.",
+          "options": [
+            "It",
+            "That",
+            "This",
+            "These"
+          ],
+          "answer": "These",
+          "explanation": "'Schemes' is plural, so the reference word must be plural: 'These schemes' (or 'Such schemes')."
+        },
+        {
+          "prompt": "Governments could raise taxes on sugary drinks. ______ would discourage excessive consumption.",
+          "options": [
+            "Them",
+            "These",
+            "Such a measure",
+            "Such measure"
+          ],
+          "answer": "Such a measure",
+          "explanation": "A summary noun ('Such a measure', 'This policy') refers back to the whole idea. 'Such' + singular countable noun needs 'a'."
+        },
+        {
+          "prompt": "Many people move to cities for work. ______, rural areas are left with ageing populations.",
+          "options": [
+            "Similarly",
+            "In contrast",
+            "Consequently",
+            "Nevertheless"
+          ],
+          "answer": "Consequently",
+          "explanation": "The ageing rural population is a result of migration to cities, so a consequence linker is needed."
+        },
+        {
+          "prompt": "Nuclear power produces few carbon emissions. ______, the disposal of radioactive waste remains a serious concern.",
+          "options": [
+            "For example",
+            "Therefore",
+            "Furthermore",
+            "Nevertheless"
+          ],
+          "answer": "Nevertheless",
+          "explanation": "The second sentence presents a problem that contrasts with the advantage, so a concession linker is needed."
+        },
+        {
+          "prompt": "Children learn languages easily. Which sentence continues the idea most effectively?",
+          "options": [
+            "Children learn languages easily, this declines with age.",
+            "Children's ability to learn languages easily tends to decline when children get older.",
+            "It tends to decline it with age.",
+            "This ability tends to decline with age."
+          ],
+          "answer": "This ability tends to decline with age.",
+          "explanation": "'This ability' refers back to the previous idea and avoids repetition. Repeating 'children' and 'learn languages' is clumsy."
+        },
+        {
+          "prompt": "Some argue that zoos protect endangered species. ______, many zoos run breeding programmes for animals at risk of extinction.",
+          "options": [
+            "Indeed",
+            "Instead",
+            "Otherwise",
+            "However"
+          ],
+          "answer": "Indeed",
+          "explanation": "'Indeed' introduces information that supports and strengthens the previous point. The other options signal contrast or alternatives."
+        },
+        {
+          "prompt": "Which sentence is punctuated correctly?",
+          "options": [
+            "Many students work part-time therefore they have less time to study.",
+            "Many students work part-time, therefore they have less time to study.",
+            "Many students work part-time, therefore, they have less time to study.",
+            "Many students work part-time; therefore, they have less time to study."
+          ],
+          "answer": "Many students work part-time; therefore, they have less time to study.",
+          "explanation": "'Therefore', like 'however', is an adverb, not a conjunction. Use a semicolon or full stop before it, or join the clauses with 'so'."
+        },
+        {
+          "prompt": "Online news is free and instantly available. ______, many printed newspapers are struggling to survive.",
+          "options": [
+            "Similarly",
+            "In other words",
+            "As a result",
+            "Despite this"
+          ],
+          "answer": "As a result",
+          "explanation": "The difficulties of printed newspapers are a consequence of free online news."
+        },
+        {
+          "prompt": "Not all advertising is harmful. ______, public health campaigns use advertising techniques to promote healthy habits.",
+          "options": [
+            "Nonetheless",
+            "Consequently",
+            "For instance",
+            "In contrast"
+          ],
+          "answer": "For instance",
+          "explanation": "Public health campaigns are an example of advertising that is not harmful, so an example marker is needed."
+        },
+        {
+          "prompt": "Building more roads may ease congestion in the short term. ______, it often encourages more people to drive, so traffic eventually returns.",
+          "options": [
+            "In the long term, however",
+            "Similarly",
+            "For this reason",
+            "In addition"
+          ],
+          "answer": "In the long term, however",
+          "explanation": "The sentence contrasts short-term and long-term effects, so a contrast with a time reference is most logical."
+        },
+        {
+          "prompt": "Type one word: Parents and teachers both influence children's values, but the ______ usually have the greater impact, as children spend their earliest years at home.",
+          "answer": "former",
+          "accept": [
+            "former"
+          ],
+          "explanation": "'The former' refers to the first of two things mentioned (parents); 'the latter' refers to the second (teachers)."
+        },
+        {
+          "prompt": "Tuition fees could be abolished. ______, universities would need an alternative source of income.",
+          "options": [
+            "Despite this",
+            "Instead of",
+            "In that case",
+            "Otherwise"
+          ],
+          "answer": "In that case",
+          "explanation": "'In that case' means 'if that happened'. 'Otherwise' would mean 'if fees were not abolished', which is illogical."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-paraphrase",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Paraphrasing essay questions accurately",
+      "instructions": "Choose the paraphrase that keeps the exact meaning of the question. Watch for changes in strength, scope and cause–effect direction.",
+      "items": [
+        {
+          "prompt": "'Some people argue that it is more important to spend public money on promoting healthy lifestyles than on treating people who are already ill.'",
+          "options": [
+            "Some people believe that governments should stop treating sick people.",
+            "Some argue that public money should be divided equally between prevention and treatment.",
+            "It is often claimed that healthy lifestyles are more expensive than medical treatment.",
+            "It has been argued that public funds would be better spent on encouraging healthy habits than on treating existing illness."
+          ],
+          "answer": "It has been argued that public funds would be better spent on encouraging healthy habits than on treating existing illness.",
+          "explanation": "The question compares priorities ('more important'). It does not say treatment should stop or that funding should be equal."
+        },
+        {
+          "prompt": "'In some countries, young people are encouraged to work or travel for a year between finishing high school and starting university.'",
+          "options": [
+            "In many countries, young people must work for a year after graduating from university.",
+            "Some young people prefer travelling to studying at university.",
+            "In certain countries, school leavers are urged to take a year out to work or travel before beginning higher education.",
+            "In some countries, students travel abroad to study at university for a year."
+          ],
+          "answer": "In certain countries, school leavers are urged to take a year out to work or travel before beginning higher education.",
+          "explanation": "'Encouraged' ≠ 'must', and the gap year comes before university, not after it."
+        },
+        {
+          "prompt": "'The increasing use of technology in the classroom is reducing students' ability to concentrate.'",
+          "options": [
+            "The use of technology in classrooms has completely destroyed students' concentration.",
+            "Technology in classrooms is helping students to focus better.",
+            "Students who cannot concentrate are using more technology in class.",
+            "Students' ability to focus is being weakened by the growing reliance on technology in schools."
+          ],
+          "answer": "Students' ability to focus is being weakened by the growing reliance on technology in schools.",
+          "explanation": "Keep the cause–effect direction (technology → weaker concentration). 'Completely destroyed' exaggerates the original claim."
+        },
+        {
+          "prompt": "'Some people think that museums should be enjoyable places to entertain people, while others believe that the purpose of museums is to educate.'",
+          "options": [
+            "Some think museums are boring, while others find them educational.",
+            "Opinions are divided as to whether museums should primarily entertain visitors or educate them.",
+            "Museums should educate people in an entertaining way, according to most people.",
+            "Most people believe museums are both entertaining and educational."
+          ],
+          "answer": "Opinions are divided as to whether museums should primarily entertain visitors or educate them.",
+          "explanation": "The question presents two competing views about the purpose of museums. 'Most people' and 'boring' change the meaning."
+        },
+        {
+          "prompt": "'Governments should spend money on railways rather than roads.'",
+          "options": [
+            "Governments should stop building railways and focus on roads.",
+            "Governments should spend equal amounts on railways and roads.",
+            "Railways are cheaper to build than roads.",
+            "State funding ought to be directed towards rail networks instead of road construction."
+          ],
+          "answer": "State funding ought to be directed towards rail networks instead of road construction.",
+          "explanation": "'Rather than' expresses a preference for one over the other. The distractors change it to equality, cost or the opposite preference."
+        },
+        {
+          "prompt": "'Many people believe that international tourism has damaged local cultures.'",
+          "options": [
+            "It is widely believed that global tourism has had a detrimental effect on local ways of life.",
+            "Many people believe that local cultures attract international tourists.",
+            "Some believe that tourism benefits local cultures.",
+            "Everyone agrees that tourism has destroyed all local cultures."
+          ],
+          "answer": "It is widely believed that global tourism has had a detrimental effect on local ways of life.",
+          "explanation": "'Many people believe' = 'it is widely believed'; 'damaged' = 'had a detrimental effect on'. 'Everyone' and 'destroyed all' exaggerate."
+        },
+        {
+          "prompt": "'Fewer people are reading books for pleasure than in the past.'",
+          "options": [
+            "Reading for enjoyment has become less common than it once was.",
+            "People read more books now, but for work rather than pleasure.",
+            "Books are less enjoyable than they used to be.",
+            "People no longer read books."
+          ],
+          "answer": "Reading for enjoyment has become less common than it once was.",
+          "explanation": "'Fewer people' describes a decrease, not a complete stop ('no longer'), and it says nothing about books being less enjoyable."
+        },
+        {
+          "prompt": "'Should wealthy nations be required to share their wealth with poorer nations?'",
+          "options": [
+            "Should wealthy nations be allowed to share their wealth voluntarily?",
+            "Should affluent countries be obliged to share their resources with less developed nations?",
+            "Are wealthy nations richer than poorer nations?",
+            "Should poorer nations ask wealthy nations for money?"
+          ],
+          "answer": "Should affluent countries be obliged to share their resources with less developed nations?",
+          "explanation": "'Required' = 'obliged'. 'Allowed ... voluntarily' changes an obligation into a choice."
+        },
+        {
+          "prompt": "'The best way to reduce traffic congestion is to provide free public transport.'",
+          "options": [
+            "Public transport should be cheaper in order to reduce pollution.",
+            "Traffic congestion is caused by expensive public transport.",
+            "Free public transport is one of several ways to reduce congestion.",
+            "Making public transport free of charge is the most effective means of easing traffic congestion."
+          ],
+          "answer": "Making public transport free of charge is the most effective means of easing traffic congestion.",
+          "explanation": "'The best way' is a superlative claim. 'One of several ways' weakens it, and the other options change the topic or the cause."
+        },
+        {
+          "prompt": "'Children today have less freedom than children in the past.'",
+          "options": [
+            "Children today want more freedom than their parents had.",
+            "Compared with previous generations, children today are given less independence.",
+            "In the past, children had no freedom at all.",
+            "Children today are given more freedom than in the past."
+          ],
+          "answer": "Compared with previous generations, children today are given less independence.",
+          "explanation": "The original is a comparison (less ... than). 'No freedom at all' exaggerates, and 'want more freedom' changes the meaning."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-thesis-topic",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Thesis statements and topic sentences",
+      "instructions": "Choose the clearest and most appropriate sentence for the question or paragraph described.",
+      "items": [
+        {
+          "prompt": "Question: 'Why do some people choose to live in large cities, and is this a positive or negative development?' Which thesis answers both parts?",
+          "options": [
+            "This essay will discuss why people live in cities.",
+            "I completely agree that people should live in cities.",
+            "People are drawn to cities mainly by employment and educational opportunities, and I would argue that this trend is largely positive, provided that urban growth is well managed.",
+            "Living in cities is positive and negative."
+          ],
+          "answer": "People are drawn to cities mainly by employment and educational opportunities, and I would argue that this trend is largely positive, provided that urban growth is well managed.",
+          "explanation": "A two-part question needs a thesis that answers both parts: the reasons and your evaluation. 'Agree' does not answer a 'positive or negative' question."
+        },
+        {
+          "prompt": "Question: 'Some people think governments should spend money on space exploration. To what extent do you agree?' Which is the clearest thesis?",
+          "options": [
+            "Space exploration is an interesting topic that many people discuss.",
+            "Although space research has produced valuable technologies, I believe public funds should prioritise urgent problems on Earth, such as poverty and climate change.",
+            "I partly agree and partly disagree, and both opinions are important.",
+            "There are many reasons for and against space exploration, which this essay will discuss."
+          ],
+          "answer": "Although space research has produced valuable technologies, I believe public funds should prioritise urgent problems on Earth, such as poverty and climate change.",
+          "explanation": "The best thesis concedes a point and then states a clear position with reasons. 'Partly agree' is acceptable only if you explain exactly which part."
+        },
+        {
+          "prompt": "Which is the best topic sentence for a paragraph supporting investment in cycle lanes?",
+          "options": [
+            "In some European cities, many people cycle to work.",
+            "Cycling is a type of transport.",
+            "The most compelling argument for investing in cycle lanes is their positive impact on public health.",
+            "Moreover, cars are expensive and pollute the air."
+          ],
+          "answer": "The most compelling argument for investing in cycle lanes is their positive impact on public health.",
+          "explanation": "A topic sentence states one controlling idea that the paragraph will develop. A fact or example is support, not a topic sentence."
+        },
+        {
+          "prompt": "A paragraph continues: '... For example, apprenticeships allow young people to earn while they learn, and employers gain workers trained to their exact needs.' Which topic sentence fits?",
+          "options": [
+            "Vocational training benefits both learners and employers.",
+            "Many young people do not know what career to choose.",
+            "University education is the only route to a successful career.",
+            "Employers often complain about graduates."
+          ],
+          "answer": "Vocational training benefits both learners and employers.",
+          "explanation": "The example shows benefits for learners and for employers, so the topic sentence must cover both."
+        },
+        {
+          "prompt": "Which conclusion is consistent with a thesis that fully supports banning private cars from city centres?",
+          "options": [
+            "In conclusion, city centres are important places.",
+            "In conclusion, cars should be allowed in city centres because people need them.",
+            "In conclusion, there are both advantages and disadvantages, so it is hard to decide.",
+            "In conclusion, removing private cars from city centres would create cleaner, safer and more pleasant urban environments."
+          ],
+          "answer": "In conclusion, removing private cars from city centres would create cleaner, safer and more pleasant urban environments.",
+          "explanation": "Your position must be the same in the introduction, body and conclusion. Changing or hiding your view lowers your Task Response score."
+        },
+        {
+          "prompt": "Question: 'Some say online learning will replace classroom teaching; others disagree. Discuss both views and give your own opinion.' Which is the best thesis?",
+          "options": [
+            "Classroom teaching is the traditional method of education.",
+            "Online learning is good.",
+            "I will not give my opinion, because both views are correct.",
+            "This essay will examine both perspectives before arguing that, on balance, online learning cannot fully replace classroom teaching."
+          ],
+          "answer": "This essay will examine both perspectives before arguing that, on balance, online learning cannot fully replace classroom teaching.",
+          "explanation": "An outline sentence is acceptable when it includes a clear position. The question asks for your opinion, so you must give one."
+        },
+        {
+          "prompt": "Question: 'More and more people are choosing to shop online. Is this a positive or negative development?' Which is the best thesis?",
+          "options": [
+            "Online shopping has many advantages and disadvantages.",
+            "People shop online because it is convenient.",
+            "I agree that online shopping is popular.",
+            "Overall, I regard this shift as positive, as it offers consumers greater choice and convenience, although it poses challenges for local shops."
+          ],
+          "answer": "Overall, I regard this shift as positive, as it offers consumers greater choice and convenience, although it poses challenges for local shops.",
+          "explanation": "Answer the question in its own terms: positive or negative. Listing advantages and disadvantages does not give a judgement."
+        },
+        {
+          "prompt": "Which is the most focused topic sentence?",
+          "options": [
+            "Tourism is an industry.",
+            "There are lots of problems with tourism and also benefits.",
+            "One key drawback of tourism is the strain it places on local water supplies in dry regions.",
+            "Tourism has many effects on the world."
+          ],
+          "answer": "One key drawback of tourism is the strain it places on local water supplies in dry regions.",
+          "explanation": "A focused topic sentence names one specific idea, so the paragraph can develop it in depth."
+        },
+        {
+          "prompt": "Question: 'What are the causes of childhood obesity, and how can it be tackled?' Which is the best thesis?",
+          "options": [
+            "I agree that childhood obesity is bad.",
+            "Childhood obesity is driven mainly by poor diets and inactive lifestyles, and it could be tackled through clearer food labelling and more physical activity in schools.",
+            "Obesity is a serious problem in many countries.",
+            "There are many causes and many solutions to obesity."
+          ],
+          "answer": "Childhood obesity is driven mainly by poor diets and inactive lifestyles, and it could be tackled through clearer food labelling and more physical activity in schools.",
+          "explanation": "A causes–solutions thesis should preview the main causes and the main solutions you will discuss."
+        },
+        {
+          "prompt": "The previous paragraph discussed the economic benefits of tourism. Which topic sentence links to it most effectively?",
+          "options": [
+            "Despite these economic gains, tourism can also place considerable strain on the environment.",
+            "Tourism is also bad.",
+            "Another thing is the environment and tourism.",
+            "Secondly, environment."
+          ],
+          "answer": "Despite these economic gains, tourism can also place considerable strain on the environment.",
+          "explanation": "'Despite these economic gains' refers back to the previous paragraph and introduces the new idea, creating cohesion between paragraphs."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-accuracy",
+      "stage": 2,
+      "task": "Both",
+      "title": "Accuracy check: agreement, run-ons and word order",
+      "instructions": "Choose the correct sentence or type the correct verb form.",
+      "items": [
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "A number of students who study abroad is rising.",
+            "The number of students who studies abroad is rising.",
+            "The number of students who study abroad are rising.",
+            "The number of students who study abroad is rising."
+          ],
+          "answer": "The number of students who study abroad is rising.",
+          "explanation": "The subject is 'the number' (singular), so the main verb is 'is'. Inside the relative clause, 'who' refers to 'students' (plural): 'who study'."
+        },
+        {
+          "prompt": "Which sentence is correctly punctuated (not a run-on or comma splice)?",
+          "options": [
+            "Many people work long hours, as a result, they have little time for their families.",
+            "Many people work long hours. As a result, they have little time for their families.",
+            "Many people work long hours, they have little time for their families.",
+            "Many people work long hours as a result they have little time for their families."
+          ],
+          "answer": "Many people work long hours. As a result, they have little time for their families.",
+          "explanation": "Two independent clauses cannot be joined by a comma alone. Use a full stop, a semicolon or a conjunction such as 'so'."
+        },
+        {
+          "prompt": "Type the correct form of the verb in brackets: Everyone in the community (benefit) ______ from cleaner air, which is why the scheme is so popular.",
+          "answer": "benefits",
+          "accept": [
+            "benefits"
+          ],
+          "explanation": "'Everyone', 'everybody' and 'each' take a singular verb: everyone benefits."
+        },
+        {
+          "prompt": "Choose the sentence with the correct word order.",
+          "options": [
+            "I strongly believe that this policy should be introduced.",
+            "I believe strongly this policy that should be introduced.",
+            "I believe strongly that should be introduced this policy.",
+            "Strongly I believe this policy should introduced."
+          ],
+          "answer": "I strongly believe that this policy should be introduced.",
+          "explanation": "English needs subject + verb + object order in every clause, and an adverb like 'strongly' usually goes before the main verb 'believe'."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "It is unclear why some students do perform better than others?",
+            "It is unclear why some students perform better than others.",
+            "It is unclear why do some students perform better than others.",
+            "It is unclear that why some students perform better than others."
+          ],
+          "answer": "It is unclear why some students perform better than others.",
+          "explanation": "In an embedded (indirect) question, use statement word order and no 'do': 'why some students perform', not 'why do some students perform'."
+        },
+        {
+          "prompt": "Type the correct present form of the verb in brackets: At present, neither the government nor local councils (be) ______ willing to fund the project.",
+          "answer": "are",
+          "accept": [
+            "are"
+          ],
+          "explanation": "With 'neither ... nor', the verb agrees with the nearer subject: 'local councils' is plural, so 'are'."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Young people often spend hours online.",
+            "Young people spend online often hours.",
+            "Often young people spend online hours.",
+            "Young people spend often hours online."
+          ],
+          "answer": "Young people often spend hours online.",
+          "explanation": "Frequency adverbs (often, usually, rarely) go before the main verb, not between the verb and its object."
+        },
+        {
+          "prompt": "Which sentence correctly fixes this run-on: 'Technology is developing rapidly older people may find it difficult to keep up.'?",
+          "options": [
+            "Technology is developing rapidly, therefore older people may find it difficult to keep up.",
+            "Technology is developing rapidly, older people may find it difficult to keep up.",
+            "Technology is developing rapidly, so older people may find it difficult to keep up.",
+            "Technology is developing rapidly so, older people may find it difficult to keep up."
+          ],
+          "answer": "Technology is developing rapidly, so older people may find it difficult to keep up.",
+          "explanation": "'So' is a conjunction and can join two clauses after a comma. 'Therefore' is an adverb and cannot follow a comma alone."
+        },
+        {
+          "prompt": "Type the correct form of the verb in brackets: Each of these solutions (have) ______ its own drawbacks.",
+          "answer": "has",
+          "accept": [
+            "has"
+          ],
+          "explanation": "'Each of' + plural noun takes a singular verb. The pronoun 'its' also shows that the subject is singular."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Children which grow up in poverty are more likely to leave school early.",
+            "Children who grows up in poverty are more likely to leave school early.",
+            "Children who grow up in poverty is more likely to leave school early.",
+            "Children who grow up in poverty are more likely to leave school early."
+          ],
+          "answer": "Children who grow up in poverty are more likely to leave school early.",
+          "explanation": "'Children' is plural, so both verbs are plural (grow, are). Use 'who', not 'which', for people."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Many people do not know how much sugar does their food contain.",
+            "Many people do not know how much sugar contains their food.",
+            "Many people do not know how much does sugar their food contain.",
+            "Many people do not know how much sugar their food contains."
+          ],
+          "answer": "Many people do not know how much sugar their food contains.",
+          "explanation": "Embedded question: statement word order (their food contains), no auxiliary 'does'. 'Sugar contains their food' reverses the meaning."
+        },
+        {
+          "prompt": "Type the correct present form of the verb in brackets: The police (be) ______ often criticised for responding slowly to minor crimes.",
+          "answer": "are",
+          "accept": [
+            "are"
+          ],
+          "explanation": "'The police' is always a plural noun in English, so it takes a plural verb: the police are."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-grammar-range",
+      "stage": 2,
+      "task": "Both",
+      "title": "Grammatical range: participle clauses, passives and conditionals",
+      "instructions": "Choose the correct option or type the missing word. These structures help you reach Band 8 for Grammatical Range and Accuracy.",
+      "items": [
+        {
+          "prompt": "______ in a rural area, I understand the challenges that farmers face.",
+          "options": [
+            "Having growing up",
+            "Growing up having",
+            "Having grown up",
+            "Grown up"
+          ],
+          "answer": "Having grown up",
+          "explanation": "'Having + past participle' shows an action completed before the main clause. Its subject must be the same as the main clause subject (I)."
+        },
+        {
+          "prompt": "Reduce the relative clause: 'Students who are given more freedom tend to become more independent.'",
+          "options": [
+            "Students are given more freedom tend to become more independent.",
+            "Students giving more freedom tend to become more independent.",
+            "Students having given more freedom tend to become more independent.",
+            "Students given more freedom tend to become more independent."
+          ],
+          "answer": "Students given more freedom tend to become more independent.",
+          "explanation": "A passive relative clause (who are given) reduces to a past participle (given). 'Giving' would mean the students give freedom to others."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Walking through the city centre, there was a lot of litter.",
+            "Walking through the city centre, the litter was very noticeable.",
+            "Walked through the city centre, I noticed the litter.",
+            "Walking through the city centre, I noticed how much litter there was."
+          ],
+          "answer": "Walking through the city centre, I noticed how much litter there was.",
+          "explanation": "The subject of the participle clause must be the subject of the main clause. Litter cannot walk, so options with 'the litter' or 'there' as the subject are dangling participles."
+        },
+        {
+          "prompt": "If more people ______ to university in the past, there would be more skilled workers today.",
+          "options": [
+            "would go",
+            "went",
+            "have gone",
+            "had gone"
+          ],
+          "answer": "had gone",
+          "explanation": "Mixed conditional: an imagined past condition (If + past perfect) with a present result (would + verb)."
+        },
+        {
+          "prompt": "It ______ that remote working will become even more widespread.",
+          "options": [
+            "expects",
+            "is expecting",
+            "has expected",
+            "is expected"
+          ],
+          "answer": "is expected",
+          "explanation": "The impersonal passive (It is expected / believed / thought that...) reports a general view without naming who holds it."
+        },
+        {
+          "prompt": "Many traditional crafts are in danger of ______.",
+          "options": [
+            "forgotten",
+            "being forgotten",
+            "forgetting",
+            "be forgotten"
+          ],
+          "answer": "being forgotten",
+          "explanation": "After a preposition (of) we use -ing. The crafts are forgotten by people, so the passive -ing form 'being forgotten' is needed."
+        },
+        {
+          "prompt": "Type one word (a form of 'force') to complete the participle clause: ______ by the high cost of living, many young adults continue to live with their parents.",
+          "answer": "Forced",
+          "accept": [
+            "forced"
+          ],
+          "explanation": "A past participle clause has a passive meaning: young adults are forced by the cost of living."
+        },
+        {
+          "prompt": "Provided that the scheme ______ properly funded, it could transform rural healthcare.",
+          "options": [
+            "being",
+            "is",
+            "would be",
+            "will be"
+          ],
+          "answer": "is",
+          "explanation": "'Provided that', like 'if' and 'unless', is followed by a present tense, not 'will' or 'would'."
+        },
+        {
+          "prompt": "The new law, ______ last year, has already reduced road accidents.",
+          "options": [
+            "introduced",
+            "was introduced",
+            "introducing",
+            "which introduced"
+          ],
+          "answer": "introduced",
+          "explanation": "The law was introduced by the government, so a past participle (passive meaning) is needed. 'Which introduced' would mean the law introduced something."
+        },
+        {
+          "prompt": "Type one word (a form of 'measure') to complete the passive: Exam results are not the only way in which learning can be ______.",
+          "answer": "measured",
+          "accept": [
+            "measured"
+          ],
+          "explanation": "Modal passive: can / should / must + be + past participle."
+        },
+        {
+          "prompt": "If young people were taught financial skills at school, they ______ fewer problems with debt.",
+          "options": [
+            "would have",
+            "have",
+            "would had",
+            "will have"
+          ],
+          "answer": "would have",
+          "explanation": "Second conditional: If + past simple (were taught), would + base form (would have)."
+        },
+        {
+          "prompt": "______ the risks of smoking, many teenagers still start the habit.",
+          "options": [
+            "Despite knowing",
+            "Despite of knowing",
+            "In spite knowing",
+            "Despite know"
+          ],
+          "answer": "Despite knowing",
+          "explanation": "'Despite' is followed by a noun or -ing form, with no 'of'. 'In spite' always needs 'of'."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-word-forms",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Word families for Band 8 vocabulary",
+      "instructions": "Type the correct form of the word in brackets. Write one word only. You may need a prefix.",
+      "items": [
+        {
+          "prompt": "The government has failed to (adequate) ______ address the housing shortage.",
+          "answer": "adequately",
+          "accept": [
+            "adequately"
+          ],
+          "explanation": "An adverb is needed to describe the verb 'address': adequate → adequately."
+        },
+        {
+          "prompt": "There is growing (aware) ______ of the risks of a sedentary lifestyle.",
+          "answer": "awareness",
+          "accept": [
+            "awareness"
+          ],
+          "explanation": "After the adjective 'growing' we need a noun: aware → awareness (awareness of)."
+        },
+        {
+          "prompt": "Some argue that heavy fines are a more effective (deter) ______ than prison sentences.",
+          "answer": "deterrent",
+          "accept": [
+            "deterrent"
+          ],
+          "explanation": "After 'a more effective' we need a noun. A 'deterrent' is something that discourages people from doing something. Note the double 'r'."
+        },
+        {
+          "prompt": "The rapid (urban) ______ of developing countries has created new challenges.",
+          "answer": "urbanisation",
+          "accept": [
+            "urbanisation",
+            "urbanization"
+          ],
+          "explanation": "Noun needed after 'The rapid': urban → urbanise → urbanisation. British spelling usually uses -isation."
+        },
+        {
+          "prompt": "Supermarkets should introduce measures to (minimum) ______ food waste.",
+          "answer": "minimise",
+          "accept": [
+            "minimise",
+            "minimize"
+          ],
+          "explanation": "After 'to' we need a verb: minimum → minimise (to reduce to the smallest amount possible)."
+        },
+        {
+          "prompt": "Cultural (diverse) ______ can enrich a society.",
+          "answer": "diversity",
+          "accept": [
+            "diversity"
+          ],
+          "explanation": "A noun is needed as the subject: diverse → diversity."
+        },
+        {
+          "prompt": "Wealthy nations have a moral (oblige) ______ to help developing countries.",
+          "answer": "obligation",
+          "accept": [
+            "obligation"
+          ],
+          "explanation": "After 'a moral' we need a noun: oblige → obligation (an obligation to do something)."
+        },
+        {
+          "prompt": "The (prevent) ______ of disease is generally cheaper than its treatment.",
+          "answer": "prevention",
+          "accept": [
+            "prevention"
+          ],
+          "explanation": "Noun needed after 'The': prevent → prevention. It also mirrors 'treatment' (parallel nouns)."
+        },
+        {
+          "prompt": "Critics argue that the current pension system is (sustain) ______ in the long term and will need to be reformed.",
+          "answer": "unsustainable",
+          "accept": [
+            "unsustainable"
+          ],
+          "explanation": "The meaning is negative (it will need to be reformed), so add the prefix un-: sustain → sustainable → unsustainable."
+        },
+        {
+          "prompt": "Children should be taught to use the internet (responsible) ______.",
+          "answer": "responsibly",
+          "accept": [
+            "responsibly"
+          ],
+          "explanation": "An adverb is needed to describe how they use the internet: responsible → responsibly (drop the 'e', add 'y')."
+        },
+        {
+          "prompt": "The (rely) ______ of online sources varies considerably.",
+          "answer": "reliability",
+          "accept": [
+            "reliability"
+          ],
+          "explanation": "Noun needed after 'The': rely → reliable → reliability."
+        },
+        {
+          "prompt": "Many teenagers feel (pressure) ______ to follow fashion trends.",
+          "answer": "pressured",
+          "accept": [
+            "pressured",
+            "pressurised",
+            "pressurized"
+          ],
+          "explanation": "After 'feel' we need an adjective with a passive meaning: pressured (British English also uses 'pressurised')."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s2-band-up",
+      "stage": 2,
+      "task": "Task 2",
+      "title": "Choose the higher-band version (Band 7 to 8)",
+      "instructions": "Choose the sentence that would score highest. Look for precise collocations, accurate complex grammar and clear development of the idea.",
+      "items": [
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Governments should invest more in renewable energy because it is better for the environment.",
+            "Governments should invest in renewable energy, as it is less harmful to the environment than fossil fuels.",
+            "Greater state investment in renewable energy would reduce dependence on fossil fuels and curb carbon emissions."
+          ],
+          "answer": "Greater state investment in renewable energy would reduce dependence on fossil fuels and curb carbon emissions.",
+          "explanation": "The strongest version uses a noun phrase as subject (Greater state investment) and precise collocations (reduce dependence on, curb emissions)."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Many people move to cities to find jobs, which causes problems.",
+            "The influx of job seekers into cities has placed considerable strain on housing and public services.",
+            "A lot of people go to cities for jobs and this makes problems for houses."
+          ],
+          "answer": "The influx of job seekers into cities has placed considerable strain on housing and public services.",
+          "explanation": "'Influx', 'place strain on' and 'public services' are precise. 'Causes problems' is vague: which problems?"
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Advertising makes children want things they do not need.",
+            "Advertising aimed at children can create a desire for products they neither need nor fully understand.",
+            "Advertising which is for children makes them want many unnecessary things."
+          ],
+          "answer": "Advertising aimed at children can create a desire for products they neither need nor fully understand.",
+          "explanation": "'Aimed at children' is a reduced relative clause, and 'neither ... nor' adds grammatical range. 'Things' is vague."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Studying online saves time and money, but students miss social contact.",
+            "Although online study is cost-effective and flexible, it deprives learners of the social interaction that is central to university life.",
+            "Online study is good for time and money, but it is bad for social life."
+          ],
+          "answer": "Although online study is cost-effective and flexible, it deprives learners of the social interaction that is central to university life.",
+          "explanation": "A concessive clause, precise adjectives (cost-effective) and the collocation 'deprive somebody of something' lift this to Band 8."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "When unemployment goes up, crime is also higher.",
+            "Crime rates go up when there is unemployment.",
+            "There appears to be a correlation between rising unemployment and higher crime rates."
+          ],
+          "answer": "There appears to be a correlation between rising unemployment and higher crime rates.",
+          "explanation": "'Correlation' is precise, and 'appears to be' hedges the claim appropriately. The others use informal 'go up' and state the link too simply."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Social media lets people keep in touch, but it can also make them feel lonely.",
+            "While social media enables people to maintain contact across long distances, excessive use has been linked to feelings of isolation.",
+            "Social media is good for contact but bad for loneliness."
+          ],
+          "answer": "While social media enables people to maintain contact across long distances, excessive use has been linked to feelings of isolation.",
+          "explanation": "The strongest version uses a 'while' clause, a passive (has been linked to) and precise vocabulary. 'Bad for loneliness' does not make sense."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "The government needs to tackle traffic congestion through a combination of road pricing and improved public transport.",
+            "The government must solve the problem of traffic.",
+            "The government needs to do something about the traffic problem quickly."
+          ],
+          "answer": "The government needs to tackle traffic congestion through a combination of road pricing and improved public transport.",
+          "explanation": "Band 8 answers are specific: they say how a problem should be tackled. 'Do something about' is vague and informal."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Companies should keep older workers because they have experience.",
+            "Older workers have a lot of experience, so companies should keep them.",
+            "Retaining older employees allows companies to benefit from their accumulated expertise."
+          ],
+          "answer": "Retaining older employees allows companies to benefit from their accumulated expertise.",
+          "explanation": "An -ing subject (Retaining older employees), 'allow somebody to' and 'accumulated expertise' show range and precision."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Although tourism generates revenue and employment, it can also degrade fragile ecosystems.",
+            "Tourism helps the economy, but it also harms the environment in many ways.",
+            "Tourism helps the economy but harms the environment."
+          ],
+          "answer": "Although tourism generates revenue and employment, it can also degrade fragile ecosystems.",
+          "explanation": "'Generate revenue', 'degrade' and 'fragile ecosystems' are precise collocations, and the concessive clause shows range."
+        },
+        {
+          "prompt": "Which sentence is the strongest?",
+          "options": [
+            "Abolishing tuition fees would widen access to higher education for students from low-income backgrounds.",
+            "If university was free, more poor students could study there.",
+            "Free university would let more poor students study."
+          ],
+          "answer": "Abolishing tuition fees would widen access to higher education for students from low-income backgrounds.",
+          "explanation": "'Abolish fees', 'widen access to' and 'low-income backgrounds' are precise and tactful. 'Poor students' is less precise and can sound blunt."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s3-nominalisation",
+      "stage": 3,
+      "task": "Task 2",
+      "title": "Nominalisation: writing with noun phrases",
+      "instructions": "Choose the best nominalised version or type the noun that completes the rewritten sentence.",
+      "items": [
+        {
+          "prompt": "Choose the best nominalised version: 'Because people are increasingly using cars, the air in cities is getting worse.'",
+          "options": [
+            "Because of people are using cars, air quality worsens.",
+            "The increasing of car using makes the air bad.",
+            "People use cars more and more, so the air in cities gets worse.",
+            "The increasing use of private cars has led to a deterioration in urban air quality."
+          ],
+          "answer": "The increasing use of private cars has led to a deterioration in urban air quality.",
+          "explanation": "Nominalisation turns actions into nouns (use, deterioration), so one clause can express cause and effect concisely. 'Because of' must be followed by a noun phrase, not a clause."
+        },
+        {
+          "prompt": "'The government failed to act, which worsened the crisis.' → 'The government's ______ to act worsened the crisis.' (noun form of 'fail')",
+          "answer": "failure",
+          "accept": [
+            "failure"
+          ],
+          "explanation": "fail → failure. 'Failure to do something' is a common academic noun pattern."
+        },
+        {
+          "prompt": "'Prices rose sharply, which affected low-income families.' → 'The sharp ______ in prices affected low-income families.' (noun form of 'rise')",
+          "answer": "rise",
+          "accept": [
+            "rise"
+          ],
+          "explanation": "'Rise' is both a verb and a noun: a sharp rise in prices. The adjective 'sharp' replaces the adverb 'sharply'."
+        },
+        {
+          "prompt": "'If we reduce waste, we will save money.' → 'A ______ in waste will save money.' (noun form of 'reduce')",
+          "answer": "reduction",
+          "accept": [
+            "reduction"
+          ],
+          "explanation": "reduce → reduction. Note the preposition: a reduction in something."
+        },
+        {
+          "prompt": "Which version is the most concise and academic?",
+          "options": [
+            "When a tax is introduced on sugar, then manufacturers may begin to be changing the products.",
+            "If they introduce a tax on sugar, manufacturers could start to change what they put in their products.",
+            "Introducing of sugar tax could make manufacturers change products.",
+            "The introduction of a sugar tax could prompt manufacturers to reformulate their products."
+          ],
+          "answer": "The introduction of a sugar tax could prompt manufacturers to reformulate their products.",
+          "explanation": "'The introduction of' turns the condition into a noun phrase subject. 'Introducing of' is wrong: use either 'introducing a tax' or 'the introduction of a tax'."
+        },
+        {
+          "prompt": "'Society is ageing rapidly, and this puts pressure on pension systems.' → 'The rapid ______ of society puts pressure on pension systems.' (noun meaning 'the process of growing older')",
+          "answer": "ageing",
+          "accept": [
+            "ageing",
+            "aging"
+          ],
+          "explanation": "The -ing form can act as a noun: the ageing of society. 'Ageing' is the British spelling; 'aging' is American."
+        },
+        {
+          "prompt": "Which nominalised sentence is grammatically correct?",
+          "options": [
+            "The fail of many start-ups can be attributed to a lack of funding.",
+            "The failing of many start-ups can be attributed to lack funding.",
+            "The failure of many start-ups can be attributed to lacking of funding.",
+            "The failure of many start-ups can be attributed to a lack of funding."
+          ],
+          "answer": "The failure of many start-ups can be attributed to a lack of funding.",
+          "explanation": "Use the true noun forms: failure (not 'fail') and 'a lack of' (not 'lack funding' or 'lacking of')."
+        },
+        {
+          "prompt": "'When children are exposed to violence on screen, their behaviour may be affected.' → '______ to on-screen violence may affect children's behaviour.' (noun form of 'expose')",
+          "answer": "Exposure",
+          "accept": [
+            "exposure"
+          ],
+          "explanation": "expose → exposure. The noun keeps the same preposition: exposure to something."
+        },
+        {
+          "prompt": "Which sentence uses nominalisation effectively without becoming unclear?",
+          "options": [
+            "Online learning has expanded, and so it has made access to education wider.",
+            "The expansion of the provision of the facilitation of online learning has caused the widening of access.",
+            "The expansion of online learning has widened access to education.",
+            "The online learning expansion widening access to education."
+          ],
+          "answer": "The expansion of online learning has widened access to education.",
+          "explanation": "Good nominalisation is concise and clear. Stacking 'of' phrases makes a sentence hard to read, and the last option has no main verb."
+        },
+        {
+          "prompt": "'Governments should invest more in early education.' → 'Greater ______ in early education is needed.' (noun form of 'invest')",
+          "answer": "investment",
+          "accept": [
+            "investment"
+          ],
+          "explanation": "invest → investment (investment in something). The adjective 'greater' replaces the adverb 'more'."
+        },
+        {
+          "prompt": "Choose the best nominalised version: 'People are becoming more aware of mental health, so more people are asking for help.'",
+          "options": [
+            "The growth of the awareness of the mental health has made people are asking help more.",
+            "Growing awareness of mental health issues has led to an increase in the number of people seeking help.",
+            "People's awareness growing about mental health makes more asking for help.",
+            "Growing aware of mental health has led to more people ask for help."
+          ],
+          "answer": "Growing awareness of mental health issues has led to an increase in the number of people seeking help.",
+          "explanation": "'Growing awareness of' and 'an increase in the number of' are accurate noun phrases. 'Lead to' is followed by a noun or -ing form, not a base verb."
+        },
+        {
+          "prompt": "'The city has changed its transport system dramatically.' → 'The city's transport system has undergone a dramatic ______.' (noun form of 'transform')",
+          "answer": "transformation",
+          "accept": [
+            "transformation"
+          ],
+          "explanation": "transform → transformation. 'Undergo a transformation / change / reform' is a strong academic collocation."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s3-inversion-cleft",
+      "stage": 3,
+      "task": "Both",
+      "title": "Emphasis: inversion and cleft sentences",
+      "instructions": "Choose the correct option or type the missing word. Use these structures sparingly, for emphasis.",
+      "items": [
+        {
+          "prompt": "Not only ______ pollution, but it also wastes valuable land.",
+          "options": [
+            "does urban sprawl increase",
+            "increases urban sprawl",
+            "urban sprawl increases",
+            "urban sprawl does increase"
+          ],
+          "answer": "does urban sprawl increase",
+          "explanation": "After a negative phrase at the start of a clause (Not only), use question word order: auxiliary + subject + verb."
+        },
+        {
+          "prompt": "Rarely ______ such a rapid change in public attitudes.",
+          "options": [
+            "has society witnessed",
+            "has witnessed society",
+            "society witnessed",
+            "society has witnessed"
+          ],
+          "answer": "has society witnessed",
+          "explanation": "'Rarely', 'seldom' and 'never' at the start of a sentence trigger inversion: Rarely has society witnessed..."
+        },
+        {
+          "prompt": "______ the government acted sooner, the crisis might have been avoided.",
+          "options": [
+            "If",
+            "Had",
+            "Should",
+            "Were"
+          ],
+          "answer": "Had",
+          "explanation": "Inverted third conditional: Had + subject + past participle = If the government had acted. 'If the government acted' would be the wrong tense for a past result."
+        },
+        {
+          "prompt": "Only when the true costs are understood ______ to change their behaviour.",
+          "options": [
+            "will consumers begin",
+            "consumers begin",
+            "do consumers will begin",
+            "consumers will begin"
+          ],
+          "answer": "will consumers begin",
+          "explanation": "With 'Only when ...', the inversion happens in the main clause, not in the 'when' clause: Only when X ..., will consumers begin."
+        },
+        {
+          "prompt": "______ funding to be cut, many rural schools would close.",
+          "options": [
+            "Was",
+            "Had",
+            "Were",
+            "If"
+          ],
+          "answer": "Were",
+          "explanation": "Inverted conditional: Were + subject + to-infinitive = If funding were to be cut. 'Was' is not used in this structure."
+        },
+        {
+          "prompt": "It is not the cost of housing ______ deters young people from moving to the capital, but the lack of jobs.",
+          "options": [
+            "what",
+            "who",
+            "that",
+            "which it"
+          ],
+          "answer": "that",
+          "explanation": "An it-cleft uses 'It is/was X that ...' to focus on X. 'What' is used in a different structure (What deters them is...)."
+        },
+        {
+          "prompt": "______ many families need is not more advice but more affordable childcare.",
+          "options": [
+            "What",
+            "It",
+            "Which",
+            "That"
+          ],
+          "answer": "What",
+          "explanation": "A wh-cleft (What + clause + is ...) puts the focus on the final information: more affordable childcare."
+        },
+        {
+          "prompt": "Type the missing word: Under no ______ should children be left unsupervised online for long periods.",
+          "answer": "circumstances",
+          "accept": [
+            "circumstances"
+          ],
+          "explanation": "'Under no circumstances' is a fixed negative phrase that triggers inversion (should children be). It is always plural."
+        },
+        {
+          "prompt": "Type the missing auxiliary verb: Little ______ policymakers realise how quickly the technology would spread.",
+          "answer": "did",
+          "accept": [
+            "did"
+          ],
+          "explanation": "'Little' at the start of a sentence means 'not at all' and triggers inversion. In the past simple, add 'did': Little did they realise..."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Seldom do politicians admitted that their policies have failed.",
+            "Seldom do politicians admit that their policies have failed.",
+            "Seldom politicians admit that their policies have failed.",
+            "Seldom politicians do admit that their policies have failed."
+          ],
+          "answer": "Seldom do politicians admit that their policies have failed.",
+          "explanation": "Seldom + auxiliary + subject + base verb. After 'do/does/did' the main verb is in the base form (admit, not admitted)."
+        },
+        {
+          "prompt": "No sooner had the factory opened ______ residents began to complain about the noise.",
+          "options": [
+            "when",
+            "that",
+            "than",
+            "then"
+          ],
+          "answer": "than",
+          "explanation": "The fixed pattern is 'No sooner had X happened than Y happened'. Compare 'Hardly / Scarcely had X happened when Y happened'."
+        },
+        {
+          "prompt": "Type one word to complete the cleft sentence: It is only by working together ______ nations can address climate change.",
+          "answer": "that",
+          "accept": [
+            "that"
+          ],
+          "explanation": "It-cleft: It is + focus (only by working together) + that + rest of the sentence."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s3-concession",
+      "stage": 3,
+      "task": "Task 2",
+      "title": "Concessive structures for balanced argument",
+      "instructions": "Choose or type the option that correctly concedes a point before arguing against it.",
+      "items": [
+        {
+          "prompt": "______ it may be, a sugar tax will not solve obesity on its own.",
+          "options": [
+            "Even effective",
+            "Although effective as",
+            "Effective as",
+            "As effective"
+          ],
+          "answer": "Effective as",
+          "explanation": "Adjective + as + subject + verb is a formal concessive pattern: 'Effective as it may be' = 'Although it may be effective'."
+        },
+        {
+          "prompt": "______ the merits of standardised testing, it cannot measure creativity.",
+          "options": [
+            "Whichever",
+            "However",
+            "Whatever",
+            "Although"
+          ],
+          "answer": "Whatever",
+          "explanation": "'Whatever the merits of X' (no verb needed) concedes that X has some advantages. 'However' is followed by an adjective or adverb, and 'although' by a clause."
+        },
+        {
+          "prompt": "______ much governments spend on roads, congestion tends to return.",
+          "options": [
+            "Although",
+            "Whatever",
+            "However",
+            "Despite"
+          ],
+          "answer": "However",
+          "explanation": "'However + much/many/adjective + clause' means 'it does not matter how much'."
+        },
+        {
+          "prompt": "Admittedly, online learning lacks social interaction. ______, it offers unparalleled flexibility.",
+          "options": [
+            "Although",
+            "Whereas",
+            "Despite",
+            "Nonetheless"
+          ],
+          "answer": "Nonetheless",
+          "explanation": "After a concession sentence (Admittedly...), a sentence adverb such as 'Nonetheless' introduces the counter-argument. 'Despite', 'although' and 'whereas' cannot be used alone with a comma like this."
+        },
+        {
+          "prompt": "Which is the most effective concession followed by a counter-argument?",
+          "options": [
+            "While it is true that tourism creates jobs, these are often seasonal and poorly paid.",
+            "Although tourism creates jobs, but these are often seasonal and poorly paid.",
+            "Tourism creates jobs, while it is true they are seasonal, they are poorly paid.",
+            "Despite tourism creates jobs, these are often seasonal and poorly paid."
+          ],
+          "answer": "While it is true that tourism creates jobs, these are often seasonal and poorly paid.",
+          "explanation": "'While it is true that X, Y' concedes X and then argues Y in one accurate sentence. Do not combine 'although' with 'but', or use 'despite' before a clause."
+        },
+        {
+          "prompt": "______ its critics claim, the scheme has reduced youth unemployment.",
+          "options": [
+            "Contrary to what",
+            "Despite what that",
+            "Opposite to what",
+            "Contrary to"
+          ],
+          "answer": "Contrary to what",
+          "explanation": "'Contrary to what X claims' is followed by a clause. Without 'what', 'contrary to' needs a noun: 'Contrary to its critics' claims'."
+        },
+        {
+          "prompt": "Granted, ______; however, the long-term benefits justify the initial expense.",
+          "options": [
+            "renewable energy requires substantial investment",
+            "that renewable energy requires substantial investment however",
+            "renewable energy requiring substantial investment",
+            "the investment renewable energy"
+          ],
+          "answer": "renewable energy requires substantial investment",
+          "explanation": "'Granted' (= I accept that) is followed by a full clause, and the counter-argument comes after 'however'."
+        },
+        {
+          "prompt": "Which sentence uses 'even though' correctly?",
+          "options": [
+            "Even fines have increased, littering remains common.",
+            "Even though the increase in fines, littering remains common.",
+            "Even though fines have increased, but littering remains common.",
+            "Even though fines have increased, littering remains common."
+          ],
+          "answer": "Even though fines have increased, littering remains common.",
+          "explanation": "'Even though' is a conjunction followed by a clause. 'Even' alone cannot join clauses, and 'but' must not be added."
+        },
+        {
+          "prompt": "______ convincing the economic arguments are, the social costs cannot be ignored.",
+          "options": [
+            "Whatever",
+            "Although",
+            "Much",
+            "However"
+          ],
+          "answer": "However",
+          "explanation": "'However + adjective + subject + verb' = 'no matter how convincing they are'."
+        },
+        {
+          "prompt": "Type one word: Much ______ I sympathise with this view, I cannot accept its conclusion.",
+          "answer": "as",
+          "accept": [
+            "as"
+          ],
+          "explanation": "'Much as I sympathise / agree / admire...' is a formal concessive structure meaning 'Although I sympathise very much'."
+        },
+        {
+          "prompt": "______ these concerns, the project went ahead as planned.",
+          "options": [
+            "Even though",
+            "Although",
+            "Notwithstanding",
+            "Nevertheless"
+          ],
+          "answer": "Notwithstanding",
+          "explanation": "'Notwithstanding' is a formal preposition meaning 'despite', so it can be followed directly by a noun phrase. The other options need a clause or a separate sentence."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s3-precision",
+      "stage": 3,
+      "task": "Task 2",
+      "title": "Subtle precision: choosing exactly the right word",
+      "instructions": "Choose the word that is precise and accurate in this context. Some items ask you to type one word.",
+      "items": [
+        {
+          "prompt": "Prolonged drought has ______ the shortage of clean water in the region.",
+          "options": [
+            "exacerbated",
+            "exasperated",
+            "accelerated",
+            "exaggerated"
+          ],
+          "answer": "exacerbated",
+          "explanation": "'Exacerbate' means to make a bad situation worse. 'Exaggerate' means to describe something as bigger than it is; 'exasperate' means to annoy a person."
+        },
+        {
+          "prompt": "The policy had the ______ effect of increasing waste, the opposite of what was intended.",
+          "options": [
+            "disinterested",
+            "unintended",
+            "inadvertent",
+            "uninterested"
+          ],
+          "answer": "unintended",
+          "explanation": "'Unintended effect / consequence' is the fixed collocation. 'Inadvertent' describes actions people do by accident; 'uninterested' and 'disinterested' describe people's attitudes."
+        },
+        {
+          "prompt": "Judges must remain ______ when deciding a case.",
+          "options": [
+            "indifferent",
+            "apathetic",
+            "impartial",
+            "uninterested"
+          ],
+          "answer": "impartial",
+          "explanation": "'Impartial' means not favouring either side. 'Uninterested', 'indifferent' and 'apathetic' mean not caring, which would be a criticism of a judge."
+        },
+        {
+          "prompt": "The scheme is designed to ______ the most vulnerable members of society.",
+          "options": [
+            "preserve",
+            "protect",
+            "conserve",
+            "maintain"
+          ],
+          "answer": "protect",
+          "explanation": "We 'protect' people from harm. We 'preserve' traditions or buildings and 'conserve' energy or wildlife habitats."
+        },
+        {
+          "prompt": "Critics ______ that the reforms were introduced without proper consultation.",
+          "options": [
+            "attend",
+            "pretend",
+            "intend",
+            "contend"
+          ],
+          "answer": "contend",
+          "explanation": "'Contend that' means to argue or claim. 'Pretend' means to behave as if something false is true."
+        },
+        {
+          "prompt": "Economic growth does not ______ lead to greater happiness.",
+          "options": [
+            "necessarily",
+            "needfully",
+            "essentially",
+            "necessary"
+          ],
+          "answer": "necessarily",
+          "explanation": "'Not necessarily' means 'not always or not automatically'. 'Necessary' is an adjective and cannot modify a verb."
+        },
+        {
+          "prompt": "The rise in obesity ______ with the spread of fast-food outlets.",
+          "options": [
+            "coincided",
+            "compared",
+            "collided",
+            "concurred"
+          ],
+          "answer": "coincided",
+          "explanation": "'Coincide with' means to happen at the same time. It describes timing carefully without claiming that one thing caused the other."
+        },
+        {
+          "prompt": "Short prison sentences are often ______: they fail to reduce reoffending at all.",
+          "options": [
+            "inefficient",
+            "ineffective",
+            "uneconomical",
+            "inexpensive"
+          ],
+          "answer": "ineffective",
+          "explanation": "'Ineffective' means it does not produce the desired result. 'Inefficient' means it produces the result but wastes time or resources."
+        },
+        {
+          "prompt": "Type 'affect' or 'effect': Rising temperatures will ______ crop yields in many regions.",
+          "answer": "affect",
+          "accept": [
+            "affect"
+          ],
+          "explanation": "'Affect' is usually the verb (to influence); 'effect' is usually the noun (an effect on). As a verb, 'effect' means 'to bring about' (effect change)."
+        },
+        {
+          "prompt": "The council's decision was based on ______ evidence rather than anecdote.",
+          "options": [
+            "imperial",
+            "empathetic",
+            "emphatic",
+            "empirical"
+          ],
+          "answer": "empirical",
+          "explanation": "'Empirical evidence' is based on observation or experiment. The other words look similar but mean 'relating to an empire', 'understanding feelings' and 'forceful'."
+        },
+        {
+          "prompt": "Access to clean water should be regarded as a basic human ______.",
+          "options": [
+            "liberty",
+            "right",
+            "privilege",
+            "rite"
+          ],
+          "answer": "right",
+          "explanation": "'A basic human right' is the fixed phrase. A 'privilege' is available only to some people, which contradicts 'basic'; a 'rite' is a ceremony."
+        },
+        {
+          "prompt": "The proposal was strongly ______ by parents, who feared it would increase class sizes.",
+          "options": [
+            "objected",
+            "disagreed",
+            "opposed",
+            "resisted against"
+          ],
+          "answer": "opposed",
+          "explanation": "'Oppose' is transitive, so it can be passive. 'Object' and 'disagree' need 'to/with' and cannot be passive like this; 'resist' takes no 'against'."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s3-natural-style",
+      "stage": 3,
+      "task": "Task 2",
+      "title": "Precise, not pretentious: avoiding over-sophistication",
+      "instructions": "Band 9 language is precise and natural, not ornate. Choose the most natural and accurate version.",
+      "items": [
+        {
+          "prompt": "Which sentence is best for an IELTS essay?",
+          "options": [
+            "A burgeoning plethora of employees now undertake their professional obligations in a remote modality.",
+            "A growing number of employees now work remotely.",
+            "Employees in their copious multitudes nowadays labour from their domiciles."
+          ],
+          "answer": "A growing number of employees now work remotely.",
+          "explanation": "Rare words used for decoration ('plethora', 'domiciles') make writing unnatural and often inaccurate. Examiners reward precision, not difficulty."
+        },
+        {
+          "prompt": "Which sentence is best for an IELTS essay?",
+          "options": [
+            "Smoking wreaks havoc upon the totality of corporeal organs.",
+            "The consumption of tobacco via inhalation is deleterious vis-à-vis the entirety of bodily organs.",
+            "Smoking damages almost every organ in the body."
+          ],
+          "answer": "Smoking damages almost every organ in the body.",
+          "explanation": "The first sentence is clear and precise. The others use inflated vocabulary and awkward phrases such as 'vis-à-vis'."
+        },
+        {
+          "prompt": "Which sentence is best for an IELTS essay?",
+          "options": [
+            "This policy is a double-edged sword with pros and cons, a real mixed blessing.",
+            "This policy encompasses a myriad of merits and demerits in equal measure.",
+            "This policy has clear strengths but also significant weaknesses."
+          ],
+          "answer": "This policy has clear strengths but also significant weaknesses.",
+          "explanation": "Stacking idioms ('double-edged sword', 'mixed blessing') is repetitive and informal. 'Merits and demerits' is old-fashioned and 'a myriad of' is overused."
+        },
+        {
+          "prompt": "Which sentence is best for an IELTS essay?",
+          "options": [
+            "Governments ought to pump much more cash into mental health, as it is a hot potato.",
+            "Governments should increase funding for mental health services.",
+            "It is incumbent upon governmental entities to augment the pecuniary resources apportioned to mental health."
+          ],
+          "answer": "Governments should increase funding for mental health services.",
+          "explanation": "The first sentence is formal and direct. The second is over-inflated ('pecuniary resources'), and the third is informal and misuses the idiom 'hot potato'."
+        },
+        {
+          "prompt": "Which sentence is best for an IELTS essay?",
+          "options": [
+            "Children learn largely by imitating the adults around them.",
+            "Children acquire knowledge by means of the emulation of the adult individuals in their proximity.",
+            "Kids pick stuff up by copying grown-ups."
+          ],
+          "answer": "Children learn largely by imitating the adults around them.",
+          "explanation": "'Imitating' is precise and natural. Over-nominalised phrases ('by means of the emulation of') are hard to read, and 'kids', 'stuff' and 'grown-ups' are informal."
+        },
+        {
+          "prompt": "Which conclusion is best for an IELTS essay?",
+          "options": [
+            "In a nutshell, at the end of the day, prevention is better than cure.",
+            "To culminate, it is irrefutably indubitable that prevention is superior to cure.",
+            "In conclusion, both approaches have merit, but prevention is more cost-effective than cure."
+          ],
+          "answer": "In conclusion, both approaches have merit, but prevention is more cost-effective than cure.",
+          "explanation": "'In a nutshell' and 'at the end of the day' are clichés. 'To culminate' is a misuse of the verb, and 'irrefutably indubitable' is redundant."
+        },
+        {
+          "prompt": "Choose the best word: 'The congestion charge has ______ traffic in the city centre.'",
+          "options": [
+            "mitigated",
+            "attenuated",
+            "ameliorated",
+            "reduced"
+          ],
+          "answer": "reduced",
+          "explanation": "'Reduce traffic' is the natural collocation. 'Ameliorate' means to improve a bad situation, so 'ameliorate traffic' is illogical, 'attenuate' is used mainly for signals or effects, and we mitigate risks or effects, not traffic."
+        },
+        {
+          "prompt": "Which sentence is best for an IELTS essay?",
+          "options": [
+            "A multitudinous quantity of youthful individuals grapple with the affordability of accommodation.",
+            "Many young people struggle to afford housing.",
+            "Many young people struggle to afford housing, which is a phenomenon of astronomical proportions."
+          ],
+          "answer": "Many young people struggle to afford housing.",
+          "explanation": "Adding dramatic phrases ('of astronomical proportions') exaggerates without adding meaning. Clear and accurate language scores higher."
+        },
+        {
+          "prompt": "Which sentence is best for an IELTS essay?",
+          "options": [
+            "The issue is of a multifaceted and multidimensional complexity.",
+            "The issue is not as black and white as it seems; every cloud has a silver lining.",
+            "The issue is more complex than it first appears."
+          ],
+          "answer": "The issue is more complex than it first appears.",
+          "explanation": "The idiom 'every cloud has a silver lining' has nothing to do with complexity, and 'multifaceted and multidimensional complexity' is repetitive."
+        },
+        {
+          "prompt": "Choose the best word: 'Excessive screen time may ______ children's sleep.'",
+          "options": [
+            "derange",
+            "disrupt",
+            "perturb",
+            "discombobulate"
+          ],
+          "answer": "disrupt",
+          "explanation": "'Disrupt sleep' is the natural collocation. 'Discombobulate' is humorous, and 'perturb' and 'derange' are not used with sleep."
+        },
+        {
+          "prompt": "Which sentence is best for an IELTS essay?",
+          "options": [
+            "Some people argue that zoos are cruel, whereas others posit that they are the bulwark against the extinction of imperilled fauna.",
+            "Some people argue that zoos are cruel, while others believe that they help to protect endangered species.",
+            "Zoos are cruel according to some, whilst others promulgate that they safeguard species extinction."
+          ],
+          "answer": "Some people argue that zoos are cruel, while others believe that they help to protect endangered species.",
+          "explanation": "The first sentence is balanced and clear. The second is ornate, and the third misuses 'promulgate' and says zoos 'safeguard extinction', the opposite of the intended meaning."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s3-band-ladder",
+      "stage": 3,
+      "task": "Task 2",
+      "title": "Band ladder: choose the Band 9 sentence",
+      "instructions": "Each option expresses a similar idea at a different band. Choose the Band 9 version: precise, fully accurate and well developed.",
+      "items": [
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "Pollution is a big problem in cities and it is bad for health.",
+            "Urban air pollution poses a serious threat to public health, particularly to children and older people with respiratory conditions.",
+            "Urban air pollution makes a serious threat to the public health, especially for elderly.",
+            "Air pollution is a serious problem in cities and harms people's health."
+          ],
+          "answer": "Urban air pollution poses a serious threat to public health, particularly to children and older people with respiratory conditions.",
+          "explanation": "The Band 9 version uses 'pose a threat to' accurately and specifies who is affected. 'Makes a threat', 'the public health' and 'for elderly' are errors."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "Technology is good for education because students can learn online.",
+            "Technology has widen access to education, letting students to take courses online regardless of their location.",
+            "Technology benefits education because students can access courses online.",
+            "Technology has widened access to education, enabling students to take courses online regardless of where they live."
+          ],
+          "answer": "Technology has widened access to education, enabling students to take courses online regardless of where they live.",
+          "explanation": "Look for full accuracy: 'has widen' should be 'has widened', and 'let' is followed by a base verb without 'to'."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "Prison does not stop criminals because they do crime again.",
+            "Prison often fails to stop criminals from reoffending.",
+            "Prison alone rarely deters the reoffending; without education and job training, many of ex-prisoners return to crime.",
+            "Prison alone rarely deters reoffending; without education and job training, many ex-prisoners return to crime."
+          ],
+          "answer": "Prison alone rarely deters reoffending; without education and job training, many ex-prisoners return to crime.",
+          "explanation": "'Reoffending' is used in a general sense, so it takes no article, and 'many of' needs a determiner ('many of the') or should be simply 'many'."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "Many people believe that wealth leads to happiness, but this is not always the case.",
+            "Many people think that money brings happiness, but this is not always true.",
+            "Although wealth can remove many sources of stress, it appear to contribute little for happiness once basic needs are met.",
+            "Although wealth can remove many sources of stress, it appears to contribute little to happiness once basic needs are met."
+          ],
+          "answer": "Although wealth can remove many sources of stress, it appears to contribute little to happiness once basic needs are met.",
+          "explanation": "'It appears' needs third-person -s, and the collocation is 'contribute to'. The Band 9 version also hedges with 'appears to'."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "Historic buildings deserve to be preserved, since they offer a tangible link to a nation's past that cannot be replaced once lost.",
+            "Old buildings should be kept because they are part of history.",
+            "Historic buildings should be preserved because they are part of a country's heritage.",
+            "Historic buildings deserve to be preserved, since they offer a tangible link to a nation's past that cannot be replace once lost."
+          ],
+          "answer": "Historic buildings deserve to be preserved, since they offer a tangible link to a nation's past that cannot be replaced once lost.",
+          "explanation": "The passive after 'cannot be' needs a past participle: 'cannot be replaced'. One small error separates Band 8 from Band 9."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "Fast food is unhealthy, so the government should make it expensive.",
+            "Taxing foods high in sugar and saturated fat could encourage healthier choices, although it would place a disproportionate burden on low-income households.",
+            "Governments should tax fast food because it is unhealthy.",
+            "Taxing foods high in sugar and saturated fat could encourage healthier choices, although it would place a disproportionate burden to low-income households."
+          ],
+          "answer": "Taxing foods high in sugar and saturated fat could encourage healthier choices, although it would place a disproportionate burden on low-income households.",
+          "explanation": "The collocation is 'place a burden on' (not 'to'). The Band 9 version also acknowledges a drawback, showing a balanced view."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "Children should learn languages when they are young because it is easy.",
+            "Introducing foreign languages in primary school makes sense, as younger learners tend to acquire pronunciation more readily than adults.",
+            "Introducing foreign languages in primary school make sense, as younger learners tend to acquire pronunciation more ready than adults.",
+            "Children should start learning foreign languages early, as it is easier for them."
+          ],
+          "answer": "Introducing foreign languages in primary school makes sense, as younger learners tend to acquire pronunciation more readily than adults.",
+          "explanation": "An -ing subject is singular (Introducing ... makes), and an adverb is needed to modify 'acquire' (readily)."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "People use cars too much and this causes traffic.",
+            "Over-reliance on private cars is a major cause of traffic congestion.",
+            "Over-reliance on private cars is a major cause of congestion, and it is unlikely to decline unless public transport becomes a genuinely convenient alternative.",
+            "Over-reliance on private cars is a major cause for congestion, and it is unlikely to decline unless public transport become a genuinely convenient alternative."
+          ],
+          "answer": "Over-reliance on private cars is a major cause of congestion, and it is unlikely to decline unless public transport becomes a genuinely convenient alternative.",
+          "explanation": "The collocation is 'a cause of', and 'public transport' is singular (becomes). The Band 9 version also develops the idea with a condition."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "While working from home eliminates commuting time, it can blur the boundary among professional and private life.",
+            "Working from home has both advantages and disadvantages for employees.",
+            "Working from home is good and bad.",
+            "While working from home eliminates commuting time, it can blur the boundary between professional and private life."
+          ],
+          "answer": "While working from home eliminates commuting time, it can blur the boundary between professional and private life.",
+          "explanation": "Use 'between' for two things (professional and private life). The Band 9 version contrasts a specific benefit with a specific drawback."
+        },
+        {
+          "prompt": "Choose the Band 9 version.",
+          "options": [
+            "Some jobs will go because of robots.",
+            "Automation is likely to displace workers in routine roles, while creating demand for skills that machines cannot easily replicate.",
+            "Automation is likely to displace workers in routine roles, while creating demand of skills that machines cannot easily replicate.",
+            "Automation will probably replace some jobs in the future."
+          ],
+          "answer": "Automation is likely to displace workers in routine roles, while creating demand for skills that machines cannot easily replicate.",
+          "explanation": "The collocation is 'demand for' something. The Band 9 version is precise about which workers are affected and why."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s3-collocations",
+      "stage": 3,
+      "task": "Task 2",
+      "title": "Advanced collocations for Band 9",
+      "instructions": "Choose or type the word that completes a precise, natural collocation. For typed answers, use the clue in brackets.",
+      "items": [
+        {
+          "prompt": "Critics argue that selective schools p______ social inequality. (verb, 10 letters, meaning 'cause something to continue')",
+          "answer": "perpetuate",
+          "accept": [
+            "perpetuate"
+          ],
+          "explanation": "'Perpetuate inequality / stereotypes / a cycle of poverty' means to make a bad situation continue."
+        },
+        {
+          "prompt": "High levels of household debt can have ______ consequences for the wider economy. (compound adjective beginning 'far-', meaning 'having a wide effect')",
+          "answer": "far-reaching",
+          "accept": [
+            "far-reaching",
+            "far reaching"
+          ],
+          "explanation": "'Far-reaching consequences / implications / effects' is a strong collocation. It is usually hyphenated before a noun."
+        },
+        {
+          "prompt": "Unless emissions are cut, the damage to coral reefs may become ______.",
+          "options": [
+            "undoable",
+            "unreturnable",
+            "irreversible",
+            "irrevocably"
+          ],
+          "answer": "irreversible",
+          "explanation": "'Irreversible damage' cannot be undone. 'Irrevocably' is an adverb, and 'unreturnable' describes goods that cannot be returned to a shop."
+        },
+        {
+          "prompt": "Governments must introduce s______ measures to reduce plastic waste. (adjective, 9 letters, meaning 'very strict')",
+          "answer": "stringent",
+          "accept": [
+            "stringent"
+          ],
+          "explanation": "'Stringent measures / regulations / standards' means very strict rules."
+        },
+        {
+          "prompt": "The disappearance of local languages could lead to the i______ loss of cultural knowledge. (adjective, 13 letters, meaning 'impossible to replace or recover')",
+          "answer": "irreplaceable",
+          "accept": [
+            "irreplaceable",
+            "irretrievable"
+          ],
+          "explanation": "'Irreplaceable' (cannot be replaced) and 'irretrievable' (cannot be recovered) both collocate naturally with 'loss'."
+        },
+        {
+          "prompt": "Social media companies have come under i______ scrutiny over data privacy. (adjective, 10 letters, meaning 'growing')",
+          "answer": "increasing",
+          "accept": [
+            "increasing"
+          ],
+          "explanation": "'Come under (increasing / intense) scrutiny' means to be examined critically by the public or the authorities."
+        },
+        {
+          "prompt": "Investment in public transport could a______ congestion in the capital. (verb, 9 letters, meaning 'make less severe')",
+          "answer": "alleviate",
+          "accept": [
+            "alleviate"
+          ],
+          "explanation": "'Alleviate congestion / poverty / pressure' means to make a problem less severe."
+        },
+        {
+          "prompt": "There is a ______ consensus among scientists that human activity is warming the planet.",
+          "options": [
+            "thick",
+            "tall",
+            "broad",
+            "long"
+          ],
+          "answer": "broad",
+          "explanation": "'A broad (or general / overwhelming) consensus' means wide agreement. 'Long', 'tall' and 'thick' do not collocate with 'consensus'."
+        },
+        {
+          "prompt": "The government's response was criticised as a ______ measure that ignored the root causes of the problem.",
+          "options": [
+            "stopgap",
+            "standstill",
+            "stop-up",
+            "gapless"
+          ],
+          "answer": "stopgap",
+          "explanation": "A 'stopgap measure' is a temporary solution used until a proper one is found."
+        },
+        {
+          "prompt": "The proposal ______ fierce opposition from local residents.",
+          "options": [
+            "encountered with",
+            "faced to",
+            "came across",
+            "met with"
+          ],
+          "answer": "met with",
+          "explanation": "'Meet with opposition / criticism / resistance' is a fixed collocation. 'Face' and 'encounter' are used without a preposition."
+        },
+        {
+          "prompt": "Online misinformation can ______ public trust in institutions.",
+          "options": [
+            "undermine",
+            "underline",
+            "undergo",
+            "underlie"
+          ],
+          "answer": "undermine",
+          "explanation": "'Undermine trust' means to weaken it gradually. 'Underline' means to emphasise, and 'undergo' means to experience."
+        },
+        {
+          "prompt": "The new policy is a step in the right ______, but more needs to be done.",
+          "options": [
+            "route",
+            "way",
+            "path",
+            "direction"
+          ],
+          "answer": "direction",
+          "explanation": "'A step in the right direction' is a fixed expression for partial progress."
+        }
+      ]
+    },
+    {
+      "id": "wx-t2-s3-accuracy",
+      "stage": 3,
+      "task": "Both",
+      "title": "Accuracy at Band 9: subtle errors",
+      "instructions": "Choose the correct sentence or type the missing word. Band 9 writing is almost completely error-free.",
+      "items": [
+        {
+          "prompt": "Choose the sentence with correct parallel structure.",
+          "options": [
+            "The scheme aims to reduce costs, improve efficiency and protecting the environment.",
+            "The scheme aims to reduce costs, improving efficiency and the protection of the environment.",
+            "The scheme aims to reduce costs, improve efficiency and protect the environment.",
+            "The scheme aims reducing costs, to improve efficiency and protecting the environment."
+          ],
+          "answer": "The scheme aims to reduce costs, improve efficiency and protect the environment.",
+          "explanation": "Items in a list must have the same grammatical form: to reduce, (to) improve, (to) protect."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Having given more autonomy, teachers reported higher job satisfaction.",
+            "Having been given more autonomy, teachers reported higher job satisfaction.",
+            "Given more autonomy, job satisfaction among teachers rose.",
+            "Being given more autonomy, the job satisfaction of teachers was higher."
+          ],
+          "answer": "Having been given more autonomy, teachers reported higher job satisfaction.",
+          "explanation": "Teachers received autonomy, so the participle must be passive (having been given), and its subject must be 'teachers', not 'job satisfaction'."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "The more governments invest in prevention, less they will need to spend on treatment.",
+            "The more governments invest in prevention, the less will they need to spend on treatment.",
+            "The more governments invest in prevention, the less they will need to spend on treatment.",
+            "More governments invest in prevention, the less they will need to spend on treatment."
+          ],
+          "answer": "The more governments invest in prevention, the less they will need to spend on treatment.",
+          "explanation": "The double comparative needs 'the' in both halves and normal word order: The more X, the less Y."
+        },
+        {
+          "prompt": "Type the missing verb (a present form of 'be'): The unemployed ______ often excluded from many social activities.",
+          "answer": "are",
+          "accept": [
+            "are"
+          ],
+          "explanation": "'The + adjective' (the unemployed, the elderly, the poor) refers to a group of people and takes a plural verb."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Car ownership in cities is lower than in rural areas.",
+            "Car ownership in cities is more lower than in rural areas.",
+            "Car ownership in cities is lower compared to rural areas than.",
+            "Car ownership in cities is lower than rural areas."
+          ],
+          "answer": "Car ownership in cities is lower than in rural areas.",
+          "explanation": "Compare like with like: car ownership in cities vs car ownership in rural areas, so repeat 'in'. Never use 'more' with a comparative adjective."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "The economical consequences of the policy were significant.",
+            "The economic consequences of the policy were significant.",
+            "The economic consequences of the policy was significant.",
+            "The economics consequences of the policy were significant."
+          ],
+          "answer": "The economic consequences of the policy were significant.",
+          "explanation": "'Economic' = related to the economy; 'economical' = saving money. The subject 'consequences' is plural, so 'were'."
+        },
+        {
+          "prompt": "Correct the error by typing the right word: 'Many students cannot afford university fees, what leads to high levels of debt.' The word 'what' should be ______.",
+          "answer": "which",
+          "accept": [
+            "which"
+          ],
+          "explanation": "To refer back to a whole clause, use ', which'. 'What' means 'the thing that' and cannot begin a relative clause like this."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Such measures are unlikely to succeed unless they are not properly enforced.",
+            "Such measures are unlikely succeeding unless they are properly enforced.",
+            "Such measures are unlikely to succeed unless they are properly enforced.",
+            "Such a measures are unlikely to succeed unless properly enforced."
+          ],
+          "answer": "Such measures are unlikely to succeed unless they are properly enforced.",
+          "explanation": "'Unless' already means 'if not', so do not add 'not'. 'Such' + plural noun takes no 'a', and 'unlikely' is followed by 'to'."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Neither of the proposed solutions addresses the root cause.",
+            "None of the two proposed solutions addresses the root cause.",
+            "Neither of the proposed solutions address the root cause, too.",
+            "Neither of the proposed solution addresses the root cause."
+          ],
+          "answer": "Neither of the proposed solutions addresses the root cause.",
+          "explanation": "'Neither of' + plural noun; in formal writing it takes a singular verb. Use 'either' (not 'too') in negative sentences, and 'neither', not 'none', for two items."
+        },
+        {
+          "prompt": "Type the correct preposition: There has been a marked decline ______ the number of people attending live theatre.",
+          "answer": "in",
+          "accept": [
+            "in"
+          ],
+          "explanation": "Nouns of change take 'in': a decline / rise / fall / increase in something."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Countries such as Japan and Italy have rapidly ageing populations.",
+            "Countries like for example Japan and Italy have rapidly ageing populations.",
+            "Countries such as Japan and Italy and so on have rapidly ageing populations.",
+            "Countries such as Japan, Italy etc. have rapidly ageing populations."
+          ],
+          "answer": "Countries such as Japan and Italy have rapidly ageing populations.",
+          "explanation": "'Such as' already introduces examples, so do not add 'etc.', 'and so on' or 'for example'."
+        },
+        {
+          "prompt": "Type the adjective form of 'society' to complete the sentence with parallel structure: The problem is not only economic but also ______.",
+          "answer": "social",
+          "accept": [
+            "social",
+            "societal"
+          ],
+          "explanation": "'Not only A but also B' needs A and B in the same form: two adjectives (economic, social)."
+        }
+      ]
+    }
+  ]
+}

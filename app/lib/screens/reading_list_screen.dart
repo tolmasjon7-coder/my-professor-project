@@ -9,19 +9,22 @@ class ReadingListScreen extends StatelessWidget {
 
   static const _tips = {
     1: [
-      'Read the questions first, then skim the passage for its general idea.',
-      'True / False / Not Given: FALSE means the text says the opposite; NOT GIVEN means the text says nothing.',
+      'Spend about 20 minutes on each passage: 3–4 minutes skimming, the rest on the questions.',
+      'TRUE / FALSE / NOT GIVEN: FALSE means the passage says the opposite; NOT GIVEN means it says nothing about it.',
+      'Matching headings: read the first and last sentences of each paragraph and look for its MAIN idea, not a detail.',
       'Answers almost always use paraphrases, not the same words as the passage.',
     ],
     2: [
-      'Watch for hedging words (may, appears, suggests, remains a subject of debate). They often decide the answer.',
-      'Strong words in a statement (always, proved, only) are a warning sign.',
-      'Never use your own background knowledge: only the passage counts.',
+      'YES / NO / NOT GIVEN tests the writer\'s opinions, not facts. Look for evaluative words (convincing, flawed, regrettably).',
+      'Watch hedging (may, appears, remains a subject of debate) – it often decides between TRUE and NOT GIVEN.',
+      'Summary completion: decide the word class needed (noun, adjective, verb) before searching.',
+      'Never use your background knowledge: only the passage counts.',
     ],
     3: [
-      'Track the writer\'s attitude: words like naive, reasonable, ironically show their view.',
-      'In multiple choice, reject options that are too extreme or only partly true.',
-      'Aim to finish 40 questions in 55 minutes to leave time for checking.',
+      'Distractors repeat passage words but change the meaning – match ideas, not words.',
+      'In "writer\'s purpose / attitude" questions, reject options that are too extreme or only partly true.',
+      'Separate NO (the writer disagrees) from NOT GIVEN (the writer does not say) with total precision.',
+      'Aim to finish all 40 questions in 55 minutes to leave time for checking spelling.',
     ],
   };
 
@@ -33,30 +36,62 @@ class ReadingListScreen extends StatelessWidget {
       builder: (context, _) {
         final stage = scope.progress.stage;
         final passages = scope.content.passagesFor(stage);
+        final theme = Theme.of(context);
         return Scaffold(
           appBar: AppBar(title: Text('Reading · ${stage.short}')),
           body: PageBody(
             children: [
-              const SectionTitle('Strategy for this stage'),
+              const SectionTitle('Strategy for this stage',
+                  subtitle: 'IELTS Academic Reading · 60 min · 40 questions'),
               Bullets(_tips[stage.number]!, icon: Icons.lightbulb_outline),
-              const SectionTitle('Passages'),
+              SectionTitle('Passages',
+                  subtitle: '${passages.length} passage${passages.length == 1 ? '' : 's'} · about 20 minutes each'),
               for (final p in passages)
                 Card(
-                  child: ListTile(
-                    title: Text(p.title),
-                    subtitle: Text(
-                      '${p.skill}\n${p.questions.length} questions'
-                      '${scope.progress.bestScore(p.id) != null ? ' · best ${scope.progress.bestScore(p.id)}/${p.questions.length}' : ''}',
-                    ),
-                    isThreeLine: true,
-                    trailing: const Icon(Icons.chevron_right),
+                  child: InkWell(
                     onTap: () => Navigator.of(context).push(
                       MaterialPageRoute(
                         builder: (_) => ReadingPracticeScreen(passage: p),
                       ),
                     ),
+                    child: Padding(
+                      padding: const EdgeInsets.all(14),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Row(
+                            children: [
+                              Expanded(
+                                child: Text(p.title,
+                                    style: theme.textTheme.titleMedium),
+                              ),
+                              if (scope.progress.bestScore(p.id) != null)
+                                Text(
+                                  '${scope.progress.bestScore(p.id)}/${p.questions.length}',
+                                  style: theme.textTheme.titleMedium?.copyWith(
+                                      color: theme.colorScheme.primary),
+                                ),
+                              const Icon(Icons.chevron_right),
+                            ],
+                          ),
+                          const SizedBox(height: 4),
+                          Text(
+                            '${p.topic} · ${p.wordCount} words · '
+                            '${p.questions.length} questions',
+                            style: theme.textTheme.bodySmall,
+                          ),
+                          const SizedBox(height: 6),
+                          Wrap(
+                            spacing: 6,
+                            runSpacing: 6,
+                            children: [for (final l in p.groupLabels) Tag(l)],
+                          ),
+                        ],
+                      ),
+                    ),
                   ),
                 ),
+              const SizedBox(height: 24),
             ],
           ),
         );

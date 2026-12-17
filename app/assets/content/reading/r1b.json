@@ -1,0 +1,597 @@
+{
+  "passages": [
+    {
+      "id": "r1b-silk-road",
+      "stage": 1,
+      "title": "Goods and Ideas on the Silk Road",
+      "topic": "History",
+      "skill": "Matching headings (paragraph gist)",
+      "paragraphs": [
+        "Few names in world history carry as much romance as the Silk Road. The term itself, however, is relatively modern: it was introduced by German geographers in the nineteenth century, long after the routes it describes had passed their peak. It also creates a misleading impression. There was never a single paved highway running from China to the Mediterranean. Instead, the Silk Road was a shifting web of caravan tracks, mountain passes and oasis towns, with branches that connected to sea routes across the Indian Ocean. Different sections rose and fell in importance over more than a thousand years, depending on climate, politics and the safety of travel.",
+        "Perhaps the most common misconception concerns the merchants themselves. It is tempting to imagine individual traders leading camels all the way from one end of Asia to the other, but such journeys were rare. Most goods travelled in stages, changing hands many times at markets along the way. A bale of silk might be sold by a Chinese producer to a Central Asian dealer, who passed it to a Persian merchant, who in turn sold it to a trader from the eastern Mediterranean. Each exchange added to the price, which is one reason why silk remained a luxury item in Rome. Merchants from Sogdiana, the region around present-day Samarkand and Bukhara, were especially successful as middlemen, and for several centuries their language served as a common tongue of commerce across much of Central Asia.",
+        "Silk was certainly prized, yet it was only one item among many. Caravans heading west carried paper, ceramics and tea, while those travelling east brought horses, glassware, silver, wool and precious stones. Spices and medicines moved in both directions. Animals were themselves important commodities: Chinese rulers were keen to acquire the strong horses bred on the steppes, which were far better suited to warfare than local breeds. In practice, the value of the trade lay not in any single product but in the enormous range of goods that could be obtained from distant lands.",
+        "Long-distance travel of this kind depended on a network of support. Across the deserts and steppes, travellers relied on oasis towns for water and supplies, and in later periods on caravanserais, fortified inns where merchants could rest, feed their animals and store goods safely overnight. Many caravanserais were built roughly a day's journey apart. These buildings were more than shelters; they were places where news was exchanged, deals were negotiated and strangers from different cultures spent long evenings together. Bactrian camels, with their two humps, were the preferred pack animals on many routes, as they could tolerate both extreme cold and long periods without water.",
+        "Along with goods came ideas. Buddhism, which originated in India, reached China largely through the oasis cities of Central Asia, where monasteries and cave temples still bear witness to its passage. Christianity, Manichaeism and later Islam also spread along the same routes. Technologies moved too. Papermaking, invented in China, gradually spread westward. According to a frequently repeated story, the craft reached Samarkand in the eighth century through Chinese prisoners of war, although most historians now regard this account as an oversimplification of a much slower process. Whatever the exact route, paper eventually transformed record-keeping and scholarship in the Islamic world and, later, in Europe.",
+        "Not everything that travelled along the Silk Road was beneficial. The same networks that carried merchants and missionaries could also carry disease. The Black Death, the plague that devastated Europe and the Middle East in the fourteenth century, is widely believed to have spread westward from Central Asia along trade routes, although scholars continue to debate its precise origins and pathways. The episode is a reminder that closer connection between distant societies has always brought risks as well as rewards.",
+        "The overland routes reached a high point under the Mongol Empire in the thirteenth century, when a single political authority controlled much of the territory between China and Eastern Europe and travel became comparatively safe. After the empire broke apart, however, the routes became more dangerous and less profitable. At the same time, improvements in shipbuilding and navigation made sea transport increasingly attractive, since a ship could carry far more cargo than a camel train. By the sixteenth century, European vessels were sailing directly to Asian ports, and the great overland routes gradually lost their central place in world trade."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. There are more headings than paragraphs, so you will not use them all.",
+          "options": [
+            "i  The spread of religious beliefs and practical knowledge",
+            "ii  How camels were first domesticated",
+            "iii  A trade conducted through a chain of intermediaries",
+            "iv  The unintended movement of illness",
+            "v  Why sea travel was always safer than land travel",
+            "vi  Facilities that made long journeys possible",
+            "vii  Silk production methods kept secret from the West",
+            "viii  Far more than a single valuable product",
+            "ix  Changing conditions that ended a golden age"
+          ],
+          "questions": [
+            {
+              "prompt": "Paragraph B",
+              "answer": "iii  A trade conducted through a chain of intermediaries",
+              "evidence": "Most goods travelled in stages, changing hands many times at markets along the way.",
+              "explanation": "The paragraph describes silk passing from producer to dealer to merchant to trader: a 'chain of intermediaries' ('middlemen'). The note about silk being a luxury in Rome is a detail, so heading vii (secret production methods) is a trap: production is never discussed."
+            },
+            {
+              "prompt": "Paragraph C",
+              "answer": "viii  Far more than a single valuable product",
+              "evidence": "Silk was certainly prized, yet it was only one item among many.",
+              "explanation": "The topic sentence says silk was 'only one item among many', and the last sentence stresses 'the enormous range of goods'. Heading viii paraphrases this ('far more than a single valuable product'). The horses are just one example, not the main idea."
+            },
+            {
+              "prompt": "Paragraph D",
+              "answer": "vi  Facilities that made long journeys possible",
+              "evidence": "Long-distance travel of this kind depended on a network of support.",
+              "explanation": "Oasis towns and caravanserais are the 'facilities' and 'depended on a network of support' = 'made long journeys possible'. Camels are mentioned only in the last sentence and nothing is said about how they were domesticated, so heading ii is wrong."
+            },
+            {
+              "prompt": "Paragraph E",
+              "answer": "i  The spread of religious beliefs and practical knowledge",
+              "evidence": "Along with goods came ideas.",
+              "explanation": "Buddhism, Christianity and Islam = 'religious beliefs'; papermaking = 'practical knowledge'. The topic sentence 'Along with goods came ideas' signals the whole paragraph is about ideas on the move."
+            },
+            {
+              "prompt": "Paragraph F",
+              "answer": "iv  The unintended movement of illness",
+              "evidence": "The same networks that carried merchants and missionaries could also carry disease.",
+              "explanation": "'Illness' paraphrases 'disease' and 'the plague'; 'unintended' reflects 'Not everything that travelled along the Silk Road was beneficial'."
+            },
+            {
+              "prompt": "Paragraph G",
+              "answer": "ix  Changing conditions that ended a golden age",
+              "evidence": "After the empire broke apart, however, the routes became more dangerous and less profitable.",
+              "explanation": "The paragraph moves from a 'high point' (golden age) under the Mongols to decline caused by political break-up and competition from ships. Heading v is wrong: ships were preferred because they 'could carry far more cargo', not because sea travel was 'always safer'."
+            }
+          ]
+        },
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "questions": [
+            {
+              "prompt": "The name 'Silk Road' was first used at the time when the routes were busiest.",
+              "answer": "False",
+              "evidence": "The term itself, however, is relatively modern: it was introduced by German geographers in the nineteenth century, long after the routes it describes had passed their peak.",
+              "explanation": "The passage says the name appeared 'long after' the routes 'had passed their peak', so it was not used when the routes were busiest. 'Busiest' paraphrases 'peak'; the information directly contradicts the statement."
+            },
+            {
+              "prompt": "The high price of silk in Rome was partly due to the number of times it had been sold on the way.",
+              "answer": "True",
+              "evidence": "Each exchange added to the price, which is one reason why silk remained a luxury item in Rome.",
+              "explanation": "'The number of times it had been sold' = 'each exchange'; 'partly due to' = 'one reason why'; 'high price' = 'a luxury item'."
+            },
+            {
+              "prompt": "Most caravanserais were paid for by local rulers.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The passage says what caravanserais were (fortified inns), what happened in them and how far apart they were built, but it never says who built or paid for them. Do not use your own knowledge."
+            },
+            {
+              "prompt": "Historians generally agree with the traditional story of how papermaking arrived in Samarkand.",
+              "answer": "False",
+              "evidence": "most historians now regard this account as an oversimplification of a much slower process",
+              "explanation": "If most historians see the story as 'an oversimplification', they do not 'generally agree' with it. The statement contradicts the passage."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "Chinese rulers wanted horses from the steppes because these animals were much more useful in ______ than native breeds.",
+              "accept": [
+                "warfare"
+              ],
+              "answer": "warfare",
+              "evidence": "which were far better suited to warfare than local breeds",
+              "explanation": "'Much more useful in' paraphrases 'far better suited to'; 'native breeds' = 'local breeds'. Do not write 'steppes': that is where the horses came from, not what they were used for."
+            },
+            {
+              "prompt": "On many routes, ______ were chosen to carry loads because they could survive severe cold and a lack of water.",
+              "accept": [
+                "Bactrian camels",
+                "camels"
+              ],
+              "answer": "Bactrian camels",
+              "evidence": "Bactrian camels, with their two humps, were the preferred pack animals on many routes",
+              "explanation": "'Chosen to carry loads' paraphrases 'the preferred pack animals'; 'survive severe cold and a lack of water' = 'tolerate both extreme cold and long periods without water'."
+            },
+            {
+              "prompt": "Sea transport became more attractive partly because a ship could hold much more ______ than a camel train.",
+              "accept": [
+                "cargo"
+              ],
+              "answer": "cargo",
+              "evidence": "since a ship could carry far more cargo than a camel train",
+              "explanation": "'Partly because' = 'since'; 'hold much more' = 'carry far more'. The answer is the noun 'cargo'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1b-plastic-recycling",
+      "stage": 1,
+      "title": "Why Plastic Recycling Is Harder Than It Looks",
+      "topic": "Environment",
+      "skill": "Scanning for specific information",
+      "paragraphs": [
+        "For many households, recycling is the most visible contribution they make to protecting the environment. Rinsing out a yoghurt pot and placing it in the correct bin feels like a small but meaningful act. Yet behind this simple routine lies a complicated industrial process, and for plastics in particular the results are often disappointing. Although paper, glass and metals are recycled at relatively high rates in many countries, only a small fraction of all the plastic ever produced worldwide is thought to have been recycled. Understanding why requires a closer look at the material itself.",
+        "The first difficulty is that 'plastic' is not one substance but a large family of materials. Polyethylene terephthalate (PET), used in drinks bottles, behaves very differently from polystyrene, used in some food containers, or from polypropylene, found in many tubs and lids. Each type melts at a different temperature and has different chemical properties, so different types cannot simply be melted down together without producing a weak and unreliable material. Many products carry a small number inside a triangle of arrows, which identifies the type of plastic used. Confusingly, however, this symbol does not mean that the item will actually be recycled; in many areas, only a few of the numbered types are collected at all.",
+        "Sorting is therefore essential, and it is far from straightforward. In modern facilities, mixed waste passes along conveyor belts where machines identify different plastics, often by shining near-infrared light on them and analysing the reflected signal; jets of air then push each item into the correct stream. These systems work well for clear bottles but struggle with other items. Black plastic, for example, is frequently missed because the pigment commonly used to colour it absorbs the light that the sensors rely on. Flexible packaging such as crisp packets presents another problem, as it is often made of several thin layers of different materials bonded together, which are almost impossible to separate.",
+        "Contamination adds further complications. Food residue, labels, adhesives and caps made of a different plastic all reduce the quality of the recycled material, and a whole batch can be downgraded or rejected if it contains too much of the wrong substance. This is one reason why local councils ask the public to clean and sort items carefully. However, well-meaning residents who put doubtful items in the recycling bin in the hope that they can somehow be processed, a habit sometimes called 'wishcycling', may actually make the problem worse.",
+        "Even when plastic is collected, sorted and cleaned successfully, it cannot be recycled for ever. The most common method, mechanical recycling, involves shredding, washing and melting the material before forming it into pellets that manufacturers can use. Each time this happens, the long molecular chains that give plastic its strength become shorter, so the material gradually loses quality. As a result, much recycled plastic is 'downcycled' into lower-value products, such as clothing fibres or carpets, which are rarely recycled again. Glass and aluminium, by contrast, can in principle be recycled repeatedly with little loss of quality.",
+        "Economics also plays a decisive role. New plastic is made from oil and natural gas, and when the price of these fuels is low, virgin plastic can be cheaper than recycled material. Recyclers then find it difficult to sell their product at a profit. For years, many wealthy countries avoided some of these difficulties by shipping large quantities of plastic waste abroad, particularly to China. When China sharply restricted such imports in the late 2010s, exporting countries were left with growing stockpiles and were forced to reconsider their systems.",
+        "Engineers and policymakers are exploring several responses. So-called chemical recycling aims to break plastics down into their basic chemical building blocks, which could in theory be turned into material as good as new; critics, however, point out that the processes currently require large amounts of energy and operate only on a limited scale. Other approaches focus on the beginning of the chain rather than the end: designing packaging from a single type of plastic, avoiding colours that are hard to detect, and introducing deposit-return schemes, which give consumers a small refund when they return bottles and tend to produce cleaner, more valuable material. Most experts agree, however, that recycling alone cannot solve the problem, and that reducing the amount of plastic used in the first place remains essential."
+      ],
+      "groups": [
+        {
+          "type": "match",
+          "instructions": "The passage has seven paragraphs, A-G. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "questions": [
+            {
+              "prompt": "a description of a well-intentioned habit that can be counterproductive",
+              "answer": "D",
+              "evidence": "a habit sometimes called 'wishcycling', may actually make the problem worse",
+              "explanation": "'Well-intentioned' = 'well-meaning'; 'counterproductive' = 'make the problem worse'. Paragraph D, not paragraph A: rinsing pots in A is presented as a sensible routine, not a harmful one."
+            },
+            {
+              "prompt": "an example of goods made from recycled plastic that are seldom recycled themselves",
+              "answer": "E",
+              "evidence": "such as clothing fibres or carpets, which are rarely recycled again",
+              "explanation": "'Goods' = 'products' (clothing fibres, carpets); 'seldom' = 'rarely'."
+            },
+            {
+              "prompt": "a reference to a system that gives people money back",
+              "answer": "G",
+              "evidence": "deposit-return schemes, which give consumers a small refund when they return bottles",
+              "explanation": "'Gives people money back' paraphrases 'give consumers a small refund'. Paragraph F mentions money (prices, profit) but not payments to the public."
+            },
+            {
+              "prompt": "a reason why some packaging cannot be broken down into its separate parts",
+              "answer": "C",
+              "evidence": "it is often made of several thin layers of different materials bonded together, which are almost impossible to separate",
+              "explanation": "'Broken down into its separate parts' paraphrases 'separate' the 'layers ... bonded together'. Paragraph B is about different types of plastic, not packaging made of layers."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "According to paragraph B, what happens when different types of plastic are melted down together?",
+              "options": [
+                "The process needs far more energy than usual.",
+                "Harmful gases are released into the air.",
+                "The new material lacks strength and dependability.",
+                "The equipment used for melting is damaged."
+              ],
+              "answer": "The new material lacks strength and dependability.",
+              "evidence": "different types cannot simply be melted down together without producing a weak and unreliable material",
+              "explanation": "'Lacks strength' = 'weak'; 'lacks dependability' = 'unreliable'. Different melting temperatures are mentioned, but the passage does not say the process needs more energy (A); harmful gases (B) and damaged machinery (D) are not mentioned."
+            },
+            {
+              "prompt": "What does the writer say about the number printed inside a triangle of arrows?",
+              "options": [
+                "It shows that the item is made from recycled material.",
+                "It identifies the plastic but does not guarantee that it will be recycled.",
+                "It appears only on plastics that local councils collect.",
+                "It tells recyclers the temperature at which the plastic melts."
+              ],
+              "answer": "It identifies the plastic but does not guarantee that it will be recycled.",
+              "evidence": "this symbol does not mean that the item will actually be recycled",
+              "explanation": "The symbol 'identifies the type of plastic used' but 'does not mean that the item will actually be recycled'. Option A is a common belief, but the passage never says the symbol shows recycled content."
+            },
+            {
+              "prompt": "In paragraph E, why does the writer mention glass and aluminium?",
+              "options": [
+                "to show which materials are most often downcycled",
+                "to explain how recycled pellets are produced",
+                "to suggest that they should replace plastic packaging",
+                "to contrast them with a material that deteriorates each time it is recycled"
+              ],
+              "answer": "to contrast them with a material that deteriorates each time it is recycled",
+              "evidence": "Glass and aluminium, by contrast, can in principle be recycled repeatedly with little loss of quality.",
+              "explanation": "'By contrast' signals a comparison with plastic, which 'gradually loses quality' (= deteriorates). Glass and aluminium are not downcycled (A), and the writer never suggests replacing plastic with them (C)."
+            },
+            {
+              "prompt": "What criticism of chemical recycling does the writer report?",
+              "options": [
+                "Its current processes use a lot of energy and are small in scale.",
+                "It produces plastic of poorer quality than the original.",
+                "It cannot break plastics down into basic chemicals.",
+                "It is more expensive than deposit-return schemes."
+              ],
+              "answer": "Its current processes use a lot of energy and are small in scale.",
+              "evidence": "the processes currently require large amounts of energy and operate only on a limited scale",
+              "explanation": "'Use a lot of energy' = 'require large amounts of energy'; 'small in scale' = 'operate only on a limited scale'. Option B is wrong because the passage says it could in theory produce material 'as good as new'."
+            }
+          ]
+        },
+        {
+          "type": "gap",
+          "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "questions": [
+            {
+              "prompt": "Automatic sorting systems are generally effective with ______.",
+              "accept": [
+                "clear bottles"
+              ],
+              "answer": "clear bottles",
+              "evidence": "These systems work well for clear bottles but struggle with other items.",
+              "explanation": "'Generally effective with' paraphrases 'work well for'. 'Black plastic' is wrong: it is the opposite case, an item the machines often miss."
+            },
+            {
+              "prompt": "Black plastic often goes undetected because of the ______ added to give it its colour.",
+              "accept": [
+                "pigment"
+              ],
+              "answer": "pigment",
+              "evidence": "Black plastic, for example, is frequently missed because the pigment commonly used to colour it absorbs the light that the sensors rely on.",
+              "explanation": "'Goes undetected' = 'is frequently missed'; 'added to give it its colour' = 'used to colour it'."
+            },
+            {
+              "prompt": "Leftover food, labels, glue and ______ made from another type of plastic can all lower the quality of recycled material.",
+              "accept": [
+                "caps"
+              ],
+              "answer": "caps",
+              "evidence": "Food residue, labels, adhesives and caps made of a different plastic all reduce the quality of the recycled material",
+              "explanation": "'Leftover food' = 'food residue'; 'glue' = 'adhesives'; 'lower' = 'reduce'."
+            },
+            {
+              "prompt": "Recyclers struggle to make money when ______ costs less than recycled material.",
+              "accept": [
+                "virgin plastic",
+                "new plastic"
+              ],
+              "answer": "virgin plastic",
+              "evidence": "virgin plastic can be cheaper than recycled material",
+              "explanation": "'Costs less than' = 'can be cheaper than'; 'struggle to make money' = 'find it difficult to sell their product at a profit'. 'New plastic' is also in the passage, but 'virgin plastic' is the phrase used in this comparison; both mean the same thing."
+            },
+            {
+              "prompt": "After China limited the amount of plastic waste it accepted, exporting countries had to deal with increasing ______.",
+              "accept": [
+                "stockpiles",
+                "growing stockpiles"
+              ],
+              "answer": "stockpiles",
+              "evidence": "exporting countries were left with growing stockpiles",
+              "explanation": "'Limited ... it accepted' = 'sharply restricted such imports'; 'increasing' = 'growing'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1b-bilingual-children",
+      "stage": 1,
+      "title": "Growing Up with Two Languages",
+      "topic": "Language and education",
+      "skill": "Paraphrase recognition (True / False / Not Given)",
+      "paragraphs": [
+        "In many parts of the world, growing up with more than one language is the norm rather than the exception. A child in Tashkent may hear Uzbek at home and Russian in the street, while a child in Montreal may switch between French and English several times a day. Linguists distinguish between children who acquire two languages from birth or very early childhood, known as simultaneous bilinguals, and those who learn a second language after the first is already established, known as sequential bilinguals. It is the first group whose development has raised the most interesting questions about how the young mind handles language.",
+        "For much of the twentieth century, bilingualism in childhood was viewed with suspicion. Parents were sometimes advised to use only one language with their children, in the belief that two would cause confusion, slow down learning or even harm intellectual development. Some early studies appeared to support these fears, reporting that bilingual children scored lower on intelligence tests. Later researchers, however, identified serious weaknesses in this work: many of the bilingual children tested came from poorer families, or were assessed in a language they had not fully mastered. When such factors were taken into account, the supposed disadvantage largely disappeared.",
+        "Research with infants has since shown that the ability to tell languages apart develops remarkably early. Even newborn babies appear able to distinguish between languages that differ in their rhythm, and babies raised with two languages seem to keep them apart from the first months of life. Researchers cannot, of course, simply ask babies what they notice. Instead, they observe behaviour such as how strongly a baby sucks on a dummy or how long it looks at a screen when it hears an unfamiliar kind of speech. Such methods suggest that bilingual infants are not confused but are actively building two separate systems.",
+        "In terms of milestones, bilingual children generally develop on a similar timetable to their monolingual peers. They tend to produce their first words at around the same age and begin combining words within the normal range. One finding that sometimes worries parents is that a bilingual child's vocabulary in each individual language may be smaller than that of a child learning only that language. When the words from both languages are counted together, however, the total is usually comparable. In other words, the child's knowledge is distributed across two languages rather than reduced.",
+        "Another feature that once alarmed observers is code-mixing, in which a child combines words or phrases from both languages in a single sentence. This was long taken as evidence that the child could not separate the two systems. Today, most researchers see it differently. Young bilinguals often mix when they do not yet know a word in the language they are using, much as monolingual children stretch the words they already have to fill gaps. Mixing is also common among bilingual adults in many communities, and children tend to copy the patterns they hear. Indeed, studies have found that even young children usually adapt their choice of language to the person they are speaking to.",
+        "The amount and quality of exposure to each language are crucial. A child who hears one language far more than the other will usually become stronger in that language, and this imbalance often increases once the child starts school in the majority language of the community. A common outcome is that the child continues to understand the home language but becomes reluctant to speak it, a situation sometimes called receptive or passive bilingualism. Many families adopt the 'one parent, one language' approach, in which each parent consistently uses a different language. This can be effective, but researchers stress that it is not the only route to success: what seems to matter most is that children hear each language often, from a variety of speakers, and have genuine reasons to use it.",
+        "Finally, there has been considerable interest in whether bilingualism brings mental benefits beyond language itself. Because bilingual speakers must constantly manage two languages, some researchers have proposed that they develop stronger control of attention. Early results appeared to support this idea, but more recent studies have produced mixed findings, and the question remains open. What is clear is that there is no good evidence that bilingualism harms children's development, and that it gives them access to two cultures, two communities and, often, two sets of family relationships."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "questions": [
+            {
+              "prompt": "Children who start a second language once their first language is well developed are known as simultaneous bilinguals.",
+              "answer": "False",
+              "evidence": "those who learn a second language after the first is already established, known as sequential bilinguals",
+              "explanation": "'Once their first language is well developed' = 'after the first is already established'. These children are called sequential, not simultaneous, bilinguals, so the statement contradicts the passage."
+            },
+            {
+              "prompt": "Some early studies that reported poor results for bilingual children failed to consider the children's economic background.",
+              "answer": "True",
+              "evidence": "many of the bilingual children tested came from poorer families",
+              "explanation": "Later researchers found 'serious weaknesses' in the early work: the children often 'came from poorer families' (= economic background), and when this was 'taken into account' the disadvantage disappeared. So the early studies had not considered it."
+            },
+            {
+              "prompt": "Babies raised with two languages learn to tell languages apart earlier than babies raised with one.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The passage says newborns in general can distinguish some languages and that bilingual babies keep their languages apart early, but it never compares bilingual and monolingual babies on this ability."
+            },
+            {
+              "prompt": "Bilingual children usually begin to speak later than children learning a single language.",
+              "answer": "False",
+              "evidence": "They tend to produce their first words at around the same age",
+              "explanation": "'Begin to speak' = 'produce their first words'. The passage says this happens 'at around the same age', which contradicts 'later'."
+            },
+            {
+              "prompt": "Even very young bilinguals tend to use the language that suits their listener.",
+              "answer": "True",
+              "evidence": "even young children usually adapt their choice of language to the person they are speaking to",
+              "explanation": "'Tend to' = 'usually'; 'use the language that suits their listener' paraphrases 'adapt their choice of language to the person they are speaking to'."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "Why does the writer mention a baby sucking on a dummy or looking at a screen?",
+              "options": [
+                "to show that newborns prefer the language their mother speaks",
+                "to illustrate how researchers study babies who are too young to answer questions",
+                "to suggest that research methods used with infants are unreliable",
+                "to explain why bilingual babies learn to speak more slowly"
+              ],
+              "answer": "to illustrate how researchers study babies who are too young to answer questions",
+              "evidence": "Researchers cannot, of course, simply ask babies what they notice.",
+              "explanation": "These behaviours are the methods researchers use 'instead' of asking babies. Nothing is said about a preference for the mother's language (A), and the writer trusts these methods (they 'suggest' a clear conclusion), so C is wrong."
+            },
+            {
+              "prompt": "What does the writer say about the vocabulary of bilingual children?",
+              "options": [
+                "They usually know more words in each language than monolingual children.",
+                "They learn words in their second language only after mastering the first.",
+                "Their vocabulary starts to develop much later than a monolingual child's.",
+                "Their total vocabulary across both languages is generally similar to a monolingual child's."
+              ],
+              "answer": "Their total vocabulary across both languages is generally similar to a monolingual child's.",
+              "evidence": "When the words from both languages are counted together, however, the total is usually comparable.",
+              "explanation": "'Total vocabulary across both languages' = 'the words from both languages ... counted together'; 'generally similar' = 'usually comparable'. Option A is the opposite: in each single language their vocabulary 'may be smaller'."
+            },
+            {
+              "prompt": "What is the writer's view of the 'one parent, one language' approach?",
+              "options": [
+                "It can succeed, but it is not the only effective method.",
+                "It is the approach that most researchers recommend.",
+                "It usually leads to passive bilingualism.",
+                "It works only when both parents speak both languages."
+              ],
+              "answer": "It can succeed, but it is not the only effective method.",
+              "evidence": "This can be effective, but researchers stress that it is not the only route to success",
+              "explanation": "'Can succeed' = 'can be effective'; 'not the only effective method' = 'not the only route to success'. The passage does not say most researchers recommend it (B) or link it to passive bilingualism (C)."
+            },
+            {
+              "prompt": "According to the final paragraph, what has research into the mental benefits of bilingualism shown so far?",
+              "options": [
+                "It has proved that bilinguals have better attention.",
+                "It has shown that bilingualism harms concentration.",
+                "It has produced inconsistent results.",
+                "It has been abandoned by most researchers."
+              ],
+              "answer": "It has produced inconsistent results.",
+              "evidence": "more recent studies have produced mixed findings, and the question remains open",
+              "explanation": "'Inconsistent results' = 'mixed findings'. Option A is too strong: early results only 'appeared to support' the idea, and 'the question remains open'. Option B is contradicted: there is 'no good evidence' of harm."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Complete the summary using the list of words below. Choose the correct word for each gap. There are more words than gaps.",
+          "options": [
+            "input",
+            "grammar",
+            "unequal",
+            "balanced",
+            "unwilling",
+            "eager",
+            "purpose",
+            "teacher",
+            "able"
+          ],
+          "questions": [
+            {
+              "prompt": "How well a bilingual child develops each language depends greatly on the quantity and quality of the ______ they receive.",
+              "answer": "input",
+              "evidence": "The amount and quality of exposure to each language are crucial.",
+              "explanation": "'Input' paraphrases 'exposure' (the language a child hears). 'Grammar' fits the sentence grammatically but is not what the passage says is crucial."
+            },
+            {
+              "prompt": "Starting school in the community's main language often makes the child's two languages more ______.",
+              "answer": "unequal",
+              "evidence": "this imbalance often increases once the child starts school in the majority language of the community",
+              "explanation": "An 'imbalance' that 'increases' means the languages become more unequal. 'Balanced' is the opposite."
+            },
+            {
+              "prompt": "Many such children still understand their home language but become ______ to speak it.",
+              "answer": "unwilling",
+              "evidence": "the child continues to understand the home language but becomes reluctant to speak it",
+              "explanation": "'Unwilling' = 'reluctant'. 'Able' is wrong because the passage is about attitude, and 'eager' is the opposite."
+            },
+            {
+              "prompt": "Children are more likely to develop a language if they have a real ______ for using it.",
+              "answer": "purpose",
+              "evidence": "have genuine reasons to use it",
+              "explanation": "'A real purpose' paraphrases 'genuine reasons'. 'Teacher' does not match: the passage mentions 'a variety of speakers', not teachers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r1b-bird-navigation",
+      "stage": 1,
+      "title": "How Migratory Birds Find Their Way",
+      "topic": "Science",
+      "skill": "Matching features and locating detail",
+      "paragraphs": [
+        "Every year, billions of birds undertake journeys that would challenge the most experienced human navigator. Some songbirds weighing only a few grams fly thousands of kilometres between their breeding grounds and their wintering areas, often at night and frequently across seas and deserts. The Arctic tern makes an even longer round trip, travelling between the far north and the waters around Antarctica. Remarkably, many birds return not just to the same region but to the same small patch of woodland, or even the same nest site, year after year. How they manage this has long puzzled scientists, and although much is now known, the picture remains incomplete.",
+        "Researchers usually divide the problem into two parts. The first is the need for a compass: a way of determining direction, such as south or north-east. The second is the need for a map: a sense of where the bird is in relation to its goal. A compass alone is not enough, because a bird blown off course would keep flying in the correct direction but end up in the wrong place. Experiments in which birds are captured and released far from their usual route suggest that experienced adults can correct for such displacement, while young birds on their first migration often cannot. Instead, the young birds continue in their original direction, apparently following an inherited programme that tells them roughly which way to fly and for how long.",
+        "One of the first compass mechanisms to be identified was based on the sun. Because the sun moves across the sky during the day, a bird using it must take the time into account, and birds appear to do so with the help of an internal clock. This was demonstrated in experiments in which birds were kept under artificial lighting that shifted their sense of time by several hours. When released, they chose directions that were wrong by an amount that matched the change to their internal clock, which is exactly what would be expected if they were combining the sun's position with the time of day. Many birds are also thought to use patterns of polarised light in the sky, which remain visible around sunset even when the sun itself is hidden.",
+        "Many songbirds, however, migrate at night, and for them the stars offer another source of direction. In a series of experiments in planetariums, young birds were raised under an artificial night sky. The birds learned to identify the area of the sky around which the stars appeared to rotate, which in the Northern Hemisphere lies close to the Pole Star. When the planetarium sky was made to rotate around a different star, the birds oriented themselves according to that new centre of rotation. This suggests that the star compass is not inherited in detail but learned early in life by observing the movement of the sky.",
+        "Neither the sun nor the stars can help on a heavily overcast day or night, yet birds continue to migrate in such conditions. Experiments have shown that many species can also detect the Earth's magnetic field. Interestingly, the bird's magnetic compass seems to work differently from a human-made one: rather than distinguishing between north and south, it appears to sense the angle at which the field lines meet the Earth's surface, which tells the bird whether it is heading towards the pole or towards the equator. How birds perceive the field is still debated. A leading hypothesis proposes that light-sensitive proteins in the eye are affected by magnetism, which might allow birds to 'see' the field in some way, although this has not yet been confirmed.",
+        "Compass mechanisms explain how birds keep to a direction, but the map sense remains more mysterious. Some scientists believe that birds may use variations in the strength of the magnetic field as a kind of coordinate system. Others have focused on smell. Homing pigeons whose sense of smell has been impaired often have difficulty finding their way home from unfamiliar places, and similar results have been reported for some seabirds that travel over vast areas of open ocean. Closer to the end of the journey, familiar visual features such as coastlines, rivers and mountain ranges are likely to play a greater role.",
+        "Understanding these systems matters beyond science. Many migratory bird populations are declining, and human activity can interfere with their navigation. Artificial light at night, for instance, can attract and disorient birds that travel in darkness, causing them to circle brightly lit buildings until they are exhausted or to collide with windows. Some cities now encourage building owners to dim their lights during peak migration periods. Such measures are a reminder that the extraordinary abilities of migrating birds, refined over a very long evolutionary history, can be undone by relatively simple changes to their environment."
+      ],
+      "groups": [
+        {
+          "type": "tfng",
+          "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "questions": [
+            {
+              "prompt": "The Arctic tern depends mainly on the stars to navigate.",
+              "answer": "Not Given",
+              "evidence": "",
+              "explanation": "The Arctic tern is mentioned only as an example of a very long journey. The passage never says which cues it uses, so there is no information either way."
+            },
+            {
+              "prompt": "Some birds come back to exactly the same nesting place in different years.",
+              "answer": "True",
+              "evidence": "or even the same nest site, year after year",
+              "explanation": "'Exactly the same nesting place' = 'the same nest site'; 'in different years' = 'year after year'."
+            },
+            {
+              "prompt": "Young birds that are moved far from their normal route usually still reach their usual destination.",
+              "answer": "False",
+              "evidence": "experienced adults can correct for such displacement, while young birds on their first migration often cannot",
+              "explanation": "Young birds 'often cannot' correct for being displaced; they 'continue in their original direction' and so end up in the wrong place. Only experienced adults can adjust, so the statement contradicts the passage."
+            }
+          ]
+        },
+        {
+          "type": "mcq",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "questions": [
+            {
+              "prompt": "What did the experiments with artificial lighting in paragraph C show?",
+              "options": [
+                "Birds avoid flying when the sun is low in the sky.",
+                "Artificial lighting permanently damages birds' sense of direction.",
+                "Birds work out direction by relating the sun's position to the time.",
+                "Birds rely more on polarised light than on the sun itself."
+              ],
+              "answer": "Birds work out direction by relating the sun's position to the time.",
+              "evidence": "exactly what would be expected if they were combining the sun's position with the time of day",
+              "explanation": "The birds' errors matched the shift in their internal clock, which shows they combine 'the sun's position with the time of day'. Option B is wrong: nothing suggests permanent damage. Option D is wrong: polarised light is only mentioned as an extra cue."
+            },
+            {
+              "prompt": "What happened when the artificial sky in the planetarium rotated around a different star?",
+              "options": [
+                "The birds took their direction from the new point of rotation.",
+                "The birds flew in random directions.",
+                "The birds continued to use the Pole Star.",
+                "The birds switched to using their magnetic sense."
+              ],
+              "answer": "The birds took their direction from the new point of rotation.",
+              "evidence": "the birds oriented themselves according to that new centre of rotation",
+              "explanation": "'Took their direction from' = 'oriented themselves according to'; 'point of rotation' = 'centre of rotation'. They did not keep using the Pole Star (C), and the passage does not say they became confused (B)."
+            },
+            {
+              "prompt": "According to paragraph E, how does a bird's magnetic compass differ from a human-made compass?",
+              "options": [
+                "It works only when the sky is clear.",
+                "It is much less accurate over long distances.",
+                "It can detect only very strong magnetic fields.",
+                "It indicates the direction of the pole or the equator rather than north or south."
+              ],
+              "answer": "It indicates the direction of the pole or the equator rather than north or south.",
+              "evidence": "rather than distinguishing between north and south, it appears to sense the angle at which the field lines meet the Earth's surface",
+              "explanation": "The bird's compass senses the angle of the field lines, which 'tells the bird whether it is heading towards the pole or towards the equator', instead of 'distinguishing between north and south'. Accuracy (B) and field strength (C) are not discussed."
+            },
+            {
+              "prompt": "What is the main point of the final paragraph?",
+              "options": [
+                "Most migratory species are now in danger of extinction.",
+                "Fairly simple human changes can seriously disrupt bird navigation.",
+                "Dimming city lights has solved the problem of bird collisions.",
+                "Birds are naturally attracted to light because it helps them navigate."
+              ],
+              "answer": "Fairly simple human changes can seriously disrupt bird navigation.",
+              "evidence": "can be undone by relatively simple changes to their environment",
+              "explanation": "The paragraph shows how artificial light disorients birds and ends by saying their abilities 'can be undone by relatively simple changes'. Option A exaggerates 'declining'; option C is wrong because cities only 'encourage' dimming, with no claim that the problem is solved."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "instructions": "Look at the following statements and the list of navigation cues below. Match each statement with the correct cue, A-E. You may use any letter more than once.",
+          "options": [
+            "A  the sun",
+            "B  the stars",
+            "C  the Earth's magnetic field",
+            "D  smell",
+            "E  visual landmarks"
+          ],
+          "questions": [
+            {
+              "prompt": "Birds can only use it correctly if they also know the time of day.",
+              "answer": "A  the sun",
+              "evidence": "a bird using it must take the time into account",
+              "explanation": "Because the sun 'moves across the sky during the day', a bird using it 'must take the time into account'. The stars are not linked to the time of day in the passage."
+            },
+            {
+              "prompt": "Birds may detect it with the help of molecules in their eyes that respond to light.",
+              "answer": "C  the Earth's magnetic field",
+              "evidence": "light-sensitive proteins in the eye are affected by magnetism",
+              "explanation": "'Molecules ... that respond to light' paraphrases 'light-sensitive proteins'. Although it mentions light, this is about how birds perceive the magnetic field, not the sun."
+            },
+            {
+              "prompt": "Young birds appear to learn how to use it by watching it over time.",
+              "answer": "B  the stars",
+              "evidence": "learned early in life by observing the movement of the sky",
+              "explanation": "'Watching it over time' = 'observing the movement of the sky'; the star compass is 'not inherited in detail but learned early in life'."
+            },
+            {
+              "prompt": "It probably becomes more useful as birds get near the end of their journey.",
+              "answer": "E  visual landmarks",
+              "evidence": "Closer to the end of the journey, familiar visual features such as coastlines, rivers and mountain ranges are likely to play a greater role.",
+              "explanation": "'Get near the end' = 'closer to the end'; 'becomes more useful' = 'play a greater role'; 'probably' = 'are likely to'. Coastlines, rivers and mountains are visual landmarks."
+            },
+            {
+              "prompt": "Birds without this sense may fail to find their way back over the sea.",
+              "answer": "D  smell",
+              "evidence": "similar results have been reported for some seabirds that travel over vast areas of open ocean",
+              "explanation": "Pigeons whose 'sense of smell has been impaired' have difficulty homing, and 'similar results' were reported for seabirds over 'open ocean' (= the sea)."
+            },
+            {
+              "prompt": "Birds may sense the angle it makes with the ground.",
+              "answer": "C  the Earth's magnetic field",
+              "evidence": "it appears to sense the angle at which the field lines meet the Earth's surface",
+              "explanation": "'The ground' paraphrases 'the Earth's surface'. This is the second statement about the magnetic field, which is why letters may be used more than once."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
