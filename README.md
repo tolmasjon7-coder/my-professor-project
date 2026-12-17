@@ -1,6 +1,8 @@
 # English with me
 
 IELTS **Academic** **Reading** va **Writing** bo'yicha B2 darajadan Band 9 gacha bosqichma-bosqich o'rgatadigan dastur. Dastur interfeysi va barcha mashqlar to'liq ingliz tilida.
+
+**Dizayn:** iliq och fon, oq yumaloq kartochkalar va to'q sariq (orange) asosiy rang, Inter shrifti (SIL Open Font License). Telefonda pastda suzuvchi menyu, Windows'da chap tomonda yon panel.
 Android telefon va Windows kompyuterda ishlaydi (Flutter, bitta kod).
 
 ## Bosqichlar

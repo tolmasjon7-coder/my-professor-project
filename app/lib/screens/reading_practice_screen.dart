@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
 import '../models/content.dart';
+import '../theme.dart';
 import '../widgets/common.dart';
 
 /// One IELTS Academic passage with its question groups, a 20-minute timer,
@@ -150,7 +151,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
 
   Widget _passageView(BuildContext context) {
     final theme = Theme.of(context);
-    final mark = Colors.amber.withValues(alpha: 0.35);
+    final mark = const Color(0xFFFFD2B3);
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
@@ -329,7 +330,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen> {
                 Expanded(child: Text(q.prompt)),
                 if (_checked)
                   Icon(correct ? Icons.check_circle : Icons.cancel,
-                      color: correct ? Colors.green : theme.colorScheme.error),
+                      color: correct ? AppColors.success : theme.colorScheme.error),
               ],
             ),
             const SizedBox(height: 8),

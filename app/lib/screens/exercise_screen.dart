@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../models/content.dart';
+import '../theme.dart';
 import '../widgets/common.dart';
 
 /// Runs a list of auto-checked items one at a time with instant feedback.
@@ -193,7 +194,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
           const SizedBox(height: 12),
           Card(
             color: correct
-                ? Colors.green.withValues(alpha: 0.12)
+                ? AppColors.successSoft
                 : theme.colorScheme.errorContainer,
             child: Padding(
               padding: const EdgeInsets.all(14),
@@ -241,7 +242,7 @@ class _OptionButton extends StatelessWidget {
     final (Color? bg, Color border, IconData? icon) = switch (state) {
       _OptionState.idle => (null, scheme.outline, null),
       _OptionState.correct =>
-        (Colors.green.withValues(alpha: 0.15), Colors.green, Icons.check_circle),
+        (AppColors.successSoft, AppColors.success, Icons.check_circle),
       _OptionState.wrong => (scheme.errorContainer, scheme.error, Icons.cancel),
       _OptionState.disabled => (null, scheme.outlineVariant, null),
     };

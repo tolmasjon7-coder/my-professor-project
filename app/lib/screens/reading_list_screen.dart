@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
+import '../models/content.dart';
+import '../theme.dart';
 import '../widgets/common.dart';
 import 'reading_practice_screen.dart';
 
@@ -37,65 +39,119 @@ class ReadingListScreen extends StatelessWidget {
         final stage = scope.progress.stage;
         final passages = scope.content.passagesFor(stage);
         final theme = Theme.of(context);
-        return Scaffold(
-          appBar: AppBar(title: Text('Reading · ${stage.short}')),
-          body: PageBody(
-            children: [
-              const SectionTitle('Strategy for this stage',
-                  subtitle: 'IELTS Academic Reading · 60 min · 40 questions'),
-              Bullets(_tips[stage.number]!, icon: Icons.lightbulb_outline),
-              SectionTitle('Passages',
-                  subtitle: '${passages.length} passage${passages.length == 1 ? '' : 's'} · about 20 minutes each'),
-              for (final p in passages)
-                Card(
-                  child: InkWell(
-                    onTap: () => Navigator.of(context).push(
-                      MaterialPageRoute(
-                        builder: (_) => ReadingPracticeScreen(passage: p),
+        final done =
+            passages.where((p) => scope.progress.bestScore(p.id) != null).length;
+        return SectionPage(
+          title: 'Reading',
+          subtitle: 'IELTS Academic · 60 min · 40 questions',
+          children: [
+            AppCard(
+              color: AppColors.lilac,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      const IconBubble(
+                        icon: Icons.lightbulb_rounded,
+                        color: Color(0xFF7B61C9),
+                        background: Colors.white,
+                        size: 40,
                       ),
-                    ),
-                    child: Padding(
-                      padding: const EdgeInsets.all(14),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Row(
-                            children: [
-                              Expanded(
-                                child: Text(p.title,
-                                    style: theme.textTheme.titleMedium),
-                              ),
-                              if (scope.progress.bestScore(p.id) != null)
-                                Text(
-                                  '${scope.progress.bestScore(p.id)}/${p.questions.length}',
-                                  style: theme.textTheme.titleMedium?.copyWith(
-                                      color: theme.colorScheme.primary),
-                                ),
-                              const Icon(Icons.chevron_right),
-                            ],
-                          ),
-                          const SizedBox(height: 4),
-                          Text(
-                            '${p.topic} · ${p.wordCount} words · '
-                            '${p.questions.length} questions',
-                            style: theme.textTheme.bodySmall,
-                          ),
-                          const SizedBox(height: 6),
-                          Wrap(
-                            spacing: 6,
-                            runSpacing: 6,
-                            children: [for (final l in p.groupLabels) Tag(l)],
-                          ),
-                        ],
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Text('Strategy for Band ${stage.short}',
+                            style: theme.textTheme.titleMedium),
                       ),
-                    ),
+                    ],
                   ),
-                ),
-              const SizedBox(height: 24),
-            ],
-          ),
+                  const SizedBox(height: 10),
+                  Bullets(_tips[stage.number]!,
+                      icon: Icons.arrow_right_alt_rounded),
+                ],
+              ),
+            ),
+            SectionTitle('Passages',
+                subtitle: '$done of ${plural(passages.length, 'passage')} done'
+                    ' · about 20 minutes each'),
+            for (var i = 0; i < passages.length; i++)
+              _PassageCard(passage: passages[i], index: i + 1),
+          ],
         );
       },
+    );
+  }
+}
+
+class _PassageCard extends StatelessWidget {
+  const _PassageCard({required this.passage, required this.index});
+
+  final Passage passage;
+  final int index;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final best = AppScope.of(context).progress.bestScore(passage.id);
+    final p = passage;
+    return AppCard(
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute(builder: (_) => ReadingPracticeScreen(passage: p)),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Container(
+            width: 44,
+            height: 44,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: best != null ? AppColors.successSoft : AppColors.accentSoft,
+              borderRadius: BorderRadius.circular(15),
+            ),
+            child: best != null
+                ? const Icon(Icons.check_rounded, color: AppColors.success)
+                : Text('$index',
+                    style: theme.textTheme.titleMedium
+                        ?.copyWith(color: AppColors.accent)),
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Expanded(
+                      child: Text(p.title, style: theme.textTheme.titleMedium),
+                    ),
+                    if (best != null) ...[
+                      const SizedBox(width: 8),
+                      Tag('$best/${p.questions.length}',
+                          color: AppColors.success,
+                          background: AppColors.successSoft),
+                    ],
+                  ],
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  '${p.topic} · ${p.wordCount} words · '
+                  '${p.questions.length} questions',
+                  style: theme.textTheme.bodySmall
+                      ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+                ),
+                const SizedBox(height: 10),
+                Wrap(
+                  spacing: 6,
+                  runSpacing: 6,
+                  children: [for (final l in p.groupLabels) Tag(l)],
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

@@ -17,6 +17,7 @@ class ProgressStore extends ChangeNotifier {
     _reading = _decodeMap(_prefs.getString('reading'));
     _exercises = _decodeMap(_prefs.getString('exercises'));
     _lessonsDone = (_prefs.getStringList('lessonsDone') ?? const []).toSet();
+    _activity = _decodeMap(_prefs.getString('activity'));
   }
 
   static const intervals = [0, 1, 3, 7, 16, 35];
@@ -28,6 +29,7 @@ class ProgressStore extends ChangeNotifier {
   late Map<String, dynamic> _reading;
   late Map<String, dynamic> _exercises;
   late Set<String> _lessonsDone;
+  late Map<String, dynamic> _activity;
 
   static Future<ProgressStore> load() async =>
       ProgressStore._(await SharedPreferences.getInstance());
@@ -57,8 +59,20 @@ class ProgressStore extends ChangeNotifier {
     return _prefs.getInt('streak') ?? 0;
   }
 
+  /// Number of practice actions (answers, reviews, lessons) on day [day].
+  int activityOn(int day) => (_activity['$day'] as int?) ?? 0;
+
+  /// Activity for the last [days] days, oldest first, ending today.
+  List<int> recentActivity([int days = 7]) {
+    final t = today();
+    return [for (var d = t - days + 1; d <= t; d++) activityOn(d)];
+  }
+
   Future<void> _markActive() async {
     final t = today();
+    _activity['$t'] = activityOn(t) + 1;
+    _activity.removeWhere((k, _) => (int.tryParse(k) ?? 0) < t - 60);
+    await _prefs.setString('activity', jsonEncode(_activity));
     final last = _prefs.getInt('lastActiveDay');
     if (last == t) return;
     final current = (last != null && t - last == 1)

@@ -2,9 +2,13 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app_scope.dart';
 import '../models/content.dart';
+import '../theme.dart';
 import '../widgets/common.dart';
+import 'app_shell.dart';
+import 'lesson_screen.dart';
 import 'progress_screen.dart';
 import 'reading_list_screen.dart';
+import 'reading_practice_screen.dart';
 import 'vocabulary_screen.dart';
 import 'writing_screen.dart';
 
@@ -22,149 +26,467 @@ class HomeScreen extends StatelessWidget {
       builder: (context, _) {
         final stage = progress.stage;
         final words = content.wordsFor(stage);
-        final due = progress.dueWords(words).length;
-        final theme = Theme.of(context);
+        final due = progress.dueWords(words);
+        final passages = content.passagesFor(stage);
+        final lessons = content.lessonsFor(stage);
+        final exercises = content.exercisesFor(stage);
+        final passagesDone =
+            passages.where((p) => progress.bestScore(p.id) != null).toList();
+        final lessonsDone =
+            progress.lessonsDoneCount(lessons.map((l) => l.id));
+        final exercisesDone =
+            exercises.where((x) => progress.exerciseBest(x.id) != null).length;
+        final mastered = progress.masteredCount(words);
+
+        int? readingPct;
+        if (passagesDone.isNotEmpty) {
+          var got = 0, total = 0;
+          for (final p in passagesDone) {
+            got += progress.bestScore(p.id)!;
+            total += p.questions.length;
+          }
+          readingPct = (got * 100 / total).round();
+        }
+
+        Passage? nextPassage;
+        for (final p in passages) {
+          if (progress.bestScore(p.id) == null) {
+            nextPassage = p;
+            break;
+          }
+        }
+        Lesson? nextLesson;
+        for (final l in lessons) {
+          if (!progress.lessonDone(l.id)) {
+            nextLesson = l;
+            break;
+          }
+        }
+
+        final hero = _HeroCard(
+          stage: stage,
+          streak: progress.streak,
+          stats: [
+            ('Words', '$mastered', 'mastered'),
+            ('Reading', readingPct == null ? '–' : '$readingPct%', 'average'),
+            ('Lessons', '$lessonsDone/${lessons.length}', 'learned'),
+            ('Streak', '${progress.streak}', progress.streak == 1 ? 'day' : 'days'),
+          ],
+        );
+
+        final today = Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            _ActionPill(
+              icon: Icons.style_rounded,
+              label: due.isEmpty
+                  ? 'No words due'
+                  : '${plural(due.length, 'word')} to review',
+              highlighted: due.isNotEmpty,
+              onTap: due.isEmpty
+                  ? null
+                  : () => openFlashcards(context, due.take(20).toList()),
+            ),
+            if (nextPassage != null)
+              _ActionPill(
+                icon: Icons.menu_book_rounded,
+                label: 'Read: ${nextPassage.title}',
+                onTap: () => Navigator.of(context).push(MaterialPageRoute(
+                    builder: (_) =>
+                        ReadingPracticeScreen(passage: nextPassage!))),
+              ),
+            if (nextLesson != null)
+              _ActionPill(
+                icon: Icons.edit_note_rounded,
+                label: 'Learn: ${nextLesson.title}',
+                onTap: () => Navigator.of(context).push(MaterialPageRoute(
+                    builder: (_) => LessonScreen(lesson: nextLesson!))),
+              ),
+          ],
+        );
+
+        final tiles = [
+          _SectionTile(
+            title: 'Reading',
+            subtitle: 'All question types',
+            icon: Icons.menu_book_rounded,
+            accent: Accents.orange,
+            done: passagesDone.length,
+            total: passages.length,
+            unit: 'passages',
+            onTap: () => goToTab(
+                context, AppTab.reading, () => const ReadingListScreen()),
+          ),
+          _SectionTile(
+            title: 'Writing',
+            subtitle: 'Task 1 & Task 2',
+            icon: Icons.edit_note_rounded,
+            accent: Accents.lilac,
+            done: lessonsDone + exercisesDone,
+            total: lessons.length + exercises.length,
+            unit: 'done',
+            onTap: () =>
+                goToTab(context, AppTab.writing, () => const WritingScreen()),
+          ),
+          _SectionTile(
+            title: 'Vocabulary',
+            subtitle: '${due.length} due today',
+            icon: Icons.style_rounded,
+            accent: Accents.blue,
+            done: mastered,
+            total: words.length,
+            unit: 'words',
+            onTap: () => goToTab(
+                context, AppTab.words, () => const VocabularyScreen()),
+          ),
+          _SectionTile(
+            title: 'Progress',
+            subtitle: 'Activity & scores',
+            icon: Icons.insights_rounded,
+            accent: Accents.green,
+            done: progress.recentActivity().fold(0, (a, b) => a + b),
+            total: null,
+            week: progress.recentActivity(),
+            unit: 'this week',
+            onTap: () => goToTab(
+                context, AppTab.progress, () => const ProgressScreen()),
+          ),
+        ];
 
         return Scaffold(
-          appBar: AppBar(
-            title: const Text('English with me'),
-            actions: [
-              Padding(
-                padding: const EdgeInsets.only(right: 12),
-                child: Chip(
-                  avatar: const Icon(Icons.local_fire_department, size: 18),
-                  label: Text('${progress.streak}'),
+          backgroundColor: Colors.transparent,
+          body: SafeArea(
+            bottom: false,
+            child: PageBody(
+              children: [
+                const PageHeader(
+                  eyebrow: 'Welcome back 👋',
+                  title: 'English with me',
                 ),
-              ),
-            ],
-          ),
-          body: PageBody(
-            children: [
-              Text('IELTS Academic Reading & Writing',
-                  style: theme.textTheme.headlineSmall),
-              const SizedBox(height: 4),
-              Text(
-                'Step by step from B2 to Band 9.',
-                style: theme.textTheme.bodyMedium
-                    ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
-              ),
-              const SectionTitle('Your stage',
-                  subtitle: 'Choose the stage that matches your current band'),
-              SegmentedButton<Stage>(
-                segments: [
-                  for (final s in Stage.values)
-                    ButtonSegment(value: s, label: Text(s.short)),
-                ],
-                selected: {stage},
-                onSelectionChanged: (sel) => progress.setStage(sel.first),
-              ),
-              const SizedBox(height: 4),
-              Text(stage.long, style: theme.textTheme.bodySmall),
-              const SectionTitle('Practise'),
-              LayoutBuilder(builder: (context, c) {
-                final cards = [
-                  _ModuleCard(
-                    icon: Icons.menu_book,
-                    title: 'Reading',
-                    subtitle:
-                        '${_plural(content.passagesFor(stage).length, 'passage')} · all IELTS question types',
-                    onTap: () => _open(context, const ReadingListScreen()),
-                  ),
-                  _ModuleCard(
-                    icon: Icons.edit_note,
-                    title: 'Writing',
-                    subtitle:
-                        '${_plural(content.lessonsFor(stage).length, 'lesson')} · '
-                        '${_plural(content.exercisesFor(stage).length, 'exercise set')} · Task 1 & 2',
-                    onTap: () => _open(context, const WritingScreen()),
-                  ),
-                  _ModuleCard(
-                    icon: Icons.style,
-                    title: 'Vocabulary & Collocations',
-                    subtitle: '${_plural(words.length, 'word')} · $due due today',
-                    onTap: () => _open(context, const VocabularyScreen()),
-                  ),
-                  _ModuleCard(
-                    icon: Icons.insights,
-                    title: 'Progress',
-                    subtitle: 'Words mastered, scores, essays',
-                    onTap: () => _open(context, const ProgressScreen()),
-                  ),
-                ];
-                final columns = c.maxWidth > 700 ? 2 : 1;
-                const gap = 8.0;
-                final width = (c.maxWidth - gap * (columns - 1)) / columns;
-                return Wrap(
-                  spacing: gap,
-                  runSpacing: gap,
-                  children: [
-                    for (final card in cards)
-                      SizedBox(width: width, child: card),
-                  ],
-                );
-              }),
-            ],
+                hero,
+                const SectionTitle('Today',
+                    subtitle: 'Pick up where you left off'),
+                today,
+                const SectionTitle('Sections'),
+                ResponsiveGrid(minItemWidth: 165, children: tiles),
+              ],
+            ),
           ),
         );
       },
     );
   }
-
-  void _open(BuildContext context, Widget screen) =>
-      Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
 }
 
-String _plural(int n, String noun) => '$n $noun${n == 1 ? '' : 's'}';
+class _HeroCard extends StatelessWidget {
+  const _HeroCard(
+      {required this.stage, required this.streak, required this.stats});
 
-class _ModuleCard extends StatelessWidget {
-  const _ModuleCard({
+  final Stage stage;
+  final int streak;
+  final List<(String, String, String)> stats;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Container(
+      margin: const EdgeInsets.only(top: 4),
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        gradient: AppColors.heroGradient,
+        borderRadius: BorderRadius.circular(30),
+        boxShadow: softShadow(context),
+      ),
+      child: LayoutBuilder(builder: (context, c) {
+        final wide = c.maxWidth > 640;
+        final headline = Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Wrap(
+              spacing: 6,
+              runSpacing: 6,
+              children: [
+                _GlassTag(text: 'IELTS Academic'),
+                _GlassTag(text: 'Reading & Writing'),
+              ],
+            ),
+            const SizedBox(height: 18),
+            Text('Your goal',
+                style: theme.textTheme.bodyMedium
+                    ?.copyWith(color: AppColors.inkSoft)),
+            Text(
+              'Band ${stage.short}',
+              style: theme.textTheme.displaySmall?.copyWith(
+                  color: AppColors.ink,
+                  fontWeight: FontWeight.w800,
+                  fontSize: wide ? 46 : 40),
+            ),
+            const SizedBox(height: 4),
+            Text(stage.long,
+                style: theme.textTheme.bodyMedium
+                    ?.copyWith(color: AppColors.inkSoft)),
+          ],
+        );
+        final statsRow = ClipRRect(
+          borderRadius: BorderRadius.circular(22),
+          child: Container(
+            padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 6),
+            decoration: BoxDecoration(
+              color: Colors.white.withValues(alpha: 0.5),
+              borderRadius: BorderRadius.circular(22),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.6)),
+            ),
+            child: Row(
+              children: [
+                for (var i = 0; i < stats.length; i++) ...[
+                  if (i > 0)
+                    Container(
+                        width: 1,
+                        height: 34,
+                        color: AppColors.ink.withValues(alpha: 0.08)),
+                  Expanded(child: _Stat(stat: stats[i])),
+                ],
+              ],
+            ),
+          ),
+        );
+        if (wide) {
+          return Row(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: [
+              Expanded(flex: 5, child: headline),
+              const SizedBox(width: 20),
+              Expanded(flex: 6, child: statsRow),
+            ],
+          );
+        }
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [headline, const SizedBox(height: 18), statsRow],
+        );
+      }),
+    );
+  }
+}
+
+class _Stat extends StatelessWidget {
+  const _Stat({required this.stat});
+
+  final (String, String, String) stat;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Column(
+      children: [
+        Text(stat.$1,
+            style: theme.textTheme.labelSmall
+                ?.copyWith(color: AppColors.inkSoft)),
+        const SizedBox(height: 2),
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(stat.$2,
+              style: theme.textTheme.titleLarge?.copyWith(
+                  color: AppColors.ink, fontWeight: FontWeight.w700)),
+        ),
+        Text(stat.$3,
+            style: theme.textTheme.labelSmall
+                ?.copyWith(color: AppColors.muted)),
+      ],
+    );
+  }
+}
+
+class _GlassTag extends StatelessWidget {
+  const _GlassTag({required this.text});
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.55),
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Text(text,
+          style: const TextStyle(
+              fontSize: 12,
+              fontWeight: FontWeight.w600,
+              color: AppColors.ink)),
+    );
+  }
+}
+
+class _ActionPill extends StatelessWidget {
+  const _ActionPill({
     required this.icon,
-    required this.title,
-    required this.subtitle,
-    required this.onTap,
+    required this.label,
+    this.onTap,
+    this.highlighted = false,
   });
 
   final IconData icon;
+  final String label;
+  final VoidCallback? onTap;
+  final bool highlighted;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final fg = highlighted ? Colors.white : theme.colorScheme.onSurface;
+    return ConstrainedBox(
+      constraints: const BoxConstraints(maxWidth: 340),
+      child: Material(
+        color: highlighted ? AppColors.ink : theme.colorScheme.surface,
+        shape: StadiumBorder(
+          side: highlighted
+              ? BorderSide.none
+              : BorderSide(color: theme.colorScheme.outlineVariant),
+        ),
+        child: InkWell(
+          customBorder: const StadiumBorder(),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(6, 6, 16, 6),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Container(
+                  width: 32,
+                  height: 32,
+                  decoration: BoxDecoration(
+                    color: highlighted
+                        ? AppColors.accent
+                        : theme.colorScheme.primaryContainer,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Icon(icon,
+                      size: 17,
+                      color: highlighted ? Colors.white : AppColors.accent),
+                ),
+                const SizedBox(width: 10),
+                Flexible(
+                  child: Text(label,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: theme.textTheme.labelLarge?.copyWith(color: fg)),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _SectionTile extends StatelessWidget {
+  const _SectionTile({
+    required this.title,
+    required this.subtitle,
+    required this.icon,
+    required this.accent,
+    required this.done,
+    required this.total,
+    required this.unit,
+    required this.onTap,
+    this.week,
+  });
+
+  final List<int>? week;
+
   final String title;
   final String subtitle;
+  final IconData icon;
+  final (Color, Color) accent;
+  final int done;
+  final int? total;
+  final String unit;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    return Card(
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Row(
+    final theme = Theme.of(context);
+    return AppCard(
+      onTap: onTap,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
             children: [
-              CircleAvatar(
-                radius: 24,
-                backgroundColor: scheme.primaryContainer,
-                child: Icon(icon, color: scheme.onPrimaryContainer),
-              ),
-              const SizedBox(width: 16),
-              Expanded(
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(title,
-                        style: Theme.of(context).textTheme.titleMedium),
-                    const SizedBox(height: 2),
-                    Text(subtitle,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: Theme.of(context).textTheme.bodySmall),
-                  ],
+              IconBubble(icon: icon, color: accent.$1, background: accent.$2),
+              const Spacer(),
+              Container(
+                width: 34,
+                height: 34,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  border: Border.all(color: theme.colorScheme.outlineVariant),
                 ),
+                child: const Icon(Icons.arrow_outward_rounded, size: 18),
               ),
-              const Icon(Icons.chevron_right),
             ],
           ),
-        ),
+          const SizedBox(height: 16),
+          Text(title,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: theme.textTheme.titleMedium),
+          Text(subtitle,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: theme.textTheme.bodySmall
+                  ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+          const SizedBox(height: 14),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.baseline,
+            textBaseline: TextBaseline.alphabetic,
+            children: [
+              Text('$done',
+                  style: theme.textTheme.headlineMedium
+                      ?.copyWith(fontWeight: FontWeight.w700)),
+              if (total != null)
+                Text(' / $total',
+                    style: theme.textTheme.titleMedium?.copyWith(
+                        color: theme.colorScheme.onSurfaceVariant)),
+              const SizedBox(width: 6),
+              Flexible(
+                child: Text(unit,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: theme.textTheme.bodySmall?.copyWith(
+                        color: theme.colorScheme.onSurfaceVariant)),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          if (total != null)
+            LinearProgressIndicator(
+              value: total == 0 ? 0 : done / total!,
+              color: accent.$1,
+              backgroundColor: accent.$2,
+            )
+          else
+            Row(
+              children: [
+                for (var i = 0; i < (week ?? const []).length; i++) ...[
+                  if (i > 0) const SizedBox(width: 4),
+                  Expanded(
+                    child: Container(
+                      height: 6,
+                      decoration: BoxDecoration(
+                        color: week![i] > 0 ? accent.$1 : accent.$2,
+                        borderRadius: BorderRadius.circular(6),
+                      ),
+                    ),
+                  ),
+                ],
+              ],
+            ),
+        ],
       ),
     );
   }

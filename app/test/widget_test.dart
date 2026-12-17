@@ -6,6 +6,9 @@ import 'package:english_with_me/data/content_repository.dart';
 import 'package:english_with_me/data/progress_store.dart';
 import 'package:english_with_me/data/quiz_generator.dart';
 import 'package:english_with_me/main.dart';
+import 'package:english_with_me/screens/app_shell.dart';
+import 'package:english_with_me/screens/reading_list_screen.dart';
+import 'package:english_with_me/widgets/common.dart';
 import 'package:english_with_me/models/content.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -158,8 +161,8 @@ void main() {
     expect(academicReadingBand(5), 3.5);
   });
 
-  testWidgets('app opens every section', (tester) async {
-    tester.view.physicalSize = const Size(1200, 2400);
+  Future<ProgressStore> startApp(WidgetTester tester, Size size) async {
+    tester.view.physicalSize = size;
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     SharedPreferences.setMockInitialValues({});
@@ -167,38 +170,78 @@ void main() {
     await tester.pumpWidget(
         EnglishWithMeApp(content: _content(), progress: progress!));
     await tester.pumpAndSettle();
+    return progress;
+  }
 
-    Future<void> openAndBack(Finder f) async {
-      await tester.tap(f.first);
+  testWidgets('phone: bottom bar opens every section', (tester) async {
+    final progress = await startApp(tester, const Size(400, 860));
+    expect(find.text('English with me'), findsOneWidget);
+
+    final headers = {
+      AppTab.reading: 'Reading',
+      AppTab.writing: 'Writing',
+      AppTab.words: 'Vocabulary',
+      AppTab.progress: 'Progress',
+    };
+    for (final e in headers.entries) {
+      await tester.tap(find.byIcon(e.key.icon));
       await tester.pumpAndSettle();
-      expect(find.byType(BackButton), findsWidgets);
-      await tester.tap(find.byType(BackButton).last);
-      await tester.pumpAndSettle();
+      expect(find.text(e.value), findsWidgets);
+      expect(find.byType(BackButton), findsNothing);
     }
 
-    for (final title in ['Reading', 'Writing', 'Vocabulary & Collocations', 'Progress']) {
-      await openAndBack(find.text(title));
-    }
-
-    // Reading passage opens and can be marked.
-    await tester.tap(find.text('Reading'));
+    // A reading passage opens with its questions.
+    await tester.tap(find.byIcon(AppTab.reading.icon));
     await tester.pumpAndSettle();
     final first = _content().passagesFor(Stage.s1).first;
-    await tester.ensureVisible(find.text(first.title).first);
+    await tester.scrollUntilVisible(find.text(first.title), 300,
+        scrollable: find
+            .descendant(
+                of: find.byType(ReadingListScreen),
+                matching: find.byType(Scrollable))
+            .first);
     await tester.pumpAndSettle();
-    await tester.tap(find.text(first.title).first);
+    await tester.tap(find.text(first.title));
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
+    await tester.tap(find.text('Questions'));
     await tester.pump();
     await tester.pump(const Duration(seconds: 1));
     expect(find.textContaining('Questions 1–'), findsOneWidget);
-
-    await tester.tap(find.byType(BackButton).last);
-    await tester.pumpAndSettle();
     await tester.tap(find.byType(BackButton).last);
     await tester.pumpAndSettle();
 
-    await tester.tap(find.text('8 → 9'));
+    // The stage can be changed from the page header.
+    await tester.tap(find.byIcon(AppTab.home.icon));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(StageChip).first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Band 8 → 9'));
     await tester.pumpAndSettle();
     expect(progress.stage, Stage.s3);
+  });
+
+  testWidgets('desktop: sidebar and home tiles switch sections',
+      (tester) async {
+    await startApp(tester, const Size(1366, 900));
+    expect(find.text('MENU'), findsOneWidget);
+
+    await tester.tap(find.text('Vocabulary'));
+    await tester.pumpAndSettle();
+    expect(find.text('Words & collocations for Academic writing'),
+        findsOneWidget);
+
+    await tester.tap(find.text('Progress').first);
+    await tester.pumpAndSettle();
+    expect(find.text('This week'), findsOneWidget);
+
+    await tester.tap(find.text('Writing').first);
+    await tester.pumpAndSettle();
+    expect(find.text('Memorise writing vocabulary'), findsOneWidget);
+    await tester.tap(find.text('Memorise writing vocabulary'));
+    await tester.pumpAndSettle();
+    expect(find.text('Words & collocations for Academic writing'),
+        findsOneWidget);
   });
 }
 
