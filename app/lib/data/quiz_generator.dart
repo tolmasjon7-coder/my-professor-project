@@ -40,7 +40,12 @@ class QuizGenerator {
     return text.replaceRange(m.start, m.end, blank);
   }
 
-  List<String> _options(Word target) {
+  /// Four options: [target] plus three distractors of the same part of
+  /// speech where possible. With [sameTopic], distractors come from the
+  /// target's own topic first, so the feedback compares close words. Only
+  /// used where a definition singles out the answer; in gap questions a
+  /// related word might also fit.
+  List<String> _options(Word target, {bool sameTopic = false}) {
     final others = pool
         .where((w) =>
             w.word.toLowerCase() != target.word.toLowerCase() &&
@@ -48,9 +53,10 @@ class QuizGenerator {
                 .any((s) => s.toLowerCase() == w.word.toLowerCase()))
         .toList()
       ..shuffle(_rnd);
-    // Prefer distractors with the same part of speech.
-    others.sort((a, b) =>
-        (a.pos == target.pos ? 0 : 1).compareTo(b.pos == target.pos ? 0 : 1));
+    int rank(Word w) =>
+        (w.pos == target.pos ? 0 : 2) +
+        (sameTopic && w.topicId == target.topicId ? 0 : 1);
+    others.sort((a, b) => rank(a).compareTo(rank(b)));
     final options = <String>{target.word};
     for (final w in others) {
       if (options.length == 4) break;
@@ -103,7 +109,7 @@ class QuizGenerator {
           w,
           ExerciseItem(
             prompt: 'Which word means:\n“${w.definition}”?',
-            options: _options(w),
+            options: _options(w, sameTopic: true),
             answer: w.word,
             accept: [w.word],
             explanation: explanation,
@@ -116,7 +122,7 @@ class QuizGenerator {
             prompt: w.synonyms.isEmpty
                 ? 'Which word means:\n“${w.definition}”?'
                 : 'Which word is closest in meaning to “${w.synonyms.join('” / “')}”?',
-            options: _options(w),
+            options: _options(w, sameTopic: true),
             answer: w.word,
             accept: [w.word],
             explanation: explanation,

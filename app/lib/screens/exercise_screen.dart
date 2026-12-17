@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../app_scope.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -294,7 +295,8 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     final correct = _answered && item.isCorrect(_given);
     final color = correct ? AppColors.success : AppColors.error;
     final soft = correct ? AppColors.successSoft : AppColors.errorSoft;
-    final maxHeight = MediaQuery.sizeOf(context).height * 0.45;
+    final maxHeight = MediaQuery.sizeOf(context).height * 0.62;
+    final compare = _optionWords(context, item);
 
     return AnimatedSwitcher(
       duration: const Duration(milliseconds: 280),
@@ -369,10 +371,34 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                                           ?.copyWith(
                                               fontWeight: FontWeight.w700)),
                                 ],
-                                const SizedBox(height: 8),
-                                Text(item.explanation,
-                                    style: theme.textTheme.bodyMedium
-                                        ?.copyWith(height: 1.45)),
+                                if (!_coveredByCards(item, compare)) ...[
+                                  const SizedBox(height: 8),
+                                  Text(item.explanation,
+                                      style: theme.textTheme.bodyMedium
+                                          ?.copyWith(height: 1.45)),
+                                ],
+                                if (compare.isNotEmpty) ...[
+                                  const SizedBox(height: 14),
+                                  Text('Compare the options',
+                                      style: theme.textTheme.titleSmall
+                                          ?.copyWith(
+                                              fontWeight: FontWeight.w800)),
+                                  const SizedBox(height: 2),
+                                  Text(
+                                      'What each word means and when to use it',
+                                      style: theme.textTheme.bodySmall
+                                          ?.copyWith(
+                                              color: theme.colorScheme
+                                                  .onSurfaceVariant)),
+                                  const SizedBox(height: 8),
+                                  for (final e in compare)
+                                    _OptionCard(
+                                      word: e.word,
+                                      option: e.option,
+                                      isAnswer: item.isCorrect(e.option),
+                                      isChosen: e.option == _given,
+                                    ),
+                                ],
                               ],
                             ),
                           ),
@@ -393,6 +419,31 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
               ),
             ),
     );
+  }
+
+  /// Dictionary entries for the options of [item], answer first. Empty when
+  /// fewer than two options are dictionary words (e.g. sentence options).
+  List<({String option, Word word})> _optionWords(
+      BuildContext context, ExerciseItem item) {
+    if (item.options.length < 2) return const [];
+    final content = AppScope.of(context).content;
+    final found = [
+      for (final o in item.options)
+        if (content.lookupWord(o) case final w?) (option: o, word: w),
+    ];
+    if (found.length < 2) return const [];
+    found.sort((a, b) => (item.isCorrect(a.option) ? 0 : 1)
+        .compareTo(item.isCorrect(b.option) ? 0 : 1));
+    return found;
+  }
+
+  /// True when the explanation only repeats what the answer's card shows.
+  bool _coveredByCards(
+      ExerciseItem item, List<({String option, Word word})> cards) {
+    if (cards.isEmpty) return false;
+    final answer = cards.first;
+    return item.isCorrect(answer.option) &&
+        item.explanation.contains(answer.word.definition);
   }
 
   // ---- Summary ------------------------------------------------------------
@@ -749,6 +800,114 @@ class _OptionTile extends StatelessWidget {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// One option of a question explained: meaning, example and collocations,
+/// marked as the right answer or the learner's wrong choice.
+class _OptionCard extends StatelessWidget {
+  const _OptionCard({
+    required this.word,
+    required this.option,
+    required this.isAnswer,
+    required this.isChosen,
+  });
+
+  final Word word;
+  final String option;
+  final bool isAnswer;
+  final bool isChosen;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final muted = theme.colorScheme.onSurfaceVariant;
+    final accent = isAnswer
+        ? AppColors.success
+        : isChosen
+            ? AppColors.error
+            : muted;
+    final label = isAnswer
+        ? 'Fits here'
+        : isChosen
+            ? 'Your choice · does not fit'
+            : 'Does not fit';
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+      decoration: BoxDecoration(
+        color: theme.colorScheme.surface,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(
+            color: isAnswer || isChosen
+                ? accent.withValues(alpha: 0.55)
+                : theme.colorScheme.outlineVariant,
+            width: isAnswer || isChosen ? 1.5 : 1),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Wrap(
+            spacing: 8,
+            runSpacing: 4,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              Text(word.word,
+                  style: theme.textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.w800)),
+              Text(word.pos,
+                  style: theme.textTheme.bodySmall?.copyWith(
+                      color: muted, fontStyle: FontStyle.italic)),
+              Container(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                decoration: BoxDecoration(
+                  color: accent.withValues(alpha: 0.12),
+                  borderRadius: BorderRadius.circular(99),
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(
+                        isAnswer
+                            ? Icons.check_rounded
+                            : Icons.close_rounded,
+                        size: 14,
+                        color: accent),
+                    const SizedBox(width: 3),
+                    Flexible(
+                      child: Text(label,
+                          style: theme.textTheme.labelSmall?.copyWith(
+                              color: accent, fontWeight: FontWeight.w700)),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          Text(word.definition,
+              style: theme.textTheme.bodyMedium?.copyWith(height: 1.4)),
+          const SizedBox(height: 6),
+          Text('“${word.example}”',
+              style: theme.textTheme.bodyMedium?.copyWith(
+                  height: 1.4, fontStyle: FontStyle.italic, color: muted)),
+          if (word.collocations.isNotEmpty) ...[
+            const SizedBox(height: 6),
+            Text.rich(
+              TextSpan(children: [
+                TextSpan(
+                    text: 'Use with: ',
+                    style: TextStyle(
+                        fontWeight: FontWeight.w700, color: accent)),
+                TextSpan(text: word.collocations.take(3).join(' · ')),
+              ]),
+              style: theme.textTheme.bodySmall?.copyWith(height: 1.4),
+            ),
+          ],
+        ],
       ),
     );
   }

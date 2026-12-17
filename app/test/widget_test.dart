@@ -641,6 +641,21 @@ void main() {
       expect(find.byType(ResultHeader), findsOneWidget);
       await close();
 
+      // Vocabulary quiz: the feedback compares every option.
+      final quizWords = content.wordsFor(Stage.s1).take(6).toList();
+      final quiz = QuizGenerator(content.wordsFor(Stage.s1))
+          .build(quizWords, count: 6)
+          .map((q) => q.item)
+          .where((i) => i.isChoice)
+          .toList();
+      await open(ExerciseScreen(
+          title: 'Quiz', instructions: '', items: quiz.take(1).toList()));
+      await tapScrolled(find.text(quiz.first.options.first));
+      await tester.pumpAndSettle();
+      expect(find.text('Compare the options'), findsOneWidget);
+      expect(find.text('Fits here'), findsOneWidget);
+      await close();
+
       // Flashcards: reveal and grade each card.
       final words = content.wordsFor(Stage.s1).take(2).toList();
       await open(FlashcardsScreen(words: words));

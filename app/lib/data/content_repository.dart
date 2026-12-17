@@ -152,6 +152,14 @@ class ContentRepository {
     return null;
   }
 
+  late final Map<String, Word> _byText = {
+    for (final w in allWords.reversed) w.word.toLowerCase().trim(): w,
+  };
+
+  /// Finds a dictionary entry by its headword (case-insensitive), e.g. to
+  /// explain the options of an exercise.
+  Word? lookupWord(String text) => _byText[text.toLowerCase().trim()];
+
   /// Finds a word by its key (`topicId/word`).
   Word? wordByKey(String key) {
     for (final w in allWords) {
