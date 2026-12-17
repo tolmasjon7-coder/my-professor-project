@@ -6,6 +6,7 @@ import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../data/progress_store.dart';
+import '../data/pronunciation_audio.dart';
 import '../data/quiz_generator.dart';
 import 'exercise_screen.dart';
 import 'flashcards_screen.dart';
@@ -1456,10 +1457,92 @@ class Pronunciation extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final audio = PronunciationAudio.instance;
+    audio.load();
+    return ListenableBuilder(
+      listenable: audio,
+      builder: (context, _) {
+        final hasUk = audio.has(word.word, Accent.uk);
+        final hasUs = audio.has(word.word, Accent.us);
+        final showUs = word.ipaUs != null &&
+            (word.ipaUs != word.ipaUk || hasUs);
+        return Wrap(
+          spacing: 16,
+          runSpacing: 6,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: [
+            if (word.ipaUk != null || hasUk)
+              _AccentLine(
+                word: word.word,
+                accent: Accent.uk,
+                flag: 'UK',
+                ipa: word.ipaUk ?? '',
+                color: const Color(0xFF2F4FA8),
+                onHero: onHero,
+                canPlay: hasUk,
+              ),
+            if (showUs)
+              _AccentLine(
+                word: word.word,
+                accent: Accent.us,
+                flag: 'US',
+                ipa: word.ipaUs!,
+                color: const Color(0xFFC2185B),
+                onHero: onHero,
+                canPlay: hasUs,
+              ),
+          ],
+        );
+      },
+    );
+  }
+}
+
+class _AccentLine extends StatelessWidget {
+  const _AccentLine({
+    required this.word,
+    required this.accent,
+    required this.flag,
+    required this.ipa,
+    required this.color,
+    required this.onHero,
+    required this.canPlay,
+  });
+
+  final String word;
+  final Accent accent;
+  final String flag;
+  final String ipa;
+  final Color color;
+  final bool onHero;
+  final bool canPlay;
+
+  @override
+  Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    Widget one(String flag, String ipa, Color color) => Row(
+    final audio = PronunciationAudio.instance;
+    final playing = audio.isPlaying(word, accent);
+    final label = accent == Accent.uk ? 'British' : 'American';
+    final row = Row(
       mainAxisSize: MainAxisSize.min,
       children: [
+        if (canPlay) ...[
+          AnimatedContainer(
+            duration: const Duration(milliseconds: 180),
+            width: 34,
+            height: 34,
+            decoration: BoxDecoration(
+              color: playing ? color : color.withValues(alpha: onHero ? 0.9 : 0.12),
+              shape: BoxShape.circle,
+            ),
+            child: Icon(
+              playing ? Icons.graphic_eq_rounded : Icons.volume_up_rounded,
+              size: 19,
+              color: playing || onHero ? Colors.white : color,
+            ),
+          ),
+          const SizedBox(width: 6),
+        ],
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
           decoration: BoxDecoration(
@@ -1487,15 +1570,21 @@ class Pronunciation extends StatelessWidget {
         ),
       ],
     );
-    return Wrap(
-      spacing: 16,
-      runSpacing: 4,
-      children: [
-        if (word.ipaUk != null)
-          one('UK', word.ipaUk!, const Color(0xFF2F4FA8)),
-        if (word.ipaUs != null && word.ipaUs != word.ipaUk)
-          one('US', word.ipaUs!, const Color(0xFFC2185B)),
-      ],
+    if (!canPlay) return row;
+    return Semantics(
+      button: true,
+      label: 'Play $label pronunciation of $word',
+      child: Tooltip(
+        message: 'Listen ($label)',
+        child: InkWell(
+          borderRadius: BorderRadius.circular(20),
+          onTap: () => audio.play(word, accent),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 2),
+            child: row,
+          ),
+        ),
+      ),
     );
   }
 }

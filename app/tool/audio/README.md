@@ -1,0 +1,20 @@
+# Pronunciation recordings
+
+`assets/audio/{uk,us}/*.mp3` are British and American recordings of every
+vocabulary headword. They are made with the open-source Kokoro-82M speech
+model (Apache License 2.0, https://github.com/hexgrad/kokoro) through
+kokoro-onnx, then checked by speech recognition (Whisper small.en and
+medium.en through sherpa-onnx). Only clips the recogniser hears as the word
+are shipped; `assets/audio/index.json` lists them, and the app shows a play
+button only for listed clips.
+
+Steps (run from a scratch folder that holds `models/` and a Python venv with
+kokoro-onnx, soundfile and sherpa-onnx):
+
+1. `gen.py PART PARTS` records each word with the main voice (UK `bf_emma`,
+   US `af_heart`), falling back to other voices and to the curated IPA.
+2. `finalize.py` lists clips the recogniser did not hear correctly in `review.json`.
+3. `recheck.py PART PARTS` retries those with every voice and the larger recogniser.
+4. `fixa.py PART PARTS` re-records clips heard with an extra sound before the word.
+5. `finalize.py --write` converts the chosen clips to 40 kbps mono MP3 and writes
+   the index. `manual_ok.json` and `manual_reject.json` hold the final decisions.
