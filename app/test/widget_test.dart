@@ -45,11 +45,31 @@ ContentRepository _content() => ContentRepository.fromJson(
       writing: _folder('writing'),
       tests: _folder('tests'),
       readingSkills: _folder('reading_skills'),
+      grammar: _folder('grammar'),
     );
 
 void main() {
   group('content', () {
     final content = _content();
+
+    test('grammar units load with their practice sets', () {
+      expect(content.grammar.length, greaterThanOrEqualTo(30));
+      for (final s in Stage.values) {
+        expect(content.grammar.where((u) => u.stage == s.number), isNotEmpty);
+      }
+      final ids = <String>{};
+      for (final u in content.grammar) {
+        expect(ids.add(u.id), isTrue, reason: u.id);
+        expect(u.lesson.sections, isNotEmpty, reason: u.id);
+        expect(u.exercises, hasLength(greaterThanOrEqualTo(1)), reason: u.id);
+        expect(content.lessonById(u.id), same(u.lesson));
+        for (final x in u.exercises) {
+          expect(ids.add(x.id), isTrue, reason: x.id);
+          expect(content.exerciseById(x.id), same(x));
+          expect(x.task, 'Grammar');
+        }
+      }
+    });
 
     test('every stage has words and passages', () {
       for (final s in Stage.values) {

@@ -1,0 +1,2557 @@
+{
+  "units": [
+    {
+      "id": "gr-s3-reference",
+      "stage": 3,
+      "category": "linking",
+      "title": "Reference: linking ideas with this, such and the latter",
+      "summary": "Connect sentences and paragraphs precisely with this/these + a summarising noun, such, it, the former/the latter and do so, without leaving the reader to guess what a pronoun means.",
+      "sections": [
+        {
+          "heading": "What reference is and why it matters for IELTS",
+          "text": "Reference means using a word such as it, this, these, such or the latter to point back to something you have already mentioned. The thing it points to is called the referent. Good reference is one of the main tools of cohesion, so it affects your Coherence and Cohesion score as well as Grammatical Range and Accuracy. At Band 8–9, referencing should be accurate and almost invisible: the reader never has to stop and ask 'What does this mean?'",
+          "bullets": [
+            "Task 1: refer back to a trend or a figure you have just given (This decline…, The latter…, this figure…) instead of repeating long noun phrases.",
+            "Task 2: link one argument to the next (This approach…, Such measures…, Despite these benefits…) and connect paragraphs.",
+            "Reading: many sentences start with This or Such; working out exactly what they refer to helps with True/False/Not Given and matching questions."
+          ]
+        },
+        {
+          "heading": "Form: the main reference patterns",
+          "bullets": [
+            "this / that + singular or uncountable noun: this trend, this approach, this pollution.",
+            "these / those + plural noun: these measures, these figures, those countries.",
+            "this / these + summarising noun: a noun that names the whole previous idea (trend, shift, decline, policy, measure, approach, problem, view, development, gap, imbalance).",
+            "such + noun = 'of this kind': such a policy (singular countable: such a/an), such policies (plural), such pollution (uncountable, no article).",
+            "it / they / them: refer to one specific noun phrase, not to a whole idea.",
+            "the former / the latter: the first / the second of exactly two things already mentioned.",
+            "do so / do this: replace a verb phrase: Some cities have banned diesel cars, and others plan to do so.",
+            "that of / those of: replace a noun in a comparison: The population of the north is smaller than that of the south."
+          ]
+        },
+        {
+          "heading": "Use: choosing the right reference word",
+          "text": "Use it for the same noun you were already talking about; use this (+ noun) for a whole idea, event or previous sentence. At Band 8–9, avoid a bare This at the start of a sentence when a summarising noun would make the link clearer.",
+          "examples": [
+            {
+              "label": "✓",
+              "text": "The new metro line opened in 2018. It now carries about half of all commuters.",
+              "note": "'It' = the metro line: one clear noun."
+            },
+            {
+              "label": "✓",
+              "text": "Many cities have introduced congestion charges. This policy has reduced traffic in central areas.",
+              "note": "'This policy' sums up the whole previous sentence; 'it' would have no clear noun to refer to."
+            },
+            {
+              "label": "✓",
+              "text": "In the chart, the share of car journeys fell from 60% to 40%. This decline was mirrored by a rise in cycling.",
+              "note": "Task 1: the summarising noun 'decline' names the trend precisely."
+            },
+            {
+              "label": "✓",
+              "text": "Students can attend lectures in person or watch recordings online; the latter is cheaper but requires more self-discipline.",
+              "note": "'The latter' = the second of two options."
+            },
+            {
+              "label": "✓",
+              "text": "Despite these advantages, remote learning has serious drawbacks.",
+              "note": "Opening a new paragraph with 'these + summarising noun' links it to the previous one."
+            },
+            {
+              "label": "✓",
+              "text": "Some governments subsidise electric cars. Such incentives, however, mainly benefit wealthier households.",
+              "note": "'Such incentives' = incentives of this kind."
+            }
+          ]
+        },
+        {
+          "heading": "Band ladder",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "Many young people move to big cities for work. It causes problems in rural areas because they lose workers and it makes them weaker.",
+              "note": "'It' has no single noun to refer to, and 'they/them' could mean the young people or the rural areas."
+            },
+            {
+              "label": "Band 7",
+              "text": "Many young people move to big cities for work. This causes problems in rural areas, which lose workers and become economically weaker.",
+              "note": "'This' correctly refers to the whole previous idea, and a relative clause removes the unclear 'they'."
+            },
+            {
+              "label": "Band 8",
+              "text": "Many young people move to large cities in search of work. This migration deprives rural areas of their workforce and weakens local economies.",
+              "note": "'This' + the summarising noun 'migration' names the idea exactly, and 'their' clearly refers to rural areas."
+            },
+            {
+              "label": "Band 9",
+              "text": "Many young people move to large cities in search of work. Such migration, while understandable at an individual level, gradually deprives rural areas of the workforce they need to sustain local services.",
+              "note": "'Such' + noun generalises to migration of this kind, and 'they' now has one unmistakable referent (rural areas)."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "text": "Uzbek uses 'bu' for both this and these and has no articles, so check number agreement and 'such a' carefully. Also check every it/they when two nouns come before it.",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "Fast food is cheap and quick to prepare. This factors make it popular.",
+              "note": "'This' is singular; 'factors' is plural."
+            },
+            {
+              "label": "✓",
+              "text": "Fast food is cheap and quick to prepare. These factors make it popular."
+            },
+            {
+              "label": "✗",
+              "text": "Such policy is unlikely to succeed without public support.",
+              "note": "A singular countable noun after 'such' needs 'a/an'."
+            },
+            {
+              "label": "✓",
+              "text": "Such a policy is unlikely to succeed without public support."
+            },
+            {
+              "label": "✗",
+              "text": "Electric scooters are popular in cities, but it is often left on pavements.",
+              "note": "The referent is plural, so the pronoun and verb must be plural."
+            },
+            {
+              "label": "✓",
+              "text": "Electric scooters are popular in cities, but they are often left on pavements."
+            },
+            {
+              "label": "✗",
+              "text": "The survey compared cars, buses and trains, and found the latter the most punctual.",
+              "note": "'The latter' is only for two items. With three or more, repeat the noun or say 'the last of these'."
+            },
+            {
+              "label": "✓",
+              "text": "The survey compared cars, buses and trains, and found trains the most punctual."
+            },
+            {
+              "label": "✗",
+              "text": "Parents and teachers disagree about homework because they think there is too much of it.",
+              "note": "'They' could mean parents or teachers. When two plural nouns come before 'they', name the one you mean."
+            },
+            {
+              "label": "✓",
+              "text": "Parents and teachers disagree about homework because many parents think there is too much of it."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist",
+          "bullets": [
+            "Can you point to exactly one referent for every it, they, this and these?",
+            "After This/These at the start of a sentence, have you added a summarising noun (this trend, these measures)?",
+            "this + singular, these + plural; such a + singular countable noun.",
+            "Use the former/the latter only when there are exactly two items.",
+            "Vary repeated noun phrases with reference words, but never at the cost of clarity."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s3-reference-1",
+          "title": "Reference: recognising the right word",
+          "instructions": "Choose or type the reference word that links the sentences correctly.",
+          "items": [
+            {
+              "prompt": "Average commuting times rose from 25 to 40 minutes. ______ increase was largest in the capital.",
+              "options": [
+                "This",
+                "These",
+                "It",
+                "Such"
+              ],
+              "answer": "This",
+              "explanation": "'Increase' is a singular countable noun, so use 'this'. 'Such' would need 'such an increase', and 'it' cannot come before a noun."
+            },
+            {
+              "prompt": "The city introduced free buses and extended its cycle lanes. ______ measures reduced car use considerably.",
+              "options": [
+                "This",
+                "These",
+                "Such a",
+                "It"
+              ],
+              "answer": "These",
+              "explanation": "'Measures' is plural, so use 'these'. 'Such a' is only for a singular countable noun."
+            },
+            {
+              "prompt": "Students may study at home or in a library; ______ usually offers fewer distractions.",
+              "options": [
+                "the latter",
+                "the later",
+                "the latest",
+                "the last ones"
+              ],
+              "answer": "the latter",
+              "explanation": "'The latter' means the second of two things (here, a library). 'Later' and 'latest' are about time."
+            },
+            {
+              "prompt": "Many employees now work from home two days a week. ______ has reduced demand for office space in city centres.",
+              "options": [
+                "This shift",
+                "It",
+                "These",
+                "Such shift"
+              ],
+              "answer": "This shift",
+              "explanation": "'This shift' sums up the whole previous idea. 'It' has no noun to refer to, 'these' is plural, and 'such shift' needs 'a'."
+            },
+            {
+              "prompt": "Which sentence has a clear reference?",
+              "options": [
+                "Teachers told parents that they needed more training.",
+                "Teachers told parents that they should spend less time on screens.",
+                "Teachers advised parents to spend less time on screens themselves."
+              ],
+              "answer": "Teachers advised parents to spend less time on screens themselves.",
+              "explanation": "In the first two sentences 'they' could mean teachers or parents. In the third, 'themselves' can only refer to the parents."
+            },
+            {
+              "prompt": "Type ONE word: Many countries now tax sugary drinks. ______ a tax may also raise money for health services.",
+              "answer": "Such",
+              "accept": [
+                "such"
+              ],
+              "explanation": "Before 'a/an' + singular noun, only 'such' fits: such a tax = a tax of this kind."
+            },
+            {
+              "prompt": "Type ONE word (former or latter): Wind and nuclear power both produce very little carbon; the ______, however, creates radioactive waste.",
+              "answer": "latter",
+              "accept": [
+                "latter"
+              ],
+              "explanation": "Nuclear power is the second of the two items, so it is 'the latter'."
+            },
+            {
+              "prompt": "Type ONE word: Some cities charge drivers to enter the centre, and others are planning to do ______.",
+              "answer": "so",
+              "accept": [
+                "so"
+              ],
+              "explanation": "'Do so' replaces a verb phrase (to charge drivers to enter the centre), so you do not need to repeat it."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: Tuition fees rose sharply in 2015. This rises made university less affordable.",
+              "answer": "rise",
+              "accept": [
+                "rise",
+                "these"
+              ],
+              "explanation": "'This' needs a singular noun (this rise); if you keep the plural noun, you need 'these rises'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite the second sentence only, replacing 'It' with 'This' + a summarising noun (e.g. decline, fall, trend): The proportion of people reading printed newspapers fell steadily. It was matched by a rise in online news.",
+              "mustUse": [
+                [
+                  "this decline",
+                  "this fall",
+                  "this drop",
+                  "this decrease",
+                  "this trend",
+                  "this shift",
+                  "this change",
+                  "this downward trend",
+                  "this steady decline",
+                  "this steady fall"
+                ]
+              ],
+              "answer": "This decline was matched by a rise in online news.",
+              "explanation": "'It' cannot sum up a whole trend clearly; 'this' + a summarising noun names the idea precisely."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite as one sentence, using 'the latter': Governments can build more roads or improve public transport. Improving public transport is usually more sustainable.",
+              "mustUse": [
+                [
+                  "the latter"
+                ]
+              ],
+              "answer": "Governments can build more roads or improve public transport; the latter is usually more sustainable.",
+              "explanation": "'The latter' refers to the second of two options and avoids repeating 'improving public transport'."
+            }
+          ]
+        },
+        {
+          "id": "grx-s3-reference-2",
+          "title": "Reference: writing cohesive IELTS sentences",
+          "instructions": "Choose, type or rewrite so that every reference word is accurate and clear.",
+          "items": [
+            {
+              "prompt": "In the chart, the share of electricity from coal fell from 50% to 20%, while the share from solar rose only slightly, from 5% to 7%. ______ was therefore the more dramatic change.",
+              "options": [
+                "The former",
+                "The latter",
+                "These",
+                "Such"
+              ],
+              "answer": "The former",
+              "explanation": "The coal figure (the first item) changed by 30 points, so 'the former' is correct. 'These' is plural and 'such' needs a noun."
+            },
+            {
+              "prompt": "Some universities now allow students to submit video essays instead of written assignments. This ______ has divided opinion among lecturers.",
+              "options": [
+                "innovation",
+                "innovations",
+                "trends",
+                "rises"
+              ],
+              "answer": "innovation",
+              "explanation": "After 'this', use a singular summarising noun; 'innovation' names the new practice accurately."
+            },
+            {
+              "prompt": "In the table, house prices in the capital were much higher than ______ in other regions.",
+              "options": [
+                "those",
+                "that",
+                "it",
+                "them"
+              ],
+              "answer": "those",
+              "explanation": "'Those' replaces the plural noun 'house prices', so you compare prices with prices. 'That' would replace a singular noun."
+            },
+            {
+              "prompt": "Which sentence uses reference most precisely?",
+              "options": [
+                "Car ownership in the city has doubled. This is bad for air quality and this is why it needs to change.",
+                "Car ownership in the city has doubled, and this growth has had a clear effect on air quality.",
+                "Car ownership in the city has doubled. It has had a clear effect on the air quality of it."
+              ],
+              "answer": "Car ownership in the city has doubled, and this growth has had a clear effect on air quality.",
+              "explanation": "'This growth' names the referent exactly; the other sentences use vague or repeated 'this' and 'it'."
+            },
+            {
+              "prompt": "Read: 'Early irrigation systems allowed farmers to grow crops in dry regions. This development, however, came at a cost: salt gradually built up in the soil.' What does 'This development' refer to?",
+              "options": [
+                "the use of irrigation to farm dry regions",
+                "the build-up of salt in the soil",
+                "the spread of dry regions",
+                "the cost of farming"
+              ],
+              "answer": "the use of irrigation to farm dry regions",
+              "explanation": "A summarising noun at the start of a sentence usually points back to the main idea of the previous sentence."
+            },
+            {
+              "prompt": "Type ONE summarising noun (hint: p______ = plans of action adopted by a government): Several governments have raised fuel taxes and cut public transport fares. These p______ aim to reduce car use.",
+              "answer": "policies",
+              "accept": [
+                "policies"
+              ],
+              "explanation": "'These policies' sums up both actions in one plural noun, linking the two sentences."
+            },
+            {
+              "prompt": "Type ONE word: The population of the capital is far larger than ______ of any other city.",
+              "answer": "that",
+              "accept": [
+                "that"
+              ],
+              "explanation": "'That of' replaces 'the population of', so you compare a population with a population."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words (two words) only: Electric scooters are popular in cities, but it is often left on pavements.",
+              "answer": "they are",
+              "accept": [
+                "they are"
+              ],
+              "explanation": "The referent 'electric scooters' is plural, so the pronoun and the verb must be plural: they are."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word(s) only, to replace 'the latter': The survey compared cars, buses and trains, and found that the latter were the most punctual.",
+              "answer": "trains",
+              "accept": [
+                "trains",
+                "the trains",
+                "the last of these",
+                "the last of the three"
+              ],
+              "explanation": "'The latter' can only refer to the second of two items. With three items, repeat the noun or use 'the last of these'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite the second sentence using 'such' + a noun: Some schools have banned mobile phones in class. Bans of this kind may improve concentration.",
+              "mustUse": [
+                [
+                  "such bans",
+                  "such a ban",
+                  "such restrictions",
+                  "such a restriction",
+                  "such measures",
+                  "such a measure",
+                  "such policies",
+                  "such a policy",
+                  "such rules",
+                  "such a rule"
+                ]
+              ],
+              "answer": "Such bans may improve concentration.",
+              "explanation": "'Such' + noun means 'of this kind'. Use 'such a' with a singular countable noun and no article with a plural."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite the second sentence so that it begins with 'This' + a summarising noun: In the chart, spending on healthcare rose every year between 2010 and 2020. The fact that spending kept rising reflects an ageing population.",
+              "mustUse": [
+                [
+                  "this rise",
+                  "this increase",
+                  "this growth",
+                  "this trend",
+                  "this upward trend",
+                  "this steady rise",
+                  "this steady increase",
+                  "this steady growth",
+                  "this continuous rise",
+                  "this continuous increase",
+                  "this consistent rise",
+                  "this consistent increase",
+                  "this sustained rise",
+                  "this sustained increase",
+                  "this pattern"
+                ],
+                [
+                  "reflect",
+                  "reflects",
+                  "reflected",
+                  "probably reflects",
+                  "may reflect",
+                  "is likely to reflect"
+                ]
+              ],
+              "answer": "This steady increase reflects an ageing population.",
+              "explanation": "A summarising noun phrase ('this steady increase') replaces a clumsy clause and links directly to the previous sentence."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite so that the reader knows who does not understand the risks (replace 'they' with a noun phrase): Doctors often disagree with patients about treatment because they do not understand the risks.",
+              "mustUse": [
+                [
+                  "because patients",
+                  "because the patients",
+                  "because many patients",
+                  "because some patients",
+                  "as patients",
+                  "as many patients",
+                  "since patients",
+                  "since many patients"
+                ]
+              ],
+              "answer": "Doctors often disagree with patients about treatment because many patients do not fully understand the risks.",
+              "explanation": "When two plural nouns come before 'they', repeat or rename the one you mean; clarity matters more than avoiding repetition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s3-noun-phrases",
+      "stage": 3,
+      "category": "nouns",
+      "title": "Complex noun phrases",
+      "summary": "Pack information into precise noun phrases using modifiers before and after the noun, write hyphenated compound adjectives correctly, and keep long subjects easy to read.",
+      "sections": [
+        {
+          "heading": "What a complex noun phrase is and why it matters for IELTS",
+          "text": "A noun phrase is a noun (the head noun) plus the words that describe it, called modifiers. Pre-modifiers come before the head noun (a rapidly ageing population); post-modifiers come after it (the number of students living abroad). Academic English carries much of its information in noun phrases rather than in many short clauses, so controlling them shows the range and accuracy expected at Band 8–9 in Grammatical Range and Accuracy.",
+          "bullets": [
+            "Task 1: name categories precisely: the proportion of adults aged over 65, the amount of electricity generated from wind, a three-stage process.",
+            "Task 2: compress a whole clause into one phrase: 'because the population is getting older quickly' becomes 'a rapidly ageing population'.",
+            "Reading: in a long sentence, find the head noun of the subject and then its main verb; everything else is modification."
+          ]
+        },
+        {
+          "heading": "Form: building the phrase",
+          "bullets": [
+            "Order before the noun: determiner + adverb + adjective/participle + noun modifier + HEAD: a rapidly ageing rural population; the city's public transport network.",
+            "Noun + noun: the first noun works like an adjective and is usually singular: energy consumption, a car park, a ticket price. There are some fixed exceptions (sales figures, a sports centre).",
+            "Compound adjective before a noun, joined with hyphens: number + singular noun (a five-year plan, a two-hour exam); adverb + participle (well-paid jobs, a fast-growing city); noun + participle (energy-saving devices, government-funded research); adjective + noun (low-income households, long-term effects).",
+            "No hyphen after an -ly adverb (a rapidly ageing population, publicly funded schools), and usually no hyphen when the phrase comes after the verb (the plan lasts five years; the jobs are well paid).",
+            "Post-modification: prepositional phrase (the rise in fares); relative clause (people who live alone); -ing clause = active meaning (students living in rural areas); -ed clause = passive meaning (goods produced in factories); to-infinitive (the decision to raise fees, the ability to adapt).",
+            "Agreement: the verb agrees with the head noun, not with the nearest noun: The number of students taking online courses has doubled."
+          ]
+        },
+        {
+          "heading": "Use: precise and readable phrases",
+          "text": "Use noun phrases to say more in fewer words, but keep them readable. Avoid stacking more than three nouns in a row, avoid long chains of 'of', and keep the main verb reasonably close to the head noun. When a subject becomes very long, move some information after the verb or split the sentence.",
+          "examples": [
+            {
+              "label": "✓",
+              "text": "In the chart, the proportion of households with internet access rose from 40% to 85%.",
+              "note": "Task 1: the head noun 'proportion' is post-modified by two prepositional phrases."
+            },
+            {
+              "label": "✓",
+              "text": "Low-income households spend a larger share of their income on energy.",
+              "note": "Compound adjective + noun as the subject."
+            },
+            {
+              "label": "✓",
+              "text": "The decision to close rural schools has been widely criticised.",
+              "note": "To-infinitive post-modifier; the verb agrees with 'decision'."
+            },
+            {
+              "label": "✗",
+              "text": "The city centre car park charge increase plans were rejected.",
+              "note": "Five nouns in a row: the reader cannot see the structure."
+            },
+            {
+              "label": "✓",
+              "text": "Plans to increase parking charges in the city centre were rejected.",
+              "note": "Head noun first, then a to-infinitive and a prepositional phrase."
+            }
+          ]
+        },
+        {
+          "heading": "Band ladder",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "There are more and more old people, and this means that the government has to spend more money on health.",
+              "note": "The ideas are spread across simple clauses; verbs do all the work."
+            },
+            {
+              "label": "Band 7",
+              "text": "The growing number of elderly people means that governments have to spend more on healthcare.",
+              "note": "A noun phrase ('the growing number of elderly people') is now the subject."
+            },
+            {
+              "label": "Band 8",
+              "text": "A rapidly ageing population places increasing pressure on government healthcare budgets.",
+              "note": "Pre-modification (adverb + participle) and a noun + noun compound ('healthcare budgets') pack the idea into two noun phrases."
+            },
+            {
+              "label": "Band 9",
+              "text": "A rapidly ageing population, combined with the rising cost of long-term care, places considerable strain on publicly funded health systems.",
+              "note": "An -ed clause adds a second cause without losing the subject–verb link, and 'publicly funded' (no hyphen after -ly) is accurate."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "text": "In Uzbek, a describing clause normally comes before the noun (literally 'the abroad studying students'). In English, longer modifiers such as -ing clauses and relative clauses come after the noun.",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "The abroad studying students face high living costs.",
+              "note": "Word order copied from Uzbek: the -ing clause must follow the noun."
+            },
+            {
+              "label": "✓",
+              "text": "Students studying abroad face high living costs."
+            },
+            {
+              "label": "✗",
+              "text": "The government launched a five-years plan.",
+              "note": "In a compound adjective before a noun, the noun is singular."
+            },
+            {
+              "label": "✓",
+              "text": "The government launched a five-year plan."
+            },
+            {
+              "label": "✗",
+              "text": "The number of students who study abroad have increased.",
+              "note": "The verb agrees with the head noun 'number', not with 'students'."
+            },
+            {
+              "label": "✓",
+              "text": "The number of students who study abroad has increased."
+            },
+            {
+              "label": "✗",
+              "text": "A rapidly-ageing population needs more care.",
+              "note": "No hyphen after an -ly adverb."
+            },
+            {
+              "label": "✓",
+              "text": "A rapidly ageing population needs more care."
+            },
+            {
+              "label": "✗",
+              "text": "The increase of the price of the tickets of trains angered commuters.",
+              "note": "A chain of 'of' phrases; also, use 'increase in' for the thing that goes up ('an increase of 5%' gives the size)."
+            },
+            {
+              "label": "✓",
+              "text": "The increase in train fares angered commuters."
+            },
+            {
+              "label": "✗",
+              "text": "Students living in rural areas they have less access to libraries.",
+              "note": "Do not repeat a long subject with a pronoun."
+            },
+            {
+              "label": "✓",
+              "text": "Students living in rural areas have less access to libraries."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist",
+          "bullets": [
+            "Find the head noun of every long subject: does the verb agree with it?",
+            "Number + noun before a noun: singular and hyphenated (a ten-year plan).",
+            "-ing and relative clauses come after the noun (people living alone).",
+            "No more than three nouns in a row; break long 'of' chains.",
+            "Correct prepositions after head nouns: a rise in, access to, the cause of, the demand for."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s3-noun-phrases-1",
+          "title": "Noun phrases: form and word order",
+          "instructions": "Choose or type the correct form of each noun phrase.",
+          "items": [
+            {
+              "prompt": "The government announced a ______ plan to improve rail links.",
+              "options": [
+                "ten-year",
+                "ten-years",
+                "ten years",
+                "ten-year's"
+              ],
+              "answer": "ten-year",
+              "explanation": "Number + noun used as an adjective before a noun is hyphenated and singular: a ten-year plan."
+            },
+            {
+              "prompt": "The number of people working from home ______ risen sharply since 2020.",
+              "options": [
+                "has",
+                "have",
+                "are",
+                "were"
+              ],
+              "answer": "has",
+              "explanation": "The head noun is 'number' (singular), so the verb is 'has'; 'people working from home' only modifies it."
+            },
+            {
+              "prompt": "Choose the correct noun phrase.",
+              "options": [
+                "students studying abroad",
+                "abroad studying students",
+                "studying abroad students",
+                "students abroad studying"
+              ],
+              "answer": "students studying abroad",
+              "explanation": "An -ing clause with its own complement comes after the noun it describes."
+            },
+            {
+              "prompt": "Many countries now have a ______ population.",
+              "options": [
+                "rapidly ageing",
+                "rapidly-ageing",
+                "rapid ageing",
+                "rapidly aged"
+              ],
+              "answer": "rapidly ageing",
+              "explanation": "An adverb (rapidly) modifies the participle 'ageing'; there is no hyphen after an -ly adverb."
+            },
+            {
+              "prompt": "Type the compound adjective with a hyphen: a course that lasts three years = a ______ course",
+              "answer": "three-year",
+              "accept": [
+                "three-year",
+                "3-year"
+              ],
+              "explanation": "Number + singular noun, joined with a hyphen, before the noun: a three-year course."
+            },
+            {
+              "prompt": "Type the compound adjective with a hyphen: devices that save energy = ______ devices",
+              "answer": "energy-saving",
+              "accept": [
+                "energy-saving"
+              ],
+              "explanation": "Noun + present participle makes an active compound adjective: energy-saving devices."
+            },
+            {
+              "prompt": "Type the compound adjective with a hyphen: research that is funded by the government = ______ research",
+              "answer": "government-funded",
+              "accept": [
+                "government-funded"
+              ],
+              "explanation": "Noun + past participle makes a passive compound adjective: government-funded research."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: The rise of train fares has angered commuters.",
+              "answer": "in",
+              "accept": [
+                "in"
+              ],
+              "explanation": "Use 'a rise in' + the thing that increases. 'The rise of' means the growth or appearance of something (the rise of social media)."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: A five-years study found that diet affects sleep.",
+              "answer": "five-year",
+              "accept": [
+                "five-year"
+              ],
+              "explanation": "In a compound adjective before a noun, the noun stays singular: a five-year study."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite with a compound adjective + noun as the subject (use 'low-income'): Families that earn little money spend a large share of their budget on food.",
+              "mustUse": [
+                [
+                  "low-income families",
+                  "low-income households"
+                ]
+              ],
+              "answer": "Low-income families spend a large share of their budget on food.",
+              "explanation": "A compound adjective before the noun replaces a whole relative clause."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using an -ing clause instead of the relative clause: People who live in large cities often have long commutes.",
+              "mustUse": [
+                [
+                  "people living in"
+                ]
+              ],
+              "answer": "People living in large cities often have long commutes.",
+              "explanation": "An -ing clause after the noun replaces 'who + active verb' and makes the subject shorter."
+            }
+          ]
+        },
+        {
+          "id": "grx-s3-noun-phrases-2",
+          "title": "Noun phrases: writing and decoding",
+          "instructions": "Choose, type or rewrite to build precise noun phrases for IELTS.",
+          "items": [
+            {
+              "prompt": "Read: 'The decision by several regional authorities to close rural schools with fewer than fifty pupils has been widely criticised.' What has been criticised?",
+              "options": [
+                "the decision",
+                "the regional authorities",
+                "the rural schools",
+                "the pupils"
+              ],
+              "answer": "the decision",
+              "explanation": "The head noun of the subject is 'decision'; everything between it and 'has been' is post-modification."
+            },
+            {
+              "prompt": "Which noun phrase is most accurate for a Task 1 report?",
+              "options": [
+                "the proportion of adults aged over 65",
+                "the proportion of adults which are aged over 65 years old",
+                "the adults over 65's proportion",
+                "the proportion of over 65 aged adults"
+              ],
+              "answer": "the proportion of adults aged over 65",
+              "explanation": "Head noun + 'of' phrase + an -ed clause ('aged over 65') is the standard, concise pattern."
+            },
+            {
+              "prompt": "In the chart, the amount of plastic waste collected from beaches in the three regions ______ steadily over the decade.",
+              "options": [
+                "rose",
+                "were rising",
+                "have risen",
+                "are rising"
+              ],
+              "answer": "rose",
+              "explanation": "The head noun 'amount' is singular, and the period is finished, so the past simple 'rose' is correct."
+            },
+            {
+              "prompt": "Which sentence uses post-modification correctly?",
+              "options": [
+                "Goods produced in local factories are cheaper to transport.",
+                "Goods producing in local factories are cheaper to transport.",
+                "Goods which produced in local factories are cheaper to transport.",
+                "Goods are produced in local factories cheaper to transport."
+              ],
+              "answer": "Goods produced in local factories are cheaper to transport.",
+              "explanation": "Goods are produced (passive meaning), so use an -ed clause: goods produced in local factories."
+            },
+            {
+              "prompt": "Type ONE word: Several universities have made the decision ______ raise tuition fees.",
+              "answer": "to",
+              "accept": [
+                "to"
+              ],
+              "explanation": "'Decision' is post-modified by a to-infinitive: the decision to do something."
+            },
+            {
+              "prompt": "Type the missing preposition: Access ______ clean water remains limited in some rural areas.",
+              "answer": "to",
+              "accept": [
+                "to"
+              ],
+              "explanation": "The head noun 'access' takes 'to': access to water, access to education."
+            },
+            {
+              "prompt": "Type the compound adjective with a hyphen: a policy that has been designed well = a ______ policy",
+              "answer": "well-designed",
+              "accept": [
+                "well-designed"
+              ],
+              "explanation": "Well + past participle is hyphenated before a noun: a well-designed policy."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: The number of cars entering the city centre have fallen since the charge was introduced.",
+              "answer": "has",
+              "accept": [
+                "has"
+              ],
+              "explanation": "The verb agrees with the head noun 'number' (singular), not with 'cars' or 'the city centre'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words (two words) only: A rapidly-growing city needs a well-planned transport system.",
+              "answer": "rapidly growing",
+              "accept": [
+                "rapidly growing"
+              ],
+              "explanation": "Do not hyphenate an -ly adverb and a participle; 'well-planned' is correct because 'well' is not an -ly adverb."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite as ONE sentence with a complex noun phrase as the subject (begin 'The number of…'): Some students take online courses. Their number has tripled.",
+              "mustUse": [
+                [
+                  "the number of students taking",
+                  "the number of students who take",
+                  "the number of students enrolling",
+                  "the number of students enrolled",
+                  "the number of students studying",
+                  "the number of students who are taking"
+                ],
+                [
+                  "has tripled",
+                  "has trebled"
+                ]
+              ],
+              "answer": "The number of students taking online courses has tripled.",
+              "explanation": "The head noun 'number' is post-modified by 'of students' and an -ing clause, and the verb agrees with 'number'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using a compound adjective + noun (e.g. 'fast-growing'): Cities that are growing fast often lack affordable housing.",
+              "mustUse": [
+                [
+                  "fast-growing cities",
+                  "fast growing cities",
+                  "rapidly growing cities",
+                  "rapidly expanding cities",
+                  "fast-expanding cities"
+                ]
+              ],
+              "answer": "Fast-growing cities often lack affordable housing.",
+              "explanation": "A compound adjective before the noun replaces the relative clause 'that are growing fast'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite to make the subject easier to read: replace the chain of 'of' phrases with noun modifiers (e.g. 'public transport fares'): The increase of the cost of the tickets of public transport has reduced the number of passengers.",
+              "mustUse": [
+                [
+                  "public transport fares",
+                  "public transport ticket prices",
+                  "public transport ticket costs",
+                  "public transport costs",
+                  "public transport prices"
+                ],
+                [
+                  "rise in",
+                  "increase in",
+                  "rising"
+                ]
+              ],
+              "answer": "The rise in public transport fares has reduced passenger numbers.",
+              "explanation": "Noun modifiers ('public transport fares') replace the 'of' chain, and 'rise/increase in' is the correct preposition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s3-modality-degree",
+      "stage": 3,
+      "category": "modality",
+      "title": "Precise modality and degree: calibrating your claims",
+      "summary": "Match the strength of every claim to the evidence with would appear, be likely to, tend to, arguably, to some extent and adverbs of degree, without sounding either overconfident or unsure.",
+      "sections": [
+        {
+          "heading": "What calibration is and why it matters for IELTS",
+          "text": "Modality is the language that shows how certain, likely or general a statement is (may, is likely to, tend to, arguably). Calibrating a claim means adjusting its strength so that it matches the evidence. Band 9 essays make strong claims where the logic is strong and careful claims where it is not. An over-generalised claim ('All teenagers are addicted to phones') weakens your argument; too many hedges ('it might possibly perhaps') make you sound unsure.",
+          "bullets": [
+            "Task 2: hedge claims about causes, effects and the future; state your own position clearly.",
+            "Task 1: do not hedge what the chart clearly shows (sales rose to 3 million); use degree words for the size of changes (slightly, considerably).",
+            "Reading: 'may reduce' is not the same as 'reduces', and 'tend to' is not 'always'. Noticing hedges helps you avoid traps in True/False/Not Given and Yes/No/Not Given questions."
+          ]
+        },
+        {
+          "heading": "Form: the key patterns",
+          "bullets": [
+            "seem / appear + to-infinitive: Online courses appear to suit older learners. Softer with would: The data would appear to suggest that…; It would seem that…",
+            "Perfect infinitive for the past: The policy appears to have reduced crime.",
+            "be likely / unlikely + to-infinitive: Prices are likely to rise. Or: It is likely that prices will rise. Stronger: be bound to (= certain to).",
+            "As an adverb, British writers usually prefer probably or most likely (prices will probably rise); 'will likely rise' is more typical of American English.",
+            "tend to + infinitive (a general pattern with exceptions): Younger workers tend to change jobs more often. Noun form: There is a tendency for…",
+            "Sentence adverbs: arguably, probably, almost certainly, undoubtedly. Position: after be (This is arguably…), after the first auxiliary (has arguably become), or before a main verb (arguably reflects).",
+            "Degree phrases: to some extent, to a certain extent, to a large extent, to a lesser extent, in most cases, in many cases; partly, largely, mainly.",
+            "Adverbs of degree for size: marginally, slightly, moderately, considerably, substantially, significantly (in Task 1 'significantly' simply means 'by a large amount')."
+          ]
+        },
+        {
+          "heading": "Use: a scale of certainty",
+          "text": "Choose the lowest level of certainty that your evidence supports, and use only one hedge per claim.",
+          "examples": [
+            {
+              "label": "Certain",
+              "text": "Without investment, the network will deteriorate.",
+              "note": "will / undoubtedly / is bound to: use only when the logic is very strong."
+            },
+            {
+              "label": "Very likely",
+              "text": "Automation is very likely to change the nature of many office jobs.",
+              "note": "very likely to / almost certainly"
+            },
+            {
+              "label": "Probable",
+              "text": "Rising rents would appear to be a major reason for falling birth rates in cities.",
+              "note": "is likely to / probably / would appear to"
+            },
+            {
+              "label": "Possible",
+              "text": "Shorter working weeks may improve productivity.",
+              "note": "may / might / could / it is possible that"
+            },
+            {
+              "label": "General with exceptions",
+              "text": "Students from smaller schools tend to receive more individual attention.",
+              "note": "tend to / in most cases / generally"
+            },
+            {
+              "label": "Partly true",
+              "text": "The fall in crime is, to some extent, the result of better street lighting.",
+              "note": "to some extent / partly / is partly responsible for"
+            }
+          ]
+        },
+        {
+          "heading": "Band ladder",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "Video games make children violent.",
+              "note": "An absolute claim about all games and all children: the examiner may see it as over-generalised."
+            },
+            {
+              "label": "Band 7",
+              "text": "Video games can make some children more aggressive.",
+              "note": "'Can' and 'some' limit the claim."
+            },
+            {
+              "label": "Band 8",
+              "text": "Violent video games may contribute to aggressive behaviour in some children, although the evidence is mixed.",
+              "note": "'May contribute to' presents a partial, possible cause, and the concession matches the claim to the evidence."
+            },
+            {
+              "label": "Band 9",
+              "text": "Violent video games would appear to play a part, albeit a limited one, in aggressive behaviour among a minority of young players.",
+              "note": "'Would appear to', 'albeit a limited one' and 'a minority of' calibrate certainty, degree and scope precisely without sounding unsure."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "Fuel prices are likely rise next year.",
+              "note": "'Be likely' is followed by a to-infinitive."
+            },
+            {
+              "label": "✓",
+              "text": "Fuel prices are likely to rise next year."
+            },
+            {
+              "label": "✗",
+              "text": "Young people are tend to adopt new technology quickly.",
+              "note": "'Tend' is a verb, not an adjective, so it does not need 'be'."
+            },
+            {
+              "label": "✓",
+              "text": "Young people tend to adopt new technology quickly."
+            },
+            {
+              "label": "✗",
+              "text": "In the most cases, the side effects are mild.",
+              "note": "'Most' meaning 'the majority of' takes no article."
+            },
+            {
+              "label": "✓",
+              "text": "In most cases, the side effects are mild."
+            },
+            {
+              "label": "✗",
+              "text": "This scheme may possibly perhaps reduce traffic.",
+              "note": "One hedge is enough; stacking hedges sounds unsure."
+            },
+            {
+              "label": "✓",
+              "text": "This scheme may reduce traffic."
+            },
+            {
+              "label": "✗",
+              "text": "Arguably, robots will definitely replace teachers.",
+              "note": "A hedge (arguably) and a booster (definitely) contradict each other."
+            },
+            {
+              "label": "✓",
+              "text": "Arguably, robots will transform the role of teachers."
+            },
+            {
+              "label": "✗",
+              "text": "The chart shows that sales would appear to have risen to 3 million in 2020.",
+              "note": "Task 1: do not hedge data you can read directly from the chart."
+            },
+            {
+              "label": "✓",
+              "text": "The chart shows that sales rose to 3 million in 2020."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist",
+          "bullets": [
+            "Is every strong claim (will, always, all, the only) really supported?",
+            "One hedge per claim: may OR possibly, not both.",
+            "be likely to / tend to / appear to + infinitive (have + past participle for the past).",
+            "In Task 1, report the data plainly; use degree adverbs for the size of changes.",
+            "State your own position in Task 2 clearly; hedge your reasons and predictions, not your opinion."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s3-modality-degree-1",
+          "title": "Modality and degree: form and meaning",
+          "instructions": "Choose or type the word that makes each claim accurate and grammatical.",
+          "items": [
+            {
+              "prompt": "Global temperatures are ______ to continue rising over the next few decades.",
+              "options": [
+                "likely",
+                "probably",
+                "possible",
+                "maybe"
+              ],
+              "answer": "likely",
+              "explanation": "Only 'likely' fits the pattern 'be likely + to-infinitive'. 'Probably' is an adverb: will probably continue."
+            },
+            {
+              "prompt": "Older employees ______ to stay longer with one employer.",
+              "options": [
+                "tend",
+                "are tend",
+                "tending",
+                "are tendency"
+              ],
+              "answer": "tend",
+              "explanation": "'Tend' is a verb: subject + tend + to-infinitive, with no 'be'."
+            },
+            {
+              "prompt": "In ______ cases, the side effects of the treatment are mild.",
+              "options": [
+                "most",
+                "the most",
+                "most of",
+                "mostly"
+              ],
+              "answer": "most",
+              "explanation": "'In most cases' = in the majority of cases; 'the most' is a superlative and 'most of' needs 'the' after it."
+            },
+            {
+              "prompt": "Which expression makes the weakest claim?",
+              "options": [
+                "may reduce",
+                "will reduce",
+                "is bound to reduce",
+                "is very likely to reduce"
+              ],
+              "answer": "may reduce",
+              "explanation": "'May' shows only possibility; 'is bound to' and 'will' show certainty, and 'very likely' shows strong probability."
+            },
+            {
+              "prompt": "Which sentence is most appropriate in Task 1, where the chart clearly shows the figure?",
+              "options": [
+                "Car sales rose to 3 million in 2020.",
+                "Car sales would appear to have risen to 3 million in 2020.",
+                "Car sales may have risen to 3 million in 2020."
+              ],
+              "answer": "Car sales rose to 3 million in 2020.",
+              "explanation": "Report visible data directly. Hedging is for interpretations and predictions, not for figures on the chart."
+            },
+            {
+              "prompt": "Type ONE word (hint: e______): This policy is, to a large e______, responsible for the fall in crime.",
+              "answer": "extent",
+              "accept": [
+                "extent"
+              ],
+              "explanation": "'To a large extent' means 'mostly but not completely'; note the spelling: extent (noun), not 'extend' (verb)."
+            },
+            {
+              "prompt": "Type ONE adverb (hint: a______ = it can reasonably be argued that): Climate change is a______ the greatest challenge of this century.",
+              "answer": "arguably",
+              "accept": [
+                "arguably"
+              ],
+              "explanation": "'Arguably' softens a strong evaluation; after 'be', it comes before the complement."
+            },
+            {
+              "prompt": "Type ONE word (hint: un______ = probably will not): The new rules are un______ to have much effect on small businesses.",
+              "answer": "unlikely",
+              "accept": [
+                "unlikely"
+              ],
+              "explanation": "'Be unlikely to + infinitive' predicts that something probably will not happen."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected phrase (three words) only: Fuel prices are likely rise next year.",
+              "answer": "likely to rise",
+              "accept": [
+                "likely to rise",
+                "to rise"
+              ],
+              "explanation": "After 'be likely', use a to-infinitive: are likely to rise."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'tend to' so that the claim allows exceptions: Students who sleep well get better grades.",
+              "mustUse": [
+                [
+                  "tend to"
+                ]
+              ],
+              "answer": "Students who sleep well tend to get better grades.",
+              "explanation": "'Tend to' turns an absolute claim into a general pattern that allows exceptions."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'be likely to': Housing costs will probably keep rising in large cities.",
+              "mustUse": [
+                [
+                  "are likely to",
+                  "are very likely to",
+                  "are highly likely to",
+                  "is likely that"
+                ]
+              ],
+              "answer": "Housing costs are likely to keep rising in large cities.",
+              "explanation": "'Be likely to + infinitive' expresses probability; the verb agrees with the plural subject 'housing costs'."
+            }
+          ]
+        },
+        {
+          "id": "grx-s3-modality-degree-2",
+          "title": "Modality and degree: calibrating IELTS claims",
+          "instructions": "Choose, type or rewrite so that each claim matches the evidence.",
+          "items": [
+            {
+              "prompt": "Which sentence is best calibrated for a Band 9 essay?",
+              "options": [
+                "Social media is the only cause of loneliness among teenagers.",
+                "Social media might possibly perhaps be a cause of loneliness.",
+                "Social media is likely to be one of several factors behind loneliness among teenagers.",
+                "Social media definitely may cause loneliness."
+              ],
+              "answer": "Social media is likely to be one of several factors behind loneliness among teenagers.",
+              "explanation": "It limits both certainty (is likely to) and scope (one of several factors) without stacking or contradicting hedges."
+            },
+            {
+              "prompt": "It ______ appear that the scheme has had little effect on traffic.",
+              "options": [
+                "would",
+                "will",
+                "should",
+                "must"
+              ],
+              "answer": "would",
+              "explanation": "'It would appear that…' is a fixed, polite way to present a cautious conclusion."
+            },
+            {
+              "prompt": "In the table, the figure for 2015 (50.2%) was only ______ higher than the figure for 2014 (50.0%).",
+              "options": [
+                "marginally",
+                "considerably",
+                "dramatically",
+                "substantially"
+              ],
+              "answer": "marginally",
+              "explanation": "A difference of 0.2 points is tiny, so 'marginally' (= by a very small amount) is the accurate degree adverb."
+            },
+            {
+              "prompt": "A passage says: 'Regular exercise may reduce the risk of some forms of dementia.' What does 'may reduce' tell the reader?",
+              "options": [
+                "The writer presents a possible effect, not a proven one.",
+                "The writer is certain that exercise prevents dementia.",
+                "The writer believes exercise has no effect.",
+                "The writer is telling readers to exercise."
+              ],
+              "answer": "The writer presents a possible effect, not a proven one.",
+              "explanation": "'May' marks possibility. In Reading, a statement that removes the hedge ('Exercise prevents dementia') says more than the passage."
+            },
+            {
+              "prompt": "Taxing carbon has ______ been the most effective climate policy so far.",
+              "options": [
+                "arguably",
+                "arguable",
+                "argued",
+                "argue"
+              ],
+              "answer": "arguably",
+              "explanation": "A sentence adverb is needed, and it goes after the first auxiliary: has arguably been."
+            },
+            {
+              "prompt": "Type ONE word (hint: s______): The evidence would s______ to suggest that smaller classes improve results.",
+              "answer": "seem",
+              "accept": [
+                "seem"
+              ],
+              "explanation": "'Would seem/appear + to-infinitive' presents a careful conclusion from evidence."
+            },
+            {
+              "prompt": "Type ONE word (hint: l______ = smaller): Rural areas have also been affected, but to a l______ extent than cities.",
+              "answer": "lesser",
+              "accept": [
+                "lesser"
+              ],
+              "explanation": "'To a lesser extent' means 'less strongly'. The fixed phrase uses 'lesser', not 'less'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected phrase (three words) only: In the most cases, patients recover within a week.",
+              "answer": "in most cases",
+              "accept": [
+                "in most cases"
+              ],
+              "explanation": "'Most' meaning 'the majority of' has no article: in most cases."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words (two words) only, to replace 'taking': Remote workers are less likely taking sick leave.",
+              "answer": "to take",
+              "accept": [
+                "to take"
+              ],
+              "explanation": "'Be (less/more) likely' is followed by a to-infinitive: less likely to take."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite with 'would appear to' to soften the claim: The new policy has reduced youth unemployment.",
+              "mustUse": [
+                [
+                  "would appear to have",
+                  "would seem to have"
+                ]
+              ],
+              "answer": "The new policy would appear to have reduced youth unemployment.",
+              "explanation": "Use the perfect infinitive (to have + past participle) after 'appear/seem' for a past result."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite to limit the claim with a degree phrase ('to some extent', 'to a large extent' or 'to a certain extent'): Advertising is responsible for unhealthy eating habits.",
+              "mustUse": [
+                [
+                  "to some extent",
+                  "to a large extent",
+                  "to a certain extent",
+                  "to a great extent",
+                  "to a considerable extent"
+                ]
+              ],
+              "answer": "Advertising is, to some extent, responsible for unhealthy eating habits.",
+              "explanation": "A degree phrase shows that advertising is one cause, not the only cause, so the claim matches the evidence."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite this over-generalised claim using 'tend to' AND a more accurate quantity instead of 'all' (e.g. 'much of', 'a large part of'): Teenagers spend all their free time on their phones.",
+              "mustUse": [
+                [
+                  "tend to"
+                ],
+                [
+                  "much of",
+                  "a large part of",
+                  "a large proportion of",
+                  "a great deal of",
+                  "a considerable amount of",
+                  "a significant amount of",
+                  "most of",
+                  "a large share of",
+                  "a substantial part of",
+                  "a considerable part of",
+                  "a significant part of",
+                  "a significant proportion of"
+                ]
+              ],
+              "answer": "Teenagers tend to spend much of their free time on their phones.",
+              "explanation": "'Tend to' limits how general the claim is, and 'much of' limits how much: together they calibrate the claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s3-verb-patterns",
+      "stage": 3,
+      "category": "verbs",
+      "title": "Advanced verb patterns: causing, allowing and preventing",
+      "summary": "Use causatives (have/get something done, make/let somebody do) and verb + object + infinitive or -ing patterns accurately to explain causes, effects and solutions.",
+      "sections": [
+        {
+          "heading": "What verb patterns are and why they matter for IELTS",
+          "text": "A verb pattern is the structure that must follow a particular verb: a to-infinitive (to do), a bare infinitive (do, without 'to'), an -ing form, or 'from' + -ing. A causative is a structure that says someone causes another person to do something, or arranges for something to be done. Task 2 essays are largely about causes, effects and solutions (what forces, allows or prevents people from doing things), so these patterns appear in almost every essay. Using the wrong pattern is one of the most frequent errors at Band 7, and accurate, varied patterns support a Band 8–9 score for Grammatical Range and Accuracy.",
+          "bullets": [
+            "Task 2: causes (force, oblige), solutions (enable, encourage), barriers (prevent, discourage).",
+            "Task 1: processes and maps occasionally need 'have something done' or 'allow sb to do' (a new bridge allows vehicles to cross the river).",
+            "Reading: these patterns tell you who does what, which matters for True/False/Not Given questions."
+          ]
+        },
+        {
+          "heading": "Form: the patterns",
+          "bullets": [
+            "make + object + bare infinitive (force): High rents make young people delay buying a home. Passive: be made + to-infinitive: Workers were made to work overtime.",
+            "let + object + bare infinitive (allow): Flexible hours let parents collect their children. There is no passive with 'let': use 'be allowed to'.",
+            "have + object + bare infinitive (arrange for someone to do): The council had engineers inspect every bridge.",
+            "have / get + object + past participle (someone else does it): Many residents have their groceries delivered. 'Get' is slightly less formal.",
+            "get + object + to-infinitive (persuade): It is difficult to get commuters to leave their cars at home.",
+            "make it + adjective + for + object + to-infinitive: Online banking makes it easier for older people to manage their money. 'It' cannot be left out.",
+            "prevent / stop / discourage / deter / prohibit + object + from + -ing: High fees discourage students from applying.",
+            "enable / allow / permit / encourage / persuade / require / oblige / force + object + to-infinitive: Grants enable farmers to invest in equipment.",
+            "see / hear / watch / notice + object + bare infinitive (the whole action) or -ing (an action in progress): Residents heard lorries pass / passing at night.",
+            "Two objects: give / offer / grant / award / lend / send sb sth, or sth to sb. But explain, describe, suggest and recommend do not take two objects: explain the rules to students."
+          ]
+        },
+        {
+          "heading": "Use: choosing the verb by meaning",
+          "text": "Verbs of causing differ in how much choice the person has. From strongest to weakest: force / oblige / make (no choice) → require → persuade / encourage → allow / enable / let (giving a possibility).",
+          "examples": [
+            {
+              "label": "✓",
+              "text": "Rising rents force many young adults to live with their parents.",
+              "note": "Cause, no choice."
+            },
+            {
+              "label": "✓",
+              "text": "Subsidies would enable rural schools to recruit qualified teachers.",
+              "note": "Solution: making something possible."
+            },
+            {
+              "label": "✓",
+              "text": "Strict planning rules prevent developers from building on green spaces.",
+              "note": "Barrier: prevent + object + from + -ing."
+            },
+            {
+              "label": "✓",
+              "text": "Video calls have made it possible for doctors to assess patients remotely.",
+              "note": "make it + adjective + for + object + to-infinitive."
+            },
+            {
+              "label": "✓",
+              "text": "Most large companies have their accounts checked by independent auditors.",
+              "note": "Someone else does the action: have + object + past participle."
+            },
+            {
+              "label": "✓",
+              "text": "The government offers students low-interest loans.",
+              "note": "Two objects: offer sb sth (or offer sth to sb)."
+            }
+          ]
+        },
+        {
+          "heading": "Band ladder",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "Because of the internet, people can work at home and they don't need to go to the office.",
+              "note": "Two simple clauses; the modal 'can' carries the idea, and the contraction is informal."
+            },
+            {
+              "label": "Band 7",
+              "text": "The internet allows people to work from home instead of commuting.",
+              "note": "allow + object + to-infinitive expresses the cause and the effect in one clause."
+            },
+            {
+              "label": "Band 8",
+              "text": "High-speed internet has made it possible for many employees to work remotely, sparing them a daily commute.",
+              "note": "'make it possible for + object + to-infinitive' plus a participle clause with a two-object verb (spare sb sth)."
+            },
+            {
+              "label": "Band 9",
+              "text": "High-speed internet has enabled many employees to work remotely, while discouraging employers from investing in costly city-centre offices.",
+              "note": "Two contrasting patterns (enable sb to do / discourage sb from doing) are controlled in one sentence."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "text": "Uzbek uses different endings rather than 'to' or 'from' to link these verbs, and it does not need a dummy 'it'. Learn each verb together with its pattern.",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "The new policy made people to use public transport.",
+              "note": "Active 'make' + object + bare infinitive (no 'to')."
+            },
+            {
+              "label": "✓",
+              "text": "The new policy made people use public transport."
+            },
+            {
+              "label": "✗",
+              "text": "Technology makes possible to study online.",
+              "note": "'Make it possible to…': the dummy object 'it' is required."
+            },
+            {
+              "label": "✓",
+              "text": "Technology makes it possible to study online."
+            },
+            {
+              "label": "✗",
+              "text": "High fees prevent many students to go to university.",
+              "note": "'Prevent' takes object + from + -ing."
+            },
+            {
+              "label": "✓",
+              "text": "High fees prevent many students from going to university."
+            },
+            {
+              "label": "✗",
+              "text": "The lecturer explained us the new rules.",
+              "note": "'Explain' does not take two objects: explain something to somebody."
+            },
+            {
+              "label": "✓",
+              "text": "The lecturer explained the new rules to us."
+            },
+            {
+              "label": "✗",
+              "text": "Many companies check their accounts by external auditors.",
+              "note": "When someone else does the work, use have + object + past participle."
+            },
+            {
+              "label": "✓",
+              "text": "Many companies have their accounts checked by external auditors."
+            },
+            {
+              "label": "✗",
+              "text": "Parents should let children to choose their own subjects.",
+              "note": "'Let' + object + bare infinitive."
+            },
+            {
+              "label": "✓",
+              "text": "Parents should let children choose their own subjects."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist",
+          "bullets": [
+            "make / let / have + object + bare infinitive (but passive: be made to do).",
+            "prevent / stop / discourage / deter + object + from + -ing.",
+            "enable / allow / force / oblige / encourage / require + object + to-infinitive.",
+            "make it possible / difficult / easier for somebody to do: keep the 'it'.",
+            "explain / describe / suggest something TO somebody, never two objects."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s3-verb-patterns-1",
+          "title": "Verb patterns: choosing the right form",
+          "instructions": "Choose or type the form that correctly follows each verb.",
+          "items": [
+            {
+              "prompt": "Low wages make many graduates ______ abroad.",
+              "options": [
+                "move",
+                "to move",
+                "moving",
+                "moved"
+              ],
+              "answer": "move",
+              "explanation": "Active 'make' + object + bare infinitive: make somebody do something."
+            },
+            {
+              "prompt": "The new law prevents companies ______ waste into rivers.",
+              "options": [
+                "from dumping",
+                "to dump",
+                "of dumping",
+                "dump"
+              ],
+              "answer": "from dumping",
+              "explanation": "'Prevent' takes object + from + -ing."
+            },
+            {
+              "prompt": "Scholarships enable talented students ______ their studies.",
+              "options": [
+                "to continue",
+                "continue",
+                "continuing",
+                "from continuing"
+              ],
+              "answer": "to continue",
+              "explanation": "'Enable' takes object + to-infinitive."
+            },
+            {
+              "prompt": "Many households now have their shopping ______ to their door.",
+              "options": [
+                "delivered",
+                "deliver",
+                "to deliver",
+                "delivering"
+              ],
+              "answer": "delivered",
+              "explanation": "have + object + past participle: someone else does the delivering."
+            },
+            {
+              "prompt": "Public libraries make ______ easier for low-income families to access books.",
+              "options": [
+                "it",
+                "its",
+                "them",
+                "there"
+              ],
+              "answer": "it",
+              "explanation": "make it + adjective + for + object + to-infinitive: 'it' stands for 'to access books'."
+            },
+            {
+              "prompt": "Type ONE word: Strict fines discourage drivers ______ parking in bus lanes.",
+              "answer": "from",
+              "accept": [
+                "from"
+              ],
+              "explanation": "'Discourage' takes object + from + -ing, like 'prevent' and 'deter'."
+            },
+            {
+              "prompt": "Type the correct form of 'leave' (one word): Employers should let staff ______ early on Fridays.",
+              "answer": "leave",
+              "accept": [
+                "leave"
+              ],
+              "explanation": "'Let' + object + bare infinitive: let staff leave."
+            },
+            {
+              "prompt": "Type ONE word: The government lends money ______ students at a low rate of interest.",
+              "answer": "to",
+              "accept": [
+                "to"
+              ],
+              "explanation": "With two objects, you can put the thing first and add 'to' before the person: lend something to somebody (or lend somebody something)."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words (two words) only, to replace 'attending': The new timetable forces students attending classes on Saturdays.",
+              "answer": "to attend",
+              "accept": [
+                "to attend"
+              ],
+              "explanation": "'Force' takes object + to-infinitive: force students to attend."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'prevent … from': Because prices are high, many families cannot buy fresh fruit.",
+              "mustUse": [
+                [
+                  "prevent",
+                  "prevents",
+                  "prevented"
+                ],
+                [
+                  "from buying",
+                  "from purchasing",
+                  "from affording"
+                ]
+              ],
+              "answer": "High prices prevent many families from buying fresh fruit.",
+              "explanation": "The cause becomes the subject, and 'prevent + object + from + -ing' shows the effect."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'make it + adjective + for … to': Because of smartphones, people can share information easily.",
+              "mustUse": [
+                [
+                  "make it",
+                  "made it",
+                  "makes it"
+                ],
+                [
+                  "easy for",
+                  "easier for",
+                  "simple for",
+                  "simpler for",
+                  "possible for"
+                ]
+              ],
+              "answer": "Smartphones make it easy for people to share information.",
+              "explanation": "make it + adjective + for + object + to-infinitive; the dummy 'it' is required."
+            }
+          ]
+        },
+        {
+          "id": "grx-s3-verb-patterns-2",
+          "title": "Verb patterns: causes, effects and solutions",
+          "instructions": "Choose, type or rewrite to express causes, effects and solutions with accurate verb patterns.",
+          "items": [
+            {
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "The report explained the risks to policymakers.",
+                "The report explained policymakers the risks.",
+                "The report explained to policymakers about the risks.",
+                "The report explained policymakers about the risks."
+              ],
+              "answer": "The report explained the risks to policymakers.",
+              "explanation": "'Explain' takes one direct object; the person follows 'to': explain something to somebody."
+            },
+            {
+              "prompt": "In the past, many factory workers were made ______ twelve-hour shifts.",
+              "options": [
+                "to work",
+                "work",
+                "working",
+                "worked"
+              ],
+              "answer": "to work",
+              "explanation": "In the passive, 'make' is followed by a to-infinitive: be made to do."
+            },
+            {
+              "prompt": "Residents could hear lorries ______ past their windows all night.",
+              "options": [
+                "rumbling",
+                "to rumble",
+                "rumbled",
+                "rumbles"
+              ],
+              "answer": "rumbling",
+              "explanation": "hear + object + -ing describes an action in progress; 'to' is not used after 'hear' in the active."
+            },
+            {
+              "prompt": "Some governments ______ citizens to vote and impose fines on those who do not.",
+              "options": [
+                "oblige",
+                "let",
+                "prevent",
+                "discourage"
+              ],
+              "answer": "oblige",
+              "explanation": "'Oblige' + object + to-infinitive means 'force by law'. 'Let' takes a bare infinitive, and 'prevent/discourage' take 'from + -ing'."
+            },
+            {
+              "prompt": "Which verb completes the sentence correctly? Tax relief would ______ small businesses to hire more staff.",
+              "options": [
+                "encourage",
+                "make",
+                "let",
+                "stop"
+              ],
+              "answer": "encourage",
+              "explanation": "'Encourage' + object + to-infinitive. 'Make' and 'let' take a bare infinitive, and 'stop' takes 'from + -ing'."
+            },
+            {
+              "prompt": "Type ONE word: Congestion charges have made ______ more expensive to drive into the city centre.",
+              "answer": "it",
+              "accept": [
+                "it"
+              ],
+              "explanation": "make it + adjective + to-infinitive: 'it' refers forward to 'to drive into the city centre'."
+            },
+            {
+              "prompt": "Type the correct form of 'inspect' (one word): After the storm, the council had all school buildings ______ for damage.",
+              "answer": "inspected",
+              "accept": [
+                "inspected"
+              ],
+              "explanation": "have + object + past participle: experts inspected the buildings for the council."
+            },
+            {
+              "prompt": "Type the correct form of 'leave' (two words): It is difficult to get commuters ______ their cars at home.",
+              "answer": "to leave",
+              "accept": [
+                "to leave"
+              ],
+              "explanation": "'Get' meaning 'persuade' takes object + to-infinitive, unlike 'make' and 'let'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected phrase (three words) only: Remote working makes possible for parents to spend more time at home.",
+              "answer": "makes it possible",
+              "accept": [
+                "makes it possible"
+              ],
+              "explanation": "The pattern is make it + adjective + for + object + to-infinitive; the dummy 'it' cannot be omitted."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words (two words) only, to replace 'to apply': Strict entry requirements deter many students to apply.",
+              "answer": "from applying",
+              "accept": [
+                "from applying"
+              ],
+              "explanation": "'Deter' works like 'prevent': deter somebody from doing something."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'have + object + past participle': Most landlords pay a professional to service their boilers every year.",
+              "mustUse": [
+                [
+                  "have their boilers serviced",
+                  "get their boilers serviced",
+                  "have the boilers serviced",
+                  "get the boilers serviced"
+                ]
+              ],
+              "answer": "Most landlords have their boilers serviced every year.",
+              "explanation": "have + object + past participle shows that someone else does the work."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite as one sentence using 'force … to' and 'discourage … from': High housing costs mean that young adults have to live with their parents. They also mean that young adults do not start families.",
+              "mustUse": [
+                [
+                  "force",
+                  "forces",
+                  "forced",
+                  "forcing"
+                ],
+                [
+                  "to live",
+                  "to stay",
+                  "to remain"
+                ],
+                [
+                  "discourage",
+                  "discourages",
+                  "discouraged",
+                  "discouraging"
+                ],
+                [
+                  "from starting",
+                  "from having",
+                  "from beginning"
+                ]
+              ],
+              "answer": "High housing costs force many young adults to live with their parents and discourage them from starting families.",
+              "explanation": "Two contrasting patterns: force + object + to-infinitive and discourage + object + from + -ing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s3-advanced-comparison",
+      "stage": 3,
+      "category": "comparison",
+      "title": "Advanced comparison",
+      "summary": "Compare figures and ideas precisely with modified comparatives, the more… the more…, as many as, not nearly as, by far the and multiples such as twice as much and three times the number of.",
+      "sections": [
+        {
+          "heading": "Why precise comparison matters for IELTS",
+          "text": "Comparison is the core of Task 1: the examiner wants to see which figures are higher, by how much, and how categories relate to each other. At Band 6 writers say that one figure was 'more'; at Band 8–9 they say how much more (considerably fewer, twice as many, by far the largest) with accurate grammar. In Task 2, the pattern 'the more…, the more…' expresses a proportional relationship (one thing changes as another changes) in a single sentence.",
+          "bullets": [
+            "Task 1: degree of difference, multiples and fractions, rankings, proportions.",
+            "Task 2: proportional relationships and fair comparisons between options.",
+            "Reading: comparison words (far more, not nearly as, twice) are often changed in True/False/Not Given statements, so read them precisely."
+          ]
+        },
+        {
+          "heading": "Form: the patterns",
+          "bullets": [
+            "Modifier + comparative. Small difference: slightly, marginally, a little, somewhat. Large difference: considerably, significantly, substantially, much, far, a great deal. Never 'very' + comparative (very higher ✗).",
+            "fewer + plural countable noun (fewer cars); less + uncountable noun (less traffic). With amounts and percentages, 'less than' is standard: less than 20%, less than £10.",
+            "the + comparative…, the + comparative…: The more a city invests in cycling, the fewer cars there are on its roads. Short form without verbs: The higher the price, the lower the demand.",
+            "as + adjective/adverb + as; not as/so … as; not nearly as … as; nowhere near as … as (very large difference; slightly less formal); almost / just / roughly as … as.",
+            "as many / as much / as few / as little as + number, to emphasise that a number is surprisingly large or small: as many as 40% of respondents (countable), as much as £2 billion (an amount).",
+            "Superlatives: by far the largest; the second highest; one of the most popular.",
+            "Multiples and fractions: twice / three times as many … as; twice / three times the amount of / the number of / the size of; half as much as; a quarter of the figure for…",
+            "Proportions: a higher proportion of women than men; relative to; compared with."
+          ]
+        },
+        {
+          "heading": "Use: describing data precisely",
+          "examples": [
+            {
+              "label": "✓",
+              "text": "In the chart, Country A produced twice as much rice as Country B.",
+              "note": "Multiple + as much … as with an uncountable noun."
+            },
+            {
+              "label": "✓",
+              "text": "Considerably fewer students chose science than humanities.",
+              "note": "Modifier + fewer + plural noun."
+            },
+            {
+              "label": "✓",
+              "text": "In the survey, as many as 70% of respondents said they used public transport daily.",
+              "note": "Emphasises that the number is large."
+            },
+            {
+              "label": "✓",
+              "text": "Rail was by far the most popular mode of transport for long journeys.",
+              "note": "by far + the + superlative."
+            },
+            {
+              "label": "✓",
+              "text": "Cycling was not nearly as popular as walking.",
+              "note": "A large difference expressed through a negative comparison."
+            },
+            {
+              "label": "✓",
+              "text": "The longer children spend on screens, the less time they have for physical activity.",
+              "note": "Task 2: a proportional relationship."
+            }
+          ]
+        },
+        {
+          "heading": "Band ladder",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "In 2020, car journeys were 60% and bus journeys were 30%, so car journeys were more.",
+              "note": "The figures are listed, but the comparison is vague."
+            },
+            {
+              "label": "Band 7",
+              "text": "In 2020, cars accounted for 60% of journeys, which was much higher than the figure for buses (30%).",
+              "note": "A modified comparative ('much higher') and like-with-like comparison ('the figure for buses')."
+            },
+            {
+              "label": "Band 8",
+              "text": "In 2020, people made twice as many journeys by car as by bus (60% and 30% respectively).",
+              "note": "A multiple + 'as many … as' states the exact relationship."
+            },
+            {
+              "label": "Band 9",
+              "text": "In 2020, the car was by far the most common mode of transport, accounting for 60% of journeys, double the figure for buses.",
+              "note": "'By far the' + superlative and 'double the figure for' combine a ranking and a precise multiple in one sentence."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "text": "Uzbek expresses multiples with a phrase that translates word for word as 'two times more'. In English this is ambiguous and is often treated as inaccurate. Use 'twice as much/many … as'.",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "Country A exported two times more wheat than Country B.",
+              "note": "Use a multiple + as much/many … as."
+            },
+            {
+              "label": "✓",
+              "text": "Country A exported twice as much wheat as Country B."
+            },
+            {
+              "label": "✗",
+              "text": "Less people used buses after 2015.",
+              "note": "'People' is plural and countable: use 'fewer'."
+            },
+            {
+              "label": "✓",
+              "text": "Fewer people used buses after 2015."
+            },
+            {
+              "label": "✗",
+              "text": "Rice production was very higher in Region A.",
+              "note": "'Very' cannot modify a comparative."
+            },
+            {
+              "label": "✓",
+              "text": "Rice production was much higher in Region A."
+            },
+            {
+              "label": "✗",
+              "text": "The more a country invests in education, its economy grows faster.",
+              "note": "Both halves need 'the + comparative'."
+            },
+            {
+              "label": "✓",
+              "text": "The more a country invests in education, the faster its economy tends to grow."
+            },
+            {
+              "label": "✗",
+              "text": "Coal was the by far largest source of electricity.",
+              "note": "Word order: by far + the + superlative."
+            },
+            {
+              "label": "✓",
+              "text": "Coal was by far the largest source of electricity."
+            },
+            {
+              "label": "✗",
+              "text": "As much as 5,000 people attended the festival.",
+              "note": "'People' is countable: as many as."
+            },
+            {
+              "label": "✓",
+              "text": "As many as 5,000 people attended the festival."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist",
+          "bullets": [
+            "Every comparative has a degree word where possible (slightly, considerably, far).",
+            "fewer / as many with plural nouns; less / as much with uncountable nouns.",
+            "twice as … as / three times the number of, not 'two times more'.",
+            "'the more…, the more…' needs 'the' in both halves.",
+            "by far the + superlative, in that order."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s3-advanced-comparison-1",
+          "title": "Advanced comparison: form",
+          "instructions": "Choose or type the correct comparison form.",
+          "items": [
+            {
+              "prompt": "In the chart, ______ students studied engineering than law.",
+              "options": [
+                "fewer",
+                "less",
+                "lesser",
+                "few"
+              ],
+              "answer": "fewer",
+              "explanation": "'Students' is a plural countable noun, so use 'fewer'."
+            },
+            {
+              "prompt": "The figure for 2019 was ______ higher than the figure for 2018.",
+              "options": [
+                "considerably",
+                "very",
+                "too",
+                "so"
+              ],
+              "answer": "considerably",
+              "explanation": "Comparatives are modified by words like considerably, much or far, never by 'very'."
+            },
+            {
+              "prompt": "In the table, solar power was ______ the cheapest source of energy.",
+              "options": [
+                "by far",
+                "far by",
+                "very far",
+                "much more"
+              ],
+              "answer": "by far",
+              "explanation": "'By far' + the + superlative emphasises a large gap between first place and the rest."
+            },
+            {
+              "prompt": "The more people use public transport, ______ congestion there is.",
+              "options": [
+                "the less",
+                "less",
+                "the fewer",
+                "the lesser"
+              ],
+              "answer": "the less",
+              "explanation": "Both halves need 'the + comparative', and 'congestion' is uncountable, so 'the less'."
+            },
+            {
+              "prompt": "In the survey, as ______ as 80% of parents supported the plan.",
+              "options": [
+                "many",
+                "much",
+                "more",
+                "most"
+              ],
+              "answer": "many",
+              "explanation": "'Parents' is countable, so 'as many as' + number emphasises how large the group was."
+            },
+            {
+              "prompt": "Type ONE word: Country A produced three times as ______ steel as Country B.",
+              "answer": "much",
+              "accept": [
+                "much"
+              ],
+              "explanation": "'Steel' is uncountable, so use 'as much … as' after the multiple."
+            },
+            {
+              "prompt": "Type ONE word (hint: n______): Train travel was not n______ as popular as car travel (= much less popular).",
+              "answer": "nearly",
+              "accept": [
+                "nearly"
+              ],
+              "explanation": "'Not nearly as … as' shows a large difference."
+            },
+            {
+              "prompt": "Type ONE word (the opposite of 'higher'): The higher the price, the ______ the demand.",
+              "answer": "lower",
+              "accept": [
+                "lower"
+              ],
+              "explanation": "In the short form 'the + comparative, the + comparative', the verbs can be left out."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: Less cars entered the city centre after the charge was introduced.",
+              "answer": "fewer",
+              "accept": [
+                "fewer"
+              ],
+              "explanation": "'Cars' is a plural countable noun, so use 'fewer'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'twice as many … as': Town A had 400 schools, while Town B had 200.",
+              "mustUse": [
+                [
+                  "twice as many"
+                ]
+              ],
+              "answer": "Town A had twice as many schools as Town B.",
+              "explanation": "A multiple + 'as many … as' expresses the exact relationship with a countable noun."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite with 'the + comparative…, the + comparative…': When cities build more roads, there is more traffic.",
+              "mustUse": [
+                [
+                  "the more roads"
+                ],
+                [
+                  "the more traffic",
+                  "the heavier the traffic",
+                  "the worse the traffic",
+                  "the greater the traffic"
+                ]
+              ],
+              "answer": "The more roads cities build, the more traffic there is.",
+              "explanation": "Both halves begin with 'the + comparative'; the comparative word moves to the front of its clause."
+            }
+          ]
+        },
+        {
+          "id": "grx-s3-advanced-comparison-2",
+          "title": "Advanced comparison: describing data and ideas",
+          "instructions": "Choose, type or rewrite to compare figures and ideas precisely.",
+          "items": [
+            {
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Country A exported twice as much wheat as Country B.",
+                "Country A exported twice more wheat than Country B.",
+                "Country A exported two times more wheat as Country B.",
+                "Country A exported twice as much wheat than Country B."
+              ],
+              "answer": "Country A exported twice as much wheat as Country B.",
+              "explanation": "multiple + as much/many … as; 'than' is not used with 'as … as'."
+            },
+            {
+              "prompt": "In the chart, coal was ______ largest source of electricity in 2010, at 45%.",
+              "options": [
+                "by far the",
+                "the by far",
+                "far the",
+                "by the far"
+              ],
+              "answer": "by far the",
+              "explanation": "The fixed order is by far + the + superlative."
+            },
+            {
+              "prompt": "Women made up a ______ proportion of part-time workers than men did.",
+              "options": [
+                "considerably higher",
+                "considerably more",
+                "very higher",
+                "considerably many"
+              ],
+              "answer": "considerably higher",
+              "explanation": "'Proportion' is described as higher or lower (or larger or smaller), and the comparative is modified by 'considerably'."
+            },
+            {
+              "prompt": "In the chart, Country X recorded 12% and Country Y recorded 48%. Which sentence is accurate?",
+              "options": [
+                "Country X's figure was a quarter of Country Y's.",
+                "Country X's figure was four times Country Y's.",
+                "Country X's figure was half of Country Y's.",
+                "Country X's figure was nowhere near as low as Country Y's."
+              ],
+              "answer": "Country X's figure was a quarter of Country Y's.",
+              "explanation": "12 is one quarter of 48. Fractions are a precise alternative to 'smaller than'."
+            },
+            {
+              "prompt": "In the chart, monthly spending on rent rose from £500 to £505, so it increased only ______.",
+              "options": [
+                "marginally",
+                "considerably",
+                "far",
+                "by far"
+              ],
+              "answer": "marginally",
+              "explanation": "An increase of 1% is tiny, so 'marginally' is the accurate degree adverb."
+            },
+            {
+              "prompt": "Type ONE word: Online sales were nowhere ______ as high as in-store sales.",
+              "answer": "near",
+              "accept": [
+                "near"
+              ],
+              "explanation": "'Nowhere near as … as' shows a very large difference; it is slightly less formal than 'not nearly as … as'."
+            },
+            {
+              "prompt": "Type ONE word (hint: t______ = two times): The new hospital is t______ the size of the old one.",
+              "answer": "twice",
+              "accept": [
+                "twice"
+              ],
+              "explanation": "multiple + the + noun + of: twice the size of, three times the number of."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: As much as 3 million people visited the museum last year.",
+              "answer": "many",
+              "accept": [
+                "many"
+              ],
+              "explanation": "'People' is countable, so the emphatic form is 'as many as'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only, to replace 'very': Rice production in Region A was very higher than in Region B.",
+              "answer": "much",
+              "accept": [
+                "much",
+                "far",
+                "considerably",
+                "significantly",
+                "substantially",
+                "markedly"
+              ],
+              "explanation": "'Very' cannot modify a comparative; use much, far, considerably or a similar degree word."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'not nearly as … as' or 'nowhere near as … as': Cycling was much less popular than walking.",
+              "mustUse": [
+                [
+                  "not nearly as popular as",
+                  "nowhere near as popular as",
+                  "not nearly so popular as"
+                ]
+              ],
+              "answer": "Cycling was not nearly as popular as walking.",
+              "explanation": "A negative 'as … as' comparison with 'not nearly' shows a large difference."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite with 'the + comparative…, the + comparative…' (Task 2): If children spend longer on screens, they have less time for exercise.",
+              "mustUse": [
+                [
+                  "the longer",
+                  "the more time"
+                ],
+                [
+                  "the less time",
+                  "the less"
+                ]
+              ],
+              "answer": "The longer children spend on screens, the less time they have for exercise.",
+              "explanation": "This pattern shows a proportional relationship; 'the' begins both halves."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite with 'as many as' to emphasise how large the number is: In the survey, 60% of employees said they would like to work from home.",
+              "mustUse": [
+                [
+                  "as many as 60",
+                  "as many as sixty"
+                ]
+              ],
+              "answer": "In the survey, as many as 60% of employees said they would like to work from home.",
+              "explanation": "'As many as' + number stresses that a figure is surprisingly large; use 'many' because 'employees' is countable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s3-precision",
+      "stage": 3,
+      "category": "sentences",
+      "title": "Precision: the slips examiners notice",
+      "summary": "Remove the small errors that keep a script below Band 8: dangling and misplaced modifiers, the position of only/even/also, tense shifts, pronoun agreement, faulty comparisons and word order in indirect questions.",
+      "sections": [
+        {
+          "heading": "Why accuracy matters at Band 8–9",
+          "text": "For Grammatical Range and Accuracy, a wide range of structures is not enough: at Band 8 most sentences must be free of errors, and at Band 9 errors are rare and look like occasional slips. The errors in this unit are typical of strong writers: each one is small, but together they are what separates a 7 from an 8. They also matter in Reading, where the position of a word like 'only' can change the meaning of a sentence.",
+          "bullets": [
+            "Task 1: tense consistency with dated data, like-with-like comparisons (that of, those of), 'only' with figures.",
+            "Task 2: pronoun agreement (a person… they), opening participle clauses, indirect questions (It is unclear whether…)."
+          ]
+        },
+        {
+          "heading": "Form: where modifiers go",
+          "text": "A modifier is a word or phrase that describes another part of the sentence. Put it where the reader expects it.",
+          "bullets": [
+            "Dangling modifier: an opening -ing or -ed clause takes its subject from the main clause. 'Having analysed the data, the researchers found…' is correct; 'Having analysed the data, the results showed…' is wrong, because results do not analyse.",
+            "only / even: place them directly before the word or phrase they limit: Only 20% of students passed (= a small number). In speech 'only' often sits before the verb, but in academic writing be precise.",
+            "also: in the middle of the clause: after 'be' (It is also cheaper), after the first auxiliary (It has also reduced costs), before a main verb (It also reduces costs). Starting a sentence with 'Also,' is informal; use 'In addition,' or 'Moreover,'.",
+            "Indirect questions use statement word order (subject + verb) and no do/does/did: It is unclear how serious the problem is. Researchers asked whether the scheme had worked."
+          ]
+        },
+        {
+          "heading": "Use: keeping the sentence consistent",
+          "bullets": [
+            "Tense: keep one time frame. Task 1 data from the past = past simple (and past perfect with 'by 2010'); projections = is projected / expected to; Task 2 general statements = present simple.",
+            "Pronoun agreement: after a person, someone, everyone or a student, use they/their (singular 'they' is accepted in modern academic English). Do not switch from 'a person' or 'people' to 'you' or 'one'.",
+            "Agreement with each / every / one of: Each of the participants was asked…; One of the main causes is…",
+            "Faulty comparisons: compare like with like. The salaries of nurses are lower than those of teachers (salaries with salaries, not salaries with teachers).",
+            "Collective nouns such as 'the government' can take a singular or plural verb in British English; choose one and keep it (the government… it… its)."
+          ]
+        },
+        {
+          "heading": "Band ladder",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "Looking at the graph, the number of tourists were increasing and it reach a peak in 2015.",
+              "note": "Dangling opening clause (the number is not looking), agreement error (number… were) and a tense slip (reach)."
+            },
+            {
+              "label": "Band 7",
+              "text": "As the graph shows, the number of tourists increased and reached a peak in 2015.",
+              "note": "The dangling modifier is removed, and the verbs agree and stay in the past."
+            },
+            {
+              "label": "Band 8",
+              "text": "As the graph shows, the number of tourists rose steadily, peaking in 2015, when it was almost double the figure for 2005.",
+              "note": "The participle 'peaking' shares the subject 'the number', 'it' has one clear referent, and the comparison is like with like (figure and figure)."
+            },
+            {
+              "label": "Band 9",
+              "text": "As the graph shows, tourist numbers rose steadily to a peak in 2015, when they were almost double those recorded in 2005.",
+              "note": "'Those' (= the numbers) keeps the comparison logical, and the plural subject, pronoun and past verbs all agree."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "text": "Uzbek word order differs from English (the verb usually comes last), so indirect questions and the position of words like 'only' need particular attention.",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "Walking to school every day, fitness levels among children improve.",
+              "note": "Dangling modifier: fitness levels do not walk to school."
+            },
+            {
+              "label": "✓",
+              "text": "Walking to school every day, children improve their fitness."
+            },
+            {
+              "label": "✗",
+              "text": "Students only spend 10% of their budget on books.",
+              "note": "'Only' should stand directly before the amount it limits."
+            },
+            {
+              "label": "✓",
+              "text": "Students spend only 10% of their budget on books."
+            },
+            {
+              "label": "✗",
+              "text": "In 2000, unemployment rose to 8%, and then it falls to 5% in 2010.",
+              "note": "Tense shift: past data needs the past simple throughout."
+            },
+            {
+              "label": "✓",
+              "text": "In 2000, unemployment rose to 8%, and then it fell to 5% in 2010."
+            },
+            {
+              "label": "✗",
+              "text": "When a person loses their job, you often lose confidence too.",
+              "note": "The pronoun switches from 'a person' to 'you'."
+            },
+            {
+              "label": "✓",
+              "text": "When people lose their jobs, they often lose confidence too."
+            },
+            {
+              "label": "✗",
+              "text": "The salaries of nurses are lower than teachers.",
+              "note": "Faulty comparison: salaries are compared with people."
+            },
+            {
+              "label": "✓",
+              "text": "The salaries of nurses are lower than those of teachers."
+            },
+            {
+              "label": "✗",
+              "text": "It is not clear how serious is the problem.",
+              "note": "Indirect question: use statement word order."
+            },
+            {
+              "label": "✓",
+              "text": "It is not clear how serious the problem is."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist",
+          "bullets": [
+            "Opening -ing/-ed clause: is the subject after the comma really the doer?",
+            "only / even directly before the word they limit; also in mid position.",
+            "One time frame per paragraph unless the meaning changes.",
+            "a person / someone… they; never switch to 'you'.",
+            "Compare like with like (that of / those of) and use statement order after how, why, whether and what."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s3-precision-1",
+          "title": "Precision: spotting the slip",
+          "instructions": "Choose or type the form that makes each sentence accurate.",
+          "items": [
+            {
+              "prompt": "Choose the correct sentence.",
+              "options": [
+                "Researchers want to know why some students drop out.",
+                "Researchers want to know why do some students drop out.",
+                "Researchers want to know why some students do drop out?",
+                "Researchers want to know why are some students dropping out."
+              ],
+              "answer": "Researchers want to know why some students drop out.",
+              "explanation": "An indirect question uses statement order (subject + verb), no 'do', and no question mark when the sentence is a statement."
+            },
+            {
+              "prompt": "Which sentence says most precisely that the number of supporters was small?",
+              "options": [
+                "Only a third of respondents supported the plan.",
+                "A third of respondents only supported the plan.",
+                "A third only of respondents supported the plan."
+              ],
+              "answer": "Only a third of respondents supported the plan.",
+              "explanation": "Put 'only' directly before the number it limits; before the verb it could mean they did nothing except support it."
+            },
+            {
+              "prompt": "A student who misses a deadline should contact ______ tutor.",
+              "options": [
+                "their",
+                "they",
+                "its",
+                "them"
+              ],
+              "answer": "their",
+              "explanation": "After 'a student' (a person of unknown gender), the singular 'they/their' is accepted in academic English. 'Its' is for things."
+            },
+            {
+              "prompt": "In the chart, the rainfall in City A was higher than ______ in City B.",
+              "options": [
+                "that",
+                "those",
+                "it",
+                "this"
+              ],
+              "answer": "that",
+              "explanation": "'That' replaces the singular uncountable noun 'rainfall', so you compare rainfall with rainfall."
+            },
+            {
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Having finished the course, the students received certificates.",
+                "Having finished the course, certificates were given to the students.",
+                "Having finished the course, the certificates were received."
+              ],
+              "answer": "Having finished the course, the students received certificates.",
+              "explanation": "The subject after the comma must be the person who finished the course: the students."
+            },
+            {
+              "prompt": "Type ONE word (hint: a______ = in addition): The new scheme reduces pollution. It is a______ cheaper to run.",
+              "answer": "also",
+              "accept": [
+                "also"
+              ],
+              "explanation": "'Also' goes after the verb 'be': It is also cheaper."
+            },
+            {
+              "prompt": "Type the correct form of 'fall' (one word): In 2010, sales rose to 50,000 units, but in 2015 they ______ to 30,000.",
+              "answer": "fell",
+              "accept": [
+                "fell"
+              ],
+              "explanation": "Both events are finished points in the past, so keep the past simple: rose… fell."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only, to replace 'you': When a person moves abroad, you often feel lonely at first.",
+              "answer": "they",
+              "accept": [
+                "they"
+              ],
+              "explanation": "Keep the same reference: a person… they. Do not switch to 'you'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected last four words only: Nobody knows how long will the shortage last.",
+              "answer": "the shortage will last",
+              "accept": [
+                "the shortage will last"
+              ],
+              "explanation": "In an indirect question, the subject comes before the verb: how long the shortage will last."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite with correct indirect question word order: The report asks why do young people leave rural areas.",
+              "mustUse": [
+                [
+                  "why young people leave",
+                  "why young people are leaving",
+                  "why young people move away from"
+                ]
+              ],
+              "answer": "The report asks why young people leave rural areas.",
+              "explanation": "Use statement order and no 'do' after the question word in an indirect question."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite to fix the dangling modifier, making 'drivers' the subject after the comma: When entering the city centre, a daily charge must be paid.",
+              "mustUse": [
+                [
+                  "drivers must pay",
+                  "drivers have to pay",
+                  "drivers are required to pay",
+                  "drivers need to pay",
+                  "drivers pay"
+                ]
+              ],
+              "answer": "When entering the city centre, drivers must pay a daily charge.",
+              "explanation": "The implied subject of 'entering' must be the subject of the main clause: drivers enter, so drivers pay."
+            }
+          ]
+        },
+        {
+          "id": "grx-s3-precision-2",
+          "title": "Precision: error-free IELTS sentences",
+          "instructions": "Choose, type or rewrite to remove the kind of slips examiners notice at Band 8–9.",
+          "items": [
+            {
+              "prompt": "Which sentence has NO error?",
+              "options": [
+                "The life expectancy of women is higher than that of men.",
+                "The life expectancy of women is higher than men.",
+                "Women's life expectancy is higher than men.",
+                "The life expectancy of women is higher than those of men."
+              ],
+              "answer": "The life expectancy of women is higher than that of men.",
+              "explanation": "Compare life expectancy with life expectancy: 'that of' replaces a singular noun, 'those of' a plural one."
+            },
+            {
+              "prompt": "Choose the correct Task 1 sentence.",
+              "options": [
+                "In 1990, 20% of homes had a computer; by 2010, this figure had risen to 75%.",
+                "In 1990, 20% of homes had a computer; by 2010, this figure has risen to 75%.",
+                "In 1990, 20% of homes have a computer; by 2010, this figure had risen to 75%.",
+                "In 1990, 20% of homes had a computer; by 2010, this figure rises to 75%."
+              ],
+              "answer": "In 1990, 20% of homes had a computer; by 2010, this figure had risen to 75%.",
+              "explanation": "Past data takes the past simple; 'by + a past year' takes the past perfect. Present forms are a tense shift."
+            },
+            {
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Built in the 1960s, the bridge now needs major repairs.",
+                "Built in the 1960s, major repairs are now needed on the bridge.",
+                "Built in the 1960s, engineers say the bridge needs major repairs.",
+                "Built in the 1960s, it is said that the bridge needs major repairs."
+              ],
+              "answer": "Built in the 1960s, the bridge now needs major repairs.",
+              "explanation": "An opening -ed clause describes the subject that follows it, so that subject must be 'the bridge'."
+            },
+            {
+              "prompt": "Which sentence means that small changes, and not only big ones, can improve health?",
+              "options": [
+                "Even small changes in diet can improve health.",
+                "Small changes in diet can even improve health.",
+                "Small changes even in diet can improve health.",
+                "Small changes in diet can improve even health."
+              ],
+              "answer": "Even small changes in diet can improve health.",
+              "explanation": "'Even' goes directly before the surprising element: here, 'small changes'."
+            },
+            {
+              "prompt": "Choose the correct sentence.",
+              "options": [
+                "Policymakers must consider whether the benefits outweigh the costs.",
+                "Policymakers must consider whether do the benefits outweigh the costs.",
+                "Policymakers must consider do the benefits outweigh the costs.",
+                "Policymakers must consider whether the benefits do outweigh the costs?"
+              ],
+              "answer": "Policymakers must consider whether the benefits outweigh the costs.",
+              "explanation": "Yes/no indirect questions use 'whether' or 'if' + statement order, with no question mark."
+            },
+            {
+              "prompt": "Type ONE word: In the table, the exports of Country A were larger than ______ of Country B.",
+              "answer": "those",
+              "accept": [
+                "those"
+              ],
+              "explanation": "'Those' replaces the plural noun 'exports', so exports are compared with exports."
+            },
+            {
+              "prompt": "Type the missing verb (one word): It is not yet known how effective the new vaccine ______.",
+              "answer": "is",
+              "accept": [
+                "is",
+                "will be"
+              ],
+              "explanation": "In an indirect question the verb comes at the end, after the subject: how effective the vaccine is."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: Each of the participants were asked to keep a diary.",
+              "answer": "was",
+              "accept": [
+                "was"
+              ],
+              "explanation": "'Each of' + plural noun takes a singular verb, because the subject is 'each'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words only, to replace 'the north': The cost of housing in the capital is far higher than the north.",
+              "answer": "that in the north",
+              "accept": [
+                "that in the north",
+                "in the north",
+                "the cost in the north",
+                "the cost of housing in the north"
+              ],
+              "explanation": "Compare cost with cost: 'than that in the north' or 'than in the north', not 'than the north'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite so that 'only' limits the number (put it directly before 'a quarter'): A quarter of graduates only found work in their field.",
+              "mustUse": [
+                [
+                  "only a quarter of graduates"
+                ]
+              ],
+              "answer": "Only a quarter of graduates found work in their field.",
+              "explanation": "'Only' placed directly before the number shows that the number itself is small."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite with correct indirect question word order: It is difficult to predict how much will the project cost.",
+              "mustUse": [
+                [
+                  "how much the project will cost",
+                  "how much the project is going to cost",
+                  "how much the project would cost"
+                ]
+              ],
+              "answer": "It is difficult to predict how much the project will cost.",
+              "explanation": "After the question word, put the subject before the verb: how much the project will cost."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite to make the comparison logical (compare salaries with salaries): The salaries of nurses have risen more slowly than doctors.",
+              "mustUse": [
+                [
+                  "than those of doctors",
+                  "than doctors' salaries",
+                  "than the salaries of doctors",
+                  "than doctors' pay",
+                  "than the pay of doctors"
+                ]
+              ],
+              "answer": "The salaries of nurses have risen more slowly than those of doctors.",
+              "explanation": "'Those of' replaces the plural noun 'salaries', so like is compared with like."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

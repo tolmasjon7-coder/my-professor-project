@@ -558,3 +558,71 @@ class Exercise {
   final String instructions;
   final List<ExerciseItem> items;
 }
+
+/// The kind of grammar a unit teaches, in the order shown on the page.
+enum GrammarCategory {
+  tenses('Tenses and time'),
+  nouns('Nouns, articles and quantity'),
+  verbs('Verb patterns and voice'),
+  sentences('Sentence structure'),
+  linking('Linking and cohesion'),
+  comparison('Comparison and data'),
+  modality('Modality and hedging'),
+  emphasis('Emphasis and information flow'),
+  punctuation('Punctuation');
+
+  const GrammarCategory(this.title);
+  final String title;
+}
+
+/// A grammar unit: an English-only lesson plus its practice sets.
+class GrammarUnit {
+  GrammarUnit({
+    required this.id,
+    required this.stage,
+    required this.category,
+    required this.lesson,
+    required this.exercises,
+  });
+
+  factory GrammarUnit.fromJson(Map<String, dynamic> j) {
+    final id = j['id'] as String;
+    final stage = j['stage'] as int;
+    return GrammarUnit(
+      id: id,
+      stage: stage,
+      category: GrammarCategory.values.byName(j['category'] as String),
+      lesson: Lesson(
+        id: id,
+        stage: stage,
+        task: grammarTask,
+        title: j['title'] as String,
+        titleUz: '',
+        summary: j['summary'] as String,
+        sections: (j['sections'] as List)
+            .map((s) => LessonSection.fromJson(s as Map<String, dynamic>))
+            .toList(),
+      ),
+      exercises: [
+        for (final x in j['exercises'] as List)
+          Exercise.fromJson({
+            ...x as Map<String, dynamic>,
+            'stage': stage,
+            'task': grammarTask,
+          }),
+      ],
+    );
+  }
+
+  /// The `task` of grammar lessons and exercises.
+  static const grammarTask = 'Grammar';
+
+  final String id;
+  final int stage;
+  final GrammarCategory category;
+  final Lesson lesson;
+  final List<Exercise> exercises;
+
+  String get title => lesson.title;
+  int get itemCount => exercises.fold(0, (n, x) => n + x.items.length);
+}

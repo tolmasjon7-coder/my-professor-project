@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_scope.dart';
 import '../theme.dart';
 import 'course_screen.dart';
+import 'grammar_screen.dart';
 import 'progress_screen.dart';
 import 'reading_list_screen.dart';
 import 'vocabulary_screen.dart';
@@ -15,6 +16,7 @@ enum AppTab {
   course('Course', Icons.route_outlined, Icons.route_rounded),
   reading('Reading', Icons.menu_book_outlined, Icons.menu_book_rounded),
   writing('Writing', Icons.edit_note_outlined, Icons.edit_note_rounded),
+  grammar('Grammar', Icons.architecture_outlined, Icons.architecture_rounded),
   words('Words', Icons.style_outlined, Icons.style_rounded),
   progress('Progress', Icons.insights_outlined, Icons.insights_rounded);
 
@@ -59,6 +61,7 @@ class _AppShellState extends State<AppShell> {
     CourseScreen(),
     ReadingListScreen(),
     WritingScreen(),
+    GrammarScreen(),
     VocabularyScreen(),
     ProgressScreen(),
   ];

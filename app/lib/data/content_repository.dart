@@ -17,6 +17,7 @@ class ContentRepository {
     required this.exercises,
     this.tests = const [],
     this.readingSkills = const [],
+    this.grammar = const [],
   });
 
   final List<Topic> topics;
@@ -28,6 +29,20 @@ class ContentRepository {
   /// Exam-technique drills for Reading (paraphrase, True/False/Not Given).
   /// Not part of the day-by-day course.
   final List<Exercise> readingSkills;
+
+  /// Grammar units, easiest first.
+  final List<GrammarUnit> grammar;
+
+  late final List<Exercise> grammarExercises = [
+    for (final u in grammar) ...u.exercises,
+  ];
+
+  GrammarUnit? grammarUnitOf(String lessonId) {
+    for (final u in grammar) {
+      if (u.id == lessonId) return u;
+    }
+    return null;
+  }
 
   /// The Band 6 → 9 day-by-day course built from this content.
   late final Course course = Course.build(this);
@@ -49,6 +64,7 @@ class ContentRepository {
       writing: await folder('writing'),
       tests: await folder('tests'),
       readingSkills: await folder('reading_skills'),
+      grammar: await folder('grammar'),
     );
   }
 
@@ -58,6 +74,7 @@ class ContentRepository {
     required List<Map<String, dynamic>> writing,
     List<Map<String, dynamic>> tests = const [],
     List<Map<String, dynamic>> readingSkills = const [],
+    List<Map<String, dynamic>> grammar = const [],
   }) {
     final topics = <String, Topic>{};
     for (final file in vocabulary) {
@@ -102,7 +119,24 @@ class ContentRepository {
           for (final x in (file['exercises'] as List? ?? const []))
             Exercise.fromJson(x as Map<String, dynamic>),
       ]..sort((a, b) => a.stage.compareTo(b.stage)),
+      grammar: _byStageThenCategory([
+        for (final file in grammar)
+          for (final u in (file['units'] as List? ?? const []))
+            GrammarUnit.fromJson(u as Map<String, dynamic>),
+      ]),
     );
+  }
+
+  /// Stable order: stage, then category, then the order in the files.
+  static List<GrammarUnit> _byStageThenCategory(List<GrammarUnit> units) {
+    final order = {for (final (i, u) in units.indexed) u.id: i};
+    return units
+      ..sort((a, b) {
+        final c = a.stage != b.stage
+            ? a.stage.compareTo(b.stage)
+            : a.category.index.compareTo(b.category.index);
+        return c != 0 ? c : order[a.id]!.compareTo(order[b.id]!);
+      });
   }
 
   List<Topic> topicsIn(TopicCategory c) =>
@@ -128,7 +162,7 @@ class ContentRepository {
     if (hash < 0) return null;
     final id = key.substring(0, hash);
     final index = int.tryParse(key.substring(hash + 1));
-    for (final x in [...exercises, ...readingSkills]) {
+    for (final x in [...exercises, ...readingSkills, ...grammarExercises]) {
       if (x.id == id && index != null && index < x.items.length) {
         return (x, index);
       }
@@ -147,11 +181,11 @@ class ContentRepository {
     for (final l in lessons) {
       if (l.id == id) return l;
     }
-    return null;
+    return grammarUnitOf(id)?.lesson;
   }
 
   Exercise? exerciseById(String id) {
-    for (final x in [...exercises, ...readingSkills]) {
+    for (final x in [...exercises, ...readingSkills, ...grammarExercises]) {
       if (x.id == id) return x;
     }
     return null;

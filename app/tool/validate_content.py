@@ -395,7 +395,49 @@ def check_reading_skills(data, r):
     check_exercises(exercises, r, ("Reading",))
 
 
+GRAMMAR_CATEGORIES = ("tenses", "sentences", "nouns", "verbs", "modality",
+                      "linking", "comparison", "emphasis", "punctuation")
+
+
+def check_grammar(data, r):
+    units = data.get("units", [])
+    if not units:
+        r.err("root", "file needs 'units'")
+    for ui, u in enumerate(units):
+        uw = f"unit[{ui}] {u.get('id')}"
+        if not need(r, u, uw, "id", "stage", "category", "title", "summary",
+                    "sections", "exercises"):
+            continue
+        if not str(u["id"]).startswith("gr-"):
+            r.err(uw, "unit ids start with 'gr-'")
+        if u["stage"] not in (1, 2, 3):
+            r.err(uw, "stage must be 1, 2 or 3")
+        if u["category"] not in GRAMMAR_CATEGORIES:
+            r.err(uw, "category must be one of " + ", ".join(GRAMMAR_CATEGORIES))
+        if not 4 <= len(u["sections"]) <= 8:
+            r.warn(uw, f"{len(u['sections'])} sections (aim for 5-7)")
+        for si, sct in enumerate(u["sections"]):
+            sw = f"{uw} section[{si}]"
+            need(r, sct, sw, "heading")
+            if not (sct.get("text") or sct.get("bullets") or sct.get("examples")):
+                r.err(sw, "needs text, bullets or examples")
+            if sct.get("uz"):
+                r.err(sw, "grammar explanations are in English only (no 'uz')")
+            for ei, e in enumerate(sct.get("examples", [])):
+                need(r, e, f"{sw} example[{ei}]", "text")
+        sets = [dict(x, stage=u["stage"], task="Grammar") for x in u["exercises"]]
+        for x in u["exercises"]:
+            if not str(x.get("id", "")).startswith(u["id"].replace("gr-", "grx-", 1)):
+                r.err(uw, f"exercise id {x.get('id')!r} must start with "
+                          f"{u['id'].replace('gr-', 'grx-', 1)!r}")
+        check_exercises(sets, r, ("Grammar",))
+        r.info.append(f"unit {u['id']} (stage {u['stage']}, {u['category']}): "
+                      f"{len(u['sections'])} sections, "
+                      f"{sum(len(x.get('items', [])) for x in u['exercises'])} items")
+
+
 CHECKERS = {
+    "grammar": check_grammar,
     "reading_skills": check_reading_skills,
     "vocabulary": check_vocab,
     "reading": check_reading,
@@ -416,6 +458,8 @@ def collect_ids(paths):
         items = [x for key in ("passages", "lessons", "exercises", "tests")
                  for x in data.get(key, [])]
         items += [p for t in data.get("tests", []) for p in t.get("passages", [])]
+        items += data.get("units", [])
+        items += [x for u in data.get("units", []) for x in u.get("exercises", [])]
         for item in items:
             if True:
                 i = item.get("id")

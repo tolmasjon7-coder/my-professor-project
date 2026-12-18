@@ -1,4 +1,6 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/foundation.dart';
+import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../app_scope.dart';
@@ -904,6 +906,9 @@ class WordDetails extends StatelessWidget {
   static Uri oxfordUrl(String w) => Uri.parse(
     'https://www.oxfordlearnersdictionaries.com/search/english/?q=${Uri.encodeQueryComponent(w)}',
   );
+  static Uri merriamWebsterUrl(String w) => Uri.parse(
+    'https://www.merriam-webster.com/dictionary/${Uri.encodeComponent(w)}',
+  );
   static Uri cambridgeUrl(String w) => Uri.parse(
     'https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q=${Uri.encodeQueryComponent(w)}',
   );
@@ -1255,6 +1260,20 @@ class WordDetails extends StatelessWidget {
                 icon: const Icon(Icons.open_in_new_rounded),
                 label: const Text('Cambridge Dictionary'),
               ),
+              OutlinedButton.icon(
+                onPressed: () => _launch(merriamWebsterUrl(word.word)),
+                icon: const Icon(Icons.open_in_new_rounded),
+                label: const Text('Merriam-Webster'),
+              ),
+              // On a phone, dictionary apps the learner has installed (for
+              // example the Oxford or Cambridge apps) accept a shared word.
+              if (defaultTargetPlatform == TargetPlatform.android)
+                FilledButton.tonalIcon(
+                  onPressed: () =>
+                      SharePlus.instance.share(ShareParams(text: word.word)),
+                  icon: const Icon(Icons.apps_rounded),
+                  label: const Text('Open in my dictionary app'),
+                ),
             ],
           ),
           const SizedBox(height: 8),

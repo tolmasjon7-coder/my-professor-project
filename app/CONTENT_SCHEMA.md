@@ -321,6 +321,69 @@ A **rewrite** item asks for a whole improved sentence:
   too ("rose", "has risen").
 - `answer` is the model sentence and must itself satisfy every group.
 
+## Grammar: `assets/content/grammar/*.json`
+
+Grammar units for IELTS Academic Writing (and for understanding complex
+Reading sentences). **Everything is in English**: no `uz` fields. Each unit is
+a lesson plus its own practice sets.
+
+```json
+{
+  "units": [
+    {
+      "id": "gr-s1-articles",
+      "stage": 1,
+      "category": "nouns",
+      "title": "Articles with academic nouns",
+      "summary": "One sentence: what the learner will be able to do.",
+      "sections": [
+        {
+          "heading": "The rule in one sentence",
+          "text": "Clear explanation in plain English.",
+          "bullets": ["Form or rule", "Another rule"],
+          "examples": [
+            {"label": "✗", "text": "The pollution is serious problem.", "note": "Uncountable noun in a general sense: no article; 'problem' is countable: a problem."},
+            {"label": "✓", "text": "Pollution is a serious problem."}
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s1-articles-1",
+          "title": "Articles: practice",
+          "instructions": "One sentence telling the learner what to do.",
+          "items": [ "... same item format as Writing exercises (choice, typed, rewrite) ..." ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+- `id` starts with `gr-`; exercise ids start with the unit id with `gr-`
+  replaced by `grx-` (e.g. `grx-s1-articles-1`).
+- `category`: `tenses`, `sentences`, `nouns`, `verbs`, `modality`, `linking`,
+  `comparison`, `emphasis` or `punctuation`.
+- 5–7 sections, in this order where it fits:
+  1. **What it is / why it matters for IELTS** (which criterion: Grammatical
+     Range and Accuracy, and how it shows in Task 1 / Task 2).
+  2. **Form**: the patterns, as bullets (e.g. "subject + has/have + past
+     participle").
+  3. **Use**: when and why, with correct academic examples.
+  4. **Band ladder**: the same idea at Band 6 → 7 → 8 (or 9) with `label`
+     "Band 6" etc. and a `note` on what improved.
+  5. **Common mistakes**: ✗/✓ pairs (`label` "✗" and "✓"), especially errors
+     typical of Uzbek speakers (articles, plural/uncountable, prepositions,
+     tense after "since", word order in questions/indirect questions…).
+  6. **Checklist**: 3–5 short bullets to check in your own writing.
+- Examples are academic in topic (education, environment, technology,
+  health, cities, data descriptions) and correct British English.
+- 1–2 exercise sets per unit, 10–12 items each, mixing: multiple choice;
+  typed answers (with a hint and full `accept` list); "find and correct the
+  error" (typed: the corrected word or phrase only, prompt says exactly what
+  to type); and 2–3 `rewrite` items using the target structure.
+- Explanations teach the rule in one or two sentences.
+
 ## Reading skills drills: `assets/content/reading_skills/*.json`
 
 Short drills for exam technique (paraphrase recognition, True/False/Not Given

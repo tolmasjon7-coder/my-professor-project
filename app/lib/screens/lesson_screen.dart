@@ -90,16 +90,23 @@ class _LessonScreenState extends State<LessonScreen> {
     final scope = AppScope.of(context);
     final theme = Theme.of(context);
     final stage = Stage.fromNumber(lesson.stage);
-    final stageLessons = scope.content.lessonsFor(stage);
+    // A grammar unit continues with the next unit and practises its own
+    // sets; a Writing lesson continues within its level.
+    final unit = scope.content.grammarUnitOf(lesson.id);
+    final stageLessons = unit != null
+        ? [for (final u in scope.content.grammar) u.lesson]
+        : scope.content.lessonsFor(stage);
     final i = stageLessons.indexWhere((l) => l.id == lesson.id);
     final next = i >= 0 && i + 1 < stageLessons.length
         ? stageLessons[i + 1]
         : null;
-    final related = scope.content
-        .exercisesFor(stage)
-        .where((x) => x.task == lesson.task || x.task == 'Both')
-        .take(3)
-        .toList();
+    final related = unit != null
+        ? unit.exercises
+        : scope.content
+            .exercisesFor(stage)
+            .where((x) => x.task == lesson.task || x.task == 'Both')
+            .take(3)
+            .toList();
     final takeaways = [
       for (final s in lesson.sections)
         if (s.bullets.isNotEmpty) s.bullets.first,
@@ -409,7 +416,7 @@ _ExampleStyle _styleFor(String? label) {
     };
   }
   if (RegExp(
-    r'incorrect|wrong|avoid|weak|vague|informal|off-topic|unclear|'
+    r'✗|✘|incorrect|wrong|avoid|weak|vague|informal|off-topic|unclear|'
     r'repetitive|over-sophisticated|mechanical|before|partly',
   ).hasMatch(l)) {
     return (
@@ -419,7 +426,7 @@ _ExampleStyle _styleFor(String? label) {
     );
   }
   if (RegExp(
-    r'correct|better|strong|improved|accurate|natural|clear|formal|'
+    r'✓|✔|correct|better|strong|improved|accurate|natural|clear|formal|'
     r'on-topic|model|developed|after',
   ).hasMatch(l)) {
     return (
@@ -476,7 +483,11 @@ class _ExampleCard extends StatelessWidget {
                             ],
                             Flexible(
                               child: Text(
-                                example.label!,
+                                switch (example.label!.trim()) {
+                                  '✗' || '✘' => 'Incorrect',
+                                  '✓' || '✔' => 'Correct',
+                                  final l => l,
+                                },
                                 style: theme.textTheme.labelMedium?.copyWith(
                                   color: style.color,
                                   fontWeight: FontWeight.w700,

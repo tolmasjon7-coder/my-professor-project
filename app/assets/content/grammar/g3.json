@@ -1,0 +1,2502 @@
+{
+  "units": [
+    {
+      "id": "gr-s2-conditionals",
+      "stage": 2,
+      "category": "sentences",
+      "title": "Conditionals for argument",
+      "summary": "Use all the conditional patterns, plus unless, provided that, as long as and otherwise, to propose, test and evaluate solutions in Task 2 essays.",
+      "sections": [
+        {
+          "heading": "Why conditionals matter in IELTS",
+          "text": "A conditional sentence links a condition (the clause with 'if' or a similar word) to a result (the main clause). Task 2 essays are mostly about causes, consequences and solutions, so conditionals are the natural grammar of argument: 'If governments did X, Y would happen.' They also count as complex sentences, which the Grammatical Range and Accuracy criterion rewards. At Band 7 and above, examiners expect you to choose the conditional type that matches how likely or real the situation is, and to vary the linking word instead of repeating 'if'.",
+          "bullets": [
+            "Task 2: propose a solution, predict its effect, and test it ('Unless the revenue is reinvested, the tax will achieve little').",
+            "Task 1: occasionally useful in a process diagram for a general rule ('If the water level rises above the line, the gate opens') or for a projection shown in the chart ('If current trends continue, the figure is expected to exceed…').",
+            "Reading: formal texts often drop 'if' and invert the verb ('Had the warning been issued earlier…', 'Should demand rise…'). You need to recognise these as conditions."
+          ]
+        },
+        {
+          "heading": "Form: the main patterns",
+          "text": "Learn each pattern as a pair of clauses. The tense in the if-clause is the key: it is usually one step 'further back' than the meaning (present for future, past for an imagined present, past perfect for an imagined past).",
+          "bullets": [
+            "Zero (always true): If + present simple, present simple. 'If demand rises, prices usually rise too.'",
+            "First (real or likely future): If + present simple, will / may / can + verb. 'If the city builds more cycle lanes, car use will probably fall.'",
+            "Second (hypothetical or unlikely now or in the future): If + past simple, would / could / might + verb. 'If public transport were free, more people would use it.' In formal writing, use 'were' for all persons.",
+            "Third (imagined past): If + had + past participle, would / could / might have + past participle. 'If the dam had been maintained, the flood would not have caused so much damage.'",
+            "Mixed (past condition, present result): If + had + past participle, would + verb. 'If the city had invested in a metro in the 1990s, congestion would be less severe today.'",
+            "Mixed (present situation, past result): If + past simple, would have + past participle. 'If the region were less dependent on tourism, the pandemic would not have hit it so hard.'",
+            "Tentative proposal: If + subject + were to + verb, would / could + verb. 'If governments were to tax sugary drinks, consumption would probably fall.'",
+            "Punctuation: put a comma after the if-clause when it comes first; no comma is usually needed when it comes second."
+          ]
+        },
+        {
+          "heading": "Use: alternatives to 'if' for proposing and evaluating solutions",
+          "text": "These words let you state the exact limits of a solution, which is what a strong Task 2 argument does. 'Unless' means 'if … not'. 'Provided (that)', 'providing (that)' and 'as long as' mean 'only if' and stress that the condition is necessary. 'Otherwise' means 'if not' but is an adverb that refers back to the previous clause, so it follows a semicolon or a full stop. With 'unless', 'provided that' and 'as long as', use a present tense for future meaning, just as after 'if'.",
+          "bullets": [
+            "Unless: 'Unless governments invest in renewable energy, emissions will continue to rise.'",
+            "Provided that: 'Remote working can raise productivity, provided that employees have clear targets.'",
+            "As long as: 'As long as tuition remains free, enrolment is likely to stay high.'",
+            "Otherwise: 'Cities must reduce car use; otherwise, air quality will continue to decline.'",
+            "Even if (the result does not change): 'Even if a sugar tax were introduced, it would not address the underlying causes of obesity.'",
+            "Formal inversion (common in Reading, use sparingly in writing): 'Should demand rise' = 'If demand rises'; 'Were the policy to fail' = 'If the policy were to fail'; 'Had the bank been regulated' = 'If the bank had been regulated'.",
+            "Choosing the type: first conditional presents a solution as realistic; 'were to' or second conditional presents it as a suggestion for discussion. Both are acceptable in Task 2."
+          ]
+        },
+        {
+          "heading": "Band ladder: proposing a tax on fast food",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "If the government puts tax on fast food, people will eat less of it and they will be healthier.",
+              "note": "A correct first conditional, but only one structure, repeated 'will', and an inaccurate phrase ('puts tax on' instead of 'taxes' or 'puts a tax on')."
+            },
+            {
+              "label": "Band 7",
+              "text": "If governments were to tax fast food, consumption would probably fall, which could help to reduce obesity.",
+              "note": "'Were to' presents the idea as a proposal, the modal 'could' softens the claim, and a relative clause adds the further consequence."
+            },
+            {
+              "label": "Band 8",
+              "text": "A tax on fast food could reduce obesity, provided that the revenue is reinvested in public health campaigns; otherwise, it may be seen merely as a burden on low-income families.",
+              "note": "'Provided that' states the precise condition and 'otherwise' evaluates what happens if it is not met, so the solution is both proposed and tested."
+            },
+            {
+              "label": "Band 9",
+              "text": "Had such a tax been introduced a decade ago, obesity rates might now be considerably lower; even so, unless it is accompanied by education, its impact is likely to be limited.",
+              "note": "An inverted mixed conditional (past cause, present result) followed by 'unless' to qualify the claim: complex, accurate and fully controlled."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "If the government will invest more in schools, results will improve.",
+              "note": "Do not use 'will' in the if-clause for a future condition. Use the present simple."
+            },
+            {
+              "label": "✓",
+              "text": "If the government invests more in schools, results will improve."
+            },
+            {
+              "label": "✗",
+              "text": "If people would use public transport, there would be less pollution.",
+              "note": "In standard written English, 'would' goes in the result clause, not the if-clause. Use the past simple for a hypothetical condition."
+            },
+            {
+              "label": "✓",
+              "text": "If people used public transport, there would be less pollution."
+            },
+            {
+              "label": "✗",
+              "text": "If the city invested in cycle lanes ten years ago, fewer people would drive today.",
+              "note": "A condition about the past needs the past perfect, even when the result is in the present (mixed conditional)."
+            },
+            {
+              "label": "✓",
+              "text": "If the city had invested in cycle lanes ten years ago, fewer people would drive today."
+            },
+            {
+              "label": "✗",
+              "text": "Unless the government does not act, the problem will grow.",
+              "note": "'Unless' already means 'if … not'. Learners who translate a negative condition word for word often add an extra 'not'."
+            },
+            {
+              "label": "✓",
+              "text": "Unless the government acts, the problem will grow."
+            },
+            {
+              "label": "✗",
+              "text": "Governments should fund research, otherwise the disease will spread.",
+              "note": "'Otherwise' is an adverb, not a conjunction, so it cannot join two sentences with only a comma. Use a semicolon or a full stop."
+            },
+            {
+              "label": "✓",
+              "text": "Governments should fund research; otherwise, the disease will spread."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist for your own writing",
+          "bullets": [
+            "No 'will' or 'would' in the if-clause: present for a real future, past for a hypothetical situation.",
+            "A past condition takes 'had + past participle', even when the result is in the present.",
+            "Use 'unless', 'provided that', 'as long as' and 'otherwise' to vary your conditions, and never add 'not' after 'unless'.",
+            "Choose the type deliberately: first conditional for a realistic result, 'were to' or second conditional for a proposal under discussion.",
+            "Comma after a fronted if-clause; semicolon or full stop before 'otherwise'."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s2-conditionals-1",
+          "title": "Conditionals: forms and linking words",
+          "instructions": "Choose the correct option, type the missing word(s), or rewrite the sentence as instructed.",
+          "items": [
+            {
+              "prompt": "If the government ______ more in rural schools, exam results will improve.",
+              "options": [
+                "invests",
+                "will invest",
+                "invested",
+                "would invest"
+              ],
+              "answer": "invests",
+              "explanation": "First conditional: if + present simple, will + verb. 'Will' does not go in the if-clause."
+            },
+            {
+              "prompt": "If every household ______ solar panels, national electricity demand would fall considerably.",
+              "options": [
+                "installed",
+                "installs",
+                "will install",
+                "would install"
+              ],
+              "answer": "installed",
+              "explanation": "Second conditional for a hypothetical situation: if + past simple, would + verb."
+            },
+            {
+              "prompt": "If the dam ______ properly maintained before the storm, the flood would not have caused so much damage.",
+              "options": [
+                "had been",
+                "was",
+                "would have been",
+                "has been"
+              ],
+              "answer": "had been",
+              "explanation": "Third conditional for an imagined past: if + had + past participle, would have + past participle."
+            },
+            {
+              "prompt": "Type ONE word meaning 'if … not': ______ action is taken soon, many coastal cities will face regular flooding.",
+              "answer": "Unless",
+              "accept": [
+                "Unless"
+              ],
+              "explanation": "'Unless' = 'if … not'. The verb after it stays positive and in the present tense for a future meaning."
+            },
+            {
+              "prompt": "Type the ONE missing word to make a tentative proposal: If governments ______ to ban petrol cars, air quality in cities would improve.",
+              "answer": "were",
+              "accept": [
+                "were"
+              ],
+              "explanation": "'If + subject + were to + verb' presents an idea as a hypothetical proposal. It is followed by 'would' or 'could' in the result clause."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words only (the verb in the if-clause): If the factory would have installed filters, the river would not have been polluted.",
+              "answer": "had installed",
+              "accept": [
+                "had installed"
+              ],
+              "explanation": "In a third conditional the if-clause takes the past perfect (had + past participle); 'would have' belongs only in the result clause."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: If the council will build more cycle lanes, fewer people will drive to work.",
+              "answer": "builds",
+              "accept": [
+                "builds"
+              ],
+              "explanation": "After 'if', use the present simple for a future condition: 'If the council builds…'."
+            },
+            {
+              "prompt": "Students will be allowed to resit the exam provided that they attend all the revision classes. What does 'provided that' mean here?",
+              "options": [
+                "only if",
+                "even if",
+                "unless",
+                "because"
+              ],
+              "answer": "only if",
+              "explanation": "'Provided (that)' and 'as long as' mean 'only if': the condition must be met for the result to happen."
+            },
+            {
+              "prompt": "If the city ______ in public transport in the 1990s, traffic congestion would be less severe today.",
+              "options": [
+                "had invested",
+                "invested",
+                "would invest",
+                "has invested"
+              ],
+              "answer": "had invested",
+              "explanation": "Mixed conditional: a past condition (had + past participle) with a present result (would + verb)."
+            },
+            {
+              "prompt": "Cities must reduce car use; ______, air pollution will continue to harm residents' health.",
+              "options": [
+                "otherwise",
+                "unless",
+                "provided that",
+                "even if"
+              ],
+              "answer": "otherwise",
+              "explanation": "'Otherwise' (= if not) can stand after a semicolon and refer back to the previous clause; the other options must introduce a clause of their own."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'unless': If schools do not teach digital skills, young people will struggle to find work.",
+              "mustUse": [
+                [
+                  "unless schools teach"
+                ],
+                [
+                  "will struggle"
+                ]
+              ],
+              "answer": "Unless schools teach digital skills, young people will struggle to find work.",
+              "explanation": "'Unless' replaces 'if … not', so the verb after it becomes positive: 'unless schools teach', not 'unless schools do not teach'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite as a third conditional, starting 'If the government had…': The government did not regulate the banks, so the crisis happened.",
+              "mustUse": [
+                [
+                  "if the government had regulated"
+                ],
+                [
+                  "would not have happened",
+                  "wouldn't have happened",
+                  "might not have happened",
+                  "would not have occurred",
+                  "wouldn't have occurred",
+                  "might not have occurred",
+                  "could have been avoided",
+                  "would have been avoided",
+                  "might have been avoided"
+                ]
+              ],
+              "answer": "If the government had regulated the banks, the crisis would not have happened.",
+              "explanation": "Both facts are in the past and are reversed: did not regulate → had regulated; happened → would not have happened."
+            }
+          ]
+        },
+        {
+          "id": "grx-s2-conditionals-2",
+          "title": "Conditionals in Task 2 arguments",
+          "instructions": "Choose the best option, type the answer, or rewrite the sentences using the structure given.",
+          "items": [
+            {
+              "prompt": "Which sentence is grammatically correct?",
+              "options": [
+                "If governments were to raise the price of plastic bags, consumption would probably fall.",
+                "If governments will raise the price of plastic bags, consumption would fall.",
+                "If governments would raise the price of plastic bags, consumption falls.",
+                "If governments raised the price of plastic bags, consumption will fall."
+              ],
+              "answer": "If governments were to raise the price of plastic bags, consumption would probably fall.",
+              "explanation": "'Were to' in the if-clause pairs with 'would' in the result clause. The other sentences mix tenses from different conditional types."
+            },
+            {
+              "prompt": "As long as working hours ______ flexible, parents are likely to stay in employment.",
+              "options": [
+                "remain",
+                "will remain",
+                "would remain",
+                "remained"
+              ],
+              "answer": "remain",
+              "explanation": "Like 'if', 'as long as' takes the present simple for a future or general condition."
+            },
+            {
+              "prompt": "Type the correct form of 'not introduce' (3 words): If the city ______ a congestion charge in 2015, its air would be even dirtier today.",
+              "answer": "had not introduced",
+              "accept": [
+                "had not introduced",
+                "hadn't introduced"
+              ],
+              "explanation": "Mixed conditional: the condition is in the past (had not + past participle) and the result is in the present (would + be)."
+            },
+            {
+              "prompt": "Type the correct form of 'be' (one word): If the region ______ less dependent on tourism, the pandemic would not have damaged its economy so badly.",
+              "answer": "were",
+              "accept": [
+                "were",
+                "was"
+              ],
+              "explanation": "Mixed conditional: a present, permanent situation (past simple) with a past result (would have + past participle). 'Were' is preferred in formal writing; 'was' is also used."
+            },
+            {
+              "prompt": "Which sentence is correctly punctuated?",
+              "options": [
+                "Governments should subsidise electric cars; otherwise, transport emissions will keep rising.",
+                "Governments should subsidise electric cars, otherwise transport emissions will keep rising.",
+                "Governments should subsidise electric cars otherwise, transport emissions will keep rising."
+              ],
+              "answer": "Governments should subsidise electric cars; otherwise, transport emissions will keep rising.",
+              "explanation": "'Otherwise' is an adverb, so it cannot join two sentences with a comma. Put a semicolon or full stop before it and a comma after it."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only (the verb after 'the government'): Unless the government does not reduce fees, fewer students will apply to university.",
+              "answer": "reduces",
+              "accept": [
+                "reduces"
+              ],
+              "explanation": "'Unless' already contains the negative meaning, so the verb is positive: 'Unless the government reduces fees…'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected verb phrase only (after 'lives'): Had the warning been issued earlier, many lives would be saved.",
+              "answer": "would have been saved",
+              "accept": [
+                "would have been saved",
+                "could have been saved",
+                "might have been saved"
+              ],
+              "explanation": "'Had the warning been issued' is an inverted third conditional (= If the warning had been issued), so the result also refers to the past: would/could have been saved."
+            },
+            {
+              "prompt": "Reading: 'Should demand for electricity continue to rise, new power stations will be needed.' The first part means:",
+              "options": [
+                "If demand continues to rise",
+                "Demand ought to rise",
+                "Because demand has risen"
+              ],
+              "answer": "If demand continues to rise",
+              "explanation": "In formal texts, 'Should + subject + verb' at the start of a sentence is an inverted condition meaning 'If … happens'."
+            },
+            {
+              "prompt": "Online courses can widen access to higher education, ______ students have a reliable internet connection.",
+              "options": [
+                "provided that",
+                "unless",
+                "otherwise",
+                "even though"
+              ],
+              "answer": "provided that",
+              "explanation": "'Provided that' limits the claim: online courses widen access only if students can get online. The other options give the wrong logic or grammar."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite as ONE sentence, a tentative proposal beginning 'If governments were to…': Governments could ban junk food advertising aimed at children. This would reduce childhood obesity.",
+              "mustUse": [
+                [
+                  "if governments were to ban"
+                ],
+                [
+                  "would",
+                  "could",
+                  "might"
+                ]
+              ],
+              "answer": "If governments were to ban junk food advertising aimed at children, this would reduce childhood obesity.",
+              "explanation": "'If + were to + verb' introduces a hypothetical proposal; the result clause uses 'would', 'could' or 'might'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite as ONE sentence using 'provided that' or 'as long as': Working from home can increase productivity. But this is only true when employees have clear targets.",
+              "mustUse": [
+                [
+                  "provided that",
+                  "provided",
+                  "providing",
+                  "as long as",
+                  "so long as",
+                  "on condition that"
+                ],
+                [
+                  "productivity"
+                ]
+              ],
+              "answer": "Working from home can increase productivity, provided that employees have clear targets.",
+              "explanation": "'Provided that' and 'as long as' turn 'only true when' into a single precise condition."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite as a mixed conditional (past cause, present result), starting 'If the city had…': The city did not build a metro system in the 1980s, so traffic congestion is severe now.",
+              "mustUse": [
+                [
+                  "if the city had built"
+                ],
+                [
+                  "would not be",
+                  "wouldn't be",
+                  "might not be",
+                  "would be less",
+                  "would be much less",
+                  "would be far less",
+                  "would be lower",
+                  "would be milder"
+                ]
+              ],
+              "answer": "If the city had built a metro system in the 1980s, traffic congestion would not be so severe now.",
+              "explanation": "The past fact (did not build) becomes 'had built'; the present fact (is severe) becomes 'would not be so severe'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s2-modals-hedging",
+      "stage": 2,
+      "category": "modality",
+      "title": "Modal verbs for hedging and possibility",
+      "summary": "Use may, might, could, can, would, should and must (including modal + perfect) to make claims with exactly the degree of certainty your evidence supports.",
+      "sections": [
+        {
+          "heading": "Why hedging matters in IELTS",
+          "text": "Hedging means making a claim less absolute so that it matches the evidence. Academic writers rarely say 'X causes Y' unless it is proven; they say 'X may contribute to Y'. Modal verbs (may, might, could, can, would, should, must, will) are the main grammatical tool for this. Examiners notice over-generalisation ('Technology destroys family life'), and controlling degrees of certainty is part of both Grammatical Range and Accuracy and Task Response.",
+          "bullets": [
+            "Task 2: hedge claims about causes, effects and solutions ('A ban could reduce…', 'This may have contributed to…').",
+            "Task 1: the data in the chart are facts, so describe them without hedging ('rose', not 'may have risen'). Use modals only for projections that the chart itself shows ('is expected to', 'will'), and do not speculate about reasons.",
+            "Reading: modals carry the writer's certainty. 'The drug may slow the disease' is NOT the same as 'The drug slows the disease', which matters in True / False / Not Given and Yes / No / Not Given questions."
+          ]
+        },
+        {
+          "heading": "Form",
+          "bullets": [
+            "Modal + bare infinitive (no 'to', no -s): 'This may lead to…', 'Prices could rise.'",
+            "Modal + be + -ing for something possibly happening now: 'Some students may be using AI to write essays.'",
+            "Modal + be + past participle (passive): 'The decline may be caused by pesticides.'",
+            "Modal + have + past participle (the 'modal perfect') for the past: 'may have contributed', 'might have been', 'could have been prevented', 'must have had'.",
+            "Negatives: 'may not' / 'might not' = it is possible that it is not true; 'cannot' / 'can't' = I am sure it is not true or not possible.",
+            "Exceptions to the 'no to' rule: 'ought to' and 'have to' are followed by 'to'."
+          ]
+        },
+        {
+          "heading": "Use: choosing the right degree of certainty",
+          "text": "Think of the modals as a scale from certain to possible. Choose the one that matches your evidence, and remember that some modals have a second meaning (obligation or advice) that depends on context.",
+          "bullets": [
+            "must / cannot: a strong logical conclusion from evidence. 'Enrolment doubled after fees were abolished, so the policy must have had an effect.'",
+            "will / will not: a confident prediction. 'Demand will continue to grow as the population ages.'",
+            "should: a probable or expected result. 'Prices should stabilise once supply recovers.' (Also advice: 'Governments should invest more.')",
+            "would: the result of a hypothetical action or proposal. 'A ban on single-use plastics would reduce waste.'",
+            "may / might / could: possibility. 'Might' is usually slightly less certain than 'may'; 'may well' is stronger.",
+            "can = general possibility (something that is sometimes true): 'Air pollution can cause asthma.' could / may / might = possibility in a specific situation: 'The new airport could increase noise for nearby residents.' Do not use 'can' for the chance that a specific future event will happen: say 'could', 'may' or 'might'.",
+            "One hedge is usually enough. Combining 'may possibly perhaps' makes your position unclear. Modals also combine well with other hedges: 'tends to', 'is likely to', 'some', 'in many cases'."
+          ]
+        },
+        {
+          "heading": "Band ladder: social media and teenagers",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "Social media makes teenagers depressed.",
+              "note": "An absolute claim with no hedging: it over-generalises and cannot be supported."
+            },
+            {
+              "label": "Band 7",
+              "text": "Social media can make some teenagers feel anxious or depressed.",
+              "note": "'Can' (general possibility) and 'some' limit the claim to what is reasonable."
+            },
+            {
+              "label": "Band 8",
+              "text": "Excessive use of social media may contribute to anxiety among teenagers, although the evidence is not yet conclusive.",
+              "note": "'May contribute to' hedges the causal link precisely, and the concession shows awareness of the evidence."
+            },
+            {
+              "label": "Band 9",
+              "text": "The rise in teenage anxiety over the past decade may well have been fuelled in part by social media use, though other factors are likely to have contributed as well.",
+              "note": "A modal perfect passive ('may well have been fuelled') for a past cause, balanced by 'likely to have contributed': certainty is controlled exactly."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "Technology can to improve learning.",
+              "note": "A modal is followed by the bare infinitive, without 'to'."
+            },
+            {
+              "label": "✓",
+              "text": "Technology can improve learning."
+            },
+            {
+              "label": "✗",
+              "text": "This policy may reduces traffic in the city centre.",
+              "note": "The verb after a modal never takes -s."
+            },
+            {
+              "label": "✓",
+              "text": "This policy may reduce traffic in the city centre."
+            },
+            {
+              "label": "✗",
+              "text": "The rise in obesity may caused by fast food.",
+              "note": "A passive needs 'be'. Uzbek often has no verb 'to be' in such sentences, so learners leave it out."
+            },
+            {
+              "label": "✓",
+              "text": "The rise in obesity may be caused by fast food."
+            },
+            {
+              "label": "✗",
+              "text": "The fire in 2019 may be started by an electrical fault.",
+              "note": "For a possible cause in the past, use modal + have + past participle."
+            },
+            {
+              "label": "✓",
+              "text": "The fire in 2019 may have been started by an electrical fault."
+            },
+            {
+              "label": "✗",
+              "text": "Next year's budget cuts can cause unemployment to rise.",
+              "note": "'Can' expresses general possibility; for a possible result in a specific situation, use 'could', 'may' or 'might'."
+            },
+            {
+              "label": "✓",
+              "text": "Next year's budget cuts could cause unemployment to rise."
+            },
+            {
+              "label": "✗",
+              "text": "This may possibly perhaps lead to some problems.",
+              "note": "Over-hedging: one hedge is enough, and stacking them makes the claim vague."
+            },
+            {
+              "label": "✓",
+              "text": "This may lead to problems."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist for your own writing",
+          "bullets": [
+            "Every claim about causes or effects in Task 2 has the right strength: must / will / should / may / might / could.",
+            "Modal + bare infinitive: no 'to', no -s, and 'be' in the passive.",
+            "Past possibilities use modal + have + past participle (may have contributed).",
+            "'Can' for what is generally possible, 'could / may / might' for a specific possible result.",
+            "Task 1 data are facts: no hedging of what the chart shows."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s2-modals-hedging-1",
+          "title": "Modals: form and meaning",
+          "instructions": "Choose the correct option, type the missing word(s), or rewrite the sentence with a modal verb.",
+          "items": [
+            {
+              "prompt": "Choose the modal that expresses general possibility (something that is sometimes true): Air pollution ______ cause breathing problems, especially in children.",
+              "options": [
+                "can",
+                "must",
+                "should",
+                "will"
+              ],
+              "answer": "can",
+              "explanation": "'Can' states what is generally possible: it sometimes happens, but not in every case."
+            },
+            {
+              "prompt": "The decline in bee populations may ______ by pesticides.",
+              "options": [
+                "be caused",
+                "caused",
+                "have caused",
+                "causes"
+              ],
+              "answer": "be caused",
+              "explanation": "Modal + be + past participle forms the passive: 'may be caused by'. 'May have caused' is active and would make the decline the cause."
+            },
+            {
+              "prompt": "The figures for 2010 look unusually low; they ______ recorded incorrectly.",
+              "options": [
+                "may have been",
+                "may be",
+                "must be",
+                "can have"
+              ],
+              "answer": "may have been",
+              "explanation": "For a possible explanation of a past event, use modal + have + past participle (passive: may have been + past participle)."
+            },
+            {
+              "prompt": "Type the ONE missing word: Rising house prices may ______ contributed to the fall in the birth rate.",
+              "answer": "have",
+              "accept": [
+                "have"
+              ],
+              "explanation": "Modal + have + past participle talks about a possible cause in the past: 'may have contributed'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words only (modal + verb): Technology can to reduce the cost of education.",
+              "answer": "can reduce",
+              "accept": [
+                "can reduce"
+              ],
+              "explanation": "Modal verbs are followed by the bare infinitive, with no 'to'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: This policy may reduces traffic in the city centre.",
+              "answer": "reduce",
+              "accept": [
+                "reduce"
+              ],
+              "explanation": "The verb after a modal never takes -s, whatever the subject."
+            },
+            {
+              "prompt": "Which claim is most appropriately hedged for a Task 2 essay?",
+              "options": [
+                "Homework improves every child's results.",
+                "Homework may improve results for some children.",
+                "Homework always improves results.",
+                "Homework must improve results."
+              ],
+              "answer": "Homework may improve results for some children.",
+              "explanation": "'May' and 'some' limit the claim to what can reasonably be supported; the others are absolute."
+            },
+            {
+              "prompt": "Reading: the passage says 'The new drug may slow the progress of the disease.' A statement says 'The new drug slows the progress of the disease.' Compared with the passage, the statement is:",
+              "options": [
+                "stronger",
+                "the same",
+                "weaker"
+              ],
+              "answer": "stronger",
+              "explanation": "'May slow' expresses possibility; 'slows' presents it as a fact. A statement that removes the hedge is stronger than the passage."
+            },
+            {
+              "prompt": "Choose the modal that shows you are SURE something is impossible: The decline ______ be due to the weather alone, since it continued during the mild winters of 2018 and 2019.",
+              "options": [
+                "cannot",
+                "may not",
+                "might not",
+                "should not"
+              ],
+              "answer": "cannot",
+              "explanation": "'Cannot' expresses certainty that something is not true; 'may not' and 'might not' only express possibility."
+            },
+            {
+              "prompt": "Type ONE modal verb that shows a strong logical conclusion: The factory's emissions fell by half in the year the filters were fitted, so the filters ______ have had an effect.",
+              "answer": "must",
+              "accept": [
+                "must"
+              ],
+              "explanation": "'Must have + past participle' expresses a confident conclusion about the past based on evidence."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite with a modal verb to hedge the claim: Video games cause aggressive behaviour in children.",
+              "mustUse": [
+                [
+                  "may cause",
+                  "might cause",
+                  "could cause",
+                  "can cause",
+                  "may contribute to",
+                  "might contribute to",
+                  "could contribute to",
+                  "can contribute to",
+                  "may lead to",
+                  "might lead to",
+                  "could lead to",
+                  "can lead to",
+                  "may encourage",
+                  "might encourage",
+                  "could encourage",
+                  "can encourage"
+                ]
+              ],
+              "answer": "Video games may cause aggressive behaviour in some children.",
+              "explanation": "A modal before the verb turns a fact into a possibility, which is easier to defend in an essay."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using modal + have + past participle to suggest a possible past cause: Perhaps the new cycle lanes reduced traffic accidents.",
+              "mustUse": [
+                [
+                  "may have",
+                  "might have",
+                  "could have"
+                ],
+                [
+                  "reduced",
+                  "led to",
+                  "contributed to",
+                  "helped to reduce",
+                  "helped reduce",
+                  "cut"
+                ]
+              ],
+              "answer": "The new cycle lanes may have reduced traffic accidents.",
+              "explanation": "'May / might / could have + past participle' replaces 'perhaps + past simple' in a more academic way."
+            }
+          ]
+        },
+        {
+          "id": "grx-s2-modals-hedging-2",
+          "title": "Hedging in IELTS sentences",
+          "instructions": "Choose the best option, type the missing words, or rewrite the claim with the right degree of certainty.",
+          "items": [
+            {
+              "prompt": "Choose the modal for a possible result in a specific future situation: The proposed tax on sugary drinks ______ lead to a fall in sales next year.",
+              "options": [
+                "could",
+                "can",
+                "must",
+                "should have"
+              ],
+              "answer": "could",
+              "explanation": "For a possible result in a specific future situation, use 'could', 'may' or 'might'. 'Can' expresses general possibility."
+            },
+            {
+              "prompt": "Some of the decline in tourism in 2015 ______ by the strong currency.",
+              "options": [
+                "may have been caused",
+                "may be caused",
+                "may have caused",
+                "may caused"
+              ],
+              "answer": "may have been caused",
+              "explanation": "The decline is in the past and is the thing affected, so use the modal perfect passive: may have been + past participle."
+            },
+            {
+              "prompt": "Type the past participle of 'be': The results could have ______ more accurate if the sample had been larger.",
+              "answer": "been",
+              "accept": [
+                "been"
+              ],
+              "explanation": "'Could have been' talks about a past possibility that did not happen."
+            },
+            {
+              "prompt": "Type the 4-word verb phrase with 'should' and 'assess': The environmental risks ______ before construction began, but they were ignored.",
+              "answer": "should have been assessed",
+              "accept": [
+                "should have been assessed"
+              ],
+              "explanation": "'Should have + past participle' criticises something that did not happen; here it is passive because the risks are the thing assessed."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected verb phrase, starting with 'may': The sharp rise in 2008 may be caused by the financial crisis that year.",
+              "answer": "may have been caused",
+              "accept": [
+                "may have been caused"
+              ],
+              "explanation": "The event is in the past, so use modal + have + past participle: 'may have been caused'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only (replace 'can'): The new airport can increase noise levels for nearby residents when it opens next year.",
+              "answer": "could",
+              "accept": [
+                "could",
+                "may",
+                "might",
+                "will"
+              ],
+              "explanation": "This is a specific future situation, so 'can' is wrong; use 'could', 'may' or 'might' to hedge (or 'will' if you are certain)."
+            },
+            {
+              "prompt": "Which sentence is best for a Band 8 Task 2 essay?",
+              "options": [
+                "It might possibly be perhaps true that remote work could reduce stress.",
+                "Remote work may reduce stress for some employees.",
+                "Remote work reduces stress for everyone.",
+                "Remote work must reduce stress."
+              ],
+              "answer": "Remote work may reduce stress for some employees.",
+              "explanation": "One precise hedge ('may' plus 'some') is clear and defensible; the first option over-hedges and the last two over-generalise."
+            },
+            {
+              "prompt": "Task 1: The chart shows that the average price ______ from $20 to $35 between 2010 and 2020.",
+              "options": [
+                "rose",
+                "may have risen",
+                "might rise",
+                "could rise"
+              ],
+              "answer": "rose",
+              "explanation": "In Task 1 the data are facts: describe what the chart shows without hedging."
+            },
+            {
+              "prompt": "'Smartphone use in class might be harming students' concentration.' What does the writer mean?",
+              "options": [
+                "It is possible that it is harming concentration.",
+                "It is certain that it harms concentration.",
+                "It ought to harm concentration.",
+                "It harmed concentration in the past."
+              ],
+              "answer": "It is possible that it is harming concentration.",
+              "explanation": "'Might + be + -ing' expresses a possibility about something happening now."
+            },
+            {
+              "prompt": "Given that enrolment doubled after fees were abolished, the policy ______ have encouraged more students to apply.",
+              "options": [
+                "must",
+                "should",
+                "can",
+                "would"
+              ],
+              "answer": "must",
+              "explanation": "'Must have + past participle' draws a confident conclusion from the evidence. 'Should have' would mean it was expected but did not happen."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite to hedge the claim, using a modal verb AND the word 'some': Online learning makes students feel isolated.",
+              "mustUse": [
+                [
+                  "may make",
+                  "might make",
+                  "could make",
+                  "can make",
+                  "may leave",
+                  "might leave",
+                  "could leave",
+                  "can leave"
+                ],
+                [
+                  "some"
+                ]
+              ],
+              "answer": "Online learning may make some students feel isolated.",
+              "explanation": "Two light hedges, a modal and a limiting word, turn an over-general claim into a reasonable one."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'could have been' + past participle to say the flooding was preventable: It was possible to prevent the flooding, but nobody acted.",
+              "mustUse": [
+                [
+                  "could have been prevented",
+                  "might have been prevented",
+                  "could have been avoided",
+                  "might have been avoided"
+                ]
+              ],
+              "answer": "The flooding could have been prevented, but nobody acted.",
+              "explanation": "'Could have been + past participle' describes a past possibility that was not taken."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s2-nominalisation",
+      "stage": 2,
+      "category": "nouns",
+      "title": "Nominalisation: turning actions into noun phrases",
+      "summary": "Turn verbs, adjectives and whole clauses into noun phrases to make your writing more formal, concise and cohesive, without overloading it.",
+      "sections": [
+        {
+          "heading": "What it is and why it matters for IELTS",
+          "text": "Nominalisation means expressing an action (a verb) or a quality (an adjective) as a noun. 'Cities are expanding rapidly' becomes 'the rapid expansion of cities'. The idea is now a noun phrase, so it can be the subject or object of a new verb ('The rapid expansion of cities has reduced green space'). This is typical of academic English and supports both Grammatical Range and Accuracy (complex noun phrases) and Lexical Resource (less common word forms).",
+          "bullets": [
+            "Task 1: describe change with nouns as well as verbs ('There was a sharp rise in…', 'The period saw a gradual decline in…').",
+            "Task 2: make abstract ideas the subject of your sentences ('The introduction of tuition fees led to a fall in applications').",
+            "Cohesion: sum up a whole previous sentence in one noun phrase ('Many young people are moving to cities. This migration…').",
+            "Reading: academic texts are full of dense noun phrases. Unpack them into a clause to understand them: 'the failure of farmers to adopt new methods' = farmers did not adopt new methods."
+          ]
+        },
+        {
+          "heading": "Form",
+          "bullets": [
+            "Verb → noun with a suffix: -tion / -sion (reduce → reduction, expand → expansion), -ment (develop → development), -ance / -ence (rely → reliance, depend → dependence), -al (approve → approval), -ure (fail → failure).",
+            "Verb → noun with no change: increase, decline, rise, fall, change, use, demand. Some are irregular: grow → growth, choose → choice.",
+            "Adjective → noun: -ity (available → availability), -ness (aware → awareness), -ance / -ence (important → importance), -y (difficult → difficulty).",
+            "Adverb → adjective: 'expanded rapidly' → 'rapid expansion'; 'fell sharply' → 'a sharp fall'.",
+            "Doer or object → 'of' phrase or possessive: 'the growth of cities', 'the government's decision'.",
+            "Many nouns keep the pattern of their verb or adjective: 'fail to do' → 'failure to do'; 'decide to do' → 'decision to do'; 'rely on' → 'reliance on'; 'demand for', 'access to', 'impact on'.",
+            "Change nouns: an increase / rise / fall / decline in + the thing that changes; an increase / fall of + the amount ('an increase of 5% in sales')."
+          ]
+        },
+        {
+          "heading": "Use: when it helps and when it is too much",
+          "text": "Nominalisation makes writing more formal and compact, and it lets you link sentences smoothly. But it also hides who did what, and long chains of nouns joined by 'of' are hard to read. Good academic writing balances noun phrases with strong verbs.",
+          "bullets": [
+            "Cause and effect in one clause: 'The closure of the factory led to a rise in unemployment.'",
+            "Linking sentences: 'Car ownership doubled between 2000 and 2020. This growth put pressure on urban roads.'",
+            "Task 1: 'The period between 2015 and 2020 saw a dramatic fall in the use of coal.'",
+            "Too much: 'The achievement of a reduction in the consumption of energy by households is a necessity.' Clearer: 'Households need to reduce their energy consumption.'",
+            "Keep it clear when the doer matters: 'Governments failed to act' is often clearer than 'There was a failure of action'.",
+            "A useful test: if a sentence has three or more 'of' phrases, turn one noun back into a verb."
+          ]
+        },
+        {
+          "heading": "Band ladder: cities and farmland",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "Cities expanded very quickly, so a lot of farmland disappeared.",
+              "note": "Two simple clauses joined by 'so': clear, but informal ('a lot of') and not very concise."
+            },
+            {
+              "label": "Band 7",
+              "text": "The rapid expansion of cities has led to a significant loss of farmland.",
+              "note": "Two nominalisations ('expansion', 'loss') put cause and effect into a single clause linked by 'has led to'."
+            },
+            {
+              "label": "Band 8",
+              "text": "The rapid expansion of urban areas has resulted in a substantial loss of agricultural land, a trend which threatens long-term food security.",
+              "note": "The summary noun 'a trend' sums up the whole clause and adds a further consequence, which improves cohesion."
+            },
+            {
+              "label": "Band 9",
+              "text": "Unchecked urban expansion has steadily eroded agricultural land, with serious implications for long-term food security.",
+              "note": "A compact noun phrase ('unchecked urban expansion') is balanced by a precise verb ('eroded'), and 'with + noun phrase' adds the consequence without overloading the sentence."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "There was a significant increase of unemployment in 2010.",
+              "note": "Use 'increase in' + the thing that changes; 'increase of' is for the amount ('an increase of 3%')."
+            },
+            {
+              "label": "✓",
+              "text": "There was a significant increase in unemployment in 2010."
+            },
+            {
+              "label": "✗",
+              "text": "The develop of technology has changed education.",
+              "note": "After 'the', you need the noun form, not the verb."
+            },
+            {
+              "label": "✓",
+              "text": "The development of technology has changed education."
+            },
+            {
+              "label": "✗",
+              "text": "The government's failure regulating banks caused the crisis.",
+              "note": "The noun keeps the pattern of its verb: fail to do → failure to do."
+            },
+            {
+              "label": "✓",
+              "text": "The government's failure to regulate banks caused the crisis."
+            },
+            {
+              "label": "✗",
+              "text": "Expansion of cities is causing loss of farmland.",
+              "note": "A noun followed by an 'of' phrase usually refers to something specific, so it normally takes 'the' (or 'a' for one instance). Uzbek has no articles, so they are easy to forget."
+            },
+            {
+              "label": "✓",
+              "text": "The expansion of cities is causing the loss of farmland."
+            },
+            {
+              "label": "✗",
+              "text": "Many countries have a heavy dependence from imported food.",
+              "note": "'Dependence' and 'reliance' take 'on'. Translating the Uzbek ending '-dan' as 'from' gives the wrong preposition."
+            },
+            {
+              "label": "✓",
+              "text": "Many countries have a heavy dependence on imported food."
+            },
+            {
+              "label": "✗",
+              "text": "The making of a decision on the implementation of a reduction of car use is necessary.",
+              "note": "Over-nominalisation: so many nouns that the meaning is lost. Turn some of them back into verbs."
+            },
+            {
+              "label": "✓",
+              "text": "Governments need to decide how to reduce car use."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist for your own writing",
+          "bullets": [
+            "At least one or two sentences use a noun phrase as the subject (The introduction of…, The growth in…).",
+            "Use summary nouns (this trend, this shift, this decline) to link to the previous sentence.",
+            "Check the preposition after the noun: increase in, reliance on, demand for, access to, failure to.",
+            "'The' before a noun + of phrase in most cases.",
+            "No sentence has a chain of three or more 'of' phrases; keep a strong verb."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s2-nominalisation-1",
+          "title": "Nominalisation: word forms and patterns",
+          "instructions": "Type the noun form, choose the correct option, correct the error, or rewrite using a noun phrase.",
+          "items": [
+            {
+              "prompt": "Type the noun form of 'expand': The rapid ______ of cities has reduced green space.",
+              "answer": "expansion",
+              "accept": [
+                "expansion"
+              ],
+              "explanation": "expand → expansion. 'The rapid expansion of cities' turns the clause 'cities expanded rapidly' into a noun phrase."
+            },
+            {
+              "prompt": "Type the noun form of 'rely': Our growing ______ on smartphones may be affecting our memory.",
+              "answer": "reliance",
+              "accept": [
+                "reliance"
+              ],
+              "explanation": "rely on → reliance on. The noun keeps the preposition of the verb."
+            },
+            {
+              "prompt": "Type the noun form of 'available': The ______ of cheap flights has encouraged mass tourism.",
+              "answer": "availability",
+              "accept": [
+                "availability"
+              ],
+              "explanation": "Many adjectives ending in -able form nouns ending in -ability: available → availability."
+            },
+            {
+              "prompt": "Type the noun form of 'fail': The ______ of the scheme was largely due to poor funding.",
+              "answer": "failure",
+              "accept": [
+                "failure"
+              ],
+              "explanation": "fail → failure. Do not use 'fail' as a noun in formal writing."
+            },
+            {
+              "prompt": "There was a sharp increase ______ the number of students studying online.",
+              "options": [
+                "in",
+                "of",
+                "on",
+                "at"
+              ],
+              "answer": "in",
+              "explanation": "Use 'increase in' + the thing that changes."
+            },
+            {
+              "prompt": "Sales rose by 20%. → There was an increase ______ 20% in sales.",
+              "options": [
+                "of",
+                "in",
+                "on",
+                "at"
+              ],
+              "answer": "of",
+              "explanation": "Use 'increase of' + the amount of change, then 'in' + the thing that changed."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: The develop of renewable energy has created many jobs.",
+              "answer": "development",
+              "accept": [
+                "development"
+              ],
+              "explanation": "After 'the', use the noun: develop → development."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: Many countries have a heavy dependence from imported food.",
+              "answer": "on",
+              "accept": [
+                "on"
+              ],
+              "explanation": "'Dependence' and 'reliance' are followed by 'on', like the verbs 'depend on' and 'rely on'."
+            },
+            {
+              "prompt": "Choose the correct nominalised version of: Because the government decided to raise fees, fewer students applied.",
+              "options": [
+                "The government's decision to raise fees led to a fall in applications.",
+                "The government decision raising fees led to fall of applications.",
+                "The government's deciding of raising fees caused fewer applying."
+              ],
+              "answer": "The government's decision to raise fees led to a fall in applications.",
+              "explanation": "decide to → decision to; 'fewer students applied' → 'a fall in applications'. The verb 'led to' now links cause and effect."
+            },
+            {
+              "prompt": "Reading: 'The failure of many farmers to adopt new techniques limited productivity.' This means:",
+              "options": [
+                "Many farmers did not adopt new techniques, and this limited productivity.",
+                "New techniques failed, so farmers limited productivity.",
+                "Farmers adopted new techniques that failed."
+              ],
+              "answer": "Many farmers did not adopt new techniques, and this limited productivity.",
+              "explanation": "Unpack the noun phrase: 'the failure of X to do Y' = X did not do Y."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite starting with 'The rapid growth of…' or 'The rapid growth in…': Online shopping has grown rapidly, and this has forced many high-street shops to close.",
+              "mustUse": [
+                [
+                  "the rapid growth of online shopping",
+                  "the rapid growth in online shopping"
+                ],
+                [
+                  "has forced",
+                  "forced",
+                  "has led",
+                  "led",
+                  "has caused",
+                  "caused",
+                  "has resulted in",
+                  "resulted in"
+                ]
+              ],
+              "answer": "The rapid growth of online shopping has forced many high-street shops to close.",
+              "explanation": "'Has grown rapidly' becomes the noun phrase 'the rapid growth of', which can be the subject of 'has forced'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using the noun 'reduction': The city reduced speed limits, and as a result there were fewer accidents.",
+              "mustUse": [
+                [
+                  "reduction in speed limits",
+                  "reduction of speed limits"
+                ],
+                [
+                  "led to",
+                  "resulted in",
+                  "caused",
+                  "brought about",
+                  "contributed to",
+                  "produced"
+                ]
+              ],
+              "answer": "The reduction in speed limits led to fewer accidents.",
+              "explanation": "reduce → reduction. The noun phrase becomes the subject, and a cause-effect verb replaces 'and as a result'."
+            }
+          ]
+        },
+        {
+          "id": "grx-s2-nominalisation-2",
+          "title": "Nominalisation in IELTS writing",
+          "instructions": "Choose the best option, type the noun, correct the error, or rewrite the sentence as instructed.",
+          "items": [
+            {
+              "prompt": "Which sentence uses nominalisation most effectively?",
+              "options": [
+                "The introduction of a sugar tax led to a fall in consumption.",
+                "The introduction of the implementation of a tax on sugar led to the reduction of the consumption.",
+                "They introduced a tax on sugar and so after it people consumed less sugar."
+              ],
+              "answer": "The introduction of a sugar tax led to a fall in consumption.",
+              "explanation": "Two clear noun phrases linked by a verb is concise and formal; the second option piles up nouns and the third is informal and wordy."
+            },
+            {
+              "prompt": "Type the noun form of 'aware': Public ______ of climate change has grown considerably.",
+              "answer": "awareness",
+              "accept": [
+                "awareness"
+              ],
+              "explanation": "aware → awareness. Many adjectives form nouns with -ness."
+            },
+            {
+              "prompt": "Type the noun form of 'approve': The project needs ______ from the local council before work can begin.",
+              "answer": "approval",
+              "accept": [
+                "approval"
+              ],
+              "explanation": "approve → approval. Some verbs form nouns with -al: approve → approval, propose → proposal, refuse → refusal."
+            },
+            {
+              "prompt": "Type the noun form of 'difficult': Many rural students face ______ in accessing higher education.",
+              "answer": "difficulties",
+              "accept": [
+                "difficulties",
+                "difficulty"
+              ],
+              "explanation": "difficult → difficulty (plural: difficulties). 'Face difficulties in + -ing' is a common pattern."
+            },
+            {
+              "prompt": "Type ONE summary noun formed from 'migrate': Many young people are leaving villages to work in cities. This ______ has left rural areas with an ageing population.",
+              "answer": "migration",
+              "accept": [
+                "migration"
+              ],
+              "explanation": "A summary noun after 'this' refers back to the whole previous sentence and links the two ideas."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words only (replace 'regulating'): The government's failure regulating the banks contributed to the crisis.",
+              "answer": "to regulate",
+              "accept": [
+                "to regulate"
+              ],
+              "explanation": "The noun 'failure' keeps the pattern of the verb 'fail to do', so it is followed by a to-infinitive."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only (replace 'of'): There has been a steady decline of the number of smokers since 2000.",
+              "answer": "in",
+              "accept": [
+                "in"
+              ],
+              "explanation": "Use 'a decline in' + the thing that falls. ('The decline of' is used for something losing power or importance, e.g. 'the decline of heavy industry'.)"
+            },
+            {
+              "prompt": "______ of public transport would reduce congestion in the city centre.",
+              "options": [
+                "The improvement",
+                "Improve",
+                "Improving of",
+                "The improve"
+              ],
+              "answer": "The improvement",
+              "explanation": "Before 'of', you need a noun with 'the': the improvement of. ('Improving public transport' would also work, but without 'of'.)"
+            },
+            {
+              "prompt": "Task 1: The period between 2015 and 2020 saw ______ in the use of coal.",
+              "options": [
+                "a dramatic fall",
+                "a dramatically fall",
+                "dramatic falling",
+                "a fall dramatically"
+              ],
+              "answer": "a dramatic fall",
+              "explanation": "With a noun of change, use an adjective, not an adverb: a dramatic fall, a gradual rise."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'There was a … in…' with a noun of change: The number of visitors fell sharply in 2020.",
+              "mustUse": [
+                [
+                  "there was a sharp fall in",
+                  "there was a sharp drop in",
+                  "there was a sharp decline in",
+                  "there was a sharp decrease in",
+                  "there was a steep fall in",
+                  "there was a steep drop in",
+                  "there was a steep decline in",
+                  "there was a dramatic fall in",
+                  "there was a dramatic drop in",
+                  "there was a dramatic decline in"
+                ]
+              ],
+              "answer": "There was a sharp fall in the number of visitors in 2020.",
+              "explanation": "'Fell sharply' (verb + adverb) becomes 'a sharp fall in' (adjective + noun + in)."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite by turning the first clause into a noun phrase (e.g. 'The failure of… to…' or 'The lack of…'): Governments did not invest in flood defences, which made the damage worse.",
+              "mustUse": [
+                [
+                  "the failure of governments to invest",
+                  "governments' failure to invest",
+                  "the government's failure to invest",
+                  "the lack of investment",
+                  "the lack of government investment",
+                  "the absence of investment"
+                ],
+                [
+                  "made the damage worse",
+                  "worsened the damage",
+                  "increased the damage",
+                  "made the damage more severe",
+                  "aggravated the damage",
+                  "exacerbated the damage"
+                ]
+              ],
+              "answer": "The failure of governments to invest in flood defences made the damage worse.",
+              "explanation": "'Governments did not invest' becomes 'the failure of governments to invest', which can be the subject of the main verb."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite this over-nominalised sentence more clearly, using the verb 'reduce': The achievement of a reduction in the consumption of energy by households is a necessity.",
+              "mustUse": [
+                [
+                  "reduce"
+                ],
+                [
+                  "need to",
+                  "needs to",
+                  "must",
+                  "should",
+                  "have to",
+                  "has to",
+                  "is essential",
+                  "is necessary",
+                  "is vital"
+                ]
+              ],
+              "answer": "Households need to reduce their energy consumption.",
+              "explanation": "Turning 'reduction' back into the verb 'reduce' and making 'households' the subject removes three 'of' phrases and makes the sentence clear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s2-participle-clauses",
+      "stage": 2,
+      "category": "sentences",
+      "title": "Participle clauses",
+      "summary": "Use -ing, -ed and 'having + past participle' clauses to combine ideas concisely, shorten relative clauses, describe processes and data, and avoid dangling participles.",
+      "sections": [
+        {
+          "heading": "What it is and why it matters for IELTS",
+          "text": "A participle clause is a short clause with no subject and no full tense. It is built on a present participle (-ing form), a past participle (-ed or irregular form such as 'built'), or 'having + past participle'. It lets you combine two ideas in one sentence without 'and', 'because' or 'which', so it shows the range of complex structures that Grammatical Range and Accuracy rewards at Band 7 and above.",
+          "bullets": [
+            "Task 1 processes: 'Once collected, the bottles are sorted by colour.'",
+            "Task 1 charts: 'Coal production fell steadily, reaching its lowest point in 2020.'",
+            "Task 1 maps: 'Located to the north of the river, the industrial zone was replaced by housing.'",
+            "Task 2: 'Faced with rising rents, many young people are delaying buying a home.'",
+            "Reading: academic texts constantly shorten relative clauses ('the methods used in the study', 'species living in the area'). Put back the missing 'which / who + be' to understand them."
+          ]
+        },
+        {
+          "heading": "Form",
+          "bullets": [
+            "-ing clause (active; same time or reason): 'Living far from the city, many students spend hours commuting.' (= Because they live far from the city…)",
+            "Past participle clause (passive): 'Built in 1990, the bridge now carries twice as much traffic.' (= The bridge was built in 1990, and it…)",
+            "Having + past participle (an earlier action): 'Having analysed the data, the researchers published their findings.' Passive: 'Having been tested, the vaccine was approved.'",
+            "Result clause after the main clause: '…, reaching a peak in 2015', '…, accounting for 40% of the total', '…, making it the largest source'.",
+            "After conjunctions and prepositions: after / before / when / while / since + -ing ('After leaving school, …'); once / if / when / unless + past participle ('Once dried, the leaves are packed').",
+            "Reduced relative clause: noun + -ing = who / which + active verb ('people living in cities' = people who live in cities); noun + past participle = who / which + be + past participle ('the data collected in 2020' = the data which were collected in 2020).",
+            "Negative: not + participle ('Not having access to the internet, many rural students fall behind').",
+            "The key rule: the understood subject of the participle must be the subject of the main clause."
+          ]
+        },
+        {
+          "heading": "Use: choosing the right participle",
+          "text": "Ask two questions. First, is the subject of the main clause doing the action (use -ing) or receiving it (use the past participle)? Second, did the action happen before the main action (use 'having + past participle') or at the same time (use -ing)?",
+          "bullets": [
+            "Active, same time: 'Using recycled materials, the company cut its costs by a third.'",
+            "Passive: 'Designed for commuters, the new trains have more standing room.'",
+            "Earlier action: 'Having invested heavily in roads, some governments now lack funds for public transport.'",
+            "Result (Task 1): 'Wind power grew rapidly, overtaking coal in 2018.'",
+            "Reduced relatives in Reading: 'Most of the energy produced by the plant is exported' = most of the energy which is produced by the plant.",
+            "Do not overuse them: one participle clause per sentence is usually enough, and they are best avoided when the two clauses have different subjects."
+          ]
+        },
+        {
+          "heading": "Band ladder: describing a chart",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "Wind power increased a lot after 2010 and it became the largest source of electricity in 2020.",
+              "note": "Two clauses joined by 'and', with an informal phrase ('a lot')."
+            },
+            {
+              "label": "Band 7",
+              "text": "Wind power increased sharply after 2010, becoming the largest source of electricity by 2020.",
+              "note": "An -ing clause shows the result of the increase in the same sentence."
+            },
+            {
+              "label": "Band 8",
+              "text": "Having grown steadily throughout the decade, wind power overtook coal in 2018, accounting for almost a third of electricity generation by 2020.",
+              "note": "A perfect participle clause (earlier period) and a result clause frame the main event: three ideas, one controlled sentence."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "Walking through the city centre, the pollution was obvious.",
+              "note": "A dangling participle: the pollution was not walking. The subject of the main clause must be the doer of the participle."
+            },
+            {
+              "label": "✓",
+              "text": "Walking through the city centre, visitors immediately notice the pollution."
+            },
+            {
+              "label": "✗",
+              "text": "Built in 1990, engineers designed the bridge to carry 5,000 cars a day.",
+              "note": "The engineers were not built in 1990; the bridge was. Make 'the bridge' the subject."
+            },
+            {
+              "label": "✓",
+              "text": "Built in 1990, the bridge was designed to carry 5,000 cars a day."
+            },
+            {
+              "label": "✗",
+              "text": "Collecting from homes, the waste is taken to a sorting plant.",
+              "note": "The waste does not collect anything; it is collected. Use the past participle for a passive meaning."
+            },
+            {
+              "label": "✓",
+              "text": "Collected from homes, the waste is taken to a sorting plant."
+            },
+            {
+              "label": "✗",
+              "text": "People who living in rural areas often have limited access to hospitals.",
+              "note": "Use either a full relative clause (who live) or a reduced one (living), not a mixture."
+            },
+            {
+              "label": "✓",
+              "text": "People living in rural areas often have limited access to hospitals."
+            },
+            {
+              "label": "✗",
+              "text": "The grown in the region cotton is mostly exported.",
+              "note": "In Uzbek the participle phrase comes before the noun, and learners often copy that order. In English, a participle with other words after it follows the noun. (A single participle can come first: 'a growing population'.)"
+            },
+            {
+              "label": "✓",
+              "text": "The cotton grown in the region is mostly exported."
+            },
+            {
+              "label": "✗",
+              "text": "Having finish the course, students receive a certificate.",
+              "note": "'Having' must be followed by a past participle."
+            },
+            {
+              "label": "✓",
+              "text": "Having finished the course, students receive a certificate."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist for your own writing",
+          "bullets": [
+            "The subject of the main clause is the one doing (or receiving) the participle action. No dangling participles.",
+            "-ing for active meaning, past participle for passive meaning, 'having + past participle' for an earlier action.",
+            "In Task 1, try one result clause (…, reaching / accounting for / making…) and one process clause (Once + past participle, …).",
+            "A participle phrase with extra words goes after the noun: 'people living in cities'.",
+            "No more than one participle clause in most sentences."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s2-participle-clauses-1",
+          "title": "Participle clauses: forms",
+          "instructions": "Choose the correct participle, type the missing form, correct the error, or combine the sentences.",
+          "items": [
+            {
+              "prompt": "______ in 1995, the museum now attracts over a million visitors a year.",
+              "options": [
+                "Built",
+                "Building",
+                "Having built",
+                "Build"
+              ],
+              "answer": "Built",
+              "explanation": "The museum was built (passive), so use the past participle. 'Building' and 'Having built' would mean the museum did the building."
+            },
+            {
+              "prompt": "People ______ near busy roads are more likely to suffer from asthma.",
+              "options": [
+                "living",
+                "lived",
+                "who living",
+                "are living"
+              ],
+              "answer": "living",
+              "explanation": "A reduced relative clause: 'people living' = 'people who live'. The -ing form has an active meaning."
+            },
+            {
+              "prompt": "The data ______ in the survey show a clear link between sleep and exam results.",
+              "options": [
+                "collected",
+                "collecting",
+                "were collected",
+                "having collected"
+              ],
+              "answer": "collected",
+              "explanation": "'The data collected' = 'the data which were collected': the past participle gives a passive meaning."
+            },
+            {
+              "prompt": "Task 1: Coal production fell steadily, ______ its lowest level in 2020.",
+              "options": [
+                "reaching",
+                "reached",
+                "reaches",
+                "having reached"
+              ],
+              "answer": "reaching",
+              "explanation": "An -ing clause after the main clause describes the result: '…, reaching its lowest level'."
+            },
+            {
+              "prompt": "Type the perfect participle of 'complete' (2 words): ______ the course, students receive a certificate.",
+              "answer": "Having completed",
+              "accept": [
+                "Having completed"
+              ],
+              "explanation": "'Having + past participle' shows that one action was finished before the main action."
+            },
+            {
+              "prompt": "Type the past participle of 'dry': Once ______, the clay pots are fired in a kiln.",
+              "answer": "dried",
+              "accept": [
+                "dried"
+              ],
+              "explanation": "In process descriptions, 'once / when / after' + past participle is a short passive clause: once dried = once they have been dried."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only: Collecting from homes, the waste is taken to a sorting plant.",
+              "answer": "collected",
+              "accept": [
+                "collected"
+              ],
+              "explanation": "The waste is collected (passive), so the participle must be the past participle, not the -ing form."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words only (replace 'who living'): People who living in rural areas often have limited access to hospitals.",
+              "answer": "living",
+              "accept": [
+                "living",
+                "who live"
+              ],
+              "explanation": "Use either the full relative clause 'who live' or the reduced form 'living', not a mixture of the two."
+            },
+            {
+              "prompt": "Which sentence contains a dangling participle?",
+              "options": [
+                "Having finished the report, the manager sent it to the board.",
+                "Having finished the report, it was sent to the board.",
+                "Once finished, the report was sent to the board."
+              ],
+              "answer": "Having finished the report, it was sent to the board.",
+              "explanation": "In this sentence 'it' (the report) is the subject, but the report did not finish itself. The doer of the participle must be the subject of the main clause."
+            },
+            {
+              "prompt": "Reading: 'Most of the plastic produced since 1950 has not been recycled.' Here 'produced' means:",
+              "options": [
+                "which has been produced",
+                "which produced",
+                "which is producing"
+              ],
+              "answer": "which has been produced",
+              "explanation": "A past participle after a noun is a shortened passive relative clause."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Combine into one sentence using a participle clause beginning 'Built in 2005': The stadium was built in 2005. It can hold 60,000 spectators.",
+              "mustUse": [
+                [
+                  "built in 2005"
+                ],
+                [
+                  "the stadium can hold",
+                  "the stadium holds",
+                  "the stadium has"
+                ]
+              ],
+              "answer": "Built in 2005, the stadium can hold 60,000 spectators.",
+              "explanation": "'Was built' becomes the past participle clause 'Built in 2005', and 'the stadium' must follow as the subject of the main clause."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite, reducing the relative clause to a participle: Students who study abroad often become more independent.",
+              "mustUse": [
+                [
+                  "students studying abroad"
+                ]
+              ],
+              "answer": "Students studying abroad often become more independent.",
+              "explanation": "'Who study' (active) is reduced to the -ing form 'studying'."
+            }
+          ]
+        },
+        {
+          "id": "grx-s2-participle-clauses-2",
+          "title": "Participle clauses in Task 1 and Task 2",
+          "instructions": "Choose the best option, type the participle, or combine the ideas with a participle clause.",
+          "items": [
+            {
+              "prompt": "______ the results, the researchers concluded that the drug was safe.",
+              "options": [
+                "Having analysed",
+                "Analysed",
+                "Having been analysed",
+                "To analyse"
+              ],
+              "answer": "Having analysed",
+              "explanation": "The researchers analysed the results first (active, earlier action), so use 'having + past participle'."
+            },
+            {
+              "prompt": "______ with rising rents, many young people are moving back in with their parents.",
+              "options": [
+                "Faced",
+                "Facing",
+                "Having faced",
+                "Face"
+              ],
+              "answer": "Faced",
+              "explanation": "'Be faced with' is passive, so the clause is 'Faced with…'. ('Facing rising rents' is also correct, but without 'with'.)"
+            },
+            {
+              "prompt": "Task 1 process: Once ______, the grapes are crushed to extract the juice.",
+              "options": [
+                "harvested",
+                "harvesting",
+                "having harvested",
+                "harvest"
+              ],
+              "answer": "harvested",
+              "explanation": "'Once' + past participle is a short passive clause (once they have been harvested)."
+            },
+            {
+              "prompt": "Type the correct participle of 'account' (one word): Oil was the main source of energy, ______ for nearly half of total consumption.",
+              "answer": "accounting",
+              "accept": [
+                "accounting"
+              ],
+              "explanation": "'…, accounting for X%' is a common Task 1 result clause that adds a figure to the main statement."
+            },
+            {
+              "prompt": "Type the passive perfect participle of 'test' (3 words): ______ in laboratories for several years, the vaccine was finally approved.",
+              "answer": "Having been tested",
+              "accept": [
+                "Having been tested"
+              ],
+              "explanation": "'Having been + past participle' is the passive form of an earlier action: the vaccine had been tested before it was approved."
+            },
+            {
+              "prompt": "Choose the correct sentence.",
+              "options": [
+                "Walking through the old town, the historic buildings impressed the tourists.",
+                "Walking through the old town, the tourists were impressed by the historic buildings.",
+                "Walked through the old town, the tourists were impressed by the historic buildings."
+              ],
+              "answer": "Walking through the old town, the tourists were impressed by the historic buildings.",
+              "explanation": "The tourists did the walking, so 'the tourists' must be the subject of the main clause; the active -ing form is needed."
+            },
+            {
+              "prompt": "Choose the correct word order.",
+              "options": [
+                "The cotton grown in the region is mostly exported.",
+                "The grown in the region cotton is mostly exported.",
+                "The cotton grows in the region is mostly exported.",
+                "The cotton is grown in the region is mostly exported."
+              ],
+              "answer": "The cotton grown in the region is mostly exported.",
+              "explanation": "A participle phrase with extra words follows the noun in English: 'the cotton grown in the region'."
+            },
+            {
+              "prompt": "Task 2: ______ heavily in road building, some governments now lack funds for public transport.",
+              "options": [
+                "Having invested",
+                "Invested",
+                "Having been invested",
+                "Invest"
+              ],
+              "answer": "Having invested",
+              "explanation": "The governments invested (active) before the present situation, so use 'having + past participle'."
+            },
+            {
+              "prompt": "'Not having access to the internet, many rural students fall behind.' This means:",
+              "options": [
+                "Because they do not have access to the internet, …",
+                "Although they have access to the internet, …",
+                "If they had access to the internet, …"
+              ],
+              "answer": "Because they do not have access to the internet, …",
+              "explanation": "A participle clause at the start of a sentence often gives a reason. 'Not' goes before the participle."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Combine using a perfect participle clause (Having + past participle): The government reviewed the evidence. Then it banned the pesticide.",
+              "mustUse": [
+                [
+                  "having reviewed"
+                ],
+                [
+                  "the government banned",
+                  "the government decided to ban"
+                ]
+              ],
+              "answer": "Having reviewed the evidence, the government banned the pesticide.",
+              "explanation": "The earlier action becomes 'Having reviewed…', and 'the government' stays as the subject of the main clause."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Combine using an -ing clause to show the result: Car ownership doubled between 2000 and 2020. This made cars the most common form of transport.",
+              "mustUse": [
+                [
+                  "doubled"
+                ],
+                [
+                  "making"
+                ]
+              ],
+              "answer": "Car ownership doubled between 2000 and 2020, making cars the most common form of transport.",
+              "explanation": "'This made…' becomes the result clause '…, making…', which is very useful in Task 1."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Correct the dangling participle, keeping the opening 'Having lost their jobs': Having lost their jobs, the government offered the workers retraining.",
+              "mustUse": [
+                [
+                  "having lost their jobs the workers"
+                ]
+              ],
+              "answer": "Having lost their jobs, the workers were offered retraining by the government.",
+              "explanation": "The workers lost their jobs, so 'the workers' must be the subject of the main clause; the rest becomes passive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s2-reporting",
+      "stage": 2,
+      "category": "verbs",
+      "title": "Reporting verbs and structures",
+      "summary": "Report other people's views accurately and in varied ways with verbs such as argue, claim, suggest, maintain and acknowledge, using the correct patterns and tenses.",
+      "sections": [
+        {
+          "heading": "Why reporting verbs matter in IELTS",
+          "text": "A reporting verb introduces what someone else says or thinks: 'Critics argue that…'. In Task 2, especially 'Discuss both views' questions, you must present opinions you may not share, and the verb you choose shows your attitude: 'claim' suggests doubt, 'point out' suggests you accept it as true, 'acknowledge' shows you are conceding a point. Using a range of these verbs, each with its correct pattern, is evidence of both grammatical and lexical range.",
+          "bullets": [
+            "Task 2: 'Some argue that…, while others maintain that…'; 'Opponents of the plan claim that…'.",
+            "Task 1: you report the visual, not people: 'The chart shows / compares / illustrates…'; 'According to the table, …'.",
+            "Reading: the verb tells you whether the writer accepts a view. 'Some economists claim X' does not mean the writer agrees, which matters in Yes / No / Not Given and Matching Features questions."
+          ]
+        },
+        {
+          "heading": "Form: the main patterns",
+          "text": "Each reporting verb has its own pattern, and many learner errors come from using the wrong one. Learn the verb together with its pattern.",
+          "bullets": [
+            "Verb + that-clause: argue, claim, maintain, believe, acknowledge, admit, point out, note, insist, suggest. 'Critics argue that the plan is too expensive.'",
+            "Verb + -ing: suggest, recommend, propose, deny, admit. 'Experts recommend limiting screen time.'",
+            "Verb + object + to-infinitive: urge, encourage, advise, warn, persuade. 'Doctors urge parents to limit screen time.'",
+            "Verb + that + subject + base form (or 'should'): suggest, recommend, propose, insist. 'They suggest that the government invest more' / '…should invest more'. This base form is formal; British English also allows 'invests'.",
+            "Verb + to-infinitive: claim, agree, refuse, threaten. 'The company claims to have reduced its emissions.'",
+            "Verb + object + as: describe / regard / see X as Y. 'Many regard online learning as a cheaper alternative.'",
+            "Verb + object + for: blame / criticise / praise X for Y. 'Critics blame the government for the delays.'",
+            "Not possible: 'suggest to do', 'discuss about', 'explain me'. Say 'suggest doing', 'discuss X', 'explain to me'."
+          ]
+        },
+        {
+          "heading": "Use: stance and tense",
+          "text": "Choose the verb for the attitude you want to show, and choose the tense for the kind of source.",
+          "bullets": [
+            "Neutral: state, say, note, report, explain.",
+            "Presenting an argument: argue, contend, maintain ('maintain' = continue to say firmly, often against opposition).",
+            "The writer has doubts: claim, allege.",
+            "The writer accepts the point: point out, acknowledge, concede, recognise, show, demonstrate.",
+            "Advising: suggest, recommend, propose, urge.",
+            "Tense: use the present simple for general views and for what a text or study says ('Some argue that…', 'The report suggests that…'). Use the past simple for a specific past statement ('In 2015, the minister claimed that unemployment had fallen'), and move the reported verb back if it is no longer true or relevant. If it is still true, keep the present: 'Researchers found that sleep improves memory.'"
+          ]
+        },
+        {
+          "heading": "Band ladder: discussing university fees",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "Some people say university should be free. Other people think students should pay.",
+              "note": "Only 'say' and 'think', in two simple sentences."
+            },
+            {
+              "label": "Band 7",
+              "text": "Some argue that university education should be free, while others believe that students should contribute to the cost.",
+              "note": "A precise reporting verb ('argue') and a contrast with 'while' join both views in one sentence."
+            },
+            {
+              "label": "Band 8",
+              "text": "Advocates of free tuition argue that it widens access, whereas critics maintain that students, as the main beneficiaries, should bear part of the cost.",
+              "note": "Specific noun subjects ('advocates', 'critics'), 'maintain', and a reason inside the reported clause."
+            },
+            {
+              "label": "Band 9",
+              "text": "While opponents of free tuition rightly point out that it is costly, they tend to overlook the long-term economic returns of a better-educated workforce.",
+              "note": "The verbs carry the writer's evaluation: 'rightly point out' concedes, 'overlook' criticises."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "Experts suggest to limit screen time for young children.",
+              "note": "'Suggest' is not followed by a to-infinitive. Use -ing, or that + subject + base form."
+            },
+            {
+              "label": "✓",
+              "text": "Experts suggest limiting screen time for young children."
+            },
+            {
+              "label": "✗",
+              "text": "This essay will discuss about both views.",
+              "note": "'Discuss' takes a direct object; there is no 'about'. (Translating the Uzbek postposition meaning 'about' often adds an extra 'about'.)"
+            },
+            {
+              "label": "✓",
+              "text": "This essay will discuss both views."
+            },
+            {
+              "label": "✗",
+              "text": "The article explains us how vaccines work.",
+              "note": "'Explain' cannot take a person directly after it. Use 'explain to somebody' or no person."
+            },
+            {
+              "label": "✓",
+              "text": "The article explains how vaccines work."
+            },
+            {
+              "label": "✗",
+              "text": "Many people are believe that public transport should be free.",
+              "note": "A simple present verb needs no 'are'."
+            },
+            {
+              "label": "✓",
+              "text": "Many people believe that public transport should be free."
+            },
+            {
+              "label": "✗",
+              "text": "Critics blame the government on the rising prices.",
+              "note": "'Blame' + person + for + thing (or 'blame the thing on the person')."
+            },
+            {
+              "label": "✓",
+              "text": "Critics blame the government for the rising prices."
+            },
+            {
+              "label": "✗",
+              "text": "In 2015, the minister claims that unemployment fell.",
+              "note": "A specific past statement needs a past reporting verb, and the earlier event moves back to the past perfect."
+            },
+            {
+              "label": "✓",
+              "text": "In 2015, the minister claimed that unemployment had fallen."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist for your own writing",
+          "bullets": [
+            "Use at least three different reporting verbs in a 'Discuss both views' essay, not only 'say' and 'think'.",
+            "Check each verb's pattern: suggest + -ing, urge + object + to, blame X for Y, regard X as Y.",
+            "Choose 'claim' only when you want to show doubt; use 'point out' or 'acknowledge' for points you accept.",
+            "Present simple for general views and sources; past simple for a specific past statement.",
+            "No 'discuss about', 'explain me' or 'suggest to'."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s2-reporting-1",
+          "title": "Reporting verbs: patterns",
+          "instructions": "Choose the correct pattern, type the missing word, correct the error, or report the view as instructed.",
+          "items": [
+            {
+              "prompt": "Many experts suggest ______ the amount of sugar in school meals.",
+              "options": [
+                "reducing",
+                "to reduce",
+                "reduce",
+                "reduced"
+              ],
+              "answer": "reducing",
+              "explanation": "'Suggest' is followed by -ing (or by that + subject + verb), never by a to-infinitive."
+            },
+            {
+              "prompt": "Doctors urge parents ______ their children's screen time.",
+              "options": [
+                "to limit",
+                "limiting",
+                "limit",
+                "that limit"
+              ],
+              "answer": "to limit",
+              "explanation": "'Urge', 'encourage', 'advise' and 'warn' follow the pattern verb + object + to-infinitive."
+            },
+            {
+              "prompt": "Critics blame social media ______ the rise in anxiety among teenagers.",
+              "options": [
+                "for",
+                "on",
+                "with",
+                "about"
+              ],
+              "answer": "for",
+              "explanation": "Blame + person or thing + for + the problem. (Alternatively: blame the problem on someone.)"
+            },
+            {
+              "prompt": "Type the reporting verb beginning 'ac-' that concedes a point against your own view: Although I support nuclear power, I ac______ that waste disposal remains a serious problem.",
+              "answer": "acknowledge",
+              "accept": [
+                "acknowledge"
+              ],
+              "explanation": "'Acknowledge that…' shows you accept a point that weakens your own position: a mature, balanced move in Task 2."
+            },
+            {
+              "prompt": "Type the missing preposition: Many regard online learning ______ a cheaper alternative to traditional degrees.",
+              "answer": "as",
+              "accept": [
+                "as"
+              ],
+              "explanation": "'Regard', 'see' and 'describe' follow the pattern verb + object + as + noun or adjective."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only (replace 'discuss about'): This essay will discuss about both views before giving my opinion.",
+              "answer": "discuss",
+              "accept": [
+                "discuss"
+              ],
+              "explanation": "'Discuss' takes a direct object: discuss something, not discuss about something."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only (replace 'are believe'): Many people are believe that public transport should be free.",
+              "answer": "believe",
+              "accept": [
+                "believe"
+              ],
+              "explanation": "The present simple of 'believe' needs no auxiliary in a positive sentence: 'Many people believe…'."
+            },
+            {
+              "prompt": "Which verb suggests the writer does NOT necessarily accept the view? Some companies ______ that their products are completely environmentally friendly.",
+              "options": [
+                "claim",
+                "point out",
+                "demonstrate",
+                "show"
+              ],
+              "answer": "claim",
+              "explanation": "'Claim' reports a statement without accepting it; 'point out', 'demonstrate' and 'show' present it as true."
+            },
+            {
+              "prompt": "The author ______ that cities need more green space.",
+              "options": [
+                "argues",
+                "argues for",
+                "argues about",
+                "argues to"
+              ],
+              "answer": "argues",
+              "explanation": "'Argue' is followed directly by a that-clause. ('Argue for' is followed by a noun: argue for more green space.)"
+            },
+            {
+              "prompt": "The lecturer explained ______ the students that the deadline had changed.",
+              "options": [
+                "to",
+                "for",
+                "at",
+                "with"
+              ],
+              "answer": "to",
+              "explanation": "Explain something to somebody. The person needs 'to'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Report this view using 'Some argue that…': University should be free for everyone.",
+              "mustUse": [
+                [
+                  "some argue that",
+                  "some people argue that"
+                ]
+              ],
+              "answer": "Some argue that university should be free for everyone.",
+              "explanation": "'Some argue that' presents a view neutrally, without saying whether you agree."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Report this advice using 'suggest' + -ing: Experts say, 'Schools should start later.'",
+              "mustUse": [
+                [
+                  "suggest starting",
+                  "suggests starting",
+                  "suggested starting",
+                  "suggest beginning",
+                  "suggests beginning",
+                  "suggested beginning"
+                ]
+              ],
+              "answer": "Experts suggest starting the school day later.",
+              "explanation": "Suggest + -ing reports advice concisely. 'Suggest to start' is not possible."
+            }
+          ]
+        },
+        {
+          "id": "grx-s2-reporting-2",
+          "title": "Reporting views in Task 2",
+          "instructions": "Choose the best option, type the answer, correct the error, or report the views in one sentence.",
+          "items": [
+            {
+              "prompt": "Researchers recommend that the government ______ more in early childhood education.",
+              "options": [
+                "invest",
+                "to invest",
+                "investing",
+                "invested"
+              ],
+              "answer": "invest",
+              "explanation": "After 'recommend / suggest that', formal English uses the base form (or 'should invest'). A to-infinitive or -ing form cannot follow the subject of a that-clause, and the past tense does not fit advice."
+            },
+            {
+              "prompt": "Choose the verb meaning 'continued to state firmly': Despite strong opposition, the minister ______ that the new tax was necessary.",
+              "options": [
+                "maintained",
+                "admitted",
+                "acknowledged",
+                "doubted"
+              ],
+              "answer": "maintained",
+              "explanation": "'Maintain' means to keep saying something firmly, often when others disagree."
+            },
+            {
+              "prompt": "In a 2015 interview, the minister ______ that unemployment had fallen.",
+              "options": [
+                "claimed",
+                "claims",
+                "has claimed",
+                "is claiming"
+              ],
+              "answer": "claimed",
+              "explanation": "A specific past statement (in 2015) needs the past simple reporting verb."
+            },
+            {
+              "prompt": "The company denied ______ the river.",
+              "options": [
+                "polluting",
+                "to pollute",
+                "pollute",
+                "that polluting"
+              ],
+              "answer": "polluting",
+              "explanation": "'Deny' is followed by -ing (or 'having + past participle'), or by a that-clause with a subject."
+            },
+            {
+              "prompt": "Type the verb form used in formal writing (1 word, or 2 words with 'should'): The committee recommended that every school ______ (provide) free breakfasts.",
+              "answer": "provide",
+              "accept": [
+                "provide",
+                "should provide"
+              ],
+              "explanation": "After 'recommend / suggest / insist that', formal English uses the base form or 'should' + base form."
+            },
+            {
+              "prompt": "Type ONE preposition: Many people criticise the government ______ its slow response to the floods.",
+              "answer": "for",
+              "accept": [
+                "for"
+              ],
+              "explanation": "Criticise / blame / praise somebody for something."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected word only (replace 'to replace'): Experts suggest to replace coal with renewable energy.",
+              "answer": "replacing",
+              "accept": [
+                "replacing"
+              ],
+              "explanation": "'Suggest' + -ing: 'Experts suggest replacing coal…'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words only (replace 'explains us'): The article explains us how vaccines work.",
+              "answer": "explains",
+              "accept": [
+                "explains",
+                "explains to us"
+              ],
+              "explanation": "'Explain' cannot be followed directly by a person: use 'explain to us' or leave the person out."
+            },
+            {
+              "prompt": "Reading: 'Some economists have argued that automation will create more jobs than it destroys; the evidence, however, remains mixed.' What is the writer's attitude?",
+              "options": [
+                "The writer reports the view and is cautious about it.",
+                "The writer fully agrees with the economists.",
+                "The writer believes automation destroys more jobs than it creates."
+              ],
+              "answer": "The writer reports the view and is cautious about it.",
+              "explanation": "'Have argued' reports the view, and 'however, remains mixed' shows caution. The writer neither fully agrees nor states the opposite."
+            },
+            {
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "The government was criticised for failing to act.",
+                "The government was criticised to fail to act.",
+                "The government was criticised about failing to act."
+              ],
+              "answer": "The government was criticised for failing to act.",
+              "explanation": "Criticise somebody for + -ing; the passive keeps the same preposition."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Report both views in ONE sentence using 'argue' and 'maintain'. View A: Zoos protect endangered species. View B: Zoos are cruel.",
+              "mustUse": [
+                [
+                  "argue",
+                  "argues"
+                ],
+                [
+                  "maintain",
+                  "maintains"
+                ]
+              ],
+              "answer": "Some argue that zoos protect endangered species, while others maintain that they are cruel.",
+              "explanation": "Two different reporting verbs and a contrast word ('while' or 'whereas') present both views in one balanced sentence."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite as ONE sentence that concedes the first point with 'acknowledge(d) that' and then answers it: Electric cars are expensive. But they save money in the long run.",
+              "mustUse": [
+                [
+                  "acknowledge that",
+                  "acknowledged that",
+                  "acknowledges that"
+                ],
+                [
+                  "but",
+                  "however",
+                  "although",
+                  "while",
+                  "whilst",
+                  "yet",
+                  "nevertheless"
+                ]
+              ],
+              "answer": "It must be acknowledged that electric cars are expensive, but they save money in the long run.",
+              "explanation": "'Acknowledge that' concedes a point against your view before you answer it, which makes your argument more balanced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-s2-impersonal-passive",
+      "stage": 2,
+      "category": "verbs",
+      "title": "Impersonal 'it' and passive reporting structures",
+      "summary": "Use structures such as 'It is widely believed that…', 'X is thought to be…' and 'There is evidence that…' to present ideas objectively, and know when they sound natural and when they sound stiff.",
+      "sections": [
+        {
+          "heading": "What it is and why it matters for IELTS",
+          "text": "An impersonal structure presents an idea without saying exactly who holds it: 'It is widely believed that…' instead of 'People believe that…'. The idea becomes the focus, and the claim sounds more objective and often more cautious. These structures are a standard feature of academic English and show control of the passive, which supports Grammatical Range and Accuracy.",
+          "bullets": [
+            "Task 2: introduce a general view ('It is often argued that…'), give background ('Obesity is known to increase the risk of diabetes'), or hedge ('It could be argued that…').",
+            "Task 1: rarely needed, apart from phrases such as 'It is clear that…' in the overview.",
+            "Reading: very common in academic texts. 'X is said to…' or 'X is thought to have…' reports a belief, not a proven fact, which matters in True / False / Not Given questions."
+          ]
+        },
+        {
+          "heading": "Form",
+          "bullets": [
+            "It + passive reporting verb + that-clause: It is believed / thought / argued / claimed / estimated / expected / known that… Add an adverb for precision: 'It is widely accepted that…', 'It is often argued that…'.",
+            "Subject + passive reporting verb + to-infinitive: 'Air pollution is thought to cause…', 'The population is expected to rise…'.",
+            "For an earlier time, use 'to have + past participle': 'The bridge is believed to have been built in the 12th century.' For something in progress, use 'to be + -ing': 'Unemployment is said to be rising.'",
+            "There + be + noun + that-clause: There is evidence / little doubt / growing concern / a consensus that… ('evidence' is uncountable: no 'an').",
+            "It + be + adjective + that-clause: It is clear / likely / essential / vital that… After 'essential', 'vital' and 'important', formal English can use the base form ('that every child have access') or 'should'; British English also uses the ordinary present ('has').",
+            "It + be + adjective + to-infinitive: 'It is difficult to predict…', 'It is worth noting that…' ('worth' is followed by -ing).",
+            "With a modal: It could be argued / It can be seen / It should be noted that…",
+            "English sentences need a subject: never start with 'Is believed that…'."
+          ]
+        },
+        {
+          "heading": "Use: natural or stiff?",
+          "text": "These structures sound natural when the source of a view is general, unknown or unimportant, when you report estimates and expectations, and when you want to hedge. They sound stiff when they are overused (three 'It is…' sentences in a row), when they hide your own opinion in an opinion essay, or when they add 'by + person' to a sentence that would be clearer in the active.",
+          "bullets": [
+            "Natural: 'It is widely accepted that regular exercise reduces the risk of heart disease.'",
+            "Natural: 'The new hospital is expected to open within five years.'",
+            "Natural hedge: 'It could be argued that free public transport would benefit low-income families most.'",
+            "Stiff: 'It is believed by me that schools should teach cooking.' Better: 'I believe that schools should teach cooking.' In an opinion essay, 'I' is acceptable.",
+            "Stiff: 'It is believed by many people that…' Better: 'Many people believe that…' or 'It is widely believed that…'.",
+            "Vary the forms: one 'It is…' sentence, one 'X is thought to…' sentence and one 'There is evidence that…' sentence read better than three of the same."
+          ]
+        },
+        {
+          "heading": "Band ladder: fast food and obesity",
+          "examples": [
+            {
+              "label": "Band 6",
+              "text": "People think that fast food is the main cause of obesity.",
+              "note": "A vague subject ('people') and a basic verb ('think')."
+            },
+            {
+              "label": "Band 7",
+              "text": "It is widely believed that fast food is the main cause of obesity.",
+              "note": "An impersonal 'it' structure with an adverb ('widely') makes the view general and objective."
+            },
+            {
+              "label": "Band 8",
+              "text": "Fast food is widely thought to be a major contributor to obesity, although there is evidence that physical inactivity plays an equally important role.",
+              "note": "Subject + passive + to-infinitive, a hedged noun phrase ('a major contributor') and 'there is evidence that' to introduce the counterpoint."
+            },
+            {
+              "label": "Band 9",
+              "text": "Fast food is often held to be the principal cause of obesity; however, there is growing evidence that sedentary lifestyles are at least as significant.",
+              "note": "A less common reporting verb ('is held to be'), a precise comparison ('at least as significant') and a well-controlled contrast."
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes",
+          "examples": [
+            {
+              "label": "✗",
+              "text": "People are believed that cars cause most urban pollution.",
+              "note": "Use 'It is believed that…' or 'Cars are believed to…'. A person-subject with 'are believed that' is not possible."
+            },
+            {
+              "label": "✓",
+              "text": "It is believed that cars cause most urban pollution."
+            },
+            {
+              "label": "✗",
+              "text": "The Romans are thought to build the first roads in the region.",
+              "note": "For an earlier time, use 'to have + past participle'."
+            },
+            {
+              "label": "✓",
+              "text": "The Romans are thought to have built the first roads in the region."
+            },
+            {
+              "label": "✗",
+              "text": "Is widely believed that technology has improved education.",
+              "note": "English needs a subject, so add 'It'. Uzbek can leave the subject out in this kind of sentence, which causes the error."
+            },
+            {
+              "label": "✓",
+              "text": "It is widely believed that technology has improved education."
+            },
+            {
+              "label": "✗",
+              "text": "There is an evidence that green spaces improve mental health.",
+              "note": "'Evidence' is uncountable: no 'an' and no plural 's'. Say 'evidence', 'some evidence' or 'a piece of evidence'."
+            },
+            {
+              "label": "✓",
+              "text": "There is evidence that green spaces improve mental health."
+            },
+            {
+              "label": "✗",
+              "text": "It is expected the population to rise by 10%.",
+              "note": "Use either 'It is expected that the population will rise' or 'The population is expected to rise'."
+            },
+            {
+              "label": "✓",
+              "text": "The population is expected to rise by 10%."
+            }
+          ]
+        },
+        {
+          "heading": "Checklist for your own writing",
+          "bullets": [
+            "'It' + passive + that-clause, OR subject + passive + to-infinitive: do not mix the two.",
+            "Earlier time: 'is thought to have + past participle'.",
+            "'There is evidence that…', never 'an evidence'.",
+            "Every sentence has a subject: 'It is believed…', not 'Is believed…'.",
+            "Use impersonal structures for general views and hedging, but say 'I believe' when the question asks for your opinion."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "grx-s2-impersonal-passive-1",
+          "title": "Impersonal structures: forms",
+          "instructions": "Choose the correct option, type the missing word(s), correct the error, or rewrite the sentence as instructed.",
+          "items": [
+            {
+              "prompt": "It ______ that the new airport will create thousands of jobs.",
+              "options": [
+                "is estimated",
+                "estimates",
+                "is estimating",
+                "estimated"
+              ],
+              "answer": "is estimated",
+              "explanation": "Impersonal 'it' + passive reporting verb: 'It is estimated that…'. 'It' cannot do the estimating."
+            },
+            {
+              "prompt": "The population of the city ______ to double by 2050.",
+              "options": [
+                "is expected",
+                "expects",
+                "is expecting",
+                "expected"
+              ],
+              "answer": "is expected",
+              "explanation": "Subject + passive reporting verb + to-infinitive: 'The population is expected to double'."
+            },
+            {
+              "prompt": "______ widely accepted that sleep is essential for learning.",
+              "options": [
+                "It is",
+                "Is",
+                "There is",
+                "They are"
+              ],
+              "answer": "It is",
+              "explanation": "The impersonal pattern needs 'It' as the subject: 'It is widely accepted that…'."
+            },
+            {
+              "prompt": "Type ONE noun meaning 'proof': There is growing ______ that air pollution affects brain development.",
+              "answer": "evidence",
+              "accept": [
+                "evidence"
+              ],
+              "explanation": "'There is (growing / some / little) evidence that…' is a key academic structure. 'Evidence' is uncountable."
+            },
+            {
+              "prompt": "Type the missing words (2 words, from 'reduce'): Regular exercise is known ______ the risk of heart disease.",
+              "answer": "to reduce",
+              "accept": [
+                "to reduce"
+              ],
+              "explanation": "Subject + is known / thought / believed + to-infinitive."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected first two words only: Is widely believed that technology has improved education.",
+              "answer": "It is",
+              "accept": [
+                "It is"
+              ],
+              "explanation": "An English sentence needs a subject; in impersonal structures it is 'It'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words only (replace 'There is an evidence'): There is an evidence that green spaces improve mental health.",
+              "answer": "There is evidence",
+              "accept": [
+                "There is evidence",
+                "There is some evidence"
+              ],
+              "explanation": "'Evidence' is uncountable, so it cannot take 'an'."
+            },
+            {
+              "prompt": "The bridge is thought ______ in the 12th century.",
+              "options": [
+                "to have been built",
+                "to be built",
+                "to build",
+                "having been built"
+              ],
+              "answer": "to have been built",
+              "explanation": "An earlier event needs 'to have + past participle', and the bridge was built (passive): 'to have been built'."
+            },
+            {
+              "prompt": "Which sentence sounds the most natural in an opinion essay?",
+              "options": [
+                "It is believed by me that schools should teach cooking.",
+                "I believe that schools should teach cooking.",
+                "It is me who is believing that schools should teach cooking."
+              ],
+              "answer": "I believe that schools should teach cooking.",
+              "explanation": "Use 'I believe' for your own opinion. The impersonal passive with 'by me' is stiff and unnatural."
+            },
+            {
+              "prompt": "Reading: 'The plant is said to have medicinal properties.' What does this mean?",
+              "options": [
+                "People claim it has medicinal properties, but this is not necessarily proven.",
+                "Scientists have proved that it has medicinal properties.",
+                "The plant had medicinal properties in the past."
+              ],
+              "answer": "People claim it has medicinal properties, but this is not necessarily proven.",
+              "explanation": "'Is said to' reports what people say. It does not present the idea as a proven fact."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'It is widely believed that…': Many people think that money cannot buy happiness.",
+              "mustUse": [
+                [
+                  "it is widely believed that"
+                ]
+              ],
+              "answer": "It is widely believed that money cannot buy happiness.",
+              "explanation": "The impersonal structure removes the vague subject 'many people' and keeps the focus on the idea."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite starting with 'The disease…': It is thought that the disease spreads through contaminated water.",
+              "mustUse": [
+                [
+                  "the disease is thought to spread"
+                ]
+              ],
+              "answer": "The disease is thought to spread through contaminated water.",
+              "explanation": "'It is thought that X does' becomes 'X is thought to do': the subject of the that-clause becomes the subject of the sentence."
+            }
+          ]
+        },
+        {
+          "id": "grx-s2-impersonal-passive-2",
+          "title": "Impersonal structures in academic writing",
+          "instructions": "Choose the best option, type the missing words, correct the error, or rewrite the sentence using the structure given.",
+          "items": [
+            {
+              "prompt": "The fire ______ by an electrical fault.",
+              "options": [
+                "is believed to have been caused",
+                "is believed to be caused",
+                "believes to have been caused",
+                "is believed causing"
+              ],
+              "answer": "is believed to have been caused",
+              "explanation": "A past event that is believed now: is believed + to have been + past participle (passive, earlier time)."
+            },
+            {
+              "prompt": "It is essential that every child ______ access to clean water.",
+              "options": [
+                "have",
+                "having",
+                "to have",
+                "had"
+              ],
+              "answer": "have",
+              "explanation": "After 'It is essential that', formal English can use the base form 'have'. 'Should have' and, in British English, 'has' are also correct."
+            },
+            {
+              "prompt": "Unemployment ______ to be rising in rural areas.",
+              "options": [
+                "is reported",
+                "reports",
+                "is reporting",
+                "has reported"
+              ],
+              "answer": "is reported",
+              "explanation": "Subject + is reported / said / thought + to be + -ing describes something believed to be happening now."
+            },
+            {
+              "prompt": "Type the missing words (3 words, from 'open') for an earlier time: The first schools in the region are thought ______ in the 1920s.",
+              "answer": "to have opened",
+              "accept": [
+                "to have opened",
+                "to have been opened"
+              ],
+              "explanation": "'Are thought to have + past participle' refers to an earlier time than the thinking."
+            },
+            {
+              "prompt": "Type ONE noun meaning 'uncertainty': There is little ______ that climate change is affecting crop yields.",
+              "answer": "doubt",
+              "accept": [
+                "doubt"
+              ],
+              "explanation": "'There is little doubt that…' is a strong but still formal way to introduce a widely accepted claim."
+            },
+            {
+              "prompt": "Type the missing words (2 words, using 'could'): It ______ argued that free public transport would reduce congestion.",
+              "answer": "could be",
+              "accept": [
+                "could be"
+              ],
+              "explanation": "'It could be argued that…' introduces a possible argument tentatively; it is a useful hedge in Task 2."
+            },
+            {
+              "prompt": "Find and correct the error. Type the corrected words only (replace 'rising'): The population is expected rising by 10% over the next decade.",
+              "answer": "to rise",
+              "accept": [
+                "to rise",
+                "to increase",
+                "to grow"
+              ],
+              "explanation": "'Be expected' is followed by a to-infinitive: 'is expected to rise'."
+            },
+            {
+              "prompt": "Find and correct the error. Type the words that should replace 'People are believed': People are believed that robots will replace many jobs.",
+              "answer": "It is believed",
+              "accept": [
+                "It is believed",
+                "It is widely believed"
+              ],
+              "explanation": "Use 'It is believed that…' (or 'Robots are believed to…'). 'People are believed that' is not possible."
+            },
+            {
+              "prompt": "Which sentence is a good impersonal opening for a Task 2 essay?",
+              "options": [
+                "It is often argued that university education should be free for all students.",
+                "It is often argued by everybody that university should be free.",
+                "Is often argued that university education should be free.",
+                "It often argues that university education should be free."
+              ],
+              "answer": "It is often argued that university education should be free for all students.",
+              "explanation": "'It is often argued that…' is correct and natural. 'By everybody' is stiff and over-general, the third has no subject, and the fourth is active."
+            },
+            {
+              "prompt": "Which sentence means the same as 'It is said that the company is planning to close the factory'?",
+              "options": [
+                "The company is said to be planning to close the factory.",
+                "The company is said to plan closing the factory.",
+                "The company says to be planning to close the factory."
+              ],
+              "answer": "The company is said to be planning to close the factory.",
+              "explanation": "An action in progress (is planning) becomes 'to be + -ing' after 'is said'."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'is thought to have + past participle': It is thought that the drought caused the decline of the ancient city.",
+              "mustUse": [
+                [
+                  "the drought is thought to have caused"
+                ]
+              ],
+              "answer": "The drought is thought to have caused the decline of the ancient city.",
+              "explanation": "The past verb 'caused' becomes 'to have caused' because it happened before the present belief."
+            },
+            {
+              "kind": "rewrite",
+              "prompt": "Rewrite using 'There is … evidence that…': Some studies show that bilingual children are better at switching between tasks.",
+              "mustUse": [
+                [
+                  "there is evidence that",
+                  "there is some evidence that",
+                  "there is growing evidence that",
+                  "there is strong evidence that",
+                  "there is increasing evidence that",
+                  "there is considerable evidence that"
+                ]
+              ],
+              "answer": "There is some evidence that bilingual children are better at switching between tasks.",
+              "explanation": "'There is (some) evidence that…' reports research findings objectively without naming a source."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
