@@ -3,8 +3,9 @@ import 'package:material_ui/material_ui.dart';
 import '../data/cefr_levels.dart';
 import '../models/content.dart';
 
-/// CEFR level badge (A1–C2), coloured like a learner's dictionary. Levels
-/// from a CEFR word list are filled; derived or estimated ones are outlined.
+/// CEFR level badge (A1–C2): always filled with the level's own colour.
+/// Where the level comes from (word list, derived or estimate) is told in
+/// the tooltip.
 class LevelBadge extends StatelessWidget {
   const LevelBadge(this.level, {super.key, this.estimated = false, this.tooltip});
 
@@ -21,8 +22,9 @@ class LevelBadge extends StatelessWidget {
   final String? tooltip;
 
   static Color colorOf(String level) => switch (level) {
-        'A1' || 'A2' => const Color(0xFF3B8C3F),
-        'B1' => const Color(0xFF2F8F5B),
+        'A1' => const Color(0xFF2E7D32),
+        'A2' => const Color(0xFF689F38),
+        'B1' => const Color(0xFF00897B),
         'B2' => const Color(0xFF2F6FB0),
         'C1' => const Color(0xFF8E3FB0),
         _ => const Color(0xFFB0307A),
@@ -37,14 +39,14 @@ class LevelBadge extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
         decoration: BoxDecoration(
-          color: estimated ? Colors.transparent : color,
+          color: color,
           border: Border.all(color: color, width: 1.2),
           borderRadius: BorderRadius.circular(5),
         ),
         child: Text(
           level,
-          style: TextStyle(
-            color: estimated ? color : Colors.white,
+          style: const TextStyle(
+            color: Colors.white,
             fontSize: 11,
             fontWeight: FontWeight.w800,
             height: 1.2,
@@ -87,24 +89,29 @@ class WordLevelBadge extends StatelessWidget {
   }
 }
 
-/// A short key to the badges.
+/// A short key to the badge colours.
 class LevelLegend extends StatelessWidget {
   const LevelLegend({super.key});
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final style = theme.textTheme.bodySmall
-        ?.copyWith(color: theme.colorScheme.onSurfaceVariant);
-    return Wrap(
-      spacing: 8,
-      runSpacing: 6,
-      crossAxisAlignment: WrapCrossAlignment.center,
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const LevelBadge('B2'),
-        Text('level from the CEFR-J / Octanove word lists', style: style),
-        const LevelBadge('B2', estimated: true),
-        Text('a phrase\'s hardest word, or an estimate', style: style),
+        Wrap(
+          spacing: 6,
+          runSpacing: 6,
+          children: [for (final l in CefrLevels.order) LevelBadge(l)],
+        ),
+        const SizedBox(height: 6),
+        Text(
+          'Levels come from the CEFR-J and Octanove word lists; a phrase '
+          'takes the level of its hardest word. Press and hold a badge to '
+          'see its source.',
+          style: theme.textTheme.bodySmall
+              ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+        ),
       ],
     );
   }
