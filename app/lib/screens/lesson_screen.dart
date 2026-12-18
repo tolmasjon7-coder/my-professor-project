@@ -558,29 +558,29 @@ class _Takeaways extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final (accent, soft) = Accents.lilac;
     return Padding(
       padding: const EdgeInsets.only(top: 24),
       child: AppCard(
-        color: AppColors.ink,
+        color: soft,
         padding: const EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Row(
               children: [
-                const IconBubble(
+                IconBubble(
                   icon: Icons.key_rounded,
                   color: Colors.white,
-                  background: AppColors.accent,
+                  background: accent,
                   size: 38,
                 ),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Text(
                     'Key takeaways',
-                    style: theme.textTheme.titleLarge?.copyWith(
-                      color: Colors.white,
-                    ),
+                    style: theme.textTheme.titleLarge
+                        ?.copyWith(color: AppColors.ink),
                   ),
                 ),
               ],
@@ -592,10 +592,18 @@ class _Takeaways extends StatelessWidget {
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      '${i + 1}.',
-                      style: theme.textTheme.titleSmall?.copyWith(
-                        color: AppColors.accent,
+                    Container(
+                      width: 24,
+                      height: 24,
+                      alignment: Alignment.center,
+                      decoration:
+                          BoxDecoration(color: accent, shape: BoxShape.circle),
+                      child: Text(
+                        '${i + 1}',
+                        style: theme.textTheme.labelMedium?.copyWith(
+                          color: Colors.white,
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                     ),
                     const SizedBox(width: 10),
@@ -603,7 +611,7 @@ class _Takeaways extends StatelessWidget {
                       child: Text(
                         items[i],
                         style: theme.textTheme.bodyMedium?.copyWith(
-                          color: Colors.white.withValues(alpha: 0.9),
+                          color: AppColors.ink,
                           height: 1.45,
                         ),
                       ),
