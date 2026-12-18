@@ -159,8 +159,13 @@ class _LessonScreenState extends State<LessonScreen> {
                       ),
                     ),
                     for (var n = 0; n < lesson.sections.length; n++)
-                      _SectionStep(number: n + 1, section: lesson.sections[n]),
-                    if (takeaways.isNotEmpty) _Takeaways(items: takeaways),
+                      _SectionStep(
+                        number: n + 1,
+                        section: lesson.sections[n],
+                        words: lesson.highlight,
+                      ),
+                    if (takeaways.isNotEmpty)
+                      _Takeaways(items: takeaways, words: lesson.highlight),
                     if (related.isNotEmpty) ...[
                       const SectionTitle(
                         'Practise now',
@@ -323,10 +328,15 @@ class _Hero extends StatelessWidget {
 }
 
 class _SectionStep extends StatelessWidget {
-  const _SectionStep({required this.number, required this.section});
+  const _SectionStep({
+    required this.number,
+    required this.section,
+    this.words = const {},
+  });
 
   final int number;
   final LessonSection section;
+  final Set<String> words;
 
   @override
   Widget build(BuildContext context) {
@@ -375,8 +385,9 @@ class _SectionStep extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   if (section.text != null)
-                    SelectableText(
+                    EmphasisText(
                       section.text!,
+                      selectable: true,
                       style: theme.textTheme.bodyLarge?.copyWith(height: 1.6),
                     ),
                   if (section.bullets.isNotEmpty) ...[
@@ -384,13 +395,15 @@ class _SectionStep extends StatelessWidget {
                     Bullets(
                       section.bullets,
                       icon: Icons.arrow_right_alt_rounded,
+                      words: words,
                     ),
                   ],
                 ],
               ),
             ),
           ],
-          for (final e in section.examples) _ExampleCard(example: e),
+          for (final e in section.examples)
+            _ExampleCard(example: e, words: words),
         ],
       ),
     );
@@ -439,9 +452,10 @@ _ExampleStyle _styleFor(String? label) {
 }
 
 class _ExampleCard extends StatelessWidget {
-  const _ExampleCard({required this.example});
+  const _ExampleCard({required this.example, this.words = const {}});
 
   final LessonExample example;
+  final Set<String> words;
 
   @override
   Widget build(BuildContext context) {
@@ -499,8 +513,10 @@ class _ExampleCard extends StatelessWidget {
                       ),
                       const SizedBox(height: 8),
                     ],
-                    SelectableText(
+                    EmphasisText(
                       example.text,
+                      selectable: true,
+                      words: words,
                       style: theme.textTheme.bodyLarge?.copyWith(
                         fontStyle: FontStyle.italic,
                         height: 1.5,
@@ -521,7 +537,7 @@ class _ExampleCard extends StatelessWidget {
                           ),
                           const SizedBox(width: 8),
                           Expanded(
-                            child: Text(
+                            child: EmphasisText(
                               example.note!,
                               style: theme.textTheme.bodyMedium?.copyWith(
                                 color: AppColors.accentInk,
@@ -551,9 +567,10 @@ class _ExampleCard extends StatelessWidget {
 }
 
 class _Takeaways extends StatelessWidget {
-  const _Takeaways({required this.items});
+  const _Takeaways({required this.items, this.words = const {}});
 
   final List<String> items;
+  final Set<String> words;
 
   @override
   Widget build(BuildContext context) {
@@ -608,8 +625,11 @@ class _Takeaways extends StatelessWidget {
                     ),
                     const SizedBox(width: 10),
                     Expanded(
-                      child: Text(
+                      child: EmphasisText(
                         items[i],
+                        words: words,
+                        label: true,
+                        inExamples: false,
                         style: theme.textTheme.bodyMedium?.copyWith(
                           color: AppColors.ink,
                           height: 1.45,

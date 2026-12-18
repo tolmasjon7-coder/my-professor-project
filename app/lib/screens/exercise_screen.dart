@@ -155,8 +155,8 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     final progress = total == 0
         ? 0.0
         : _finished
-            ? 1.0
-            : (_index + (_answered ? 1 : 0)) / total;
+        ? 1.0
+        : (_index + (_answered ? 1 : 0)) / total;
     return Padding(
       padding: const EdgeInsets.fromLTRB(8, 8, 12, 4),
       child: Row(
@@ -196,38 +196,50 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
         Row(
           children: [
             Flexible(
-              child: Text(widget.title,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: theme.textTheme.labelLarge
-                      ?.copyWith(color: AppColors.accent)),
+              child: Text(
+                widget.title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: theme.textTheme.labelLarge?.copyWith(
+                  color: AppColors.accent,
+                ),
+              ),
             ),
             const SizedBox(width: 8),
-            Text('${_index + 1} / ${widget.items.length}',
-                style: theme.textTheme.labelLarge?.copyWith(
-                    color: theme.colorScheme.onSurfaceVariant)),
+            Text(
+              '${_index + 1} / ${widget.items.length}',
+              style: theme.textTheme.labelLarge?.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
           ],
         ),
         const SizedBox(height: 10),
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const IconBubble(
-                icon: Icons.lightbulb_outline_rounded, size: 34),
+            const IconBubble(icon: Icons.lightbulb_outline_rounded, size: 34),
             const SizedBox(width: 10),
             Expanded(
-              child: Text(widget.instructions,
-                  style: theme.textTheme.bodyMedium?.copyWith(
-                      color: theme.colorScheme.onSurfaceVariant)),
+              child: Text(
+                widget.instructions,
+                style: theme.textTheme.bodyMedium?.copyWith(
+                  color: theme.colorScheme.onSurfaceVariant,
+                ),
+              ),
             ),
           ],
         ),
         const SizedBox(height: 14),
         AppCard(
           padding: const EdgeInsets.all(22),
-          child: Text(item.prompt,
-              style: theme.textTheme.titleLarge
-                  ?.copyWith(height: 1.45, fontWeight: FontWeight.w600)),
+          child: Text(
+            item.prompt,
+            style: theme.textTheme.titleLarge?.copyWith(
+              height: 1.45,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
         ),
         const SizedBox(height: 12),
         if (item.isChoice)
@@ -240,10 +252,10 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                 state: !_answered
                     ? _OptionState.idle
                     : item.isCorrect(item.options[i])
-                        ? _OptionState.correct
-                        : item.options[i] == _given
-                            ? _OptionState.wrong
-                            : _OptionState.disabled,
+                    ? _OptionState.correct
+                    : item.options[i] == _given
+                    ? _OptionState.wrong
+                    : _OptionState.disabled,
                 onTap: () => _submit(item.options[i]),
               ),
             )
@@ -269,11 +281,13 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
               filled: true,
               fillColor: _answered
                   ? (item.isCorrect(_given)
-                      ? AppColors.successSoft
-                      : AppColors.errorSoft)
+                        ? AppColors.successSoft
+                        : AppColors.errorSoft)
                   : theme.colorScheme.surface,
-              contentPadding:
-                  const EdgeInsets.symmetric(horizontal: 18, vertical: 18),
+              contentPadding: const EdgeInsets.symmetric(
+                horizontal: 18,
+                vertical: 18,
+              ),
             ),
             onSubmitted: item.isRewrite ? null : _submit,
           ),
@@ -310,8 +324,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       duration: const Duration(milliseconds: 280),
       switchInCurve: Curves.easeOutCubic,
       transitionBuilder: (child, a) => SlideTransition(
-        position: Tween(begin: const Offset(0, 1), end: Offset.zero)
-            .animate(a),
+        position: Tween(begin: const Offset(0, 1), end: Offset.zero).animate(a),
         child: child,
       ),
       child: !_answered
@@ -322,8 +335,9 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
               constraints: BoxConstraints(maxHeight: maxHeight),
               decoration: BoxDecoration(
                 color: soft,
-                borderRadius:
-                    const BorderRadius.vertical(top: Radius.circular(28)),
+                borderRadius: const BorderRadius.vertical(
+                  top: Radius.circular(28),
+                ),
                 boxShadow: softShadow(context, strength: 1.4),
               ),
               child: Align(
@@ -348,76 +362,93 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                                       width: 34,
                                       height: 34,
                                       decoration: BoxDecoration(
-                                          color: color,
-                                          shape: BoxShape.circle),
+                                        color: color,
+                                        shape: BoxShape.circle,
+                                      ),
                                       child: Icon(
-                                          correct
-                                              ? Icons.check_rounded
-                                              : Icons.close_rounded,
-                                          color: Colors.white,
-                                          size: 20),
+                                        correct
+                                            ? Icons.check_rounded
+                                            : Icons.close_rounded,
+                                        color: Colors.white,
+                                        size: 20,
+                                      ),
                                     ),
                                     const SizedBox(width: 10),
                                     Expanded(
                                       child: Text(
                                         item.isRewrite
                                             ? (correct
-                                                ? 'Great rewrite!'
-                                                : 'Almost there')
+                                                  ? 'Great rewrite!'
+                                                  : 'Almost there')
                                             : correct
-                                                ? 'Correct!'
-                                                : 'Not quite',
+                                            ? 'Correct!'
+                                            : 'Not quite',
                                         style: theme.textTheme.titleLarge
                                             ?.copyWith(
-                                                color: color,
-                                                fontWeight: FontWeight.w800),
+                                              color: color,
+                                              fontWeight: FontWeight.w800,
+                                            ),
                                       ),
                                     ),
-                                    if (correct)
-                                      XpBadge(widget.xpPerCorrect),
+                                    if (correct) XpBadge(widget.xpPerCorrect),
                                   ],
                                 ),
                                 if (item.isRewrite) ...[
                                   const SizedBox(height: 10),
                                   _RewriteCheck(
-                                      item: item, given: _given ?? ''),
+                                    item: item,
+                                    given: _given ?? '',
+                                  ),
                                   const SizedBox(height: 10),
-                                  Text('Model answer:',
-                                      style: theme.textTheme.labelLarge
-                                          ?.copyWith(color: color)),
-                                  Text(item.answer,
-                                      style: theme.textTheme.titleMedium
-                                          ?.copyWith(
-                                              fontWeight: FontWeight.w700)),
+                                  Text(
+                                    'Model answer:',
+                                    style: theme.textTheme.labelLarge?.copyWith(
+                                      color: color,
+                                    ),
+                                  ),
+                                  Text(
+                                    item.answer,
+                                    style: theme.textTheme.titleMedium
+                                        ?.copyWith(fontWeight: FontWeight.w700),
+                                  ),
                                 ] else if (!correct) ...[
                                   const SizedBox(height: 10),
-                                  Text('Correct answer:',
-                                      style: theme.textTheme.labelLarge
-                                          ?.copyWith(color: color)),
-                                  Text(item.answer,
-                                      style: theme.textTheme.titleMedium
-                                          ?.copyWith(
-                                              fontWeight: FontWeight.w700)),
+                                  Text(
+                                    'Correct answer:',
+                                    style: theme.textTheme.labelLarge?.copyWith(
+                                      color: color,
+                                    ),
+                                  ),
+                                  Text(
+                                    item.answer,
+                                    style: theme.textTheme.titleMedium
+                                        ?.copyWith(fontWeight: FontWeight.w700),
+                                  ),
                                 ],
                                 if (!_coveredByCards(item, compare)) ...[
                                   const SizedBox(height: 8),
-                                  Text(item.explanation,
-                                      style: theme.textTheme.bodyMedium
-                                          ?.copyWith(height: 1.45)),
+                                  EmphasisText(
+                                    item.explanation,
+                                    style: theme.textTheme.bodyMedium?.copyWith(
+                                      height: 1.45,
+                                    ),
+                                  ),
                                 ],
                                 if (compare.isNotEmpty) ...[
                                   const SizedBox(height: 14),
-                                  Text('Compare the options',
-                                      style: theme.textTheme.titleSmall
-                                          ?.copyWith(
-                                              fontWeight: FontWeight.w800)),
+                                  Text(
+                                    'Compare the options',
+                                    style: theme.textTheme.titleSmall?.copyWith(
+                                      fontWeight: FontWeight.w800,
+                                    ),
+                                  ),
                                   const SizedBox(height: 2),
                                   Text(
-                                      'What each word means and when to use it',
-                                      style: theme.textTheme.bodySmall
-                                          ?.copyWith(
-                                              color: theme.colorScheme
-                                                  .onSurfaceVariant)),
+                                    'What each word means and when to use it',
+                                    style: theme.textTheme.bodySmall?.copyWith(
+                                      color: theme.colorScheme.onSurfaceVariant,
+                                    ),
+                                  ),
                                   const SizedBox(height: 8),
                                   for (final e in compare)
                                     _OptionCard(
@@ -452,7 +483,9 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   /// Dictionary entries for the options of [item], answer first. Empty when
   /// fewer than two options are dictionary words (e.g. sentence options).
   List<({String option, Word word})> _optionWords(
-      BuildContext context, ExerciseItem item) {
+    BuildContext context,
+    ExerciseItem item,
+  ) {
     if (item.options.length < 2) return const [];
     final content = AppScope.of(context).content;
     final found = [
@@ -460,14 +493,19 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
         if (content.lookupWord(o) case final w?) (option: o, word: w),
     ];
     if (found.length < 2) return const [];
-    found.sort((a, b) => (item.isCorrect(a.option) ? 0 : 1)
-        .compareTo(item.isCorrect(b.option) ? 0 : 1));
+    found.sort(
+      (a, b) => (item.isCorrect(a.option) ? 0 : 1).compareTo(
+        item.isCorrect(b.option) ? 0 : 1,
+      ),
+    );
     return found;
   }
 
   /// True when the explanation only repeats what the answer's card shows.
   bool _coveredByCards(
-      ExerciseItem item, List<({String option, Word word})> cards) {
+    ExerciseItem item,
+    List<({String option, Word word})> cards,
+  ) {
     if (cards.isEmpty) return false;
     final answer = cards.first;
     return item.isCorrect(answer.option) &&
@@ -516,15 +554,19 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
           ],
         ),
         if (_wrong.isNotEmpty) ...[
-          SectionTitle('Review your mistakes',
-              subtitle: plural(_wrong.length, 'item')),
+          SectionTitle(
+            'Review your mistakes',
+            subtitle: plural(_wrong.length, 'item'),
+          ),
           for (final e in _wrong.entries)
             AppCard(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(widget.items[e.key].prompt,
-                      style: theme.textTheme.titleSmall?.copyWith(height: 1.4)),
+                  Text(
+                    widget.items[e.key].prompt,
+                    style: theme.textTheme.titleSmall?.copyWith(height: 1.4),
+                  ),
                   const SizedBox(height: 10),
                   _AnswerLine(
                     icon: Icons.close_rounded,
@@ -541,10 +583,13 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                     text: widget.items[e.key].answer,
                   ),
                   const SizedBox(height: 10),
-                  Text(widget.items[e.key].explanation,
-                      style: theme.textTheme.bodySmall?.copyWith(
-                          color: theme.colorScheme.onSurfaceVariant,
-                          height: 1.45)),
+                  EmphasisText(
+                    widget.items[e.key].explanation,
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: theme.colorScheme.onSurfaceVariant,
+                      height: 1.45,
+                    ),
+                  ),
                 ],
               ),
             ),
@@ -599,7 +644,8 @@ class _ThickProgress extends StatelessWidget {
             width: c.maxWidth * value.clamp(0, 1),
             decoration: BoxDecoration(
               gradient: const LinearGradient(
-                  colors: [Color(0xFFFF9A56), AppColors.accent]),
+                colors: [Color(0xFFFF9A56), AppColors.accent],
+              ),
               borderRadius: BorderRadius.circular(10),
             ),
           ),
@@ -625,12 +671,19 @@ class _ComboPill extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          const Icon(Icons.local_fire_department_rounded,
-              size: 18, color: AppColors.accent),
+          const Icon(
+            Icons.local_fire_department_rounded,
+            size: 18,
+            color: AppColors.accent,
+          ),
           const SizedBox(width: 2),
-          Text('$combo',
-              style: const TextStyle(
-                  fontWeight: FontWeight.w800, color: AppColors.accentInk)),
+          Text(
+            '$combo',
+            style: const TextStyle(
+              fontWeight: FontWeight.w800,
+              color: AppColors.accentInk,
+            ),
+          ),
         ],
       ),
     );
@@ -658,20 +711,30 @@ class _StatChip extends StatelessWidget {
       child: Row(
         children: [
           IconBubble(
-              icon: icon, color: accent.$1, background: accent.$2, size: 38),
+            icon: icon,
+            color: accent.$1,
+            background: accent.$2,
+            size: 38,
+          ),
           const SizedBox(width: 10),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(value,
-                    style: theme.textTheme.titleLarge
-                        ?.copyWith(fontWeight: FontWeight.w700)),
-                Text(label,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: theme.textTheme.bodySmall?.copyWith(
-                        color: theme.colorScheme.onSurfaceVariant)),
+                Text(
+                  value,
+                  style: theme.textTheme.titleLarge?.copyWith(
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+                Text(
+                  label,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: theme.textTheme.bodySmall?.copyWith(
+                    color: theme.colorScheme.onSurfaceVariant,
+                  ),
+                ),
               ],
             ),
           ),
@@ -745,36 +808,41 @@ class _OptionTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final (Color bg, Color border, Color badge, Color badgeText, IconData? icon) =
-        switch (state) {
+    final (
+      Color bg,
+      Color border,
+      Color badge,
+      Color badgeText,
+      IconData? icon,
+    ) = switch (state) {
       _OptionState.idle => (
-          scheme.surface,
-          scheme.outlineVariant,
-          AppColors.accentSoft,
-          AppColors.accentInk,
-          null
-        ),
+        scheme.surface,
+        scheme.outlineVariant,
+        AppColors.accentSoft,
+        AppColors.accentInk,
+        null,
+      ),
       _OptionState.correct => (
-          AppColors.successSoft,
-          AppColors.success,
-          AppColors.success,
-          Colors.white,
-          Icons.check_circle_rounded
-        ),
+        AppColors.successSoft,
+        AppColors.success,
+        AppColors.success,
+        Colors.white,
+        Icons.check_circle_rounded,
+      ),
       _OptionState.wrong => (
-          AppColors.errorSoft,
-          AppColors.error,
-          AppColors.error,
-          Colors.white,
-          Icons.cancel_rounded
-        ),
+        AppColors.errorSoft,
+        AppColors.error,
+        AppColors.error,
+        Colors.white,
+        Icons.cancel_rounded,
+      ),
       _OptionState.disabled => (
-          scheme.surface.withValues(alpha: 0.6),
-          scheme.outlineVariant,
-          scheme.surfaceContainerHighest,
-          scheme.onSurfaceVariant,
-          null
-        ),
+        scheme.surface.withValues(alpha: 0.6),
+        scheme.outlineVariant,
+        scheme.surfaceContainerHighest,
+        scheme.onSurfaceVariant,
+        null,
+      ),
     };
     final faded = state == _OptionState.disabled;
     return AnimatedContainer(
@@ -784,7 +852,9 @@ class _OptionTile extends StatelessWidget {
         color: bg,
         borderRadius: BorderRadius.circular(18),
         border: Border.all(
-            color: border, width: state == _OptionState.idle ? 1.2 : 2),
+          color: border,
+          width: state == _OptionState.idle ? 1.2 : 2,
+        ),
         boxShadow: state == _OptionState.idle
             ? softShadow(context, strength: 0.5)
             : null,
@@ -807,18 +877,23 @@ class _OptionTile extends StatelessWidget {
                     color: badge,
                     borderRadius: BorderRadius.circular(10),
                   ),
-                  child: Text(letter,
-                      style: TextStyle(
-                          fontWeight: FontWeight.w700, color: badgeText)),
+                  child: Text(
+                    letter,
+                    style: TextStyle(
+                      fontWeight: FontWeight.w700,
+                      color: badgeText,
+                    ),
+                  ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
-                  child: Text(text,
-                      style: theme.textTheme.bodyLarge?.copyWith(
-                          color: faded
-                              ? scheme.onSurfaceVariant
-                              : scheme.onSurface,
-                          fontWeight: FontWeight.w500)),
+                  child: Text(
+                    text,
+                    style: theme.textTheme.bodyLarge?.copyWith(
+                      color: faded ? scheme.onSurfaceVariant : scheme.onSurface,
+                      fontWeight: FontWeight.w500,
+                    ),
+                  ),
                 ),
                 if (icon != null) ...[
                   const SizedBox(width: 8),
@@ -855,13 +930,13 @@ class _OptionCard extends StatelessWidget {
     final accent = isAnswer
         ? AppColors.success
         : isChosen
-            ? AppColors.error
-            : muted;
+        ? AppColors.error
+        : muted;
     final label = isAnswer
         ? 'Fits here'
         : isChosen
-            ? 'Your choice · does not fit'
-            : 'Does not fit';
+        ? 'Your choice · does not fit'
+        : 'Does not fit';
     return Container(
       margin: const EdgeInsets.only(bottom: 8),
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
@@ -869,10 +944,11 @@ class _OptionCard extends StatelessWidget {
         color: theme.colorScheme.surface,
         borderRadius: BorderRadius.circular(16),
         border: Border.all(
-            color: isAnswer || isChosen
-                ? accent.withValues(alpha: 0.55)
-                : theme.colorScheme.outlineVariant,
-            width: isAnswer || isChosen ? 1.5 : 1),
+          color: isAnswer || isChosen
+              ? accent.withValues(alpha: 0.55)
+              : theme.colorScheme.outlineVariant,
+          width: isAnswer || isChosen ? 1.5 : 1,
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -882,15 +958,21 @@ class _OptionCard extends StatelessWidget {
             runSpacing: 4,
             crossAxisAlignment: WrapCrossAlignment.center,
             children: [
-              Text(word.word,
-                  style: theme.textTheme.titleMedium
-                      ?.copyWith(fontWeight: FontWeight.w800)),
-              Text(word.pos,
-                  style: theme.textTheme.bodySmall?.copyWith(
-                      color: muted, fontStyle: FontStyle.italic)),
+              Text(
+                word.word,
+                style: theme.textTheme.titleMedium?.copyWith(
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              Text(
+                word.pos,
+                style: theme.textTheme.bodySmall?.copyWith(
+                  color: muted,
+                  fontStyle: FontStyle.italic,
+                ),
+              ),
               Container(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                 decoration: BoxDecoration(
                   color: accent.withValues(alpha: 0.12),
                   borderRadius: BorderRadius.circular(99),
@@ -899,16 +981,19 @@ class _OptionCard extends StatelessWidget {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Icon(
-                        isAnswer
-                            ? Icons.check_rounded
-                            : Icons.close_rounded,
-                        size: 14,
-                        color: accent),
+                      isAnswer ? Icons.check_rounded : Icons.close_rounded,
+                      size: 14,
+                      color: accent,
+                    ),
                     const SizedBox(width: 3),
                     Flexible(
-                      child: Text(label,
-                          style: theme.textTheme.labelSmall?.copyWith(
-                              color: accent, fontWeight: FontWeight.w700)),
+                      child: Text(
+                        label,
+                        style: theme.textTheme.labelSmall?.copyWith(
+                          color: accent,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
                     ),
                   ],
                 ),
@@ -916,22 +1001,34 @@ class _OptionCard extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 4),
-          Text(word.definition,
-              style: theme.textTheme.bodyMedium?.copyWith(height: 1.4)),
+          Text(
+            word.definition,
+            style: theme.textTheme.bodyMedium?.copyWith(height: 1.4),
+          ),
           const SizedBox(height: 6),
-          Text('“${word.example}”',
-              style: theme.textTheme.bodyMedium?.copyWith(
-                  height: 1.4, fontStyle: FontStyle.italic, color: muted)),
+          Text(
+            '“${word.example}”',
+            style: theme.textTheme.bodyMedium?.copyWith(
+              height: 1.4,
+              fontStyle: FontStyle.italic,
+              color: muted,
+            ),
+          ),
           if (word.collocations.isNotEmpty) ...[
             const SizedBox(height: 6),
             Text.rich(
-              TextSpan(children: [
-                TextSpan(
+              TextSpan(
+                children: [
+                  TextSpan(
                     text: 'Use with: ',
                     style: TextStyle(
-                        fontWeight: FontWeight.w700, color: accent)),
-                TextSpan(text: word.collocations.take(3).join(' · ')),
-              ]),
+                      fontWeight: FontWeight.w700,
+                      color: accent,
+                    ),
+                  ),
+                  TextSpan(text: word.collocations.take(3).join(' · ')),
+                ],
+              ),
               style: theme.textTheme.bodySmall?.copyWith(height: 1.4),
             ),
           ],
@@ -940,7 +1037,6 @@ class _OptionCard extends StatelessWidget {
     );
   }
 }
-
 
 /// For a rewrite item: which required phrases the learner used.
 class _RewriteCheck extends StatelessWidget {

@@ -1187,7 +1187,7 @@ class _ReadingPracticeScreenState extends State<ReadingPracticeScreen>
                     _QuoteBlock(text: q.evidence),
                   ],
                   const SizedBox(height: 10),
-                  Text(q.explanation, style: theme.textTheme.bodyMedium),
+                  EmphasisText(q.explanation, style: theme.textTheme.bodyMedium),
                   if (paragraph != null)
                     Align(
                       alignment: Alignment.centerLeft,

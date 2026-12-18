@@ -1,5 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'emphasis.dart';
+
+export 'emphasis.dart';
+
 import '../app_scope.dart';
 import '../theme.dart';
 import '../screens/app_shell.dart';
@@ -320,10 +324,18 @@ class SectionTitle extends StatelessWidget {
 
 /// A simple bullet list.
 class Bullets extends StatelessWidget {
-  const Bullets(this.items, {super.key, this.icon = Icons.check_circle_outline});
+  const Bullets(
+    this.items, {
+    super.key,
+    this.icon = Icons.check_circle_outline,
+    this.words = const {},
+  });
 
   final List<String> items;
   final IconData icon;
+
+  /// Words to show in bold (see [emphasisSpans]).
+  final Set<String> words;
 
   @override
   Widget build(BuildContext context) {
@@ -342,7 +354,10 @@ class Bullets extends StatelessWidget {
                   child: Icon(icon, size: 18, color: color),
                 ),
                 const SizedBox(width: 10),
-                Expanded(child: Text(item)),
+                Expanded(
+                  child: EmphasisText(item,
+                      words: words, label: true, inExamples: false),
+                ),
               ],
             ),
           ),

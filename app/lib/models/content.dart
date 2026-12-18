@@ -448,6 +448,7 @@ class Lesson {
     required this.titleUz,
     required this.summary,
     required this.sections,
+    this.highlight = const {},
   });
 
   factory Lesson.fromJson(Map<String, dynamic> j) => Lesson(
@@ -469,6 +470,10 @@ class Lesson {
   final String titleUz;
   final String summary;
   final List<LessonSection> sections;
+
+  /// Words shown in bold in this lesson's examples and lists (e.g. a, an,
+  /// the in the Articles unit).
+  final Set<String> highlight;
 }
 
 class ExerciseItem {
@@ -602,6 +607,7 @@ class GrammarUnit {
         sections: (j['sections'] as List)
             .map((s) => LessonSection.fromJson(s as Map<String, dynamic>))
             .toList(),
+        highlight: {..._strings(j['highlight'])},
       ),
       exercises: [
         for (final x in j['exercises'] as List)

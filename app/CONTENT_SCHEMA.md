@@ -360,6 +360,10 @@ a lesson plus its own practice sets.
 }
 ```
 
+- Optional `"highlight": ["a", "an", "the"]`: words shown in bold in the
+  unit's examples and lists. Quoted language ("the number of", 'rose
+  sharply'), `**text**` and a short label before a colon in a bullet are
+  always shown in bold, so quote the target language in explanations.
 - `id` starts with `gr-`; exercise ids start with the unit id with `gr-`
   replaced by `grx-` (e.g. `grx-s1-articles-1`).
 - `category`: `tenses`, `sentences`, `nouns`, `verbs`, `modality`, `linking`,

@@ -1171,7 +1171,7 @@ class WordDetails extends StatelessWidget {
         if (word.usage != null) ...[
           label('Which word when?', Icons.lightbulb_outline_rounded),
           block(
-            Text(
+            EmphasisText(
               word.usage!,
               style: theme.textTheme.bodyMedium?.copyWith(height: 1.55),
             ),
