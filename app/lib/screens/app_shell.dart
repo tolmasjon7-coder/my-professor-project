@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_scope.dart';
 import '../theme.dart';
 import 'course_screen.dart';
+import 'dictionary_screen.dart';
 import 'grammar_screen.dart';
 import 'progress_screen.dart';
 import 'reading_list_screen.dart';
@@ -18,6 +19,8 @@ enum AppTab {
   writing('Writing', Icons.edit_note_outlined, Icons.edit_note_rounded),
   grammar('Grammar', Icons.architecture_outlined, Icons.architecture_rounded),
   words('Words', Icons.style_outlined, Icons.style_rounded),
+  dictionary('Dictionary', Icons.manage_search_outlined,
+      Icons.manage_search_rounded),
   progress('Progress', Icons.insights_outlined, Icons.insights_rounded);
 
   const AppTab(this.label, this.icon, this.selectedIcon);
@@ -63,6 +66,7 @@ class _AppShellState extends State<AppShell> {
     WritingScreen(),
     GrammarScreen(),
     VocabularyScreen(),
+    DictionaryScreen(),
     ProgressScreen(),
   ];
 
@@ -141,7 +145,7 @@ class _FloatingNavBar extends StatelessWidget {
               filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
               child: Container(
                 height: 68,
-                padding: const EdgeInsets.symmetric(horizontal: 8),
+                padding: const EdgeInsets.symmetric(horizontal: 6),
                 decoration: BoxDecoration(
                   color: theme.colorScheme.surface.withValues(alpha: 0.88),
                   borderRadius: BorderRadius.circular(36),
@@ -204,7 +208,9 @@ class _NavItem extends StatelessWidget {
           duration: const Duration(milliseconds: 220),
           curve: Curves.easeOutCubic,
           height: 52,
-          padding: EdgeInsets.symmetric(horizontal: selected ? 14 : 10),
+          // Seven tabs share a phone's width: unselected icons stay compact
+          // so the selected tab has room for its label.
+          padding: EdgeInsets.symmetric(horizontal: selected ? 12 : 6),
           decoration: BoxDecoration(
             color: selected ? AppColors.accent : Colors.transparent,
             borderRadius: BorderRadius.circular(26),
@@ -221,13 +227,15 @@ class _NavItem extends StatelessWidget {
               if (selected) ...[
                 const SizedBox(width: 6),
                 Flexible(
-                  child: Text(
-                    tab.label,
-                    maxLines: 1,
-                    overflow: TextOverflow.fade,
-                    softWrap: false,
-                    style: theme.textTheme.labelLarge?.copyWith(
-                      color: Colors.white,
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      tab.label,
+                      maxLines: 1,
+                      softWrap: false,
+                      style: theme.textTheme.labelLarge?.copyWith(
+                        color: Colors.white,
+                      ),
                     ),
                   ),
                 ),

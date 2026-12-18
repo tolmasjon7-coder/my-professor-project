@@ -37,6 +37,17 @@
 
          In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
     <queries>
+        <!-- Dictionary apps the learner may have installed: the Dictionary
+             page offers to open them (each is a separate app; no content of
+             theirs is included in English with me). -->
+        <package android:name="com.oup.elt.oald10_gp" />
+        <package android:name="org.cambridge.dictionary.advanced.learners.fourth" />
+        <package android:name="com.merriamwebster" />
+        <package android:name="com.oup.elt.collocations" />
+        <package android:name="com.oup.elt.olt" />
+        <package android:name="com.oup.elt.oldae" />
+        <package android:name="com.oup.elt.peu4e" />
+        <package android:name="com.rocketraven.ieltsapp" />
         <!-- Needed to open dictionary links in the browser or dictionary apps. -->
         <intent>
             <action android:name="android.intent.action.VIEW" />

@@ -38,7 +38,8 @@ dependencies:
   shared_preferences: ^2.5.6
   url_launcher: ^6.3.3
   audioplayers: ^6.8.1
-  share_plus: ^13.3.1
+  android_intent_plus: ^6.1.0
+  archive: ^4.7.1
 
 dev_dependencies:
   flutter_test:
@@ -69,6 +70,7 @@ flutter:
     - assets/content/tests/
     - assets/content/reading_skills/
     - assets/content/grammar/
+    - assets/dictionary/
     - assets/vocab_test/
     - assets/audio/
     - assets/audio/uk/
