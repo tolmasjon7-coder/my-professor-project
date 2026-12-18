@@ -48,7 +48,8 @@
               "label": "mathematics"
             }
           ],
-          "usage": "Coefficient is a technical term in statistics, physics and economics, usually followed by 'of' or preceded by a name (correlation coefficient, Gini coefficient). In general writing, 'factor' or 'measure' is more natural."
+          "usage": "Coefficient is a technical term in statistics, physics and economics, usually followed by 'of' or preceded by a name (correlation coefficient, Gini coefficient). In general writing, 'factor' or 'measure' is more natural.",
+          "levelSource": "estimate"
         },
         {
           "word": "proton",
@@ -76,7 +77,8 @@
             "In large accelerators, protons are pushed to almost the speed of light before they collide."
           ],
           "senses": [],
-          "usage": "Proton is a physics term; do not confuse it with photon (a particle of light) or neutron (a particle with no charge). It is countable: one proton, two protons."
+          "usage": "Proton is a physics term; do not confuse it with photon (a particle of light) or neutron (a particle with no charge). It is countable: one proton, two protons.",
+          "levelSource": "estimate"
         },
         {
           "word": "photon",
@@ -117,7 +119,8 @@
               "word": "photonics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "prism",
@@ -164,7 +167,8 @@
               "word": "prismatic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "synthesize",
@@ -231,7 +235,8 @@
               "word": "synthesizer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "randomize",
@@ -282,7 +287,8 @@
               "word": "randomization",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nonlinear",
@@ -335,7 +341,8 @@
               "word": "nonlinearity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "inverse",
@@ -397,7 +404,8 @@
               "word": "invert",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "periodic",
@@ -446,7 +454,8 @@
               "word": "period",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "questionnaire",
@@ -469,7 +478,7 @@
             "uk": "/ˌkwestʃəˈneə(r)/",
             "us": "/ˌkwestʃəˈner/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a questionnaire on/about something",
@@ -487,7 +496,8 @@
               "word": "question",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "symposium",
@@ -524,7 +534,8 @@
             "The annual symposium brings together historians from more than thirty countries."
           ],
           "senses": [],
-          "usage": "A symposium is usually smaller and more specialized than a conference, focusing on one academic topic. The plural is symposia or symposiums."
+          "usage": "A symposium is usually smaller and more specialized than a conference, focusing on one academic topic. The plural is symposia or symposiums.",
+          "levelSource": "estimate"
         },
         {
           "word": "irradiate",
@@ -583,7 +594,8 @@
               "word": "radiation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "perimeter",
@@ -618,7 +630,8 @@
             "A perimeter fence was built to keep deer out of the young forest."
           ],
           "senses": [],
-          "usage": "Perimeter refers to the outer line around an area, often for security or measurement; 'boundary' is more general and can be abstract (the boundaries of science). In maths, the perimeter is the distance round a shape, while the area is the space inside it."
+          "usage": "Perimeter refers to the outer line around an area, often for security or measurement; 'boundary' is more general and can be abstract (the boundaries of science). In maths, the perimeter is the distance round a shape, while the area is the space inside it.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -649,7 +662,7 @@
             "uk": "/tjuːˌbɜːkjuˈləʊsɪs/",
             "us": "/tuːˌbɜːrkjəˈloʊsɪs/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "medical",
           "patterns": [],
           "extraExamples": [
@@ -663,7 +676,8 @@
               "word": "tubercular",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "chemotherapy",
@@ -686,7 +700,7 @@
             "uk": "/ˌkiːməʊˈθerəpi/",
             "us": "/ˌkiːmoʊˈθerəpi/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "medical",
           "patterns": [],
           "extraExamples": [
@@ -700,7 +714,8 @@
               "word": "chemotherapeutic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "migraine",
@@ -729,7 +744,8 @@
             "During a migraine attack, many people need to lie down in a dark, quiet room."
           ],
           "senses": [],
-          "usage": "A migraine is not just a bad headache: it is a specific medical condition, often with nausea and visual disturbances. Use 'headache' for ordinary pain in the head."
+          "usage": "A migraine is not just a bad headache: it is a specific medical condition, often with nausea and visual disturbances. Use 'headache' for ordinary pain in the head.",
+          "levelSource": "estimate"
         },
         {
           "word": "wellbeing",
@@ -764,7 +780,8 @@
             "Loneliness has a measurable negative effect on the wellbeing of older adults."
           ],
           "senses": [],
-          "usage": "Wellbeing (also written well-being) covers both physical and mental health and happiness, so it is broader than 'health'. 'Welfare' often refers to practical needs or state support, as in 'animal welfare' or 'social welfare'."
+          "usage": "Wellbeing (also written well-being) covers both physical and mental health and happiness, so it is broader than 'health'. 'Welfare' often refers to practical needs or state support, as in 'animal welfare' or 'social welfare'.",
+          "levelSource": "estimate"
         },
         {
           "word": "malignant",
@@ -818,7 +835,8 @@
               "word": "malignancy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hypertension",
@@ -854,7 +872,8 @@
               "word": "hypertensive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cartilage",
@@ -889,7 +908,8 @@
               "word": "cartilaginous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "clinician",
@@ -929,7 +949,8 @@
               "word": "clinical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hospice",
@@ -949,14 +970,15 @@
             "uk": "/ˈhɒspɪs/",
             "us": "/ˈhɑːspɪs/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Many hospices rely heavily on volunteers and charitable donations.",
             "The modern hospice movement changed attitudes towards death and dying in the 1960s."
           ],
           "senses": [],
-          "usage": "A hospice is specifically for people at the end of life; do not confuse it with a hospital, which aims to cure, or a nursing home, which gives long-term care. 'Palliative care' is the medical term for the kind of care a hospice gives."
+          "usage": "A hospice is specifically for people at the end of life; do not confuse it with a hospital, which aims to cure, or a nursing home, which gives long-term care. 'Palliative care' is the medical term for the kind of care a hospice gives.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "caregiver",
@@ -992,7 +1014,8 @@
               "word": "care",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "antidote",
@@ -1033,7 +1056,8 @@
               ]
             }
           ],
-          "usage": "Antidote is usually followed by 'to' (an antidote to poison, an antidote to boredom). It works against something harmful; 'cure' is more general and usually refers to diseases, not poisons."
+          "usage": "Antidote is usually followed by 'to' (an antidote to poison, an antidote to boredom). It works against something harmful; 'cure' is more general and usually refers to diseases, not poisons.",
+          "levelSource": "Octanove"
         },
         {
           "word": "afflict",
@@ -1079,7 +1103,8 @@
               "word": "affliction",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "psychosis",
@@ -1117,7 +1142,8 @@
               "word": "psychotic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1148,7 +1174,7 @@
             "uk": "/ˈlændslaɪd/",
             "us": "/ˈlændslaɪd/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Deforestation on steep slopes greatly increases the risk of landslides.",
@@ -1162,7 +1188,8 @@
               ]
             }
           ],
-          "usage": "In geography, landslide means falling earth and rock; 'mudslide' is used when the material is mainly wet mud. In politics, 'win by a landslide' means win very easily, a very common use in journalism."
+          "usage": "In geography, landslide means falling earth and rock; 'mudslide' is used when the material is mainly wet mud. In politics, 'win by a landslide' means win very easily, a very common use in journalism.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "wildfire",
@@ -1199,7 +1226,8 @@
               ]
             }
           ],
-          "usage": "Wildfire is the general term; Australians usually say 'bushfire', and 'forest fire' refers only to fires in forests. The idiom 'spread like wildfire' is common for news, rumours and diseases."
+          "usage": "Wildfire is the general term; Australians usually say 'bushfire', and 'forest fire' refers only to fires in forests. The idiom 'spread like wildfire' is common for news, rumours and diseases.",
+          "levelSource": "estimate"
         },
         {
           "word": "strait",
@@ -1222,7 +1250,7 @@
             "uk": "/streɪt/",
             "us": "/streɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Early humans may have crossed the strait when sea levels were much lower.",
@@ -1236,7 +1264,8 @@
               ]
             }
           ],
-          "usage": "Strait is common in place names (the Bering Strait) and is sometimes plural (the Straits of Florida). Do not confuse it with 'straight' (not curved), which is pronounced the same."
+          "usage": "Strait is common in place names (the Bering Strait) and is sometimes plural (the Straits of Florida). Do not confuse it with 'straight' (not curved), which is pronounced the same.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "terrestrial",
@@ -1291,7 +1320,8 @@
               "word": "extraterrestrial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "seedling",
@@ -1314,7 +1344,7 @@
             "uk": "/ˈsiːdlɪŋ/",
             "us": "/ˈsiːdlɪŋ/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Seedlings grown in shade developed longer stems than those grown in full sunlight.",
@@ -1327,7 +1357,8 @@
               "word": "seed",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "cull",
@@ -1374,7 +1405,8 @@
               ]
             }
           ],
-          "usage": "Cull is used for planned, official killing of animals to control numbers or disease; it is more neutral and technical than 'slaughter'. It is also a noun (a badger cull). The meaning 'to select from sources' is common in academic writing."
+          "usage": "Cull is used for planned, official killing of animals to control numbers or disease; it is more neutral and technical than 'slaughter'. It is also a noun (a badger cull). The meaning 'to select from sources' is common in academic writing.",
+          "levelSource": "Octanove"
         },
         {
           "word": "wilt",
@@ -1417,7 +1449,8 @@
               ]
             }
           ],
-          "usage": "Wilt describes a plant going soft and drooping, which can often be reversed with water; 'wither' suggests drying up and dying. Used of people, wilt means to lose energy, especially in heat."
+          "usage": "Wilt describes a plant going soft and drooping, which can often be reversed with water; 'wither' suggests drying up and dying. Used of people, wilt means to lose energy, especially in heat.",
+          "levelSource": "estimate"
         },
         {
           "word": "venom",
@@ -1460,7 +1493,8 @@
               "word": "venomous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "expanse",
@@ -1501,7 +1535,8 @@
               "word": "expansive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "desolate",
@@ -1553,7 +1588,8 @@
               "word": "desolation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1597,7 +1633,8 @@
               "word": "activist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tyranny",
@@ -1620,7 +1657,7 @@
             "uk": "/ˈtɪrəni/",
             "us": "/ˈtɪrəni/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the tyranny of something",
@@ -1649,7 +1686,8 @@
               "word": "tyrannical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "apartheid",
@@ -1685,7 +1723,8 @@
               ]
             }
           ],
-          "usage": "Apartheid refers specifically to South Africa (1948-1994) unless it is used figuratively for other strict systems of separation. 'Segregation' is the general word for separating groups, used for example about the southern United States."
+          "usage": "Apartheid refers specifically to South Africa (1948-1994) unless it is used figuratively for other strict systems of separation. 'Segregation' is the general word for separating groups, used for example about the southern United States.",
+          "levelSource": "estimate"
         },
         {
           "word": "confiscate",
@@ -1731,7 +1770,8 @@
               "word": "confiscation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "espionage",
@@ -1761,7 +1801,8 @@
             "Cyber espionage allows governments to steal data without ever crossing a border."
           ],
           "senses": [],
-          "usage": "Espionage is the formal word for spying and is common in news and history texts; it is uncountable. 'Industrial' or 'corporate espionage' refers to spying between companies rather than countries."
+          "usage": "Espionage is the formal word for spying and is common in news and history texts; it is uncountable. 'Industrial' or 'corporate espionage' refers to spying between companies rather than countries.",
+          "levelSource": "estimate"
         },
         {
           "word": "imperialism",
@@ -1805,7 +1846,8 @@
               "word": "imperialistic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "delinquent",
@@ -1861,7 +1903,8 @@
               "word": "delinquency",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "equitable",
@@ -1915,7 +1958,8 @@
               "word": "inequitable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "appease",
@@ -1962,7 +2006,8 @@
               "word": "appeasement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "illiterate",
@@ -2014,7 +2059,8 @@
               "word": "literate",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "enquiry",
@@ -2037,7 +2083,7 @@
             "uk": "/ɪnˈkwaɪəri/",
             "us": "/ɪnˈkwaɪəri, ˈɪŋkwəri/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "an enquiry into something",
@@ -2072,7 +2118,8 @@
               "word": "inquiry",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -2110,7 +2157,8 @@
             "Junior staff often take on an unfair share of the workload."
           ],
           "senses": [],
-          "usage": "Workload is countable but used mostly in the singular (a heavy workload). Use 'heavy' or 'excessive' rather than 'big', and 'reduce' or 'ease' rather than 'lower down'."
+          "usage": "Workload is countable but used mostly in the singular (a heavy workload). Use 'heavy' or 'excessive' rather than 'big', and 'reduce' or 'ease' rather than 'lower down'.",
+          "levelSource": "estimate"
         },
         {
           "word": "multinational",
@@ -2163,7 +2211,8 @@
               "word": "national",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mercantile",
@@ -2209,7 +2258,8 @@
               "word": "mercantilism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "embezzle",
@@ -2256,7 +2306,8 @@
               "word": "embezzler",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "backlog",
@@ -2291,7 +2342,8 @@
             "The factory has a backlog of orders that will take months to complete."
           ],
           "senses": [],
-          "usage": "Backlog suggests work that should already have been done and is now delayed; it is usually followed by 'of'. 'Clear', 'tackle' and 'reduce' are the most common verbs used with it."
+          "usage": "Backlog suggests work that should already have been done and is now delayed; it is usually followed by 'of'. 'Clear', 'tackle' and 'reduce' are the most common verbs used with it.",
+          "levelSource": "estimate"
         },
         {
           "word": "stockpile",
@@ -2314,7 +2366,7 @@
             "uk": "/ˈstɒkpaɪl/",
             "us": "/ˈstɑːkpaɪl/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a stockpile of something",
@@ -2334,7 +2386,8 @@
               "pos": "verb"
             }
           ],
-          "usage": "A stockpile is larger and more deliberate than a 'store' or 'supply', and is often linked to emergencies or weapons. As a verb, stockpile can suggest hoarding, especially when people buy more than they need."
+          "usage": "A stockpile is larger and more deliberate than a 'store' or 'supply', and is often linked to emergencies or weapons. As a verb, stockpile can suggest hoarding, especially when people buy more than they need.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "forfeit",
@@ -2357,7 +2410,7 @@
             "uk": "/ˈfɔːfɪt/",
             "us": "/ˈfɔːrfət/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "forms": "forfeits, forfeiting, forfeited",
           "patterns": [
@@ -2389,7 +2442,8 @@
               "word": "forfeiture",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -2435,7 +2489,8 @@
               "word": "deify",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "exodus",
@@ -2458,7 +2513,7 @@
             "uk": "/ˈeksədəs/",
             "us": "/ˈeksədəs/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "an exodus of somebody from somewhere",
@@ -2470,7 +2525,8 @@
             "The rural exodus of the twentieth century left many villages almost empty."
           ],
           "senses": [],
-          "usage": "Exodus describes a large group leaving together, often because of a problem, so it is more dramatic than 'departure' or 'migration'. It is usually singular, preceded by 'a mass' or followed by 'of' or 'from'. With a capital E, the Exodus is the story in the Bible."
+          "usage": "Exodus describes a large group leaving together, often because of a problem, so it is more dramatic than 'departure' or 'migration'. It is usually singular, preceded by 'a mass' or followed by 'of' or 'from'. With a capital E, the Exodus is the story in the Bible.",
+          "levelSource": "Octanove"
         },
         {
           "word": "homage",
@@ -2517,7 +2573,8 @@
               "label": "historical"
             }
           ],
-          "usage": "Homage is formal and almost always used in the phrases 'pay homage to' or 'a homage to'. 'Tribute' is very similar and more common; homage in the arts often suggests deliberately imitating an earlier artist's style."
+          "usage": "Homage is formal and almost always used in the phrases 'pay homage to' or 'a homage to'. 'Tribute' is very similar and more common; homage in the arts often suggests deliberately imitating an earlier artist's style.",
+          "levelSource": "estimate"
         },
         {
           "word": "lineage",
@@ -2559,7 +2616,8 @@
               "word": "lineal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "lore",
@@ -2595,7 +2653,8 @@
               "word": "folklore",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "superstition",
@@ -2618,7 +2677,7 @@
             "uk": "/ˌsuːpəˈstɪʃn/",
             "us": "/ˌsuːpərˈstɪʃn/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "The scientific revolution gradually replaced superstition with experimental evidence.",
@@ -2631,7 +2690,8 @@
               "word": "superstitious",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "codex",
@@ -2660,7 +2720,8 @@
             "The shift from the scroll to the codex made texts much easier to search and carry."
           ],
           "senses": [],
-          "usage": "Codex is a specialist term in history and book studies for an early bound book; its plural is codices. Do not confuse it with 'code' (a set of laws or signals), although the two words share a Latin origin."
+          "usage": "Codex is a specialist term in history and book studies for an early bound book; its plural is codices. Do not confuse it with 'code' (a set of laws or signals), although the two words share a Latin origin.",
+          "levelSource": "estimate"
         },
         {
           "word": "etiquette",
@@ -2690,7 +2751,8 @@
             "Arriving late for a formal dinner was considered a serious breach of etiquette."
           ],
           "senses": [],
-          "usage": "Etiquette refers to the accepted rules of polite behaviour in a society or group; 'manners' refers to how polite an individual is. 'Protocol' is used for official or diplomatic rules."
+          "usage": "Etiquette refers to the accepted rules of polite behaviour in a society or group; 'manners' refers to how polite an individual is. 'Protocol' is used for official or diplomatic rules.",
+          "levelSource": "estimate"
         },
         {
           "word": "unearth",
@@ -2739,7 +2801,8 @@
               "word": "earth",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2804,7 +2867,8 @@
               "word": "visual",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "arouse",
@@ -2827,7 +2891,7 @@
             "uk": "/əˈraʊz/",
             "us": "/əˈraʊz/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "arouses, arousing, aroused",
           "patterns": [
             {
@@ -2858,7 +2922,8 @@
               "word": "arousal",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "vengeance",
@@ -2910,7 +2975,8 @@
               "word": "avenge",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "appal",
@@ -2964,7 +3030,8 @@
               "word": "appallingly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "dismay",
@@ -3017,7 +3084,8 @@
               "word": "dismayed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "anguish",
@@ -3040,7 +3108,7 @@
             "uk": "/ˈæŋɡwɪʃ/",
             "us": "/ˈæŋɡwɪʃ/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the anguish of something",
@@ -3062,7 +3130,8 @@
               "word": "anguished",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "wary",
@@ -3112,7 +3181,8 @@
               "word": "wariness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "hesitant",
@@ -3165,7 +3235,8 @@
               "word": "hesitantly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "persevere",
@@ -3211,7 +3282,8 @@
               "word": "perseverance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "procrastinate",
@@ -3257,7 +3329,8 @@
               "word": "procrastination",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "innate",
@@ -3280,7 +3353,7 @@
             "uk": "/ɪˈneɪt/",
             "us": "/ɪˈneɪt/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -3303,7 +3376,8 @@
               "word": "innately",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "hunch",
@@ -3346,7 +3420,8 @@
               "pos": "verb"
             }
           ],
-          "usage": "A hunch is a guess based on feeling, so it is weaker than 'evidence' and less formal than 'intuition'. It is usually used with have, follow or act on."
+          "usage": "A hunch is a guess based on feeling, so it is weaker than 'evidence' and less formal than 'intuition'. It is usually used with have, follow or act on.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3407,7 +3482,8 @@
               "word": "overloaded",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "corrode",
@@ -3464,7 +3540,8 @@
               "word": "corrosive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hoist",
@@ -3512,7 +3589,8 @@
               "pos": "noun"
             }
           ],
-          "usage": "Hoist suggests lifting something heavy with effort, ropes or machinery; 'raise' and 'lift' are more general. It is common with flags and sails."
+          "usage": "Hoist suggests lifting something heavy with effort, ropes or machinery; 'raise' and 'lift' are more general. It is common with flags and sails.",
+          "levelSource": "Octanove"
         },
         {
           "word": "manoeuvre",
@@ -3535,7 +3613,7 @@
             "uk": "/məˈnuːvə(r)/",
             "us": "/məˈnuːvər/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "manoeuvres, manoeuvring, manoeuvred (US maneuver)",
           "patterns": [
             {
@@ -3569,7 +3647,8 @@
               "word": "manoeuvrable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "shutdown",
@@ -3604,7 +3683,8 @@
             "Regular maintenance shutdowns are scheduled during the summer months."
           ],
           "senses": [],
-          "usage": "Shutdown (one word) is the noun; the verb is 'shut down' (two words). It is used for factories, power stations and computer systems, and in American politics for a government that stops working because no budget has been agreed."
+          "usage": "Shutdown (one word) is the noun; the verb is 'shut down' (two words). It is used for factories, power stations and computer systems, and in American politics for a government that stops working because no budget has been agreed.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3666,7 +3746,8 @@
               "word": "realist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "jargon",
@@ -3696,7 +3777,8 @@
             "Medical jargon can leave patients confused about their own diagnosis."
           ],
           "senses": [],
-          "usage": "Jargon is usually negative: it suggests language that is unnecessarily hard for outsiders. 'Terminology' is the neutral word for the specialist terms of a subject. Jargon is uncountable, so say 'a piece of jargon', not 'a jargon'."
+          "usage": "Jargon is usually negative: it suggests language that is unnecessarily hard for outsiders. 'Terminology' is the neutral word for the specialist terms of a subject. Jargon is uncountable, so say 'a piece of jargon', not 'a jargon'.",
+          "levelSource": "Octanove"
         },
         {
           "word": "pseudonym",
@@ -3736,7 +3818,8 @@
               "word": "pseudonymous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "parse",
@@ -3787,7 +3870,8 @@
               "word": "parser",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "grotesque",
@@ -3840,7 +3924,8 @@
               "word": "grotesquely",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "murmur",
@@ -3863,7 +3948,7 @@
             "uk": "/ˈmɜːmə(r)/",
             "us": "/ˈmɜːrmər/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a murmur of something",
@@ -3890,7 +3975,8 @@
               "label": "medical"
             }
           ],
-          "usage": "A murmur is quiet and continuous, often from many people; 'mutter' usually suggests complaining under your breath, and 'whisper' is speaking without using your voice. 'Without a murmur' means without complaining."
+          "usage": "A murmur is quiet and continuous, often from many people; 'mutter' usually suggests complaining under your breath, and 'whisper' is speaking without using your voice. 'Without a murmur' means without complaining.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "adorn",
@@ -3913,7 +3999,7 @@
             "uk": "/əˈdɔːn/",
             "us": "/əˈdɔːrn/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "forms": "adorns, adorning, adorned",
           "patterns": [
@@ -3937,7 +4023,8 @@
               "word": "adornment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "conjure",
@@ -3960,7 +4047,7 @@
             "uk": "/ˈkʌndʒə(r)/",
             "us": "/ˈkɑːndʒər/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "conjures, conjuring, conjured",
           "patterns": [
             {
@@ -3990,7 +4077,8 @@
               "word": "conjurer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -4021,7 +4109,7 @@
             "uk": "/ˈflɔːləs/",
             "us": "/ˈflɔːləs/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "flawless + noun",
@@ -4051,7 +4139,8 @@
               "word": "flawlessly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tangible",
@@ -4103,7 +4192,8 @@
               "word": "tangibly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "incompatible",
@@ -4152,7 +4242,8 @@
               "word": "compatible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "forceful",
@@ -4204,7 +4295,8 @@
               "word": "forcefully",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "extravagant",
@@ -4260,7 +4352,8 @@
               "word": "extravagantly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "inaccessible",
@@ -4320,7 +4413,8 @@
               "word": "inaccessibility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "seamless",
@@ -4365,7 +4459,8 @@
               "word": "seamlessly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "illustrious",
@@ -4401,7 +4496,8 @@
             "The museum's illustrious visitors have included kings and presidents."
           ],
           "senses": [],
-          "usage": "Illustrious is formal and very positive, used for careers, histories and people with great achievements. 'Distinguished' and 'eminent' are close synonyms; 'famous' is neutral and can apply to anyone well known."
+          "usage": "Illustrious is formal and very positive, used for careers, histories and people with great achievements. 'Distinguished' and 'eminent' are close synonyms; 'famous' is neutral and can apply to anyone well known.",
+          "levelSource": "estimate"
         },
         {
           "word": "unresolved",
@@ -4446,7 +4542,8 @@
               "word": "resolution",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "interchangeable",
@@ -4495,7 +4592,8 @@
               "word": "interchangeably",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nonexistent",
@@ -4544,7 +4642,8 @@
               "word": "nonexistence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stationary",
@@ -4585,7 +4684,8 @@
               "word": "station",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stature",
@@ -4628,7 +4728,8 @@
               ]
             }
           ],
-          "usage": "Stature suggests respect earned through achievement, so it is more positive than 'status', which can simply mean a position or rank. Its other meaning, a person's height, is common in biology and anthropology (small in stature)."
+          "usage": "Stature suggests respect earned through achievement, so it is more positive than 'status', which can simply mean a position or rank. Its other meaning, a person's height, is common in biology and anthropology (small in stature).",
+          "levelSource": "estimate"
         },
         {
           "word": "hallmark",
@@ -4674,7 +4775,8 @@
               ]
             }
           ],
-          "usage": "Hallmark is a positive or neutral word for a typical feature that helps identify something; 'trademark' is more informal and personal (her trademark smile). 'Bear the hallmarks of' is common in news when suggesting who is responsible for something."
+          "usage": "Hallmark is a positive or neutral word for a typical feature that helps identify something; 'trademark' is more informal and personal (her trademark smile). 'Bear the hallmarks of' is common in news when suggesting who is responsible for something.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4729,7 +4831,8 @@
               ]
             }
           ],
-          "usage": "Wield is used mainly with power, influence, authority and control, and suggests active use of that power; 'exercise' is more neutral and 'exert' is often used with pressure or influence. Literally, it means holding a tool or weapon ready to use."
+          "usage": "Wield is used mainly with power, influence, authority and control, and suggests active use of that power; 'exercise' is more neutral and 'exert' is often used with pressure or influence. Literally, it means holding a tool or weapon ready to use.",
+          "levelSource": "estimate"
         },
         {
           "word": "trickle",
@@ -4777,7 +4880,8 @@
               "pos": "noun"
             }
           ],
-          "usage": "Trickle is used for liquids and, figuratively, for people, money or information that arrive slowly; its opposite is 'flood' or 'pour'. 'Seep' suggests liquid passing slowly through a material, and 'trickle-down economics' is a well-known political term."
+          "usage": "Trickle is used for liquids and, figuratively, for people, money or information that arrive slowly; its opposite is 'flood' or 'pour'. 'Seep' suggests liquid passing slowly through a material, and 'trickle-down economics' is a well-known political term.",
+          "levelSource": "estimate"
         },
         {
           "word": "ooze",
@@ -4824,7 +4928,8 @@
               ]
             }
           ],
-          "usage": "Ooze is used for thick or sticky liquids such as mud, blood, resin or lava, while 'seep' and 'trickle' are used for thinner liquids. Figuratively, to ooze charm or confidence means to show it very clearly, sometimes too much."
+          "usage": "Ooze is used for thick or sticky liquids such as mud, blood, resin or lava, while 'seep' and 'trickle' are used for thinner liquids. Figuratively, to ooze charm or confidence means to show it very clearly, sometimes too much.",
+          "levelSource": "estimate"
         },
         {
           "word": "obliterate",
@@ -4877,7 +4982,8 @@
               "word": "obliteration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "revitalize",
@@ -4923,7 +5029,8 @@
               "word": "vital",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "elude",
@@ -4946,7 +5053,7 @@
             "uk": "/iˈluːd/",
             "us": "/iˈluːd/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "eludes, eluding, eluded",
           "patterns": [
             {
@@ -4976,7 +5083,8 @@
               "word": "elusive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "bestow",
@@ -4999,7 +5107,7 @@
             "uk": "/bɪˈstəʊ/",
             "us": "/bɪˈstoʊ/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "forms": "bestows, bestowing, bestowed",
           "patterns": [
@@ -5013,7 +5121,8 @@
             "The award is the highest honour that the society can bestow."
           ],
           "senses": [],
-          "usage": "Bestow is formal and is used for honours, titles, gifts and powers, followed by 'on' or 'upon' the receiver. 'Confer' is used in the same way, while 'give' and 'grant' are less formal."
+          "usage": "Bestow is formal and is used for honours, titles, gifts and powers, followed by 'on' or 'upon' the receiver. 'Confer' is used in the same way, while 'give' and 'grant' are less formal.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "overpower",
@@ -5071,7 +5180,8 @@
               "word": "power",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "splinter",
@@ -5125,7 +5235,8 @@
               "pos": "noun"
             }
           ],
-          "usage": "Splinter is used figuratively for organizations, parties and movements that break into smaller parts; a 'splinter group' is one that has left a larger body. 'Fragment' is similar but more formal and can be used for anything, including data and habitats."
+          "usage": "Splinter is used figuratively for organizations, parties and movements that break into smaller parts; a 'splinter group' is one that has left a larger body. 'Fragment' is similar but more formal and can be used for anything, including data and habitats.",
+          "levelSource": "Octanove"
         },
         {
           "word": "catapult",
@@ -5173,7 +5284,8 @@
               "pos": "noun"
             }
           ],
-          "usage": "Catapult (verb) describes a sudden, dramatic rise, so it is stronger than 'propel' or 'launch'. It is often used in the passive (be catapulted into the spotlight)."
+          "usage": "Catapult (verb) describes a sudden, dramatic rise, so it is stronger than 'propel' or 'launch'. It is often used in the passive (be catapulted into the spotlight).",
+          "levelSource": "estimate"
         },
         {
           "word": "haste",
@@ -5196,7 +5308,7 @@
             "uk": "/heɪst/",
             "us": "/heɪst/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -5227,7 +5339,8 @@
               "word": "hastily",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "mishap",
@@ -5257,7 +5370,8 @@
             "Despite a few early mishaps, the satellite reached its correct orbit."
           ],
           "senses": [],
-          "usage": "A mishap is usually minor; for serious events use 'accident' or 'disaster'. The phrase 'without mishap' (without any problems) is common in formal writing."
+          "usage": "A mishap is usually minor; for serious events use 'accident' or 'disaster'. The phrase 'without mishap' (without any problems) is common in formal writing.",
+          "levelSource": "estimate"
         },
         {
           "word": "calamity",
@@ -5295,7 +5409,8 @@
               "word": "calamitous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "predicament",
@@ -5318,7 +5433,7 @@
             "uk": "/prɪˈdɪkəmənt/",
             "us": "/prɪˈdɪkəmənt/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "be in a predicament",
@@ -5334,7 +5449,8 @@
             "Governments are in a predicament: raising taxes is unpopular, but so is cutting services."
           ],
           "senses": [],
-          "usage": "A predicament is a difficult situation with no easy way out; 'dilemma' specifically involves choosing between two bad options, and 'plight' stresses suffering and is often used about groups in need."
+          "usage": "A predicament is a difficult situation with no easy way out; 'dilemma' specifically involves choosing between two bad options, and 'plight' stresses suffering and is often used about groups in need.",
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -5391,7 +5507,8 @@
               "word": "paradigmatic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "discredit",
@@ -5414,7 +5531,7 @@
             "uk": "/dɪsˈkredɪt/",
             "us": "/dɪsˈkredɪt/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "discredits, discrediting, discredited",
           "patterns": [
             {
@@ -5449,7 +5566,8 @@
               "word": "credible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "envisage",
@@ -5494,7 +5612,8 @@
             "It is difficult to envisage a solution that would satisfy both sides."
           ],
           "senses": [],
-          "usage": "Envisage is a formal, mainly British word for imagining or planning a future situation; American English more often uses 'envision'. 'Foresee' means to predict, while envisage can also suggest intention or design."
+          "usage": "Envisage is a formal, mainly British word for imagining or planning a future situation; American English more often uses 'envision'. 'Foresee' means to predict, while envisage can also suggest intention or design.",
+          "levelSource": "Octanove"
         },
         {
           "word": "laud",
@@ -5541,7 +5660,8 @@
               "word": "laudable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "scoff",
@@ -5564,7 +5684,7 @@
             "uk": "/skɒf/",
             "us": "/skɔːf, skɑːf/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "scoffs, scoffing, scoffed",
           "patterns": [
             {
@@ -5589,7 +5709,8 @@
               "label": "British, informal"
             }
           ],
-          "usage": "Scoff expresses scornful disbelief and is usually followed by 'at'; 'mock' and 'ridicule' involve openly making fun of someone. It is common in history-of-science texts describing ideas that were rejected before being accepted."
+          "usage": "Scoff expresses scornful disbelief and is usually followed by 'at'; 'mock' and 'ridicule' involve openly making fun of someone. It is common in history-of-science texts describing ideas that were rejected before being accepted.",
+          "levelSource": "Octanove"
         },
         {
           "word": "hasty",
@@ -5612,7 +5733,7 @@
             "uk": "/ˈheɪsti/",
             "us": "/ˈheɪsti/"
           },
-          "level": "C2",
+          "level": "B1",
           "forms": "hastier, hastiest",
           "patterns": [
             {
@@ -5643,7 +5764,8 @@
               "word": "hasten",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "blunder",
@@ -5688,7 +5810,8 @@
               "pos": "verb"
             }
           ],
-          "usage": "A blunder is a serious, careless mistake, often embarrassing or costly, so it is stronger than 'error' or 'mistake'. Use 'make' with it, not 'do'."
+          "usage": "A blunder is a serious, careless mistake, often embarrassing or costly, so it is stronger than 'error' or 'mistake'. Use 'make' with it, not 'do'.",
+          "levelSource": "estimate"
         }
       ]
     }

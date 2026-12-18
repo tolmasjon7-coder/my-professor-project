@@ -27,7 +27,7 @@
             "uk": "/ˈhæbɪtæt/",
             "us": "/ˈhæbɪtæt/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a habitat for something",
@@ -49,7 +49,8 @@
               "word": "habitable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "predator",
@@ -102,7 +103,8 @@
               "word": "predation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "prey",
@@ -160,7 +162,8 @@
               ]
             }
           ],
-          "usage": "Prey is uncountable in this meaning: say 'the lion's prey' or 'prey animals', not 'preys'. Do not confuse it with pray (to speak to God), which sounds the same. The idiom fall prey to is useful in essays for people or businesses that suffer from something."
+          "usage": "Prey is uncountable in this meaning: say 'the lion's prey' or 'prey animals', not 'preys'. Do not confuse it with pray (to speak to God), which sounds the same. The idiom fall prey to is useful in essays for people or businesses that suffer from something.",
+          "levelSource": "estimate"
         },
         {
           "word": "extinction",
@@ -183,7 +186,7 @@
             "uk": "/ɪkˈstɪŋkʃn/",
             "us": "/ɪkˈstɪŋkʃn/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the extinction of something",
@@ -205,7 +208,8 @@
               "word": "extinct",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "organism",
@@ -228,7 +232,7 @@
             "uk": "/ˈɔːɡənɪzəm/",
             "us": "/ˈɔːrɡənɪzəm/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Coral reefs support an astonishing variety of organisms, from microscopic algae to large fish.",
@@ -253,7 +257,8 @@
               "word": "microorganism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "endangered",
@@ -276,7 +281,7 @@
             "uk": "/ɪnˈdeɪndʒəd/",
             "us": "/ɪnˈdeɪndʒərd/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "endangered + noun",
@@ -309,7 +314,8 @@
               "word": "danger",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "adaptation",
@@ -375,7 +381,8 @@
               "word": "adaptive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "herbivore",
@@ -411,7 +418,8 @@
               "word": "herbivorous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nutrient",
@@ -434,7 +442,7 @@
             "uk": "/ˈnjuːtriənt/",
             "us": "/ˈnuːtriənt/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Fertilisers that wash off farmland can overload rivers with nutrients and cause harmful algae to grow.",
@@ -455,7 +463,8 @@
               "word": "nutritional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "pollinate",
@@ -509,7 +518,8 @@
               "word": "pollen",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "camouflage",
@@ -559,7 +569,8 @@
               ]
             }
           ],
-          "usage": "Camouflage is usually uncountable: say excellent camouflage, not 'a camouflage'. It is more specific than disguise, which often means changing your appearance so that people do not recognise you; camouflage means blending into the background."
+          "usage": "Camouflage is usually uncountable: say excellent camouflage, not 'a camouflage'. It is more specific than disguise, which often means changing your appearance so that people do not recognise you; camouflage means blending into the background.",
+          "levelSource": "estimate"
         },
         {
           "word": "nocturnal",
@@ -581,7 +592,7 @@
             "uk": "/nɒkˈtɜːnl/",
             "us": "/nɑːkˈtɜːrnl/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "be nocturnal",
@@ -605,7 +616,8 @@
               ]
             }
           ],
-          "usage": "Nocturnal is the scientific word for animals that are active at night; the opposite is diurnal (active during the day). In general writing about people, at night or night-time usually sounds more natural."
+          "usage": "Nocturnal is the scientific word for animals that are active at night; the opposite is diurnal (active during the day). In general writing about people, at night or night-time usually sounds more natural.",
+          "levelSource": "Octanove"
         },
         {
           "word": "dormant",
@@ -664,7 +676,8 @@
               "word": "dormancy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "invasive species",
@@ -710,7 +723,8 @@
               "word": "invasion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "biomass",
@@ -753,7 +767,8 @@
               ]
             }
           ],
-          "usage": "Biomass is uncountable. In ecology it measures how much living matter exists; in energy writing it means organic material used as fuel. Make the meaning clear from the context, for example plant biomass versus biomass energy."
+          "usage": "Biomass is uncountable. In ecology it measures how much living matter exists; in energy writing it means organic material used as fuel. Make the meaning clear from the context, for example plant biomass versus biomass energy.",
+          "levelSource": "estimate"
         },
         {
           "word": "microorganism",
@@ -775,7 +790,7 @@
             "uk": "/ˌmaɪkrəʊˈɔːɡənɪzəm/",
             "us": "/ˌmaɪkroʊˈɔːrɡənɪzəm/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Yoghurt and cheese are made with the help of microorganisms that ferment milk.",
@@ -792,7 +807,8 @@
               "word": "microscopic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "forage",
@@ -852,7 +868,8 @@
               "word": "forager",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "decompose",
@@ -910,7 +927,8 @@
               "word": "decomposer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "photosynthesis",
@@ -949,7 +967,8 @@
               "word": "photosynthetic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "keystone species",
@@ -980,7 +999,8 @@
             "When a keystone species disappears, the effects can spread through the whole food web."
           ],
           "senses": [],
-          "usage": "A keystone species is defined by the size of its influence, not by its numbers, so a very common species is not necessarily a keystone species. The term comes from the central stone that holds an arch together, and keystone alone can mean the most important part of a plan or system."
+          "usage": "A keystone species is defined by the size of its influence, not by its numbers, so a very common species is not necessarily a keystone species. The term comes from the central stone that holds an arch together, and keystone alone can mean the most important part of a plan or system.",
+          "levelSource": "estimate"
         },
         {
           "word": "ecological niche",
@@ -1003,7 +1023,7 @@
             "uk": "/ˌiːkəˌlɒdʒɪkl ˈniːʃ/",
             "us": "/ˌiːkəˌlɑːdʒɪkl ˈnɪtʃ/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "occupy/fill an ecological niche",
@@ -1025,7 +1045,8 @@
               "word": "ecosystem",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "endemic",
@@ -1077,7 +1098,8 @@
               "word": "endemism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "natural selection",
@@ -1100,7 +1122,7 @@
             "uk": "/ˌnætʃrəl sɪˈlekʃn/",
             "us": "/ˌnætʃrəl sɪˈlekʃn/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Antibiotic resistance is a clear example of natural selection, as the bacteria that survive treatment pass on their resistance.",
@@ -1117,7 +1139,8 @@
               "word": "selective",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "genome",
@@ -1140,7 +1163,7 @@
             "uk": "/ˈdʒiːnəʊm/",
             "us": "/ˈdʒiːnoʊm/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "the genome of something",
@@ -1166,7 +1189,8 @@
               "word": "genomic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "trophic level",
@@ -1197,7 +1221,8 @@
             "Green plants occupy the first trophic level because they produce their own food."
           ],
           "senses": [],
-          "usage": "Trophic level is a technical term used in ecology and Reading passages; in general writing, level in the food chain is clearer. Producers (plants) form the lowest level, followed by herbivores and then carnivores."
+          "usage": "Trophic level is a technical term used in ecology and Reading passages; in general writing, level in the food chain is clearer. Producers (plants) form the lowest level, followed by herbivores and then carnivores.",
+          "levelSource": "estimate"
         },
         {
           "word": "pathogen",
@@ -1237,7 +1262,8 @@
               "word": "pathology",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ecological succession",
@@ -1260,7 +1286,7 @@
             "uk": "/ˌiːkəˌlɒdʒɪkl səkˈseʃn/",
             "us": "/ˌiːkəˌlɑːdʒɪkl səkˈseʃn/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -1278,7 +1304,8 @@
               "word": "successive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "metabolism",
@@ -1317,7 +1344,8 @@
               "word": "metabolise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dispersal",
@@ -1366,7 +1394,8 @@
               "word": "disperse",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -1427,7 +1456,8 @@
               "word": "erosive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sediment",
@@ -1474,7 +1504,8 @@
               "word": "sedimentation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "glacier",
@@ -1514,7 +1545,8 @@
               "word": "glaciation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "groundwater",
@@ -1544,7 +1576,8 @@
             "Groundwater provides a large share of the drinking water used in many countries."
           ],
           "senses": [],
-          "usage": "Groundwater is uncountable and written as one word. It means water stored below the surface, while surface water refers to rivers and lakes. An aquifer is the layer of rock or sediment that holds the groundwater."
+          "usage": "Groundwater is uncountable and written as one word. It means water stored below the surface, while surface water refers to rivers and lakes. An aquifer is the layer of rock or sediment that holds the groundwater.",
+          "levelSource": "estimate"
         },
         {
           "word": "sea level",
@@ -1567,7 +1600,7 @@
             "uk": "/ˈsiː levl/",
             "us": "/ˈsiː levl/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "above/below sea level",
@@ -1579,7 +1612,8 @@
             "The city is more than two thousand metres above sea level, so visitors may feel short of breath."
           ],
           "senses": [],
-          "usage": "Use sea level (singular) for heights (500 metres above sea level) and rising sea levels or a rise in sea level when writing about climate change. Do not say 'the level of sea'."
+          "usage": "Use sea level (singular) for heights (500 metres above sea level) and rising sea levels or a rise in sea level when writing about climate change. Do not say 'the level of sea'.",
+          "levelSource": "derived"
         },
         {
           "word": "greenhouse gas",
@@ -1601,7 +1635,7 @@
             "uk": "/ˌɡriːnhaʊs ˈɡæs/",
             "us": "/ˌɡriːnhaʊs ˈɡæs/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "plural: greenhouse gases",
           "patterns": [],
           "extraExamples": [
@@ -1609,7 +1643,8 @@
             "The agreement commits countries to cutting their greenhouse gas emissions over the coming decades."
           ],
           "senses": [],
-          "usage": "Greenhouse gas is countable (greenhouse gases) and often comes before another noun, as in greenhouse gas emissions. Carbon emissions is narrower and refers mainly to carbon dioxide. The greenhouse effect itself is natural; global warming is its strengthening by human activity."
+          "usage": "Greenhouse gas is countable (greenhouse gases) and often comes before another noun, as in greenhouse gas emissions. Carbon emissions is narrower and refers mainly to carbon dioxide. The greenhouse effect itself is natural; global warming is its strengthening by human activity.",
+          "levelSource": "derived"
         },
         {
           "word": "eruption",
@@ -1632,7 +1667,7 @@
             "uk": "/ɪˈrʌpʃn/",
             "us": "/ɪˈrʌpʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the eruption of something",
@@ -1664,7 +1699,8 @@
               "word": "erupt",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "temperate",
@@ -1687,7 +1723,7 @@
             "uk": "/ˈtempərət/",
             "us": "/ˈtempərət/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "temperate + noun",
@@ -1713,7 +1749,8 @@
               "word": "temperance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tectonic plate",
@@ -1749,7 +1786,8 @@
               "word": "tectonics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "aquifer",
@@ -1780,7 +1818,8 @@
             "Some cities are sinking because so much water has been pumped out of the aquifers below them."
           ],
           "senses": [],
-          "usage": "An aquifer is the rock or sediment that holds groundwater, not the water itself. Recharge means refilling it naturally, and deplete means using up its water faster than it is replaced."
+          "usage": "An aquifer is the rock or sediment that holds groundwater, not the water itself. Recharge means refilling it naturally, and deplete means using up its water faster than it is replaced.",
+          "levelSource": "estimate"
         },
         {
           "word": "precipitation",
@@ -1824,7 +1863,8 @@
               "word": "precipitate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "weathering",
@@ -1861,7 +1901,8 @@
               "word": "weather",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "permafrost",
@@ -1891,7 +1932,8 @@
             "Ancient seeds and even viruses have been found preserved in Arctic permafrost."
           ],
           "senses": [],
-          "usage": "Permafrost is uncountable and is a technical term for ground that stays frozen for at least two years in a row. Thawing permafrost is a key example of a climate feedback, so it often appears with words such as release, methane and carbon."
+          "usage": "Permafrost is uncountable and is a technical term for ground that stays frozen for at least two years in a row. Thawing permafrost is a key example of a climate feedback, so it often appears with words such as release, methane and carbon.",
+          "levelSource": "estimate"
         },
         {
           "word": "monsoon",
@@ -1929,7 +1971,8 @@
               ]
             }
           ],
-          "usage": "Monsoon is normally used with the, as in the monsoon or the monsoon season. It is a specific climate term, so do not use it for any heavy storm in a temperate country; use downpour or heavy rain instead."
+          "usage": "Monsoon is normally used with the, as in the monsoon or the monsoon season. It is a specific climate term, so do not use it for any heavy storm in a temperate country; use downpour or heavy rain instead.",
+          "levelSource": "estimate"
         },
         {
           "word": "crust",
@@ -1978,7 +2021,8 @@
               "word": "crusty",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fossil record",
@@ -2001,7 +2045,7 @@
             "uk": "/ˌfɒsl ˈrekɔːd/",
             "us": "/ˌfɑːsl ˈrekərd/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Feathered dinosaurs in the fossil record support the view that birds evolved from dinosaurs.",
@@ -2018,7 +2062,8 @@
               "word": "fossilise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "deposit",
@@ -2041,7 +2086,7 @@
             "uk": "/dɪˈpɒzɪt/",
             "us": "/dɪˈpɑːzɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "deposits, depositing, deposited",
           "patterns": [
             {
@@ -2093,7 +2138,8 @@
               "word": "deposition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "magma",
@@ -2122,7 +2168,8 @@
             "Granite forms when magma cools slowly deep underground."
           ],
           "senses": [],
-          "usage": "Use magma for molten rock that is still underground and lava once it reaches the surface. Magma is uncountable."
+          "usage": "Use magma for molten rock that is still underground and lava once it reaches the surface. Magma is uncountable.",
+          "levelSource": "estimate"
         },
         {
           "word": "strata",
@@ -2172,7 +2219,8 @@
               "word": "stratification",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "seismic",
@@ -2223,7 +2271,8 @@
               "word": "seismologist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "albedo",
@@ -2254,7 +2303,8 @@
             "Painting roofs white raises their albedo and can help to keep buildings cool."
           ],
           "senses": [],
-          "usage": "Albedo is a technical term, usually expressed as a value from 0 (all light absorbed) to 1 (all light reflected). In general writing, reflectivity is clearer."
+          "usage": "Albedo is a technical term, usually expressed as a value from 0 (all light absorbed) to 1 (all light reflected). In general writing, reflectivity is clearer.",
+          "levelSource": "estimate"
         },
         {
           "word": "feedback loop",
@@ -2291,7 +2341,8 @@
               ]
             }
           ],
-          "usage": "A positive feedback loop strengthens a change and a negative feedback loop weakens it; positive and negative here do not mean good and bad. Vicious circle is an everyday phrase for a harmful process that keeps making itself worse."
+          "usage": "A positive feedback loop strengthens a change and a negative feedback loop weakens it; positive and negative here do not mean good and bad. Vicious circle is an everyday phrase for a harmful process that keeps making itself worse.",
+          "levelSource": "estimate"
         },
         {
           "word": "carbon sequestration",
@@ -2328,7 +2379,8 @@
               "word": "sequester",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "alluvial",
@@ -2369,7 +2421,8 @@
               "word": "alluvium",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "salinity",
@@ -2414,7 +2467,8 @@
               "word": "salinisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "palaeoclimate",
@@ -2451,7 +2505,8 @@
               "word": "palaeoclimatology",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2482,7 +2537,7 @@
             "uk": "/pəˈsepʃn/",
             "us": "/pərˈsepʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the perception of something",
@@ -2522,7 +2577,8 @@
               "word": "perceptible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "anxiety",
@@ -2545,7 +2601,7 @@
             "uk": "/æŋˈzaɪəti/",
             "us": "/æŋˈzaɪəti/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "anxiety about/over something",
@@ -2581,7 +2637,8 @@
               "word": "anxiously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "instinct",
@@ -2604,7 +2661,7 @@
             "uk": "/ˈɪnstɪŋkt/",
             "us": "/ˈɪnstɪŋkt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "an instinct to do something",
@@ -2644,7 +2701,8 @@
               "word": "instinctively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "stimulus",
@@ -2704,7 +2762,8 @@
               "word": "stimulation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "personality trait",
@@ -2740,7 +2799,8 @@
               "word": "personality",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "self-esteem",
@@ -2776,7 +2836,8 @@
               "word": "esteem",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "short-term memory",
@@ -2798,14 +2859,15 @@
             "uk": "/ˌʃɔːt tɜːm ˈmeməri/",
             "us": "/ˌʃɔːrt tɜːrm ˈmeməri/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Repeating a phone number helps to keep it in short-term memory until it is written down.",
             "Lack of sleep has a noticeable effect on short-term memory."
           ],
           "senses": [],
-          "usage": "Short-term memory contrasts with long-term memory, where information is stored for much longer. Psychologists sometimes separate it from working memory, which also involves processing the information, but in general writing the two are often used in a similar way."
+          "usage": "Short-term memory contrasts with long-term memory, where information is stored for much longer. Psychologists sometimes separate it from working memory, which also involves processing the information, but in general writing the two are often used in a similar way.",
+          "levelSource": "derived"
         },
         {
           "word": "subconscious",
@@ -2828,7 +2890,7 @@
             "uk": "/ˌsʌbˈkɒnʃəs/",
             "us": "/ˌsʌbˈkɑːnʃəs/"
           },
-          "level": "C2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "subconscious + noun",
@@ -2858,7 +2920,8 @@
               "word": "subconsciously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "attention span",
@@ -2898,7 +2961,8 @@
               "word": "attentive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "impulse",
@@ -2921,7 +2985,7 @@
             "uk": "/ˈɪmpʌls/",
             "us": "/ˈɪmpʌls/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "an impulse to do something",
@@ -2962,7 +3026,8 @@
               "word": "impulsively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "cognition",
@@ -2999,7 +3064,8 @@
               "word": "cognitive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "conformity",
@@ -3022,7 +3088,7 @@
             "uk": "/kənˈfɔːməti/",
             "us": "/kənˈfɔːrməti/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "conformity to/with something",
@@ -3052,7 +3118,8 @@
               "word": "conformist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "cognitive bias",
@@ -3089,7 +3156,8 @@
               "word": "cognition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "empathy",
@@ -3134,7 +3202,8 @@
               "word": "empathetic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "reinforcement",
@@ -3157,7 +3226,7 @@
             "uk": "/ˌriːɪnˈfɔːsmənt/",
             "us": "/ˌriːɪnˈfɔːrsmənt/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Teachers who praise effort are using reinforcement to encourage good study habits.",
@@ -3184,7 +3253,8 @@
               "word": "reinforce",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "introvert",
@@ -3223,7 +3293,8 @@
               "word": "introversion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "recall",
@@ -3246,7 +3317,7 @@
             "uk": "/rɪˈkɔːl/",
             "us": "/rɪˈkɔːl/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "recalls, recalling, recalled",
           "patterns": [
             {
@@ -3288,7 +3359,8 @@
               ]
             }
           ],
-          "usage": "Recall is more formal than remember and suggests an effort to bring something back to mind; it is common in research reports (participants recalled...). Do not confuse it with remind, which means to make someone else remember. It is not normally used in the continuous form in this meaning."
+          "usage": "Recall is more formal than remember and suggests an effort to bring something back to mind; it is common in research reports (participants recalled...). Do not confuse it with remind, which means to make someone else remember. It is not normally used in the continuous form in this meaning.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "resilience",
@@ -3336,7 +3408,8 @@
               "word": "resilient",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "altruism",
@@ -3359,7 +3432,7 @@
             "uk": "/ˈæltruɪzəm/",
             "us": "/ˈæltruɪzəm/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Blood donation is often given as an example of altruism, since donors receive no payment.",
@@ -3376,7 +3449,8 @@
               "word": "altruist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "priming",
@@ -3423,7 +3497,8 @@
               "word": "primer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cognitive dissonance",
@@ -3460,7 +3535,8 @@
               "word": "dissonant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bystander effect",
@@ -3495,7 +3571,8 @@
               "word": "bystander",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "neuroplasticity",
@@ -3526,7 +3603,8 @@
             "The fact that adults can learn to play a musical instrument shows that neuroplasticity continues well beyond childhood."
           ],
           "senses": [],
-          "usage": "Neuroplasticity (also brain plasticity) is a technical, uncountable term. It is often used to challenge the old idea that the adult brain cannot change. Avoid exaggerated claims: it does not mean that every brain function can be fully restored."
+          "usage": "Neuroplasticity (also brain plasticity) is a technical, uncountable term. It is often used to challenge the old idea that the adult brain cannot change. Avoid exaggerated claims: it does not mean that every brain function can be fully restored.",
+          "levelSource": "estimate"
         },
         {
           "word": "introspection",
@@ -3563,7 +3641,8 @@
               "word": "introspective",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "delayed gratification",
@@ -3599,7 +3678,8 @@
               "word": "gratify",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rationalise",
@@ -3657,7 +3737,8 @@
               "word": "rational",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "habituation",
@@ -3694,7 +3775,8 @@
               "word": "habituate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "conditioning",
@@ -3741,7 +3823,8 @@
               "word": "conditioned",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "self-efficacy",
@@ -3778,7 +3861,8 @@
               "word": "efficacy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3809,7 +3893,7 @@
             "uk": "/ˌsɪvəlaɪˈzeɪʃn/",
             "us": "/ˌsɪvələˈzeɪʃn/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "The Indus Valley civilisation built cities with carefully planned streets and drainage systems.",
@@ -3844,7 +3928,8 @@
               "word": "civil",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "empire",
@@ -3867,7 +3952,7 @@
             "uk": "/ˈempaɪə(r)/",
             "us": "/ˈempaɪər/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Good roads and a common currency helped to hold the vast empire together.",
@@ -3895,7 +3980,8 @@
               "word": "imperialism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "settlement",
@@ -3918,7 +4004,7 @@
             "uk": "/ˈsetlmənt/",
             "us": "/ˈsetlmənt/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Archaeologists found traces of a settlement dating back more than five thousand years.",
@@ -3955,7 +4041,8 @@
               "word": "settler",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "ruins",
@@ -4036,7 +4123,8 @@
               "word": "ruinous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "era",
@@ -4059,7 +4147,7 @@
             "uk": "/ˈɪərə/",
             "us": "/ˈɪrə/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the era of something",
@@ -4079,7 +4167,8 @@
               ]
             }
           ],
-          "usage": "Era usually refers to a period identified by a particular feature or event (the Victorian era, the digital era). Age is similar but often more general, while epoch is more formal. A useful phrase for essays is mark the end of an era."
+          "usage": "Era usually refers to a period identified by a particular feature or event (the Victorian era, the digital era). Age is similar but often more general, while epoch is more formal. A useful phrase for essays is mark the end of an era.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "dynasty",
@@ -4102,7 +4191,7 @@
             "uk": "/ˈdɪnəsti/",
             "us": "/ˈdaɪnəsti/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Under the Tang dynasty, China's capital became one of the largest cities in the world.",
@@ -4122,7 +4211,8 @@
               "word": "dynastic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "excavation",
@@ -4174,7 +4264,8 @@
               "word": "excavator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "archaeologist",
@@ -4196,7 +4287,7 @@
             "uk": "/ˌɑːkiˈɒlədʒɪst/",
             "us": "/ˌɑːrkiˈɑːlədʒɪst/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Archaeologists use ground-penetrating radar to find buried walls without digging.",
@@ -4213,7 +4304,8 @@
               "word": "archaeological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "archive",
@@ -4268,7 +4360,8 @@
               "word": "archivist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "conquest",
@@ -4291,7 +4384,7 @@
             "uk": "/ˈkɒŋkwest/",
             "us": "/ˈkɑːŋkwest/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the conquest of something",
@@ -4327,7 +4420,8 @@
               "word": "conqueror",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "inscription",
@@ -4350,7 +4444,7 @@
             "uk": "/ɪnˈskrɪpʃn/",
             "us": "/ɪnˈskrɪpʃn/"
           },
-          "level": "C2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "An inscription on the base of the statue records the name of the ruler who ordered it.",
@@ -4370,7 +4464,8 @@
               "word": "inscribe",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "nomadic",
@@ -4422,7 +4517,8 @@
               "word": "nomadism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "relic",
@@ -4445,7 +4541,7 @@
             "uk": "/ˈrelɪk/",
             "us": "/ˈrelɪk/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a relic of/from something",
@@ -4465,7 +4561,8 @@
               ]
             }
           ],
-          "usage": "Relic often has a slightly negative meaning when used for customs or systems that seem outdated (a relic of the past). For physical objects, remains or remnant may be more neutral; vestige is formal and usually means a small trace of something larger."
+          "usage": "Relic often has a slightly negative meaning when used for customs or systems that seem outdated (a relic of the past). For physical objects, remains or remnant may be more neutral; vestige is formal and usually means a small trace of something larger.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "medieval",
@@ -4513,7 +4610,8 @@
               "word": "Middle Ages",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "prehistoric",
@@ -4536,7 +4634,7 @@
             "uk": "/ˌpriːhɪˈstɒrɪk/",
             "us": "/ˌpriːhɪˈstɔːrɪk/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "prehistoric + noun",
@@ -4562,7 +4660,8 @@
               "word": "prehistory",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "manuscript",
@@ -4599,7 +4698,8 @@
               ]
             }
           ],
-          "usage": "In history, a manuscript is a document written by hand; in publishing, it is any author's text before publication, including typed or digital ones. In academic writing it can be shortened to MS (plural MSS)."
+          "usage": "In history, a manuscript is a document written by hand; in publishing, it is any author's text before publication, including typed or digital ones. In academic writing it can be shortened to MS (plural MSS).",
+          "levelSource": "estimate"
         },
         {
           "word": "chronicle",
@@ -4653,7 +4753,8 @@
               "word": "chronological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "trade route",
@@ -4676,14 +4777,15 @@
             "uk": "/ˈtreɪd ruːt/",
             "us": "/ˈtreɪd ruːt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "The Silk Road was not a single road but a network of trade routes across Asia.",
             "When sea trade routes around Africa opened, overland caravan trade became less important."
           ],
           "senses": [],
-          "usage": "Trade route usually refers to a path used regularly for commerce in the past, by land or by sea; for modern ships, shipping lane is more usual. In American English, route is also pronounced /raʊt/."
+          "usage": "Trade route usually refers to a path used regularly for commerce in the past, by land or by sea; for modern ships, shipping lane is more usual. In American English, route is also pronounced /raʊt/.",
+          "levelSource": "derived"
         },
         {
           "word": "hunter-gatherer",
@@ -4705,14 +4807,15 @@
             "uk": "/ˌhʌntə ˈɡæðərə(r)/",
             "us": "/ˌhʌntər ˈɡæðərər/"
           },
-          "level": "C2",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "Some studies of modern hunter-gatherers suggest that they spend fewer hours obtaining food than many farmers do.",
             "The shift from hunter-gatherer life to farming changed people's diets, health and social structures."
           ],
           "senses": [],
-          "usage": "Hunter-gatherer is written with a hyphen and can be a noun or come before another noun (hunter-gatherer societies). Forager is a more technical alternative used by anthropologists. It contrasts with farmers and settled agricultural communities."
+          "usage": "Hunter-gatherer is written with a hyphen and can be a noun or come before another noun (hunter-gatherer societies). Forager is a more technical alternative used by anthropologists. It contrasts with farmers and settled agricultural communities.",
+          "levelSource": "derived"
         },
         {
           "word": "decipher",
@@ -4769,7 +4872,8 @@
               "word": "cipher",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "radiocarbon dating",
@@ -4799,7 +4903,8 @@
             "The accuracy of radiocarbon dating improved when scientists began to correct their results using tree-ring records."
           ],
           "senses": [],
-          "usage": "Radiocarbon dating is often shortened to carbon dating in general writing. It works only for material that was once alive, so stone tools and pottery are usually dated in other ways or by organic material found with them."
+          "usage": "Radiocarbon dating is often shortened to carbon dating in general writing. It works only for material that was once alive, so stone tools and pottery are usually dated in other ways or by organic material found with them.",
+          "levelSource": "estimate"
         },
         {
           "word": "antiquity",
@@ -4822,7 +4927,7 @@
             "uk": "/ænˈtɪkwəti/",
             "us": "/ænˈtɪkwəti/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [],
           "extraExamples": [
@@ -4855,7 +4960,8 @@
               "word": "antiquarian",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "feudal",
@@ -4903,7 +5009,8 @@
               "word": "feudalism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "iconography",
@@ -4949,7 +5056,8 @@
               "word": "iconic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "epoch",
@@ -4994,7 +5102,8 @@
               "word": "epochal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "primary source",
@@ -5017,14 +5126,15 @@
             "uk": "/ˌpraɪməri ˈsɔːs/",
             "us": "/ˌpraɪmeri ˈsɔːrs/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Students were asked to compare a primary source, such as a soldier's letter, with a modern textbook account.",
             "Primary sources can be biased, so historians check them against other evidence."
           ],
           "senses": [],
-          "usage": "A primary source comes from the time being studied (letters, photographs, official records); a secondary source, such as a textbook or article, analyses primary sources later. In science, a primary source is the original research paper."
+          "usage": "A primary source comes from the time being studied (letters, photographs, official records); a secondary source, such as a textbook or article, analyses primary sources later. In science, a primary source is the original research paper.",
+          "levelSource": "derived"
         },
         {
           "word": "subjugate",
@@ -5079,7 +5189,8 @@
               "word": "subjugation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "polity",
@@ -5102,7 +5213,7 @@
             "uk": "/ˈpɒləti/",
             "us": "/ˈpɑːləti/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [],
           "extraExamples": [
@@ -5120,7 +5231,8 @@
               "word": "politics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "subsistence",
@@ -5156,7 +5268,8 @@
               "word": "subsist",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -5222,7 +5335,8 @@
               "word": "inflationary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "recession",
@@ -5271,7 +5385,8 @@
               "word": "recede",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "profit margin",
@@ -5294,7 +5409,7 @@
             "uk": "/ˈprɒfɪt mɑːdʒɪn/",
             "us": "/ˈprɑːfɪt mɑːrdʒɪn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a profit margin of + percentage",
@@ -5316,7 +5431,8 @@
               "word": "profitability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "interest rate",
@@ -5339,7 +5455,7 @@
             "uk": "/ˈɪntrəst reɪt/",
             "us": "/ˈɪntrəst reɪt/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "an interest rate of + percentage",
@@ -5351,7 +5467,8 @@
             "When interest rates rise, homeowners with variable-rate mortgages face higher monthly payments."
           ],
           "senses": [],
-          "usage": "Interest rate is usually plural when talking about the economy in general (interest rates rise or fall). Use raise, cut or lower interest rates for central bank decisions. Interest alone means the money paid, while the interest rate is the percentage."
+          "usage": "Interest rate is usually plural when talking about the economy in general (interest rates rise or fall). Use raise, cut or lower interest rates for central bank decisions. Interest alone means the money paid, while the interest rate is the percentage.",
+          "levelSource": "derived"
         },
         {
           "word": "dividend",
@@ -5407,7 +5524,8 @@
               "word": "divide",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "market share",
@@ -5430,7 +5548,7 @@
             "uk": "/ˌmɑːkɪt ˈʃeə(r)/",
             "us": "/ˌmɑːrkɪt ˈʃer/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a market share of + percentage",
@@ -5442,7 +5560,8 @@
             "Electric vehicles have steadily increased their market share in several European countries."
           ],
           "senses": [],
-          "usage": "Market share is uncountable when used generally (gain or lose market share) and countable with a figure (a market share of 20%). In Task 1 it is useful for describing pie charts that show how sales are divided between companies."
+          "usage": "Market share is uncountable when used generally (gain or lose market share) and countable with a figure (a market share of 20%). In Task 1 it is useful for describing pie charts that show how sales are divided between companies.",
+          "levelSource": "derived"
         },
         {
           "word": "shareholder",
@@ -5487,7 +5606,8 @@
               "word": "shareholding",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "start-up",
@@ -5510,7 +5630,7 @@
             "uk": "/ˈstɑːt ʌp/",
             "us": "/ˈstɑːrt ʌp/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [],
           "extraExamples": [
             "Many start-ups rely on investors to fund their growth before they make a profit.",
@@ -5531,7 +5651,8 @@
               "word": "start",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "turnover",
@@ -5586,7 +5707,8 @@
               "word": "turn over phrasal",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "consumer spending",
@@ -5609,7 +5731,7 @@
             "uk": "/kənˌsjuːmə ˈspendɪŋ/",
             "us": "/kənˌsuːmər ˈspendɪŋ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Consumer spending usually rises in the weeks before major holidays.",
@@ -5626,7 +5748,8 @@
               "word": "consumption",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "monopoly",
@@ -5684,7 +5807,8 @@
               "word": "monopolistic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "commodity",
@@ -5707,7 +5831,7 @@
             "uk": "/kəˈmɒdəti/",
             "us": "/kəˈmɑːdəti/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [],
           "extraExamples": [
             "Coffee is one of the most widely traded agricultural commodities in the world.",
@@ -5722,7 +5846,8 @@
               ]
             }
           ],
-          "usage": "In economics, commodities are basic goods that are much the same whoever produces them (wheat, copper, oil), unlike branded products. In general writing, commodity can describe anything valuable (a precious commodity). It is countable."
+          "usage": "In economics, commodities are basic goods that are much the same whoever produces them (wheat, copper, oil), unlike branded products. In general writing, commodity can describe anything valuable (a precious commodity). It is countable.",
+          "levelSource": "Octanove"
         },
         {
           "word": "privatisation",
@@ -5767,7 +5892,8 @@
               "word": "private",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "niche market",
@@ -5790,14 +5916,15 @@
             "uk": "/ˌniːʃ ˈmɑːkɪt/",
             "us": "/ˌnɪtʃ ˈmɑːrkɪt/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Small breweries have found a profitable niche market among drinkers looking for unusual flavours.",
             "Electric cars were once a niche market, but in some countries they have now become mainstream."
           ],
           "senses": [],
-          "usage": "A niche market is small and specialised, the opposite of a mass market. Niche can also be used alone before a noun (niche products). British speakers usually say /niːʃ/, while many Americans say /nɪtʃ/."
+          "usage": "A niche market is small and specialised, the opposite of a mass market. Niche can also be used alone before a noun (niche products). British speakers usually say /niːʃ/, while many Americans say /nɪtʃ/.",
+          "levelSource": "derived"
         },
         {
           "word": "purchasing power",
@@ -5820,7 +5947,7 @@
             "uk": "/ˈpɜːtʃəsɪŋ paʊə(r)/",
             "us": "/ˈpɜːrtʃəsɪŋ paʊər/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the purchasing power of something",
@@ -5838,7 +5965,8 @@
               "word": "purchase",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "overheads",
@@ -5868,7 +5996,8 @@
             "Small shops often struggle to cover their overheads when rents rise."
           ],
           "senses": [],
-          "usage": "Overheads is a plural noun in British English; American English usually uses the uncountable overhead. It means regular running costs that do not depend on how much a business produces, unlike variable costs such as raw materials."
+          "usage": "Overheads is a plural noun in British English; American English usually uses the uncountable overhead. It means regular running costs that do not depend on how much a business produces, unlike variable costs such as raw materials.",
+          "levelSource": "estimate"
         },
         {
           "word": "merger",
@@ -5891,7 +6020,7 @@
             "uk": "/ˈmɜːdʒə(r)/",
             "us": "/ˈmɜːrdʒər/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a merger between/with somebody",
@@ -5909,7 +6038,8 @@
               "word": "merge",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "stakeholder",
@@ -5945,7 +6075,8 @@
               "word": "stake",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "market forces",
@@ -5968,14 +6099,15 @@
             "uk": "/ˌmɑːkɪt ˈfɔːsɪz/",
             "us": "/ˌmɑːrkɪt ˈfɔːrsɪz/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "Supporters of free trade believe that market forces allocate resources more efficiently than governments.",
             "In a crisis, governments may intervene because market forces alone cannot protect the most vulnerable."
           ],
           "senses": [],
-          "usage": "Market forces is always plural. It often appears in debates about how far the state should intervene in the economy (leave something to market forces). Supply and demand is the simpler term for the same idea."
+          "usage": "Market forces is always plural. It often appears in debates about how far the state should intervene in the economy (leave something to market forces). Supply and demand is the simpler term for the same idea.",
+          "levelSource": "derived"
         },
         {
           "word": "gross domestic product",
@@ -5998,14 +6130,15 @@
             "uk": "/ˌɡrəʊs dəˌmestɪk ˈprɒdʌkt/",
             "us": "/ˌɡroʊs dəˌmestɪk ˈprɑːdʌkt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Tourism accounts for a large share of gross domestic product in many island nations.",
             "Gross domestic product fell sharply in the second quarter as factories closed."
           ],
           "senses": [],
-          "usage": "Gross domestic product is usually shortened to GDP after the first mention. GDP per capita (per person) is better for comparing living standards between countries. Do not confuse it with GNI or GNP, which include income earned abroad."
+          "usage": "Gross domestic product is usually shortened to GDP after the first mention. GDP per capita (per person) is better for comparing living standards between countries. Do not confuse it with GNI or GNP, which include income earned abroad.",
+          "levelSource": "derived"
         },
         {
           "word": "liquidity",
@@ -6053,7 +6186,8 @@
               "word": "liquidate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "deflation",
@@ -6106,7 +6240,8 @@
               "word": "deflationary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "diminishing returns",
@@ -6141,7 +6276,8 @@
               "word": "diminish",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "insolvency",
@@ -6182,7 +6318,8 @@
               "word": "solvency",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stagnation",
@@ -6229,7 +6366,8 @@
               "word": "stagnant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "monetary policy",
@@ -6266,7 +6404,8 @@
               "word": "money",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "oligopoly",
@@ -6302,7 +6441,8 @@
               "word": "oligopolistic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "elasticity",
@@ -6350,7 +6490,8 @@
               "word": "inelastic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "speculative bubble",
@@ -6373,7 +6514,7 @@
             "uk": "/ˌspekjələtɪv ˈbʌbl/",
             "us": "/ˌspekjəleɪtɪv ˈbʌbl/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "When the speculative bubble in house prices burst, many owners found that their homes were worth less than their mortgages.",
@@ -6394,7 +6535,8 @@
               "word": "speculator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "collateral",
@@ -6447,7 +6589,8 @@
               ]
             }
           ],
-          "usage": "Collateral is uncountable in its financial meaning: say offer collateral or use something as collateral, not 'a collateral'. Security is a close synonym in banking. The adjective use, especially collateral damage, refers to harm that was not intended."
+          "usage": "Collateral is uncountable in its financial meaning: say offer collateral or use something as collateral, not 'a collateral'. Security is a close synonym in banking. The adjective use, especially collateral damage, refers to harm that was not intended.",
+          "levelSource": "estimate"
         }
       ]
     }

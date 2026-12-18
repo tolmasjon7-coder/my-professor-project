@@ -70,7 +70,8 @@
               "word": "purification",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "assay",
@@ -120,7 +121,8 @@
             }
           ],
           "usage": "Assay is a technical word used in chemistry, biology and mining reports for a precise measuring procedure. In everyday writing, test or analysis is more natural; do not use assay for an exam or for a written essay (that is essay, a different word).",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "helix",
@@ -163,7 +165,8 @@
               "word": "helical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "spectroscopy",
@@ -213,7 +216,8 @@
               "word": "spectroscope",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nebula",
@@ -256,7 +260,8 @@
               "word": "nebulous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "phenotype",
@@ -302,7 +307,8 @@
               "word": "genotype",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "microbiology",
@@ -351,7 +357,8 @@
               "word": "microbe",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "alkaline",
@@ -400,7 +407,8 @@
               "word": "alkalinity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stratum",
@@ -459,7 +467,8 @@
               "word": "stratified",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hydrocarbon",
@@ -502,7 +511,8 @@
               "word": "hydrogen",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -563,7 +573,8 @@
             }
           ],
           "usage": "In health and science texts airborne means 'carried by the air'. It can also describe aircraft or soldiers that are flying; do not confuse it with waterborne (carried by water) or foodborne.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "cerebral",
@@ -607,7 +618,8 @@
             }
           ],
           "usage": "In medical writing cerebral simply means 'of the brain' and is used before a noun. Describing a person or a film as cerebral means it is intellectual rather than emotional, which can be praise or mild criticism.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "dosage",
@@ -652,7 +664,8 @@
               "word": "dose",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "additive",
@@ -675,7 +688,7 @@
             "uk": "/ˈædətɪv/",
             "us": "/ˈædətɪv/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "an additive to / in something",
@@ -706,7 +719,8 @@
               "word": "addition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "ligament",
@@ -748,7 +762,8 @@
               "word": "tendon",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "asbestos",
@@ -786,7 +801,8 @@
               "word": "asbestosis",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "psychotic",
@@ -841,7 +857,8 @@
               "word": "psychosis",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hemorrhage",
@@ -900,7 +917,8 @@
               "word": "hemorrhagic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "spasm",
@@ -953,7 +971,8 @@
               "word": "spasmodic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "frail",
@@ -1006,7 +1025,8 @@
               "word": "frailty",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "smallpox",
@@ -1044,7 +1064,8 @@
               "word": "chickenpox",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "follicle",
@@ -1091,7 +1112,8 @@
               "word": "follicular",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fluoride",
@@ -1133,7 +1155,8 @@
               "word": "fluorine",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1164,7 +1187,7 @@
             "uk": "/swɔːm/",
             "us": "/swɔːrm/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "swarms, swarming, swarmed",
           "patterns": [
             {
@@ -1193,7 +1216,8 @@
             }
           ],
           "usage": "Swarm is used for large moving groups of insects, and by extension for crowds of people moving busily ('swarms of tourists'). A flock is used for birds or sheep, a herd for cattle and a school or shoal for fish.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "catastrophe",
@@ -1216,7 +1240,7 @@
             "uk": "/kəˈtæstrəfi/",
             "us": "/kəˈtæstrəfi/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a catastrophe for somebody/something",
@@ -1242,7 +1266,8 @@
               "word": "catastrophically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "shrub",
@@ -1287,7 +1312,8 @@
               "word": "shrubby",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "oasis",
@@ -1335,7 +1361,8 @@
             }
           ],
           "usage": "In geography texts oasis means a fertile spot in a desert; figuratively it describes a pleasant, quiet place surrounded by something unpleasant ('an oasis of calm'). The plural is oases /əʊˈeɪsiːz/.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "rainforest",
@@ -1358,7 +1385,7 @@
             "uk": "/ˈreɪnfɒrɪst/",
             "us": "/ˈreɪnfɔːrɪst/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "in the rainforest",
@@ -1376,7 +1403,8 @@
               "word": "deforestation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "abound",
@@ -1399,7 +1427,7 @@
             "uk": "/əˈbaʊnd/",
             "us": "/əˈbaʊnd/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "forms": "abounds, abounding, abounded",
           "patterns": [
@@ -1427,7 +1455,8 @@
               "word": "abundance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "vulture",
@@ -1471,7 +1500,8 @@
             }
           ],
           "usage": "Vulture is used literally for the bird and figuratively, disapprovingly, for a person or company that profits from others' problems ('vulture funds'). Scavenger is the general term for any animal that eats dead remains.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "abyss",
@@ -1521,7 +1551,8 @@
               "word": "abyssal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cavern",
@@ -1562,7 +1593,8 @@
               "word": "cavernous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "iceberg",
@@ -1607,7 +1639,8 @@
             }
           ],
           "usage": "The idiom the tip of the iceberg means that the problem you can see is only a small part of a much larger one, and it is very common in journalism. An ice floe is a flat sheet of floating ice, smaller and thinner than an iceberg.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "untouched",
@@ -1660,7 +1693,8 @@
             }
           ],
           "usage": "Untouched stresses that nothing has changed or damaged something; unspoiled and pristine are positive words used mainly for natural places. Untouched can also describe food that has not been eaten ('her meal lay untouched').",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "leach",
@@ -1710,7 +1744,8 @@
               "word": "leachate",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "blight",
@@ -1761,7 +1796,8 @@
               "word": "blighted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "tectonic",
@@ -1814,7 +1850,8 @@
               "word": "plate tectonics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1863,7 +1900,8 @@
               "word": "block",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "disarm",
@@ -1926,7 +1964,8 @@
               "word": "disarming",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rightful",
@@ -1975,7 +2014,8 @@
               "word": "right",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "adjourn",
@@ -2022,7 +2062,8 @@
               "word": "adjournment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "renounce",
@@ -2069,7 +2110,8 @@
               "word": "renunciation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "decentralize",
@@ -2119,7 +2161,8 @@
               "word": "centralize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "discontent",
@@ -2169,7 +2212,8 @@
               "word": "content",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dissident",
@@ -2192,7 +2236,7 @@
             "uk": "/ˈdɪsɪdənt/",
             "us": "/ˈdɪsɪdənt/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a dissident in / from a country",
@@ -2218,7 +2262,8 @@
               "word": "dissent",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "totalitarian",
@@ -2267,7 +2312,8 @@
               "word": "totalitarianism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "outspoken",
@@ -2312,7 +2358,8 @@
               "word": "outspokenness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "materialism",
@@ -2365,7 +2412,8 @@
               "word": "materialist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "perjury",
@@ -2415,7 +2463,8 @@
               "word": "perjurer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "inquest",
@@ -2463,7 +2512,8 @@
             }
           ],
           "usage": "In Britain an inquest is a legal hearing led by a coroner into an unexpected death. An inquiry is a broader official investigation into any problem. Informally, inquest can mean a long discussion about why something failed.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "incriminate",
@@ -2513,7 +2563,8 @@
               "word": "incriminating",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "secede",
@@ -2560,7 +2611,8 @@
               "word": "secessionist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "underdog",
@@ -2596,7 +2648,8 @@
           ],
           "senses": [],
           "usage": "Underdog is used for competitions, elections, legal battles and business; people often feel sympathy for the underdog. Outsider is a close synonym in sport and politics; long shot is informal and focuses on the low chance of success.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2656,7 +2709,8 @@
               "word": "take over",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stint",
@@ -2697,7 +2751,8 @@
           ],
           "senses": [],
           "usage": "Stint refers to a limited period in a job or role, often temporary. Spell is a similar but more general word ('a spell of bad weather'); term is used for official fixed periods, such as a term of office.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "inefficient",
@@ -2750,7 +2805,8 @@
               "word": "efficient",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "landowner",
@@ -2791,7 +2847,8 @@
               "word": "landownership",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "privatize",
@@ -2841,7 +2898,8 @@
               "word": "private",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "turnaround",
@@ -2890,7 +2948,8 @@
             }
           ],
           "usage": "Turnaround is used mainly in business and journalism for a change from failure to success. Recovery is more gradual and general; reversal can be in either direction. In logistics, turnaround time is the time needed to unload, reload or complete a task.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "impoverish",
@@ -2948,7 +3007,8 @@
               "word": "poverty",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "taxable",
@@ -2997,7 +3057,8 @@
               "word": "taxation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "devalue",
@@ -3055,7 +3116,8 @@
               "word": "value",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mismatch",
@@ -3108,7 +3170,8 @@
               "word": "mismatched",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "novice",
@@ -3151,7 +3214,8 @@
             }
           ],
           "usage": "Novice is slightly more formal than beginner and is common in research comparing levels of skill ('novice and expert readers'). It can be used before a noun ('novice teachers'). In religion, a novice is someone training to become a monk or nun.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3218,7 +3282,8 @@
               "word": "domination",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "diocese",
@@ -3264,7 +3329,8 @@
               "word": "bishop",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "perish",
@@ -3319,7 +3385,8 @@
               "word": "perishable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "annihilate",
@@ -3373,7 +3440,8 @@
               "word": "annihilation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "smelt",
@@ -3420,7 +3488,8 @@
               "word": "smelting",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "consecrate",
@@ -3485,7 +3554,8 @@
               "word": "sacred",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mutiny",
@@ -3544,7 +3614,8 @@
               "word": "mutineer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "barbaric",
@@ -3597,7 +3668,8 @@
               "word": "barbarian",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "conscript",
@@ -3651,7 +3723,8 @@
               "word": "conscription",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "imperialist",
@@ -3708,7 +3781,8 @@
               "word": "empire",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "gunpowder",
@@ -3749,7 +3823,8 @@
               "word": "powder",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3780,7 +3855,7 @@
             "uk": "/ˈtɔːment/",
             "us": "/ˈtɔːrment/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "the torment of something",
@@ -3815,7 +3890,8 @@
               "word": "tormented",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "startle",
@@ -3838,7 +3914,7 @@
             "uk": "/ˈstɑːtl/",
             "us": "/ˈstɑːrtl/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "startles, startling, startled",
           "patterns": [
             {
@@ -3869,7 +3945,8 @@
               "word": "startled",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "remorse",
@@ -3892,7 +3969,7 @@
             "uk": "/rɪˈmɔːs/",
             "us": "/rɪˈmɔːrs/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "remorse for / about something",
@@ -3918,7 +3995,8 @@
               "word": "remorseless",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "hypnosis",
@@ -3967,7 +4045,8 @@
               "word": "hypnotist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nostalgic",
@@ -3990,7 +4069,7 @@
             "uk": "/nɒˈstældʒɪk/",
             "us": "/nəˈstældʒɪk/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "nostalgic for / about something",
@@ -4016,7 +4095,8 @@
               "word": "nostalgically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "complacent",
@@ -4065,7 +4145,8 @@
               "word": "complacently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bystander",
@@ -4101,7 +4182,8 @@
           ],
           "senses": [],
           "usage": "Bystander is common in psychology ('the bystander effect') and news reports ('innocent bystanders'). An onlooker watches something, often out of curiosity; a witness sees an event and may give evidence about it.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "primal",
@@ -4142,7 +4224,8 @@
               "word": "primeval",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "disapprove",
@@ -4200,7 +4283,8 @@
               "word": "disapproving",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -4258,7 +4342,8 @@
               "word": "detonator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "malfunction",
@@ -4281,7 +4366,7 @@
             "uk": "/ˌmælˈfʌŋkʃn/",
             "us": "/ˌmælˈfʌŋkʃn/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "a malfunction in / of something",
@@ -4307,7 +4392,8 @@
               "word": "function",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "defective",
@@ -4352,7 +4438,8 @@
               "word": "defect",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "overheat",
@@ -4405,7 +4492,8 @@
               "word": "heat",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cobalt",
@@ -4438,7 +4526,8 @@
           ],
           "senses": [],
           "usage": "Cobalt is uncountable when it means the metal. Cobalt blue is a deep blue colour. In news about electric vehicles and mining, cobalt is often mentioned alongside lithium and nickel.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4488,7 +4577,8 @@
           ],
           "senses": [],
           "usage": "In linguistics, corpus means a structured collection of texts used for analysis. More generally, it means a whole body of writing on a subject or by one author. The plural is corpora (or corpuses).",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "exposition",
@@ -4541,7 +4631,8 @@
               "word": "expository",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "choreography",
@@ -4597,7 +4688,8 @@
               "word": "choreographic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "sublime",
@@ -4653,7 +4745,8 @@
               "word": "sublimely",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "proverb",
@@ -4676,7 +4769,7 @@
             "uk": "/ˈprɒvɜːb/",
             "us": "/ˈprɑːvɜːrb/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a proverb about something",
@@ -4694,7 +4787,8 @@
               "word": "proverbial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "monologue",
@@ -4736,7 +4830,8 @@
               "word": "dialogue",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "epitome",
@@ -4778,7 +4873,8 @@
               "word": "epitomize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4842,7 +4938,8 @@
               "word": "mature",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "akin",
@@ -4888,7 +4985,8 @@
               "word": "kin",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "maverick",
@@ -4932,7 +5030,8 @@
             }
           ],
           "usage": "Maverick can be admiring (original, brave) or critical (difficult, unpredictable). It is often used before a noun ('a maverick politician'). Nonconformist is more formal; rebel suggests active opposition.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "invaluable",
@@ -4981,7 +5080,8 @@
               "word": "valuable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "coarse",
@@ -5004,7 +5104,7 @@
             "uk": "/kɔːs/",
             "us": "/kɔːrs/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "coarser, coarsest",
           "patterns": [
             {
@@ -5038,7 +5138,8 @@
               "word": "coarsen",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "irresistible",
@@ -5061,7 +5162,7 @@
             "uk": "/ˌɪrɪˈzɪstəbl/",
             "us": "/ˌɪrɪˈzɪstəbl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "irresistible to somebody",
@@ -5087,7 +5188,8 @@
               "word": "resist",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "immaculate",
@@ -5128,7 +5230,8 @@
               "word": "immaculately",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sleek",
@@ -5170,7 +5273,8 @@
               "word": "sleekly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "eerie",
@@ -5220,7 +5324,8 @@
               "word": "eeriness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "notoriously",
@@ -5264,7 +5369,8 @@
               "word": "notoriety",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -5326,7 +5432,8 @@
             }
           ],
           "usage": "Verge is mostly used in the phrase 'on the verge of', which can be positive or negative. 'On the brink of' is very similar but usually suggests something dangerous or bad. In British English, a verge is also the strip of grass beside a road.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "normalize",
@@ -5376,7 +5483,8 @@
               "word": "normal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "muster",
@@ -5431,7 +5539,8 @@
             }
           ],
           "usage": "Muster is used mostly with support, courage, strength, energy and votes, often in negative sentences ('could not muster'). Summon is similar for courage; gather is more general. Historically, muster also means to bring soldiers together.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "redefine",
@@ -5481,7 +5590,8 @@
               "word": "define",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "derail",
@@ -5530,7 +5640,8 @@
               "word": "derailment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tinker",
@@ -5553,7 +5664,7 @@
             "uk": "/ˈtɪŋkə(r)/",
             "us": "/ˈtɪŋkər/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "tinkers, tinkering, tinkered",
           "patterns": [
             {
@@ -5579,7 +5690,8 @@
             }
           ],
           "usage": "Tinker is often slightly critical, suggesting changes that are small, unskilled or not serious enough ('tinker at the edges'). Adjust is neutral. Historically, a tinker was a travelling person who mended pots and pans.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "expedite",
@@ -5602,7 +5714,7 @@
             "uk": "/ˈekspədaɪt/",
             "us": "/ˈekspədaɪt/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "forms": "expedites, expediting, expedited",
           "patterns": [
@@ -5626,7 +5738,8 @@
               "word": "expeditious",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "falter",
@@ -5649,7 +5762,7 @@
             "uk": "/ˈfɔːltə(r)/",
             "us": "/ˈfɔːltər/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "falters, faltering, faltered",
           "patterns": [
             {
@@ -5680,7 +5793,8 @@
               "word": "faltering",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -5742,7 +5856,8 @@
               "word": "overstate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "snapshot",
@@ -5785,7 +5900,8 @@
             }
           ],
           "usage": "In academic writing, snapshot is often used to point out a limitation: a snapshot shows one moment, not change over time. Overview suggests a broader summary; glimpse suggests only a very brief view. Its literal meaning is an informal photograph.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "futile",
@@ -5831,7 +5947,8 @@
               "word": "futility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "foresee",
@@ -5854,7 +5971,7 @@
             "uk": "/fɔːˈsiː/",
             "us": "/fɔːrˈsiː/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "foresees, foreseeing, foresaw, foreseen",
           "patterns": [
             {
@@ -5881,7 +5998,8 @@
               "word": "unforeseen",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "irrespective",
@@ -5927,7 +6045,8 @@
               "word": "respective",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hindsight",
@@ -5971,7 +6090,8 @@
               "word": "foresight",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "dispel",
@@ -6009,7 +6129,8 @@
           ],
           "senses": [],
           "usage": "Dispel is formal and is used with myth, fear, doubt, rumour, notion and similar nouns. It is not used for physical things except in literary texts ('the sun dispelled the mist'). Note the spelling: dispelled, dispelling.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "pitfall",
@@ -6049,7 +6170,8 @@
           ],
           "senses": [],
           "usage": "Pitfall is usually plural ('the pitfalls of') and is common in advice and academic texts about methods. Trap suggests something that catches you; drawback is a disadvantage that is already known, not a hidden danger.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     }

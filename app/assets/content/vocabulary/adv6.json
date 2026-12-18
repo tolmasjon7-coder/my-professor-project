@@ -58,7 +58,8 @@
               ]
             }
           ],
-          "usage": "In scientific writing, gradient means how quickly something changes over distance (a temperature or concentration gradient). In everyday British English it usually means the steepness of a road; slope and incline describe the surface itself, not a rate of change."
+          "usage": "In scientific writing, gradient means how quickly something changes over distance (a temperature or concentration gradient). In everyday British English it usually means the steepness of a road; slope and incline describe the surface itself, not a rate of change.",
+          "levelSource": "estimate"
         },
         {
           "word": "fluorescent",
@@ -110,7 +111,8 @@
               "word": "fluorescence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "modulate",
@@ -175,7 +177,8 @@
               "word": "modulator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "electrolyte",
@@ -218,7 +221,8 @@
               "word": "electrolytic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mutate",
@@ -275,7 +279,8 @@
               "word": "mutant",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "splice",
@@ -329,7 +334,8 @@
               "word": "splicing",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "crystalline",
@@ -386,7 +392,8 @@
               "word": "crystallize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "vertebrate",
@@ -439,7 +446,8 @@
               "word": "vertebra",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "approximate",
@@ -498,7 +506,8 @@
               "word": "approximation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "unravel",
@@ -548,7 +557,8 @@
               ]
             }
           ],
-          "usage": "Unravel has an object when it means solving something complex (unravel a mystery) and no object when it means falling apart (the plan unravelled). Solve is general; decipher is used for codes or difficult writing. British English doubles the l (unravelled)."
+          "usage": "Unravel has an object when it means solving something complex (unravel a mystery) and no object when it means falling apart (the plan unravelled). Solve is general; decipher is used for codes or difficult writing. British English doubles the l (unravelled).",
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -596,7 +606,8 @@
               "word": "glandular",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "numb",
@@ -661,7 +672,8 @@
               "word": "numbing",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "cortex",
@@ -711,7 +723,8 @@
               "word": "cortical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "thyroid",
@@ -744,7 +757,8 @@
             "In areas where the soil lacks iodine, thyroid problems were once very common."
           ],
           "senses": [],
-          "usage": "Thyroid can be a noun (her thyroid) or be used before another noun (thyroid gland, thyroid function). Doctors describe a thyroid that makes too little hormone as underactive and one that makes too much as overactive."
+          "usage": "Thyroid can be a noun (her thyroid) or be used before another noun (thyroid gland, thyroid function). Doctors describe a thyroid that makes too little hormone as underactive and one that makes too much as overactive.",
+          "levelSource": "estimate"
         },
         {
           "word": "vertebra",
@@ -790,7 +804,8 @@
               "word": "vertebrate",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "antigen",
@@ -831,7 +846,8 @@
               "word": "antigenic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fetal",
@@ -880,7 +896,8 @@
               "word": "fetus",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sanitary",
@@ -903,7 +920,7 @@
             "uk": "/ˈsænətri/",
             "us": "/ˈsænəteri/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "sanitary + noun",
@@ -929,7 +946,8 @@
               "word": "sanitize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "transfusion",
@@ -951,7 +969,7 @@
             "uk": "/trænsˈfjuːʒn/",
             "us": "/trænsˈfjuːʒn/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "medical",
           "patterns": [
             {
@@ -977,7 +995,8 @@
               "word": "transfuse",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -1034,7 +1053,8 @@
               "word": "upstream",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pasture",
@@ -1082,7 +1102,8 @@
               "word": "pastoral",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "poach",
@@ -1144,7 +1165,8 @@
               "word": "poaching",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "canopy",
@@ -1186,7 +1208,8 @@
               ]
             }
           ],
-          "usage": "In ecology, the canopy is the upper layer of a forest formed by treetops; the layer below is the understorey and the bottom is the forest floor. In everyday use, a canopy is a cloth roof over a bed, doorway or stall."
+          "usage": "In ecology, the canopy is the upper layer of a forest formed by treetops; the layer below is the understorey and the bottom is the forest floor. In everyday use, a canopy is a cloth roof over a bed, doorway or stall.",
+          "levelSource": "estimate"
         },
         {
           "word": "sprawl",
@@ -1209,7 +1232,7 @@
             "uk": "/sprɔːl/",
             "us": "/sprɔːl/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "the sprawl of something",
@@ -1242,7 +1265,8 @@
               "word": "sprawling",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "glacial",
@@ -1299,7 +1323,8 @@
               "word": "glaciation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "keystone",
@@ -1341,7 +1366,8 @@
               ]
             }
           ],
-          "usage": "Keystone and cornerstone both mean the most essential part of something; in ecology only keystone is used, in the fixed term keystone species (one that has a very large effect on its ecosystem). Linchpin is more often used for a person or element that holds a system together."
+          "usage": "Keystone and cornerstone both mean the most essential part of something; in ecology only keystone is used, in the fixed term keystone species (one that has a very large effect on its ecosystem). Linchpin is more often used for a person or element that holds a system together.",
+          "levelSource": "estimate"
         },
         {
           "word": "cove",
@@ -1376,7 +1402,8 @@
             "Seals often rest on the beaches of small coves where people rarely go."
           ],
           "senses": [],
-          "usage": "A cove is smaller and more enclosed than a bay; an inlet is a narrow strip of water reaching into the land. Cove is common in place names and in travel and geography texts."
+          "usage": "A cove is smaller and more enclosed than a bay; an inlet is a narrow strip of water reaching into the land. Cove is common in place names and in travel and geography texts.",
+          "levelSource": "estimate"
         },
         {
           "word": "predatory",
@@ -1429,7 +1456,8 @@
               "word": "predation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "incinerate",
@@ -1480,7 +1508,8 @@
               "word": "incineration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1529,7 +1558,8 @@
               "word": "turn out",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "backlash",
@@ -1576,7 +1606,8 @@
               "label": "technical"
             }
           ],
-          "usage": "Backlash is stronger than reaction and suggests anger from many people, often against change (a backlash against the reforms). An outcry is a loud public protest, usually immediate; a backlash can build up over time."
+          "usage": "Backlash is stronger than reaction and suggests anger from many people, often against change (a backlash against the reforms). An outcry is a loud public protest, usually immediate; a backlash can build up over time.",
+          "levelSource": "estimate"
         },
         {
           "word": "evade",
@@ -1634,7 +1665,8 @@
               "word": "evasive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "collude",
@@ -1685,7 +1717,8 @@
               "word": "collusion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "alienate",
@@ -1708,7 +1741,7 @@
             "uk": "/ˈeɪliəneɪt/",
             "us": "/ˈeɪliəneɪt/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "alienates, alienating, alienated",
           "patterns": [
             {
@@ -1747,7 +1780,8 @@
               "word": "alien",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "misogyny",
@@ -1793,7 +1827,8 @@
               "word": "misogynistic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "oust",
@@ -1839,7 +1874,8 @@
               "word": "ouster",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "turmoil",
@@ -1878,7 +1914,8 @@
             "Years of emotional turmoil followed the family's move abroad."
           ],
           "senses": [],
-          "usage": "Turmoil suggests confusion and anxiety affecting a whole situation, country or person's mind; chaos is complete disorder; upheaval is a big, sudden change. It is usually uncountable: say a period of turmoil."
+          "usage": "Turmoil suggests confusion and anxiety affecting a whole situation, country or person's mind; chaos is complete disorder; upheaval is a big, sudden change. It is usually uncountable: say a period of turmoil.",
+          "levelSource": "Octanove"
         },
         {
           "word": "meddle",
@@ -1929,7 +1966,8 @@
               "word": "meddlesome",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "penal",
@@ -1975,7 +2013,8 @@
               "word": "penalize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "undocumented",
@@ -2028,7 +2067,8 @@
               "word": "document",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "embargo",
@@ -2082,7 +2122,8 @@
               ]
             }
           ],
-          "usage": "An embargo is an official government ban on trade, often with a whole country (a trade or arms embargo); sanctions are a wider set of penalties. A boycott is when people or groups choose not to buy or take part, not an official order."
+          "usage": "An embargo is an official government ban on trade, often with a whole country (a trade or arms embargo); sanctions are a wider set of penalties. A boycott is when people or groups choose not to buy or take part, not an official order.",
+          "levelSource": "estimate"
         },
         {
           "word": "vanguard",
@@ -2125,7 +2166,8 @@
               ]
             }
           ],
-          "usage": "Vanguard is formal and is used mainly in the phrase in/at the vanguard of, meaning leading a change. Forefront is more common and neutral. Avant-garde is related but refers to new, experimental art."
+          "usage": "Vanguard is formal and is used mainly in the phrase in/at the vanguard of, meaning leading a change. Forefront is more common and neutral. Avant-garde is related but refers to new, experimental art.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2156,7 +2198,7 @@
             "uk": "/ˈprɒspərəs/",
             "us": "/ˈprɑːspərəs/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "prosperous + noun",
@@ -2182,7 +2224,8 @@
               "word": "prosperity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "rebate",
@@ -2217,7 +2260,8 @@
             "The energy company paid rebates to customers who had been overcharged."
           ],
           "senses": [],
-          "usage": "A rebate is money paid back after you have paid, often by a government or company (a tax rebate); a refund returns all or part of the money for something faulty or cancelled; a discount reduces the price before you pay."
+          "usage": "A rebate is money paid back after you have paid, often by a government or company (a tax rebate); a refund returns all or part of the money for something faulty or cancelled; a discount reduces the price before you pay.",
+          "levelSource": "estimate"
         },
         {
           "word": "ledger",
@@ -2252,7 +2296,8 @@
             "Clerks spent hours copying figures from one ledger to another."
           ],
           "senses": [],
-          "usage": "A ledger is a formal record of financial transactions; account book is more everyday. In technology, a distributed ledger (such as a blockchain) is a shared digital record. Do not confuse ledger with ledge, a narrow shelf."
+          "usage": "A ledger is a formal record of financial transactions; account book is more everyday. In technology, a distributed ledger (such as a blockchain) is a shared digital record. Do not confuse ledger with ledge, a narrow shelf.",
+          "levelSource": "estimate"
         },
         {
           "word": "evasion",
@@ -2310,7 +2355,8 @@
               "word": "evasive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "indebted",
@@ -2333,7 +2379,7 @@
             "uk": "/ɪnˈdetɪd/",
             "us": "/ɪnˈdetɪd/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -2364,7 +2410,8 @@
               "word": "debt",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "undisclosed",
@@ -2409,7 +2456,8 @@
               "word": "disclosure",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "toil",
@@ -2432,7 +2480,7 @@
             "uk": "/tɔɪl/",
             "us": "/tɔɪl/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "literary",
           "patterns": [
             {
@@ -2454,7 +2502,8 @@
               ]
             }
           ],
-          "usage": "Toil is a literary or formal word for long, exhausting physical work; labour is more neutral and is also used in economics; drudgery stresses that work is boring. In modern writing toil often appears in historical descriptions."
+          "usage": "Toil is a literary or formal word for long, exhausting physical work; labour is more neutral and is also used in economics; drudgery stresses that work is boring. In modern writing toil often appears in historical descriptions.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "demote",
@@ -2500,7 +2549,8 @@
               "word": "demotion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "upkeep",
@@ -2535,7 +2585,8 @@
             "The village relies on volunteers for the upkeep of its footpaths."
           ],
           "senses": [],
-          "usage": "Upkeep is uncountable and focuses on the money and effort needed to keep something in good condition over time; maintenance is the more common and technical word. You can say the upkeep of a house, but not an upkeep."
+          "usage": "Upkeep is uncountable and focuses on the money and effort needed to keep something in good condition over time; maintenance is the more common and technical word. You can say the upkeep of a house, but not an upkeep.",
+          "levelSource": "estimate"
         },
         {
           "word": "meltdown",
@@ -2584,7 +2635,8 @@
               "label": "informal"
             }
           ],
-          "usage": "Meltdown is a dramatic word used in journalism for a sudden collapse (financial, political); collapse is neutral. Its original meaning is a nuclear accident, and informally it means an emotional breakdown, so it is usually too strong for calm academic writing."
+          "usage": "Meltdown is a dramatic word used in journalism for a sudden collapse (financial, political); collapse is neutral. Its original meaning is a nuclear accident, and informally it means an emotional breakdown, so it is usually too strong for calm academic writing.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2615,7 +2667,7 @@
             "uk": "/dɪˈmaɪz/",
             "us": "/dɪˈmaɪz/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [
             {
@@ -2636,7 +2688,8 @@
               "label": "formal"
             }
           ],
-          "usage": "Demise is formal and usually refers to the end of an organization, industry or system (the demise of the coal industry); it can also mean death in a formal or humorous way. Collapse suggests a sudden end, while a demise can be gradual."
+          "usage": "Demise is formal and usually refers to the end of an organization, industry or system (the demise of the coal industry); it can also mean death in a formal or humorous way. Collapse suggests a sudden end, while a demise can be gradual.",
+          "levelSource": "Octanove"
         },
         {
           "word": "pagan",
@@ -2685,7 +2738,8 @@
               "word": "paganism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pilgrimage",
@@ -2732,7 +2786,8 @@
               "word": "pilgrim",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "treachery",
@@ -2773,7 +2828,8 @@
               "word": "treacherous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "cleric",
@@ -2819,7 +2875,8 @@
               "word": "clerical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "atheism",
@@ -2864,7 +2921,8 @@
               "word": "atheistic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "culinary",
@@ -2900,7 +2958,8 @@
             "Culinary schools train students in both cooking and kitchen management."
           ],
           "senses": [],
-          "usage": "Culinary is a formal adjective used before a noun (culinary skills, traditions); in everyday English people simply say cooking. Gastronomic focuses on good food and eating as a pleasure."
+          "usage": "Culinary is a formal adjective used before a noun (culinary skills, traditions); in everyday English people simply say cooking. Gastronomic focuses on good food and eating as a pleasure.",
+          "levelSource": "estimate"
         },
         {
           "word": "contemporaries",
@@ -2945,7 +3004,8 @@
               "word": "contemporary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "shaman",
@@ -2990,7 +3050,8 @@
               "word": "shamanic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "prelude",
@@ -3033,7 +3094,8 @@
               ]
             }
           ],
-          "usage": "Prelude is almost always used in the pattern a prelude to something and suggests that the first event leads directly into a bigger one. Precursor is similar but often refers to an earlier form of something (a precursor of the modern computer)."
+          "usage": "Prelude is almost always used in the pattern a prelude to something and suggests that the first event leads directly into a bigger one. Precursor is similar but often refers to an earlier form of something (a precursor of the modern computer).",
+          "levelSource": "estimate"
         },
         {
           "word": "reconnaissance",
@@ -3074,7 +3136,8 @@
               "word": "reconnoitre",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3105,7 +3168,7 @@
             "uk": "/ˈwɪəri/",
             "us": "/ˈwɪri/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "wearier, weariest; verb: wearies, wearying, wearied",
           "patterns": [
             {
@@ -3141,7 +3204,8 @@
               "word": "wearily",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "indifferent",
@@ -3164,7 +3228,7 @@
             "uk": "/ɪnˈdɪfrənt/",
             "us": "/ɪnˈdɪfrənt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "indifferent to somebody/something",
@@ -3193,7 +3257,8 @@
               "word": "indifferently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "astound",
@@ -3247,7 +3312,8 @@
               "word": "astoundingly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "loathe",
@@ -3297,7 +3363,8 @@
               "word": "loathsome",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "whim",
@@ -3342,7 +3409,8 @@
               "word": "whimsical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pessimism",
@@ -3387,7 +3455,8 @@
               "word": "pessimist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "instill",
@@ -3410,7 +3479,7 @@
             "uk": "/ɪnˈstɪl/",
             "us": "/ɪnˈstɪl/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "forms": "instills, instilling, instilled (UK spelling: instil, instils)",
           "patterns": [
@@ -3428,7 +3497,8 @@
             "Military training is designed to instill discipline and obedience."
           ],
           "senses": [],
-          "usage": "Instill means building a feeling or idea slowly and steadily, usually in children, students or employees. Inculcate is more formal and suggests repetition. The British spelling is instil, with one l."
+          "usage": "Instill means building a feeling or idea slowly and steadily, usually in children, students or employees. Inculcate is more formal and suggests repetition. The British spelling is instil, with one l.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "solace",
@@ -3468,7 +3538,8 @@
             "For many lonely people, pets are an important source of solace."
           ],
           "senses": [],
-          "usage": "Solace is a formal or literary word for comfort in sadness; it is uncountable and often used in find solace in. Consolation is similar but often refers to something that makes a disappointment less bad (a consolation prize)."
+          "usage": "Solace is a formal or literary word for comfort in sadness; it is uncountable and often used in find solace in. Consolation is similar but often refers to something that makes a disappointment less bad (a consolation prize).",
+          "levelSource": "estimate"
         },
         {
           "word": "bereave",
@@ -3518,7 +3589,8 @@
               "word": "bereft",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "craze",
@@ -3559,7 +3631,8 @@
               "word": "crazed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3628,7 +3701,8 @@
               "word": "pulpy",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "override",
@@ -3690,7 +3764,8 @@
               "word": "overriding",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "blackout",
@@ -3751,7 +3826,8 @@
               "word": "black out",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "aluminium",
@@ -3771,7 +3847,7 @@
             "uk": "/ˌæljəˈmɪniəm/",
             "us": "/əˈluːmɪnəm/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "made of aluminium",
@@ -3783,7 +3859,8 @@
             "Because it is light and strong, aluminium is increasingly used in car manufacture."
           ],
           "senses": [],
-          "usage": "British English spells and pronounces it aluminium (five syllables), while American English uses aluminum /əˈluːmɪnəm/. It is uncountable when it means the metal. Aluminium is lighter than steel but needs a lot of electricity to produce from ore."
+          "usage": "British English spells and pronounces it aluminium (five syllables), while American English uses aluminum /əˈluːmɪnəm/. It is uncountable when it means the metal. Aluminium is lighter than steel but needs a lot of electricity to produce from ore.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "byte",
@@ -3830,7 +3907,8 @@
               "word": "gigabyte",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "analogue",
@@ -3884,7 +3962,8 @@
               "word": "analogous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "metadata",
@@ -3925,7 +4004,8 @@
               "word": "data",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3980,7 +4060,8 @@
               "word": "annotation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "skim",
@@ -4003,7 +4084,7 @@
             "uk": "/skɪm/",
             "us": "/skɪm/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "skims, skimming, skimmed",
           "patterns": [
             {
@@ -4046,7 +4127,8 @@
               "word": "skimmer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "surreal",
@@ -4095,7 +4177,8 @@
               "word": "surrealist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "concise",
@@ -4144,7 +4227,8 @@
               "word": "concision",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "collage",
@@ -4186,7 +4270,8 @@
               ]
             }
           ],
-          "usage": "Collage refers to art made by sticking materials onto a surface; montage is used more for film or photographs combined into one sequence or image. Do not confuse collage with college: the spelling and pronunciation are different."
+          "usage": "Collage refers to art made by sticking materials onto a surface; montage is used more for film or photographs combined into one sequence or image. Do not confuse collage with college: the spelling and pronunciation are different.",
+          "levelSource": "estimate"
         },
         {
           "word": "cinematography",
@@ -4227,7 +4312,8 @@
               "word": "cinematographer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "barrage",
@@ -4276,7 +4362,8 @@
               "label": "British"
             }
           ],
-          "usage": "Barrage is mostly used figuratively, in a barrage of + plural noun (questions, complaints, criticism), suggesting many coming very quickly. Flood and torrent are similar. Its original meaning is heavy gunfire, and in engineering it is a kind of dam."
+          "usage": "Barrage is mostly used figuratively, in a barrage of + plural noun (questions, complaints, criticism), suggesting many coming very quickly. Flood and torrent are similar. Its original meaning is heavy gunfire, and in engineering it is a kind of dam.",
+          "levelSource": "estimate"
         },
         {
           "word": "slant",
@@ -4338,7 +4425,8 @@
               "word": "slanted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "baroque",
@@ -4387,7 +4475,8 @@
               ]
             }
           ],
-          "usage": "Baroque (often with a capital B for the period) describes the dramatic, highly decorated style of about 1600-1750, which came after the Renaissance. Used generally, it means too complicated or ornate, which can be critical."
+          "usage": "Baroque (often with a capital B for the period) describes the dramatic, highly decorated style of about 1600-1750, which came after the Renaissance. Used generally, it means too complicated or ornate, which can be critical.",
+          "levelSource": "Octanove"
         },
         {
           "word": "unison",
@@ -4410,7 +4499,7 @@
             "uk": "/ˈjuːnɪsn/",
             "us": "/ˈjuːnɪsn/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "in unison (with somebody/something)",
@@ -4429,7 +4518,8 @@
               ]
             }
           ],
-          "usage": "Unison is almost always used in the phrase in unison. It means at the same time (sing in unison) or, by extension, in agreement (act in unison). Simultaneously is more formal and is only about timing."
+          "usage": "Unison is almost always used in the phrase in unison. It means at the same time (sing in unison) or, by extension, in agreement (act in unison). Simultaneously is more formal and is only about timing.",
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -4486,7 +4576,8 @@
               "word": "imminence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "outward",
@@ -4509,7 +4600,7 @@
             "uk": "/ˈaʊtwəd/",
             "us": "/ˈaʊtwərd/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "outward + noun",
@@ -4545,7 +4636,8 @@
               "word": "inward",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "candid",
@@ -4568,7 +4660,7 @@
             "uk": "/ˈkændɪd/",
             "us": "/ˈkændɪd/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "be candid about something",
@@ -4601,7 +4693,8 @@
               "word": "candour",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "conspicuous",
@@ -4650,7 +4743,8 @@
               "word": "inconspicuous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rarity",
@@ -4673,7 +4767,7 @@
             "uk": "/ˈreərəti/",
             "us": "/ˈrerəti/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "be (something of) a rarity",
@@ -4703,7 +4797,8 @@
               "word": "rarely",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "bleak",
@@ -4762,7 +4857,8 @@
               "word": "bleakness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "commonplace",
@@ -4809,7 +4905,8 @@
               ]
             }
           ],
-          "usage": "Commonplace stresses that something has become normal and ordinary, often after being new or rare (become commonplace). Common is the general word; widespread focuses on how far something has spread geographically or socially."
+          "usage": "Commonplace stresses that something has become normal and ordinary, often after being new or rare (become commonplace). Common is the general word; widespread focuses on how far something has spread geographically or socially.",
+          "levelSource": "estimate"
         },
         {
           "word": "tireless",
@@ -4854,7 +4951,8 @@
               "word": "tirelessly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "staunch",
@@ -4905,7 +5003,8 @@
               "word": "staunchly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "resolute",
@@ -4955,7 +5054,8 @@
               "word": "resolve",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "indiscriminate",
@@ -5004,7 +5104,8 @@
               "word": "discriminate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "disparate",
@@ -5046,7 +5147,8 @@
               "word": "disparity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "brittle",
@@ -5105,7 +5207,8 @@
               "word": "brittleness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5136,7 +5239,7 @@
             "uk": "/ˈwɜːsn/",
             "us": "/ˈwɜːrsn/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "worsens, worsening, worsened",
           "patterns": [
             {
@@ -5163,7 +5266,8 @@
               "word": "worsening",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "downward",
@@ -5186,7 +5290,7 @@
             "uk": "/ˈdaʊnwəd/",
             "us": "/ˈdaʊnwərd/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "downward + noun",
@@ -5221,7 +5325,8 @@
               "word": "upward",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "lull",
@@ -5271,7 +5376,8 @@
               ]
             }
           ],
-          "usage": "A lull is temporary and suggests that activity will start again (a lull in the fighting, in trading). Pause is neutral; respite stresses relief from something unpleasant. The phrase a false sense of security often follows the verb lull."
+          "usage": "A lull is temporary and suggests that activity will start again (a lull in the fighting, in trading). Pause is neutral; respite stresses relief from something unpleasant. The phrase a false sense of security often follows the verb lull.",
+          "levelSource": "estimate"
         },
         {
           "word": "neutralize",
@@ -5294,7 +5400,7 @@
             "uk": "/ˈnjuːtrəlaɪz/",
             "us": "/ˈnuːtrəlaɪz/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "neutralizes, neutralizing, neutralized (UK also neutralise)",
           "patterns": [
             {
@@ -5328,7 +5434,8 @@
               "word": "neutralization",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "entangle",
@@ -5392,7 +5499,8 @@
               "word": "tangle",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5439,7 +5547,8 @@
             "The essay examines the problem from both a practical and an ethical standpoint."
           ],
           "senses": [],
-          "usage": "Standpoint is almost always used in from a/the ... standpoint and is a little more formal than point of view; perspective is similar and very common in academic writing. Alternate these words to avoid repeating 'point of view' in an essay."
+          "usage": "Standpoint is almost always used in from a/the ... standpoint and is a little more formal than point of view; perspective is similar and very common in academic writing. Alternate these words to avoid repeating 'point of view' in an essay.",
+          "levelSource": "estimate"
         },
         {
           "word": "intrinsic",
@@ -5462,7 +5571,7 @@
             "uk": "/ɪnˈtrɪnzɪk/",
             "us": "/ɪnˈtrɪnzɪk/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "intrinsic to something",
@@ -5488,7 +5597,8 @@
               "word": "extrinsic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "underrate",
@@ -5538,7 +5648,8 @@
               "word": "overrate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "guise",
@@ -5584,7 +5695,8 @@
               "word": "disguise",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "misrepresent",
@@ -5630,7 +5742,8 @@
               "word": "misrepresentation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "exemplar",
@@ -5676,7 +5789,8 @@
               "word": "exemplify",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "condone",
@@ -5717,7 +5831,8 @@
             "By ignoring the problem, managers effectively condoned unsafe practices."
           ],
           "senses": [],
-          "usage": "Condone is usually used with a negative (we do not condone violence); it means accepting wrong behaviour, not actively supporting it. Tolerate is more neutral; excuse suggests forgiving something because of a reason."
+          "usage": "Condone is usually used with a negative (we do not condone violence); it means accepting wrong behaviour, not actively supporting it. Tolerate is more neutral; excuse suggests forgiving something because of a reason.",
+          "levelSource": "Octanove"
         },
         {
           "word": "repercussion",
@@ -5756,7 +5871,8 @@
             "Whistle-blowers often fear repercussions from their employers."
           ],
           "senses": [],
-          "usage": "Repercussions is usually plural and refers to negative effects that spread or last after an event; consequences is the neutral general word, and ramifications stresses complicated effects that are hard to predict."
+          "usage": "Repercussions is usually plural and refers to negative effects that spread or last after an event; consequences is the neutral general word, and ramifications stresses complicated effects that are hard to predict.",
+          "levelSource": "estimate"
         },
         {
           "word": "undeniable",
@@ -5805,7 +5921,8 @@
               "word": "deny",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "folly",
@@ -5828,7 +5945,7 @@
             "uk": "/ˈfɒli/",
             "us": "/ˈfɑːli/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -5852,7 +5969,8 @@
               ]
             }
           ],
-          "usage": "Folly is a formal or literary word for foolishness, especially in a decision with serious consequences (the folly of war). It is uncountable for the quality and countable for a foolish act or project. Stupidity is more everyday and more insulting."
+          "usage": "Folly is a formal or literary word for foolishness, especially in a decision with serious consequences (the folly of war). It is uncountable for the quality and countable for a foolish act or project. Stupidity is more everyday and more insulting.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "sift",
@@ -5899,7 +6017,8 @@
               ]
             }
           ],
-          "usage": "Sift (through) suggests patient, careful searching through a large mass of material to separate what matters. Examine is general; sort through stresses organizing. Literally, to sift is to pass something through a sieve."
+          "usage": "Sift (through) suggests patient, careful searching through a large mass of material to separate what matters. Examine is general; sort through stresses organizing. Literally, to sift is to pass something through a sieve.",
+          "levelSource": "estimate"
         },
         {
           "word": "spectre",
@@ -5954,7 +6073,8 @@
               "word": "spectral",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     }

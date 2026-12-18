@@ -27,7 +27,7 @@
             "uk": "/ˌækəˌdemɪk pəˈfɔːməns/",
             "us": "/ˌækəˌdemɪk pərˈfɔːrməns/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "academic performance in something",
@@ -49,7 +49,8 @@
               "word": "perform",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "drop out",
@@ -72,7 +73,7 @@
             "uk": "/ˌdrɒp ˈaʊt/",
             "us": "/ˌdrɑːp ˈaʊt/"
           },
-          "level": "B2",
+          "level": "A1",
           "forms": "drops out, dropping out, dropped out",
           "patterns": [
             {
@@ -109,7 +110,8 @@
               "word": "dropout",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "distance learning",
@@ -154,7 +156,8 @@
               "word": "learner",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "mixed-ability classes",
@@ -177,7 +180,7 @@
             "uk": "/ˌmɪkst əˌbɪləti ˈklɑːsɪz/",
             "us": "/ˌmɪkst əˌbɪləti ˈklæsɪz/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "teach (in) mixed-ability classes",
@@ -195,7 +198,8 @@
               "word": "mixed-ability",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "hands-on experience",
@@ -218,7 +222,7 @@
             "uk": "/ˌhændz ɒn ɪkˈspɪəriəns/",
             "us": "/ˌhændz ɑːn ɪkˈspɪriəns/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "hands-on experience of/in/with something",
@@ -236,7 +240,8 @@
               "word": "hands-on",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "single-sex school",
@@ -258,7 +263,7 @@
             "uk": "/ˌsɪŋɡl seks ˈskuːl/",
             "us": "/ˌsɪŋɡl seks ˈskuːl/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "go to / attend a single-sex school",
@@ -276,7 +281,8 @@
               "word": "single-sex",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "gap year",
@@ -298,7 +304,7 @@
             "uk": "/ˈɡæp jɪə(r)/",
             "us": "/ˈɡæp jɪr/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "take a gap year (to do something)",
@@ -316,7 +322,8 @@
               "word": "gap",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "enrol",
@@ -366,7 +373,8 @@
               "word": "enrolment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "numeracy",
@@ -406,7 +414,8 @@
               "word": "innumeracy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "scholarship",
@@ -429,7 +438,7 @@
             "uk": "/ˈskɒləʃɪp/",
             "us": "/ˈskɑːlərʃɪp/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a scholarship to (a place)",
@@ -463,7 +472,8 @@
               "word": "scholarly",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "academic integrity",
@@ -498,7 +508,8 @@
               "word": "integrity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pupil-teacher ratio",
@@ -538,7 +549,8 @@
               "word": "ratio",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "streaming",
@@ -591,7 +603,8 @@
               "word": "stream",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "underachieve",
@@ -641,7 +654,8 @@
               "word": "underachievement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "formative assessment",
@@ -681,7 +695,8 @@
               "word": "assess",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cognitive development",
@@ -704,7 +719,7 @@
             "uk": "/ˌkɒɡnətɪv dɪˈveləpmənt/",
             "us": "/ˌkɑːɡnətɪv dɪˈveləpmənt/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [],
           "extraExamples": [
             "Reading aloud to young children has a positive effect on their cognitive development.",
@@ -721,7 +736,8 @@
               "word": "cognitive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "truancy",
@@ -761,7 +777,8 @@
               "word": "play truant",
               "pos": "verb phrase"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "spoon-feed",
@@ -783,7 +800,7 @@
             "uk": "/ˈspuːn fiːd/",
             "us": "/ˈspuːn fiːd/"
           },
-          "level": "C2",
+          "level": "A2",
           "register": "disapproving",
           "forms": "spoon-feeds, spoon-feeding, spoon-fed",
           "patterns": [
@@ -818,7 +835,8 @@
               "word": "spoon-feeding",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "interdisciplinary",
@@ -859,7 +877,8 @@
               "word": "discipline",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "grade inflation",
@@ -882,7 +901,7 @@
             "uk": "/ˈɡreɪd ɪnfleɪʃn/",
             "us": "/ˈɡreɪd ɪnfleɪʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "The sharp rise in top degree classifications has been blamed on grade inflation.",
@@ -899,7 +918,8 @@
               "word": "inflated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "erudite",
@@ -945,7 +965,8 @@
               "word": "erudition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "credentialism",
@@ -982,7 +1003,8 @@
               "word": "credential",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "teach to the test",
@@ -1005,7 +1027,7 @@
             "uk": "/ˌtiːtʃ tə ðə ˈtest/",
             "us": "/ˌtiːtʃ tə ðə ˈtest/"
           },
-          "level": "C1",
+          "level": "A1",
           "forms": "teaches/teaching/taught to the test",
           "patterns": [
             {
@@ -1028,7 +1050,8 @@
               "word": "test",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "the hidden curriculum",
@@ -1050,7 +1073,7 @@
             "uk": "/ðə ˌhɪdn kəˈrɪkjələm/",
             "us": "/ðə ˌhɪdn kəˈrɪkjələm/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -1068,7 +1091,8 @@
               "word": "curricular",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "autodidact",
@@ -1105,7 +1129,8 @@
               "word": "autodidactic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "scaffold",
@@ -1168,7 +1193,8 @@
               "word": "scaffolding",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "attrition rate",
@@ -1217,7 +1243,8 @@
               "word": "attrition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "inquiry-based learning",
@@ -1240,7 +1267,7 @@
             "uk": "/ɪnˌkwaɪəri beɪst ˈlɜːnɪŋ/",
             "us": "/ˈɪŋkwəri beɪst ˈlɜːrnɪŋ/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -1258,7 +1285,8 @@
               "word": "inquiry",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "meritocratic",
@@ -1308,7 +1336,8 @@
               "word": "merit",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pedagogically sound",
@@ -1358,7 +1387,8 @@
               "word": "pedagogical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1411,7 +1441,8 @@
               "word": "rival",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "household chores",
@@ -1456,7 +1487,8 @@
               "word": "household",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "breadwinner",
@@ -1479,7 +1511,7 @@
             "uk": "/ˈbredwɪnə(r)/",
             "us": "/ˈbredwɪnər/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [],
           "extraExamples": [
             "When the main breadwinner loses their job, the whole family can fall into poverty.",
@@ -1492,7 +1524,8 @@
               "word": "earn",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "child-rearing",
@@ -1515,7 +1548,7 @@
             "uk": "/ˈtʃaɪld rɪərɪŋ/",
             "us": "/ˈtʃaɪld rɪrɪŋ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Attitudes to child-rearing differ widely between cultures, especially on questions of discipline.",
@@ -1528,7 +1561,8 @@
               "word": "rear",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "close-knit",
@@ -1551,7 +1585,7 @@
             "uk": "/ˌkləʊs ˈnɪt/",
             "us": "/ˌkloʊs ˈnɪt/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "close-knit + noun",
@@ -1573,7 +1607,8 @@
               "word": "knit",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "divorce rate",
@@ -1612,7 +1647,8 @@
               "word": "divorce",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "parental guidance",
@@ -1635,7 +1671,7 @@
             "uk": "/pəˌrentl ˈɡaɪdns/",
             "us": "/pəˌrentl ˈɡaɪdns/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Teenagers still need parental guidance when making decisions about their future careers.",
@@ -1659,7 +1695,8 @@
               "word": "guide",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "raise a family",
@@ -1682,7 +1719,7 @@
             "uk": "/ˌreɪz ə ˈfæməli/",
             "us": "/ˌreɪz ə ˈfæməli/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "raises/raising/raised a family",
           "patterns": [
             {
@@ -1705,7 +1742,8 @@
               "word": "raise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "bond",
@@ -1728,7 +1766,7 @@
             "uk": "/bɒnd/",
             "us": "/bɑːnd/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a bond between A and B",
@@ -1779,7 +1817,8 @@
               "word": "bonding",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "spoil",
@@ -1802,7 +1841,7 @@
             "uk": "/spɔɪl/",
             "us": "/spɔɪl/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "spoils, spoiling, spoilt/spoiled",
           "patterns": [
             {
@@ -1855,7 +1894,8 @@
               "word": "spoiler",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "dual-income household",
@@ -1895,7 +1935,8 @@
               "word": "income",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "parental leave",
@@ -1918,7 +1959,7 @@
             "uk": "/pəˌrentl ˈliːv/",
             "us": "/pəˌrentl ˈliːv/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "be on parental leave",
@@ -1940,7 +1981,8 @@
               "word": "leave",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "foster care",
@@ -1985,7 +2027,8 @@
               "word": "foster parent",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "adolescence",
@@ -2025,7 +2068,8 @@
               "word": "adolescent",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rebellious",
@@ -2085,7 +2129,8 @@
               "word": "rebellion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "cohabitation",
@@ -2126,7 +2171,8 @@
               "word": "cohabiting",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "custody",
@@ -2190,7 +2236,8 @@
               "word": "custodial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "family breakdown",
@@ -2213,7 +2260,7 @@
             "uk": "/ˌfæməli ˈbreɪkdaʊn/",
             "us": "/ˌfæməli ˈbreɪkdaʊn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Family breakdown is one of the most common reasons why young people become homeless.",
@@ -2226,7 +2273,8 @@
               "word": "break down",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "authoritarian",
@@ -2290,7 +2338,8 @@
               "word": "authoritarianism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "offspring",
@@ -2330,7 +2379,8 @@
               ]
             }
           ],
-          "usage": "Offspring is formal or humorous when used about people and neutral in biology. Its plural is also offspring, so never write 'offsprings'; it can take a singular or plural verb."
+          "usage": "Offspring is formal or humorous when used about people and neutral in biology. Its plural is also offspring, so never write 'offsprings'; it can take a singular or plural verb.",
+          "levelSource": "Octanove"
         },
         {
           "word": "kinship",
@@ -2380,7 +2430,8 @@
               "word": "kinsman",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "patriarchal",
@@ -2424,7 +2475,8 @@
               "word": "patriarch",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "matriarch",
@@ -2476,7 +2528,8 @@
               "word": "matriarchy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "doting",
@@ -2517,7 +2570,8 @@
               "word": "dote on",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mollycoddle",
@@ -2560,7 +2614,8 @@
               "word": "mollycoddling",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "acrimonious",
@@ -2606,7 +2661,8 @@
               "word": "acrimony",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fractured",
@@ -2662,7 +2718,8 @@
               "word": "fracture",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "in loco parentis",
@@ -2698,7 +2755,8 @@
             "A childminder who acts in loco parentis must be able to respond quickly in an emergency."
           ],
           "senses": [],
-          "usage": "In loco parentis is a Latin legal phrase, usually after 'act' or 'stand'; it is not normally used in everyday conversation. It is written in italics in print and is never changed for number (not 'parentes')."
+          "usage": "In loco parentis is a Latin legal phrase, usually after 'act' or 'stand'; it is not normally used in everyday conversation. It is written in italics in print and is never changed for number (not 'parentes').",
+          "levelSource": "estimate"
         },
         {
           "word": "the domestic sphere",
@@ -2721,7 +2779,7 @@
             "uk": "/ðə dəˌmestɪk ˈsfɪə(r)/",
             "us": "/ðə dəˌmestɪk ˈsfɪr/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [],
           "extraExamples": [
@@ -2739,7 +2797,8 @@
               "word": "domesticity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "estranged",
@@ -2797,7 +2856,8 @@
               "word": "estrangement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2827,7 +2887,7 @@
             "uk": "/ˈkʌltʃə ʃɒk/",
             "us": "/ˈkʌltʃər ʃɑːk/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "Universities run orientation programmes to help overseas students cope with culture shock.",
@@ -2844,7 +2904,8 @@
               "word": "cultural",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "mother tongue",
@@ -2867,14 +2928,15 @@
             "uk": "/ˌmʌðə ˈtʌŋ/",
             "us": "/ˌmʌðər ˈtʌŋ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Research suggests that children learn to read more easily in their mother tongue.",
             "Although she has lived abroad for years, she still dreams in her mother tongue."
           ],
           "senses": [],
-          "usage": "Mother tongue is slightly emotional or traditional; first language and native language are more neutral and are preferred in linguistics. Do not use mother tongue for a language someone learned later in life."
+          "usage": "Mother tongue is slightly emotional or traditional; first language and native language are more neutral and are preferred in linguistics. Do not use mother tongue for a language someone learned later in life.",
+          "levelSource": "derived"
         },
         {
           "word": "way of life",
@@ -2897,7 +2959,7 @@
             "uk": "/ˌweɪ əv ˈlaɪf/",
             "us": "/ˌweɪ əv ˈlaɪf/"
           },
-          "level": "B2",
+          "level": "A1",
           "forms": "plural ways of life",
           "patterns": [
             {
@@ -2918,7 +2980,8 @@
               ]
             }
           ],
-          "usage": "Way of life refers to the customs and habits of a whole group, while lifestyle is more often used about individual choices such as diet and exercise. The plural is ways of life."
+          "usage": "Way of life refers to the customs and habits of a whole group, while lifestyle is more often used about individual choices such as diet and exercise. The plural is ways of life.",
+          "levelSource": "derived"
         },
         {
           "word": "folk music",
@@ -2941,7 +3004,7 @@
             "uk": "/ˈfəʊk mjuːzɪk/",
             "us": "/ˈfoʊk mjuːzɪk/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Folk music often preserves stories about historical events that were never written down.",
@@ -2965,7 +3028,8 @@
               "word": "folklore",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "handicrafts",
@@ -3012,7 +3076,8 @@
               "word": "craftsman",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ritual",
@@ -3035,7 +3100,7 @@
             "uk": "/ˈrɪtʃuəl/",
             "us": "/ˈrɪtʃuəl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Funeral rituals vary greatly between religions but all help people to cope with grief.",
@@ -3066,7 +3131,8 @@
               "word": "ritually",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "artefact",
@@ -3110,7 +3176,8 @@
               "word": "art",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ethnic minority",
@@ -3150,7 +3217,8 @@
               "word": "ethnicity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "tolerance",
@@ -3221,7 +3289,8 @@
               "word": "intolerance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cultural diversity",
@@ -3244,7 +3313,7 @@
             "uk": "/ˌkʌltʃərəl daɪˈvɜːsəti/",
             "us": "/ˌkʌltʃərəl daɪˈvɜːrsəti/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Cultural diversity in the workplace can lead to more creative problem-solving.",
@@ -3261,7 +3330,8 @@
               "word": "diversify",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "cultural exchange",
@@ -3284,7 +3354,7 @@
             "uk": "/ˌkʌltʃərəl ɪksˈtʃeɪndʒ/",
             "us": "/ˌkʌltʃərəl ɪksˈtʃeɪndʒ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "cultural exchange between A and B",
@@ -3302,7 +3372,8 @@
               "word": "exchange",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "die out",
@@ -3325,7 +3396,7 @@
             "uk": "/ˌdaɪ ˈaʊt/",
             "us": "/ˌdaɪ ˈaʊt/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "dies out, dying out, died out",
           "patterns": [
             {
@@ -3348,7 +3419,8 @@
               "word": "die",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "ancestral",
@@ -3393,7 +3465,8 @@
               "word": "ancestry",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "folklore",
@@ -3441,7 +3514,8 @@
               "word": "folkloric",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "oral tradition",
@@ -3464,7 +3538,7 @@
             "uk": "/ˌɔːrəl trəˈdɪʃn/",
             "us": "/ˌɔːrəl trəˈdɪʃn/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "through/by oral tradition",
@@ -3486,7 +3560,8 @@
               "word": "orally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "endangered language",
@@ -3509,7 +3584,7 @@
             "uk": "/ɪnˌdeɪndʒəd ˈlæŋɡwɪdʒ/",
             "us": "/ɪnˌdeɪndʒərd ˈlæŋɡwɪdʒ/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "When an endangered language disappears, much local knowledge about plants and animals is lost with it.",
@@ -3522,7 +3597,8 @@
               "word": "endanger",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "stereotype",
@@ -3580,7 +3656,8 @@
               "word": "stereotyping",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "xenophobia",
@@ -3620,7 +3697,8 @@
               "word": "xenophobe",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cultural norms",
@@ -3660,7 +3738,8 @@
               "word": "normative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "commemorate",
@@ -3683,7 +3762,7 @@
             "uk": "/kəˈmeməreɪt/",
             "us": "/kəˈmeməreɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "commemorates, commemorating, commemorated",
           "patterns": [
             {
@@ -3717,7 +3796,8 @@
               "word": "commemorative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "ethnocentric",
@@ -3763,7 +3843,8 @@
               "word": "ethnocentrism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cultural relativism",
@@ -3803,7 +3884,8 @@
               "word": "relativist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "insular",
@@ -3857,7 +3939,8 @@
               "word": "insularity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "hybridity",
@@ -3906,7 +3989,8 @@
               "word": "hybrid",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ossify",
@@ -3965,7 +4049,8 @@
               "word": "ossified",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "anachronistic",
@@ -4018,7 +4103,8 @@
               "word": "anachronism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cultural capital",
@@ -4041,7 +4127,7 @@
             "uk": "/ˌkʌltʃərəl ˈkæpɪtl/",
             "us": "/ˌkʌltʃərəl ˈkæpɪtl/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -4062,7 +4148,8 @@
               "word": "capital",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "venerate",
@@ -4085,7 +4172,7 @@
             "uk": "/ˈvenəreɪt/",
             "us": "/ˈvenəreɪt/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "forms": "venerates, venerating, venerated",
           "patterns": [
@@ -4113,7 +4200,8 @@
               "word": "venerable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "diaspora",
@@ -4158,7 +4246,8 @@
               "word": "diasporic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mores",
@@ -4190,7 +4279,8 @@
             "Rapid urbanisation has challenged the traditional mores of rural communities."
           ],
           "senses": [],
-          "usage": "Mores is a formal plural noun with no singular, so it always takes a plural verb (social mores are changing). It refers to deeply held customs with a moral element, so it is stronger than habits and narrower than culture. It is pronounced with two syllables."
+          "usage": "Mores is a formal plural noun with no singular, so it always takes a plural verb (social mores are changing). It refers to deeply held customs with a moral element, so it is stronger than habits and narrower than culture. It is pronounced with two syllables.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4221,7 +4311,7 @@
             "uk": "/ˈnjuːz aʊtlet/",
             "us": "/ˈnuːz aʊtlet/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Several news outlets were forced to correct the story after the figures proved to be wrong.",
@@ -4234,7 +4324,8 @@
               "word": "outlet",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "advertising campaign",
@@ -4279,7 +4370,8 @@
               "word": "advertisement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "brand loyalty",
@@ -4302,7 +4394,7 @@
             "uk": "/ˌbrænd ˈlɔɪəlti/",
             "us": "/ˌbrænd ˈlɔɪəlti/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "brand loyalty among/to...",
@@ -4324,7 +4416,8 @@
               "word": "brand",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "press freedom",
@@ -4347,7 +4440,7 @@
             "uk": "/ˌpres ˈfriːdəm/",
             "us": "/ˌpres ˈfriːdəm/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "International organisations rank countries according to their level of press freedom.",
@@ -4364,7 +4457,8 @@
               "word": "free",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "tabloid",
@@ -4387,7 +4481,7 @@
             "uk": "/ˈtæblɔɪd/",
             "us": "/ˈtæblɔɪd/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "The tabloids published photographs of the singer taken without her permission.",
@@ -4407,7 +4501,8 @@
               "word": "tabloidisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "broadcast",
@@ -4471,7 +4566,8 @@
               "word": "broadcasting",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "censorship",
@@ -4516,7 +4612,8 @@
               "word": "censor",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "go viral",
@@ -4563,7 +4660,8 @@
               "word": "viral",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "viewing figures",
@@ -4586,7 +4684,7 @@
             "uk": "/ˈvjuːɪŋ ˌfɪɡəz/",
             "us": "/ˈvjuːɪŋ ˌfɪɡjərz/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "viewing figures for something",
@@ -4604,7 +4702,8 @@
               "word": "viewer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "public opinion",
@@ -4627,7 +4726,7 @@
             "uk": "/ˌpʌblɪk əˈpɪnjən/",
             "us": "/ˌpʌblɪk əˈpɪnjən/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "public opinion on/about something",
@@ -4649,7 +4748,8 @@
               "word": "public",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "investigative journalism",
@@ -4689,7 +4789,8 @@
               "word": "journalist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "clickbait",
@@ -4730,7 +4831,8 @@
               "word": "bait",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "product placement",
@@ -4770,7 +4872,8 @@
               "word": "product",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "media literacy",
@@ -4806,7 +4909,8 @@
               "word": "literate",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "the 24-hour news cycle",
@@ -4829,14 +4933,15 @@
             "uk": "/ðə ˌtwenti fɔːr aʊə ˈnjuːz saɪkl/",
             "us": "/ðə ˌtwenti fɔːr aʊər ˈnuːz saɪkl/"
           },
-          "level": "C2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Politicians now have to respond to the 24-hour news cycle within minutes.",
             "Critics argue that the 24-hour news cycle rewards dramatic headlines over careful analysis."
           ],
           "senses": [],
-          "usage": "The 24-hour news cycle is usually mentioned critically, to suggest pressure, haste and superficial coverage. It is normally used with 'the'; rolling news refers more specifically to continuous news channels."
+          "usage": "The 24-hour news cycle is usually mentioned critically, to suggest pressure, haste and superficial coverage. It is normally used with 'the'; rolling news refers more specifically to continuous news channels.",
+          "levelSource": "derived"
         },
         {
           "word": "influencer marketing",
@@ -4876,7 +4981,8 @@
               "word": "influence",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "watchdog",
@@ -4924,7 +5030,8 @@
               "word": "watch",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "defamation",
@@ -4970,7 +5077,8 @@
               "word": "defamatory",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "subliminal",
@@ -5011,7 +5119,8 @@
               "word": "subliminally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "gatekeeper",
@@ -5059,7 +5168,8 @@
               "word": "gatekeeping",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "the fourth estate",
@@ -5090,7 +5200,8 @@
             "Some commentators fear that social media is weakening the fourth estate."
           ],
           "senses": [],
-          "usage": "The fourth estate is a formal, slightly literary name for the press and its political influence; it is always used with 'the'. In most contexts, 'the press' or 'the news media' is simpler."
+          "usage": "The fourth estate is a formal, slightly literary name for the press and its political influence; it is always used with 'the'. In most contexts, 'the press' or 'the news media' is simpler.",
+          "levelSource": "estimate"
         },
         {
           "word": "partisan",
@@ -5113,7 +5224,7 @@
             "uk": "/ˌpɑːtɪˈzæn/",
             "us": "/ˈpɑːrtəzn/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "partisan + noun",
@@ -5154,7 +5265,8 @@
               "word": "bipartisan",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "infotainment",
@@ -5195,7 +5307,8 @@
               "word": "entertainment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "salacious",
@@ -5237,7 +5350,8 @@
               "word": "salaciousness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pander to",
@@ -5284,7 +5398,8 @@
               "word": "pander",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "obfuscate",
@@ -5327,7 +5442,8 @@
               "word": "obfuscation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "media conglomerate",
@@ -5363,7 +5479,8 @@
               "word": "conglomerate",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "agenda-setting",
@@ -5385,7 +5502,7 @@
             "uk": "/əˈdʒendə ˌsetɪŋ/",
             "us": "/əˈdʒendə ˌsetɪŋ/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -5399,7 +5516,8 @@
               "word": "agenda",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "hyperbole",
@@ -5422,7 +5540,7 @@
             "uk": "/haɪˈpɜːbəli/",
             "us": "/haɪˈpɜːrbəli/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [],
           "extraExamples": [
@@ -5436,7 +5554,8 @@
               "word": "hyperbolic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "doctored",
@@ -5484,7 +5603,8 @@
               "word": "doctor",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5515,7 +5635,7 @@
             "uk": "/ˌtiːm ˈspɪrɪt/",
             "us": "/ˌtiːm ˈspɪrɪt/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "A strong team spirit helped the underdogs defeat a much more talented side.",
@@ -5528,7 +5648,8 @@
               "word": "teamwork",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "sports facilities",
@@ -5564,7 +5685,8 @@
               "word": "facility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "professional athlete",
@@ -5587,7 +5709,7 @@
             "uk": "/prəˌfeʃənl ˈæθliːt/",
             "us": "/prəˌfeʃənl ˈæθliːt/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "Professional athletes often retire in their thirties and must then find a new career.",
@@ -5604,7 +5726,8 @@
               "word": "athletics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "leisure activities",
@@ -5627,7 +5750,7 @@
             "uk": "/ˈleʒər ækˌtɪvətiz/",
             "us": "/ˈliːʒər ækˌtɪvətiz/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "The pie chart shows how much time adults spend on various leisure activities each week.",
@@ -5644,7 +5767,8 @@
               "word": "leisurely",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "physical education",
@@ -5667,7 +5791,7 @@
             "uk": "/ˌfɪzɪkl edʒuˈkeɪʃn/",
             "us": "/ˌfɪzɪkl edʒuˈkeɪʃn/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "Physical education should teach lifelong habits rather than focus only on competitive games.",
@@ -5684,7 +5808,8 @@
               "word": "educate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "host",
@@ -5707,7 +5832,7 @@
             "uk": "/həʊst/",
             "us": "/hoʊst/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "hosts, hosting, hosted",
           "patterns": [
             {
@@ -5771,7 +5896,8 @@
               "word": "hospitality",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tournament",
@@ -5809,7 +5935,8 @@
               ]
             }
           ],
-          "usage": "A tournament is a series of matches leading to an overall winner; a competition is more general, a match is a single game, and a championship usually decides an official title. Use 'win', 'host', 'enter' and 'be knocked out of' a tournament."
+          "usage": "A tournament is a series of matches leading to an overall winner; a competition is more general, a match is a single game, and a championship usually decides an official title. Use 'win', 'host', 'enter' and 'be knocked out of' a tournament.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "fan base",
@@ -5832,7 +5959,7 @@
             "uk": "/ˈfæn beɪs/",
             "us": "/ˈfæn beɪs/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "Social media allows clubs to communicate directly with their fan base.",
@@ -5845,7 +5972,8 @@
               "word": "fan",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "work out",
@@ -5868,7 +5996,7 @@
             "uk": "/ˌwɜːk ˈaʊt/",
             "us": "/ˌwɜːrk ˈaʊt/"
           },
-          "level": "B1",
+          "level": "A1",
           "forms": "works out, working out, worked out",
           "patterns": [
             {
@@ -5923,7 +6051,8 @@
               "word": "workout",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "sporting event",
@@ -5946,7 +6075,7 @@
             "uk": "/ˈspɔːtɪŋ ɪˌvent/",
             "us": "/ˈspɔːrtɪŋ ɪˌvent/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [],
           "extraExamples": [
             "Tickets for major sporting events are often too expensive for ordinary families.",
@@ -5963,7 +6092,8 @@
               "word": "sporty",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "doping",
@@ -6011,7 +6141,8 @@
               "word": "anti-doping",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "match-fixing",
@@ -6034,7 +6165,7 @@
             "uk": "/ˈmætʃ fɪksɪŋ/",
             "us": "/ˈmætʃ fɪksɪŋ/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [],
           "extraExamples": [
             "Players found guilty of match-fixing can be banned from the sport for life.",
@@ -6047,7 +6178,8 @@
               "word": "fix",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "hooliganism",
@@ -6083,7 +6215,8 @@
               "word": "hooligan",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "endurance",
@@ -6106,7 +6239,7 @@
             "uk": "/ɪnˈdjʊərəns/",
             "us": "/ɪnˈdʊrəns/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "beyond endurance",
@@ -6128,7 +6261,8 @@
               "word": "enduring",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "broadcasting rights",
@@ -6151,7 +6285,7 @@
             "uk": "/ˈbrɔːdkɑːstɪŋ raɪts/",
             "us": "/ˈbrɔːdkæstɪŋ raɪts/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "broadcasting rights to/for something",
@@ -6173,7 +6307,8 @@
               "word": "right",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "extreme sports",
@@ -6196,7 +6331,7 @@
             "uk": "/ɪkˌstriːm ˈspɔːts/",
             "us": "/ɪkˌstriːm ˈspɔːrts/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Extreme sports have grown in popularity thanks to online videos filmed with small cameras.",
@@ -6213,7 +6348,8 @@
               "word": "extremely",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "legacy",
@@ -6267,7 +6403,8 @@
               ]
             }
           ],
-          "usage": "Legacy can be positive (a lasting legacy of better facilities) or negative (a legacy of debt). Heritage is different: it means traditions, buildings and culture inherited from the past by a whole society."
+          "usage": "Legacy can be positive (a lasting legacy of better facilities) or negative (a legacy of debt). Heritage is different: it means traditions, buildings and culture inherited from the past by a whole society.",
+          "levelSource": "Octanove"
         },
         {
           "word": "gruelling",
@@ -6312,7 +6449,8 @@
               "word": "gruellingly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "adrenaline rush",
@@ -6349,7 +6487,8 @@
               "word": "adrenaline",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "transfer fee",
@@ -6372,7 +6511,7 @@
             "uk": "/ˈtrænsfɜː fiː/",
             "us": "/ˈtrænsfɜːr fiː/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a transfer fee of + amount",
@@ -6394,7 +6533,8 @@
               "word": "transfer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "prowess",
@@ -6430,7 +6570,8 @@
             "The country is proud of its prowess in wrestling and boxing."
           ],
           "senses": [],
-          "usage": "Prowess is formal and expresses admiration for outstanding skill, often physical, athletic or military; skill and expertise are more neutral. It is uncountable, so do not say 'a prowess' or 'prowesses'."
+          "usage": "Prowess is formal and expresses admiration for outstanding skill, often physical, athletic or military; skill and expertise are more neutral. It is uncountable, so do not say 'a prowess' or 'prowesses'.",
+          "levelSource": "estimate"
         },
         {
           "word": "jingoistic",
@@ -6472,7 +6613,8 @@
               "word": "jingoism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sportswashing",
@@ -6503,7 +6645,8 @@
             "Governments accused of sportswashing argue that their investment simply reflects a love of sport."
           ],
           "senses": [],
-          "usage": "Sportswashing is a recent, critical word formed like 'whitewashing' and 'greenwashing'. Use it with care in essays: present it as an accusation made by critics rather than as a neutral fact."
+          "usage": "Sportswashing is a recent, critical word formed like 'whitewashing' and 'greenwashing'. Use it with care in essays: present it as an accusation made by critics rather than as a neutral fact.",
+          "levelSource": "estimate"
         },
         {
           "word": "white elephant",
@@ -6526,7 +6669,7 @@
             "uk": "/ˌwaɪt ˈelɪfənt/",
             "us": "/ˌwaɪt ˈelɪfənt/"
           },
-          "level": "C2",
+          "level": "A2",
           "register": "informal",
           "patterns": [],
           "extraExamples": [
@@ -6534,7 +6677,8 @@
             "Careful planning can prevent Olympic venues from becoming white elephants."
           ],
           "senses": [],
-          "usage": "White elephant is an idiom for something costly that brings little benefit; it is normally used critically about buildings and large projects. It is countable: a white elephant, white elephants."
+          "usage": "White elephant is an idiom for something costly that brings little benefit; it is normally used critically about buildings and large projects. It is countable: a white elephant, white elephants.",
+          "levelSource": "derived"
         },
         {
           "word": "physical literacy",
@@ -6571,7 +6715,8 @@
               "word": "literate",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tribalism",
@@ -6619,7 +6764,8 @@
               "word": "tribal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "disrepute",
@@ -6669,7 +6815,8 @@
               "word": "disreputable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cut-throat",
@@ -6692,7 +6839,7 @@
             "uk": "/ˈkʌt θrəʊt/",
             "us": "/ˈkʌt θroʊt/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "cut-throat + noun",
@@ -6719,7 +6866,8 @@
               ]
             }
           ],
-          "usage": "Cut-throat is used before nouns such as competition, business and world and is stronger than competitive, suggesting that people ignore fairness to win. It is informal-neutral and is also spelled cutthroat, especially in American English."
+          "usage": "Cut-throat is used before nouns such as competition, business and world and is stronger than competitive, suggesting that people ignore fairness to win. It is informal-neutral and is also spelled cutthroat, especially in American English.",
+          "levelSource": "derived"
         },
         {
           "word": "marginal gains",
@@ -6742,7 +6890,7 @@
             "uk": "/ˌmɑːdʒɪnl ˈɡeɪnz/",
             "us": "/ˌmɑːrdʒɪnl ˈɡeɪnz/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Businesses have borrowed the idea of marginal gains from elite sport to improve productivity.",
@@ -6759,7 +6907,8 @@
               "word": "marginally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "regimen",
@@ -6790,7 +6939,8 @@
             "Patients who do not follow their treatment regimen may develop drug resistance."
           ],
           "senses": [],
-          "usage": "Regimen is formal and mainly used for training, diet and medical treatment; routine is the everyday word. Do not confuse it with regime (a government or system) or regiment (a unit of soldiers)."
+          "usage": "Regimen is formal and mainly used for training, diet and medical treatment; routine is the everyday word. Do not confuse it with regime (a government or system) or regiment (a unit of soldiers).",
+          "levelSource": "estimate"
         }
       ]
     }

@@ -35,7 +35,8 @@
           ],
           "senses": [],
           "usage": "An asteroid is rocky and orbits the sun; a comet contains ice and develops a glowing tail near the sun, and a meteorite is a piece of rock that has actually reached the Earth's surface.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "equilibrium",
@@ -80,7 +81,8 @@
             }
           ],
           "usage": "Equilibrium is a formal, technical word used in science and economics for a stable balance between forces; balance is the everyday equivalent. It can also mean a calm state of mind.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "precursor",
@@ -117,7 +119,8 @@
           ],
           "senses": [],
           "usage": "Precursor is formal and is used for things, events or substances that come before and lead to something else; forerunner is very similar. Predecessor usually refers to a person who held a job before someone else, or an earlier model of a product.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "deform",
@@ -171,7 +174,8 @@
               "word": "deformed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "lipid",
@@ -200,7 +204,8 @@
           ],
           "senses": [],
           "usage": "Lipid is the scientific term for fats, oils, waxes and related substances; fat is the everyday word and refers to only one type of lipid. It appears mainly in biology, medicine and nutrition texts.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "meteorite",
@@ -237,7 +242,8 @@
               "word": "meteoric",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "luminous",
@@ -292,7 +298,8 @@
               "word": "luminosity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "distil",
@@ -350,7 +357,8 @@
               "word": "distillery",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "emanate",
@@ -393,7 +401,8 @@
               "word": "emanation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fungal",
@@ -431,7 +440,8 @@
               "word": "fungus",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -485,7 +495,8 @@
               "word": "dehydration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "lesion",
@@ -517,7 +528,8 @@
           ],
           "senses": [],
           "usage": "Lesion is a medical and scientific term for any damaged area of tissue, including in the brain; in everyday English people say wound, cut or sore. It often appears in neuroscience texts describing studies of brain damage.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "sanitation",
@@ -540,7 +552,7 @@
             "uk": "/ˌsænɪˈteɪʃn/",
             "us": "/ˌsænɪˈteɪʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "access to sanitation",
@@ -562,7 +574,8 @@
               "word": "sanitize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tumour",
@@ -585,7 +598,7 @@
             "uk": "/ˈtjuːmə(r)/",
             "us": "/ˈtuːmər/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "US spelling: tumor",
           "patterns": [],
           "extraExamples": [
@@ -594,7 +607,8 @@
           ],
           "senses": [],
           "usage": "A tumour can be malignant (cancerous) or benign (not cancerous), so it is not the same as cancer. Growth is a less technical word, and neoplasm is a medical term. The American spelling is tumor.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "adrenaline",
@@ -624,7 +638,8 @@
           ],
           "senses": [],
           "usage": "Adrenaline is the British and everyday term; in American medical English it is usually called epinephrine. In general writing, 'a rush of adrenaline' describes sudden excitement or fear.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "paralysis",
@@ -647,7 +662,7 @@
             "uk": "/pəˈræləsɪs/",
             "us": "/pəˈræləsɪs/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "plural: paralyses",
           "patterns": [
             {
@@ -677,7 +692,8 @@
               "word": "paralytic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "involuntary",
@@ -730,7 +746,8 @@
               "word": "involuntarily",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "insomnia",
@@ -765,7 +782,8 @@
               "word": "insomniac",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sterilize",
@@ -818,7 +836,8 @@
               "word": "sterilization",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pharmacology",
@@ -861,7 +880,8 @@
               "word": "pharmacologist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "antioxidant",
@@ -899,7 +919,8 @@
               "word": "oxidize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "serotonin",
@@ -928,7 +949,8 @@
           ],
           "senses": [],
           "usage": "Serotonin is a neurotransmitter that popular articles often link to happiness; scientific texts treat it more carefully, since it also helps to control sleep, appetite and digestion. Do not confuse it with dopamine, which is linked to reward and motivation.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -959,7 +981,7 @@
             "uk": "/ɪkˈstɪŋkt/",
             "us": "/ɪkˈstɪŋkt/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "become/go extinct",
@@ -988,7 +1010,8 @@
               "word": "extinction",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "cyclone",
@@ -1024,7 +1047,8 @@
               "word": "cyclonic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "submerge",
@@ -1081,7 +1105,8 @@
               "word": "submersible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sprout",
@@ -1104,7 +1129,7 @@
             "uk": "/spraʊt/",
             "us": "/spraʊt/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "sprouts, sprouting, sprouted",
           "patterns": [
             {
@@ -1134,7 +1159,8 @@
             }
           ],
           "usage": "Sprout is a general word for seeds or plants starting to grow; germinate is the scientific term for a seed beginning to develop. 'Sprout up' is used figuratively for buildings or businesses appearing suddenly in large numbers.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "perch",
@@ -1190,7 +1216,8 @@
             }
           ],
           "usage": "Perch is used for birds resting on a branch, and for buildings or people placed high up or on an edge, often in a way that looks unstable ('perched precariously'). Sit and rest are the general words.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "rugged",
@@ -1244,7 +1271,8 @@
               "word": "ruggedness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "wetland",
@@ -1267,7 +1295,7 @@
             "uk": "/ˈwetlənd/",
             "us": "/ˈwetlænd/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Wetlands act as natural sponges, absorbing floodwater and releasing it slowly.",
@@ -1275,7 +1303,8 @@
           ],
           "senses": [],
           "usage": "Wetland (often plural, 'wetlands') is the general scientific term; marsh and swamp are particular types (a swamp usually has trees, a marsh mainly grasses). In environmental texts it often appears with verbs such as drain, protect and restore.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "barren",
@@ -1298,7 +1327,7 @@
             "uk": "/ˈbærən/",
             "us": "/ˈbærən/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "barren + noun",
@@ -1330,7 +1359,8 @@
               "word": "barrenness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "plume",
@@ -1373,7 +1403,8 @@
             }
           ],
           "usage": "Plume describes smoke, ash, gas or liquid rising or spreading in a long shape ('a plume of smoke'). Cloud is the general word; column suggests a straight, upright shape. The original meaning is a large decorative feather.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "hotspot",
@@ -1423,7 +1454,8 @@
             }
           ],
           "usage": "Hotspot is used in many fields: in ecology for areas rich in threatened species, in the news for places with a lot of crime, conflict or tourism, and in technology for wireless internet access points. Focal point is more formal and abstract.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "dune",
@@ -1451,7 +1483,8 @@
           ],
           "senses": [],
           "usage": "A dune is a hill or ridge of sand shaped by the wind, found in deserts and along coasts. Barchan is a technical term for a crescent-shaped dune; 'sand hill' is a plainer description.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "contaminant",
@@ -1492,7 +1525,8 @@
               "word": "contamination",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1551,7 +1585,8 @@
             }
           ],
           "usage": "In British English a precinct is usually an area for walking or shopping, closed to cars; in American English it usually means a police or voting district. District and zone are more general words that do not suggest a particular use.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "coerce",
@@ -1602,7 +1637,8 @@
               "word": "coercive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "recess",
@@ -1625,7 +1661,7 @@
             "uk": "/rɪˈses/",
             "us": "/ˈriːses/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "be in recess",
@@ -1658,7 +1694,8 @@
             }
           ],
           "usage": "Recess is used mainly for official bodies such as parliaments and courts; for workers or students say 'break' (in American English, recess is also school playtime). Adjournment is more formal and refers to officially stopping a meeting.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "manifesto",
@@ -1695,7 +1732,8 @@
           ],
           "senses": [],
           "usage": "In Britain, manifesto is the normal word for a party's list of election promises; Americans more often say platform. It can also describe a public statement of the ideas of an artistic or intellectual movement.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "appropriation",
@@ -1748,7 +1786,8 @@
               "word": "misappropriation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "libertarian",
@@ -1796,7 +1835,8 @@
               "word": "liberty",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stealth",
@@ -1841,7 +1881,8 @@
               "word": "stealthily",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "launder",
@@ -1895,7 +1936,8 @@
               "word": "laundry",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "agitate",
@@ -1960,7 +2002,8 @@
               "word": "agitated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "injunction",
@@ -2014,7 +2057,8 @@
               "word": "enjoin",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "culprit",
@@ -2050,7 +2094,8 @@
           ],
           "senses": [],
           "usage": "Culprit is common in journalism and science writing for the cause of a problem ('the main culprit'), not only for a person who has committed a crime. Offender is the formal term in law; cause is neutral.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "marginalize",
@@ -2101,7 +2146,8 @@
               "word": "marginal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "forcibly",
@@ -2153,7 +2199,8 @@
               "word": "force",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "preparedness",
@@ -2198,7 +2245,8 @@
               "word": "prepare",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "vigil",
@@ -2243,7 +2291,8 @@
               "word": "vigilance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2307,7 +2356,8 @@
               "word": "counterfeiter",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "underwrite",
@@ -2350,7 +2400,8 @@
               "word": "underwriter",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "globalize",
@@ -2399,7 +2450,8 @@
               "word": "global",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "powerhouse",
@@ -2444,7 +2496,8 @@
             }
           ],
           "usage": "Powerhouse is used in journalism and economics for a dominant country, company or institution ('an economic powerhouse'). Giant is similar but more informal; heavyweight suggests influence in a particular field.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "picket",
@@ -2494,7 +2547,8 @@
             }
           ],
           "usage": "A picket is part of an industrial dispute: workers on strike stand outside their workplace, and to 'cross a picket line' means to go to work despite the strike. A demonstration is a more general public protest.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "excise",
@@ -2541,7 +2595,8 @@
             }
           ],
           "usage": "As a noun, excise (stressed on the first syllable) is a tax on goods produced or sold at home, while customs duties are charged on imports. As a formal verb (/ɪkˈsaɪz/, stressed on the second syllable) it means to cut out or remove.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "stagnant",
@@ -2593,7 +2648,8 @@
               "word": "stagnation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "benefactor",
@@ -2635,7 +2691,8 @@
               "word": "benefaction",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "layoff",
@@ -2671,7 +2728,8 @@
               "word": "lay off",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sluggish",
@@ -2712,7 +2770,8 @@
               "word": "sluggishness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2756,7 +2815,8 @@
           ],
           "senses": [],
           "usage": "A hamlet is smaller than a village and much smaller than a town; in British usage it traditionally has no church. Settlement is a more general, neutral word often used in history and geography texts.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "remnant",
@@ -2799,7 +2859,8 @@
             }
           ],
           "usage": "Remnant is countable and usually followed by of ('a remnant of'); remains is plural and is common for ruined buildings and dead bodies. Vestige is more formal and stresses a tiny trace of something that once existed.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "vogue",
@@ -2839,7 +2900,8 @@
           ],
           "senses": [],
           "usage": "Vogue is used mostly in fixed phrases such as 'in vogue', 'come into vogue' and 'a vogue for something'. Trend refers to a general direction of change, while fashion is the everyday word for what is popular, especially in clothes.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "chronology",
@@ -2885,7 +2947,8 @@
               "word": "chronologically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "genealogy",
@@ -2931,7 +2994,8 @@
               "word": "genealogist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "aristocracy",
@@ -2954,7 +3018,7 @@
             "uk": "/ˌærɪˈstɒkrəsi/",
             "us": "/ˌærɪˈstɑːkrəsi/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "plural: aristocracies",
           "patterns": [],
           "extraExamples": [
@@ -2972,7 +3036,8 @@
               "word": "aristocratic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "ecclesiastical",
@@ -3014,7 +3079,8 @@
               "word": "ecclesiastic",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nobility",
@@ -3037,7 +3103,7 @@
             "uk": "/nəʊˈbɪləti/",
             "us": "/noʊˈbɪləti/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Marriages between royal families and the nobility helped to strengthen political alliances.",
@@ -3061,7 +3127,8 @@
               "word": "nobleman",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "besiege",
@@ -3114,7 +3181,8 @@
               "word": "siege",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "labyrinth",
@@ -3163,7 +3231,8 @@
               "word": "labyrinthine",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "shard",
@@ -3199,7 +3268,8 @@
           ],
           "senses": [],
           "usage": "A shard is a sharp, broken piece, especially of glass or pottery; fragment is a more general and formal word for any small piece. In archaeology, 'potsherd' or 'sherd' is the technical term for a broken piece of pottery.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "crucible",
@@ -3243,7 +3313,8 @@
             }
           ],
           "usage": "Crucible is a formal, often literary word: in history and journalism it describes a place or time of intense testing that produces something new ('the crucible of war'). Melting pot stresses the mixing of different groups; in chemistry, a crucible is a heat-resistant container.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3299,7 +3370,8 @@
               "word": "gloomy",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nostalgia",
@@ -3322,7 +3394,7 @@
             "uk": "/nɒˈstældʒə/",
             "us": "/nɑːˈstældʒə/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "nostalgia for something",
@@ -3340,7 +3412,8 @@
               "word": "nostalgic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "oblivion",
@@ -3394,7 +3467,8 @@
               "word": "oblivious",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "entice",
@@ -3444,7 +3518,8 @@
               "word": "enticement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "succumb",
@@ -3482,7 +3557,8 @@
           ],
           "senses": [],
           "usage": "Succumb is formal and is almost always followed by 'to'. Use it for giving in to pressure, temptation or illness; in news reports 'succumb to injuries' is a polite way of saying 'die'. 'Give in' is the everyday phrasal verb.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "uneasy",
@@ -3505,7 +3581,7 @@
             "uk": "/ʌnˈiːzi/",
             "us": "/ʌnˈiːzi/"
           },
-          "level": "C1",
+          "level": "A2",
           "forms": "uneasier, uneasiest",
           "patterns": [
             {
@@ -3540,7 +3616,8 @@
               "word": "uneasily",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "nudge",
@@ -3601,7 +3678,8 @@
             }
           ],
           "usage": "In psychology and economics, nudge means to influence people gently without forcing them, as in 'nudge theory'. Prod suggests more pressure or annoyance; encourage is neutral. Literally, a nudge is a gentle push with the elbow.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "audacity",
@@ -3649,7 +3727,8 @@
               "word": "audacious",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "frenzy",
@@ -3691,7 +3770,8 @@
               "word": "frenzied",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tenacity",
@@ -3736,7 +3816,8 @@
               "word": "tenaciously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "melancholy",
@@ -3781,7 +3862,8 @@
               "word": "melancholic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "flaunt",
@@ -3818,7 +3900,8 @@
           ],
           "senses": [],
           "usage": "Flaunt is critical and suggests showing off in a way that others find annoying; 'show off' is the everyday phrasal verb. Do not confuse it with flout, which means to deliberately break a rule ('flout the law').",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3890,7 +3973,8 @@
               "word": "antagonize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "omission",
@@ -3931,7 +4015,8 @@
               "word": "omit",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "silhouette",
@@ -3954,7 +4039,7 @@
             "uk": "/ˌsɪluˈet/",
             "us": "/ˌsɪluˈet/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "in silhouette",
@@ -3985,7 +4070,8 @@
             }
           ],
           "usage": "A silhouette is an outline filled in with a single dark colour, usually seen against light; outline refers only to the edge of a shape. In fashion, silhouette describes the overall shape of clothes.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "pundit",
@@ -4021,7 +4107,8 @@
               "word": "punditry",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "emphatic",
@@ -4081,7 +4168,8 @@
               "word": "emphatically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "derogatory",
@@ -4122,7 +4210,8 @@
           ],
           "senses": [],
           "usage": "Derogatory describes words or remarks that show disrespect, and dictionaries use it as a label for insulting words. Disparaging is similar but suggests making something seem less important. Pejorative is a more technical linguistic term with the same meaning.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4153,7 +4242,7 @@
             "uk": "/raɪp/",
             "us": "/raɪp/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "riper, ripest",
           "patterns": [
             {
@@ -4190,7 +4279,8 @@
               "word": "ripeness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "utmost",
@@ -4239,7 +4329,8 @@
             }
           ],
           "usage": "Utmost is formal and is used before nouns such as importance, care, respect and caution. 'Do your utmost' means try as hard as you can. Supreme is also formal but often refers to power or rank.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "runaway",
@@ -4262,7 +4353,7 @@
             "uk": "/ˈrʌnəweɪ/",
             "us": "/ˈrʌnəweɪ/"
           },
-          "level": "C2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a runaway + noun",
@@ -4283,7 +4374,8 @@
             }
           ],
           "usage": "Runaway is used only before a noun. It describes something out of control or extremely fast ('runaway inflation'), or, in 'a runaway success', something far more successful than expected. Rampant is more negative and is used for crime, disease, etc.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "insignificant",
@@ -4328,7 +4420,8 @@
               "word": "significant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "lavish",
@@ -4381,7 +4474,8 @@
               "word": "lavishly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bland",
@@ -4430,7 +4524,8 @@
               "word": "blandness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "benevolent",
@@ -4453,7 +4548,7 @@
             "uk": "/bəˈnevələnt/",
             "us": "/bəˈnevələnt/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -4476,7 +4571,8 @@
               "word": "malevolent",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "erratic",
@@ -4526,7 +4622,8 @@
               "word": "erratically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "colossal",
@@ -4567,7 +4664,8 @@
               "word": "colossus",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "symmetrical",
@@ -4612,7 +4710,8 @@
               "word": "asymmetrical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fruitful",
@@ -4661,7 +4760,8 @@
               "word": "fruitless",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "heinous",
@@ -4698,7 +4798,8 @@
           ],
           "senses": [],
           "usage": "Heinous is formal and used almost only for crimes and acts of great cruelty; atrocious can also mean simply 'very bad' ('atrocious weather'). Note the pronunciation /ˈheɪnəs/: the first syllable sounds like 'hay'.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4729,7 +4830,7 @@
             "uk": "/ˈmɒdənaɪz/",
             "us": "/ˈmɑːdərnaɪz/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "modernizes, modernizing, modernized (British also modernise)",
           "patterns": [
             {
@@ -4756,7 +4857,8 @@
               "word": "modern",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "transcend",
@@ -4803,7 +4905,8 @@
               "word": "transcendence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hamper",
@@ -4826,7 +4929,7 @@
             "uk": "/ˈhæmpə(r)/",
             "us": "/ˈhæmpər/"
           },
-          "level": "C1",
+          "level": "C2",
           "forms": "hampers, hampering, hampered",
           "patterns": [
             {
@@ -4852,7 +4955,8 @@
             }
           ],
           "usage": "Hamper is very close to hinder: both mean to make something slower or harder, not to stop it completely. Impede is more formal; use prevent when something does not happen at all.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "funnel",
@@ -4904,7 +5008,8 @@
             }
           ],
           "usage": "As a verb, funnel suggests directing a large amount of something through a narrow route, often secretly ('funnel money'). Channel is very similar but more neutral; direct is the general word.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "rupture",
@@ -4954,7 +5059,8 @@
             }
           ],
           "usage": "Rupture is used for sudden breaks in pipes, containers or parts of the body, and formally for a breakdown in relations ('a rupture between the two countries'). Burst is the everyday word for a pipe or balloon; break is the most general.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "disintegrate",
@@ -5000,7 +5106,8 @@
               "word": "disintegration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hiatus",
@@ -5038,7 +5145,8 @@
           ],
           "senses": [],
           "usage": "Hiatus is formal and refers to a pause in work or activity, often a long one, after which things continue. Break is the everyday word; interruption suggests that something stopped unexpectedly.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "trample",
@@ -5061,7 +5169,7 @@
             "uk": "/ˈtræmpl/",
             "us": "/ˈtræmpl/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "tramples, trampling, trampled",
           "patterns": [
             {
@@ -5086,7 +5194,8 @@
             }
           ],
           "usage": "Trample means to walk heavily over something and damage it; figuratively, 'trample on' rights or feelings means to treat them with no respect. 'Tread on' is less forceful; crush suggests pressing until something breaks.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "spearhead",
@@ -5131,7 +5240,8 @@
             }
           ],
           "usage": "Spearhead is common in journalism for leading a campaign or project from the front; it suggests energy and initiative. Lead is more neutral, and head often means being formally in charge of an organization.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "veer",
@@ -5172,7 +5282,8 @@
           ],
           "senses": [],
           "usage": "Veer means to change direction suddenly and is used for vehicles, storms and winds, and figuratively for opinions or discussions ('veer towards', 'veer between'). Swerve suggests a sudden turn to avoid hitting something.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "protract",
@@ -5219,7 +5330,8 @@
               "word": "protracted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5277,7 +5389,8 @@
               "word": "vision",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "seldom",
@@ -5300,7 +5413,7 @@
             "uk": "/ˈseldəm/",
             "us": "/ˈseldəm/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -5318,7 +5431,8 @@
           ],
           "senses": [],
           "usage": "Seldom is more formal than rarely and is common in written English; in conversation people usually say 'not often'. At the start of a sentence it causes inversion: 'Seldom do we see...'.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "hitch",
@@ -5370,7 +5484,8 @@
             }
           ],
           "usage": "A hitch is a small, temporary problem; 'without a hitch' means that everything went smoothly. Snag is similar and slightly informal; a setback is more serious and delays progress.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "ethic",
@@ -5393,7 +5508,7 @@
             "uk": "/ˈeθɪk/",
             "us": "/ˈeθɪk/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "an ethic of something",
@@ -5423,7 +5538,8 @@
               "word": "ethics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "exemplify",
@@ -5478,7 +5594,8 @@
               "word": "exemplification",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "duly",
@@ -5520,7 +5637,8 @@
               "word": "due",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "locus",
@@ -5566,7 +5684,8 @@
             }
           ],
           "usage": "Locus is formal and academic; centre and focus are the everyday equivalents. In psychology, 'locus of control' describes whether people believe they or outside forces control their lives. The plural is loci.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "requisite",
@@ -5620,7 +5739,8 @@
               "word": "requisition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     }

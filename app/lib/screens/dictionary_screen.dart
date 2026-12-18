@@ -2,12 +2,14 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../app_scope.dart';
+import '../data/cefr_levels.dart';
 import '../data/content_repository.dart';
 import '../data/dictionary_apps.dart';
 import '../data/open_dictionary.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/level_badge.dart';
 import '../zoom.dart';
 import 'vocabulary_screen.dart';
 
@@ -184,6 +186,8 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
               _AppCard(app: app, word: _query.text.trim()),
         ],
       ),
+      const SectionTitle('CEFR levels'),
+      const LevelLegend(),
       Padding(
         padding: const EdgeInsets.fromLTRB(6, 14, 6, 4),
         child: Text.rich(
@@ -192,7 +196,9 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                 ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
             children: [
               const TextSpan(
-                  text: 'The general dictionary and thesaurus use '
+                  text: 'Levels come from the CEFR-J Wordlist (A1–B2, Tokyo '
+                      'University of Foreign Studies) and the Octanove '
+                      'C1/C2 list. The general dictionary and thesaurus use '
                       '${OpenDictionary.sourceName} (free licence). '
                       'The apps above are separate products of their '
                       'publishers; their content is not part of English '
@@ -202,7 +208,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                 baseline: TextBaseline.alphabetic,
                 child: InkWell(
                   onTap: () => _showLicence(context),
-                  child: Text('WordNet licence',
+                  child: Text('Sources and licences',
                       style: theme.textTheme.bodySmall?.copyWith(
                           color: AppColors.accent,
                           fontWeight: FontWeight.w700)),
@@ -216,13 +222,14 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
   }
 
   Future<void> _showLicence(BuildContext context) async {
-    final text = await DefaultAssetBundle.of(context)
-        .loadString(OpenDictionary.licenceAsset);
+    final bundle = DefaultAssetBundle.of(context);
+    final text = '${await bundle.loadString(CefrLevels.licenceAsset)}\n\n'
+        '${await bundle.loadString(OpenDictionary.licenceAsset)}';
     if (!context.mounted) return;
     await showDialog<void>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('WordNet 3.0 licence'),
+        title: const Text('Sources and licences'),
         content: SingleChildScrollView(child: Text(text)),
         actions: [
           TextButton(
@@ -257,7 +264,11 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
           _ResultTile(
             title: w.word,
             subtitle: '${w.pos} · ${w.definition}',
-            badge: w.level ?? 'IELTS',
+            badge: w.level != null
+                ? EntryLevelBadge(w)
+                : Tag('IELTS',
+                    color: AppColors.accentInk,
+                    background: AppColors.accentSoft),
             onTap: () => openWord(context, w),
           ),
       ],
@@ -267,6 +278,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
           _ResultTile(
             title: h,
             subtitle: _firstDefinition(h),
+            badge: WordLevelBadge(h),
             onTap: () => _openGeneral(context, h),
           ),
       ],
@@ -358,6 +370,14 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                           style: theme.textTheme.bodySmall?.copyWith(
                               fontStyle: FontStyle.italic,
                               color: theme.colorScheme.onSurfaceVariant)),
+                      if (w.level != null)
+                        WidgetSpan(
+                          alignment: PlaceholderAlignment.middle,
+                          child: Padding(
+                            padding: const EdgeInsets.only(left: 8),
+                            child: EntryLevelBadge(w),
+                          ),
+                        ),
                     ])),
                   ),
                   const Icon(Icons.chevron_right_rounded),
@@ -376,10 +396,19 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                         color: Accents.green.$2,
                         borderRadius: BorderRadius.circular(14),
                       ),
-                      child: EmphasisText(p,
-                          words: {q},
-                          style: theme.textTheme.bodySmall
-                              ?.copyWith(color: AppColors.ink)),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Flexible(
+                            child: EmphasisText(p,
+                                words: {q},
+                                style: theme.textTheme.bodySmall
+                                    ?.copyWith(color: AppColors.ink)),
+                          ),
+                          const SizedBox(width: 6),
+                          WordLevelBadge(p, phrase: true),
+                        ],
+                      ),
                     ),
                 ],
               ),
@@ -408,7 +437,11 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
           children: [
             for (final w in words)
               ActionChip(
-                label: Text(w),
+                label: Row(mainAxisSize: MainAxisSize.min, children: [
+                  Text(w),
+                  const SizedBox(width: 6),
+                  WordLevelBadge(w),
+                ]),
                 backgroundColor: accent.$2,
                 side: BorderSide.none,
                 labelStyle: theme.textTheme.bodySmall
@@ -434,6 +467,10 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                   child: Text('${ours.word} · IELTS entry',
                       style: theme.textTheme.titleMedium),
                 ),
+                if (ours.level != null) ...[
+                  EntryLevelBadge(ours),
+                  const SizedBox(width: 6),
+                ],
                 const Icon(Icons.chevron_right_rounded),
               ]),
               if (ours.synonyms.isNotEmpty) ...[
@@ -565,7 +602,7 @@ class _ResultTile extends StatelessWidget {
 
   final String title;
   final String subtitle;
-  final String? badge;
+  final Widget? badge;
   final VoidCallback onTap;
 
   @override
@@ -592,8 +629,7 @@ class _ResultTile extends StatelessWidget {
           ),
           if (badge != null) ...[
             const SizedBox(width: 8),
-            Tag(badge!,
-                color: AppColors.accentInk, background: AppColors.accentSoft),
+            badge!,
           ],
           const Icon(Icons.chevron_right_rounded),
         ],
@@ -825,9 +861,17 @@ class OpenEntryScreen extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(entry.headword,
-                    style: theme.textTheme.headlineMedium
-                        ?.copyWith(color: AppColors.ink)),
+                Row(
+                  children: [
+                    Flexible(
+                      child: Text(entry.headword,
+                          style: theme.textTheme.headlineMedium
+                              ?.copyWith(color: AppColors.ink)),
+                    ),
+                    const SizedBox(width: 10),
+                    WordLevelBadge(entry.headword),
+                  ],
+                ),
                 const SizedBox(height: 6),
                 Wrap(spacing: 6, runSpacing: 6, children: [
                   for (final p in byPos.keys)
@@ -922,7 +966,11 @@ class OpenEntryScreen extends StatelessWidget {
       {String prefix = ''}) {
     final theme = Theme.of(context);
     return ActionChip(
-      label: Text('$prefix$w'),
+      label: Row(mainAxisSize: MainAxisSize.min, children: [
+        Text('$prefix$w'),
+        const SizedBox(width: 6),
+        WordLevelBadge(w),
+      ]),
       backgroundColor: accent.$2,
       side: BorderSide.none,
       labelStyle: theme.textTheme.bodySmall

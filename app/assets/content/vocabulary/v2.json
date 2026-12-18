@@ -48,7 +48,8 @@
               "word": "corporate",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "free trade",
@@ -70,7 +71,7 @@
             "uk": "/ˌfriː ˈtreɪd/",
             "us": "/ˌfriː ˈtreɪd/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "free trade between A and B",
@@ -92,7 +93,8 @@
               "word": "free-trader",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "outsource",
@@ -137,7 +139,8 @@
               "word": "outsourcing",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "living standards",
@@ -159,7 +162,7 @@
             "uk": "/ˌlɪvɪŋ ˈstændədz/",
             "us": "/ˌlɪvɪŋ ˈstændərdz/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "living standards in + place",
@@ -181,7 +184,8 @@
               "word": "standard",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "interdependent",
@@ -229,7 +233,8 @@
               "word": "dependent",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "income inequality",
@@ -273,7 +278,8 @@
               "word": "inequitable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cheap labour",
@@ -295,7 +301,7 @@
             "uk": "/ˌtʃiːp ˈleɪbə(r)/",
             "us": "/ˌtʃiːp ˈleɪbər/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "rely on cheap labour",
@@ -313,7 +319,8 @@
               "word": "labourer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "domestic",
@@ -335,7 +342,7 @@
             "uk": "/dəˈmestɪk/",
             "us": "/dəˈmestɪk/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "domestic + noun (only before a noun)",
@@ -371,7 +378,8 @@
               "word": "domesticate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "cultural homogenisation",
@@ -416,7 +424,8 @@
               "word": "homogenise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "protectionism",
@@ -460,7 +469,8 @@
               "word": "protectionist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tariff",
@@ -508,7 +518,8 @@
             }
           ],
           "usage": "In trade texts tariff means a tax on imports (or occasionally exports); duty is a close synonym. Use 'tariff on' a product and 'impose' or 'lift' a tariff, not 'put a tariff to'.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "exploitation",
@@ -560,7 +571,8 @@
               "word": "exploitative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "disparity",
@@ -606,7 +618,8 @@
               "word": "disparate",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "economic integration",
@@ -628,7 +641,7 @@
             "uk": "/ˌiːkəˌnɒmɪk ˌɪntɪˈɡreɪʃn/",
             "us": "/ˌiːkəˌnɑːmɪk ˌɪntɪˈɡreɪʃn/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "economic integration between/among countries",
@@ -650,7 +663,8 @@
               "word": "integrated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "foreign direct investment",
@@ -672,7 +686,7 @@
             "uk": "/ˌfɒrən dəˌrekt ɪnˈvestmənt/",
             "us": "/ˌfɔːrən dəˌrekt ɪnˈvestmənt/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -695,7 +709,8 @@
               "word": "invest",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "sovereignty",
@@ -740,7 +755,8 @@
               "word": "sovereign",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "race to the bottom",
@@ -761,7 +777,7 @@
             "uk": "/ˌreɪs tə ðə ˈbɒtəm/",
             "us": "/ˌreɪs tə ðə ˈbɑːtəm/"
           },
-          "level": "C2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a race to the bottom in/on something",
@@ -774,7 +790,8 @@
           ],
           "senses": [],
           "usage": "Race to the bottom is a critical, slightly informal metaphor that is acceptable in essays; it always describes harmful competition. It is usually used with the indefinite article: 'a race to the bottom'.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "inequitable",
@@ -823,7 +840,8 @@
               "word": "equitable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "trickle down",
@@ -886,7 +904,8 @@
               "word": "trickle-down",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hegemony",
@@ -927,7 +946,8 @@
               "word": "hegemonic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "volatility",
@@ -982,7 +1002,8 @@
               "word": "volatile",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1038,7 +1059,8 @@
               "word": "medium",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "coverage",
@@ -1060,7 +1082,7 @@
             "uk": "/ˈkʌvərɪdʒ/",
             "us": "/ˈkʌvərɪdʒ/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "coverage of something",
@@ -1103,7 +1125,8 @@
               "word": "cover",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "target audience",
@@ -1125,7 +1148,7 @@
             "uk": "/ˌtɑːɡɪt ˈɔːdiəns/",
             "us": "/ˌtɑːrɡɪt ˈɔːdiəns/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "the target audience for/of something",
@@ -1147,7 +1170,8 @@
               "word": "target",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "consumerism",
@@ -1202,7 +1226,8 @@
               "word": "consumption",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "persuasive",
@@ -1224,7 +1249,7 @@
             "uk": "/pəˈsweɪsɪv/",
             "us": "/pərˈsweɪsɪv/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "persuasive + noun",
@@ -1254,7 +1279,8 @@
               "word": "persuasively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "misleading",
@@ -1301,7 +1327,8 @@
               "word": "misleadingly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "impartial",
@@ -1323,7 +1350,7 @@
             "uk": "/ɪmˈpɑːʃl/",
             "us": "/ɪmˈpɑːrʃl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "remain/be impartial",
@@ -1349,7 +1376,8 @@
               "word": "impartially",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "invasion of privacy",
@@ -1371,7 +1399,7 @@
             "uk": "/ɪnˌveɪʒn əv ˈprɪvəsi/",
             "us": "/ɪnˌveɪʒn əv ˈpraɪvəsi/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "be an invasion of privacy",
@@ -1393,7 +1421,8 @@
               "word": "private",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "sensationalism",
@@ -1441,7 +1470,8 @@
               "word": "sensationalise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "disinformation",
@@ -1485,7 +1515,8 @@
               "word": "information",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "manipulate",
@@ -1507,7 +1538,7 @@
             "uk": "/məˈnɪpjuleɪt/",
             "us": "/məˈnɪpjuleɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "manipulates, manipulating, manipulated",
           "patterns": [
             {
@@ -1548,7 +1579,8 @@
               "word": "manipulative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "editorial independence",
@@ -1570,7 +1602,7 @@
             "uk": "/ˌedɪˌtɔːriəl ˌɪndɪˈpendəns/",
             "us": "/ˌedɪˌtɔːriəl ˌɪndɪˈpendəns/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "editorial independence from somebody/something",
@@ -1592,7 +1624,8 @@
               "word": "editorial",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "scrutiny",
@@ -1636,7 +1669,8 @@
               "word": "scrutinise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "unsolicited",
@@ -1677,7 +1711,8 @@
               "word": "solicit",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "endorse",
@@ -1699,7 +1734,7 @@
             "uk": "/ɪnˈdɔːs/",
             "us": "/ɪnˈdɔːrs/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "endorses, endorsing, endorsed",
           "patterns": [
             {
@@ -1736,7 +1771,8 @@
               "word": "endorsement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "impressionable",
@@ -1780,7 +1816,8 @@
               "word": "impression",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "veracity",
@@ -1821,7 +1858,8 @@
               "word": "veracious",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "propagate",
@@ -1886,7 +1924,8 @@
               "word": "propaganda",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "polarisation",
@@ -1938,7 +1977,8 @@
               "word": "polarised",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "covert",
@@ -1983,7 +2023,8 @@
               "word": "overt",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "accountability",
@@ -2005,7 +2046,7 @@
             "uk": "/əˌkaʊntəˈbɪləti/",
             "us": "/əˌkaʊntəˈbɪləti/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "accountability for something",
@@ -2027,7 +2068,8 @@
               "word": "accountable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "conspicuous consumption",
@@ -2072,7 +2114,8 @@
               "word": "consume",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2124,7 +2167,8 @@
               "word": "urbanised",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "affordable housing",
@@ -2168,7 +2212,8 @@
               "word": "affordability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "overcrowded",
@@ -2216,7 +2261,8 @@
               "word": "crowded",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "housing shortage",
@@ -2238,7 +2284,7 @@
             "uk": "/ˈhaʊzɪŋ ˌʃɔːtɪdʒ/",
             "us": "/ˈhaʊzɪŋ ˌʃɔːrtɪdʒ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a housing shortage in + place",
@@ -2260,7 +2306,8 @@
               "word": "housing",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "green space",
@@ -2282,7 +2329,7 @@
             "uk": "/ˌɡriːn ˈspeɪs/",
             "us": "/ˌɡriːn ˈspeɪs/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "access to green space",
@@ -2295,7 +2342,8 @@
           ],
           "senses": [],
           "usage": "Green space can be uncountable (access to green space) or countable (green spaces). Open space is wider and can include squares and paved areas, while green belt means protected countryside around a city.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "high-rise",
@@ -2317,7 +2365,7 @@
             "uk": "/ˈhaɪ raɪz/",
             "us": "/ˈhaɪ raɪz/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "high-rise + noun (only before a noun)",
@@ -2344,7 +2392,8 @@
               "word": "low-rise",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "homelessness",
@@ -2383,7 +2432,8 @@
               "word": "homeless",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "urban sprawl",
@@ -2427,7 +2477,8 @@
               "word": "sprawling",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "gentrification",
@@ -2470,7 +2521,8 @@
               "word": "gentrified",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "densely populated",
@@ -2518,7 +2570,8 @@
               "word": "population",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "amenities",
@@ -2554,7 +2607,8 @@
           ],
           "senses": [],
           "usage": "Amenities is usually plural and refers to things that make a place pleasant or convenient to live in; facilities is very close but is also used for buildings and equipment for a particular purpose (sports facilities). Note the US pronunciation /əˈmenətiz/.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "regeneration",
@@ -2609,7 +2663,8 @@
               "word": "regenerate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "inner city",
@@ -2631,7 +2686,7 @@
             "uk": "/ˌɪnə ˈsɪti/",
             "us": "/ˌɪnər ˈsɪti/"
           },
-          "level": "C1",
+          "level": "A2",
           "forms": "plural inner cities; inner-city before a noun",
           "patterns": [
             {
@@ -2645,7 +2700,8 @@
           ],
           "senses": [],
           "usage": "Inner city usually suggests social problems such as poverty and crime, so it is not the same as city centre, which is the busy commercial area. Use the hyphen before a noun: inner-city areas.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "zoning",
@@ -2689,7 +2745,8 @@
               "word": "zone",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dilapidated",
@@ -2733,7 +2790,8 @@
               "word": "dilapidation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "community cohesion",
@@ -2777,7 +2835,8 @@
               "word": "cohere",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "squalid",
@@ -2828,7 +2887,8 @@
               "word": "squalor",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "anonymity",
@@ -2850,7 +2910,7 @@
             "uk": "/ˌænəˈnɪməti/",
             "us": "/ˌænəˈnɪməti/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "the anonymity of something",
@@ -2886,7 +2946,8 @@
               "word": "anonymously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "liveability",
@@ -2926,7 +2987,8 @@
               "word": "liveable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mixed-use development",
@@ -2947,7 +3009,7 @@
             "uk": "/ˌmɪkst juːs dɪˈveləpmənt/",
             "us": "/ˌmɪkst juːs dɪˈveləpmənt/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "technical",
           "patterns": [
             {
@@ -2966,7 +3028,8 @@
               "word": "develop",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "property speculation",
@@ -2988,7 +3051,7 @@
             "uk": "/ˈprɒpəti ˌspekjuˈleɪʃn/",
             "us": "/ˈprɑːpərti ˌspekjuˈleɪʃn/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "property speculation in + place",
@@ -3014,7 +3077,8 @@
               "word": "speculative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "residential segregation",
@@ -3063,7 +3127,8 @@
               "word": "residential",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3115,7 +3180,8 @@
               "word": "transportation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "traffic congestion",
@@ -3155,7 +3221,8 @@
               "word": "congested",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "commute",
@@ -3219,7 +3286,8 @@
               "word": "commuting",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "pedestrian",
@@ -3272,7 +3340,8 @@
               "word": "pedestrianisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "fuel-efficient",
@@ -3294,7 +3363,7 @@
             "uk": "/ˌfjuːəl ɪˈfɪʃnt/",
             "us": "/ˌfjuːəl ɪˈfɪʃnt/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "fuel-efficient + noun",
@@ -3320,7 +3389,8 @@
               "word": "efficient",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "car ownership",
@@ -3363,7 +3433,8 @@
               "word": "own",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "road safety",
@@ -3384,7 +3455,7 @@
             "uk": "/ˌrəʊd ˈseɪfti/",
             "us": "/ˌroʊd ˈseɪfti/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "road safety for somebody",
@@ -3402,7 +3473,8 @@
               "word": "safe",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "accessible",
@@ -3424,7 +3496,7 @@
             "uk": "/əkˈsesəbl/",
             "us": "/əkˈsesəbl/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "accessible to somebody",
@@ -3474,7 +3546,8 @@
               "word": "inaccessible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "road pricing",
@@ -3496,7 +3569,7 @@
             "uk": "/ˈrəʊd ˌpraɪsɪŋ/",
             "us": "/ˈroʊd ˌpraɪsɪŋ/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "road pricing in + place",
@@ -3514,7 +3587,8 @@
               "word": "price",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "exhaust fumes",
@@ -3554,7 +3628,8 @@
               "word": "exhaust",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "car-dependent",
@@ -3576,7 +3651,7 @@
             "uk": "/ˌkɑː dɪˈpendənt/",
             "us": "/ˌkɑːr dɪˈpendənt/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "car-dependent + noun",
@@ -3602,7 +3677,8 @@
               "word": "dependent",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "high-speed rail",
@@ -3623,7 +3699,7 @@
             "uk": "/ˌhaɪ spiːd ˈreɪl/",
             "us": "/ˌhaɪ spiːd ˈreɪl/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "high-speed rail between A and B",
@@ -3641,7 +3717,8 @@
               "word": "railway",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "cycle lane",
@@ -3663,7 +3740,7 @@
             "uk": "/ˈsaɪkl leɪn/",
             "us": "/ˈsaɪkl leɪn/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a cycle lane along/on something",
@@ -3685,7 +3762,8 @@
               "word": "cycle",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "deter",
@@ -3738,7 +3816,8 @@
               "word": "deterrence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "integrated transport system",
@@ -3759,7 +3838,7 @@
             "uk": "/ˌɪntɪɡreɪtɪd ˈtrænspɔːt ˌsɪstəm/",
             "us": "/ˌɪntɪɡreɪtɪd ˈtrænspɔːrt ˌsɪstəm/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "an integrated transport system for + place",
@@ -3781,7 +3860,8 @@
               "word": "integration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "modal shift",
@@ -3802,7 +3882,7 @@
             "uk": "/ˌməʊdl ˈʃɪft/",
             "us": "/ˌmoʊdl ˈʃɪft/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "technical",
           "patterns": [
             {
@@ -3821,7 +3901,8 @@
               "word": "mode",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "gridlock",
@@ -3869,7 +3950,8 @@
               "word": "gridlocked",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ridership",
@@ -3910,7 +3992,8 @@
               "word": "rider",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "decarbonise",
@@ -3959,7 +4042,8 @@
               "word": "carbon",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "prohibitively expensive",
@@ -3981,7 +4065,7 @@
             "uk": "/prəˌhɪbətɪvli ɪkˈspensɪv/",
             "us": "/proʊˌhɪbətɪvli ɪkˈspensɪv/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "be prohibitively expensive for somebody",
@@ -4007,7 +4091,8 @@
               "word": "prohibit",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "overhaul",
@@ -4057,7 +4142,8 @@
             }
           ],
           "usage": "Overhaul suggests a thorough, large-scale change, stronger than reform or improvement. The noun is stressed on the first syllable (/ˈəʊvəhɔːl/), the verb on the last (/ˌəʊvəˈhɔːl/).",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "autonomous vehicle",
@@ -4079,7 +4165,7 @@
             "uk": "/ɔːˌtɒnəməs ˈviːəkl/",
             "us": "/ɔːˌtɑːnəməs ˈviːəkl/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "autonomous vehicles on + roads/streets",
@@ -4101,7 +4187,8 @@
               "word": "autonomous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "negative externalities",
@@ -4143,7 +4230,8 @@
               "word": "external",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4173,7 +4261,7 @@
             "uk": "/kənˌdʌkt rɪˈsɜːtʃ/",
             "us": "/kənˌdʌkt rɪˈsɜːrtʃ/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "conducts research, conducting research, conducted research",
           "patterns": [
             {
@@ -4200,7 +4288,8 @@
               "word": "research",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "funding",
@@ -4252,7 +4341,8 @@
               "word": "underfunded",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "animal testing",
@@ -4274,7 +4364,7 @@
             "uk": "/ˌænɪml ˈtestɪŋ/",
             "us": "/ˌænɪml ˈtestɪŋ/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "animal testing for/of something",
@@ -4292,7 +4382,8 @@
               "word": "test",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "space exploration",
@@ -4313,7 +4404,7 @@
             "uk": "/ˌspeɪs ˌekspləˈreɪʃn/",
             "us": "/ˌspeɪs ˌekspləˈreɪʃn/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "spending on space exploration",
@@ -4335,7 +4426,8 @@
               "word": "explorer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "medical advances",
@@ -4357,7 +4449,7 @@
             "uk": "/ˌmedɪkl ədˈvɑːnsɪz/",
             "us": "/ˌmedɪkl ədˈvænsɪz/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "singular: medical advance",
           "patterns": [
             {
@@ -4380,7 +4472,8 @@
               "word": "advanced",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "ethical",
@@ -4401,7 +4494,7 @@
             "uk": "/ˈeθɪkl/",
             "us": "/ˈeθɪkl/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "ethical + noun",
@@ -4439,7 +4532,8 @@
               "word": "unethical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "practical applications",
@@ -4461,7 +4555,7 @@
             "uk": "/ˌpræktɪkl ˌæplɪˈkeɪʃnz/",
             "us": "/ˌpræktɪkl ˌæplɪˈkeɪʃnz/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "singular: practical application",
           "patterns": [
             {
@@ -4488,7 +4582,8 @@
               "word": "applied",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "empirical",
@@ -4536,7 +4631,8 @@
               "word": "empiricism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "peer review",
@@ -4558,7 +4654,7 @@
             "uk": "/ˌpɪə rɪˈvjuː/",
             "us": "/ˌpɪr rɪˈvjuː/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "undergo peer review",
@@ -4588,7 +4684,8 @@
               "word": "reviewer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "replicate",
@@ -4653,7 +4750,8 @@
               "word": "replica",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fundamental research",
@@ -4675,7 +4773,7 @@
             "uk": "/ˌfʌndəˌmentl rɪˈsɜːtʃ/",
             "us": "/ˌfʌndəˌmentl rɪˈsɜːrtʃ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "fundamental research in + field",
@@ -4697,7 +4795,8 @@
               "word": "fundamentals",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "vested interests",
@@ -4740,7 +4839,8 @@
             }
           ],
           "usage": "The plural vested interests usually refers to powerful groups; the singular is used in the fixed phrase 'have a vested interest in (doing) something'. Both suggest that judgement may be biased by self-interest.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "hypothesis",
@@ -4762,7 +4862,7 @@
             "uk": "/haɪˈpɒθəsɪs/",
             "us": "/haɪˈpɑːθəsɪs/"
           },
-          "level": "C1",
+          "level": "C2",
           "forms": "plural hypotheses",
           "patterns": [
             {
@@ -4789,7 +4889,8 @@
               "word": "hypothesise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "groundbreaking",
@@ -4833,7 +4934,8 @@
               "word": "break new ground",
               "pos": "phrase"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tangible benefits",
@@ -4877,7 +4979,8 @@
               "word": "intangible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "unforeseen consequences",
@@ -4899,7 +5002,7 @@
             "uk": "/ˌʌnfɔːˌsiːn ˈkɒnsɪkwənsɪz/",
             "us": "/ˌʌnfɔːrˌsiːn ˈkɑːnsəkwensɪz/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "unforeseen consequences for somebody/something",
@@ -4921,7 +5024,8 @@
               "word": "foreseeable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "corroborate",
@@ -4971,7 +5075,8 @@
               "word": "corroborative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pursuit of knowledge",
@@ -4993,7 +5098,7 @@
             "uk": "/pəˌsjuːt əv ˈnɒlɪdʒ/",
             "us": "/pərˌsuːt əv ˈnɑːlɪdʒ/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -5012,7 +5117,8 @@
               "word": "pursue",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "tamper with",
@@ -5061,7 +5167,8 @@
               "word": "tampering",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "serendipity",
@@ -5102,7 +5209,8 @@
               "word": "serendipitous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dissemination",
@@ -5143,7 +5251,8 @@
               "word": "disseminate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     }

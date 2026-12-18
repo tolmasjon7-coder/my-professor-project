@@ -101,6 +101,7 @@ class Word {
     this.ipaUk,
     this.ipaUs,
     this.level,
+    this.levelSource,
     this.register,
     this.forms,
     this.patterns = const [],
@@ -125,6 +126,7 @@ class Word {
       ipaUk: ipa?['uk'] as String?,
       ipaUs: ipa?['us'] as String?,
       level: j['level'] as String?,
+      levelSource: j['levelSource'] as String?,
       register: j['register'] as String?,
       forms: j['forms'] as String?,
       patterns: [
@@ -158,8 +160,15 @@ class Word {
   final String? ipaUk;
   final String? ipaUs;
 
-  /// CEFR level of the main meaning: B2, C1 or C2.
+  /// CEFR level of the main meaning (A1–C2).
   final String? level;
+
+  /// Where [level] comes from: "CEFR-J" or "Octanove" (the open CEFR word
+  /// lists), "derived" (a phrase: its hardest listed word) or "estimate".
+  final String? levelSource;
+
+  /// True when [level] is taken from a CEFR word list, not estimated.
+  bool get levelListed => levelSource == 'CEFR-J' || levelSource == 'Octanove';
 
   /// Register of the main meaning, e.g. "formal".
   final String? register;

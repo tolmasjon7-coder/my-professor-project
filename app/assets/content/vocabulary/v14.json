@@ -61,7 +61,8 @@
               "word": "diagnostic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "symptom",
@@ -84,7 +85,7 @@
             "uk": "/ˈsɪmptəm/",
             "us": "/ˈsɪmptəm/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a symptom of something",
@@ -117,7 +118,8 @@
               "word": "asymptomatic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "anatomy",
@@ -168,7 +170,8 @@
               "word": "anatomist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "vaccine",
@@ -213,7 +216,8 @@
               "word": "vaccination",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "anaesthetic",
@@ -273,7 +277,8 @@
               "word": "anaesthetise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "organ",
@@ -295,7 +300,7 @@
             "uk": "/ˈɔːɡən/",
             "us": "/ˈɔːrɡən/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "organ + noun (organ donation/failure/transplant)",
@@ -329,7 +334,8 @@
             }
           ],
           "usage": "An organ is a part of the body with a specific job, such as the heart, lungs or skin; arms and legs are limbs, not organs. 'Vital organs' are the ones a person cannot live without.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "clinical trial",
@@ -378,7 +384,8 @@
               "word": "clinically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "contagious",
@@ -432,7 +439,8 @@
               "word": "contagion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dose",
@@ -496,7 +504,8 @@
               "word": "overdose",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tissue",
@@ -518,7 +527,7 @@
             "uk": "/ˈtɪʃuː/",
             "us": "/ˈtɪʃuː/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "muscle/brain/scar tissue",
@@ -551,7 +560,8 @@
             }
           ],
           "usage": "In biology, tissue is usually uncountable ('muscle tissue', 'a sample of tissue'), though 'tissues' is used for different types. For the paper handkerchief it is countable: 'a box of tissues'.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "antibiotic",
@@ -596,7 +606,8 @@
               "word": "antibacterial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "antibody",
@@ -633,7 +644,8 @@
           ],
           "senses": [],
           "usage": "An antibody is made by the body itself; an antibiotic is a medicine. The substance that an antibody attacks is called an antigen. The word is usually used in the plural.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "placebo",
@@ -681,7 +693,8 @@
             }
           ],
           "usage": "In research, a placebo is compared with the real treatment to see whether the treatment has a genuine effect. The 'placebo effect' is the improvement people feel simply because they believe they are being treated.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "respiratory",
@@ -704,7 +717,7 @@
             "uk": "/rəˈspɪrətri/",
             "us": "/ˈrespərətɔːri/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -727,7 +740,8 @@
               "word": "respirator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "inflammation",
@@ -750,7 +764,7 @@
             "uk": "/ˌɪnfləˈmeɪʃn/",
             "us": "/ˌɪnfləˈmeɪʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "inflammation of something",
@@ -772,7 +786,8 @@
               "word": "inflammatory",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "cardiovascular",
@@ -809,7 +824,8 @@
           ],
           "senses": [],
           "usage": "Cardiovascular covers the heart and the blood vessels together; cardiac refers to the heart only. It is a technical word used before a noun, and in writing it is often paired with 'disease', 'health' or 'fitness'.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "hormone",
@@ -856,7 +872,8 @@
               "word": "hormonal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "transplant",
@@ -925,7 +942,8 @@
               "word": "transplantation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "relapse",
@@ -948,7 +966,7 @@
             "uk": "/ˈriːlæps/",
             "us": "/ˈriːlæps/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "suffer/have a relapse",
@@ -976,7 +994,8 @@
             }
           ],
           "usage": "Relapse is used for an illness or a bad habit returning after a period of improvement. Recurrence is a more neutral medical word for a disease coming back, while a setback is any problem that slows progress.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "neurological",
@@ -1021,7 +1040,8 @@
               "word": "neurologist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "remission",
@@ -1071,7 +1091,8 @@
             }
           ],
           "usage": "Remission does not mean a full cure: the disease is controlled or its signs have disappeared, but it may come back. Doctors avoid saying 'cured' for many cancers and say 'in remission' instead.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "carcinogenic",
@@ -1112,7 +1133,8 @@
               "word": "carcinogen",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "prognosis",
@@ -1162,7 +1184,8 @@
               "word": "prognostic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "congenital",
@@ -1206,7 +1229,8 @@
             }
           ],
           "usage": "Congenital means present at birth, whatever the cause; it is not the same as hereditary or genetic, which mean passed down from parents. Innate is used for natural qualities and abilities rather than diseases.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "degenerative",
@@ -1252,7 +1276,8 @@
               "word": "degeneration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "palliative",
@@ -1309,7 +1334,8 @@
               "word": "palliate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "homeostasis",
@@ -1351,7 +1377,8 @@
               "word": "homeostatic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "epidemiology",
@@ -1402,7 +1429,8 @@
               "word": "epidemic",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "benign",
@@ -1425,7 +1453,7 @@
             "uk": "/bɪˈnaɪn/",
             "us": "/bɪˈnaɪn/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "be/prove benign",
@@ -1456,7 +1484,8 @@
               "word": "benignly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "aetiology",
@@ -1506,7 +1535,8 @@
               "word": "aetiological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1559,7 +1589,8 @@
               "word": "dialectal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bilingual",
@@ -1581,7 +1612,7 @@
             "uk": "/ˌbaɪˈlɪŋɡwəl/",
             "us": "/ˌbaɪˈlɪŋɡwəl/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "be bilingual in X and Y",
@@ -1613,7 +1644,8 @@
               "word": "bilingualism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "accent",
@@ -1681,7 +1713,8 @@
               "word": "accentuate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "native speaker",
@@ -1720,7 +1753,8 @@
           ],
           "senses": [],
           "usage": "Say 'a native speaker of Uzbek' or 'a native Uzbek speaker'. Avoid calling someone simply 'a native', which can sound old-fashioned or offensive; 'non-native speaker' is the neutral opposite.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "fluency",
@@ -1743,7 +1777,7 @@
             "uk": "/ˈfluːənsi/",
             "us": "/ˈfluːənsi/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "fluency in a language",
@@ -1772,7 +1806,8 @@
               "word": "fluently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "language acquisition",
@@ -1794,7 +1829,7 @@
             "uk": "/ˈlæŋɡwɪdʒ ˌækwɪˈzɪʃn/",
             "us": "/ˈlæŋɡwɪdʒ ˌækwɪˈzɪʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "first/second language acquisition",
@@ -1812,7 +1847,8 @@
               "word": "acquire",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "pronunciation",
@@ -1835,7 +1871,7 @@
             "uk": "/prəˌnʌnsiˈeɪʃn/",
             "us": "/prəˌnʌnsiˈeɪʃn/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "the pronunciation of something",
@@ -1864,7 +1900,8 @@
               "word": "pronounced",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "sign language",
@@ -1886,7 +1923,7 @@
             "uk": "/ˈsaɪn læŋɡwɪdʒ/",
             "us": "/ˈsaɪn læŋɡwɪdʒ/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "in sign language",
@@ -1904,7 +1941,8 @@
               "word": "sign",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "writing system",
@@ -1927,7 +1965,7 @@
             "uk": "/ˈraɪtɪŋ ˌsɪstəm/",
             "us": "/ˈraɪtɪŋ ˌsɪstəm/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "the writing system of a language/people",
@@ -1940,7 +1978,8 @@
           ],
           "senses": [],
           "usage": "Writing system is the general term. An alphabet is one kind of writing system in which symbols stand for single sounds; Chinese characters, for example, form a writing system but not an alphabet. Script usually refers to the set of written symbols (Latin script, Cyrillic script).",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "grammatical",
@@ -1995,7 +2034,8 @@
               "word": "ungrammatical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "loanword",
@@ -2036,7 +2076,8 @@
               "word": "borrow",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "syntax",
@@ -2086,7 +2127,8 @@
               "word": "syntactic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "linguist",
@@ -2133,7 +2175,8 @@
               "word": "linguistic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "vernacular",
@@ -2191,7 +2234,8 @@
             }
           ],
           "usage": "Vernacular contrasts the everyday spoken language with a formal, literary, religious or foreign one, so it is common in history texts. In architecture, 'vernacular' buildings are traditional local ones, the opposite of monumental or designed buildings.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "lingua franca",
@@ -2229,7 +2273,8 @@
           ],
           "senses": [],
           "usage": "A lingua franca is usually a second language for most of the people who use it; it is not the same as an official language. 'Common language' is a simpler alternative in everyday writing.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "monolingual",
@@ -2276,7 +2321,8 @@
               "word": "monolingualism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "etymology",
@@ -2325,7 +2371,8 @@
               "word": "etymological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "inflection",
@@ -2372,7 +2419,8 @@
               "word": "inflectional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "phonetic",
@@ -2425,7 +2473,8 @@
               "word": "phonetically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "connotation",
@@ -2466,7 +2515,8 @@
               "word": "connote",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "morphology",
@@ -2516,7 +2566,8 @@
               "word": "morphological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "semantics",
@@ -2565,7 +2616,8 @@
               "word": "semantic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pragmatics",
@@ -2606,7 +2658,8 @@
               "word": "pragmatic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "orthography",
@@ -2648,7 +2701,8 @@
               "word": "orthographic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "lexicon",
@@ -2703,7 +2757,8 @@
               "word": "lexical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "phoneme",
@@ -2740,7 +2795,8 @@
               "word": "phonemic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cognate",
@@ -2784,7 +2840,8 @@
             }
           ],
           "usage": "Cognates are words in different languages that come from the same ancestor word. 'False friends' (sometimes called false cognates) look similar but have different meanings or origins, so they can mislead learners.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "pidgin",
@@ -2828,7 +2885,8 @@
             }
           ],
           "usage": "A pidgin is nobody's first language; once children grow up speaking it as their mother tongue, it becomes a creole. Do not confuse the spelling with pigeon, the bird.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "creole",
@@ -2876,7 +2934,8 @@
               "word": "creolisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "linguistic relativity",
@@ -2907,7 +2966,8 @@
           ],
           "senses": [],
           "usage": "Linguistic relativity is often divided into a strong version (language determines thought) and a weak version (language influences thought); only the weak version has much support. It is also known as the Sapir-Whorf hypothesis.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2951,7 +3011,8 @@
           ],
           "senses": [],
           "usage": "A masterpiece is an outstanding work, or the best work of a particular artist. 'A masterpiece of' can also praise any very skilful piece of work, such as planning or design; masterwork is a rarer, more formal synonym.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "exhibition",
@@ -2974,7 +3035,7 @@
             "uk": "/ˌeksɪˈbɪʃn/",
             "us": "/ˌeksɪˈbɪʃn/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "an exhibition of something",
@@ -3014,7 +3075,8 @@
               "word": "exhibitor",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "sculpture",
@@ -3070,7 +3132,8 @@
               "word": "sculptural",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "portrait",
@@ -3093,7 +3156,7 @@
             "uk": "/ˈpɔːtreɪt/",
             "us": "/ˈpɔːrtrət/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a portrait of somebody",
@@ -3132,7 +3195,8 @@
               "word": "portraiture",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "mosaic",
@@ -3174,7 +3238,8 @@
             }
           ],
           "usage": "A mosaic is made of many small pieces (called tesserae); this distinguishes it from a painted pattern. In writing about society, 'a mosaic of cultures' is a useful image for diversity.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "craftsmanship",
@@ -3219,7 +3284,8 @@
               "word": "craft",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "commission",
@@ -3297,7 +3363,8 @@
               "word": "commissioner",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "restoration",
@@ -3360,7 +3427,8 @@
               "word": "restorer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "contemporary",
@@ -3415,7 +3483,8 @@
               "word": "contemporaneous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "blueprint",
@@ -3464,7 +3533,8 @@
             }
           ],
           "usage": "In IELTS Writing, blueprint is most useful in its second meaning, 'a blueprint for change/reform'. It suggests a detailed and complete plan, more specific than an idea or a proposal.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "aesthetic",
@@ -3517,7 +3587,8 @@
               "word": "aesthetically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "facade",
@@ -3560,7 +3631,8 @@
             }
           ],
           "usage": "The word is also spelt façade. It is used for the front of large or important buildings; for ordinary houses, 'the front' is more natural.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "ornate",
@@ -3617,7 +3689,8 @@
               "word": "ornately",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "symmetry",
@@ -3669,7 +3742,8 @@
               "word": "asymmetry",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "minimalist",
@@ -3725,7 +3799,8 @@
               "word": "minimalism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "motif",
@@ -3768,7 +3843,8 @@
             }
           ],
           "usage": "Motif is used for a repeated design or idea within a work of art, music or writing. Do not confuse it with motive, which means a reason for doing something.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "patron",
@@ -3791,7 +3867,7 @@
             "uk": "/ˈpeɪtrən/",
             "us": "/ˈpeɪtrən/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a patron of something",
@@ -3827,7 +3903,8 @@
               "word": "patronise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "pigment",
@@ -3875,7 +3952,8 @@
               "word": "pigmentation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "artisan",
@@ -3919,7 +3997,8 @@
               "word": "artisanal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fresco",
@@ -3963,7 +4042,8 @@
             }
           ],
           "usage": "A fresco is painted into wet plaster, so the colour becomes part of the wall; a mural is any large painting on a wall, by any method. Frescoes are usually described as being 'on' a wall or ceiling.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "avant-garde",
@@ -4007,7 +4087,8 @@
             }
           ],
           "usage": "Avant-garde suggests being far ahead of the mainstream and sometimes shocking. Innovative is more general and always positive, while experimental stresses trying out new methods.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "juxtaposition",
@@ -4049,7 +4130,8 @@
               "word": "juxtapose",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "figurative",
@@ -4071,7 +4153,7 @@
             "uk": "/ˈfɪɡərətɪv/",
             "us": "/ˈfɪɡjərətɪv/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "figurative + noun",
@@ -4096,7 +4178,8 @@
               "word": "figuratively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "patina",
@@ -4140,7 +4223,8 @@
             }
           ],
           "usage": "Patina is usually seen as attractive, a sign of age and quality, unlike rust or dirt. It is a formal word mostly used about metal, wood and leather.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "pastiche",
@@ -4184,7 +4268,8 @@
             }
           ],
           "usage": "Pastiche imitates a style openly, often with affection; parody imitates in order to mock, and a forgery pretends to be the original work. The word is often used critically to suggest a lack of originality.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "connoisseur",
@@ -4207,7 +4292,7 @@
             "uk": "/ˌkɒnəˈsɜː(r)/",
             "us": "/ˌkɑːnəˈsɜːr/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "a connoisseur of something",
@@ -4220,7 +4305,8 @@
           ],
           "senses": [],
           "usage": "A connoisseur has refined taste and expert judgement, especially in art, food or drink. An expert can be in any field; an aficionado is an enthusiastic fan who knows a lot about a hobby or activity.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "austere",
@@ -4274,7 +4360,8 @@
               "word": "austerity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "utilitarian",
@@ -4328,7 +4415,8 @@
               "word": "utilitarianism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "embellishment",
@@ -4376,7 +4464,8 @@
               "word": "embellish",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "eclectic",
@@ -4399,7 +4488,7 @@
             "uk": "/ɪˈklektɪk/",
             "us": "/ɪˈklektɪk/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [
             {
@@ -4418,7 +4507,8 @@
               "word": "eclecticism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -4474,7 +4564,8 @@
               "word": "frictional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "acceleration",
@@ -4532,7 +4623,8 @@
               "word": "accelerator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "velocity",
@@ -4578,7 +4670,8 @@
             }
           ],
           "usage": "In physics, velocity includes direction, while speed does not; in everyday English, speed is the normal word. Velocity sounds technical, so use it in scientific contexts.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "prototype",
@@ -4626,7 +4719,8 @@
               "word": "prototypical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "generator",
@@ -4678,7 +4772,8 @@
               "word": "generation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "durable",
@@ -4726,7 +4821,8 @@
               "word": "durability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "circuit",
@@ -4748,7 +4844,7 @@
             "uk": "/ˈsɜːkɪt/",
             "us": "/ˈsɜːrkɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "complete/break a circuit",
@@ -4779,7 +4875,8 @@
               "word": "circuitry",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "voltage",
@@ -4821,7 +4918,8 @@
               "word": "volt",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "vibration",
@@ -4844,7 +4942,7 @@
             "uk": "/vaɪˈbreɪʃn/",
             "us": "/vaɪˈbreɪʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "vibration(s) from/of something",
@@ -4862,7 +4960,8 @@
               "word": "vibrate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "magnetic field",
@@ -4906,7 +5005,8 @@
               "word": "magnetism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "kinetic energy",
@@ -4928,7 +5028,7 @@
             "uk": "/kɪˌnetɪk ˈenədʒi/",
             "us": "/kɪˌnetɪk ˈenərdʒi/"
           },
-          "level": "C1",
+          "level": "C2",
           "register": "technical",
           "patterns": [
             {
@@ -4947,7 +5047,8 @@
               "word": "kinetic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "thermal",
@@ -5001,7 +5102,8 @@
               "word": "geothermal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "conductor",
@@ -5023,7 +5125,7 @@
             "uk": "/kənˈdʌktə(r)/",
             "us": "/kənˈdʌktər/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a good/poor conductor of something",
@@ -5058,7 +5160,8 @@
               "word": "conductivity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "aerodynamic",
@@ -5106,7 +5209,8 @@
               "word": "aerodynamics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "turbine",
@@ -5142,7 +5246,8 @@
           ],
           "senses": [],
           "usage": "A turbine converts the movement of a fluid (air, water, steam or gas) into turning motion; a generator then turns that motion into electricity. Use 'wind turbine', not 'wind mill', for modern machines that generate power.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "tensile strength",
@@ -5183,7 +5288,8 @@
               "word": "tension",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "load-bearing",
@@ -5206,7 +5312,7 @@
             "uk": "/ˈləʊd beərɪŋ/",
             "us": "/ˈloʊd berɪŋ/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -5220,7 +5326,8 @@
           ],
           "senses": [],
           "usage": "Load-bearing is used before a noun to describe parts of a structure that carry weight. Non-load-bearing walls, such as partitions, only divide space and can usually be removed safely.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "hydraulic",
@@ -5268,7 +5375,8 @@
               "word": "hydraulics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "alloy",
@@ -5312,7 +5420,8 @@
             }
           ],
           "usage": "An alloy is a mixture of metals, not a chemical compound, so the metals keep many of their own properties. 'Alloy wheels' on cars are usually made of aluminium alloys.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "calibrate",
@@ -5367,7 +5476,8 @@
               "word": "calibration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "thermodynamics",
@@ -5403,7 +5513,8 @@
               "word": "thermodynamic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "inertia",
@@ -5450,7 +5561,8 @@
               "word": "inert",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "electromagnetic",
@@ -5495,7 +5607,8 @@
               "word": "electromagnet",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "amplitude",
@@ -5537,7 +5650,8 @@
               "word": "amplify",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "torque",
@@ -5574,7 +5688,8 @@
           ],
           "senses": [],
           "usage": "Torque is the turning effect of a force, so it depends both on the force and on how far from the turning point it is applied. Power and torque are different: power is how quickly work is done.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "semiconductor",
@@ -5617,7 +5732,8 @@
               "word": "conductor",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "entropy",
@@ -5657,7 +5773,8 @@
             }
           ],
           "usage": "Entropy is a technical term in physics and information theory; in general writing it is used loosely to mean growing disorder. Its everyday synonym is disorder.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "dissipate",
@@ -5724,7 +5841,8 @@
               "word": "dissipation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "metal fatigue",
@@ -5746,7 +5864,7 @@
             "uk": "/ˈmetl fəˌtiːɡ/",
             "us": "/ˈmetl fəˌtiːɡ/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -5760,7 +5878,8 @@
               "word": "fatigue",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "resonance",
@@ -5813,7 +5932,8 @@
               "word": "resonate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5866,7 +5986,8 @@
               "word": "coastal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tide",
@@ -5888,7 +6009,7 @@
             "uk": "/taɪd/",
             "us": "/taɪd/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the tide comes in / goes out",
@@ -5930,7 +6051,8 @@
               "word": "tidal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "marine",
@@ -5952,7 +6074,7 @@
             "uk": "/məˈriːn/",
             "us": "/məˈriːn/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "marine + noun",
@@ -5979,7 +6101,8 @@
             }
           ],
           "usage": "Marine describes the sea and the living things in it ('marine life'). Maritime is used for shipping, trade and naval activity ('maritime law', 'maritime history'), so 'maritime life' is not correct.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "freshwater",
@@ -6023,7 +6146,8 @@
             }
           ],
           "usage": "As an adjective before a noun it is written as one word ('freshwater fish'); as a noun it can be written as one word or as two ('fresh water'). The opposite is saltwater or seawater.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "ocean current",
@@ -6046,7 +6170,7 @@
             "uk": "/ˈəʊʃn ˌkʌrənt/",
             "us": "/ˈoʊʃn ˌkɜːrənt/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "be carried by ocean currents",
@@ -6059,7 +6183,8 @@
           ],
           "senses": [],
           "usage": "A current is a steady flow of water in one direction; a tide is the regular rise and fall of the sea level. Currents can be warm or cold, and they strongly affect regional climate.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "coral reef",
@@ -6094,7 +6219,8 @@
               "word": "coral",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "seabed",
@@ -6130,7 +6256,8 @@
           ],
           "senses": [],
           "usage": "Seabed, sea floor and ocean floor mean almost the same; seabed is especially common in British English and in news about mining, cables and shipwrecks. The usual preposition is 'on' the seabed.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "reservoir",
@@ -6185,7 +6312,8 @@
             }
           ],
           "usage": "A reservoir stores water for later use; a dam is the wall that holds the water back. 'A reservoir of talent/goodwill' is a useful formal phrase meaning a large supply that can be drawn on.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "floodplain",
@@ -6222,7 +6350,8 @@
           ],
           "senses": [],
           "usage": "A floodplain is the natural area a river covers when it floods, so building there increases flood risk. The word can also be written as two words, flood plain.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "lagoon",
@@ -6252,7 +6381,8 @@
           ],
           "senses": [],
           "usage": "A lagoon is shallow and almost enclosed, cut off from the open sea by sand or a reef. A bay is a curved part of the coast that is open to the sea, and an inlet is a narrow area of water going into the land.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "desalination",
@@ -6293,7 +6423,8 @@
               "word": "desalinate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mangrove",
@@ -6323,7 +6454,8 @@
           ],
           "senses": [],
           "usage": "Mangrove can mean a single tree or, more often, an area of these trees ('mangrove forest', 'mangrove swamp'). In essays it is often mentioned as a natural defence against storms and coastal erosion.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "delta",
@@ -6365,7 +6497,8 @@
             }
           ],
           "usage": "A delta forms where a river slows down and drops its sediment, splitting into several channels. An estuary is a wide river mouth where fresh and salt water mix, without many separate channels.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "estuary",
@@ -6407,7 +6540,8 @@
               "word": "estuarine",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "plankton",
@@ -6446,7 +6580,8 @@
               "word": "zooplankton",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "buoyancy",
@@ -6499,7 +6634,8 @@
               "word": "buoy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bycatch",
@@ -6530,7 +6666,8 @@
           ],
           "senses": [],
           "usage": "Bycatch is uncountable and is used mainly in writing about fishing and conservation. It refers to any animal caught unintentionally, not only fish.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "submerged",
@@ -6575,7 +6712,8 @@
               "word": "submersion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "run-off",
@@ -6598,7 +6736,7 @@
             "uk": "/ˈrʌn ɒf/",
             "us": "/ˈrʌn ɔːf/"
           },
-          "level": "C2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "run-off from something",
@@ -6618,7 +6756,8 @@
             }
           ],
           "usage": "Run-off is usually uncountable when it means water. American English normally writes it as one word, runoff; the phrasal verb is 'run off' (water runs off the land).",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "algal bloom",
@@ -6655,7 +6794,8 @@
               "word": "algae",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "upwelling",
@@ -6694,7 +6834,8 @@
             }
           ],
           "usage": "Upwelling is a technical oceanography term; the opposite process, in which surface water sinks, is called downwelling. In literary use, 'an upwelling of' anger, support or emotion means a sudden rise in it.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "hydrological cycle",
@@ -6730,7 +6871,8 @@
               "word": "hydrology",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "brackish",
@@ -6766,7 +6908,8 @@
           ],
           "senses": [],
           "usage": "Brackish describes water that is only slightly salty, between fresh water and seawater. Do not use briny, which means very salty, or saline, which is a general technical word for any salty water.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "littoral",
@@ -6811,7 +6954,8 @@
             }
           ],
           "usage": "Littoral is a technical word used in ecology and geography; in general writing, coastal or shoreline is clearer. In ecology, the littoral zone of a lake is the shallow area near the shore.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "bioluminescence",
@@ -6847,7 +6991,8 @@
               "word": "bioluminescent",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "eutrophication",
@@ -6884,7 +7029,8 @@
           ],
           "senses": [],
           "usage": "Eutrophication is a technical term often found in Reading passages about pollution and farming; it describes a whole process, from added nutrients to algal blooms and falling oxygen. In simpler language, it can be called nutrient pollution.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "hydrothermal vent",
@@ -6916,7 +7062,8 @@
           ],
           "senses": [],
           "usage": "Hydrothermal means connected with hot water heated inside the Earth. 'Black smokers' are a type of hydrothermal vent that releases dark, mineral-rich water.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "inundate",
@@ -6966,7 +7113,8 @@
               "word": "inundation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "impermeable",
@@ -7012,7 +7160,8 @@
               "word": "permeability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "turbid",
@@ -7062,7 +7211,8 @@
               "word": "turbidity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     }

@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'app_scope.dart';
+import 'data/cefr_levels.dart';
 import 'data/content_repository.dart';
 import 'data/progress_store.dart';
 import 'screens/app_shell.dart';
@@ -10,6 +11,7 @@ import 'zoom.dart';
 Future<void> main() async {
   AppBinding.ensureInitialized();
   final content = await ContentRepository.load();
+  await CefrLevels.load(content);
   final progress = await ProgressStore.load();
   final zoom = await ZoomController.load();
   runApp(EnglishWithMeApp(content: content, progress: progress, zoom: zoom));

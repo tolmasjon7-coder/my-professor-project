@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_scope.dart';
 import '../models/content.dart';
 import '../theme.dart';
+import '../widgets/level_badge.dart';
 import '../widgets/common.dart';
 import '../widgets/fx.dart';
 import '../zoom.dart';
@@ -971,6 +972,7 @@ class _OptionCard extends StatelessWidget {
                   fontStyle: FontStyle.italic,
                 ),
               ),
+              if (word.level != null) EntryLevelBadge(word),
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                 decoration: BoxDecoration(

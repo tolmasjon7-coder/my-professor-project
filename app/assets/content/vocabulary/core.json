@@ -57,7 +57,8 @@
               "word": "depleted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sustainable",
@@ -79,7 +80,7 @@
             "uk": "/səˈsteɪnəbl/",
             "us": "/səˈsteɪnəbl/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "sustainable + noun",
@@ -121,7 +122,8 @@
               "word": "unsustainable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "emission",
@@ -174,7 +176,8 @@
               "word": "emit",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "mitigate",
@@ -233,7 +236,8 @@
               "word": "mitigating",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "irreversible",
@@ -285,7 +289,8 @@
               "word": "reverse",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "exacerbate",
@@ -331,7 +336,8 @@
               "word": "exacerbation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "precipitate",
@@ -405,7 +411,8 @@
               "word": "precipitous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ameliorate",
@@ -451,7 +458,8 @@
               "word": "amelioration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "proliferation",
@@ -500,7 +508,8 @@
               "word": "proliferate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -530,7 +539,7 @@
             "uk": "/kəˈrɪkjələm/",
             "us": "/kəˈrɪkjələm/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "plural curricula or curriculums",
           "patterns": [
             {
@@ -557,7 +566,8 @@
               "word": "extracurricular",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "compulsory",
@@ -613,7 +623,8 @@
               "word": "compulsorily",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "acquire",
@@ -635,7 +646,7 @@
             "uk": "/əˈkwaɪə(r)/",
             "us": "/əˈkwaɪər/"
           },
-          "level": "B2",
+          "level": "B1",
           "register": "formal",
           "forms": "acquires, acquiring, acquired",
           "patterns": [
@@ -678,7 +689,8 @@
               "word": "acquired",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "foster",
@@ -738,7 +750,8 @@
               "word": "fostering",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rote learning",
@@ -778,7 +791,8 @@
               "word": "rote",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tertiary",
@@ -821,7 +835,8 @@
               ]
             }
           ],
-          "usage": "Tertiary is only used before a noun and is mainly formal or official: in education it means college or university level, after primary and secondary education. In everyday English people usually say higher education or university."
+          "usage": "Tertiary is only used before a noun and is mainly formal or official: in education it means college or university level, after primary and secondary education. In everyday English people usually say higher education or university.",
+          "levelSource": "estimate"
         },
         {
           "word": "pedagogy",
@@ -866,7 +881,8 @@
               "word": "pedagogue",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cultivate",
@@ -888,7 +904,7 @@
             "uk": "/ˈkʌltɪveɪt/",
             "us": "/ˈkʌltɪveɪt/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "cultivates, cultivating, cultivated",
           "patterns": [
             {
@@ -934,7 +950,8 @@
               "word": "cultivated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "attainment",
@@ -956,7 +973,7 @@
             "uk": "/əˈteɪnmənt/",
             "us": "/əˈteɪnmənt/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -987,7 +1004,8 @@
               "word": "attainable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -1047,7 +1065,8 @@
               "word": "innovator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "automation",
@@ -1095,7 +1114,8 @@
               "word": "automatic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "reliance",
@@ -1152,7 +1172,8 @@
               "word": "reliable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "obsolete",
@@ -1200,7 +1221,8 @@
               "word": "obsolescent",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "intrusive",
@@ -1267,7 +1289,8 @@
               "word": "intruder",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "unprecedented",
@@ -1315,7 +1338,8 @@
               "word": "unprecedentedly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ubiquitous",
@@ -1364,7 +1388,8 @@
               "word": "ubiquitously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "disruptive",
@@ -1416,7 +1441,8 @@
               "word": "disruption",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "paradigm shift",
@@ -1457,7 +1483,8 @@
               "word": "paradigm",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1487,7 +1514,7 @@
             "uk": "/ˈsedntri/",
             "us": "/ˈsednteri/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [
             {
@@ -1513,7 +1540,8 @@
               ]
             }
           ],
-          "usage": "Sedentary is the standard formal word for a lifestyle or job with little physical activity; it is more precise than inactive. In history and anthropology texts it means settled in one place, the opposite of nomadic, which often appears in IELTS Reading passages."
+          "usage": "Sedentary is the standard formal word for a lifestyle or job with little physical activity; it is more precise than inactive. In history and anthropology texts it means settled in one place, the opposite of nomadic, which often appears in IELTS Reading passages.",
+          "levelSource": "Octanove"
         },
         {
           "word": "obesity",
@@ -1552,7 +1580,8 @@
               "word": "obese",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "well-being",
@@ -1574,7 +1603,7 @@
             "uk": "/ˈwel biːɪŋ/",
             "us": "/ˈwel biːɪŋ/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "the well-being of somebody",
@@ -1590,7 +1619,8 @@
             "Economists increasingly measure national well-being as well as economic growth."
           ],
           "senses": [],
-          "usage": "Well-being is uncountable and covers both physical and mental health and happiness. Welfare is close but often refers to people's basic needs or to state support (social welfare, animal welfare). It is also written wellbeing, especially in British English; just be consistent."
+          "usage": "Well-being is uncountable and covers both physical and mental health and happiness. Welfare is close but often refers to people's basic needs or to state support (social welfare, animal welfare). It is also written wellbeing, especially in British English; just be consistent.",
+          "levelSource": "derived"
         },
         {
           "word": "detrimental",
@@ -1612,7 +1642,7 @@
             "uk": "/ˌdetrɪˈmentl/",
             "us": "/ˌdetrɪˈmentl/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [
             {
@@ -1639,7 +1669,8 @@
               "word": "detrimentally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "preventive",
@@ -1661,7 +1692,7 @@
             "uk": "/prɪˈventɪv/",
             "us": "/prɪˈventɪv/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "preventive + noun",
@@ -1691,7 +1722,8 @@
               "word": "preventative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "susceptible",
@@ -1743,7 +1775,8 @@
               "word": "susceptibility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "debilitating",
@@ -1800,7 +1833,8 @@
               "word": "debility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "prevalence",
@@ -1849,7 +1883,8 @@
               "word": "prevail",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "holistic",
@@ -1906,7 +1941,8 @@
               "word": "holistically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     }

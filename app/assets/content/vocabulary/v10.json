@@ -67,7 +67,8 @@
               "word": "accordance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "claim",
@@ -89,7 +90,7 @@
             "uk": "/kleɪm/",
             "us": "/kleɪm/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "claims, claiming, claimed",
           "patterns": [
             {
@@ -152,7 +153,8 @@
               "word": "counterclaim",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "point out",
@@ -174,7 +176,7 @@
             "uk": "/ˌpɔɪnt ˈaʊt/",
             "us": "/ˌpɔɪnt ˈaʊt/"
           },
-          "level": "B1",
+          "level": "A1",
           "forms": "points out, pointing out, pointed out",
           "patterns": [
             {
@@ -213,7 +215,8 @@
               "word": "pointed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "acknowledge",
@@ -235,7 +238,7 @@
             "uk": "/əkˈnɒlɪdʒ/",
             "us": "/əkˈnɑːlɪdʒ/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "acknowledges, acknowledging, acknowledged",
           "patterns": [
             {
@@ -286,7 +289,8 @@
               "word": "acknowledged",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "argue",
@@ -308,7 +312,7 @@
             "uk": "/ˈɑːɡjuː/",
             "us": "/ˈɑːrɡjuː/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "argues, arguing, argued",
           "patterns": [
             {
@@ -357,7 +361,8 @@
               "word": "arguably",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "maintain",
@@ -379,7 +384,7 @@
             "uk": "/meɪnˈteɪn/",
             "us": "/meɪnˈteɪn/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "maintains, maintaining, maintained",
           "patterns": [
             {
@@ -422,7 +427,8 @@
               "word": "maintenance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "assert",
@@ -444,7 +450,7 @@
             "uk": "/əˈsɜːt/",
             "us": "/əˈsɜːrt/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "forms": "asserts, asserting, asserted",
           "patterns": [
@@ -490,7 +496,8 @@
               "word": "assertiveness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "emphasise",
@@ -560,7 +567,8 @@
               "word": "emphatically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "note",
@@ -582,7 +590,7 @@
             "uk": "/nəʊt/",
             "us": "/noʊt/"
           },
-          "level": "B2",
+          "level": "A1",
           "forms": "notes, noting, noted",
           "patterns": [
             {
@@ -647,7 +655,8 @@
               "word": "noted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "it has been argued that",
@@ -669,7 +678,7 @@
             "uk": "/ɪt həz biːn ˈɑːɡjuːd ðət/",
             "us": "/ɪt həz bɪn ˈɑːrɡjuːd ðət/"
           },
-          "level": "B2",
+          "level": "A2",
           "register": "formal",
           "patterns": [
             {
@@ -683,7 +692,8 @@
           ],
           "senses": [],
           "usage": "Use this impersonal passive to introduce other people's views without naming them, often as the first step before you respond to them. It sounds more academic than 'Some people say that'; if you know the source, name it instead (Smith argues that ...).",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "dispute",
@@ -705,7 +715,7 @@
             "uk": "/dɪˈspjuːt/",
             "us": "/dɪˈspjuːt/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "disputes, disputing, disputed",
           "patterns": [
             {
@@ -755,7 +765,8 @@
               "word": "indisputably",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "call into question",
@@ -777,7 +788,7 @@
             "uk": "/ˌkɔːl ˌɪntə ˈkwestʃən/",
             "us": "/ˌkɔːl ˌɪntə ˈkwestʃən/"
           },
-          "level": "C1",
+          "level": "A1",
           "forms": "calls into question, calling into question, called into question",
           "patterns": [
             {
@@ -795,7 +806,8 @@
           ],
           "senses": [],
           "usage": "Call into question is used when new evidence makes people doubt something that was trusted before; the subject is often a finding, event or report, not a person. It is close to cast doubt on; challenge suggests a more deliberate attack on an idea.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "underscore",
@@ -850,7 +862,8 @@
             }
           ],
           "usage": "Underscore is a formal alternative to emphasise or highlight; the subject is usually an event, result or fact that makes something clearer, not only a person. Underline has the same two meanings and is more common in British English.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "allege",
@@ -908,7 +921,8 @@
               "word": "allegedly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "cite",
@@ -972,7 +986,8 @@
               "word": "citation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "reiterate",
@@ -1018,7 +1033,8 @@
               "word": "reiteration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "observe",
@@ -1040,7 +1056,7 @@
             "uk": "/əbˈzɜːv/",
             "us": "/əbˈzɜːrv/"
           },
-          "level": "C1",
+          "level": "B1",
           "register": "formal",
           "forms": "observes, observing, observed",
           "patterns": [
@@ -1102,7 +1118,8 @@
               "word": "observant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "in the words of",
@@ -1124,7 +1141,7 @@
             "uk": "/ɪn ðə ˈwɜːdz əv/",
             "us": "/ɪn ðə ˈwɜːrdz əv/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "in the words of somebody, + quotation",
@@ -1137,7 +1154,8 @@
           ],
           "senses": [],
           "usage": "Use in the words of before a direct quotation or a very close report of what someone said, and put the exact words in quotation marks. It is more formal than 'as X said'; do not use it for your own opinion.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "challenge",
@@ -1215,7 +1233,8 @@
               "word": "unchallenged",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "dismiss",
@@ -1289,7 +1308,8 @@
               "word": "dismissive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "purport",
@@ -1348,7 +1368,8 @@
               "word": "purportedly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "postulate",
@@ -1402,7 +1423,8 @@
               "word": "postulation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "allude to",
@@ -1452,7 +1474,8 @@
               "word": "allusive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "espouse",
@@ -1498,7 +1521,8 @@
               "word": "espousal",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "take issue with",
@@ -1520,7 +1544,7 @@
             "uk": "/ˌteɪk ˈɪʃuː wɪð/",
             "us": "/ˌteɪk ˈɪʃuː wɪð/"
           },
-          "level": "C2",
+          "level": "A2",
           "register": "formal",
           "forms": "takes issue with, taking issue with, took issue with",
           "patterns": [
@@ -1539,7 +1563,8 @@
           ],
           "senses": [],
           "usage": "Take issue with is a polite but firm way of saying that you disagree and intend to argue against something; it is common in academic reviews. Use 'with': not 'take issue about' or 'take an issue with'.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "echo",
@@ -1561,7 +1586,7 @@
             "uk": "/ˈekəʊ/",
             "us": "/ˈekoʊ/"
           },
-          "level": "C1",
+          "level": "C2",
           "forms": "echoes, echoing, echoed",
           "patterns": [
             {
@@ -1600,7 +1625,8 @@
             }
           ],
           "usage": "In academic writing, echo means that a finding or opinion repeats or agrees closely with an earlier one. It is a useful alternative to 'support' or 'confirm' when you are comparing sources, and is often used in the passive (be echoed by).",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "concur",
@@ -1622,7 +1648,7 @@
             "uk": "/kənˈkɜː(r)/",
             "us": "/kənˈkɜːr/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "forms": "concurs, concurring, concurred",
           "patterns": [
@@ -1661,7 +1687,8 @@
               "word": "concurrently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "rebut",
@@ -1707,7 +1734,8 @@
               "word": "rebuttal",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "draw on",
@@ -1729,7 +1757,7 @@
             "uk": "/ˌdrɔː ˈɒn/",
             "us": "/ˌdrɔː ˈɑːn/"
           },
-          "level": "C1",
+          "level": "A1",
           "forms": "draws on, drawing on, drew on, drawn on",
           "patterns": [
             {
@@ -1762,7 +1790,8 @@
             }
           ],
           "usage": "Draw on means to use something such as research, experience or data as a source for your own work; it is more academic than 'use'. Draw upon has the same meaning and is slightly more formal.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         }
       ]
     },
@@ -1792,7 +1821,7 @@
             "uk": "/ˈsɑːmpl/",
             "us": "/ˈsæmpl/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a sample of + number + people/things",
@@ -1846,7 +1875,8 @@
               "word": "sample",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "participant",
@@ -1868,7 +1898,7 @@
             "uk": "/pɑːˈtɪsɪpənt/",
             "us": "/pɑːrˈtɪsɪpənt/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "participants in something",
@@ -1902,7 +1932,8 @@
               "word": "participation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "survey",
@@ -1925,7 +1956,7 @@
             "uk": "/ˈsɜːveɪ/",
             "us": "/ˈsɜːrveɪ/"
           },
-          "level": "B1",
+          "level": "A1",
           "forms": "plural: surveys; verb: /səˈveɪ/ (US /sərˈveɪ/)",
           "patterns": [
             {
@@ -1981,7 +2012,8 @@
               "word": "surveyor",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "data",
@@ -2004,7 +2036,7 @@
             "uk": "/ˈdeɪtə, ˈdɑːtə/",
             "us": "/ˈdeɪtə, ˈdætə/"
           },
-          "level": "B1",
+          "level": "B2",
           "forms": "singular (rare): datum; used with a plural or singular verb",
           "patterns": [
             {
@@ -2039,7 +2071,8 @@
               "word": "datum",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "correlation",
@@ -2061,7 +2094,7 @@
             "uk": "/ˌkɒrəˈleɪʃn/",
             "us": "/ˌkɔːrəˈleɪʃn/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "a correlation between X and Y",
@@ -2087,7 +2120,8 @@
               "word": "correlated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "experiment",
@@ -2155,7 +2189,8 @@
               "word": "experimentation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "respondent",
@@ -2211,7 +2246,8 @@
               "word": "response",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "empirical evidence",
@@ -2260,7 +2296,8 @@
               "word": "empiricism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "longitudinal",
@@ -2308,7 +2345,8 @@
               "word": "longitudinally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "statistically significant",
@@ -2357,7 +2395,8 @@
               "word": "significance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "causal link",
@@ -2409,7 +2448,8 @@
               "word": "causally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "case study",
@@ -2431,7 +2471,7 @@
             "uk": "/ˈkeɪs stʌdi/",
             "us": "/ˈkeɪs stʌdi/"
           },
-          "level": "C1",
+          "level": "A1",
           "forms": "plural: case studies",
           "patterns": [
             {
@@ -2456,7 +2496,8 @@
             }
           ],
           "usage": "A case study examines one example in depth, so it is good for explaining how and why something happens but weak for making general claims. In an essay you can say 'Take the case of ...' to introduce a short real example.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "quantitative",
@@ -2508,7 +2549,8 @@
               "word": "quantitatively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "qualitative",
@@ -2530,7 +2572,7 @@
             "uk": "/ˈkwɒlɪtətɪv/",
             "us": "/ˈkwɑːləteɪtɪv/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "qualitative + noun (data/research/study)",
@@ -2563,7 +2605,8 @@
               "word": "qualitatively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "preliminary",
@@ -2585,7 +2628,7 @@
             "uk": "/prɪˈlɪmɪnəri/",
             "us": "/prɪˈlɪmɪneri/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -2618,7 +2661,8 @@
             }
           ],
           "usage": "Preliminary results are early and incomplete, so writers use the word to show caution before final data are available. It is more formal than initial or early and is common in reports of research.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "robust",
@@ -2686,7 +2730,8 @@
               "word": "robustness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "generalisable",
@@ -2740,7 +2785,8 @@
               "word": "generalisability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "anecdotal",
@@ -2795,7 +2841,8 @@
               "word": "anecdotally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "spurious",
@@ -2847,7 +2894,8 @@
               "word": "spuriously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "meta-analysis",
@@ -2888,7 +2936,8 @@
           ],
           "senses": [],
           "usage": "A meta-analysis uses statistics to combine the results of many studies, so it is usually stronger evidence than any one study. A systematic review collects and evaluates studies but does not always combine their numbers.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "substantiate",
@@ -2938,7 +2987,8 @@
               "word": "unsubstantiated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -2968,7 +3018,7 @@
             "uk": "/haʊˈevə(r)/",
             "us": "/haʊˈevər/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "Sentence. However, + clause.",
@@ -3004,7 +3054,8 @@
             }
           ],
           "usage": "However links two separate sentences or clauses, so it needs a full stop or semicolon before it, not just a comma: 'It is cheap. However, it is slow.' It cannot join two clauses like but ('It is cheap, however it is slow' is wrong). It sounds more formal than but.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "although",
@@ -3026,7 +3077,7 @@
             "uk": "/ɔːlˈðəʊ/",
             "us": "/ɔːlˈðoʊ/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "Although + clause, + main clause",
@@ -3056,7 +3107,8 @@
               "word": "though",
               "pos": "conjunction"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "despite",
@@ -3099,7 +3151,8 @@
           ],
           "senses": [],
           "usage": "Despite is a preposition, so it is followed by a noun, pronoun or -ing form, never directly by a clause: say 'despite the fact that it rained', not 'despite it rained'. Do not add 'of': 'despite of' is a common mistake (but 'in spite of' is correct).",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "in spite of",
@@ -3121,7 +3174,7 @@
             "uk": "/ɪn ˈspaɪt əv/",
             "us": "/ɪn ˈspaɪt əv/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "in spite of + noun/-ing",
@@ -3138,7 +3191,8 @@
           ],
           "senses": [],
           "usage": "In spite of means exactly the same as despite and follows the same grammar (noun or -ing form); it is slightly less formal. Remember all three words: 'in spite of', never 'in spite the fact' or 'despite of'.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "on the other hand",
@@ -3160,7 +3214,7 @@
             "uk": "/ɒn ði ˈʌðə hænd/",
             "us": "/ɑːn ði ˈʌðər hænd/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "On the one hand, ... On the other hand, ...",
@@ -3177,7 +3231,8 @@
           ],
           "senses": [],
           "usage": "On the other hand compares two different sides or aspects of the same topic, and both can be true. Do not use it to correct a wrong statement; for that use on the contrary. Avoid overusing it in essays; by contrast and however are alternatives.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "while",
@@ -3199,7 +3254,7 @@
             "uk": "/waɪl/",
             "us": "/waɪl/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "While + clause, + main clause",
@@ -3248,7 +3303,8 @@
               "word": "whereas",
               "pos": "conjunction"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "even though",
@@ -3270,7 +3326,7 @@
             "uk": "/ˌiːvn ˈðəʊ/",
             "us": "/ˌiːvn ˈðoʊ/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "main clause + even though + clause",
@@ -3287,7 +3343,8 @@
           ],
           "senses": [],
           "usage": "Even though is stronger than although and emphasises that a fact is surprising. It must be followed by a clause; do not confuse it with even if, which introduces a possible or imagined situation ('even if it rains, we will go').",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "nonetheless",
@@ -3309,7 +3366,7 @@
             "uk": "/ˌnʌnðəˈles/",
             "us": "/ˌnʌnðəˈles/"
           },
-          "level": "C1",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -3332,7 +3389,8 @@
               "word": "nevertheless",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "unlike",
@@ -3390,7 +3448,8 @@
               "word": "unlikely",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "on the contrary",
@@ -3412,7 +3471,7 @@
             "uk": "/ɒn ðə ˈkɒntrəri/",
             "us": "/ɑːn ðə ˈkɑːntreri/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "Negative statement. On the contrary, + clause.",
@@ -3430,7 +3489,8 @@
               "word": "contrary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "albeit",
@@ -3471,7 +3531,8 @@
           ],
           "senses": [],
           "usage": "Albeit is a formal, compact way of adding a limiting point; it is followed by an adjective, adverb or phrase, not by a full clause (not 'albeit it was slow'). Although and though can be used before full clauses instead.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "even so",
@@ -3493,7 +3554,7 @@
             "uk": "/ˌiːvn ˈsəʊ/",
             "us": "/ˌiːvn ˈsoʊ/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "Sentence. Even so, + clause.",
@@ -3506,7 +3567,8 @@
           ],
           "senses": [],
           "usage": "Even so introduces something that is true in spite of the point just made; it is close to nevertheless but slightly less formal. It begins a new sentence or follows 'but', and is not used to join two clauses on its own.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "granted",
@@ -3555,7 +3617,8 @@
               "word": "grant",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "that said",
@@ -3590,7 +3653,8 @@
           ],
           "senses": [],
           "usage": "That said (or having said that) introduces a point that balances or partly contradicts the previous one. It is common in both speech and writing; in very formal essays nevertheless or nonetheless may sound more academic.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "regardless of",
@@ -3634,7 +3698,8 @@
               "word": "regard",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "contrary to",
@@ -3656,7 +3721,7 @@
             "uk": "/ˈkɒntrəri tə/",
             "us": "/ˈkɑːntreri tə/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "contrary to + noun (belief/expectations/claims)",
@@ -3690,7 +3755,8 @@
               "word": "contrast",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "it is true that",
@@ -3712,7 +3778,7 @@
             "uk": "/ɪt ɪz ˈtruː ðət/",
             "us": "/ɪt ɪz ˈtruː ðət/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "It is true that + clause, but/however ...",
@@ -3729,7 +3795,8 @@
           ],
           "senses": [],
           "usage": "It is true that is a simple and clear way to concede a point before giving your counterargument; make sure the next sentence or clause actually contrasts with it (but, however, yet). Admittedly and granted are shorter alternatives.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "whilst",
@@ -3751,7 +3818,7 @@
             "uk": "/waɪlst/",
             "us": "/waɪlst/"
           },
-          "level": "B2",
+          "level": "C1",
           "register": "formal, British",
           "patterns": [
             {
@@ -3783,7 +3850,8 @@
               "word": "while",
               "pos": "conjunction"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "at the same time",
@@ -3805,7 +3873,7 @@
             "uk": "/ət ðə ˌseɪm ˈtaɪm/",
             "us": "/ət ðə ˌseɪm ˈtaɪm/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "Sentence. At the same time, + clause.",
@@ -3826,7 +3894,8 @@
             }
           ],
           "usage": "At the same time can mean 'together, simultaneously' or, as a linker, introduce a second point that must also be considered and that partly balances the first. It is softer than however; make sure the context shows which meaning you intend.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "no matter how",
@@ -3848,7 +3917,7 @@
             "uk": "/nəʊ ˌmætə ˈhaʊ/",
             "us": "/noʊ ˌmætər ˈhaʊ/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "no matter how + adjective/adverb + clause",
@@ -3865,7 +3934,8 @@
           ],
           "senses": [],
           "usage": "No matter how stresses that the result is the same whatever the degree of something; it is followed by an adjective or adverb and then a clause. Do not add 'even': 'even no matter how' is wrong. No matter what / who / where work in the same way.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "be that as it may",
@@ -3901,7 +3971,8 @@
           ],
           "senses": [],
           "usage": "Be that as it may accepts that the previous point might be true but says it does not change your conclusion; it is formal and fairly old-fashioned, so use it sparingly. Nevertheless or even so are more neutral alternatives.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "much as",
@@ -3923,7 +3994,7 @@
             "uk": "/ˈmʌtʃ əz/",
             "us": "/ˈmʌtʃ əz/"
           },
-          "level": "C2",
+          "level": "A1",
           "register": "formal",
           "patterns": [
             {
@@ -3949,7 +4020,8 @@
             }
           ],
           "usage": "Much as means 'although' and usually comes before a verb of feeling or wish (like, want, admire, regret), so it admits a strong feeling before a contrasting point. It is formal and literary; although or while are more neutral.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "all the same",
@@ -3971,7 +4043,7 @@
             "uk": "/ˌɔːl ðə ˈseɪm/",
             "us": "/ˌɔːl ðə ˈseɪm/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "Sentence. All the same, + clause.",
@@ -3996,7 +4068,8 @@
             }
           ],
           "usage": "All the same means 'in spite of this' and can come at the start or at the end of a clause. It is slightly less formal than nevertheless and is more common in speech and general writing than in academic papers.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "for all",
@@ -4018,7 +4091,7 @@
             "uk": "/fər ˈɔːl/",
             "us": "/fər ˈɔːl/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "for all + noun, + main clause",
@@ -4044,7 +4117,8 @@
             }
           ],
           "usage": "For all is followed by a noun phrase (often with its/their) and stresses that something positive did not lead to the expected result. It is a more stylish alternative to despite in essays, but do not follow it with a clause.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "the fact remains that",
@@ -4066,7 +4140,7 @@
             "uk": "/ðə ˈfækt rɪˌmeɪnz ðət/",
             "us": "/ðə ˈfækt rɪˌmeɪnz ðət/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "However/But + clause, the fact remains that + clause",
@@ -4079,7 +4153,8 @@
           ],
           "senses": [],
           "usage": "The fact remains that is used to insist on an important point after admitting other ideas; it is persuasive and works well near the end of a paragraph. Use it for something you can support, not just for your opinion.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "paradoxically",
@@ -4101,7 +4176,7 @@
             "uk": "/ˌpærəˈdɒksɪkli/",
             "us": "/ˌpærəˈdɑːksɪkli/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "Paradoxically, + clause",
@@ -4123,7 +4198,8 @@
               "word": "paradoxical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "while it is undeniable that",
@@ -4168,7 +4244,8 @@
               "word": "deny",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "in the face of",
@@ -4190,7 +4267,7 @@
             "uk": "/ɪn ðə ˈfeɪs əv/",
             "us": "/ɪn ðə ˈfeɪs əv/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "in the face of + noun (opposition/evidence/difficulties)",
@@ -4211,7 +4288,8 @@
             }
           ],
           "usage": "In the face of means 'despite' or 'when confronted with' and is used with words for difficulty or opposition (opposition, criticism, adversity, danger). It is more vivid than despite and suits formal writing.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "counterintuitively",
@@ -4255,7 +4333,8 @@
               "word": "intuition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "irrespective of",
@@ -4295,7 +4374,8 @@
           ],
           "senses": [],
           "usage": "Irrespective of means exactly the same as regardless of but is more formal, so it suits academic and legal writing. Do not use it with a clause directly; add whether, what or how.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4325,7 +4405,7 @@
             "uk": "/ˌbaɪ ən ˈlɑːdʒ/",
             "us": "/ˌbaɪ ən ˈlɑːrdʒ/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "By and large, + clause",
@@ -4342,7 +4422,8 @@
           ],
           "senses": [],
           "usage": "By and large gives an overall judgement while accepting that there are exceptions; it is close to on the whole and generally. It is fixed: do not change the words (not 'by and big' or 'by large').",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "on the whole",
@@ -4364,7 +4445,7 @@
             "uk": "/ɒn ðə ˈhəʊl/",
             "us": "/ɑːn ðə ˈhoʊl/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "On the whole, + clause",
@@ -4381,7 +4462,8 @@
           ],
           "senses": [],
           "usage": "On the whole is used to sum up after weighing different points, so it often appears in conclusions and in Task 1 overviews. Do not confuse it with as a whole, which means 'considered as a single group' (the country as a whole).",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "in general",
@@ -4429,7 +4511,8 @@
               "word": "general",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "as a rule",
@@ -4451,7 +4534,7 @@
             "uk": "/əz ə ˈruːl/",
             "us": "/əz ə ˈruːl/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "As a rule, + clause",
@@ -4468,7 +4551,8 @@
           ],
           "senses": [],
           "usage": "As a rule describes what normally happens, not what must happen; it is close to usually or generally. Do not confuse it with 'as a rule of thumb', which introduces a practical, rough guideline rather than a typical pattern.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "for the most part",
@@ -4490,7 +4574,7 @@
             "uk": "/fə ðə ˈməʊst pɑːt/",
             "us": "/fər ðə ˈmoʊst pɑːrt/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "For the most part, + clause",
@@ -4507,7 +4591,8 @@
           ],
           "senses": [],
           "usage": "For the most part means 'mostly, in most cases' and admits that there are some exceptions. It is slightly more formal than mostly and is often placed in the middle of a sentence, between commas.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "a growing number of",
@@ -4542,7 +4627,8 @@
           ],
           "senses": [],
           "usage": "A growing number of is followed by a plural noun and normally a plural verb (a growing number of people are ...). Use it for countable things only; for uncountable nouns use a growing amount of. An increasing number of and more and more are close alternatives.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "the bulk of",
@@ -4582,7 +4668,8 @@
               "word": "bulky",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "to some extent",
@@ -4604,7 +4691,7 @@
             "uk": "/tə ˌsʌm ɪkˈstent/",
             "us": "/tə ˌsʌm ɪkˈstent/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "agree/disagree to some extent",
@@ -4626,7 +4713,8 @@
               "word": "extent",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "numerous",
@@ -4648,7 +4736,7 @@
             "uk": "/ˈnjuːmərəs/",
             "us": "/ˈnuːmərəs/"
           },
-          "level": "B2",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -4671,7 +4759,8 @@
               "word": "number",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "relatively few",
@@ -4693,7 +4782,7 @@
             "uk": "/ˌrelətɪvli ˈfjuː/",
             "us": "/ˌrelətɪvli ˈfjuː/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "relatively few + plural noun",
@@ -4719,7 +4808,8 @@
               "word": "relatively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "the overwhelming majority",
@@ -4741,7 +4831,7 @@
             "uk": "/ði ˌəʊvəˌwelmɪŋ məˈdʒɒrəti/",
             "us": "/ði ˌoʊvərˌwelmɪŋ məˈdʒɔːrəti/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the overwhelming majority of + plural noun",
@@ -4759,7 +4849,8 @@
               "word": "overwhelmingly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "predominantly",
@@ -4811,7 +4902,8 @@
               "word": "predominance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "a substantial proportion of",
@@ -4833,7 +4925,7 @@
             "uk": "/ə səbˌstænʃl prəˈpɔːʃn əv/",
             "us": "/ə səbˌstænʃl prəˈpɔːrʃn əv/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a substantial proportion of + noun",
@@ -4859,7 +4951,8 @@
               "word": "substantially",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "a handful of",
@@ -4909,7 +5002,8 @@
             }
           ],
           "usage": "A handful of means a very small number and often follows 'only' to stress how few there are. It is used with plural countable nouns (a handful of people); for uncountable things it means literally the amount you can hold (a handful of sand).",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "virtually all",
@@ -4957,7 +5051,8 @@
               "word": "virtually",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "widespread",
@@ -4979,7 +5074,7 @@
             "uk": "/ˈwaɪdspred/",
             "us": "/ˈwaɪdspred/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "widespread + noun (concern/support/use)",
@@ -4996,7 +5091,8 @@
           ],
           "senses": [],
           "usage": "Widespread describes something found over a large area or among many people; it is often used with negative ideas (widespread poverty, widespread fear) but also with support or use. Prevalent is a more formal synonym, while common is more neutral.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "to a lesser extent",
@@ -5018,7 +5114,7 @@
             "uk": "/tu ə ˌlesər ɪkˈstent/",
             "us": "/tu ə ˌlesər ɪkˈstent/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "X and, to a lesser extent, Y",
@@ -5040,7 +5136,8 @@
               "word": "extent",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "across the board",
@@ -5062,7 +5159,7 @@
             "uk": "/əˌkrɒs ðə ˈbɔːd/",
             "us": "/əˌkrɔːs ðə ˈbɔːrd/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "verb + across the board",
@@ -5079,7 +5176,8 @@
           ],
           "senses": [],
           "usage": "Across the board means that a change affects every part of a group equally; it is common with cuts, increases and rules. Before a noun it is written with hyphens (an across-the-board increase).",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "in the main",
@@ -5101,7 +5199,7 @@
             "uk": "/ɪn ðə ˈmeɪn/",
             "us": "/ɪn ðə ˈmeɪn/"
           },
-          "level": "C1",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -5119,7 +5217,8 @@
           ],
           "senses": [],
           "usage": "In the main is a formal phrase meaning 'mostly, generally'; it is similar to for the most part and on the whole. It is less common than these and should not be confused with mainly used before a specific word (mainly women).",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "the norm",
@@ -5181,7 +5280,8 @@
               "word": "normative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "invariably",
@@ -5203,7 +5303,7 @@
             "uk": "/ɪnˈveəriəbli/",
             "us": "/ɪnˈveriəbli/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "(almost) invariably + verb",
@@ -5229,7 +5329,8 @@
               "word": "vary",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "sweeping generalisation",
@@ -5251,7 +5352,7 @@
             "uk": "/ˌswiːpɪŋ ˌdʒenrəlaɪˈzeɪʃn/",
             "us": "/ˌswiːpɪŋ ˌdʒenrələˈzeɪʃn/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "make a sweeping generalisation about somebody/something",
@@ -5273,7 +5374,8 @@
               "word": "sweeping",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "the exception rather than the rule",
@@ -5295,7 +5397,7 @@
             "uk": "/ði ɪkˌsepʃn ˌrɑːðə ðən ðə ˈruːl/",
             "us": "/ði ɪkˌsepʃn ˌræðər ðən ðə ˈruːl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "be/remain the exception rather than the rule",
@@ -5308,7 +5410,8 @@
           ],
           "senses": [],
           "usage": "This phrase says that something happens only rarely and is not typical; it is a stylish way to avoid repeating rare or unusual. The opposite idea is expressed by the norm.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "all but",
@@ -5330,7 +5433,7 @@
             "uk": "/ˈɔːl bət/",
             "us": "/ˈɔːl bət/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "all but + adjective",
@@ -5355,7 +5458,8 @@
             }
           ],
           "usage": "All but usually means 'almost completely' (all but impossible = almost impossible), but before a noun or number it means 'all except' (all but three students passed). Check the context, as the two meanings are easy to confuse.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "a disproportionate number of",
@@ -5398,7 +5502,8 @@
               "word": "proportion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "a preponderance of",
@@ -5439,7 +5544,8 @@
               "word": "preponderant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "to varying degrees",
@@ -5461,7 +5567,7 @@
             "uk": "/tə ˌveəriɪŋ dɪˈɡriːz/",
             "us": "/tə ˌveriɪŋ dɪˈɡriːz/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "verb + to varying degrees",
@@ -5487,7 +5593,8 @@
               "word": "degree",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "with few exceptions",
@@ -5509,7 +5616,7 @@
             "uk": "/wɪð ˌfjuː ɪkˈsepʃnz/",
             "us": "/wɪð ˌfjuː ɪkˈsepʃnz/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "With few exceptions, + clause",
@@ -5531,7 +5638,8 @@
               "word": "exceptional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "near-universal",
@@ -5553,7 +5661,7 @@
             "uk": "/ˌnɪə ˌjuːnɪˈvɜːsl/",
             "us": "/ˌnɪr ˌjuːnɪˈvɜːrsl/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "near-universal + noun",
@@ -5579,7 +5687,8 @@
               "word": "universally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "more often than not",
@@ -5601,7 +5710,7 @@
             "uk": "/ˌmɔːr ˌɒfn ðən ˈnɒt/",
             "us": "/ˌmɔːr ˌɔːfn ðən ˈnɑːt/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "More often than not, + clause",
@@ -5618,7 +5727,8 @@
           ],
           "senses": [],
           "usage": "More often than not means 'usually, in more than half of the cases'; it sounds more natural and less absolute than always. It can come at the beginning, in the middle or at the end of a clause.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         }
       ]
     },
@@ -5649,7 +5759,7 @@
             "uk": "/əbˈteɪn/",
             "us": "/əbˈteɪn/"
           },
-          "level": "B2",
+          "level": "B1",
           "register": "formal",
           "forms": "obtains, obtaining, obtained",
           "patterns": [
@@ -5685,7 +5795,8 @@
               "word": "unobtainable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "enhance",
@@ -5735,7 +5846,8 @@
               "word": "enhanced",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "ensure",
@@ -5757,7 +5869,7 @@
             "uk": "/ɪnˈʃʊə(r)/",
             "us": "/ɪnˈʃʊr/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "ensures, ensuring, ensured",
           "patterns": [
             {
@@ -5784,7 +5896,8 @@
               "word": "sure",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "assess",
@@ -5845,7 +5958,8 @@
               "word": "assessor",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "implement",
@@ -5900,7 +6014,8 @@
               "word": "implementation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "promote",
@@ -5922,7 +6037,7 @@
             "uk": "/prəˈməʊt/",
             "us": "/prəˈmoʊt/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "promotes, promoting, promoted",
           "patterns": [
             {
@@ -5974,7 +6089,8 @@
               "word": "promotional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "enable",
@@ -5996,7 +6112,7 @@
             "uk": "/ɪˈneɪbl/",
             "us": "/ɪˈneɪbl/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "enables, enabling, enabled",
           "patterns": [
             {
@@ -6032,7 +6148,8 @@
               "word": "ability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "address",
@@ -6054,7 +6171,7 @@
             "uk": "/əˈdres/",
             "us": "/əˈdres/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "addresses, addressing, addressed",
           "patterns": [
             {
@@ -6106,7 +6223,8 @@
             }
           ],
           "usage": "In IELTS writing, address means to start dealing seriously with a problem; it is a strong, formal alternative to deal with or tackle. Note that it takes a direct object: 'address the problem', not 'address to the problem'.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "eliminate",
@@ -6128,7 +6246,7 @@
             "uk": "/ɪˈlɪmɪneɪt/",
             "us": "/ɪˈlɪmɪneɪt/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "eliminates, eliminating, eliminated",
           "patterns": [
             {
@@ -6165,7 +6283,8 @@
               "word": "elimination",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "restrict",
@@ -6187,7 +6306,7 @@
             "uk": "/rɪˈstrɪkt/",
             "us": "/rɪˈstrɪkt/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "restricts, restricting, restricted",
           "patterns": [
             {
@@ -6222,7 +6341,8 @@
               "word": "restricted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "undermine",
@@ -6269,7 +6389,8 @@
             }
           ],
           "usage": "Undermine suggests weakening something gradually, often in a hidden or indirect way; the objects are usually abstract (confidence, authority, efforts, democracy). It is stronger than affect and more gradual than destroy.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "facilitate",
@@ -6291,7 +6412,7 @@
             "uk": "/fəˈsɪlɪteɪt/",
             "us": "/fəˈsɪlɪteɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "forms": "facilitates, facilitating, facilitated",
           "patterns": [
@@ -6330,7 +6451,8 @@
               "word": "facility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "bolster",
@@ -6378,7 +6500,8 @@
             }
           ],
           "usage": "Bolster means to make something stronger or more successful, often something that was weak or under pressure (bolster the economy, bolster confidence, bolster an argument). It is common in news and economic writing; strengthen and reinforce are neutral alternatives.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "hinder",
@@ -6400,7 +6523,7 @@
             "uk": "/ˈhɪndə(r)/",
             "us": "/ˈhɪndər/"
           },
-          "level": "C1",
+          "level": "C2",
           "register": "formal",
           "forms": "hinders, hindering, hindered",
           "patterns": [
@@ -6428,7 +6551,8 @@
               "word": "hindrance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "jeopardise",
@@ -6450,7 +6574,7 @@
             "uk": "/ˈdʒepədaɪz/",
             "us": "/ˈdʒepərdaɪz/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "jeopardises, jeopardising, jeopardised (US jeopardize)",
           "patterns": [
             {
@@ -6473,7 +6597,8 @@
               "word": "jeopardy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "perpetuate",
@@ -6495,7 +6620,7 @@
             "uk": "/pəˈpetʃueɪt/",
             "us": "/pərˈpetʃueɪt/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "forms": "perpetuates, perpetuating, perpetuated",
           "patterns": [
@@ -6523,7 +6648,8 @@
               "word": "perpetuation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "reinforce",
@@ -6545,7 +6671,7 @@
             "uk": "/ˌriːɪnˈfɔːs/",
             "us": "/ˌriːɪnˈfɔːrs/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "reinforces, reinforcing, reinforced",
           "patterns": [
             {
@@ -6582,7 +6708,8 @@
               "word": "reinforcement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "diminish",
@@ -6604,7 +6731,7 @@
             "uk": "/dɪˈmɪnɪʃ/",
             "us": "/dɪˈmɪnɪʃ/"
           },
-          "level": "C1",
+          "level": "C2",
           "forms": "diminishes, diminishing, diminished",
           "patterns": [
             {
@@ -6643,7 +6770,8 @@
               "word": "undiminished",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "compel",
@@ -6705,7 +6833,8 @@
               "word": "compelling",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "prioritise",
@@ -6761,7 +6890,8 @@
               "word": "prioritisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "impede",
@@ -6783,7 +6913,7 @@
             "uk": "/ɪmˈpiːd/",
             "us": "/ɪmˈpiːd/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "forms": "impedes, impeding, impeded",
           "patterns": [
@@ -6807,7 +6937,8 @@
               "word": "impediment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "galvanise",
@@ -6860,7 +6991,8 @@
               "word": "galvanised",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "entrench",
@@ -6910,7 +7042,8 @@
               "word": "entrenchment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stifle",
@@ -6965,7 +7098,8 @@
               "word": "stifling",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "circumvent",
@@ -7007,7 +7141,8 @@
               "word": "circumvention",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "augment",
@@ -7057,7 +7192,8 @@
               "word": "augmented",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "supplant",
@@ -7098,7 +7234,8 @@
           ],
           "senses": [],
           "usage": "Supplant means to take the place of something, especially something older or established; it often suggests competition or gradual replacement. Replace is the neutral word; supersede is used when something newer is better or more modern.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "obviate",
@@ -7139,7 +7276,8 @@
           ],
           "senses": [],
           "usage": "Obviate is a very formal word that almost always appears in the phrase obviate the need for; it means that something makes a need or problem disappear. It does not mean 'make obvious'; in less formal writing, use remove or avoid instead.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "preclude",
@@ -7185,7 +7323,8 @@
               "word": "preclusion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "redress",
@@ -7236,7 +7375,8 @@
             }
           ],
           "usage": "Redress means to correct something unfair; the objects are usually imbalance, injustice, inequality or grievance, and redress the balance is a common fixed phrase. Rectify is close but is used for errors in general, not only unfairness.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     }

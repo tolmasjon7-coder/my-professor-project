@@ -7,6 +7,7 @@ import '../app_scope.dart';
 import '../data/progress_store.dart';
 import '../models/content.dart';
 import '../theme.dart';
+import '../widgets/level_badge.dart';
 import '../widgets/common.dart';
 import '../widgets/fx.dart';
 import '../zoom.dart';
@@ -228,9 +229,18 @@ class _FlashcardsScreenState extends State<FlashcardsScreen>
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         const SizedBox(height: 30),
-        Tag(w.pos,
-            color: AppColors.ink,
-            background: Colors.white.withValues(alpha: 0.6)),
+        Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Tag(w.pos,
+                color: AppColors.ink,
+                background: Colors.white.withValues(alpha: 0.6)),
+            if (w.level != null) ...[
+              const SizedBox(width: 6),
+              EntryLevelBadge(w),
+            ],
+          ],
+        ),
         const SizedBox(height: 16),
         FittedBox(
           fit: BoxFit.scaleDown,
@@ -293,6 +303,10 @@ class _FlashcardsScreenState extends State<FlashcardsScreen>
             ),
             const SizedBox(width: 8),
             Tag(w.pos),
+            if (w.level != null) ...[
+              const SizedBox(width: 6),
+              EntryLevelBadge(w),
+            ],
           ],
         ),
         const SizedBox(height: 8),

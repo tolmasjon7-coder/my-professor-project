@@ -1,0 +1,24 @@
+CEFR levels in English with me
+
+Word levels (A1-C2) come from two open CEFR word lists, obtained from
+https://github.com/openlanguageprofiles/olp-en-cefrj :
+
+1. The CEFR-J Wordlist Version 1.5 (levels A1-B2). Compiled by Yukio Tono,
+   Tokyo University of Foreign Studies. Copyright Tono Laboratory, TUFS.
+   "CEFR-J vocabulary and grammar profile datasets can be used for research
+   and commercial purposes with no charge, provided that you cite the dataset
+   properly." Neither CEFR-J nor Open Language Profiles is responsible or
+   liable for any inaccuracies in the dataset.
+
+2. The Octanove Vocabulary Profile C1/C2, Version 1.0 (levels C1-C2), by
+   Octanove Labs, licensed under the Creative Commons Attribution-ShareAlike
+   4.0 International License (https://creativecommons.org/licenses/by-sa/4.0/).
+
+The file cefr_list.tsv is a reformatted copy of these lists and is shared
+under the same terms (CC BY-SA 4.0 for the Octanove part).
+
+How the app uses them:
+- a word in one of the lists shows its listed level (filled badge);
+- a phrase shows the level of its hardest listed word (outlined badge);
+- a word in neither list shows an estimate from how common it is in English
+  (outlined badge; levels.txt, built from the wordfreq frequency data).

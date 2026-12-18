@@ -64,7 +64,8 @@ def need(r, obj, where, *fields):
     return ok
 
 
-LEVELS = ("B1", "B2", "C1", "C2")
+LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
+LEVEL_SOURCES = ("CEFR-J", "Octanove", "derived", "estimate")
 POS = ("noun", "verb", "adjective", "adverb", "phrasal verb", "noun phrase",
        "verb phrase", "adjective phrase", "adverb phrase",
        "prepositional phrase", "linking phrase", "phrase", "conjunction",
@@ -106,6 +107,8 @@ def check_rich_word(w, ww, r):
                 r.err(ww, f"ipa.{k} must look like /.../: {v!r}")
     if w.get("level") not in LEVELS:
         r.err(ww, f"level must be one of {LEVELS}")
+    if w.get("levelSource", "estimate") not in LEVEL_SOURCES:
+        r.err(ww, f"levelSource must be one of {LEVEL_SOURCES}")
     for k in ("register", "forms", "usage"):
         if k in w and (not isinstance(w[k], str) or not w[k].strip()):
             r.err(ww, f"{k} must be a non-empty string")

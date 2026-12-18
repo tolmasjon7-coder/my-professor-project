@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'dictionary_screen.dart';
+import '../widgets/level_badge.dart';
 
 import '../app_scope.dart';
 import '../models/content.dart';
@@ -765,6 +766,7 @@ class _WordRow extends StatelessWidget {
                   children: [
                     Text(word.word, style: theme.textTheme.titleMedium),
                     Tag(word.pos),
+                    if (word.level != null) EntryLevelBadge(word),
                   ],
                 ),
                 const SizedBox(height: 4),
@@ -1034,7 +1036,7 @@ class WordDetails extends StatelessWidget {
                       alignment: PlaceholderAlignment.middle,
                       child: Padding(
                         padding: const EdgeInsets.only(right: 8),
-                        child: LevelBadge(word.level!),
+                        child: EntryLevelBadge(word),
                       ),
                     ),
                   if (word.register != null)
@@ -1064,13 +1066,23 @@ class WordDetails extends StatelessWidget {
                     letterSpacing: 0.8,
                   ),
                 ),
-                TextSpan(
-                  text: word.synonyms.join(', '),
-                  style: const TextStyle(
-                    color: Color(0xFF2F6FB0),
-                    fontWeight: FontWeight.w700,
+                for (final (i, syn) in word.synonyms.indexed) ...[
+                  if (i > 0) const TextSpan(text: ',  '),
+                  TextSpan(
+                    text: syn,
+                    style: const TextStyle(
+                      color: Color(0xFF2F6FB0),
+                      fontWeight: FontWeight.w700,
+                    ),
                   ),
-                ),
+                  WidgetSpan(
+                    alignment: PlaceholderAlignment.middle,
+                    child: Padding(
+                      padding: const EdgeInsets.only(left: 4),
+                      child: WordLevelBadge(syn),
+                    ),
+                  ),
+                ],
               ]),
               style: theme.textTheme.bodyMedium,
             ),
@@ -1085,8 +1097,15 @@ class WordDetails extends StatelessWidget {
                   Text.rich(
                     TextSpan(children: [
                       TextSpan(
-                        text: '${p.pattern}  ',
+                        text: p.pattern,
                         style: const TextStyle(fontWeight: FontWeight.w800),
+                      ),
+                      WidgetSpan(
+                        alignment: PlaceholderAlignment.middle,
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 6),
+                          child: WordLevelBadge(p.pattern, phrase: true),
+                        ),
                       ),
                       ..._emphasise(p.example, word, bold).map(
                         (t) => TextSpan(
@@ -1120,6 +1139,7 @@ class WordDetails extends StatelessWidget {
             children: [
               Text(word.word, style: theme.textTheme.headlineSmall),
               Tag(word.pos),
+              if (word.level != null) EntryLevelBadge(word),
             ],
           ),
           if (word.ipaUk != null) ...[
@@ -1159,7 +1179,16 @@ class WordDetails extends StatelessWidget {
               for (final c in word.collocations)
                 pill(
                   Text.rich(
-                    TextSpan(children: _emphasise(c, word, bold)),
+                    TextSpan(children: [
+                      ..._emphasise(c, word, bold),
+                      WidgetSpan(
+                        alignment: PlaceholderAlignment.middle,
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 6),
+                          child: WordLevelBadge(c, phrase: true),
+                        ),
+                      ),
+                    ]),
                     style: theme.textTheme.bodyMedium,
                   ),
                   bg: scheme.surface,
@@ -1184,7 +1213,14 @@ class WordDetails extends StatelessWidget {
             runSpacing: 8,
             children: [
               for (final s in word.synonyms)
-                Tag(s, background: AppColors.cool, color: AppColors.inkSoft),
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Tag(s, background: AppColors.cool, color: AppColors.inkSoft),
+                    const SizedBox(width: 4),
+                    WordLevelBadge(s),
+                  ],
+                ),
             ],
           ),
         ],
@@ -1232,6 +1268,13 @@ class WordDetails extends StatelessWidget {
                                   fontStyle: FontStyle.italic,
                                 ),
                               ),
+                              WidgetSpan(
+                                alignment: PlaceholderAlignment.middle,
+                                child: Padding(
+                                  padding: const EdgeInsets.only(left: 6),
+                                  child: WordLevelBadge(f.word),
+                                ),
+                              ),
                             ]),
                             style: theme.textTheme.bodyMedium,
                           ),
@@ -1246,6 +1289,8 @@ class WordDetails extends StatelessWidget {
         if (showDictionaries) ...[
           label('Look it up in your dictionaries', Icons.public_rounded),
           DictionaryLookupButtons(word: word.word),
+          const SizedBox(height: 16),
+          const LevelLegend(),
           const SizedBox(height: 8),
         ],
       ],
@@ -1286,7 +1331,7 @@ class _WordHero extends StatelessWidget {
                 runSpacing: 6,
                 children: [
                   Tag(word.pos, color: AppColors.ink, background: glass),
-                  if (word.level != null) LevelBadge(word.level!),
+                  if (word.level != null) EntryLevelBadge(word),
                   if (word.register != null)
                     Tag(word.register!, color: AppColors.ink, background: glass),
                   Tag(
@@ -1416,40 +1461,6 @@ class _SenseView extends StatelessWidget {
           ),
         ),
       ],
-    );
-  }
-}
-
-/// CEFR level badge (B2, C1, C2), coloured like a learner's dictionary.
-class LevelBadge extends StatelessWidget {
-  const LevelBadge(this.level, {super.key});
-
-  final String level;
-
-  static Color colorOf(String level) => switch (level) {
-    'B1' => const Color(0xFF2F8F5B),
-    'B2' => const Color(0xFF2F6FB0),
-    'C1' => const Color(0xFF8E3FB0),
-    _ => const Color(0xFFB0307A),
-  };
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-      decoration: BoxDecoration(
-        color: colorOf(level),
-        borderRadius: BorderRadius.circular(5),
-      ),
-      child: Text(
-        level,
-        style: const TextStyle(
-          color: Colors.white,
-          fontSize: 12,
-          fontWeight: FontWeight.w800,
-          height: 1.2,
-        ),
-      ),
     );
   }
 }

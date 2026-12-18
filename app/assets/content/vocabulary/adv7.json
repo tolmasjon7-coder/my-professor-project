@@ -59,7 +59,8 @@
               "word": "frequency",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "astronomer",
@@ -79,7 +80,7 @@
             "uk": "/əˈstrɒnəmə(r)/",
             "us": "/əˈstrɑːnəmər/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "astronomers",
           "patterns": [
             {
@@ -102,7 +103,8 @@
               "word": "astronomical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "constellation",
@@ -152,7 +154,8 @@
               "word": "star",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "methane",
@@ -188,7 +191,8 @@
           ],
           "senses": [],
           "usage": "Methane is the precise chemical name; natural gas is the everyday name for the fuel, which is mostly methane. In environment texts, methane usually appears with carbon dioxide as a greenhouse gas, so learn 'methane emissions' as a fixed phrase.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "oxidation",
@@ -242,7 +246,8 @@
               "word": "oxygen",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "biotechnology",
@@ -265,7 +270,7 @@
             "uk": "/ˌbaɪəʊtekˈnɒlədʒi/",
             "us": "/ˌbaɪoʊtekˈnɑːlədʒi/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "biotechnology firm / company / sector",
@@ -287,7 +292,8 @@
               "word": "biotechnological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "numerical",
@@ -310,7 +316,7 @@
             "uk": "/njuːˈmerɪkl/",
             "us": "/nuːˈmerɪkl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "numerical + noun",
@@ -340,7 +346,8 @@
               "word": "numeric",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "arithmetic",
@@ -363,7 +370,7 @@
             "uk": "/əˈrɪθmətɪk/",
             "us": "/əˈrɪθmətɪk/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the arithmetic of something",
@@ -399,7 +406,8 @@
               "word": "arithmetically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -451,7 +459,8 @@
             }
           ],
           "usage": "Womb is the everyday word; uterus is the medical term used in scientific or clinical texts. 'In the womb' is the most common phrase and often refers to the period before birth.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "retina",
@@ -471,7 +480,7 @@
             "uk": "/ˈretɪnə/",
             "us": "/ˈretənə/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "medical",
           "forms": "retinas, retinae",
           "patterns": [
@@ -491,7 +500,8 @@
               "word": "retinal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "reflex",
@@ -546,7 +556,8 @@
               "word": "reflexive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pulmonary",
@@ -583,7 +594,8 @@
           ],
           "senses": [],
           "usage": "Pulmonary is a medical word used only before a noun; in ordinary English say 'lung disease'. Respiratory is wider: it covers the whole breathing system, including the nose and throat, while pulmonary refers to the lungs specifically.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "vascular",
@@ -633,7 +645,8 @@
               "word": "cardiovascular",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ingest",
@@ -680,7 +693,8 @@
               "word": "ingestion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "amnesia",
@@ -728,7 +742,8 @@
               "word": "amnesiac",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "intravenous",
@@ -750,7 +765,7 @@
             "uk": "/ˌɪntrəˈviːnəs/",
             "us": "/ˌɪntrəˈviːnəs/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "medical",
           "patterns": [
             {
@@ -773,7 +788,8 @@
               "word": "vein",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "skeletal",
@@ -827,7 +843,8 @@
               "word": "skeleton",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -887,7 +904,8 @@
               "word": "aquarium",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fauna",
@@ -933,7 +951,8 @@
               "word": "flora",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "raptor",
@@ -981,7 +1000,8 @@
               "word": "predator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "torrent",
@@ -1031,7 +1051,8 @@
               "word": "torrential",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "upstream",
@@ -1091,7 +1112,8 @@
               "word": "stream",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "peat",
@@ -1136,7 +1158,8 @@
               "word": "peaty",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ravine",
@@ -1178,7 +1201,8 @@
               "word": "valley",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "wooded",
@@ -1201,7 +1225,7 @@
             "uk": "/ˈwʊdɪd/",
             "us": "/ˈwʊdɪd/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "heavily / densely / thickly wooded",
@@ -1227,7 +1251,8 @@
               "word": "woodland",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "hind",
@@ -1276,7 +1301,8 @@
               "word": "hindquarters",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1337,7 +1363,8 @@
               "word": "unconstitutionally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "blockade",
@@ -1391,7 +1418,8 @@
               "word": "blockage",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "unrest",
@@ -1414,7 +1442,7 @@
             "uk": "/ʌnˈrest/",
             "us": "/ʌnˈrest/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "unrest among somebody",
@@ -1436,7 +1464,8 @@
               "word": "restless",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "envoy",
@@ -1478,7 +1507,8 @@
               "word": "ambassador",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "liaison",
@@ -1532,7 +1562,8 @@
               "word": "liaise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "trespass",
@@ -1595,7 +1626,8 @@
               "word": "trespasser",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "unauthorized",
@@ -1618,7 +1650,7 @@
             "uk": "/ʌnˈɔːθəraɪzd/",
             "us": "/ʌnˈɔːθəraɪzd/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "unauthorized + noun",
@@ -1648,7 +1680,8 @@
               "word": "authority",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "stronghold",
@@ -1692,7 +1725,8 @@
             }
           ],
           "usage": "Stronghold often describes political support ('a party stronghold') or the last place where something survives ('the last stronghold of a species'). Bastion is similar but more formal and often used about values ('a bastion of free speech').",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "liberalism",
@@ -1741,7 +1775,8 @@
               "word": "liberalize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "emancipate",
@@ -1792,7 +1827,8 @@
               "word": "emancipated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "populous",
@@ -1843,7 +1879,8 @@
               "word": "populate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "outreach",
@@ -1879,7 +1916,8 @@
           ],
           "senses": [],
           "usage": "Outreach is usually uncountable and appears before nouns such as programme, work and worker. It suggests actively going out to people rather than waiting for them to come, which makes it different from general 'services'.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "taboo",
@@ -1928,7 +1966,8 @@
             }
           ],
           "usage": "Taboo refers to an unwritten social or religious rule, while a ban or prohibition is official. As an adjective it is common in 'a taboo subject/topic'. In academic writing, 'break/challenge a taboo' is a useful collocation.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "rift",
@@ -1977,7 +2016,8 @@
             }
           ],
           "usage": "Rift is stronger than disagreement: it suggests a lasting division in a relationship. Split often means the separation has actually happened. Rifts can be 'healed', 'widened' or 'deepened'.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -2048,7 +2088,8 @@
               "word": "nominate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "depreciate",
@@ -2106,7 +2147,8 @@
               "word": "appreciate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "synergy",
@@ -2152,7 +2194,8 @@
               "word": "synergistic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "entrant",
@@ -2209,7 +2252,8 @@
               "word": "entrance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ration",
@@ -2232,7 +2276,7 @@
             "uk": "/ˈræʃn/",
             "us": "/ˈræʃn/"
           },
-          "level": "C2",
+          "level": "B1",
           "forms": "rations",
           "patterns": [
             {
@@ -2260,7 +2304,8 @@
               "word": "rationing",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "affluent",
@@ -2306,7 +2351,8 @@
               "word": "affluence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "backbone",
@@ -2356,7 +2402,8 @@
             }
           ],
           "usage": "Backbone is used with 'the' and 'of' ('the backbone of the economy') to mean the most essential supporting part. Mainstay and cornerstone are close; cornerstone is often used for ideas and principles. In biology, backbone means the spine.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2415,7 +2462,8 @@
               "word": "mummification",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "wartime",
@@ -2437,7 +2485,7 @@
             "uk": "/ˈwɔːtaɪm/",
             "us": "/ˈwɔːrtaɪm/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "in wartime",
@@ -2463,7 +2511,8 @@
               "word": "war",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "postwar",
@@ -2509,7 +2558,8 @@
               "word": "wartime",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pamphlet",
@@ -2555,7 +2605,8 @@
               "word": "pamphleteer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "treatise",
@@ -2593,7 +2644,8 @@
           ],
           "senses": [],
           "usage": "A treatise is formal, long and systematic, usually by an important thinker. Do not confuse it with treaty, which is a formal agreement between countries. Essay and article are much shorter.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "theologian",
@@ -2639,7 +2691,8 @@
               "word": "theological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "heretic",
@@ -2692,7 +2745,8 @@
               "word": "heretical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ordain",
@@ -2747,7 +2801,8 @@
               "word": "ordination",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "dogma",
@@ -2793,7 +2848,8 @@
               "word": "dogmatism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fable",
@@ -2842,7 +2898,8 @@
               "word": "fabled",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ethos",
@@ -2883,7 +2940,8 @@
           ],
           "senses": [],
           "usage": "Ethos is formal and refers to the characteristic values of a group or institution. 'Culture' is a more general, everyday alternative. Do not confuse it with ethics, which are moral rules about right and wrong.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "accolade",
@@ -2921,7 +2979,8 @@
           ],
           "senses": [],
           "usage": "Accolade is formal and often used in journalism about prizes and praise; award is the neutral word for a specific prize, while tribute suggests showing respect, often after someone's death.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2974,7 +3033,8 @@
               "word": "charismatic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cynic",
@@ -2997,7 +3057,7 @@
             "uk": "/ˈsɪnɪk/",
             "us": "/ˈsɪnɪk/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "cynics",
           "patterns": [
             {
@@ -3032,7 +3092,8 @@
               "word": "cynically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "playful",
@@ -3055,7 +3116,7 @@
             "uk": "/ˈpleɪfl/",
             "us": "/ˈpleɪfl/"
           },
-          "level": "C1",
+          "level": "A2",
           "forms": "more playful, most playful",
           "patterns": [
             {
@@ -3094,7 +3155,8 @@
               "word": "playfulness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "narcissism",
@@ -3139,7 +3201,8 @@
               "word": "narcissistic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "selfless",
@@ -3162,7 +3225,7 @@
             "uk": "/ˈselfləs/",
             "us": "/ˈselfləs/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "selfless + noun",
@@ -3188,7 +3251,8 @@
               "word": "selflessness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "boredom",
@@ -3211,7 +3275,7 @@
             "uk": "/ˈbɔːdəm/",
             "us": "/ˈbɔːrdəm/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "out of boredom",
@@ -3237,7 +3301,8 @@
               "word": "boring",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "irritable",
@@ -3295,7 +3360,8 @@
               "word": "irritation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "shun",
@@ -3336,7 +3402,8 @@
           ],
           "senses": [],
           "usage": "Shun is stronger than avoid: it suggests deliberate rejection, often by a group, for social or moral reasons. It is more formal and used mainly in writing.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "mingle",
@@ -3359,7 +3426,7 @@
             "uk": "/ˈmɪŋɡl/",
             "us": "/ˈmɪŋɡl/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "mingles, mingling, mingled",
           "patterns": [
             {
@@ -3390,7 +3457,8 @@
               "word": "intermingle",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "socialize",
@@ -3413,7 +3481,7 @@
             "uk": "/ˈsəʊʃəlaɪz/",
             "us": "/ˈsoʊʃəlaɪz/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "socializes, socializing, socialized",
           "patterns": [
             {
@@ -3452,7 +3520,8 @@
               "word": "sociable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "interpersonal",
@@ -3475,7 +3544,7 @@
             "uk": "/ˌɪntəˈpɜːsənl/",
             "us": "/ˌɪntərˈpɜːrsənl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "interpersonal + noun",
@@ -3493,7 +3562,8 @@
               "word": "personal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "adamant",
@@ -3538,7 +3608,8 @@
               "word": "adamantly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "insinuate",
@@ -3592,7 +3663,8 @@
               "word": "insinuation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "heartfelt",
@@ -3633,7 +3705,8 @@
               "word": "heart",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3695,7 +3768,8 @@
               "word": "customer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "authenticate",
@@ -3757,7 +3831,8 @@
               "word": "authentication",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "deactivate",
@@ -3807,7 +3882,8 @@
               "word": "deactivation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "outage",
@@ -3844,7 +3920,8 @@
           ],
           "senses": [],
           "usage": "Outage is the technical term for a temporary interruption of a service; blackout refers specifically to a loss of electric power. Use outage for internet, phone and computer services as well as electricity.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "conduit",
@@ -3894,7 +3971,8 @@
             }
           ],
           "usage": "Conduit is formal; channel is the usual everyday word. Use 'a conduit for' to describe how something passes from one place or group to another, often in news about money, information or trade.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "usable",
@@ -3947,7 +4025,8 @@
               "word": "reusable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3996,7 +4075,8 @@
               "word": "graffitist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "lyrical",
@@ -4052,7 +4132,8 @@
               "word": "lyricist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "choreograph",
@@ -4109,7 +4190,8 @@
               "word": "choreography",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "idiom",
@@ -4132,7 +4214,7 @@
             "uk": "/ˈɪdiəm/",
             "us": "/ˈɪdiəm/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "idioms",
           "patterns": [
             {
@@ -4159,7 +4241,8 @@
               "word": "idiomatic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "cliche",
@@ -4201,7 +4284,8 @@
               "word": "cliched",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bandwagon",
@@ -4239,7 +4323,8 @@
           ],
           "senses": [],
           "usage": "Bandwagon is almost always used in the idiom 'jump/climb on the bandwagon', which is disapproving: it suggests people join something because it is popular, not because they believe in it. 'The bandwagon effect' is a term in psychology and economics.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4270,7 +4355,7 @@
             "uk": "/ɡrɪm/",
             "us": "/ɡrɪm/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "grimmer, grimmest",
           "patterns": [
             {
@@ -4306,7 +4391,8 @@
               "word": "grimly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "exquisite",
@@ -4329,7 +4415,7 @@
             "uk": "/ɪkˈskwɪzɪt/",
             "us": "/ɪkˈskwɪzɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "exquisite + noun",
@@ -4362,7 +4448,8 @@
               "word": "exquisitely",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "formidable",
@@ -4385,7 +4472,7 @@
             "uk": "/ˈfɔːmɪdəbl/",
             "us": "/ˈfɔːrmɪdəbl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "formidable + noun",
@@ -4407,7 +4494,8 @@
               "word": "formidably",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "blatant",
@@ -4448,7 +4536,8 @@
               "word": "blatantly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "uneven",
@@ -4471,7 +4560,7 @@
             "uk": "/ʌnˈiːvn/",
             "us": "/ʌnˈiːvn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "uneven + noun",
@@ -4510,7 +4599,8 @@
               "word": "unevenly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "sinister",
@@ -4555,7 +4645,8 @@
               "word": "sinisterly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "breathtaking",
@@ -4578,7 +4669,7 @@
             "uk": "/ˈbreθteɪkɪŋ/",
             "us": "/ˈbreθteɪkɪŋ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "breathtaking + noun",
@@ -4603,7 +4694,8 @@
               "word": "breathtakingly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "prolific",
@@ -4626,7 +4718,7 @@
             "uk": "/prəˈlɪfɪk/",
             "us": "/prəˈlɪfɪk/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "prolific + noun",
@@ -4656,7 +4748,8 @@
               "word": "proliferate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "tranquil",
@@ -4679,7 +4772,7 @@
             "uk": "/ˈtræŋkwɪl/",
             "us": "/ˈtræŋkwɪl/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "tranquil + noun",
@@ -4705,7 +4798,8 @@
               "word": "tranquillize",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "effortless",
@@ -4754,7 +4848,8 @@
               "word": "effortlessly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "mammoth",
@@ -4798,7 +4893,8 @@
             }
           ],
           "usage": "As an adjective, mammoth is used only before a noun and often with task, project and undertaking. It sounds more vivid than huge or enormous. The noun refers to the extinct woolly mammoth.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "authoritative",
@@ -4821,7 +4917,7 @@
             "uk": "/ɔːˈθɒrətətɪv/",
             "us": "/əˈθɔːrəteɪtɪv/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "authoritative + noun",
@@ -4854,7 +4950,8 @@
               "word": "authoritatively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "miscellaneous",
@@ -4891,7 +4988,8 @@
           ],
           "senses": [],
           "usage": "Miscellaneous is formal and often used in lists, accounts and catalogues for items that do not belong to a main category. Assorted and various are less formal. It is sometimes shortened to 'misc.' in writing.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "impeccable",
@@ -4936,7 +5034,8 @@
               "word": "impeccably",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "impractical",
@@ -4959,7 +5058,7 @@
             "uk": "/ɪmˈpræktɪkl/",
             "us": "/ɪmˈpræktɪkl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "impractical (for somebody) to do something",
@@ -4992,7 +5091,8 @@
               "word": "impracticality",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "uncontrolled",
@@ -5037,7 +5137,8 @@
               "word": "controlled",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5103,7 +5204,8 @@
               "word": "reversal",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "lessen",
@@ -5126,7 +5228,7 @@
             "uk": "/ˈlesn/",
             "us": "/ˈlesn/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "lessens, lessening, lessened",
           "patterns": [
             {
@@ -5149,7 +5251,8 @@
               "word": "less",
               "pos": "determiner"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "subvert",
@@ -5200,7 +5303,8 @@
               "word": "subversive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "misuse",
@@ -5259,7 +5363,8 @@
               "word": "misused",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rectify",
@@ -5310,7 +5415,8 @@
               "word": "rectification",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "thwart",
@@ -5351,7 +5457,8 @@
           ],
           "senses": [],
           "usage": "Thwart is stronger and more dramatic than prevent and is common in news reports about plans, plots, attempts and efforts. Foil is very similar and often used about crimes. The passive 'be thwarted' is very frequent.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "backfire",
@@ -5399,7 +5506,8 @@
             }
           ],
           "usage": "Backfire stresses that a plan produces the opposite of what was intended, often harming the person who started it ('backfire on somebody'). It is a common, slightly informal verb in journalism; in formal writing you can also say 'have the opposite effect'.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "mastermind",
@@ -5448,7 +5556,8 @@
             }
           ],
           "usage": "Mastermind is often used about crimes and attacks, but it can also be positive ('mastermind a successful campaign'). Orchestrate is similar and more formal; organize is neutral.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "prune",
@@ -5505,7 +5614,8 @@
               "word": "pruning",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "shroud",
@@ -5561,7 +5671,8 @@
             }
           ],
           "usage": "Shroud is most often used in the passive with 'in': 'shrouded in mystery / secrecy / mist'. It is more literary than hide or cover and suggests something dark or unknown.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "rediscover",
@@ -5611,7 +5722,8 @@
               "word": "rediscovery",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "rescind",
@@ -5654,7 +5766,8 @@
               "word": "rescission",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rejuvenate",
@@ -5700,7 +5813,8 @@
               "word": "rejuvenation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "wreak",
@@ -5737,7 +5851,8 @@
           ],
           "senses": [],
           "usage": "Wreak is used almost only with havoc, damage, destruction and revenge, usually followed by 'on'. Its past form is wreaked (wrought is also seen but is really an old past tense of 'work'). Do not confuse it with 'reek' (to smell bad), which sounds the same.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "quadruple",
@@ -5790,7 +5905,8 @@
               "word": "quadruplet",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "watershed",
@@ -5846,7 +5962,8 @@
             }
           ],
           "usage": "Watershed is a formal, strong word for a turning point after which things are never the same; it is common in history writing ('a watershed moment'). Milestone is an important stage in progress but not necessarily a change of direction.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5900,7 +6017,8 @@
               "word": "upside",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "maxim",
@@ -5937,7 +6055,8 @@
           ],
           "senses": [],
           "usage": "A maxim is a short rule for behaviour or a general truth; a proverb is a traditional saying from popular culture, and a motto is a phrase adopted by a person or organization. Maxim is more formal than saying.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "conditional",
@@ -5999,7 +6118,8 @@
               "word": "conditionally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "unbiased",
@@ -6048,7 +6168,8 @@
               "word": "biased",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "liken",
@@ -6099,7 +6220,8 @@
               "word": "alike",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "imperfection",
@@ -6145,7 +6267,8 @@
               "word": "perfection",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "conducive",
@@ -6191,7 +6314,8 @@
               "word": "conduce",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "entirety",
@@ -6241,7 +6365,8 @@
               "word": "entirely",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "perverse",
@@ -6297,7 +6422,8 @@
               "word": "perversity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     }

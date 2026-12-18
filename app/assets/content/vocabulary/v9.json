@@ -27,7 +27,7 @@
             "uk": "/ˌʌnɪmˈplɔɪmənt reɪt/",
             "us": "/ˌʌnɪmˈplɔɪmənt reɪt/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the unemployment rate among/for somebody",
@@ -57,7 +57,8 @@
               "word": "employment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "minimum wage",
@@ -106,7 +107,8 @@
               "word": "wage",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "flexible working",
@@ -151,7 +153,8 @@
               "word": "flexible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "jobseeker",
@@ -196,7 +199,8 @@
               "word": "seek",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "career progression",
@@ -241,7 +245,8 @@
               "word": "progressive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "on-the-job training",
@@ -264,7 +269,7 @@
             "uk": "/ˌɒn ðə ˌdʒɒb ˈtreɪnɪŋ/",
             "us": "/ˌɑːn ðə ˌdʒɑːb ˈtreɪnɪŋ/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "on-the-job training in something",
@@ -290,7 +295,8 @@
               "word": "trainer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "self-employed",
@@ -347,7 +353,8 @@
               "word": "employer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "working conditions",
@@ -370,7 +377,7 @@
             "uk": "/ˈwɜːkɪŋ kənˌdɪʃnz/",
             "us": "/ˈwɜːrkɪŋ kənˌdɪʃnz/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "working conditions in/at + place",
@@ -396,7 +403,8 @@
               "word": "condition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "white-collar",
@@ -419,7 +427,7 @@
             "uk": "/ˌwaɪt ˈkɒlə(r)/",
             "us": "/ˌwaɪt ˈkɑːlər/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "white-collar + noun",
@@ -441,7 +449,8 @@
               "word": "collar",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "labour market",
@@ -464,7 +473,7 @@
             "uk": "/ˈleɪbə ˌmɑːkɪt/",
             "us": "/ˈleɪbər ˌmɑːrkɪt/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "enter/leave the labour market",
@@ -486,7 +495,8 @@
               "word": "labourer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "skills gap",
@@ -509,7 +519,7 @@
             "uk": "/ˈskɪlz ɡæp/",
             "us": "/ˈskɪlz ɡæp/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a skills gap in something",
@@ -535,7 +545,8 @@
               "word": "skilled",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "upskill",
@@ -593,7 +604,8 @@
               "word": "reskill",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "wage stagnation",
@@ -638,7 +650,8 @@
               "word": "stagnant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "glass ceiling",
@@ -661,7 +674,7 @@
             "uk": "/ˌɡlɑːs ˈsiːlɪŋ/",
             "us": "/ˌɡlæs ˈsiːlɪŋ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "break through the glass ceiling",
@@ -687,7 +700,8 @@
               "word": "ceiling",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "trade union",
@@ -710,7 +724,7 @@
             "uk": "/ˌtreɪd ˈjuːniən/",
             "us": "/ˌtreɪd ˈjuːniən/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a trade union for/of somebody",
@@ -732,7 +746,8 @@
               "word": "unionise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "zero-hours contract",
@@ -777,7 +792,8 @@
               "word": "contractual",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "underemployment",
@@ -822,7 +838,8 @@
               "word": "unemployment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "staff turnover",
@@ -867,7 +884,8 @@
               "word": "staff",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "labour-intensive",
@@ -890,7 +908,7 @@
             "uk": "/ˌleɪbər ɪnˈtensɪv/",
             "us": "/ˌleɪbər ɪnˈtensɪv/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "labour-intensive + noun",
@@ -916,7 +934,8 @@
               "word": "intensive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "industrial action",
@@ -939,7 +958,7 @@
             "uk": "/ɪnˌdʌstriəl ˈækʃn/",
             "us": "/ɪnˌdʌstriəl ˈækʃn/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "take industrial action (over something)",
@@ -961,7 +980,8 @@
               "word": "industrial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "deskilling",
@@ -1007,7 +1027,8 @@
               "word": "upskilling",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "casualisation",
@@ -1053,7 +1074,8 @@
               "word": "casualise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "alienation",
@@ -1120,7 +1142,8 @@
               "word": "alien",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "collective bargaining",
@@ -1170,7 +1193,8 @@
               "word": "collective",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "redeploy",
@@ -1235,7 +1259,8 @@
               "word": "deploy",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "perfunctory",
@@ -1281,7 +1306,8 @@
               "word": "perfunctorily",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "precariat",
@@ -1327,7 +1353,8 @@
               "word": "precariousness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "attrition",
@@ -1383,7 +1410,8 @@
               "word": "attritional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "conscientious",
@@ -1443,7 +1471,8 @@
               "word": "conscience",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -1474,7 +1503,7 @@
             "uk": "/ˌvaɪələnt ˈkraɪm/",
             "us": "/ˌvaɪələnt ˈkraɪm/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a rise/fall in violent crime",
@@ -1496,7 +1525,8 @@
               "word": "violently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "criminal record",
@@ -1519,7 +1549,7 @@
             "uk": "/ˌkrɪmɪnl ˈrekɔːd/",
             "us": "/ˌkrɪmɪnl ˈrekərd/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "have a criminal record (for something)",
@@ -1541,7 +1571,8 @@
               "word": "crime",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "law-abiding",
@@ -1586,7 +1617,8 @@
               "word": "law",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "anti-social behaviour",
@@ -1609,7 +1641,7 @@
             "uk": "/ˌænti ˌsəʊʃl bɪˈheɪvjə(r)/",
             "us": "/ˌænti ˌsoʊʃl bɪˈheɪvjər/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "anti-social behaviour by/among somebody",
@@ -1631,7 +1663,8 @@
               "word": "behave",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "prison sentence",
@@ -1654,7 +1687,7 @@
             "uk": "/ˈprɪzn ˌsentəns/",
             "us": "/ˈprɪzn ˌsentəns/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a prison sentence for something",
@@ -1680,7 +1713,8 @@
               "word": "imprisonment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "convict",
@@ -1702,7 +1736,7 @@
             "uk": "/kənˈvɪkt/",
             "us": "/kənˈvɪkt/"
           },
-          "level": "B2",
+          "level": "C1",
           "forms": "convicts, convicting, convicted",
           "patterns": [
             {
@@ -1742,7 +1776,8 @@
               "word": "convicted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "crime prevention",
@@ -1787,7 +1822,8 @@
               "word": "preventive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "victim",
@@ -1849,7 +1885,8 @@
               "word": "victimisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "offence",
@@ -1918,7 +1955,8 @@
               "word": "offensive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "mitigating circumstances",
@@ -1971,7 +2009,8 @@
               "word": "mitigation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "electronic tagging",
@@ -2016,7 +2055,8 @@
               "word": "tag",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "parole",
@@ -2069,7 +2109,8 @@
               "word": "parolee",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "probation",
@@ -2122,7 +2163,8 @@
               "word": "probationer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "organised crime",
@@ -2145,7 +2187,7 @@
             "uk": "/ˌɔːɡənaɪzd ˈkraɪm/",
             "us": "/ˌɔːrɡənaɪzd ˈkraɪm/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "organised crime in/across + place",
@@ -2167,7 +2209,8 @@
               "word": "organisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "law and order",
@@ -2190,7 +2233,7 @@
             "uk": "/ˌlɔː ənd ˈɔːdə(r)/",
             "us": "/ˌlɔː ənd ˈɔːrdər/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "law and order in + place",
@@ -2212,7 +2255,8 @@
               "word": "orderly",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "forensic",
@@ -2264,7 +2308,8 @@
               "word": "forensically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "vandalism",
@@ -2309,7 +2354,8 @@
               "word": "vandalise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "acquit",
@@ -2363,7 +2409,8 @@
               "word": "acquittal",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "corporal punishment",
@@ -2386,7 +2433,7 @@
             "uk": "/ˌkɔːpərəl ˈpʌnɪʃmənt/",
             "us": "/ˌkɔːrpərəl ˈpʌnɪʃmənt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "corporal punishment of somebody",
@@ -2408,7 +2455,8 @@
               "word": "punish",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "culpability",
@@ -2454,7 +2502,8 @@
               "word": "culprit",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "exonerate",
@@ -2501,7 +2550,8 @@
               "word": "exoneration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "impunity",
@@ -2547,7 +2597,8 @@
               "word": "punitive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "clemency",
@@ -2589,7 +2640,8 @@
               "word": "clement",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "penal reform",
@@ -2638,7 +2690,8 @@
               "word": "penalise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "due process",
@@ -2661,7 +2714,7 @@
             "uk": "/ˌdjuː ˈprəʊses/",
             "us": "/ˌduː ˈprɑːses/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "law",
           "patterns": [
             {
@@ -2684,7 +2737,8 @@
               "word": "process",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "complicit",
@@ -2734,7 +2788,8 @@
               "word": "accomplice",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "decriminalise",
@@ -2784,7 +2839,8 @@
               "word": "criminalise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "criminogenic",
@@ -2834,7 +2890,8 @@
               "word": "criminology",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "transgression",
@@ -2880,7 +2937,8 @@
               "word": "transgressor",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2911,7 +2969,7 @@
             "uk": "/ˌpʌblɪk ˈspendɪŋ/",
             "us": "/ˌpʌblɪk ˈspendɪŋ/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "public spending on something",
@@ -2933,7 +2991,8 @@
               "word": "spending",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "public services",
@@ -2956,7 +3015,7 @@
             "uk": "/ˌpʌblɪk ˈsɜːvɪsɪz/",
             "us": "/ˌpʌblɪk ˈsɜːrvɪsɪz/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "public services for somebody",
@@ -2987,7 +3046,8 @@
               "word": "public",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "enforce",
@@ -3010,7 +3070,7 @@
             "uk": "/ɪnˈfɔːs/",
             "us": "/ɪnˈfɔːrs/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "enforces, enforcing, enforced",
           "patterns": [
             {
@@ -3045,7 +3105,8 @@
               "word": "enforceable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "impose",
@@ -3108,7 +3169,8 @@
               "word": "imposing",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "state-funded",
@@ -3131,7 +3193,7 @@
             "uk": "/ˌsteɪt ˈfʌndɪd/",
             "us": "/ˌsteɪt ˈfʌndɪd/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "state-funded + noun",
@@ -3157,7 +3219,8 @@
               "word": "funding",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "voter turnout",
@@ -3210,7 +3273,8 @@
               "word": "turn out",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "national debt",
@@ -3233,7 +3297,7 @@
             "uk": "/ˌnæʃnəl ˈdet/",
             "us": "/ˌnæʃnəl ˈdet/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "national debt of + amount",
@@ -3255,7 +3319,8 @@
               "word": "indebted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "local authority",
@@ -3278,7 +3343,7 @@
             "uk": "/ˌləʊkl ɔːˈθɒrəti/",
             "us": "/ˌloʊkl əˈθɔːrəti/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "local authorities are responsible for something",
@@ -3300,7 +3365,8 @@
               "word": "authorise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "initiative",
@@ -3367,7 +3433,8 @@
               "word": "initiation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "public sector",
@@ -3412,7 +3479,8 @@
               "word": "sector",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "electorate",
@@ -3461,7 +3529,8 @@
               "word": "electoral",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "means-tested",
@@ -3484,7 +3553,7 @@
             "uk": "/ˈmiːnz testɪd/",
             "us": "/ˈmiːnz testɪd/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "means-tested + noun",
@@ -3506,7 +3575,8 @@
               "word": "means test",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "budget deficit",
@@ -3529,7 +3599,7 @@
             "uk": "/ˌbʌdʒɪt ˈdefɪsɪt/",
             "us": "/ˌbʌdʒɪt ˈdefɪsɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a budget deficit of + amount",
@@ -3551,7 +3621,8 @@
               "word": "budgetary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "austerity",
@@ -3574,7 +3645,7 @@
             "uk": "/ɒˈsterəti/",
             "us": "/ɔːˈsterəti/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "austerity measures",
@@ -3605,7 +3676,8 @@
               "word": "austere",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "devolve",
@@ -3664,7 +3736,8 @@
               "word": "devolved",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "red tape",
@@ -3687,7 +3760,7 @@
             "uk": "/ˌred ˈteɪp/",
             "us": "/ˌred ˈteɪp/"
           },
-          "level": "C1",
+          "level": "A2",
           "register": "disapproving",
           "patterns": [
             {
@@ -3710,7 +3783,8 @@
               "word": "bureaucratic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "lobby",
@@ -3733,7 +3807,7 @@
             "uk": "/ˈlɒbi/",
             "us": "/ˈlɑːbi/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "lobbies, lobbying, lobbied",
           "patterns": [
             {
@@ -3780,7 +3854,8 @@
               "word": "lobbying",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "rule of law",
@@ -3803,7 +3878,7 @@
             "uk": "/ˌruːl əv ˈlɔː/",
             "us": "/ˌruːl əv ˈlɔː/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "the rule of law",
@@ -3829,7 +3904,8 @@
               "word": "legal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "mandate",
@@ -3890,7 +3966,8 @@
               "word": "mandatory",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "technocratic",
@@ -3935,7 +4012,8 @@
               "word": "technocracy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "laissez-faire",
@@ -3989,7 +4067,8 @@
               "word": "laissez-faire",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "disenfranchised",
@@ -4051,7 +4130,8 @@
               "word": "franchise",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "legitimacy",
@@ -4108,7 +4188,8 @@
               "word": "illegitimate",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "populist",
@@ -4168,7 +4249,8 @@
               "word": "popular",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "statutory",
@@ -4214,7 +4296,8 @@
               "word": "statute",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "social contract",
@@ -4236,7 +4319,7 @@
             "uk": "/ˌsəʊʃl ˈkɒntrækt/",
             "us": "/ˌsoʊʃl ˈkɑːntrækt/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the social contract between A and B",
@@ -4258,7 +4341,8 @@
               "word": "contractual",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "regressive",
@@ -4321,7 +4405,8 @@
               "word": "progressive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cronyism",
@@ -4363,7 +4448,8 @@
               "word": "crony",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4394,7 +4480,7 @@
             "uk": "/ˌɪntəˌnæʃnəl ˈtreɪd/",
             "us": "/ˌɪntərˌnæʃnəl ˈtreɪd/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "international trade in something",
@@ -4420,7 +4506,8 @@
               "word": "trader",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "supply chain",
@@ -4443,7 +4530,7 @@
             "uk": "/səˈplaɪ tʃeɪn/",
             "us": "/səˈplaɪ tʃeɪn/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "in the supply chain",
@@ -4465,7 +4552,8 @@
               "word": "supplier",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "emerging economy",
@@ -4488,7 +4576,7 @@
             "uk": "/ɪˌmɜːdʒɪŋ ɪˈkɒnəmi/",
             "us": "/ɪˌmɜːrdʒɪŋ ɪˈkɑːnəmi/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "emerging economies such as X and Y",
@@ -4510,7 +4598,8 @@
               "word": "emergence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "trade barrier",
@@ -4533,7 +4622,7 @@
             "uk": "/ˈtreɪd ˌbæriə(r)/",
             "us": "/ˈtreɪd ˌbæriər/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "trade barriers to/against something",
@@ -4555,7 +4644,8 @@
               "word": "barrier",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "economic growth",
@@ -4577,7 +4667,7 @@
             "uk": "/ˌiːkəˌnɒmɪk ˈɡrəʊθ/",
             "us": "/ˌekəˌnɑːmɪk ˈɡroʊθ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "economic growth of + number",
@@ -4603,7 +4693,8 @@
               "word": "grow",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "consumer goods",
@@ -4626,7 +4717,7 @@
             "uk": "/kənˈsjuːmə ɡʊdz/",
             "us": "/kənˈsuːmər ɡʊdz/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "consumer goods such as X and Y",
@@ -4652,7 +4743,8 @@
               "word": "consumption",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "job creation",
@@ -4697,7 +4789,8 @@
               "word": "creation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "export",
@@ -4773,7 +4866,8 @@
               "word": "import",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "global village",
@@ -4796,7 +4890,7 @@
             "uk": "/ˌɡləʊbl ˈvɪlɪdʒ/",
             "us": "/ˌɡloʊbl ˈvɪlɪdʒ/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the global village",
@@ -4822,7 +4916,8 @@
               "word": "globalisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "offshoring",
@@ -4872,7 +4967,8 @@
               "word": "reshoring",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "trade deficit",
@@ -4895,7 +4991,7 @@
             "uk": "/ˈtreɪd ˌdefɪsɪt/",
             "us": "/ˈtreɪd ˌdefɪsɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a trade deficit with somebody",
@@ -4921,7 +5017,8 @@
               "word": "trade",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "deregulation",
@@ -4970,7 +5067,8 @@
               "word": "regulate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "trade liberalisation",
@@ -5016,7 +5114,8 @@
               "word": "liberal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "economies of scale",
@@ -5039,7 +5138,7 @@
             "uk": "/ɪˌkɒnəmiz əv ˈskeɪl/",
             "us": "/ɪˌkɑːnəmiz əv ˈskeɪl/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "technical",
           "patterns": [
             {
@@ -5062,7 +5161,8 @@
               "word": "economical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "comparative advantage",
@@ -5084,7 +5184,7 @@
             "uk": "/kəmˌpærətɪv ədˈvɑːntɪdʒ/",
             "us": "/kəmˌpærətɪv ədˈvæntɪdʒ/"
           },
-          "level": "C2",
+          "level": "A2",
           "register": "technical",
           "patterns": [
             {
@@ -5111,7 +5211,8 @@
               "word": "advantageous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "sweatshop",
@@ -5156,7 +5257,8 @@
               "word": "sweat",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tax haven",
@@ -5178,7 +5280,7 @@
             "uk": "/ˈtæks heɪvn/",
             "us": "/ˈtæks heɪvn/"
           },
-          "level": "C2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a tax haven for somebody",
@@ -5200,7 +5302,8 @@
               "word": "taxation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "neoliberal",
@@ -5254,7 +5357,8 @@
               "word": "liberal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "glocalisation",
@@ -5304,7 +5408,8 @@
               "word": "localisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "deindustrialisation",
@@ -5354,7 +5459,8 @@
               "word": "industry",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "capital flight",
@@ -5377,7 +5483,7 @@
             "uk": "/ˌkæpɪtl ˈflaɪt/",
             "us": "/ˌkæpɪtl ˈflaɪt/"
           },
-          "level": "C2",
+          "level": "A2",
           "register": "technical",
           "patterns": [
             {
@@ -5400,7 +5506,8 @@
               "word": "flee",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "transnational",
@@ -5450,7 +5557,8 @@
               "word": "multinational",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "neo-colonialism",
@@ -5500,7 +5608,8 @@
               "word": "colony",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "financial contagion",
@@ -5546,7 +5655,8 @@
               "word": "finance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "zero-sum",
@@ -5590,7 +5700,8 @@
               "word": "positive-sum",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "asymmetric",
@@ -5652,7 +5763,8 @@
               "word": "asymmetrical",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5709,7 +5821,8 @@
               "word": "tourism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "package holiday",
@@ -5731,7 +5844,7 @@
             "uk": "/ˈpækɪdʒ ˌhɒlədeɪ/",
             "us": "/ˈpækɪdʒ ˌhɑːlədeɪ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a package holiday to + place",
@@ -5753,7 +5866,8 @@
               "word": "holiday",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "peak season",
@@ -5802,7 +5916,8 @@
               "word": "seasonal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "local cuisine",
@@ -5847,7 +5962,8 @@
               "word": "local",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "budget airline",
@@ -5870,7 +5986,7 @@
             "uk": "/ˌbʌdʒɪt ˈeəlaɪn/",
             "us": "/ˌbʌdʒɪt ˈerlaɪn/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "fly with/on a budget airline",
@@ -5892,7 +6008,8 @@
               "word": "airline",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "holidaymaker",
@@ -5937,7 +6054,8 @@
               "word": "holiday",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "off the beaten track",
@@ -5987,7 +6105,8 @@
               "word": "track",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "accommodation",
@@ -6010,7 +6129,7 @@
             "uk": "/əˌkɒməˈdeɪʃn/",
             "us": "/əˌkɑːməˈdeɪʃn/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "accommodation for somebody",
@@ -6046,7 +6165,8 @@
               "word": "accommodating",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tourism sector",
@@ -6095,7 +6215,8 @@
               "word": "sector",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "responsible tourism",
@@ -6118,7 +6239,7 @@
             "uk": "/rɪˌspɒnsəbl ˈtʊərɪzəm/",
             "us": "/rɪˌspɑːnsəbl ˈtʊrɪzəm/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "responsible tourism in + place",
@@ -6140,7 +6261,8 @@
               "word": "responsibly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "footfall",
@@ -6193,7 +6315,8 @@
               "word": "footstep",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "staycation",
@@ -6239,7 +6362,8 @@
               "word": "vacation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "long-haul",
@@ -6284,7 +6408,8 @@
               "word": "haul",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tourist trap",
@@ -6306,7 +6431,7 @@
             "uk": "/ˈtʊərɪst træp/",
             "us": "/ˈtʊrɪst træp/"
           },
-          "level": "C1",
+          "level": "A2",
           "register": "disapproving",
           "patterns": [
             {
@@ -6329,7 +6454,8 @@
               "word": "trap",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "itinerary",
@@ -6370,7 +6496,8 @@
               "word": "itinerant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "tourist tax",
@@ -6393,7 +6520,7 @@
             "uk": "/ˈtʊərɪst tæks/",
             "us": "/ˈtʊrɪst tæks/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a tourist tax on somebody/something",
@@ -6415,7 +6542,8 @@
               "word": "taxation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "wear and tear",
@@ -6438,7 +6566,7 @@
             "uk": "/ˌweər ən ˈteə(r)/",
             "us": "/ˌwer ən ˈter/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "wear and tear on something",
@@ -6460,7 +6588,8 @@
               "word": "tear",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "picturesque",
@@ -6483,7 +6612,7 @@
             "uk": "/ˌpɪktʃəˈresk/",
             "us": "/ˌpɪktʃəˈresk/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "picturesque + noun",
@@ -6512,7 +6641,8 @@
               "word": "picture",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "voluntourism",
@@ -6557,7 +6687,8 @@
               "word": "volunteer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tourist gaze",
@@ -6580,7 +6711,7 @@
             "uk": "/ˌtʊərɪst ˈɡeɪz/",
             "us": "/ˌtʊrɪst ˈɡeɪz/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -6603,7 +6734,8 @@
               "word": "tourist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "staged authenticity",
@@ -6653,7 +6785,8 @@
               "word": "stage",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "Disneyfication",
@@ -6699,7 +6832,8 @@
               "word": "Disneyfied",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ecologically fragile",
@@ -6753,7 +6887,8 @@
               "word": "ecological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "exoticise",
@@ -6804,7 +6939,8 @@
               "word": "exoticism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "enclave tourism",
@@ -6846,7 +6982,8 @@
               "word": "enclave",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dark tourism",
@@ -6869,7 +7006,7 @@
             "uk": "/ˌdɑːk ˈtʊərɪzəm/",
             "us": "/ˌdɑːrk ˈtʊrɪzəm/"
           },
-          "level": "C2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "dark tourism to/at + place",
@@ -6891,7 +7028,8 @@
               "word": "darkness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "honeypot site",
@@ -6933,7 +7071,8 @@
               "word": "honeypot",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hedonistic",
@@ -6983,7 +7122,8 @@
               "word": "hedonist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     }

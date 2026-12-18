@@ -27,7 +27,7 @@
             "uk": "/ˈiːkəʊsɪstəm/",
             "us": "/ˈiːkoʊsɪstəm/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the ecosystem of somewhere",
@@ -62,7 +62,8 @@
               "word": "ecological",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "endangered species",
@@ -112,7 +113,8 @@
               "word": "endangered",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "greenhouse gases",
@@ -135,7 +137,7 @@
             "uk": "/ˌɡriːnhaʊs ˈɡæsɪz/",
             "us": "/ˌɡriːnhaʊs ˈɡæsɪz/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "singular: greenhouse gas",
           "patterns": [
             {
@@ -158,7 +160,8 @@
               "word": "greenhouse effect",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "landfill",
@@ -210,7 +213,8 @@
               "word": "landfill site",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "contaminate",
@@ -233,7 +237,7 @@
             "uk": "/kənˈtæmɪneɪt/",
             "us": "/kənˈtæmɪneɪt/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "contaminates, contaminating, contaminated",
           "patterns": [
             {
@@ -275,7 +279,8 @@
               "word": "contaminated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "conservation",
@@ -298,7 +303,7 @@
             "uk": "/ˌkɒnsəˈveɪʃn/",
             "us": "/ˌkɑːnsərˈveɪʃn/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the conservation of something",
@@ -338,7 +343,8 @@
               "word": "conservationist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "drought",
@@ -392,7 +398,8 @@
               "word": "drought-stricken",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "air quality",
@@ -415,7 +422,7 @@
             "uk": "/ˈeə ˌkwɒləti/",
             "us": "/ˈer ˌkwɑːləti/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "air quality in somewhere",
@@ -437,7 +444,8 @@
               "word": "air pollution",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "single-use plastics",
@@ -460,7 +468,7 @@
             "uk": "/ˌsɪŋɡl juːs ˈplæstɪks/",
             "us": "/ˌsɪŋɡl juːs ˈplæstɪks/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "also uncountable: single-use plastic",
           "patterns": [
             {
@@ -483,7 +491,8 @@
               "word": "single-use",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "extreme weather events",
@@ -506,7 +515,7 @@
             "uk": "/ɪkˌstriːm ˈweðə(r) ɪˌvents/",
             "us": "/ɪkˌstriːm ˈweðər ɪˌvents/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "singular: an extreme weather event",
           "patterns": [
             {
@@ -529,7 +538,8 @@
               "word": "extreme weather",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "reforestation",
@@ -574,7 +584,8 @@
               "word": "deforestation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "desertification",
@@ -615,7 +626,8 @@
               "word": "desert",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rewilding",
@@ -656,7 +668,8 @@
               "word": "rewild",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "biodegradable",
@@ -705,7 +718,8 @@
               "word": "non-biodegradable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "greenwashing",
@@ -746,7 +760,8 @@
               "word": "greenwash",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ocean acidification",
@@ -791,7 +806,8 @@
               "word": "acidic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sea-level rise",
@@ -814,7 +830,7 @@
             "uk": "/ˌsiː levl ˈraɪz/",
             "us": "/ˌsiː levl ˈraɪz/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "sea-level rise of + amount",
@@ -832,7 +848,8 @@
               "word": "sea level",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "mass extinction",
@@ -855,7 +872,7 @@
             "uk": "/ˌmæs ɪkˈstɪŋkʃn/",
             "us": "/ˌmæs ɪkˈstɪŋkʃn/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the mass extinction of something",
@@ -877,7 +894,8 @@
               "word": "extinction",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "polluter pays principle",
@@ -922,7 +940,8 @@
               "word": "pollute",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "carbon neutral",
@@ -945,7 +964,7 @@
             "uk": "/ˌkɑːbən ˈnjuːtrəl/",
             "us": "/ˌkɑːrbən ˈnuːtrəl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "become / go carbon neutral",
@@ -967,7 +986,8 @@
               "word": "carbon neutrality",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "deleterious",
@@ -1013,7 +1033,8 @@
               "word": "deleteriously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "despoil",
@@ -1068,7 +1089,8 @@
               "word": "despoliation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "irreparable damage",
@@ -1113,7 +1135,8 @@
               "word": "irreparably",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "precautionary principle",
@@ -1159,7 +1182,8 @@
               "word": "precautionary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tragedy of the commons",
@@ -1181,7 +1205,7 @@
             "uk": "/ˌtrædʒədi əv ðə ˈkɒmənz/",
             "us": "/ˌtrædʒədi əv ðə ˈkɑːmənz/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "technical",
           "patterns": [
             {
@@ -1200,7 +1224,8 @@
               "word": "common",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "carbon sink",
@@ -1223,7 +1248,7 @@
             "uk": "/ˈkɑːbən sɪŋk/",
             "us": "/ˈkɑːrbən sɪŋk/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -1242,7 +1267,8 @@
               "word": "carbon capture",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "ecological collapse",
@@ -1265,7 +1291,7 @@
             "uk": "/ˌiːkəˌlɒdʒɪkl kəˈlæps/",
             "us": "/ˌiːkəˌlɑːdʒɪkl kəˈlæps/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "push something towards ecological collapse",
@@ -1287,7 +1313,8 @@
               "word": "collapse",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "climate resilience",
@@ -1332,7 +1359,8 @@
               "word": "resilient",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "denude",
@@ -1391,7 +1419,8 @@
               "word": "denuded",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "planetary boundaries",
@@ -1438,7 +1467,8 @@
               "word": "planetary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1469,7 +1499,7 @@
             "uk": "/ˈpaʊə steɪʃn/",
             "us": "/ˈpaʊər steɪʃn/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a + type + power station (coal-fired, gas-fired, nuclear)",
@@ -1491,7 +1521,8 @@
               "word": "power plant",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "wind farm",
@@ -1514,7 +1545,7 @@
             "uk": "/ˈwɪnd fɑːm/",
             "us": "/ˈwɪnd fɑːrm/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "an offshore / onshore wind farm",
@@ -1540,7 +1571,8 @@
               "word": "wind power",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "hydroelectric power",
@@ -1585,7 +1617,8 @@
               "word": "hydropower",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nuclear waste",
@@ -1607,7 +1640,7 @@
             "uk": "/ˌnjuːkliə(r) ˈweɪst/",
             "us": "/ˌnuːkliər ˈweɪst/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "store / bury nuclear waste (deep underground)",
@@ -1629,7 +1662,8 @@
               "word": "radioactive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "insulation",
@@ -1689,7 +1723,8 @@
               "word": "insulated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "energy bills",
@@ -1712,7 +1747,7 @@
             "uk": "/ˈenədʒi bɪlz/",
             "us": "/ˈenərdʒi bɪlz/"
           },
-          "level": "B1",
+          "level": "B2",
           "forms": "singular: an energy bill",
           "patterns": [
             {
@@ -1735,7 +1770,8 @@
               "word": "energy prices",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "power cuts",
@@ -1758,7 +1794,7 @@
             "uk": "/ˈpaʊə kʌts/",
             "us": "/ˈpaʊər kʌts/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "singular: a power cut",
           "patterns": [
             {
@@ -1781,7 +1817,8 @@
               "word": "power outage",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "geothermal energy",
@@ -1822,7 +1859,8 @@
               "word": "geothermal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "energy demand",
@@ -1867,7 +1905,8 @@
               "word": "energy consumption",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "non-renewable",
@@ -1916,7 +1955,8 @@
               "word": "renewables",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "baseload power",
@@ -1958,7 +1998,8 @@
               "word": "base load",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "energy storage",
@@ -1981,7 +2022,7 @@
             "uk": "/ˈenədʒi ˌstɔːrɪdʒ/",
             "us": "/ˈenərdʒi ˌstɔːrɪdʒ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "energy storage + noun (facility, capacity, technology)",
@@ -1999,7 +2040,8 @@
               "word": "store",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "smart grid",
@@ -2045,7 +2087,8 @@
               "word": "grid",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "biofuels",
@@ -2095,7 +2138,8 @@
               "word": "bioethanol",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "carbon capture and storage",
@@ -2118,7 +2162,7 @@
             "uk": "/ˌkɑːbən ˌkæptʃər ən ˈstɔːrɪdʒ/",
             "us": "/ˌkɑːrbən ˌkæptʃər ən ˈstɔːrɪdʒ/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -2141,7 +2185,8 @@
               "word": "sequestration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "energy transition",
@@ -2164,7 +2209,7 @@
             "uk": "/ˈenədʒi trænˌzɪʃn/",
             "us": "/ˈenərdʒi trænˌzɪʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the energy transition from something to something",
@@ -2190,7 +2235,8 @@
               "word": "transitional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "retrofit",
@@ -2244,7 +2290,8 @@
               "word": "retrofitting",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "off-grid",
@@ -2298,7 +2345,8 @@
               "word": "grid",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "peak demand",
@@ -2321,7 +2369,7 @@
             "uk": "/ˌpiːk dɪˈmɑːnd/",
             "us": "/ˌpiːk dɪˈmænd/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "at times of peak demand",
@@ -2343,7 +2391,8 @@
               "word": "off-peak",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "energy-intensive",
@@ -2366,7 +2415,7 @@
             "uk": "/ˌenədʒi ɪnˈtensɪv/",
             "us": "/ˌenərdʒi ɪnˈtensɪv/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "energy-intensive + noun",
@@ -2388,7 +2437,8 @@
               "word": "energy intensity",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "stranded assets",
@@ -2435,7 +2485,8 @@
               "word": "strand",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rebound effect",
@@ -2484,7 +2535,8 @@
               "word": "rebound",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "decommission",
@@ -2542,7 +2594,8 @@
               "word": "commission",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "carbon lock-in",
@@ -2565,7 +2618,7 @@
             "uk": "/ˌkɑːbən ˈlɒk ɪn/",
             "us": "/ˌkɑːrbən ˈlɑːk ɪn/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -2588,7 +2641,8 @@
               "word": "lock in",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "extractive industries",
@@ -2635,7 +2689,8 @@
               "word": "extraction",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "grid parity",
@@ -2677,7 +2732,8 @@
               "word": "parity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dispatchable",
@@ -2723,7 +2779,8 @@
               "word": "dispatch",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "resource nationalism",
@@ -2769,7 +2826,8 @@
               "word": "nationalism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nascent",
@@ -2815,7 +2873,8 @@
               "word": "nascence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "wean",
@@ -2875,7 +2934,8 @@
               "word": "weaning",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2905,7 +2965,7 @@
             "uk": "/ˌdʒʌŋk ˈfuːd/",
             "us": "/ˌdʒʌŋk ˈfuːd/"
           },
-          "level": "B1",
+          "level": "B2",
           "register": "informal",
           "patterns": [
             {
@@ -2928,7 +2988,8 @@
               "word": "junk",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "eating habits",
@@ -2951,7 +3012,7 @@
             "uk": "/ˈiːtɪŋ ˌhæbɪts/",
             "us": "/ˈiːtɪŋ ˌhæbɪts/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "change / improve your eating habits",
@@ -2973,7 +3034,8 @@
               "word": "habitual",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "irrigation",
@@ -3030,7 +3092,8 @@
               "word": "irrigated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fertiliser",
@@ -3083,7 +3146,8 @@
               "word": "fertility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "harvest",
@@ -3106,7 +3170,7 @@
             "uk": "/ˈhɑːvɪst/",
             "us": "/ˈhɑːrvɪst/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a good / poor / record harvest",
@@ -3149,7 +3213,8 @@
               "word": "harvesting",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "famine",
@@ -3194,7 +3259,8 @@
               "word": "famine-stricken",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nutritional value",
@@ -3243,7 +3309,8 @@
               "word": "nutrient",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "plant-based diet",
@@ -3266,7 +3333,7 @@
             "uk": "/ˌplɑːnt beɪst ˈdaɪət/",
             "us": "/ˌplænt beɪst ˈdaɪət/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "follow / be on a plant-based diet",
@@ -3284,7 +3351,8 @@
               "word": "plant-based",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "food shortages",
@@ -3307,7 +3375,7 @@
             "uk": "/ˈfuːd ˌʃɔːtɪdʒɪz/",
             "us": "/ˈfuːd ˌʃɔːrtɪdʒɪz/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "singular: a food shortage",
           "patterns": [
             {
@@ -3334,7 +3402,8 @@
               "word": "short",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "free-range",
@@ -3356,7 +3425,7 @@
             "uk": "/ˌfriː ˈreɪndʒ/",
             "us": "/ˌfriː ˈreɪndʒ/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "free-range + noun",
@@ -3386,7 +3455,8 @@
               "word": "range",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "food supply chain",
@@ -3409,7 +3479,7 @@
             "uk": "/ˈfuːd səˌplaɪ tʃeɪn/",
             "us": "/ˈfuːd səˌplaɪ tʃeɪn/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "at every stage of the food supply chain",
@@ -3427,7 +3497,8 @@
               "word": "supply chain",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "crop rotation",
@@ -3471,7 +3542,8 @@
               "word": "rotation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "soil erosion",
@@ -3516,7 +3588,8 @@
               "word": "erosion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "factory farming",
@@ -3539,7 +3612,7 @@
             "uk": "/ˈfæktri ˌfɑːmɪŋ/",
             "us": "/ˈfæktri ˌfɑːrmɪŋ/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the move towards factory farming",
@@ -3557,7 +3630,8 @@
               "word": "factory farm",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "overfishing",
@@ -3602,7 +3676,8 @@
               "word": "overfished",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "subsistence farming",
@@ -3625,7 +3700,7 @@
             "uk": "/səbˈsɪstəns ˌfɑːmɪŋ/",
             "us": "/səbˈsɪstəns ˌfɑːrmɪŋ/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "survive by subsistence farming",
@@ -3647,7 +3722,8 @@
               "word": "subsist",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "sugar tax",
@@ -3670,7 +3746,7 @@
             "uk": "/ˈʃʊɡə tæks/",
             "us": "/ˈʃʊɡər tæks/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a sugar tax on something",
@@ -3688,7 +3764,8 @@
               "word": "sugary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "food labelling",
@@ -3733,7 +3810,8 @@
               "word": "label",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "perishable",
@@ -3789,7 +3867,8 @@
               "word": "non-perishable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "drought-resistant",
@@ -3838,7 +3917,8 @@
               "word": "resist",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "food sovereignty",
@@ -3884,7 +3964,8 @@
               "word": "sovereignty",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "micronutrient deficiency",
@@ -3931,7 +4012,8 @@
               "word": "micronutrient",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "food desert",
@@ -3953,7 +4035,7 @@
             "uk": "/ˈfuːd ˌdezət/",
             "us": "/ˈfuːd ˌdezərt/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "turn an area into a food desert",
@@ -3971,7 +4053,8 @@
               "word": "food swamp",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "fallow",
@@ -4025,7 +4108,8 @@
               "word": "fallowness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "glut",
@@ -4078,7 +4162,8 @@
               "word": "glutted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "provenance",
@@ -4126,7 +4211,8 @@
               ]
             }
           ],
-          "usage": "Provenance is a formal word for the origin of something, used especially for food, art, antiques and data. In everyday writing, origin or where something comes from is simpler; do not confuse provenance with province."
+          "usage": "Provenance is a formal word for the origin of something, used especially for food, art, antiques and data. In everyday writing, origin or where something comes from is simpler; do not confuse provenance with province.",
+          "levelSource": "estimate"
         },
         {
           "word": "precision agriculture",
@@ -4149,7 +4235,7 @@
             "uk": "/prɪˌsɪʒn ˈæɡrɪkʌltʃə(r)/",
             "us": "/prɪˌsɪʒn ˈæɡrɪkʌltʃər/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "technical",
           "patterns": [
             {
@@ -4172,7 +4258,8 @@
               "word": "agricultural",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "agroforestry",
@@ -4218,7 +4305,8 @@
               "word": "agronomy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "salinisation",
@@ -4265,7 +4353,8 @@
               "word": "salinity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "overgrazing",
@@ -4309,7 +4398,8 @@
               "word": "graze",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4340,7 +4430,7 @@
             "uk": "/ɪˌlektrɪk ˈviːəklz/",
             "us": "/ɪˌlektrɪk ˈviːəklz/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "singular: an electric vehicle",
           "patterns": [
             {
@@ -4367,7 +4457,8 @@
               "word": "electricity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "rush hour",
@@ -4390,7 +4481,7 @@
             "uk": "/ˈrʌʃ aʊə(r)/",
             "us": "/ˈrʌʃ aʊər/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "at / during (the) rush hour",
@@ -4412,7 +4503,8 @@
               "word": "rush",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "fare",
@@ -4434,7 +4526,7 @@
             "uk": "/feə(r)/",
             "us": "/fer/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a fare to somewhere",
@@ -4479,7 +4571,8 @@
               "word": "airfare",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "car sharing",
@@ -4502,7 +4595,7 @@
             "uk": "/ˈkɑː ˌʃeərɪŋ/",
             "us": "/ˈkɑːr ˌʃerɪŋ/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "encourage car sharing among somebody",
@@ -4520,7 +4613,8 @@
               "word": "car-share",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "road network",
@@ -4543,7 +4637,7 @@
             "uk": "/ˈrəʊd ˌnetwɜːk/",
             "us": "/ˈroʊd ˌnetwɜːrk/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "investment in the road network",
@@ -4561,7 +4655,8 @@
               "word": "network",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "air travel",
@@ -4584,7 +4679,7 @@
             "uk": "/ˈeə ˌtrævl/",
             "us": "/ˈer ˌtrævl/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "demand for air travel",
@@ -4602,7 +4697,8 @@
               "word": "air traveller",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "speed limit",
@@ -4647,7 +4743,8 @@
               "word": "speeding",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "freight",
@@ -4707,7 +4804,8 @@
               "word": "freighter",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "journey times",
@@ -4729,7 +4827,7 @@
             "uk": "/ˈdʒɜːni taɪmz/",
             "us": "/ˈdʒɜːrni taɪmz/"
           },
-          "level": "B1",
+          "level": "B2",
           "forms": "singular: a journey time",
           "patterns": [
             {
@@ -4752,7 +4850,8 @@
               "word": "journey",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "parking spaces",
@@ -4798,7 +4897,8 @@
               "word": "car park",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "pedestrianise",
@@ -4848,7 +4948,8 @@
               "word": "pedestrianisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "low-emission zone",
@@ -4893,7 +4994,8 @@
               "word": "emit",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "park-and-ride",
@@ -4915,7 +5017,7 @@
             "uk": "/ˌpɑːk ən ˈraɪd/",
             "us": "/ˌpɑːrk ən ˈraɪd/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "a park-and-ride site / car park",
@@ -4933,7 +5035,8 @@
               "word": "park",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "traffic calming",
@@ -4956,7 +5059,7 @@
             "uk": "/ˈtræfɪk ˌkɑːmɪŋ/",
             "us": "/ˈtræfɪk ˌkɑːmɪŋ/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "traffic calming on / in somewhere",
@@ -4974,7 +5077,8 @@
               "word": "calm",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "short-haul flights",
@@ -5016,7 +5120,8 @@
               "word": "long-haul",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "urban mobility",
@@ -5039,7 +5144,7 @@
             "uk": "/ˌɜːbən məʊˈbɪləti/",
             "us": "/ˌɜːrbən moʊˈbɪləti/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -5062,7 +5167,8 @@
               "word": "mobility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "logistics",
@@ -5115,7 +5221,8 @@
               "word": "logistically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ride-hailing",
@@ -5138,7 +5245,7 @@
             "uk": "/ˈraɪd ˌheɪlɪŋ/",
             "us": "/ˈraɪd ˌheɪlɪŋ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "ride-hailing + noun (app, firm, driver)",
@@ -5156,7 +5263,8 @@
               "word": "hail",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "bottleneck",
@@ -5199,7 +5307,8 @@
               ]
             }
           ],
-          "usage": "Bottleneck is used both literally for traffic and figuratively for any process. Choke point is similar but is used especially for narrow sea routes and supply routes; obstruction suggests something that blocks the way completely."
+          "usage": "Bottleneck is used both literally for traffic and figuratively for any process. Choke point is similar but is used especially for narrow sea routes and supply routes; obstruction suggests something that blocks the way completely.",
+          "levelSource": "estimate"
         },
         {
           "word": "aviation",
@@ -5240,7 +5349,8 @@
               "word": "aviator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "induced demand",
@@ -5290,7 +5400,8 @@
               "word": "induce",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "active travel",
@@ -5313,7 +5424,7 @@
             "uk": "/ˌæktɪv ˈtrævl/",
             "us": "/ˌæktɪv ˈtrævl/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "encourage active travel to somewhere",
@@ -5331,7 +5442,8 @@
               "word": "active",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "last-mile delivery",
@@ -5354,7 +5466,7 @@
             "uk": "/ˌlɑːst maɪl dɪˈlɪvəri/",
             "us": "/ˌlæst maɪl dɪˈlɪvəri/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "last-mile delivery by + vehicle",
@@ -5372,7 +5484,8 @@
               "word": "last mile",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "transit-oriented development",
@@ -5413,7 +5526,8 @@
               "word": "transit",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "arterial roads",
@@ -5456,7 +5570,8 @@
               "word": "artery",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "intermodal",
@@ -5502,7 +5617,8 @@
               "word": "multimodal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "frequent flyer levy",
@@ -5548,7 +5664,8 @@
               "word": "frequent flyer",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "car culture",
@@ -5571,7 +5688,7 @@
             "uk": "/ˈkɑː ˌkʌltʃə(r)/",
             "us": "/ˈkɑːr ˌkʌltʃər/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "the car culture of somewhere",
@@ -5589,7 +5706,8 @@
               "word": "car-centric",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "vehicular",
@@ -5631,7 +5749,8 @@
               "word": "vehicle",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "electrification",
@@ -5682,7 +5801,8 @@
               "word": "electric",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -5735,7 +5855,8 @@
               "word": "urban",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "slum",
@@ -5789,7 +5910,8 @@
               "word": "slummy",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "outskirts",
@@ -5830,7 +5952,8 @@
               "word": "outlying",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "cost of living",
@@ -5853,7 +5976,7 @@
             "uk": "/ˌkɒst əv ˈlɪvɪŋ/",
             "us": "/ˌkɔːst əv ˈlɪvɪŋ/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "the cost of living in somewhere",
@@ -5875,7 +5998,8 @@
               "word": "living costs",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "public spaces",
@@ -5898,7 +6022,7 @@
             "uk": "/ˌpʌblɪk ˈspeɪsɪz/",
             "us": "/ˌpʌblɪk ˈspeɪsɪz/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "singular: a public space",
           "patterns": [
             {
@@ -5917,7 +6041,8 @@
               "word": "public",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "noise pollution",
@@ -5940,7 +6065,7 @@
             "uk": "/ˈnɔɪz pəˌluːʃn/",
             "us": "/ˈnɔɪz pəˌluːʃn/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "noise pollution from something",
@@ -5962,7 +6087,8 @@
               "word": "pollute",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "local residents",
@@ -6008,7 +6134,8 @@
               "word": "residential",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "city centre",
@@ -6031,7 +6158,7 @@
             "uk": "/ˌsɪti ˈsentə(r)/",
             "us": "/ˌsɪti ˈsentər/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "in the city centre",
@@ -6053,7 +6180,8 @@
               "word": "central",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "landmark",
@@ -6103,7 +6231,8 @@
               ]
             }
           ],
-          "usage": "In IELTS writing, landmark is very useful in its figurative meaning (a landmark decision, a landmark agreement). Monument usually refers to something built to remember a person or event, so it is not always the same as a landmark."
+          "usage": "In IELTS writing, landmark is very useful in its figurative meaning (a landmark decision, a landmark agreement). Monument usually refers to something built to remember a person or event, so it is not always the same as a landmark.",
+          "levelSource": "estimate"
         },
         {
           "word": "housing estate",
@@ -6148,7 +6277,8 @@
               "word": "housing",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "rural exodus",
@@ -6193,7 +6323,8 @@
               "word": "rural",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "brownfield site",
@@ -6238,7 +6369,8 @@
               "word": "greenfield",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "megacity",
@@ -6279,7 +6411,8 @@
               "word": "metropolitan",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "informal settlements",
@@ -6302,7 +6435,7 @@
             "uk": "/ɪnˌfɔːml ˈsetlmənts/",
             "us": "/ɪnˌfɔːrml ˈsetlmənts/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "forms": "singular: an informal settlement",
           "patterns": [
@@ -6326,7 +6459,8 @@
               "word": "settlement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "derelict",
@@ -6349,7 +6483,7 @@
             "uk": "/ˈderəlɪkt/",
             "us": "/ˈderəlɪkt/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "derelict + noun",
@@ -6387,7 +6521,8 @@
               "word": "dereliction",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "planning permission",
@@ -6410,7 +6545,7 @@
             "uk": "/ˈplænɪŋ pəˌmɪʃn/",
             "us": "/ˈplænɪŋ pərˌmɪʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "planning permission for something",
@@ -6436,7 +6571,8 @@
               "word": "permit",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "social housing",
@@ -6459,7 +6595,7 @@
             "uk": "/ˌsəʊʃl ˈhaʊzɪŋ/",
             "us": "/ˌsoʊʃl ˈhaʊzɪŋ/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "a waiting list for social housing",
@@ -6477,7 +6613,8 @@
               "word": "housing",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "walkable",
@@ -6528,7 +6665,8 @@
               "word": "walkability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rent control",
@@ -6551,7 +6689,7 @@
             "uk": "/ˈrent kənˌtrəʊl/",
             "us": "/ˈrent kənˌtroʊl/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "rent control on something",
@@ -6569,7 +6707,8 @@
               "word": "rent-controlled",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "urban decay",
@@ -6592,7 +6731,7 @@
             "uk": "/ˌɜːbən dɪˈkeɪ/",
             "us": "/ˌɜːrbən dɪˈkeɪ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "urban decay in somewhere",
@@ -6614,7 +6753,8 @@
               "word": "decayed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "urban heat island",
@@ -6636,7 +6776,7 @@
             "uk": "/ˌɜːbən ˈhiːt ˌaɪlənd/",
             "us": "/ˌɜːrbən ˈhiːt ˌaɪlənd/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -6649,7 +6789,8 @@
             "Elderly people living in an urban heat island face greater health risks during heatwaves."
           ],
           "senses": [],
-          "usage": "This phrase is most often used in the fixed expression the urban heat island effect. It is a technical term from climate science; in simpler writing you can say that cities are hotter than the surrounding countryside."
+          "usage": "This phrase is most often used in the fixed expression the urban heat island effect. It is a technical term from climate science; in simpler writing you can say that cities are hotter than the surrounding countryside.",
+          "levelSource": "derived"
         },
         {
           "word": "conurbation",
@@ -6691,7 +6832,8 @@
               "word": "urban",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "ghettoisation",
@@ -6746,7 +6888,8 @@
               "word": "ghettoise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "suburbanisation",
@@ -6793,7 +6936,8 @@
               "word": "suburban",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "hinterland",
@@ -6843,7 +6987,8 @@
               ]
             }
           ],
-          "usage": "Hinterland is formal and is used mainly in geography and economics. In IELTS writing, surrounding area or surrounding region is a simpler alternative; catchment area is used especially for the area served by a school, hospital or shop."
+          "usage": "Hinterland is formal and is used mainly in geography and economics. In IELTS writing, surrounding area or surrounding region is a simpler alternative; catchment area is used especially for the area served by a school, hospital or shop.",
+          "levelSource": "estimate"
         },
         {
           "word": "urban fabric",
@@ -6866,7 +7011,7 @@
             "uk": "/ˌɜːbən ˈfæbrɪk/",
             "us": "/ˌɜːrbən ˈfæbrɪk/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -6885,7 +7030,8 @@
               "word": "fabric",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "infill development",
@@ -6927,7 +7073,8 @@
               "word": "infill",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sense of place",
@@ -6950,7 +7097,7 @@
             "uk": "/ˌsens əv ˈpleɪs/",
             "us": "/ˌsens əv ˈpleɪs/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "give somewhere a sense of place",
@@ -6968,7 +7115,8 @@
               "word": "placemaking",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "polycentric",
@@ -7014,7 +7162,8 @@
               "word": "monocentric",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "soulless",
@@ -7066,7 +7215,8 @@
               "word": "soul",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     }

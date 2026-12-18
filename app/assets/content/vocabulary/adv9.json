@@ -27,7 +27,7 @@
             "uk": "/rɪˈpel/",
             "us": "/rɪˈpel/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "repels, repelling, repelled",
           "patterns": [
             {
@@ -61,7 +61,8 @@
               "word": "repulsion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "microbe",
@@ -84,7 +85,7 @@
             "uk": "/ˈmaɪkrəʊb/",
             "us": "/ˈmaɪkroʊb/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "microbes in something",
@@ -106,7 +107,8 @@
               "word": "microbiology",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "soluble",
@@ -162,7 +164,8 @@
               "word": "dissolve",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dissect",
@@ -185,7 +188,7 @@
             "uk": "/daɪˈsekt/",
             "us": "/daɪˈsekt/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "dissects, dissecting, dissected",
           "patterns": [
             {
@@ -211,7 +214,8 @@
               "word": "dissection",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "spectral",
@@ -263,7 +267,8 @@
               "word": "spectre",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "porous",
@@ -315,7 +320,8 @@
               "word": "pore",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "vertex",
@@ -359,7 +365,8 @@
               "label": "technical"
             }
           ],
-          "usage": "Vertex is the technical term in geometry and network science; 'corner' is the everyday word. 'Apex' usually means the single top point of a pyramid or cone. Remember the irregular plural 'vertices'."
+          "usage": "Vertex is the technical term in geometry and network science; 'corner' is the everyday word. 'Apex' usually means the single top point of a pyramid or cone. Remember the irregular plural 'vertices'.",
+          "levelSource": "estimate"
         },
         {
           "word": "ultraviolet",
@@ -393,7 +400,8 @@
             "Hospitals sometimes use ultraviolet lamps to kill bacteria on surfaces."
           ],
           "senses": [],
-          "usage": "Ultraviolet is usually shortened to UV in everyday and scientific writing (UV rays, the UV index). Do not confuse it with 'infrared', which is light with a longer wavelength than red."
+          "usage": "Ultraviolet is usually shortened to UV in everyday and scientific writing (UV rays, the UV index). Do not confuse it with 'infrared', which is light with a longer wavelength than red.",
+          "levelSource": "estimate"
         },
         {
           "word": "protrude",
@@ -439,7 +447,8 @@
               "word": "protrusion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "predetermine",
@@ -485,7 +494,8 @@
               "word": "predetermination",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -528,7 +538,8 @@
             "Early-onset dementia affects people younger than sixty-five."
           ],
           "senses": [],
-          "usage": "Onset is a formal noun, almost always used in 'the onset of', and it usually refers to something negative or seasonal (an illness, old age, winter, a crisis). For neutral or positive beginnings, 'start' or 'beginning' is more natural."
+          "usage": "Onset is a formal noun, almost always used in 'the onset of', and it usually refers to something negative or seasonal (an illness, old age, winter, a crisis). For neutral or positive beginnings, 'start' or 'beginning' is more natural.",
+          "levelSource": "estimate"
         },
         {
           "word": "malaria",
@@ -550,7 +561,7 @@
             "uk": "/məˈleəriə/",
             "us": "/məˈleriə/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "die of/from malaria",
@@ -568,7 +579,8 @@
               "word": "malarial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "bladder",
@@ -605,7 +617,8 @@
               ]
             }
           ],
-          "usage": "On its own, bladder usually means the organ that stores urine; the 'gall bladder' is a different organ that stores bile. In biology texts, 'swim bladder' refers to the air sac that helps fish float."
+          "usage": "On its own, bladder usually means the organ that stores urine; the 'gall bladder' is a different organ that stores bile. In biology texts, 'swim bladder' refers to the air sac that helps fish float.",
+          "levelSource": "estimate"
         },
         {
           "word": "paralyze",
@@ -628,7 +641,7 @@
             "uk": "/ˈpærəlaɪz/",
             "us": "/ˈpærəlaɪz/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "paralyzes, paralyzing, paralyzed",
           "patterns": [
             {
@@ -662,7 +675,8 @@
               "word": "paralytic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "diabetic",
@@ -710,7 +724,8 @@
               "word": "diabetes",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "influenza",
@@ -732,7 +747,7 @@
             "uk": "/ˌɪnfluˈenzə/",
             "us": "/ˌɪnfluˈenzə/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -745,7 +760,8 @@
             "Elderly people are especially vulnerable to complications from influenza."
           ],
           "senses": [],
-          "usage": "Influenza is the formal, medical name; in everyday English people say 'flu' or 'the flu'. Do not use it for a simple cold, which is milder and caused by different viruses."
+          "usage": "Influenza is the formal, medical name; in everyday English people say 'flu' or 'the flu'. Do not use it for a simple cold, which is milder and caused by different viruses.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tendon",
@@ -774,7 +790,8 @@
             "A torn tendon can take many months to heal fully."
           ],
           "senses": [],
-          "usage": "A tendon joins muscle to bone, while a 'ligament' joins bone to bone; learners and even writers often mix them up. 'Sinew' is an older, more literary word for tendon."
+          "usage": "A tendon joins muscle to bone, while a 'ligament' joins bone to bone; learners and even writers often mix them up. 'Sinew' is an older, more literary word for tendon.",
+          "levelSource": "estimate"
         },
         {
           "word": "childbirth",
@@ -815,7 +832,8 @@
               "word": "childbearing",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "leukemia",
@@ -850,7 +868,8 @@
             "Exposure to high levels of radiation increases the risk of leukemia."
           ],
           "senses": [],
-          "usage": "Leukemia is the American spelling; British texts use 'leukaemia'. It is uncountable and is not used with 'a'. 'Blood cancer' is a plainer phrase that also covers other cancers such as lymphoma."
+          "usage": "Leukemia is the American spelling; British texts use 'leukaemia'. It is uncountable and is not used with 'a'. 'Blood cancer' is a plainer phrase that also covers other cancers such as lymphoma.",
+          "levelSource": "estimate"
         },
         {
           "word": "anesthesia",
@@ -896,7 +915,8 @@
               "word": "anesthetist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "untreated",
@@ -919,7 +939,7 @@
             "uk": "/ʌnˈtriːtɪd/",
             "us": "/ʌnˈtriːtɪd/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "leave something untreated",
@@ -941,7 +961,8 @@
               "word": "treat",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "dilate",
@@ -995,7 +1016,8 @@
               "word": "dilation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1026,7 +1048,7 @@
             "uk": "/ˈsɒlətri/",
             "us": "/ˈsɑːləteri/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "solitary + noun",
@@ -1051,7 +1073,8 @@
               "word": "solitude",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "moist",
@@ -1096,7 +1119,8 @@
               "word": "moisten",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "infest",
@@ -1142,7 +1166,8 @@
               "word": "infestation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "latitude",
@@ -1190,7 +1215,8 @@
               "word": "latitudinal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sewage",
@@ -1235,7 +1261,8 @@
               "word": "sewerage",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "foliage",
@@ -1265,7 +1292,8 @@
             "Tourists travel to New England each October to see the autumn foliage."
           ],
           "senses": [],
-          "usage": "Foliage is an uncountable, slightly formal noun for all the leaves of a plant together; use 'leaves' when you mean individual ones. 'Greenery' is broader and includes any green plants, often used for decoration."
+          "usage": "Foliage is an uncountable, slightly formal noun for all the leaves of a plant together; use 'leaves' when you mean individual ones. 'Greenery' is broader and includes any green plants, often used for decoration.",
+          "levelSource": "estimate"
         },
         {
           "word": "arid",
@@ -1314,7 +1342,8 @@
               "word": "aridity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "carnivore",
@@ -1350,7 +1379,8 @@
               "word": "carnivorous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bedrock",
@@ -1392,7 +1422,8 @@
               ]
             }
           ],
-          "usage": "Bedrock is used literally in geology and very often figuratively for the most basic foundation of an idea or system (the bedrock of democracy). 'Foundation' is more general and less emphatic."
+          "usage": "Bedrock is used literally in geology and very often figuratively for the most basic foundation of an idea or system (the bedrock of democracy). 'Foundation' is more general and less emphatic.",
+          "levelSource": "estimate"
         },
         {
           "word": "sludge",
@@ -1427,7 +1458,8 @@
             "Oil sludge from the tanker washed up along fifty kilometres of coast."
           ],
           "senses": [],
-          "usage": "Sludge is uncountable and usually describes thick, dirty waste, especially from sewage or industry; it sounds more unpleasant than 'mud'. 'Silt' is fine natural sediment carried by rivers, not waste."
+          "usage": "Sludge is uncountable and usually describes thick, dirty waste, especially from sewage or industry; it sounds more unpleasant than 'mud'. 'Silt' is fine natural sediment carried by rivers, not waste.",
+          "levelSource": "estimate"
         },
         {
           "word": "embankment",
@@ -1463,7 +1495,8 @@
               "word": "bank",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1507,7 +1540,8 @@
             "Under a nineteenth-century ordinance, all new buildings in the town centre had to be made of brick or stone."
           ],
           "senses": [],
-          "usage": "Ordinance is used mainly in American English for laws made by a city or town; British English usually says 'by-law' or 'regulation'. Do not confuse it with 'ordnance', which means military weapons and ammunition."
+          "usage": "Ordinance is used mainly in American English for laws made by a city or town; British English usually says 'by-law' or 'regulation'. Do not confuse it with 'ordnance', which means military weapons and ammunition.",
+          "levelSource": "estimate"
         },
         {
           "word": "ratify",
@@ -1553,7 +1587,8 @@
               "word": "ratification",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stipulate",
@@ -1600,7 +1635,8 @@
               "word": "stipulation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "extradite",
@@ -1647,7 +1683,8 @@
               "word": "extradition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bigotry",
@@ -1692,7 +1729,8 @@
               "word": "bigoted",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "curfew",
@@ -1727,7 +1765,8 @@
             "Anyone found on the streets after the curfew could be arrested."
           ],
           "senses": [],
-          "usage": "A curfew sets a time after which people must stay at home; a 'lockdown' is wider and stops people leaving home at almost any time. Common verbs are 'impose', 'lift' and 'break'. Parents may also set a curfew for their children."
+          "usage": "A curfew sets a time after which people must stay at home; a 'lockdown' is wider and stops people leaving home at almost any time. Common verbs are 'impose', 'lift' and 'break'. Parents may also set a curfew for their children.",
+          "levelSource": "estimate"
         },
         {
           "word": "remand",
@@ -1777,7 +1816,8 @@
               "label": "law"
             }
           ],
-          "usage": "Remand is mainly a British legal term: 'remanded in custody' means kept in prison before trial, and 'remanded on bail' means released with conditions. American English more often says 'held' or 'detained pending trial'."
+          "usage": "Remand is mainly a British legal term: 'remanded in custody' means kept in prison before trial, and 'remanded on bail' means released with conditions. American English more often says 'held' or 'detained pending trial'.",
+          "levelSource": "estimate"
         },
         {
           "word": "crackdown",
@@ -1818,7 +1858,8 @@
               "word": "crack down",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "plight",
@@ -1853,7 +1894,8 @@
             "Her novels describe the plight of factory workers in nineteenth-century England."
           ],
           "senses": [],
-          "usage": "Plight is formal and emotional; it is almost always used in 'the plight of' a group that deserves sympathy (refugees, the poor, animals). 'Predicament' is a difficult situation that is hard to escape and can be personal or even slightly humorous."
+          "usage": "Plight is formal and emotional; it is almost always used in 'the plight of' a group that deserves sympathy (refugees, the poor, animals). 'Predicament' is a difficult situation that is hard to escape and can be personal or even slightly humorous.",
+          "levelSource": "estimate"
         },
         {
           "word": "penalize",
@@ -1876,7 +1918,7 @@
             "uk": "/ˈpiːnəlaɪz/",
             "us": "/ˈpiːnəlaɪz/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "penalizes, penalizing, penalized",
           "patterns": [
             {
@@ -1903,7 +1945,8 @@
               "word": "penal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "limbo",
@@ -1945,7 +1988,8 @@
               ]
             }
           ],
-          "usage": "Limbo is almost always used in the phrase 'in limbo' to describe people, plans or decisions that are stuck while waiting. It is stronger than 'uncertainty' because it suggests being completely unable to move forward."
+          "usage": "Limbo is almost always used in the phrase 'in limbo' to describe people, plans or decisions that are stuck while waiting. It is stronger than 'uncertainty' because it suggests being completely unable to move forward.",
+          "levelSource": "estimate"
         },
         {
           "word": "repatriate",
@@ -1991,7 +2035,8 @@
               "word": "repatriation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "destabilize",
@@ -2037,7 +2082,8 @@
               "word": "stable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "retroactive",
@@ -2079,7 +2125,8 @@
               "word": "retroactively",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "heartland",
@@ -2114,7 +2161,8 @@
             "The valley was once the heartland of the region's textile industry."
           ],
           "senses": [],
-          "usage": "Heartland is used in politics and economics for the central area where an activity, or a party's support, is strongest (the industrial heartland, Labour heartlands). 'Centre' and 'core' are more general and less geographical."
+          "usage": "Heartland is used in politics and economics for the central area where an activity, or a party's support, is strongest (the industrial heartland, Labour heartlands). 'Centre' and 'core' are more general and less geographical.",
+          "levelSource": "estimate"
         },
         {
           "word": "coexist",
@@ -2160,7 +2208,8 @@
               "word": "coexistence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2217,7 +2266,8 @@
               "word": "fraudulently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "refurbish",
@@ -2240,7 +2290,7 @@
             "uk": "/ˌriːˈfɜːbɪʃ/",
             "us": "/ˌriːˈfɜːrbɪʃ/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "refurbishes, refurbishing, refurbished",
           "patterns": [
             {
@@ -2263,7 +2313,8 @@
               "word": "refurbishment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "prosper",
@@ -2286,7 +2337,7 @@
             "uk": "/ˈprɒspə(r)/",
             "us": "/ˈprɑːspər/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "prospers, prospering, prospered",
           "patterns": [
             {
@@ -2309,7 +2360,8 @@
               "word": "prosperous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "downgrade",
@@ -2349,7 +2401,8 @@
             "Investors sold their shares when analysts downgraded the company."
           ],
           "senses": [],
-          "usage": "Downgrade is common in economics and news for ratings, forecasts, storms and jobs; the opposite is 'upgrade'. 'Demote' is used mainly for people moved to a lower job."
+          "usage": "Downgrade is common in economics and news for ratings, forecasts, storms and jobs; the opposite is 'upgrade'. 'Demote' is used mainly for people moved to a lower job.",
+          "levelSource": "estimate"
         },
         {
           "word": "redevelop",
@@ -2391,7 +2444,8 @@
               "word": "redevelopment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "overdue",
@@ -2430,7 +2484,8 @@
             "Seismologists warn that the region is overdue for a large earthquake."
           ],
           "senses": [],
-          "usage": "Overdue is often used with 'long' to argue that a change should have happened much earlier (long overdue reform). In finance it means late payment; for library books it means not returned on time. 'Belated' describes something that finally happens late, such as belated thanks."
+          "usage": "Overdue is often used with 'long' to argue that a change should have happened much earlier (long overdue reform). In finance it means late payment; for library books it means not returned on time. 'Belated' describes something that finally happens late, such as belated thanks.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2461,7 +2516,7 @@
             "uk": "/ˈpɒtəri/",
             "us": "/ˈpɑːtəri/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a piece/fragment of pottery",
@@ -2483,7 +2538,8 @@
               "word": "pot",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "mercenary",
@@ -2521,7 +2577,8 @@
               "pos": "adjective"
             }
           ],
-          "usage": "As a noun, mercenary is fairly neutral in history writing but often negative in modern contexts. As an adjective it criticises someone for caring only about money. 'Soldier of fortune' is more literary."
+          "usage": "As a noun, mercenary is fairly neutral in history writing but often negative in modern contexts. As an adjective it criticises someone for caring only about money. 'Soldier of fortune' is more literary.",
+          "levelSource": "Octanove"
         },
         {
           "word": "guerrilla",
@@ -2544,14 +2601,15 @@
             "uk": "/ɡəˈrɪlə/",
             "us": "/ɡəˈrɪlə/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Guerrilla warfare relies on speed, surprise and local knowledge rather than heavy weapons.",
             "The guerrilla movement eventually signed a peace deal with the government."
           ],
           "senses": [],
-          "usage": "Guerrilla is often used like an adjective before nouns (guerrilla warfare, guerrilla tactics). 'Insurgent' is common in official reports, while 'partisan' is used especially for resistance fighters in the Second World War. Note the spelling with double r and double l."
+          "usage": "Guerrilla is often used like an adjective before nouns (guerrilla warfare, guerrilla tactics). 'Insurgent' is common in official reports, while 'partisan' is used especially for resistance fighters in the Second World War. Note the spelling with double r and double l.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "downfall",
@@ -2574,7 +2632,7 @@
             "uk": "/ˈdaʊnfɔːl/",
             "us": "/ˈdaʊnfɔːl/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the downfall of somebody/something",
@@ -2590,7 +2648,8 @@
             "Overconfidence was the downfall of many ambitious explorers."
           ],
           "senses": [],
-          "usage": "Downfall means a complete loss of power or position, usually of a ruler, government or famous person. It can also name the cause: 'Pride was his downfall.' 'Collapse' is used more for systems and structures."
+          "usage": "Downfall means a complete loss of power or position, usually of a ruler, government or famous person. It can also name the cause: 'Pride was his downfall.' 'Collapse' is used more for systems and structures.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "gladiator",
@@ -2626,7 +2685,8 @@
               "word": "gladiatorial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bourgeois",
@@ -2675,7 +2735,8 @@
               "word": "bourgeoisie",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tapestry",
@@ -2711,7 +2772,8 @@
               ]
             }
           ],
-          "usage": "Tapestry is literally a woven picture, but writers often use 'a rich tapestry of' to describe a varied and colourful mixture (of cultures, experiences or sounds). It is a descriptive, slightly literary phrase."
+          "usage": "Tapestry is literally a woven picture, but writers often use 'a rich tapestry of' to describe a varied and colourful mixture (of cultures, experiences or sounds). It is a descriptive, slightly literary phrase.",
+          "levelSource": "estimate"
         },
         {
           "word": "shackle",
@@ -2754,7 +2816,8 @@
               "pos": "verb"
             }
           ],
-          "usage": "Shackles is usually plural. It is very common figuratively in 'the shackles of' (poverty, tradition, debt) and 'throw off the shackles'. As a verb, 'be shackled by' means to be held back by rules or circumstances."
+          "usage": "Shackles is usually plural. It is very common figuratively in 'the shackles of' (poverty, tradition, debt) and 'throw off the shackles'. As a verb, 'be shackled by' means to be held back by rules or circumstances.",
+          "levelSource": "estimate"
         },
         {
           "word": "topple",
@@ -2801,7 +2864,8 @@
               ]
             }
           ],
-          "usage": "Topple is common in news writing for removing a ruler or government and for heavy objects falling (trees, statues). 'Overthrow' usually implies force; topple can also describe a loss of power through elections or scandal."
+          "usage": "Topple is common in news writing for removing a ruler or government and for heavy objects falling (trees, statues). 'Overthrow' usually implies force; topple can also describe a loss of power through elections or scandal.",
+          "levelSource": "Octanove"
         },
         {
           "word": "consign",
@@ -2851,7 +2915,8 @@
               "word": "consignment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -2882,7 +2947,7 @@
             "uk": "/ˌʌnˈsetl/",
             "us": "/ˌʌnˈsetl/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "unsettles, unsettling, unsettled",
           "patterns": [
             {
@@ -2909,7 +2974,8 @@
               "word": "unsettling",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "recollect",
@@ -2932,7 +2998,7 @@
             "uk": "/ˌrekəˈlekt/",
             "us": "/ˌrekəˈlekt/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "forms": "recollects, recollecting, recollected",
           "patterns": [
@@ -2956,7 +3022,8 @@
               "word": "recollection",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "preoccupy",
@@ -2979,7 +3046,7 @@
             "uk": "/priˈɒkjupaɪ/",
             "us": "/priˈɑːkjupaɪ/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "preoccupies, preoccupying, preoccupied",
           "patterns": [
             {
@@ -3002,7 +3069,8 @@
               "word": "preoccupation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "rationalize",
@@ -3060,7 +3128,8 @@
               "word": "rational",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "resonate",
@@ -3083,7 +3152,7 @@
             "uk": "/ˈrezəneɪt/",
             "us": "/ˈrezəneɪt/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "resonates, resonating, resonated",
           "patterns": [
             {
@@ -3113,7 +3182,8 @@
               "word": "resonant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "bipolar",
@@ -3162,7 +3232,8 @@
               "word": "polar",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3210,7 +3281,8 @@
               "word": "robotic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sonar",
@@ -3237,7 +3309,8 @@
             "Bats and dolphins use a natural form of sonar called echolocation."
           ],
           "senses": [],
-          "usage": "Sonar is the technical word for detecting objects with sound under water; 'radar' does the same job with radio waves in the air. The natural version used by animals is called 'echolocation'."
+          "usage": "Sonar is the technical word for detecting objects with sound under water; 'radar' does the same job with radio waves in the air. The natural version used by animals is called 'echolocation'.",
+          "levelSource": "estimate"
         },
         {
           "word": "kiln",
@@ -3267,7 +3340,8 @@
             "Cement is produced by heating limestone and clay in a huge rotating kiln."
           ],
           "senses": [],
-          "usage": "A kiln is used for baking or drying materials such as clay, bricks and lime; a 'furnace' usually reaches higher temperatures and is used for melting metal or heating buildings. The final 'n' in kiln is pronounced."
+          "usage": "A kiln is used for baking or drying materials such as clay, bricks and lime; a 'furnace' usually reaches higher temperatures and is used for melting metal or heating buildings. The final 'n' in kiln is pronounced.",
+          "levelSource": "estimate"
         },
         {
           "word": "silo",
@@ -3305,7 +3379,8 @@
               ]
             }
           ],
-          "usage": "Silo literally means a storage tower for grain or an underground missile pit. In business and management writing it is common figuratively: working 'in silos' means groups that do not communicate, and 'break down silos' means encouraging cooperation."
+          "usage": "Silo literally means a storage tower for grain or an underground missile pit. In business and management writing it is common figuratively: working 'in silos' means groups that do not communicate, and 'break down silos' means encouraging cooperation.",
+          "levelSource": "estimate"
         },
         {
           "word": "graphite",
@@ -3337,7 +3412,8 @@
             "Demand for natural graphite has risen sharply with the growth of electric vehicles."
           ],
           "senses": [],
-          "usage": "Graphite is the specific name for this form of carbon; 'pencil lead' is an everyday but inaccurate term, since pencils contain no lead. Do not confuse it with 'graphene', a single layer of graphite one atom thick."
+          "usage": "Graphite is the specific name for this form of carbon; 'pencil lead' is an everyday but inaccurate term, since pencils contain no lead. Do not confuse it with 'graphene', a single layer of graphite one atom thick.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3388,7 +3464,8 @@
               "word": "allusion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "syllable",
@@ -3408,7 +3485,7 @@
             "uk": "/ˈsɪləbl/",
             "us": "/ˈsɪləbl/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "stress on the ... syllable",
@@ -3426,7 +3503,8 @@
               "word": "syllabic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "preface",
@@ -3470,7 +3548,8 @@
               "label": "formal"
             }
           ],
-          "usage": "A preface is usually written by the author and explains the book's purpose; a 'foreword' is often written by someone else. As a verb, 'preface something with/by' means to introduce it with a remark."
+          "usage": "A preface is usually written by the author and explains the book's purpose; a 'foreword' is often written by someone else. As a verb, 'preface something with/by' means to introduce it with a remark.",
+          "levelSource": "estimate"
         },
         {
           "word": "suspense",
@@ -3515,7 +3594,8 @@
               "word": "suspenseful",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tenor",
@@ -3559,7 +3639,8 @@
               "label": "music"
             }
           ],
-          "usage": "In formal writing tenor means the general tone or meaning, almost always in 'the (general) tenor of'. 'Tone' is more common and can be used more widely; 'gist' refers to the basic meaning rather than the feeling. In music, a tenor is a high male voice."
+          "usage": "In formal writing tenor means the general tone or meaning, almost always in 'the (general) tenor of'. 'Tone' is more common and can be used more widely; 'gist' refers to the basic meaning rather than the feeling. In music, a tenor is a high male voice.",
+          "levelSource": "estimate"
         },
         {
           "word": "paraphrase",
@@ -3607,7 +3688,8 @@
               "pos": "noun"
             }
           ],
-          "usage": "Paraphrase means keeping the meaning but changing the words and structure; 'summarize' means making a text much shorter and keeping only the main points. Even a paraphrase must be referenced in academic work, or it may count as plagiarism."
+          "usage": "Paraphrase means keeping the meaning but changing the words and structure; 'summarize' means making a text much shorter and keeping only the main points. Even a paraphrase must be referenced in academic work, or it may count as plagiarism.",
+          "levelSource": "estimate"
         },
         {
           "word": "plagiarism",
@@ -3652,7 +3734,8 @@
               "word": "plagiarist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "impart",
@@ -3696,7 +3779,8 @@
               ]
             }
           ],
-          "usage": "Impart is formal and is used mainly with knowledge, information, skills or wisdom; 'pass on' and 'share' are everyday equivalents. It can also mean giving a quality, such as a flavour or colour, to something."
+          "usage": "Impart is formal and is used mainly with knowledge, information, skills or wisdom; 'pass on' and 'share' are everyday equivalents. It can also mean giving a quality, such as a flavour or colour, to something.",
+          "levelSource": "estimate"
         },
         {
           "word": "foreground",
@@ -3739,7 +3823,8 @@
               "pos": "verb"
             }
           ],
-          "usage": "Foreground is the opposite of 'background' in pictures and views. In academic writing, the verb 'foreground' (to give something special attention) is common in the humanities and social sciences. 'Forefront' is used for positions of leadership: at the forefront of research."
+          "usage": "Foreground is the opposite of 'background' in pictures and views. In academic writing, the verb 'foreground' (to give something special attention) is common in the humanities and social sciences. 'Forefront' is used for positions of leadership: at the forefront of research.",
+          "levelSource": "estimate"
         },
         {
           "word": "aforementioned",
@@ -3781,7 +3866,8 @@
               "word": "mention",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3830,7 +3916,8 @@
               "word": "provisionally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dire",
@@ -3865,7 +3952,8 @@
             "Ignoring the problem could have dire consequences for future generations."
           ],
           "senses": [],
-          "usage": "Dire is used for serious situations, warnings and needs, and it is common in fixed phrases such as 'dire consequences', 'in dire need' and 'in dire straits'. It is stronger than 'bad' and more formal than 'terrible'. It is not normally used to describe people."
+          "usage": "Dire is used for serious situations, warnings and needs, and it is common in fixed phrases such as 'dire consequences', 'in dire need' and 'in dire straits'. It is stronger than 'bad' and more formal than 'terrible'. It is not normally used to describe people.",
+          "levelSource": "estimate"
         },
         {
           "word": "unconditional",
@@ -3910,7 +3998,8 @@
               "word": "condition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "slender",
@@ -3945,7 +4034,8 @@
             "The theory rests on rather slender evidence."
           ],
           "senses": [],
-          "usage": "Slender describes things that are thin and graceful (stems, legs, towers) and, in formal writing, amounts that are small (a slender majority, slender resources). 'Slim' is the usual word for people; 'thin' can sound negative."
+          "usage": "Slender describes things that are thin and graceful (stems, legs, towers) and, in formal writing, amounts that are small (a slender majority, slender resources). 'Slim' is the usual word for people; 'thin' can sound negative.",
+          "levelSource": "estimate"
         },
         {
           "word": "stricken",
@@ -3968,7 +4058,7 @@
             "uk": "/ˈstrɪkən/",
             "us": "/ˈstrɪkən/"
           },
-          "level": "C2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "stricken with/by something",
@@ -3990,7 +4080,8 @@
               "word": "strike",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "sham",
@@ -4033,7 +4124,8 @@
               "pos": "adjective"
             }
           ],
-          "usage": "Sham is strongly negative and is used to accuse something of being fake, especially elections, trials, reforms and marriages. It can also be an adjective before a noun (a sham election). 'Pretence' is more neutral; 'fraud' suggests a crime."
+          "usage": "Sham is strongly negative and is used to accuse something of being fake, especially elections, trials, reforms and marriages. It can also be an adjective before a noun (a sham election). 'Pretence' is more neutral; 'fraud' suggests a crime.",
+          "levelSource": "estimate"
         },
         {
           "word": "elusive",
@@ -4056,7 +4148,7 @@
             "uk": "/iˈluːsɪv/",
             "us": "/iˈluːsɪv/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "remain/prove elusive",
@@ -4074,7 +4166,8 @@
               "word": "elude",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "ingenious",
@@ -4115,7 +4208,8 @@
               "word": "ingenuity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "abrasive",
@@ -4163,7 +4257,8 @@
               "word": "abrasion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "incessant",
@@ -4204,7 +4299,8 @@
               "word": "incessantly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "favourable",
@@ -4227,7 +4323,7 @@
             "uk": "/ˈfeɪvərəbl/",
             "us": "/ˈfeɪvərəbl/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "favourable for/to something",
@@ -4253,7 +4349,8 @@
               "word": "favourably",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "insightful",
@@ -4294,7 +4391,8 @@
               "word": "insight",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -4349,7 +4447,8 @@
               ]
             }
           ],
-          "usage": "Avert is formal and is used with serious events such as crises, disasters, wars and strikes. 'Prevent' is more general. In the phrase 'avert your eyes/gaze', it means to look away."
+          "usage": "Avert is formal and is used with serious events such as crises, disasters, wars and strikes. 'Prevent' is more general. In the phrase 'avert your eyes/gaze', it means to look away.",
+          "levelSource": "estimate"
         },
         {
           "word": "ripple",
@@ -4396,7 +4495,8 @@
               "pos": "verb"
             }
           ],
-          "usage": "Ripple literally means a small wave on water, but in academic and news writing the phrase 'ripple effect' is extremely common for a chain of indirect consequences. 'A ripple of' can also describe a sound or feeling spreading through a group."
+          "usage": "Ripple literally means a small wave on water, but in academic and news writing the phrase 'ripple effect' is extremely common for a chain of indirect consequences. 'A ripple of' can also describe a sound or feeling spreading through a group.",
+          "levelSource": "estimate"
         },
         {
           "word": "flux",
@@ -4439,7 +4539,8 @@
               "label": "technical"
             }
           ],
-          "usage": "Flux is almost always used in the phrase 'in (a state of) flux' to describe situations that are changing and uncertain. It is more formal than 'change'. In physics it means the rate of flow of energy or particles."
+          "usage": "Flux is almost always used in the phrase 'in (a state of) flux' to describe situations that are changing and uncertain. It is more formal than 'change'. In physics it means the rate of flow of energy or particles.",
+          "levelSource": "estimate"
         },
         {
           "word": "ascent",
@@ -4487,7 +4588,8 @@
               "word": "ascend",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "reshape",
@@ -4529,7 +4631,8 @@
               "word": "shape",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "counteract",
@@ -4565,7 +4668,8 @@
             "The government introduced subsidies to counteract rising food prices."
           ],
           "senses": [],
-          "usage": "Counteract means acting against an effect to reduce it, often in medicine, science and policy. 'Offset' suggests balancing one thing against another (offset carbon emissions); 'neutralize' means removing the effect completely."
+          "usage": "Counteract means acting against an effect to reduce it, often in medicine, science and policy. 'Offset' suggests balancing one thing against another (offset carbon emissions); 'neutralize' means removing the effect completely.",
+          "levelSource": "estimate"
         },
         {
           "word": "cessation",
@@ -4588,7 +4692,7 @@
             "uk": "/seˈseɪʃn/",
             "us": "/seˈseɪʃn/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [
             {
@@ -4611,7 +4715,8 @@
               "word": "ceaseless",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "taint",
@@ -4659,7 +4764,8 @@
               "pos": "noun"
             }
           ],
-          "usage": "Taint is used both for contamination (tainted food, water, blood) and for damage to reputation (tainted by scandal). 'Tarnish' is used for reputations or metal surfaces, while 'contaminate' is the scientific word for making something impure."
+          "usage": "Taint is used both for contamination (tainted food, water, blood) and for damage to reputation (tainted by scandal). 'Tarnish' is used for reputations or metal surfaces, while 'contaminate' is the scientific word for making something impure.",
+          "levelSource": "estimate"
         },
         {
           "word": "churn",
@@ -4682,7 +4788,7 @@
             "uk": "/tʃɜːn/",
             "us": "/tʃɜːrn/"
           },
-          "level": "C2",
+          "level": "C1",
           "forms": "churns, churning, churned",
           "patterns": [
             {
@@ -4715,7 +4821,8 @@
               "label": "business"
             }
           ],
-          "usage": "Churn literally describes violent movement of liquid, but in journalism it is very common in 'churn out', which is slightly negative and suggests mass production with little care for quality. In business, 'churn' is the rate of losing customers. If your stomach churns, you feel nervous or sick."
+          "usage": "Churn literally describes violent movement of liquid, but in journalism it is very common in 'churn out', which is slightly negative and suggests mass production with little care for quality. In business, 'churn' is the rate of losing customers. If your stomach churns, you feel nervous or sick.",
+          "levelSource": "Octanove"
         },
         {
           "word": "overrun",
@@ -4769,7 +4876,8 @@
               "pos": "noun"
             }
           ],
-          "usage": "Overrun has two common uses: being taken over by large numbers (of pests, tourists, troops), usually in the passive, and going beyond a planned budget or time. The noun is common in 'cost overrun'. The past tense is 'overran' and the past participle is 'overrun'."
+          "usage": "Overrun has two common uses: being taken over by large numbers (of pests, tourists, troops), usually in the passive, and going beyond a planned budget or time. The noun is common in 'cost overrun'. The past tense is 'overran' and the past participle is 'overrun'.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4800,7 +4908,7 @@
             "uk": "/tæk/",
             "us": "/tæk/"
           },
-          "level": "C2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "take/try a different tack",
@@ -4826,7 +4934,8 @@
               "pos": "verb"
             }
           ],
-          "usage": "Tack meaning 'approach' is common in journalism in fixed phrases such as 'change tack' and 'take a different tack'; it comes from sailing, where boats change direction to use the wind. 'Approach' is the neutral academic equivalent. It is 'tack', not 'tact'."
+          "usage": "Tack meaning 'approach' is common in journalism in fixed phrases such as 'change tack' and 'take a different tack'; it comes from sailing, where boats change direction to use the wind. 'Approach' is the neutral academic equivalent. It is 'tack', not 'tact'.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "fore",
@@ -4879,7 +4988,8 @@
               "word": "forefront",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "shortcoming",
@@ -4914,7 +5024,8 @@
             "Every research method has its shortcomings, so scientists often combine several."
           ],
           "senses": [],
-          "usage": "Shortcoming is usually plural and is common in evaluation and report writing ('despite its shortcomings', 'address the shortcomings'). 'Flaw' suggests a specific defect, while 'weakness' is the most general word."
+          "usage": "Shortcoming is usually plural and is common in evaluation and report writing ('despite its shortcomings', 'address the shortcomings'). 'Flaw' suggests a specific defect, while 'weakness' is the most general word.",
+          "levelSource": "estimate"
         },
         {
           "word": "lieu",
@@ -4950,7 +5061,8 @@
             "In lieu of flowers, the family asked mourners to donate to a cancer charity."
           ],
           "senses": [],
-          "usage": "Lieu is used only in the formal phrase 'in lieu (of)', meaning 'instead (of)', mainly in legal, business and official English. In ordinary writing, 'instead of' is more natural. It is pronounced /luː/, like 'loo'."
+          "usage": "Lieu is used only in the formal phrase 'in lieu (of)', meaning 'instead (of)', mainly in legal, business and official English. In ordinary writing, 'instead of' is more natural. It is pronounced /luː/, like 'loo'.",
+          "levelSource": "estimate"
         },
         {
           "word": "rebuke",
@@ -4995,7 +5107,8 @@
               "pos": "noun"
             }
           ],
-          "usage": "Rebuke is formal and is often used in news reports about officials criticizing each other (publicly rebuked, a sharp rebuke). 'Reprimand' is more official, often from an employer; 'scold' is used for children and sounds old-fashioned."
+          "usage": "Rebuke is formal and is often used in news reports about officials criticizing each other (publicly rebuked, a sharp rebuke). 'Reprimand' is more official, often from an employer; 'scold' is used for children and sounds old-fashioned.",
+          "levelSource": "Octanove"
         },
         {
           "word": "downplay",
@@ -5031,7 +5144,8 @@
             "The coach downplayed his team's chances before the final."
           ],
           "senses": [],
-          "usage": "Downplay is common in news and argument for deliberately making something seem less serious; it often suggests the speaker has a reason to hide the truth. 'Play down' means the same as a phrasal verb. The opposite is 'overstate' or 'exaggerate'."
+          "usage": "Downplay is common in news and argument for deliberately making something seem less serious; it often suggests the speaker has a reason to hide the truth. 'Play down' means the same as a phrasal verb. The opposite is 'overstate' or 'exaggerate'.",
+          "levelSource": "estimate"
         },
         {
           "word": "overstate",
@@ -5077,7 +5191,8 @@
               "word": "overstatement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "deride",
@@ -5124,7 +5239,8 @@
               "word": "derisive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "concoct",
@@ -5173,7 +5289,8 @@
               "word": "concoction",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "firsthand",
@@ -5212,7 +5329,8 @@
             "Journalists who witnessed the events firsthand described scenes of chaos."
           ],
           "senses": [],
-          "usage": "Firsthand (also written 'first-hand') can be an adjective (firsthand experience) or an adverb (see it firsthand). It is the opposite of 'secondhand' information. In research, a 'firsthand account' is a primary source."
+          "usage": "Firsthand (also written 'first-hand') can be an adjective (firsthand experience) or an adverb (see it firsthand). It is the opposite of 'secondhand' information. In research, a 'firsthand account' is a primary source.",
+          "levelSource": "estimate"
         },
         {
           "word": "misguide",
@@ -5258,7 +5376,8 @@
               "word": "misguided",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "peddle",
@@ -5307,7 +5426,8 @@
               "word": "peddler",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "revisit",
@@ -5350,7 +5470,8 @@
               ]
             }
           ],
-          "usage": "In academic writing revisit usually means looking at an idea, policy or theory again, often to update it; 'reconsider' more strongly suggests a possible change of decision. Revisit can also simply mean visiting a place again."
+          "usage": "In academic writing revisit usually means looking at an idea, policy or theory again, often to update it; 'reconsider' more strongly suggests a possible change of decision. Revisit can also simply mean visiting a place again.",
+          "levelSource": "estimate"
         },
         {
           "word": "grapple",
@@ -5393,7 +5514,8 @@
               ]
             }
           ],
-          "usage": "Grapple is almost always followed by 'with' and suggests a long, difficult effort to deal with a problem. 'Struggle with' is more general; 'wrestle with' is very similar and is also used for difficult decisions."
+          "usage": "Grapple is almost always followed by 'with' and suggests a long, difficult effort to deal with a problem. 'Struggle with' is more general; 'wrestle with' is very similar and is also used for difficult decisions.",
+          "levelSource": "estimate"
         }
       ]
     }

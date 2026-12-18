@@ -27,7 +27,7 @@
             "uk": "/klaɪm/",
             "us": "/klaɪm/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "climbs, climbing, climbed",
           "patterns": [
             {
@@ -80,7 +80,8 @@
               "word": "climber",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "drop",
@@ -103,7 +104,7 @@
             "uk": "/drɒp/",
             "us": "/drɑːp/"
           },
-          "level": "B1",
+          "level": "A1",
           "forms": "drops, dropping, dropped",
           "patterns": [
             {
@@ -159,7 +160,8 @@
               "word": "drop",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "upward trend",
@@ -182,7 +184,7 @@
             "uk": "/ˌʌpwəd ˈtrend/",
             "us": "/ˌʌpwərd ˈtrend/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "an upward trend in something",
@@ -208,7 +210,8 @@
               "word": "trend",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "reach a high of",
@@ -230,7 +233,7 @@
             "uk": "/ˌriːtʃ ə ˈhaɪ əv/",
             "us": "/ˌriːtʃ ə ˈhaɪ əv/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "reaches / reaching / reached a high of",
           "patterns": [
             {
@@ -253,7 +256,8 @@
               "word": "high",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "remain stable",
@@ -311,7 +315,8 @@
               "word": "stabilise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "recover",
@@ -334,7 +339,7 @@
             "uk": "/rɪˈkʌvə(r)/",
             "us": "/rɪˈkʌvər/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "recovers, recovering, recovered",
           "patterns": [
             {
@@ -377,7 +382,8 @@
               "word": "recovery",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "fall back",
@@ -400,7 +406,7 @@
             "uk": "/ˌfɔːl ˈbæk/",
             "us": "/ˌfɔːl ˈbæk/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "falls back, falling back, fell back, fallen back",
           "patterns": [
             {
@@ -437,7 +443,8 @@
               "word": "fallback",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "hover around",
@@ -460,7 +467,7 @@
             "uk": "/ˌhɒvər əˈraʊnd/",
             "us": "/ˌhʌvər əˈraʊnd/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "hovers, hovering, hovered around",
           "patterns": [
             {
@@ -496,7 +503,8 @@
               "word": "hover",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "soar",
@@ -519,7 +527,7 @@
             "uk": "/sɔː(r)/",
             "us": "/sɔːr/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "soars, soaring, soared",
           "patterns": [
             {
@@ -555,7 +563,8 @@
               "word": "soaring",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "tail off",
@@ -578,7 +587,7 @@
             "uk": "/ˌteɪl ˈɒf/",
             "us": "/ˌteɪl ˈɔːf/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "tails off, tailing off, tailed off",
           "patterns": [
             {
@@ -608,7 +617,8 @@
               "word": "tail",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "pick up",
@@ -631,7 +641,7 @@
             "uk": "/ˌpɪk ˈʌp/",
             "us": "/ˌpɪk ˈʌp/"
           },
-          "level": "B2",
+          "level": "A1",
           "forms": "picks up, picking up, picked up",
           "patterns": [
             {
@@ -680,7 +690,8 @@
               "word": "pickup",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "downturn",
@@ -725,7 +736,8 @@
               "word": "upturn",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "trough",
@@ -777,7 +789,8 @@
               ]
             }
           ],
-          "usage": "Trough is the opposite of peak and is often used in the pair peaks and troughs. Note the pronunciation /trɒf/, which rhymes with off. Nadir is a more formal word for the lowest point."
+          "usage": "Trough is the opposite of peak and is often used in the pair peaks and troughs. Note the pronunciation /trɒf/, which rhymes with off. Nadir is a more formal word for the lowest point.",
+          "levelSource": "estimate"
         },
         {
           "word": "nosedive",
@@ -831,7 +844,8 @@
               ]
             }
           ],
-          "usage": "Nosedive is a vivid, rather journalistic word for a sudden steep fall; plunge and plummet are close in meaning and slightly more neutral in formal writing. Use it only for dramatic falls, not small ones. It is also written nose-dive."
+          "usage": "Nosedive is a vivid, rather journalistic word for a sudden steep fall; plunge and plummet are close in meaning and slightly more neutral in formal writing. Use it only for dramatic falls, not small ones. It is also written nose-dive.",
+          "levelSource": "estimate"
         },
         {
           "word": "oscillate",
@@ -892,7 +906,8 @@
               "word": "oscillation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "stagnate",
@@ -956,7 +971,8 @@
               "word": "stagnant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "resurgence",
@@ -1002,7 +1018,8 @@
               "word": "resurgent",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "buck the trend",
@@ -1042,7 +1059,8 @@
             "Only one of the five age groups bucked the trend, showing a small rise in membership."
           ],
           "senses": [],
-          "usage": "Buck the trend is an idiom meaning to go in the opposite direction from most others; it is common in journalism and fine in Task 1 for one category that behaves differently. In a very formal style, you can write ran counter to the overall trend instead."
+          "usage": "Buck the trend is an idiom meaning to go in the opposite direction from most others; it is common in journalism and fine in Task 1 for one category that behaves differently. In a very formal style, you can write ran counter to the overall trend instead.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1073,7 +1091,7 @@
             "uk": "/ˈræpɪdli/",
             "us": "/ˈræpɪdli/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "verb + rapidly (rise, grow, expand)",
@@ -1099,7 +1117,8 @@
               "word": "rapidity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "moderately",
@@ -1154,7 +1173,8 @@
               "word": "moderation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sudden",
@@ -1177,7 +1197,7 @@
             "uk": "/ˈsʌdn/",
             "us": "/ˈsʌdn/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a sudden + noun (rise, drop, change) in something",
@@ -1211,7 +1231,8 @@
               "word": "suddenness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "noticeably",
@@ -1260,7 +1281,8 @@
               "word": "notice",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "consistently",
@@ -1309,7 +1331,8 @@
               "word": "consistency",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "double",
@@ -1332,7 +1355,7 @@
             "uk": "/ˈdʌbl/",
             "us": "/ˈdʌbl/"
           },
-          "level": "B1",
+          "level": "B2",
           "forms": "doubles, doubling, doubled",
           "patterns": [
             {
@@ -1386,7 +1409,8 @@
               "word": "doubling",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "a threefold increase",
@@ -1435,7 +1459,8 @@
               "word": "triple",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "markedly",
@@ -1481,7 +1506,8 @@
               "word": "marked",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sustained",
@@ -1530,7 +1556,8 @@
               "word": "sustainable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "halve",
@@ -1587,7 +1614,8 @@
               "word": "half",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "abrupt",
@@ -1643,7 +1671,8 @@
               "word": "abruptness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pronounced",
@@ -1689,7 +1718,8 @@
               ]
             }
           ],
-          "usage": "As an adjective, pronounced means very noticeable and is common in academic writing (a pronounced effect); marked is a close synonym. Do not confuse it with the verb pronounce, which is about saying words."
+          "usage": "As an adjective, pronounced means very noticeable and is common in academic writing (a pronounced effect); marked is a close synonym. Do not confuse it with the verb pronounce, which is about saying words.",
+          "levelSource": "estimate"
         },
         {
           "word": "at a faster rate",
@@ -1711,7 +1741,7 @@
             "uk": "/ət ə ˌfɑːstə ˈreɪt/",
             "us": "/ət ə ˌfæstər ˈreɪt/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "verb + at a faster rate than something",
@@ -1733,7 +1763,8 @@
               "word": "rate",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "meteoric",
@@ -1786,7 +1817,8 @@
               "word": "meteor",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "an order of magnitude",
@@ -1832,7 +1864,8 @@
               "word": "magnitude",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "imperceptibly",
@@ -1877,7 +1910,8 @@
               "word": "perceptible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "inexorably",
@@ -1923,7 +1957,8 @@
               "word": "inexorable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "unabated",
@@ -1969,7 +2004,8 @@
               "word": "abate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fractionally",
@@ -2018,7 +2054,8 @@
               "word": "fractional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2049,7 +2086,7 @@
             "uk": "/ˈsɪmələ tə/",
             "us": "/ˈsɪmələr tə/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "be similar to something",
@@ -2075,7 +2112,8 @@
               "word": "similarly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "the second highest",
@@ -2098,7 +2136,7 @@
             "uk": "/ðə ˌsekənd ˈhaɪɪst/",
             "us": "/ðə ˌsekənd ˈhaɪɪst/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "the second highest + noun",
@@ -2114,7 +2152,8 @@
             "Healthcare received the second highest amount of public funding."
           ],
           "senses": [],
-          "usage": "Use the before second highest and never add most (not 'the second most highest'). Before a noun it is often hyphenated: the second-highest figure. The same pattern works for the second largest, the third lowest, and so on."
+          "usage": "Use the before second highest and never add most (not 'the second most highest'). Before a noun it is often hyphenated: the second-highest figure. The same pattern works for the second largest, the third lowest, and so on.",
+          "levelSource": "derived"
         },
         {
           "word": "half as many",
@@ -2137,7 +2176,7 @@
             "uk": "/ˌhɑːf əz ˈmeni/",
             "us": "/ˌhæf əz ˈmeni/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "half as many + plural noun + as something",
@@ -2153,7 +2192,8 @@
             "Half as many cars were sold in the first quarter as in the last."
           ],
           "senses": [],
-          "usage": "Use half as many with countable plural nouns (half as many students) and half as much with uncountable nouns (half as much water). The second part of the comparison is introduced by as, not than."
+          "usage": "Use half as many with countable plural nouns (half as many students) and half as much with uncountable nouns (half as much water). The second part of the comparison is introduced by as, not than.",
+          "levelSource": "derived"
         },
         {
           "word": "far more",
@@ -2176,7 +2216,7 @@
             "uk": "/ˌfɑː ˈmɔː(r)/",
             "us": "/ˌfɑːr ˈmɔːr/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "far more + noun + than",
@@ -2196,7 +2236,8 @@
             "The project took far more time and money than anyone had expected."
           ],
           "senses": [],
-          "usage": "Far is used to strengthen comparatives, like much or considerably; do not say 'very more'. With countable nouns the opposite is far fewer, and with uncountable nouns far less."
+          "usage": "Far is used to strengthen comparatives, like much or considerably; do not say 'very more'. With countable nouns the opposite is far fewer, and with uncountable nouns far less.",
+          "levelSource": "derived"
         },
         {
           "word": "the least",
@@ -2219,7 +2260,7 @@
             "uk": "/ðə ˈliːst/",
             "us": "/ðə ˈliːst/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "the least + adjective",
@@ -2253,7 +2294,8 @@
               "word": "less",
               "pos": "determiner"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "in stark contrast",
@@ -2306,7 +2348,8 @@
               "word": "contrasting",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "surpass",
@@ -2357,7 +2400,8 @@
               "word": "unsurpassed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "trail",
@@ -2380,7 +2424,7 @@
             "uk": "/treɪl/",
             "us": "/treɪl/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "trails, trailing, trailed",
           "patterns": [
             {
@@ -2428,7 +2472,8 @@
               "word": "trail",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "outstrip",
@@ -2476,7 +2521,8 @@
               ]
             }
           ],
-          "usage": "Outstrip is formal and takes a direct object, with no than (demand outstripped supply). Exceed is more neutral; outpace focuses on speed of growth rather than size."
+          "usage": "Outstrip is formal and takes a direct object, with no than (demand outstripped supply). Exceed is more neutral; outpace focuses on speed of growth rather than size.",
+          "levelSource": "estimate"
         },
         {
           "word": "comparable",
@@ -2537,7 +2583,8 @@
               "word": "comparably",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "relative to",
@@ -2560,7 +2607,7 @@
             "uk": "/ˈrelətɪv tə/",
             "us": "/ˈrelətɪv tə/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "relative to something",
@@ -2594,7 +2641,8 @@
               "word": "relative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "the former",
@@ -2617,7 +2665,7 @@
             "uk": "/ðə ˈfɔːmə(r)/",
             "us": "/ðə ˈfɔːrmər/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the former ..., the latter ...",
@@ -2652,7 +2700,8 @@
               "word": "the latter",
               "pos": "noun phrase"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "eclipse",
@@ -2707,7 +2756,8 @@
               ]
             }
           ],
-          "usage": "Eclipse means one thing becomes so much bigger or more important that the other seems small; overshadow is similar, and dwarf is used mainly for size. It is a strong, slightly literary word, so use it for big differences."
+          "usage": "Eclipse means one thing becomes so much bigger or more important that the other seems small; overshadow is similar, and dwarf is used mainly for size. It is a strong, slightly literary word, so use it for big differences.",
+          "levelSource": "estimate"
         },
         {
           "word": "outpace",
@@ -2761,7 +2811,8 @@
               "word": "pace",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pale in comparison",
@@ -2784,7 +2835,7 @@
             "uk": "/ˌpeɪl ɪn kəmˈpærɪsn/",
             "us": "/ˌpeɪl ɪn kəmˈpærɪsn/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "pales, paling, paled in comparison",
           "patterns": [
             {
@@ -2801,7 +2852,8 @@
             "Even the best results of the 1990s pale in comparison with today's figures."
           ],
           "senses": [],
-          "usage": "Pale in comparison is used when something that may be large in itself looks small next to something much larger. Both with and to are correct, and pale by comparison is a common variant. It is slightly informal; be dwarfed by is a more formal choice."
+          "usage": "Pale in comparison is used when something that may be large in itself looks small next to something much larger. Both with and to are correct, and pale by comparison is a common variant. It is slightly informal; be dwarfed by is a more formal choice.",
+          "levelSource": "derived"
         },
         {
           "word": "parity",
@@ -2841,7 +2893,8 @@
             "Gender parity in primary education has been achieved in most countries."
           ],
           "senses": [],
-          "usage": "Parity is a formal word for equality, used mainly for pay, status, numbers and currencies. Common verbs are reach, achieve and bring something into parity. In ordinary contexts, equality is the more natural word."
+          "usage": "Parity is a formal word for equality, used mainly for pay, status, numbers and currencies. Common verbs are reach, achieve and bring something into parity. In ordinary contexts, equality is the more natural word.",
+          "levelSource": "estimate"
         },
         {
           "word": "fall short of",
@@ -2864,7 +2917,7 @@
             "uk": "/ˌfɔːl ˈʃɔːt əv/",
             "us": "/ˌfɔːl ˈʃɔːrt əv/"
           },
-          "level": "C1",
+          "level": "A2",
           "forms": "falls, falling, fell, fallen short of",
           "patterns": [
             {
@@ -2894,7 +2947,8 @@
               "word": "shortfall",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "an inverse relationship",
@@ -2939,7 +2993,8 @@
               "word": "inversely",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2970,7 +3025,7 @@
             "uk": "/ˈrʌfli/",
             "us": "/ˈrʌfli/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "roughly + number / fraction",
@@ -3006,7 +3061,8 @@
               "word": "rough",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "nearly",
@@ -3029,7 +3085,7 @@
             "uk": "/ˈnɪəli/",
             "us": "/ˈnɪrli/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "nearly + number / fraction",
@@ -3069,7 +3125,8 @@
               "word": "near",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "just over",
@@ -3092,7 +3149,7 @@
             "uk": "/ˌdʒʌst ˈəʊvə(r)/",
             "us": "/ˌdʒʌst ˈoʊvər/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "just over + number / fraction",
@@ -3108,7 +3165,8 @@
             "Women made up just over 30% of the engineering workforce."
           ],
           "senses": [],
-          "usage": "Just over means slightly more than a figure; the opposite is just under. In formal writing you can also use slightly more than or a little over. Do not combine it with words like approximately, which would repeat the idea."
+          "usage": "Just over means slightly more than a figure; the opposite is just under. In formal writing you can also use slightly more than or a little over. Do not combine it with words like approximately, which would repeat the idea.",
+          "levelSource": "derived"
         },
         {
           "word": "a quarter",
@@ -3131,7 +3189,7 @@
             "uk": "/ə ˈkwɔːtə(r)/",
             "us": "/ə ˈkwɔːrtər/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "a quarter of + noun",
@@ -3172,7 +3230,8 @@
               "word": "quarterly",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "two thirds",
@@ -3195,7 +3254,7 @@
             "uk": "/ˌtuː ˈθɜːdz/",
             "us": "/ˌtuː ˈθɜːrdz/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "two thirds of + noun",
@@ -3217,7 +3276,8 @@
               "word": "third",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "the rest",
@@ -3262,7 +3322,8 @@
               "word": "remainder",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "an estimated",
@@ -3315,7 +3376,8 @@
               "word": "estimation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "a sizeable proportion",
@@ -3364,7 +3426,8 @@
               "word": "size",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "in excess of",
@@ -3387,7 +3450,7 @@
             "uk": "/ɪn ɪkˈses əv/",
             "us": "/ɪn ɪkˈses əv/"
           },
-          "level": "C1",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -3418,7 +3481,8 @@
               "word": "exceed",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "upwards of",
@@ -3441,7 +3505,7 @@
             "uk": "/ˈʌpwədz əv/",
             "us": "/ˈʌpwərdz əv/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "upwards of + number",
@@ -3459,7 +3523,8 @@
               "word": "upward",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "a combined total of",
@@ -3482,7 +3547,7 @@
             "uk": "/ə kəmˌbaɪnd ˈtəʊtl əv/",
             "us": "/ə kəmˌbaɪnd ˈtoʊtl əv/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a combined total of + figure",
@@ -3508,7 +3573,8 @@
               "word": "combination",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "split evenly between",
@@ -3530,7 +3596,7 @@
             "uk": "/ˌsplɪt ˌiːvnli bɪˈtwiːn/",
             "us": "/ˌsplɪt ˌiːvnli bɪˈtwiːn/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "splits, splitting, split evenly between",
           "patterns": [
             {
@@ -3557,7 +3623,8 @@
               "word": "even",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "per capita",
@@ -3605,7 +3672,8 @@
               ]
             }
           ],
-          "usage": "Per capita is a formal Latin phrase that is very useful when comparing countries with different populations. Per person and per head mean the same and are less formal. Note the spelling capita, not 'capital'."
+          "usage": "Per capita is a formal Latin phrase that is very useful when comparing countries with different populations. Per person and per head mean the same and are less formal. Note the spelling capita, not 'capital'.",
+          "levelSource": "estimate"
         },
         {
           "word": "disproportionately",
@@ -3655,7 +3723,8 @@
               "word": "proportion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "in the order of",
@@ -3678,7 +3747,7 @@
             "uk": "/ɪn ði ˈɔːdər əv/",
             "us": "/ɪn ði ˈɔːrdər əv/"
           },
-          "level": "C1",
+          "level": "A1",
           "register": "formal",
           "patterns": [
             {
@@ -3695,7 +3764,8 @@
             "The project will require an investment in the order of $3 billion."
           ],
           "senses": [],
-          "usage": "In the order of is used before large, round numbers to mean 'approximately'; American English usually says on the order of. Do not confuse it with in order of (in order of importance), which means arranged according to something."
+          "usage": "In the order of is used before large, round numbers to mean 'approximately'; American English usually says on the order of. Do not confuse it with in order of (in order of importance), which means arranged according to something.",
+          "levelSource": "derived"
         },
         {
           "word": "scarcely",
@@ -3718,7 +3788,7 @@
             "uk": "/ˈskeəsli/",
             "us": "/ˈskersli/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "scarcely + number / more than",
@@ -3761,7 +3831,8 @@
               "word": "scarcity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "a plurality",
@@ -3818,7 +3889,8 @@
               "word": "pluralism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "command",
@@ -3841,7 +3913,7 @@
             "uk": "/kəˈmɑːnd/",
             "us": "/kəˈmænd/"
           },
-          "level": "C1",
+          "level": "B1",
           "register": "formal",
           "forms": "commands, commanding, commanded",
           "patterns": [
@@ -3896,7 +3968,8 @@
               "word": "commander",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -3927,7 +4000,7 @@
             "uk": "/ˌɑːftə ˈðæt/",
             "us": "/ˌæftər ˈðæt/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "After that, + clause",
@@ -3943,7 +4016,8 @@
             "The mixture is left to cool, and after that it is cut into blocks."
           ],
           "senses": [],
-          "usage": "After that is a simple, clear sequencer; vary it with then, next, following this and subsequently so that a process description does not sound repetitive. It needs a comma at the start of a sentence. Avoid 'after then', which is incorrect; write after that or simply then."
+          "usage": "After that is a simple, clear sequencer; vary it with then, next, following this and subsequently so that a process description does not sound repetitive. It needs a comma at the start of a sentence. Avoid 'after then', which is incorrect; write after that or simply then.",
+          "levelSource": "derived"
         },
         {
           "word": "at this stage",
@@ -3966,7 +4040,7 @@
             "uk": "/ət ˌðɪs ˈsteɪdʒ/",
             "us": "/ət ˌðɪs ˈsteɪdʒ/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "At this stage, + clause",
@@ -3995,7 +4069,8 @@
               "word": "stage",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is stored",
@@ -4018,7 +4093,7 @@
             "uk": "/ɪz ˈstɔːd/",
             "us": "/ɪz ˈstɔːrd/"
           },
-          "level": "B1",
+          "level": "A1",
           "forms": "is / are / was / were stored",
           "patterns": [
             {
@@ -4053,7 +4128,8 @@
               "word": "store",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is cooled",
@@ -4076,7 +4152,7 @@
             "uk": "/ɪz ˈkuːld/",
             "us": "/ɪz ˈkuːld/"
           },
-          "level": "B1",
+          "level": "A1",
           "forms": "is / are / was / were cooled",
           "patterns": [
             {
@@ -4103,7 +4179,8 @@
               "word": "cooling",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is mixed with",
@@ -4126,7 +4203,7 @@
             "uk": "/ɪz ˈmɪkst wɪð/",
             "us": "/ɪz ˈmɪkst wɪð/"
           },
-          "level": "B1",
+          "level": "A2",
           "forms": "is / are / was / were mixed with",
           "patterns": [
             {
@@ -4160,7 +4237,8 @@
               "word": "mix",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is crushed",
@@ -4183,7 +4261,7 @@
             "uk": "/ɪz ˈkrʌʃt/",
             "us": "/ɪz ˈkrʌʃt/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "is / are / was / were crushed",
           "patterns": [
             {
@@ -4217,7 +4295,8 @@
               "word": "crushing",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is packaged",
@@ -4240,7 +4319,7 @@
             "uk": "/ɪz ˈpækɪdʒd/",
             "us": "/ɪz ˈpækɪdʒd/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "is / are / was / were packaged",
           "patterns": [
             {
@@ -4274,7 +4353,8 @@
               "word": "packaging",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is sorted",
@@ -4332,7 +4412,8 @@
               "word": "sorting",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "simultaneously",
@@ -4355,7 +4436,7 @@
             "uk": "/ˌsɪmlˈteɪniəsli/",
             "us": "/ˌsaɪmlˈteɪniəsli/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "verb + simultaneously",
@@ -4377,7 +4458,8 @@
               "word": "simultaneous",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "is pumped",
@@ -4400,7 +4482,7 @@
             "uk": "/ɪz ˈpʌmpt/",
             "us": "/ɪz ˈpʌmpt/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "is / are / was / were pumped",
           "patterns": [
             {
@@ -4430,7 +4512,8 @@
               "word": "pump",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is moulded into",
@@ -4453,7 +4536,7 @@
             "uk": "/ɪz ˈməʊldɪd ˈɪntə/",
             "us": "/ɪz ˈmoʊldɪd ˈɪntə/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "is / are / was / were moulded into",
           "patterns": [
             {
@@ -4483,7 +4566,8 @@
               "word": "mould",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "pass through",
@@ -4506,7 +4590,7 @@
             "uk": "/ˌpɑːs ˈθruː/",
             "us": "/ˌpæs ˈθruː/"
           },
-          "level": "B1",
+          "level": "A2",
           "forms": "passes, passing, passed through",
           "patterns": [
             {
@@ -4542,7 +4626,8 @@
               "word": "passage",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is dispatched to",
@@ -4589,7 +4674,8 @@
               "word": "dispatch",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "the resulting",
@@ -4612,7 +4698,7 @@
             "uk": "/ðə rɪˈzʌltɪŋ/",
             "us": "/ðə rɪˈzʌltɪŋ/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "the resulting + noun",
@@ -4634,7 +4720,8 @@
               "word": "result",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "thereafter",
@@ -4657,7 +4744,7 @@
             "uk": "/ˌðeərˈɑːftə(r)/",
             "us": "/ˌðerˈæftər/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -4674,7 +4761,8 @@
             "The population grew quickly until 1950 but remained stable thereafter."
           ],
           "senses": [],
-          "usage": "Thereafter is formal and is common in academic and official writing; afterwards, after that and subsequently are close alternatives. It often comes at the end of a clause or after and, and is less natural at the very start of a sentence."
+          "usage": "Thereafter is formal and is common in academic and official writing; afterwards, after that and subsequently are close alternatives. It often comes at the end of a clause or after and, and is less natural at the very start of a sentence.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "at which point",
@@ -4696,7 +4784,7 @@
             "uk": "/ət ˌwɪtʃ ˈpɔɪnt/",
             "us": "/ət ˌwɪtʃ ˈpɔɪnt/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "clause, at which point + clause",
@@ -4712,7 +4800,8 @@
             "Prices rose until 2008, at which point the market collapsed."
           ],
           "senses": [],
-          "usage": "At which point joins two clauses and refers back to the moment just described, so it must come after a comma, not at the start of a new sentence. Whereupon is similar but more formal and old-fashioned."
+          "usage": "At which point joins two clauses and refers back to the moment just described, so it must come after a comma, not at the start of a new sentence. Whereupon is similar but more formal and old-fashioned.",
+          "levelSource": "derived"
         },
         {
           "word": "closed-loop",
@@ -4760,7 +4849,8 @@
               ]
             }
           ],
-          "usage": "Closed-loop is a technical adjective used before a noun and is always hyphenated in that position. It is common in descriptions of recycling and the circular economy; circular is a less technical alternative."
+          "usage": "Closed-loop is a technical adjective used before a noun and is always hyphenated in that position. It is common in descriptions of recycling and the circular economy; circular is a less technical alternative.",
+          "levelSource": "estimate"
         },
         {
           "word": "is condensed",
@@ -4817,7 +4907,8 @@
               "word": "condense",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "is fermented",
@@ -4867,7 +4958,8 @@
               "word": "ferment",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4898,7 +4990,7 @@
             "uk": "/wəz ˈædɪd/",
             "us": "/wəz ˈædɪd/"
           },
-          "level": "B1",
+          "level": "A1",
           "forms": "was / were / has been added",
           "patterns": [
             {
@@ -4928,7 +5020,8 @@
               "word": "addition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "was widened",
@@ -4951,7 +5044,7 @@
             "uk": "/wəz ˈwaɪdnd/",
             "us": "/wəz ˈwaɪdnd/"
           },
-          "level": "B1",
+          "level": "B2",
           "forms": "was / were / has been widened",
           "patterns": [
             {
@@ -4985,7 +5078,8 @@
               "word": "width",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "was removed",
@@ -5008,7 +5102,7 @@
             "uk": "/wəz rɪˈmuːvd/",
             "us": "/wəz rɪˈmuːvd/"
           },
-          "level": "B1",
+          "level": "C1",
           "forms": "was / were / has been removed",
           "patterns": [
             {
@@ -5038,7 +5132,8 @@
               "word": "removal",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "opposite",
@@ -5061,7 +5156,7 @@
             "uk": "/ˈɒpəzɪt/",
             "us": "/ˈɑːpəzɪt/"
           },
-          "level": "B1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "opposite + noun / place",
@@ -5113,7 +5208,8 @@
               "word": "opposition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "surrounded by",
@@ -5169,7 +5265,8 @@
               "word": "surroundings",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "is situated",
@@ -5220,7 +5317,8 @@
               "word": "site",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "was planted",
@@ -5243,7 +5341,7 @@
             "uk": "/wəz ˈplɑːntɪd/",
             "us": "/wəz ˈplæntɪd/"
           },
-          "level": "B1",
+          "level": "A2",
           "forms": "was / were / has been planted",
           "patterns": [
             {
@@ -5277,7 +5375,8 @@
               "word": "plantation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "runs alongside",
@@ -5324,7 +5423,8 @@
               ]
             }
           ],
-          "usage": "Runs is used for roads, paths, rivers and railways that stretch in a line, even though nothing moves. Runs parallel to is more precise and formal; for a road that crosses an area, use runs through or crosses."
+          "usage": "Runs is used for roads, paths, rivers and railways that stretch in a line, even though nothing moves. Runs parallel to is more precise and formal; for a road that crosses an area, use runs through or crosses.",
+          "levelSource": "derived"
         },
         {
           "word": "was erected",
@@ -5347,7 +5447,7 @@
             "uk": "/wəz ɪˈrektɪd/",
             "us": "/wəz ɪˈrektɪd/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "forms": "was / were / has been erected",
           "patterns": [
@@ -5375,7 +5475,8 @@
               "word": "erect",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "was pedestrianised",
@@ -5424,7 +5525,8 @@
               "word": "pedestrianisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "was renovated",
@@ -5470,7 +5572,8 @@
               "word": "renovation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "on the outskirts of",
@@ -5504,7 +5607,8 @@
             "By 2010, a large retail park had appeared on the outskirts of the village."
           ],
           "senses": [],
-          "usage": "Outskirts is always plural, and the usual preposition is on: on the outskirts of the town. It refers to the outer edge of a town; suburbs are residential areas around a city, which can be large and well established."
+          "usage": "Outskirts is always plural, and the usual preposition is on: on the outskirts of the town. It refers to the outer edge of a town; suburbs are residential areas around a city, which can be large and well established.",
+          "levelSource": "derived"
         },
         {
           "word": "was rerouted",
@@ -5550,7 +5654,8 @@
               "word": "route",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "dotted with",
@@ -5573,7 +5678,7 @@
             "uk": "/ˈdɒtɪd wɪð/",
             "us": "/ˈdɑːtɪd wɪð/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "be dotted with something",
@@ -5595,7 +5700,8 @@
               "word": "dot",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "earmarked for",
@@ -5647,7 +5753,8 @@
               "word": "earmark",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "was razed",
@@ -5694,7 +5801,8 @@
               "word": "raze",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "was repurposed",
@@ -5740,7 +5848,8 @@
               "word": "purpose",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "skirt",
@@ -5763,7 +5872,7 @@
             "uk": "/skɜːt/",
             "us": "/skɜːrt/"
           },
-          "level": "C2",
+          "level": "A1",
           "forms": "skirts, skirting, skirted",
           "patterns": [
             {
@@ -5800,7 +5909,8 @@
               "word": "outskirts",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "traverse",
@@ -5823,7 +5933,7 @@
             "uk": "/trəˈvɜːs/",
             "us": "/trəˈvɜːrs/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "forms": "traverses, traversing, traversed",
           "patterns": [
@@ -5841,7 +5951,8 @@
             "Hikers can traverse the mountain range in about five days."
           ],
           "senses": [],
-          "usage": "Traverse is a formal word for cross; it emphasises going from one side of an area to the other. In map descriptions, cross and run through are more common, and span is used for bridges."
+          "usage": "Traverse is a formal word for cross; it emphasises going from one side of an area to the other. In map descriptions, cross and run through are more common, and span is used for bridges.",
+          "levelSource": "CEFR-J"
         }
       ]
     },
@@ -5871,7 +5982,7 @@
             "uk": "/ˌɡɪv ˌɪnfəˈmeɪʃn əˈbaʊt/",
             "us": "/ˌɡɪv ˌɪnfərˈmeɪʃn əˈbaʊt/"
           },
-          "level": "B1",
+          "level": "A1",
           "forms": "gives, giving, gave, given information about",
           "patterns": [
             {
@@ -5898,7 +6009,8 @@
               "word": "informative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "present",
@@ -5978,7 +6090,8 @@
               "word": "presentation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "over the period",
@@ -6001,7 +6114,7 @@
             "uk": "/ˌəʊvə ðə ˈpɪəriəd/",
             "us": "/ˌoʊvər ðə ˈpɪriəd/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "over the period + shown / from X to Y",
@@ -6023,7 +6136,8 @@
               "word": "periodic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "as can be seen",
@@ -6062,7 +6176,8 @@
             "As can be seen from the pie charts, rent took up the largest share of spending."
           ],
           "senses": [],
-          "usage": "Do not add it: write As can be seen from the graph, not 'As it can be seen'. Use from or in before the chart. Do not overuse it; one use in an answer is enough, and the chart shows that or according to the chart are alternatives."
+          "usage": "Do not add it: write As can be seen from the graph, not 'As it can be seen'. Use from or in before the chart. Do not overuse it; one use in an answer is enough, and the chart shows that or according to the chart are alternatives.",
+          "levelSource": "estimate"
         },
         {
           "word": "measured in",
@@ -6112,7 +6227,8 @@
               "word": "measure",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "the main features",
@@ -6157,7 +6273,8 @@
               "word": "feature",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "outline",
@@ -6180,7 +6297,7 @@
             "uk": "/ˈaʊtlaɪn/",
             "us": "/ˈaʊtlaɪn/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "outlines, outlining, outlined",
           "patterns": [
             {
@@ -6224,7 +6341,8 @@
               "word": "outline",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "chart",
@@ -6298,7 +6416,8 @@
               "word": "chart",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "indicate",
@@ -6321,7 +6440,7 @@
             "uk": "/ˈɪndɪkeɪt/",
             "us": "/ˈɪndɪkeɪt/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "indicates, indicating, indicated",
           "patterns": [
             {
@@ -6372,7 +6491,8 @@
               "word": "indicator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "it is apparent that",
@@ -6395,7 +6515,7 @@
             "uk": "/ɪt ɪz əˈpærənt ðət/",
             "us": "/ɪt ɪz əˈpærənt ðət/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "it is apparent that + clause",
@@ -6417,7 +6537,8 @@
               "word": "apparently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "throughout the period",
@@ -6440,7 +6561,7 @@
             "uk": "/θruːˌaʊt ðə ˈpɪəriəd/",
             "us": "/θruːˌaʊt ðə ˈpɪriəd/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "verb + throughout the period (shown / under review)",
@@ -6456,7 +6577,8 @@
             "The north had the lowest rainfall throughout the period under review."
           ],
           "senses": [],
-          "usage": "Throughout the period stresses that something was true at every point in the time shown, so it is ideal for a category that stays highest or lowest. For the overall change from start to finish, use over the period instead."
+          "usage": "Throughout the period stresses that something was true at every point in the time shown, so it is ideal for a category that stays highest or lowest. For the overall change from start to finish, use over the period instead.",
+          "levelSource": "derived"
         },
         {
           "word": "in the case of",
@@ -6479,7 +6601,7 @@
             "uk": "/ɪn ðə ˈkeɪs əv/",
             "us": "/ɪn ðə ˈkeɪs əv/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "In the case of + noun, + clause",
@@ -6495,7 +6617,8 @@
             "The rules are stricter in the case of young drivers."
           ],
           "senses": [],
-          "usage": "In the case of focuses on one category or example, which helps organise a Task 1 body paragraph. Do not confuse it with in case of, which means 'if something happens' (in case of fire)."
+          "usage": "In the case of focuses on one category or example, which helps organise a Task 1 body paragraph. Do not confuse it with in case of, which means 'if something happens' (in case of fire).",
+          "levelSource": "derived"
         },
         {
           "word": "stand out",
@@ -6518,7 +6641,7 @@
             "uk": "/ˌstænd ˈaʊt/",
             "us": "/ˌstænd ˈaʊt/"
           },
-          "level": "B2",
+          "level": "A1",
           "forms": "stands, standing, stood, stood out",
           "patterns": [
             {
@@ -6556,7 +6679,8 @@
               "word": "standout",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "it is noteworthy that",
@@ -6601,7 +6725,8 @@
               "word": "note",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "characterised by",
@@ -6624,7 +6749,7 @@
             "uk": "/ˈkærəktəraɪzd baɪ/",
             "us": "/ˈkærəktəraɪzd baɪ/"
           },
-          "level": "C1",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -6651,7 +6776,8 @@
               "word": "characterise",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "in aggregate",
@@ -6701,7 +6827,8 @@
               "word": "aggregate",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     }

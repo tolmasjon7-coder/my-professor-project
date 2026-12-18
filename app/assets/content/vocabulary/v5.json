@@ -26,7 +26,7 @@
             "uk": "/spekˈteɪtə(r)/",
             "us": "/ˈspekteɪtər/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a spectator at something",
@@ -48,7 +48,8 @@
               "word": "spectate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "recreational",
@@ -99,7 +100,8 @@
               "word": "recreation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "participation",
@@ -147,7 +149,8 @@
               "word": "participant",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "amateur",
@@ -169,7 +172,7 @@
             "uk": "/ˈæmətə(r)/",
             "us": "/ˈæmətər/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "amateur + noun",
@@ -209,7 +212,8 @@
               "word": "amateurism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "sponsorship",
@@ -260,7 +264,8 @@
               "word": "sponsor",
               "pos": "noun, verb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "pastime",
@@ -295,7 +300,8 @@
           ],
           "senses": [],
           "usage": "Pastime is slightly more formal than hobby and is often used for activities shared by many people (a national pastime). A hobby is usually more personal and organised, such as collecting or painting. Note the spelling: one s, one t.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "competitive",
@@ -316,7 +322,7 @@
             "uk": "/kəmˈpetətɪv/",
             "us": "/kəmˈpetətɪv/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "competitive + noun",
@@ -364,7 +370,8 @@
               "word": "competitiveness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "stamina",
@@ -403,7 +410,8 @@
           ],
           "senses": [],
           "usage": "Stamina is uncountable (build stamina, not a stamina). Endurance is very close and slightly more formal; stamina is used for both physical and mental effort, while strength refers to power rather than the ability to keep going.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "grassroots",
@@ -456,7 +464,8 @@
             }
           ],
           "usage": "Grassroots (sometimes written grass-roots) is usually used before a noun as an adjective. Use it to contrast ordinary local people or amateur clubs with leaders, elites or professional organisations; local is simpler but does not carry this contrast.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "elite",
@@ -478,7 +487,7 @@
             "uk": "/eɪˈliːt/",
             "us": "/eɪˈliːt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "elite + noun",
@@ -518,7 +527,8 @@
               "word": "elitism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "performance-enhancing drugs",
@@ -540,7 +550,7 @@
             "uk": "/pəˌfɔːməns ɪnˈhɑːnsɪŋ ˈdrʌɡz/",
             "us": "/pərˌfɔːrməns ɪnˈhænsɪŋ ˈdrʌɡz/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "take/use performance-enhancing drugs",
@@ -557,7 +567,8 @@
           ],
           "senses": [],
           "usage": "This is the standard neutral phrase in news and academic writing; doping refers to the practice of using such drugs, not to the drugs themselves (a doping scandal). Steroids are only one type of performance-enhancing drug.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "commercialisation",
@@ -613,7 +624,8 @@
               "word": "commercialised",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "sportsmanship",
@@ -635,7 +647,7 @@
             "uk": "/ˈspɔːtsmənʃɪp/",
             "us": "/ˈspɔːrtsmənʃɪp/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a display/act of sportsmanship",
@@ -657,7 +669,8 @@
               "word": "unsportsmanlike",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "hone",
@@ -679,7 +692,7 @@
             "uk": "/həʊn/",
             "us": "/hoʊn/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "hones, honing, honed",
           "patterns": [
             {
@@ -705,7 +718,8 @@
             }
           ],
           "usage": "Hone is used with skills, abilities and techniques that already exist and are being made better; do not use it for learning something new (you acquire or develop a skill, then hone it). Refine is close but also used for products and ideas.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "camaraderie",
@@ -745,7 +759,8 @@
               "word": "comrade",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "national prestige",
@@ -767,7 +782,7 @@
             "uk": "/ˌnæʃnəl preˈstiːʒ/",
             "us": "/ˌnæʃnəl preˈstiːʒ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "for (reasons of) national prestige",
@@ -785,7 +800,8 @@
               "word": "prestigious",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "escapism",
@@ -829,7 +845,8 @@
               "word": "escape",
               "pos": "verb, noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "a level playing field",
@@ -851,7 +868,7 @@
             "uk": "/ə ˌlevl ˈpleɪɪŋ fiːld/",
             "us": "/ə ˌlevl ˈpleɪɪŋ fiːld/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a level playing field for somebody",
@@ -868,7 +885,8 @@
           ],
           "senses": [],
           "usage": "This idiom comes from sport but is used much more widely in essays on business, education and trade. It describes fair conditions, not equal results; use equal opportunity for a more formal alternative.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "vicarious",
@@ -920,7 +938,8 @@
               "word": "vicariously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "lionise",
@@ -961,7 +980,8 @@
           ],
           "senses": [],
           "usage": "Lionise is formal and usually used in the passive (be lionised). It often suggests that the praise is excessive; idolise focuses on the admiration of fans, and glorify is used for actions and ideas as well as people.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "cathartic",
@@ -1006,7 +1026,8 @@
               "word": "catharsis",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1035,7 +1056,7 @@
             "uk": "/ˈbɜːθ reɪt/",
             "us": "/ˈbɜːrθ reɪt/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a birth rate of + number (per 1,000 people)",
@@ -1048,7 +1069,8 @@
           ],
           "senses": [],
           "usage": "Birth rate (or crude birth rate) counts births per 1,000 people in a year; fertility rate is the average number of children born to each woman, so the two figures are not the same. Use rise/fall/decline with birth rate rather than increase/decrease in numbers of babies.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "elderly",
@@ -1070,7 +1092,7 @@
             "uk": "/ˈeldəli/",
             "us": "/ˈeldərli/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "elderly + noun (people, relatives, patients)",
@@ -1095,7 +1117,8 @@
             }
           ],
           "usage": "Elderly is more polite than old when describing people. Many writers now prefer older people or older adults, because the elderly can sound as if all old people are the same; senior is common in American English (senior citizens).",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "pension",
@@ -1151,7 +1174,8 @@
               "word": "pensionable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "retirement age",
@@ -1194,7 +1218,8 @@
               "word": "retiree",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "overpopulation",
@@ -1234,7 +1259,8 @@
               "word": "overpopulated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "migration",
@@ -1296,7 +1322,8 @@
               "word": "migratory",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "demographic",
@@ -1358,7 +1385,8 @@
               "word": "demographically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "ageing population",
@@ -1380,7 +1408,7 @@
             "uk": "/ˌeɪdʒɪŋ ˌpɒpjuˈleɪʃn/",
             "us": "/ˌeɪdʒɪŋ ˌpɑːpjuˈleɪʃn/"
           },
-          "level": "C1",
+          "level": "A2",
           "forms": "US spelling: aging population",
           "patterns": [
             {
@@ -1394,7 +1422,8 @@
           ],
           "senses": [],
           "usage": "Use the article: an ageing population or the ageing population of Europe. The phrase describes the whole population becoming older on average, not simply the number of old people; older population is a more neutral, static description.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "dependency ratio",
@@ -1434,7 +1463,8 @@
               "word": "dependant",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "longevity",
@@ -1476,7 +1506,8 @@
             }
           ],
           "usage": "Longevity is uncountable and formal. Do not confuse it with life expectancy (the average number of years people are expected to live) or lifespan (the length of a life); longevity means living, or lasting, a long time.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "family planning",
@@ -1498,7 +1529,7 @@
             "uk": "/ˌfæməli ˈplænɪŋ/",
             "us": "/ˌfæməli ˈplænɪŋ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "access to family planning",
@@ -1511,7 +1542,8 @@
           ],
           "senses": [],
           "usage": "Family planning is the neutral, official term used by health organisations. Contraception and birth control refer to the methods themselves, while family planning also includes advice and decisions about the timing and number of children.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "demographic time bomb",
@@ -1532,7 +1564,7 @@
             "uk": "/ˌdeməˌɡræfɪk ˈtaɪm bɒm/",
             "us": "/ˌdeməˌɡræfɪk ˈtaɪm bɑːm/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "face/defuse a demographic time bomb",
@@ -1545,7 +1577,8 @@
           ],
           "senses": [],
           "usage": "This is a dramatic metaphor common in journalism; in a balanced essay, use it once and support it with data. Occasionally it is also used for the opposite problem, a very large young population without enough jobs, so make the context clear.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "replacement level",
@@ -1566,7 +1599,7 @@
             "uk": "/rɪˈpleɪsmənt ˌlevl/",
             "us": "/rɪˈpleɪsmənt ˌlevl/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "technical",
           "patterns": [
             {
@@ -1580,7 +1613,8 @@
           ],
           "senses": [],
           "usage": "Replacement level is a technical term in demography, usually expressed as a total fertility rate of about 2.1. Use it with below or above; do not confuse it with the birth rate, which is measured per 1,000 people.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "intergenerational",
@@ -1625,7 +1659,8 @@
               "word": "generational",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fiscally unsustainable",
@@ -1647,7 +1682,7 @@
             "uk": "/ˌfɪskəli ˌʌnsəˈsteɪnəbl/",
             "us": "/ˌfɪskəli ˌʌnsəˈsteɪnəbl/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [
             {
@@ -1670,7 +1705,8 @@
               "word": "sustainability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "infirm",
@@ -1715,7 +1751,8 @@
               "word": "infirmity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "depopulation",
@@ -1759,7 +1796,8 @@
               "word": "depopulated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "multigenerational household",
@@ -1794,7 +1832,8 @@
           ],
           "senses": [],
           "usage": "This is a neutral, formal term used in sociology and census data. An extended family is the wider group of relatives, who may not live together; a multigenerational household specifically means several generations living under one roof. Contrast it with a nuclear family.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "tax base",
@@ -1816,7 +1855,7 @@
             "uk": "/ˈtæks beɪs/",
             "us": "/ˈtæks beɪs/"
           },
-          "level": "C2",
+          "level": "B1",
           "register": "technical",
           "patterns": [
             {
@@ -1830,7 +1869,8 @@
           ],
           "senses": [],
           "usage": "Tax base is an economics term for everything that can be taxed in a country or area. It is different from tax revenue, which is the money actually collected, and from the tax rate, which is the percentage charged.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         }
       ]
     },
@@ -1860,7 +1900,7 @@
             "uk": "/ˈsætəlaɪt/",
             "us": "/ˈsætəlaɪt/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "by/via satellite",
@@ -1890,7 +1930,8 @@
             }
           ],
           "usage": "In everyday and IELTS use, satellite usually means an artificial one; say natural satellite or moon for objects like the Moon. A spacecraft is any vehicle that travels in space, so it is broader than satellite.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "orbit",
@@ -1912,7 +1953,7 @@
             "uk": "/ˈɔːbɪt/",
             "us": "/ˈɔːrbɪt/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "in orbit (around something)",
@@ -1948,7 +1989,8 @@
               "word": "orbital",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "astronaut",
@@ -1970,7 +2012,7 @@
             "uk": "/ˈæstrənɔːt/",
             "us": "/ˈæstrənɔːt/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "an astronaut on/aboard something",
@@ -1988,7 +2030,8 @@
               "word": "astronautics",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "launch",
@@ -2010,7 +2053,7 @@
             "uk": "/lɔːntʃ/",
             "us": "/lɔːntʃ/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "launches, launching, launched",
           "patterns": [
             {
@@ -2061,7 +2104,8 @@
               "word": "launcher",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "mission",
@@ -2083,7 +2127,7 @@
             "uk": "/ˈmɪʃn/",
             "us": "/ˈmɪʃn/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a mission to somewhere",
@@ -2121,7 +2165,8 @@
               "word": "missionary",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "colonise",
@@ -2185,7 +2230,8 @@
               "word": "colonial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "outer space",
@@ -2207,7 +2253,7 @@
             "uk": "/ˌaʊtə ˈspeɪs/",
             "us": "/ˌaʊtər ˈspeɪs/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "in/into outer space",
@@ -2220,7 +2266,8 @@
           ],
           "senses": [],
           "usage": "Outer space is used without an article (in outer space, not in the outer space). It is slightly more emphatic than space, which can also mean an empty area or room, so outer space avoids ambiguity.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "spin-off",
@@ -2242,7 +2289,7 @@
             "uk": "/ˈspɪn ɒf/",
             "us": "/ˈspɪn ɔːf/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "plural: spin-offs",
           "patterns": [
             {
@@ -2274,7 +2321,8 @@
               "word": "spin off",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "probe",
@@ -2296,7 +2344,7 @@
             "uk": "/prəʊb/",
             "us": "/proʊb/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a probe to somewhere",
@@ -2330,7 +2378,8 @@
             }
           ],
           "usage": "In space contexts, a probe carries no crew and usually does not return to Earth. As a verb, probe means to investigate deeply and is more formal than look into; the noun 'a probe into' is common in newspaper headlines.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "space debris",
@@ -2352,7 +2401,7 @@
             "uk": "/ˈspeɪs ˌdebriː/",
             "us": "/ˈspeɪs dəˌbriː/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a piece/fragment of space debris",
@@ -2365,7 +2414,8 @@
           ],
           "senses": [],
           "usage": "Space debris is uncountable (much space debris, a piece of space debris). Space junk is the informal equivalent, and orbital debris is the more technical term used by space agencies.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "extraterrestrial",
@@ -2414,7 +2464,8 @@
               "word": "terrestrial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "habitable",
@@ -2462,7 +2513,8 @@
               "word": "habitation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "commercial spaceflight",
@@ -2497,7 +2549,8 @@
           ],
           "senses": [],
           "usage": "Commercial spaceflight covers all profit-making activity, including launching satellites and carrying cargo; space tourism refers only to paying passengers travelling for pleasure. Spaceflight is usually written as one word.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "venture",
@@ -2519,7 +2572,7 @@
             "uk": "/ˈventʃə(r)/",
             "us": "/ˈventʃər/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "ventures, venturing, ventured",
           "patterns": [
             {
@@ -2568,7 +2621,8 @@
               "word": "venture capital",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "cosmos",
@@ -2611,7 +2665,8 @@
               "word": "cosmology",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "frontier",
@@ -2633,7 +2688,7 @@
             "uk": "/ˈfrʌntɪə(r)/",
             "us": "/frʌnˈtɪr/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the frontiers of something",
@@ -2664,7 +2719,8 @@
             }
           ],
           "usage": "In its figurative meaning, frontier is usually plural (the frontiers of science) or used in the fixed phrases a new frontier and the final frontier. For political borders, border is more common in everyday English; frontier is more formal or historical.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "astronomical",
@@ -2719,7 +2775,8 @@
               "word": "astronomically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "militarisation",
@@ -2764,7 +2821,8 @@
               "word": "military",
               "pos": "adjective, noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "opportunity cost",
@@ -2786,7 +2844,7 @@
             "uk": "/ˌɒpəˈtjuːnəti kɒst/",
             "us": "/ˌɑːpərˈtuːnəti kɔːst/"
           },
-          "level": "C2",
+          "level": "A2",
           "register": "technical",
           "patterns": [
             {
@@ -2800,7 +2858,8 @@
           ],
           "senses": [],
           "usage": "Opportunity cost is a key economics term: the value of the best alternative you give up. A trade-off is a balance between two things you cannot both have, and is less technical; do not use opportunity cost simply to mean the price of something.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "uncharted",
@@ -2847,7 +2906,8 @@
               "word": "chart",
               "pos": "noun, verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2877,7 +2937,7 @@
             "uk": "/ˈkɒnsɪkwəntli/",
             "us": "/ˈkɑːnsəkwentli/"
           },
-          "level": "B2",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -2904,7 +2964,8 @@
               "word": "consequent",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "nevertheless",
@@ -2926,7 +2987,7 @@
             "uk": "/ˌnevəðəˈles/",
             "us": "/ˌnevərðəˈles/"
           },
-          "level": "B2",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -2944,7 +3005,8 @@
           ],
           "senses": [],
           "usage": "Nevertheless introduces a contrast after a full stop or semicolon, or appears in the middle of a clause; it cannot join two clauses like but or although. Nonetheless has the same meaning; however is more general and more frequent.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "furthermore",
@@ -2966,7 +3028,7 @@
             "uk": "/ˌfɜːðəˈmɔː(r)/",
             "us": "/ˈfɜːrðərmɔːr/"
           },
-          "level": "B2",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -2980,7 +3042,8 @@
           ],
           "senses": [],
           "usage": "Use furthermore to add a point that is at least as important as the previous one, and that supports the same side of the argument; for a contrast use however instead. Moreover is very similar; avoid starting every paragraph with these words, as examiners may see it as mechanical.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "whereas",
@@ -3027,7 +3090,8 @@
             }
           ],
           "usage": "Whereas is a conjunction that joins two clauses in one sentence, so do not use it alone at the start of a sentence that has only one clause. It is ideal for Task 1 comparisons; while is a slightly less formal alternative, and on the other hand is used between sentences, not inside one.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "in addition to",
@@ -3049,7 +3113,7 @@
             "uk": "/ɪn əˈdɪʃn tə/",
             "us": "/ɪn əˈdɪʃn tə/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "In addition to + noun/-ing, clause",
@@ -3075,7 +3139,8 @@
               "word": "additionally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "for instance",
@@ -3119,7 +3184,8 @@
               "word": "instance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "in this respect",
@@ -3141,7 +3207,7 @@
             "uk": "/ɪn ˌðɪs rɪˈspekt/",
             "us": "/ɪn ˌðɪs rɪˈspekt/"
           },
-          "level": "C1",
+          "level": "B1",
           "register": "formal",
           "patterns": [
             {
@@ -3159,7 +3225,8 @@
           ],
           "senses": [],
           "usage": "In this respect refers to one specific aspect, not to the whole previous argument, so make sure that aspect is clear. In this regard is a close, equally formal alternative; in respect of (+ noun) means 'concerning' and is used differently.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "this trend",
@@ -3181,7 +3248,7 @@
             "uk": "/ˌðɪs ˈtrend/",
             "us": "/ˌðɪs ˈtrend/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "this trend + is likely to / looks set to + verb",
@@ -3198,7 +3265,8 @@
           ],
           "senses": [],
           "usage": "Using this trend instead of repeating a whole sentence improves cohesion, a key part of the IELTS Coherence and Cohesion score. Make sure there is a clear trend in the previous sentence; for a single change, use this increase or this decline instead.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "such measures",
@@ -3220,7 +3288,7 @@
             "uk": "/ˌsʌtʃ ˈmeʒəz/",
             "us": "/ˌsʌtʃ ˈmeʒərz/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "Such measures would/could + verb",
@@ -3237,7 +3305,8 @@
           ],
           "senses": [],
           "usage": "Such is followed directly by a plural noun with no article (such measures, not the such measures); with a singular noun use such a measure. The phrase helps you avoid repeating a list of policies and sounds more formal than these things.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "conversely",
@@ -3259,7 +3328,7 @@
             "uk": "/ˈkɒnvɜːsli/",
             "us": "/ˈkɑːnvɜːrsli/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -3278,7 +3347,8 @@
               "word": "converse",
               "pos": "noun, adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "to this end",
@@ -3300,7 +3370,7 @@
             "uk": "/tə ˌðɪs ˈend/",
             "us": "/tə ˌðɪs ˈend/"
           },
-          "level": "C1",
+          "level": "A1",
           "register": "formal",
           "patterns": [
             {
@@ -3314,7 +3384,8 @@
           ],
           "senses": [],
           "usage": "To this end must follow a sentence that states a goal; it then introduces the action taken to reach it. Do not confuse it with in the end, which means 'finally'. For this purpose is similar but less formal.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "in turn",
@@ -3336,7 +3407,7 @@
             "uk": "/ɪn ˈtɜːn/",
             "us": "/ɪn ˈtɜːrn/"
           },
-          "level": "B2",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "..., which in turn + verb",
@@ -3366,7 +3437,8 @@
             }
           ],
           "usage": "In turn is ideal for showing a chain of effects (A leads to B, which in turn leads to C). Do not confuse it with in return (giving something back for something received) or by turns (alternately).",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "notwithstanding",
@@ -3388,7 +3460,7 @@
             "uk": "/ˌnɒtwɪθˈstændɪŋ/",
             "us": "/ˌnɑːtwɪθˈstændɪŋ/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [
             {
@@ -3415,7 +3487,8 @@
             }
           ],
           "usage": "Notwithstanding is very formal and is common in legal and academic texts; in most essays despite or in spite of sounds more natural. Like despite, it is followed by a noun phrase, not a full clause, and it can unusually be placed after the noun.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "by the same token",
@@ -3450,7 +3523,8 @@
           ],
           "senses": [],
           "usage": "Use by the same token when the second idea follows from exactly the same principle, often to show that an argument works in both directions. Similarly and likewise are simpler and only show that two things are alike.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "that is not to say",
@@ -3472,7 +3546,7 @@
             "uk": "/ˌðæt ɪz ˈnɒt tə ˌseɪ/",
             "us": "/ˌðæt ɪz ˈnɑːt tə ˌseɪ/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "Sentence. That is not to say (that) + clause",
@@ -3485,7 +3559,8 @@
           ],
           "senses": [],
           "usage": "This phrase is a powerful way to balance an argument and show a nuanced position, which raises your Task Response score. The informal contraction that's not to say is best avoided in essays; this does not mean that is a plainer alternative.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "insofar as",
@@ -3525,7 +3600,8 @@
           ],
           "senses": [],
           "usage": "Insofar as limits a claim to the extent that a condition is true, and it is followed by a full clause. It is very formal; to the extent that means the same, and in that (= because) is different, so do not use them interchangeably.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "hence",
@@ -3573,7 +3649,8 @@
             }
           ],
           "usage": "Hence is unusual because it is often followed by a noun phrase with no verb (hence the problem). Therefore and thus are normally followed by a full clause. Hence is formal; in everyday writing so or that is why is more natural.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "the latter",
@@ -3595,7 +3672,7 @@
             "uk": "/ðə ˈlætə(r)/",
             "us": "/ðə ˈlætər/"
           },
-          "level": "B2",
+          "level": "A2",
           "register": "formal",
           "patterns": [
             {
@@ -3630,7 +3707,8 @@
               "word": "latterly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         }
       ]
     },
@@ -3660,7 +3738,7 @@
             "uk": "/ˈtend tə/",
             "us": "/ˈtend tə/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "tends to, tended to",
           "patterns": [
             {
@@ -3692,7 +3770,8 @@
               "word": "tendency",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "arguably",
@@ -3740,7 +3819,8 @@
               "word": "arguable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "to a large extent",
@@ -3762,7 +3842,7 @@
             "uk": "/tu ə ˌlɑːdʒ ɪkˈstent/",
             "us": "/tu ə ˌlɑːrdʒ ɪkˈstent/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "verb + to a large extent",
@@ -3779,7 +3859,8 @@
           ],
           "senses": [],
           "usage": "This phrase is ideal in Task 2 introductions for answering 'To what extent do you agree?'; to a certain extent or to some extent signals weaker, partial agreement. Do not write in a large extent: the preposition is to.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "likely to",
@@ -3801,7 +3882,7 @@
             "uk": "/ˈlaɪkli tə/",
             "us": "/ˈlaɪkli tə/"
           },
-          "level": "B1",
+          "level": "A2",
           "forms": "more likely to, most likely to; opposite: unlikely to",
           "patterns": [
             {
@@ -3828,7 +3909,8 @@
               "word": "unlikely",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "generally speaking",
@@ -3850,7 +3932,7 @@
             "uk": "/ˌdʒenrəli ˈspiːkɪŋ/",
             "us": "/ˌdʒenrəli ˈspiːkɪŋ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "Generally speaking, + clause",
@@ -3872,7 +3954,8 @@
               "word": "generally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "in many cases",
@@ -3894,7 +3977,7 @@
             "uk": "/ɪn ˌmeni ˈkeɪsɪz/",
             "us": "/ɪn ˌmeni ˈkeɪsɪz/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "In many cases, + clause",
@@ -3911,7 +3994,8 @@
           ],
           "senses": [],
           "usage": "In many cases limits a claim to part of a group, which makes your argument more accurate. In some cases is weaker; in most cases is stronger. Avoid the informal a lot of times in academic writing.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "it could be argued that",
@@ -3933,7 +4017,7 @@
             "uk": "/ɪt ˌkʊd bi ˈɑːɡjuːd ðət/",
             "us": "/ɪt ˌkʊd bi ˈɑːrɡjuːd ðət/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "It could be argued that + clause, but/however ...",
@@ -3946,7 +4030,8 @@
           ],
           "senses": [],
           "usage": "This impersonal structure lets you present a view without committing to it, which is useful for introducing the opposing side in a discussion essay. It could be argued that is more tentative than it can be argued that; avoid overusing it in the same essay.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "admittedly",
@@ -3968,7 +4053,7 @@
             "uk": "/ədˈmɪtɪdli/",
             "us": "/ədˈmɪtɪdli/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "Admittedly, + clause, but + clause",
@@ -3990,7 +4075,8 @@
               "word": "admit",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "appear to",
@@ -4012,7 +4098,7 @@
             "uk": "/əˈpɪə tə/",
             "us": "/əˈpɪr tə/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "appear to + infinitive",
@@ -4042,7 +4128,8 @@
               "word": "appearance",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "in all likelihood",
@@ -4087,7 +4174,8 @@
               "word": "likelihood",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "a degree of",
@@ -4109,7 +4197,7 @@
             "uk": "/ə dɪˈɡriː əv/",
             "us": "/ə dɪˈɡriː əv/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a degree of + uncountable noun",
@@ -4126,7 +4214,8 @@
           ],
           "senses": [],
           "usage": "A degree of is followed by an uncountable noun (a degree of risk, not a degree of risks). It softens a claim more formally than some; add certain or high to adjust the strength. Do not confuse it with degree meaning a university qualification.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "from my perspective",
@@ -4161,7 +4250,8 @@
           ],
           "senses": [],
           "usage": "From my perspective is a slightly more formal alternative to in my opinion, useful for variety in Task 2. Use it only where the task asks for your view, and do not combine it with I think in the same sentence.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "it is conceivable that",
@@ -4183,7 +4273,7 @@
             "uk": "/ɪt ɪz kənˈsiːvəbl ðət/",
             "us": "/ɪt ɪz kənˈsiːvəbl ðət/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -4210,7 +4300,8 @@
               "word": "inconceivable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "ostensibly",
@@ -4255,7 +4346,8 @@
               "word": "ostensible",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "with some justification",
@@ -4300,7 +4392,8 @@
               "word": "justified",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "it would be simplistic to",
@@ -4345,7 +4438,8 @@
               "word": "oversimplify",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "to all intents and purposes",
@@ -4367,7 +4461,7 @@
             "uk": "/tu ˌɔːl ɪnˌtents ən ˈpɜːpəsɪz/",
             "us": "/tu ˌɔːl ɪnˌtents ən ˈpɜːrpəsɪz/"
           },
-          "level": "C2",
+          "level": "B2",
           "forms": "American English: for all intents and purposes",
           "patterns": [
             {
@@ -4381,7 +4475,8 @@
           ],
           "senses": [],
           "usage": "Use this phrase to say that something is true in practice even if not in theory or officially. It is fixed: do not write to all intensive purposes, a common error. In effect and virtually are shorter alternatives.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "it remains to be seen whether",
@@ -4417,7 +4512,8 @@
           ],
           "senses": [],
           "usage": "This phrase is an elegant way to end a Task 2 essay or a paragraph with appropriate caution about the future. It is followed by whether (or a wh-word such as how), not by that.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4447,7 +4543,7 @@
             "uk": "/ˈliːd tə/",
             "us": "/ˈliːd tə/"
           },
-          "level": "B1",
+          "level": "A2",
           "forms": "leads to, leading to, led to",
           "patterns": [
             {
@@ -4472,7 +4568,8 @@
             }
           ],
           "usage": "Lead to is the most natural, neutral way to express cause and effect; the cause is the subject (A leads to B). The past form is led, not leaded. Result in is very similar but focuses on the final outcome; bring about suggests deliberate change.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "result in",
@@ -4494,7 +4591,7 @@
             "uk": "/rɪˈzʌlt ɪn/",
             "us": "/rɪˈzʌlt ɪn/"
           },
-          "level": "B2",
+          "level": "A1",
           "forms": "results in, resulting in, resulted in",
           "patterns": [
             {
@@ -4521,7 +4618,8 @@
               "word": "resultant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "due to",
@@ -4543,7 +4641,7 @@
             "uk": "/ˈdjuː tə/",
             "us": "/ˈduː tə/"
           },
-          "level": "B1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "due to + noun phrase",
@@ -4573,7 +4671,8 @@
             }
           ],
           "usage": "Due to is followed by a noun phrase, not a clause (due to the rain, not due to it rained); use because before a clause. Owing to is a slightly more formal alternative; some careful writers prefer due to after be (was due to) and because of at the start of a sentence.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "contribute to",
@@ -4595,7 +4694,7 @@
             "uk": "/kənˈtrɪbjuːt tə/",
             "us": "/kənˈtrɪbjət tə/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "contributes to, contributing to, contributed to",
           "patterns": [
             {
@@ -4640,7 +4739,8 @@
               "word": "contributory",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "a major factor",
@@ -4679,7 +4779,8 @@
           ],
           "senses": [],
           "usage": "Use a major factor in or behind to name an important cause without claiming it is the only one; the key factor or the main factor is stronger. Avoid the vague a big factor in formal writing.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "give rise to",
@@ -4701,7 +4802,7 @@
             "uk": "/ˌɡɪv ˈraɪz tə/",
             "us": "/ˌɡɪv ˈraɪz tə/"
           },
-          "level": "C1",
+          "level": "B1",
           "register": "formal",
           "forms": "gives rise to, giving rise to, gave rise to, given rise to",
           "patterns": [
@@ -4716,7 +4817,8 @@
           ],
           "senses": [],
           "usage": "Give rise to is formal and is followed by a noun, often an abstract one such as concerns, problems, debate or speculation. It is not used in the passive; for everyday writing, cause or lead to are more natural.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "stem from",
@@ -4738,7 +4840,7 @@
             "uk": "/ˈstem frəm/",
             "us": "/ˈstem frəm/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "stems from, stemming from, stemmed from",
           "patterns": [
             {
@@ -4756,7 +4858,8 @@
           ],
           "senses": [],
           "usage": "With stem from, the effect is the subject (the problem stems from X), the opposite order to lead to. It is not used in the passive or usually in continuous tenses. Arise from is similar and slightly more formal.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "attributable to",
@@ -4801,7 +4904,8 @@
               "word": "attribution",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "trigger",
@@ -4823,7 +4927,7 @@
             "uk": "/ˈtrɪɡə(r)/",
             "us": "/ˈtrɪɡər/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "triggers, triggering, triggered",
           "patterns": [
             {
@@ -4863,7 +4967,8 @@
             }
           ],
           "usage": "Trigger stresses that something starts suddenly, often as the final cause of a problem that was already developing. Spark is very similar and common with protests and debates; cause is more neutral and does not suggest suddenness.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "knock-on effect",
@@ -4885,7 +4990,7 @@
             "uk": "/ˈnɒk ɒn ɪˌfekt/",
             "us": "/ˈnɑːk ɑːn ɪˌfekt/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "have a knock-on effect on something",
@@ -4898,7 +5003,8 @@
           ],
           "senses": [],
           "usage": "Knock-on effect is mainly British and slightly informal, but common in journalism and acceptable in essays. Ripple effect is a close alternative used in both British and American English; use have a knock-on effect on, not to.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "fuel",
@@ -4920,7 +5026,7 @@
             "uk": "/ˈfjuːəl/",
             "us": "/ˈfjuːəl/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "fuels, fuelling, fuelled (US: fueling, fueled)",
           "patterns": [
             {
@@ -4953,7 +5059,8 @@
             }
           ],
           "usage": "As a verb in essays, fuel is used with demand, growth, fears, anger, speculation and debate, and often appears in the passive (be fuelled by). It is more vivid than increase; drive is similar but more neutral.",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "conducive to",
@@ -4993,7 +5100,8 @@
           ],
           "senses": [],
           "usage": "Conducive is always followed by to and is formal. It is often used in the negative (not conducive to, hardly conducive to) to criticise conditions. Do not confuse it with conductive, which describes materials that carry electricity or heat.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "engender",
@@ -5030,7 +5138,8 @@
           ],
           "senses": [],
           "usage": "Engender is a formal verb used mainly with feelings and attitudes (trust, fear, loyalty, resentment). Breed is similar but usually negative (breed resentment); generate and create are more general and less formal.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "vicious circle",
@@ -5070,7 +5179,8 @@
           ],
           "senses": [],
           "usage": "A vicious circle describes problems that make each other worse; the positive opposite is a virtuous circle. A downward spiral emphasises a situation getting steadily worse rather than the circular cause and effect.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "catalyst for",
@@ -5092,7 +5202,7 @@
             "uk": "/ˈkætəlɪst fə(r)/",
             "us": "/ˈkætəlɪst fər/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "act as / be / serve as a catalyst for + noun",
@@ -5122,7 +5232,8 @@
               "word": "catalytic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "underlie",
@@ -5176,7 +5287,8 @@
               "word": "underlying",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "in the wake of",
@@ -5198,7 +5310,7 @@
             "uk": "/ɪn ðə ˈweɪk əv/",
             "us": "/ɪn ðə ˈweɪk əv/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "in the wake of + noun",
@@ -5218,7 +5330,8 @@
             }
           ],
           "usage": "In the wake of links a later event to an earlier, usually negative, one (a crisis, disaster, scandal) and suggests cause and effect. Following and after are more neutral and only show time order.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         }
       ]
     },
@@ -5286,7 +5399,8 @@
               "word": "opposed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "advocate",
@@ -5352,7 +5466,8 @@
               "word": "advocacy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "in favour of",
@@ -5374,7 +5489,7 @@
             "uk": "/ɪn ˈfeɪvər əv/",
             "us": "/ɪn ˈfeɪvər əv/"
           },
-          "level": "B2",
+          "level": "A2",
           "forms": "US spelling: in favor of",
           "patterns": [
             {
@@ -5408,7 +5523,8 @@
               "word": "favour",
               "pos": "noun, verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "valid point",
@@ -5452,7 +5568,8 @@
               "word": "validate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "drawback",
@@ -5474,7 +5591,7 @@
             "uk": "/ˈdrɔːbæk/",
             "us": "/ˈdrɔːbæk/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "a drawback of/to (doing) something",
@@ -5491,7 +5608,8 @@
           ],
           "senses": [],
           "usage": "Drawback is slightly more formal than downside and a little less formal than disadvantage, which is the most neutral word for essays. Use drawback of or drawback to, not drawback for.",
-          "family": []
+          "family": [],
+          "levelSource": "Octanove"
         },
         {
           "word": "convinced that",
@@ -5543,7 +5661,8 @@
               "word": "conviction",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "proponent",
@@ -5565,7 +5684,7 @@
             "uk": "/prəˈpəʊnənt/",
             "us": "/prəˈpoʊnənt/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -5588,7 +5707,8 @@
               "word": "proposal",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "contend",
@@ -5651,7 +5771,8 @@
               "word": "contentious",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "it is widely held that",
@@ -5687,7 +5808,8 @@
           ],
           "senses": [],
           "usage": "This impersonal structure is a formal way to report common opinion without naming who holds it, and it often prepares the reader for a counter-argument. It is widely believed that is a close alternative; avoid the informal everybody thinks that.",
-          "family": []
+          "family": [],
+          "levelSource": "estimate"
         },
         {
           "word": "outweigh",
@@ -5709,7 +5831,7 @@
             "uk": "/ˌaʊtˈweɪ/",
             "us": "/ˌaʊtˈweɪ/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "outweighs, outweighing, outweighed",
           "patterns": [
             {
@@ -5734,7 +5856,8 @@
             }
           ],
           "usage": "Outweigh is the key verb for 'advantages outweigh disadvantages' essays; it is not used in continuous forms. Make sure the subject is the bigger thing (benefits outweigh drawbacks). Do not add than after it (benefits outweigh costs, not outweigh than costs).",
-          "family": []
+          "family": [],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "a compelling case",
@@ -5782,7 +5905,8 @@
               "word": "compellingly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "refute",
@@ -5804,7 +5928,7 @@
             "uk": "/rɪˈfjuːt/",
             "us": "/rɪˈfjuːt/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "forms": "refutes, refuting, refuted",
           "patterns": [
@@ -5840,7 +5964,8 @@
               "word": "irrefutable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "untenable",
@@ -5889,7 +6014,8 @@
               "word": "tenable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "cogent",
@@ -5934,7 +6060,8 @@
               "word": "cogency",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "it stands to reason",
@@ -5956,7 +6083,7 @@
             "uk": "/ɪt ˌstændz tə ˈriːzn/",
             "us": "/ɪt ˌstændz tə ˈriːzn/"
           },
-          "level": "C1",
+          "level": "A1",
           "patterns": [
             {
               "pattern": "it stands to reason that + clause",
@@ -5969,7 +6096,8 @@
           ],
           "senses": [],
           "usage": "It stands to reason is slightly informal, so in a formal essay use it only for a genuinely obvious step in your argument; it follows that or logically are more formal alternatives. The phrase is fixed: do not change it to it stands to the reason.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         },
         {
           "word": "concede",
@@ -5991,7 +6119,7 @@
             "uk": "/kənˈsiːd/",
             "us": "/kənˈsiːd/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "concedes, conceding, conceded",
           "patterns": [
             {
@@ -6028,7 +6156,8 @@
               "word": "concession",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "predicated on",
@@ -6050,7 +6179,7 @@
             "uk": "/ˈpredɪkeɪtɪd ɒn/",
             "us": "/ˈpredɪkeɪtɪd ɑːn/"
           },
-          "level": "C2",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -6069,7 +6198,8 @@
               "word": "predicate",
               "pos": "verb, noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "lend weight to",
@@ -6091,7 +6221,7 @@
             "uk": "/ˌlend ˈweɪt tə/",
             "us": "/ˌlend ˈweɪt tə/"
           },
-          "level": "C2",
+          "level": "A2",
           "register": "formal",
           "forms": "lends, lending, lent",
           "patterns": [
@@ -6106,7 +6236,8 @@
           ],
           "senses": [],
           "usage": "Lend weight to is a formal way of saying support when talking about evidence, often with further or considerable (lend further weight to). The subject is usually evidence, data or findings, not a person; add weight to means the same.",
-          "family": []
+          "family": [],
+          "levelSource": "derived"
         }
       ]
     }

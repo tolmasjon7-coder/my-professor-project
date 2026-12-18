@@ -49,7 +49,8 @@
               "word": "diversity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "renewable energy",
@@ -98,7 +99,8 @@
               "word": "renewable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "fossil fuels",
@@ -121,7 +123,7 @@
             "uk": "/ˈfɒsl ˌfjuːəlz/",
             "us": "/ˈfɑːsl ˌfjuːəlz/"
           },
-          "level": "B2",
+          "level": "C1",
           "forms": "singular: fossil fuel",
           "patterns": [
             {
@@ -144,7 +146,8 @@
               "word": "fuel",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "carbon footprint",
@@ -167,7 +170,7 @@
             "uk": "/ˌkɑːbən ˈfʊtprɪnt/",
             "us": "/ˌkɑːrbən ˈfʊtprɪnt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the carbon footprint of something",
@@ -189,7 +192,8 @@
               "word": "footprint",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "deforestation",
@@ -212,7 +216,7 @@
             "uk": "/ˌdiːˌfɒrɪˈsteɪʃn/",
             "us": "/ˌdiːˌfɔːrɪˈsteɪʃn/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "deforestation in/of a place",
@@ -238,7 +242,8 @@
               "word": "reforestation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "environmental degradation",
@@ -288,7 +293,8 @@
               "word": "environmental",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "finite",
@@ -345,7 +351,8 @@
               "word": "finitely",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "curb",
@@ -408,7 +415,8 @@
               "word": "curb",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "habitat loss",
@@ -431,7 +439,7 @@
             "uk": "/ˈhæbɪtæt lɒs/",
             "us": "/ˈhæbɪtæt lɔːs/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "habitat loss due to something",
@@ -449,7 +457,8 @@
               "word": "habitat",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "offset",
@@ -507,7 +516,8 @@
               "word": "offset",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "anthropogenic",
@@ -546,7 +556,8 @@
             "Researchers tried to separate anthropogenic causes of the drought from natural climate cycles."
           ],
           "senses": [],
-          "usage": "Anthropogenic is a scientific word typical of Academic Reading texts and high-level essays. In most writing, 'man-made' or 'human-induced' is clearer; use anthropogenic when the contrast with natural causes is important."
+          "usage": "Anthropogenic is a scientific word typical of Academic Reading texts and high-level essays. In most writing, 'man-made' or 'human-induced' is clearer; use anthropogenic when the contrast with natural causes is important.",
+          "levelSource": "estimate"
         },
         {
           "word": "stewardship",
@@ -595,7 +606,8 @@
               "word": "steward",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "tipping point",
@@ -629,7 +641,8 @@
             "Once electric cars became cheaper than petrol models, sales reached a tipping point."
           ],
           "senses": [],
-          "usage": "A tipping point is the moment when gradual change suddenly becomes large and hard to reverse, so it is stronger than 'turning point', which is any important moment of change. It is used in science (climate systems) and in social trends."
+          "usage": "A tipping point is the moment when gradual change suddenly becomes large and hard to reverse, so it is stronger than 'turning point', which is any important moment of change. It is used in science (climate systems) and in social trends.",
+          "levelSource": "estimate"
         },
         {
           "word": "decarbonisation",
@@ -674,7 +687,8 @@
               "word": "carbon",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pristine",
@@ -721,7 +735,8 @@
               ]
             }
           ],
-          "usage": "In environmental writing pristine means 'untouched by humans'; in everyday English it more often means 'perfectly clean or as good as new'. It is a strong word, so avoid it for places that are merely clean or pleasant."
+          "usage": "In environmental writing pristine means 'untouched by humans'; in everyday English it more often means 'perfectly clean or as good as new'. It is a strong word, so avoid it for places that are merely clean or pleasant.",
+          "levelSource": "estimate"
         }
       ]
     },
@@ -785,7 +800,8 @@
               "word": "illiteracy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "vocational",
@@ -808,7 +824,7 @@
             "uk": "/vəʊˈkeɪʃənl/",
             "us": "/voʊˈkeɪʃənl/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "vocational + noun",
@@ -826,7 +842,8 @@
               "word": "vocation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "extracurricular activities",
@@ -848,7 +865,7 @@
             "uk": "/ˌekstrəkəˈrɪkjələr ækˈtɪvətiz/",
             "us": "/ˌekstrəkəˈrɪkjələr ækˈtɪvətiz/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "extracurricular activities such as something",
@@ -870,7 +887,8 @@
               "word": "curriculum",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "critical thinking",
@@ -892,7 +910,7 @@
             "uk": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/",
             "us": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "critical thinking about something",
@@ -914,7 +932,8 @@
               "word": "critically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "tuition fees",
@@ -955,7 +974,8 @@
               "word": "tuition",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "well-rounded",
@@ -977,7 +997,7 @@
             "uk": "/ˌwel ˈraʊndɪd/",
             "us": "/ˌwel ˈraʊndɪd/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "a well-rounded + noun",
@@ -1001,7 +1021,8 @@
               ]
             }
           ],
-          "usage": "Use well-rounded as a compliment for a person with balanced abilities, or for a varied education or programme. It is hyphenated before a noun ('a well-rounded student'); 'all-round' is close but is used only before a noun in British English."
+          "usage": "Use well-rounded as a compliment for a person with balanced abilities, or for a varied education or programme. It is hyphenated before a noun ('a well-rounded student'); 'all-round' is close but is used only before a noun in British English.",
+          "levelSource": "derived"
         },
         {
           "word": "lifelong learning",
@@ -1023,7 +1044,7 @@
             "uk": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/",
             "us": "/ˌlaɪflɔːŋ ˈlɜːrnɪŋ/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "lifelong learning for somebody",
@@ -1041,7 +1062,8 @@
               "word": "lifelong",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "standardised testing",
@@ -1085,7 +1107,8 @@
               "word": "standard",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "rigorous",
@@ -1142,7 +1165,8 @@
               "word": "rigorously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "equip",
@@ -1203,7 +1227,8 @@
               "word": "equipped",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "learner autonomy",
@@ -1248,7 +1273,8 @@
               "word": "autonomy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "inculcate",
@@ -1294,7 +1320,8 @@
               "word": "inculcation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "intellectual curiosity",
@@ -1316,7 +1343,7 @@
             "uk": "/ˌɪntəˌlektʃuəl ˌkjʊəriˈɒsəti/",
             "us": "/ˌɪntəˌlektʃuəl ˌkjʊriˈɑːsəti/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "intellectual curiosity about something",
@@ -1338,7 +1365,8 @@
               "word": "intellectual",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "didactic",
@@ -1391,7 +1419,8 @@
               "word": "didactically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "commodification",
@@ -1436,7 +1465,8 @@
               "word": "commodity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -1487,7 +1517,8 @@
               "pos": "noun phrase"
             }
           ],
-          "usage": "The adjective is hyphenated and used before a noun ('cutting-edge research'); the noun phrase has no hyphen ('at the cutting edge of science'). 'State-of-the-art' is very close and is common with equipment and facilities."
+          "usage": "The adjective is hyphenated and used before a noun ('cutting-edge research'); the noun phrase has no hyphen ('at the cutting edge of science'). 'State-of-the-art' is very close and is common with equipment and facilities.",
+          "levelSource": "estimate"
         },
         {
           "word": "breakthrough",
@@ -1510,7 +1541,7 @@
             "uk": "/ˈbreɪkθruː/",
             "us": "/ˈbreɪkθruː/"
           },
-          "level": "B2",
+          "level": "B1",
           "forms": "plural: breakthroughs",
           "patterns": [
             {
@@ -1541,7 +1572,8 @@
               "word": "break through",
               "pos": "phrasal verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "screen time",
@@ -1563,7 +1595,7 @@
             "uk": "/ˈskriːn taɪm/",
             "us": "/ˈskriːn taɪm/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "screen time for somebody",
@@ -1582,7 +1614,8 @@
               ]
             }
           ],
-          "usage": "Screen time is uncountable ('too much screen time', not 'too many screen times'). It covers televisions, computers, tablets and phones, so it is broader than 'time online'."
+          "usage": "Screen time is uncountable ('too much screen time', not 'too many screen times'). It covers televisions, computers, tablets and phones, so it is broader than 'time online'.",
+          "levelSource": "derived"
         },
         {
           "word": "streamline",
@@ -1634,7 +1667,8 @@
               "word": "streamlined",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "misinformation",
@@ -1679,7 +1713,8 @@
               "word": "misinformed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "digital divide",
@@ -1701,7 +1736,7 @@
             "uk": "/ˌdɪdʒɪtl dɪˈvaɪd/",
             "us": "/ˌdɪdʒɪtl dɪˈvaɪd/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the digital divide between A and B",
@@ -1713,7 +1748,8 @@
             "Free public Wi-Fi is one way cities are trying to narrow the digital divide."
           ],
           "senses": [],
-          "usage": "The digital divide is a fixed phrase, normally used with 'the'. It can refer to gaps between rich and poor, urban and rural, young and old, or developed and developing countries, so specify which groups you mean."
+          "usage": "The digital divide is a fixed phrase, normally used with 'the'. It can refer to gaps between rich and poor, urban and rural, young and old, or developed and developing countries, so specify which groups you mean.",
+          "levelSource": "derived"
         },
         {
           "word": "displace",
@@ -1735,7 +1771,7 @@
             "uk": "/dɪsˈpleɪs/",
             "us": "/dɪsˈpleɪs/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "displaces, displacing, displaced",
           "patterns": [
             {
@@ -1776,7 +1812,8 @@
               "word": "displaced",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "double-edged sword",
@@ -1797,7 +1834,7 @@
             "uk": "/ˌdʌbl ˌedʒd ˈsɔːd/",
             "us": "/ˌdʌbl ˌedʒd ˈsɔːrd/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "be a double-edged sword (for somebody)",
@@ -1809,7 +1846,8 @@
             "For many economists, a weak currency is a double-edged sword that helps exporters but raises import prices."
           ],
           "senses": [],
-          "usage": "This idiom is acceptable in essays but use it once at most, and explain both sides immediately after it. It is always used with 'a' ('a double-edged sword'); 'a mixed blessing' is a slightly softer alternative."
+          "usage": "This idiom is acceptable in essays but use it once at most, and explain both sides immediately after it. It is always used with 'a' ('a double-edged sword'); 'a mixed blessing' is a slightly softer alternative.",
+          "levelSource": "derived"
         },
         {
           "word": "harness",
@@ -1831,7 +1869,7 @@
             "uk": "/ˈhɑːnɪs/",
             "us": "/ˈhɑːrnɪs/"
           },
-          "level": "C1",
+          "level": "B1",
           "forms": "harnesses, harnessing, harnessed",
           "patterns": [
             {
@@ -1863,7 +1901,8 @@
               ]
             }
           ],
-          "usage": "Harness is a positive word for using a force or ability productively ('harness solar power', 'harness talent'). 'Exploit' is similar but often negative when used about people; 'utilise' is a neutral formal word for 'use'."
+          "usage": "Harness is a positive word for using a force or ability productively ('harness solar power', 'harness talent'). 'Exploit' is similar but often negative when used about people; 'utilise' is a neutral formal word for 'use'.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "data breach",
@@ -1903,7 +1942,8 @@
               "word": "breach",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "echo chamber",
@@ -1943,7 +1983,8 @@
               ]
             }
           ],
-          "usage": "In essays an echo chamber is a metaphor for a group or online space where people only hear views like their own. A 'filter bubble' is created by algorithms choosing what you see, while an echo chamber can also be created by people choosing similar friends."
+          "usage": "In essays an echo chamber is a metaphor for a group or online space where people only hear views like their own. A 'filter bubble' is created by algorithms choosing what you see, while an echo chamber can also be created by people choosing similar friends.",
+          "levelSource": "estimate"
         },
         {
           "word": "algorithmic bias",
@@ -1988,7 +2029,8 @@
               "word": "bias",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "pervasive",
@@ -2037,7 +2079,8 @@
               "word": "pervasiveness",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "dehumanising",
@@ -2085,7 +2128,8 @@
               "word": "dehumanisation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "unfettered",
@@ -2130,7 +2174,8 @@
               "word": "fetter",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2160,7 +2205,7 @@
             "uk": "/ˌbælənst ˈdaɪət/",
             "us": "/ˌbælənst ˈdaɪət/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a balanced diet rich in something",
@@ -2182,7 +2227,8 @@
               "word": "dietary",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "life expectancy",
@@ -2234,7 +2280,8 @@
               "word": "expectancy",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "chronic",
@@ -2293,7 +2340,8 @@
               "word": "chronically",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "nutritious",
@@ -2315,7 +2363,7 @@
             "uk": "/njuˈtrɪʃəs/",
             "us": "/nuˈtrɪʃəs/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "nutritious + noun",
@@ -2341,7 +2389,8 @@
               "word": "nutritional",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "epidemic",
@@ -2401,7 +2450,8 @@
               "word": "epidemiology",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "contract",
@@ -2477,7 +2527,8 @@
               "word": "contractual",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "alleviate",
@@ -2524,7 +2575,8 @@
               "word": "alleviation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "mortality rate",
@@ -2567,7 +2619,8 @@
               "word": "mortal",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "underlying",
@@ -2617,7 +2670,8 @@
               "word": "underlie",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "deteriorate",
@@ -2662,7 +2716,8 @@
               "word": "deterioration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "predisposition",
@@ -2711,7 +2766,8 @@
               "word": "predisposed",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "antimicrobial resistance",
@@ -2756,7 +2812,8 @@
               "word": "resistant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "inextricably linked",
@@ -2801,7 +2858,8 @@
               "word": "inextricable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "overburdened",
@@ -2849,7 +2907,8 @@
               "word": "burden",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "exorbitant",
@@ -2890,7 +2949,8 @@
               "word": "exorbitantly",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -2920,7 +2980,7 @@
             "uk": "/ˈdʒɒb sætɪsfækʃn/",
             "us": "/ˈdʒɑːb sætɪsfækʃn/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "job satisfaction among a group",
@@ -2942,7 +3002,8 @@
               "word": "satisfying",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "work-life balance",
@@ -2963,7 +3024,7 @@
             "uk": "/ˌwɜːk ˈlaɪf ˌbæləns/",
             "us": "/ˌwɜːrk ˈlaɪf ˌbæləns/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a work-life balance for somebody",
@@ -2975,7 +3036,8 @@
             "Younger employees increasingly choose employers that respect their work-life balance."
           ],
           "senses": [],
-          "usage": "Work-life balance is hyphenated and can be used with or without 'a' ('improve work-life balance', 'a good work-life balance'). Use it for the balance itself; for the specific arrangements that support it, say 'flexible working'."
+          "usage": "Work-life balance is hyphenated and can be used with or without 'a' ('improve work-life balance', 'a good work-life balance'). Use it for the balance itself; for the specific arrangements that support it, say 'flexible working'.",
+          "levelSource": "derived"
         },
         {
           "word": "remote working",
@@ -2997,7 +3059,7 @@
             "uk": "/rɪˌməʊt ˈwɜːkɪŋ/",
             "us": "/rɪˌmoʊt ˈwɜːrkɪŋ/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "remote working for somebody",
@@ -3019,7 +3081,8 @@
               "word": "remote",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "career prospects",
@@ -3063,7 +3126,8 @@
               "word": "prospect",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "workforce",
@@ -3104,7 +3168,8 @@
               "word": "worker",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "productivity",
@@ -3153,7 +3218,8 @@
               "word": "unproductive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "made redundant",
@@ -3210,7 +3276,8 @@
               "word": "redundant",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "transferable skills",
@@ -3254,7 +3321,8 @@
               "word": "transferable",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "job security",
@@ -3276,7 +3344,7 @@
             "uk": "/ˌdʒɒb sɪˈkjʊərəti/",
             "us": "/ˌdʒɑːb sɪˈkjʊrəti/"
           },
-          "level": "B2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "job security for somebody",
@@ -3298,7 +3366,8 @@
               "word": "insecure",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "burnout",
@@ -3347,7 +3416,8 @@
               "word": "burnt-out",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "incentive",
@@ -3396,7 +3466,8 @@
               "word": "disincentive",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "lucrative",
@@ -3419,7 +3490,7 @@
             "uk": "/ˈluːkrətɪv/",
             "us": "/ˈluːkrətɪv/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "lucrative + noun",
@@ -3435,7 +3506,8 @@
             "Some players leave their home clubs for lucrative deals abroad."
           ],
           "senses": [],
-          "usage": "Lucrative describes jobs, businesses, deals and markets that bring a lot of money; it is not used about people (say 'well-paid workers', not 'lucrative workers'). 'Profitable' is more neutral and can describe any business that makes a profit."
+          "usage": "Lucrative describes jobs, businesses, deals and markets that bring a lot of money; it is not used about people (say 'well-paid workers', not 'lucrative workers'). 'Profitable' is more neutral and can describe any business that makes a profit.",
+          "levelSource": "CEFR-J"
         },
         {
           "word": "gig economy",
@@ -3475,7 +3547,8 @@
               "word": "gig",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "entrepreneurial",
@@ -3523,7 +3596,8 @@
               "word": "entrepreneurship",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "labour shortage",
@@ -3545,7 +3619,7 @@
             "uk": "/ˈleɪbə ʃɔːtɪdʒ/",
             "us": "/ˈleɪbər ʃɔːrtɪdʒ/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a labour shortage in an industry",
@@ -3567,7 +3641,8 @@
               "word": "short",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "monotonous",
@@ -3622,7 +3697,8 @@
               "word": "monotonously",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "precarious",
@@ -3678,7 +3754,8 @@
               "word": "precarity",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "remuneration",
@@ -3723,7 +3800,8 @@
               "word": "remunerative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "exploitative",
@@ -3771,7 +3849,8 @@
               "word": "exploitation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "intrinsic motivation",
@@ -3820,7 +3899,8 @@
               "word": "motivate",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "career trajectory",
@@ -3861,7 +3941,8 @@
               "word": "trajectory",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "commensurate",
@@ -3902,7 +3983,8 @@
               "word": "incommensurate",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "presenteeism",
@@ -3941,7 +4023,8 @@
               "word": "absenteeism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "disillusioned",
@@ -3989,7 +4072,8 @@
               "word": "disillusionment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4047,7 +4131,8 @@
               "word": "reoffend",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "deterrent",
@@ -4069,7 +4154,7 @@
             "uk": "/dɪˈterənt/",
             "us": "/dɪˈtɜːrənt/"
           },
-          "level": "C1",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "a deterrent to somebody/something",
@@ -4109,7 +4194,8 @@
               "word": "deterrence",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "imprisonment",
@@ -4131,7 +4217,7 @@
             "uk": "/ɪmˈprɪznmənt/",
             "us": "/ɪmˈprɪznmənt/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "imprisonment for something",
@@ -4161,7 +4247,8 @@
               "word": "prisoner",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "rehabilitation",
@@ -4219,7 +4306,8 @@
               "word": "rehabilitative",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "law enforcement",
@@ -4263,7 +4351,8 @@
               "word": "enforcement",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "petty crime",
@@ -4285,7 +4374,7 @@
             "uk": "/ˌpeti ˈkraɪm/",
             "us": "/ˌpeti ˈkraɪm/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "petty crime such as something",
@@ -4303,7 +4392,8 @@
               "word": "petty",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "crime rate",
@@ -4325,7 +4415,7 @@
             "uk": "/ˈkraɪm reɪt/",
             "us": "/ˈkraɪm reɪt/"
           },
-          "level": "B2",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "the crime rate in a place",
@@ -4337,7 +4427,8 @@
             "Areas with high unemployment tend to have higher crime rates."
           ],
           "senses": [],
-          "usage": "Crime rate is countable ('crime rates in different countries'). It measures how much crime there is relative to the population, so it is more precise than 'the number of crimes' when comparing places of different sizes."
+          "usage": "Crime rate is countable ('crime rates in different countries'). It measures how much crime there is relative to the population, so it is more precise than 'the number of crimes' when comparing places of different sizes.",
+          "levelSource": "derived"
         },
         {
           "word": "community service",
@@ -4359,7 +4450,7 @@
             "uk": "/kəˌmjuːnəti ˈsɜːvɪs/",
             "us": "/kəˌmjuːnəti ˈsɜːrvɪs/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "be sentenced to + hours + of community service",
@@ -4384,7 +4475,8 @@
               "word": "community",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "reoffend",
@@ -4433,7 +4525,8 @@
               "word": "offender",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "custodial sentence",
@@ -4478,7 +4571,8 @@
               "word": "custodial",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "punitive",
@@ -4535,7 +4629,8 @@
               "word": "punishment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "root cause",
@@ -4557,7 +4652,7 @@
             "uk": "/ˌruːt ˈkɔːz/",
             "us": "/ˌruːt ˈkɔːz/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "the root cause of something",
@@ -4569,7 +4664,8 @@
             "Engineers spent weeks trying to identify the root cause of the system failure."
           ],
           "senses": [],
-          "usage": "Root cause is countable and is usually followed by 'of'. It is stronger than 'cause' because it means the deepest, original cause, so it works well when contrasting long-term solutions with short-term fixes. Avoid 'the main root cause', which repeats the same idea."
+          "usage": "Root cause is countable and is usually followed by 'of'. It is stronger than 'cause' because it means the deepest, original cause, so it works well when contrasting long-term solutions with short-term fixes. Avoid 'the main root cause', which repeats the same idea.",
+          "levelSource": "derived"
         },
         {
           "word": "lenient",
@@ -4618,7 +4714,8 @@
               "word": "leniently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "capital punishment",
@@ -4639,7 +4736,7 @@
             "uk": "/ˌkæpɪtl ˈpʌnɪʃmənt/",
             "us": "/ˌkæpɪtl ˈpʌnɪʃmənt/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "capital punishment for something",
@@ -4661,7 +4758,8 @@
               "word": "punish",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "surveillance",
@@ -4684,7 +4782,7 @@
             "uk": "/sɜːˈveɪləns/",
             "us": "/sɜːrˈveɪləns/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "be under surveillance",
@@ -4706,7 +4804,8 @@
               "word": "surveil",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "juvenile",
@@ -4762,7 +4861,8 @@
               "word": "juvenile",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "recidivism",
@@ -4803,7 +4903,8 @@
               "word": "recidivist",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "retribution",
@@ -4848,7 +4949,8 @@
               "word": "retributive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "draconian",
@@ -4883,7 +4985,8 @@
             "The company was accused of draconian rules that banned staff from talking to journalists."
           ],
           "senses": [],
-          "usage": "Draconian is a strongly critical word for laws, measures and punishments that are much too harsh. It comes from Draco, a lawmaker in ancient Athens. 'Strict' is neutral, and 'severe' is less negative."
+          "usage": "Draconian is a strongly critical word for laws, measures and punishments that are much too harsh. It comes from Draco, a lawmaker in ancient Athens. 'Strict' is neutral, and 'severe' is less negative.",
+          "levelSource": "estimate"
         },
         {
           "word": "miscarriage of justice",
@@ -4917,7 +5020,8 @@
             "The case was described by the appeal court as a serious miscarriage of justice."
           ],
           "senses": [],
-          "usage": "Miscarriage of justice is countable (plural 'miscarriages of justice'). It is a fixed legal phrase; 'miscarriage' here has nothing to do with pregnancy. 'Wrongful conviction' is the specific case of an innocent person being found guilty."
+          "usage": "Miscarriage of justice is countable (plural 'miscarriages of justice'). It is a fixed legal phrase; 'miscarriage' here has nothing to do with pregnancy. 'Wrongful conviction' is the specific case of an innocent person being found guilty.",
+          "levelSource": "estimate"
         },
         {
           "word": "restorative justice",
@@ -4938,7 +5042,7 @@
             "uk": "/rɪˌstɒrətɪv ˈdʒʌstɪs/",
             "us": "/rɪˌstɔːrətɪv ˈdʒʌstɪs/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "law",
           "patterns": [
             {
@@ -4961,7 +5065,8 @@
               "word": "restoration",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "incarceration",
@@ -5006,7 +5111,8 @@
               "word": "incarcerated",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "proportionate",
@@ -5060,7 +5166,8 @@
               "word": "proportionately",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "deprivation",
@@ -5112,7 +5219,8 @@
               "word": "deprived",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         }
       ]
     },
@@ -5161,7 +5269,8 @@
               "word": "infrastructural",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "legislation",
@@ -5221,7 +5330,8 @@
               "word": "legislator",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "welfare",
@@ -5270,7 +5380,8 @@
               "word": "well-being",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "regulate",
@@ -5332,7 +5443,8 @@
               "word": "regulatory",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "allocate",
@@ -5377,7 +5489,8 @@
               "word": "allocation",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "taxation",
@@ -5426,7 +5539,8 @@
               "word": "taxpayer",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "public interest",
@@ -5448,7 +5562,7 @@
             "uk": "/ˌpʌblɪk ˈɪntrəst/",
             "us": "/ˌpʌblɪk ˈɪntrəst/"
           },
-          "level": "C1",
+          "level": "A2",
           "patterns": [
             {
               "pattern": "be in the public interest (to do something)",
@@ -5468,7 +5582,8 @@
               ]
             }
           ],
-          "usage": "With 'the' and usually after 'in' ('in the public interest'), the phrase means 'for the good of society'. Without 'the' it often just means that many people are curious about something, which is not the same: a story can attract public interest without being in the public interest."
+          "usage": "With 'the' and usually after 'in' ('in the public interest'), the phrase means 'for the good of society'. Without 'the' it often just means that many people are curious about something, which is not the same: a story can attract public interest without being in the public interest.",
+          "levelSource": "derived"
         },
         {
           "word": "policymaker",
@@ -5512,7 +5627,8 @@
               "word": "policymaking",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "subsidise",
@@ -5561,7 +5677,8 @@
               "word": "subsidised",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "safeguard",
@@ -5583,7 +5700,7 @@
             "uk": "/ˈseɪfɡɑːd/",
             "us": "/ˈseɪfɡɑːrd/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "safeguards, safeguarding, safeguarded",
           "patterns": [
             {
@@ -5615,7 +5732,8 @@
               "word": "safeguarding",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "intervention",
@@ -5675,7 +5793,8 @@
               "word": "interventionist",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "accountable",
@@ -5719,7 +5838,8 @@
               "word": "accountability",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "bureaucracy",
@@ -5742,7 +5862,7 @@
             "uk": "/bjʊəˈrɒkrəsi/",
             "us": "/bjʊˈrɑːkrəsi/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "bureaucracy in something",
@@ -5772,7 +5892,8 @@
               "word": "bureaucratic",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "social cohesion",
@@ -5817,7 +5938,8 @@
               "word": "cohere",
               "pos": "verb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "curtail",
@@ -5872,7 +5994,8 @@
               "word": "curtailment",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "transparency",
@@ -5923,7 +6046,8 @@
               "word": "transparently",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "paternalistic",
@@ -5945,7 +6069,7 @@
             "uk": "/pəˌtɜːnəˈlɪstɪk/",
             "us": "/pəˌtɜːrnəˈlɪstɪk/"
           },
-          "level": "C2",
+          "level": "C1",
           "register": "formal",
           "patterns": [
             {
@@ -5968,7 +6092,8 @@
               "word": "paternalism",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "social mobility",
@@ -5990,7 +6115,7 @@
             "uk": "/ˌsəʊʃl məʊˈbɪləti/",
             "us": "/ˌsoʊʃl moʊˈbɪləti/"
           },
-          "level": "C1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "social mobility in a country",
@@ -6012,7 +6137,8 @@
               "word": "mobility",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "marginalised",
@@ -6064,7 +6190,8 @@
               "word": "margin",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "erode",
@@ -6117,7 +6244,8 @@
               "word": "erosion",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         },
         {
           "word": "civil liberties",
@@ -6139,7 +6267,7 @@
             "uk": "/ˌsɪvl ˈlɪbətiz/",
             "us": "/ˌsɪvl ˈlɪbərtiz/"
           },
-          "level": "C1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a threat to civil liberties",
@@ -6161,7 +6289,8 @@
               "word": "civil",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "derived"
         },
         {
           "word": "egalitarian",
@@ -6218,7 +6347,8 @@
               "word": "equality",
               "pos": "noun"
             }
-          ]
+          ],
+          "levelSource": "Octanove"
         },
         {
           "word": "fiscal",
@@ -6240,7 +6370,7 @@
             "uk": "/ˈfɪskl/",
             "us": "/ˈfɪskl/"
           },
-          "level": "C1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -6259,7 +6389,8 @@
               "word": "fiscally",
               "pos": "adverb"
             }
-          ]
+          ],
+          "levelSource": "CEFR-J"
         },
         {
           "word": "redistribution",
@@ -6312,7 +6443,8 @@
               "word": "redistributive",
               "pos": "adjective"
             }
-          ]
+          ],
+          "levelSource": "estimate"
         }
       ]
     }
