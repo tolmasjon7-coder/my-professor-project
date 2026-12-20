@@ -5,6 +5,7 @@ name: Pronunciation packs
 on:
   push:
     branches: [audio-packs]
+    paths: ['uk/**', 'us/**']
   workflow_dispatch:
 
 concurrency:
@@ -18,35 +19,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v5
-      - name: Build packs
-        run: |
-          mkdir -p dist
-          python3 - <<'PY'
-          import json, os, zipfile, pathlib
-          run = int(os.environ['GITHUB_RUN_NUMBER'])
-          manifest = {}
-          for acc in ('uk', 'us'):
-              for d in sorted(pathlib.Path(acc).iterdir()):
-                  files = sorted(d.glob('*.mp3'))
-                  if not files:
-                      continue
-                  pid = f'{acc}-{d.name}'
-                  path = pathlib.Path('dist') / f'{pid}.zip'
-                  with zipfile.ZipFile(path, 'w', zipfile.ZIP_STORED) as z:
-                      for f in files:
-                          z.write(f, f.name)
-                  manifest[pid] = {'accent': acc, 'letter': d.name, 'count': len(files),
-                                   'bytes': path.stat().st_size, 'version': run}
-          pathlib.Path('dist/audio-manifest.json').write_text(json.dumps({'packs': manifest}))
-          print(len(manifest), 'packs')
-          PY
-      - name: Publish
+      - run: python3 recording/build_packs.py
+      - run: recording/publish.sh
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: |
-          gh release view audio-packs >/dev/null 2>&1 || gh release create audio-packs \
-            --target "${{ github.sha }}" --prerelease --latest=false \
-            --title "Pronunciation packs (general dictionary)" \
-            --notes "Downloaded by the app on demand. Recordings made with the open Kokoro-82M voices and checked by speech recognition."
-          gh release upload audio-packs dist/* --clobber
