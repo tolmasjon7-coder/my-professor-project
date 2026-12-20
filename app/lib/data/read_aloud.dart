@@ -19,8 +19,12 @@ class ReadAloud extends ChangeNotifier {
   Accent accent = Accent.uk;
   bool _loaded = false;
 
-  /// The text being read now, if any.
+  /// The text being read now, if any, and in which accent.
   String? speaking;
+  Accent? speakingAccent;
+
+  bool isSpeaking(String text, Accent a) =>
+      speaking == text && speakingAccent == a;
 
   /// Set when the device has no voice for the chosen accent.
   String? problem;
@@ -43,6 +47,7 @@ class ReadAloud extends ChangeNotifier {
 
   void _done() {
     speaking = null;
+    speakingAccent = null;
     notifyListeners();
   }
 
@@ -62,12 +67,14 @@ class ReadAloud extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Reads [text]; tapping again while it is being read stops it.
-  Future<void> toggle(String text) async {
+  /// Reads [text] in [voice] (default: the chosen accent); tapping again
+  /// while it is being read stops it.
+  Future<void> toggle(String text, [Accent? voice]) async {
     if (!supported) return;
     await _ensure();
     final tts = _tts!;
-    if (speaking == text) {
+    final accent = voice ?? this.accent;
+    if (isSpeaking(text, accent)) {
       await tts.stop();
       _done();
       return;
@@ -82,7 +89,7 @@ class ReadAloud extends ChangeNotifier {
         await _chooseWindowsVoice(tts, lang);
       } else {
         if (await tts.isLanguageAvailable(lang) == false) {
-          problem = _noVoice;
+          problem = _noVoiceFor(lang == 'en-GB' ? Accent.uk : Accent.us);
         }
         await tts.setLanguage(lang);
       }
@@ -93,6 +100,7 @@ class ReadAloud extends ChangeNotifier {
           defaultTargetPlatform == TargetPlatform.android ? 0.45 : 0.9);
     } catch (_) {}
     speaking = text;
+    speakingAccent = accent;
     notifyListeners();
     try {
       await tts.speak(_clean(text));
@@ -101,10 +109,10 @@ class ReadAloud extends ChangeNotifier {
     }
   }
 
-  String get _noVoice =>
-      'This device has no ${accent == Accent.uk ? 'British' : 'American'} '
-      'voice, so another English voice is used. You can add one in the '
-      'system speech settings.';
+  static String _noVoiceFor(Accent a) =>
+      'This device has no ${a == Accent.uk ? 'British' : 'American'} voice, '
+      'so another English voice is used. You can add one in the system '
+      'speech settings.';
 
   /// Windows: pick a voice for [lang] ("en-GB"/"en-US") from the installed
   /// voices, else any English voice.
@@ -118,7 +126,7 @@ class ReadAloud extends ChangeNotifier {
         .where((v) => norm(v['locale']) == lang.toLowerCase())
         .firstOrNull;
     if (pick == null) {
-      problem = _noVoice;
+      problem = _noVoiceFor(lang == 'en-GB' ? Accent.uk : Accent.us);
       pick = voices.where((v) => norm(v['locale']).startsWith('en')).firstOrNull;
     }
     if (pick != null) {

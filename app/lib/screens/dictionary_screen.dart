@@ -188,10 +188,6 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
               _AppCard(app: app, word: _query.text.trim()),
         ],
       ),
-      const SectionTitle('Read aloud',
-          subtitle: 'Collocations and example sentences are read by your '
-              'device\'s voice: tap 🔊'),
-      const ReadAloudAccentSwitch(),
       const SectionTitle('Pronunciation packs'),
       const AppCard(child: PronunciationPacksCard()),
       const SectionTitle('CEFR levels'),
