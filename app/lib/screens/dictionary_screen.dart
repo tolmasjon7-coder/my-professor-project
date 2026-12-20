@@ -9,6 +9,7 @@ import '../data/open_dictionary.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/general_pronunciation.dart';
 import '../widgets/level_badge.dart';
 import '../zoom.dart';
 import 'vocabulary_screen.dart';
@@ -186,6 +187,8 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
               _AppCard(app: app, word: _query.text.trim()),
         ],
       ),
+      const SectionTitle('Pronunciation packs'),
+      const AppCard(child: PronunciationPacksCard()),
       const SectionTitle('CEFR levels'),
       const LevelLegend(),
       Padding(
@@ -872,6 +875,10 @@ class OpenEntryScreen extends StatelessWidget {
                     WordLevelBadge(entry.headword),
                   ],
                 ),
+                if (ours == null) ...[
+                  const SizedBox(height: 10),
+                  GeneralPronunciation(word: entry.headword, onHero: true),
+                ],
                 const SizedBox(height: 6),
                 Wrap(spacing: 6, runSpacing: 6, children: [
                   for (final p in byPos.keys)

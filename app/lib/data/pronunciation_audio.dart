@@ -72,6 +72,21 @@ class PronunciationAudio extends ChangeNotifier {
     }
   }
 
+  /// Plays a recording stored on the device (a downloaded pronunciation
+  /// pack), shown as playing under [word].
+  Future<void> playFile(String word, Accent accent, String path) async {
+    final player = _player ??= _createPlayer();
+    playingWord = word;
+    playingAccent = accent;
+    notifyListeners();
+    try {
+      await player.stop();
+      await player.play(DeviceFileSource(path));
+    } catch (_) {
+      _finished();
+    }
+  }
+
   AudioPlayer _createPlayer() {
     final player = AudioPlayer();
     player.setReleaseMode(ReleaseMode.stop);

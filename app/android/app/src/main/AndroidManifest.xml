@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Downloads the optional pronunciation packs of the general dictionary. -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:label="English with me"
         android:name="${applicationName}"

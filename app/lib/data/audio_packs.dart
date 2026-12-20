@@ -1,0 +1,244 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:archive/archive_io.dart';
+import 'package:flutter/foundation.dart';
+import 'package:path_provider/path_provider.dart';
+
+import 'pronunciation_audio.dart';
+
+/// One downloadable pack: the recordings of one accent for the words whose
+/// file name starts with one letter (or a digit: "0").
+class AudioPack {
+  const AudioPack({
+    required this.id,
+    required this.accent,
+    required this.letter,
+    required this.bytes,
+    required this.count,
+    required this.version,
+  });
+
+  factory AudioPack.fromJson(String id, Map<String, dynamic> j) => AudioPack(
+        id: id,
+        accent: Accent.values.byName(j['accent'] as String),
+        letter: j['letter'] as String,
+        bytes: j['bytes'] as int,
+        count: j['count'] as int,
+        version: j['version'] as int,
+      );
+
+  final String id;
+  final Accent accent;
+  final String letter;
+  final int bytes;
+  final int count;
+  final int version;
+
+  String get sizeLabel => bytes >= 1 << 20
+      ? '${(bytes / (1 << 20)).toStringAsFixed(bytes >= 10 << 20 ? 0 : 1)} MB'
+      : '${(bytes / 1024).ceil()} KB';
+}
+
+/// British and American recordings of the general dictionary's words
+/// (about 110,000), downloaded on demand in packs from the app's GitHub
+/// release and kept on the device, so they play offline afterwards.
+class AudioPacks extends ChangeNotifier {
+  AudioPacks._();
+
+  static final instance = AudioPacks._();
+
+  static const base = 'https://github.com/tolmasjon7-coder/'
+      'my-professor-project/releases/download/audio-packs';
+
+  /// Single recordings, from the repository's audio-packs branch.
+  static const files = 'https://raw.githubusercontent.com/tolmasjon7-coder/'
+      'my-professor-project/audio-packs';
+
+  /// Words already looked for online without a recording (this session).
+  final Set<String> _missing = {};
+
+  Map<String, AudioPack>? _remote;
+  Map<String, int> _installed = {};
+  Directory? _dir;
+  Future<void>? _ready;
+
+  /// Pack id → download progress (0..1) while downloading.
+  final Map<String, double> downloading = {};
+
+  /// Set when the last manifest or download failed (e.g. offline).
+  String? error;
+
+  static String letterOf(String slug) {
+    final c = slug.isEmpty ? '0' : slug[0];
+    return RegExp(r'[a-z]').hasMatch(c) ? c : '0';
+  }
+
+  static String packId(Accent accent, String slug) =>
+      '${accent.name}-${letterOf(slug)}';
+
+  List<AudioPack> get packs => [...?_remote?.values];
+
+  bool get supported => !kIsWeb;
+
+  Future<void> ensureReady() => _ready ??= _init();
+
+  Future<void> _init() async {
+    final support = await getApplicationSupportDirectory();
+    _dir = Directory('${support.path}/pronunciation');
+    await _dir!.create(recursive: true);
+    final state = File('${_dir!.path}/installed.json');
+    if (await state.exists()) {
+      _installed = Map<String, int>.from(
+          jsonDecode(await state.readAsString()) as Map<String, dynamic>);
+    }
+    await refreshManifest();
+  }
+
+  /// Fetches the list of packs. Without internet, installed packs still work.
+  Future<void> refreshManifest() async {
+    try {
+      final text = await _get('$base/audio-manifest.json');
+      final data = jsonDecode(utf8.decode(text)) as Map<String, dynamic>;
+      _remote = {
+        for (final e in (data['packs'] as Map<String, dynamic>).entries)
+          e.key: AudioPack.fromJson(e.key, e.value as Map<String, dynamic>),
+      };
+      error = null;
+    } catch (e) {
+      error = 'Could not reach the pronunciation packs. Check the internet '
+          'connection.';
+    }
+    notifyListeners();
+  }
+
+  bool isInstalled(String id) => _installed.containsKey(id);
+
+  /// Installed, but the online pack has more recordings now.
+  bool hasUpdate(String id) {
+    final r = _remote?[id];
+    final v = _installed[id];
+    return r != null && v != null && r.version > v;
+  }
+
+  AudioPack? packFor(Accent accent, String word) =>
+      _remote?[packId(accent, PronunciationAudio.fileNameFor(word))];
+
+  /// The downloaded recording of [word], if any.
+  Future<File?> fileFor(String word, Accent accent) async {
+    await ensureReady();
+    final slug = PronunciationAudio.fileNameFor(word);
+    final f = File('${_dir!.path}/${accent.name}/$slug.mp3');
+    return await f.exists() ? f : null;
+  }
+
+  /// The recording of [word]: from the device, or downloaded now (a few
+  /// kilobytes). Null when there is no recording; throws when offline.
+  Future<File?> fetch(String word, Accent accent) async {
+    final local = await fileFor(word, accent);
+    if (local != null) return local;
+    final slug = PronunciationAudio.fileNameFor(word);
+    final key = '${accent.name}/$slug';
+    if (slug.isEmpty || _missing.contains(key)) return null;
+    final client = HttpClient();
+    try {
+      final req = await client.getUrl(
+          Uri.parse('$files/${accent.name}/${letterOf(slug)}/$slug.mp3'));
+      final res = await req.close();
+      if (res.statusCode == 404) {
+        await res.drain<void>();
+        _missing.add(key);
+        return null;
+      }
+      if (res.statusCode != 200) throw HttpException('HTTP ${res.statusCode}');
+      final f = File('${_dir!.path}/${accent.name}/$slug.mp3');
+      await f.parent.create(recursive: true);
+      final sink = f.openWrite();
+      await res.pipe(sink);
+      return f;
+    } finally {
+      client.close();
+    }
+  }
+
+  /// Downloads and unpacks one pack.
+  Future<bool> download(AudioPack pack) async {
+    await ensureReady();
+    if (downloading.containsKey(pack.id)) return false;
+    downloading[pack.id] = 0;
+    notifyListeners();
+    final tmp = File('${_dir!.path}/${pack.id}.zip');
+    try {
+      await _getToFile('$base/${pack.id}.zip', tmp, pack.bytes, (p) {
+        downloading[pack.id] = p;
+        notifyListeners();
+      });
+      final out = Directory('${_dir!.path}/${pack.accent.name}');
+      await out.create(recursive: true);
+      await extractFileToDisk(tmp.path, out.path);
+      _installed[pack.id] = pack.version;
+      await File('${_dir!.path}/installed.json')
+          .writeAsString(jsonEncode(_installed));
+      error = null;
+      return true;
+    } catch (e) {
+      error = 'The download did not finish. Check the internet connection '
+          'and try again.';
+      return false;
+    } finally {
+      downloading.remove(pack.id);
+      if (await tmp.exists()) await tmp.delete();
+      notifyListeners();
+    }
+  }
+
+  /// Total size of the packs of [accent] that are not installed yet.
+  int remainingBytes(Accent accent) => packs
+      .where((p) => p.accent == accent && (!isInstalled(p.id) || hasUpdate(p.id)))
+      .fold(0, (n, p) => n + p.bytes);
+
+  Future<void> downloadAll(Accent accent) async {
+    for (final p in packs.where((p) => p.accent == accent)) {
+      if (!isInstalled(p.id) || hasUpdate(p.id)) {
+        if (!await download(p)) break;
+      }
+    }
+  }
+
+  static Future<Uint8List> _get(String url) async {
+    final client = HttpClient();
+    try {
+      final req = await client.getUrl(Uri.parse(url));
+      final res = await req.close();
+      if (res.statusCode != 200) throw HttpException('HTTP ${res.statusCode}');
+      final bytes = <int>[];
+      await for (final chunk in res) {
+        bytes.addAll(chunk);
+      }
+      return Uint8List.fromList(bytes);
+    } finally {
+      client.close();
+    }
+  }
+
+  static Future<void> _getToFile(String url, File file, int expected,
+      void Function(double) onProgress) async {
+    final client = HttpClient();
+    try {
+      final req = await client.getUrl(Uri.parse(url));
+      final res = await req.close();
+      if (res.statusCode != 200) throw HttpException('HTTP ${res.statusCode}');
+      final total = res.contentLength > 0 ? res.contentLength : expected;
+      final sink = file.openWrite();
+      var got = 0;
+      await for (final chunk in res) {
+        sink.add(chunk);
+        got += chunk.length;
+        if (total > 0) onProgress((got / total).clamp(0, 1));
+      }
+      await sink.close();
+    } finally {
+      client.close();
+    }
+  }
+}
