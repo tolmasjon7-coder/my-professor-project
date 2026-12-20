@@ -8,6 +8,7 @@ import '../data/dictionary_apps.dart';
 import '../data/open_dictionary.dart';
 import '../models/content.dart';
 import '../theme.dart';
+import '../widgets/speak_button.dart';
 import '../widgets/common.dart';
 import '../widgets/general_pronunciation.dart';
 import '../widgets/level_badge.dart';
@@ -187,6 +188,10 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
               _AppCard(app: app, word: _query.text.trim()),
         ],
       ),
+      const SectionTitle('Read aloud',
+          subtitle: 'Collocations and example sentences are read by your '
+              'device\'s voice: tap 🔊'),
+      const ReadAloudAccentSwitch(),
       const SectionTitle('Pronunciation packs'),
       const AppCard(child: PronunciationPacksCard()),
       const SectionTitle('CEFR levels'),
@@ -408,7 +413,8 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
                                 style: theme.textTheme.bodySmall
                                     ?.copyWith(color: AppColors.ink)),
                           ),
-                          const SizedBox(width: 6),
+                          SpeakButton(p, size: 16),
+                          const SizedBox(width: 4),
                           WordLevelBadge(p, phrase: true),
                         ],
                       ),
@@ -930,11 +936,17 @@ class OpenEntryScreen extends StatelessWidget {
                     for (final e in s.examples)
                       Padding(
                         padding: const EdgeInsets.only(left: 34, top: 6),
-                        child: EmphasisText('“$e”',
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Expanded(child: EmphasisText('“$e”',
                             words: {entry.headword},
                             style: theme.textTheme.bodyMedium?.copyWith(
                                 fontStyle: FontStyle.italic,
-                                color: theme.colorScheme.onSurfaceVariant)),
+                                color: theme.colorScheme.onSurfaceVariant))),
+                            SpeakButton(e, size: 17),
+                          ],
+                        ),
                       ),
                     if (s.synonyms.isNotEmpty || s.antonyms.isNotEmpty)
                       Padding(

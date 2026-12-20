@@ -4,6 +4,7 @@ import '../app_scope.dart';
 import '../data/progress_store.dart';
 import '../models/content.dart';
 import '../theme.dart';
+import '../widgets/speak_button.dart';
 import '../widgets/common.dart';
 import '../widgets/fx.dart';
 import 'writing_screen.dart';
@@ -513,14 +514,22 @@ class _ExampleCard extends StatelessWidget {
                       ),
                       const SizedBox(height: 8),
                     ],
-                    EmphasisText(
-                      example.text,
-                      selectable: true,
-                      words: words,
-                      style: theme.textTheme.bodyLarge?.copyWith(
-                        fontStyle: FontStyle.italic,
-                        height: 1.5,
-                      ),
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Expanded(
+                          child: EmphasisText(
+                            example.text,
+                            selectable: true,
+                            words: words,
+                            style: theme.textTheme.bodyLarge?.copyWith(
+                              fontStyle: FontStyle.italic,
+                              height: 1.5,
+                            ),
+                          ),
+                        ),
+                        SpeakButton(example.text, size: 20),
+                      ],
                     ),
                     if (example.note != null) ...[
                       const SizedBox(height: 10),

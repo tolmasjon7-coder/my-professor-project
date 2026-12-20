@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'dictionary_screen.dart';
 import '../widgets/level_badge.dart';
+import '../widgets/speak_button.dart';
 
 import '../app_scope.dart';
 import '../models/content.dart';
@@ -973,7 +974,16 @@ class WordDetails extends StatelessWidget {
 
     // An example sentence with the word in bold.
     Widget exampleText(String text, {TextStyle? style}) => Text.rich(
-      TextSpan(children: _emphasise(text, word, bold)),
+      TextSpan(children: [
+        ..._emphasise(text, word, bold),
+        WidgetSpan(
+          alignment: PlaceholderAlignment.middle,
+          child: Padding(
+            padding: const EdgeInsets.only(left: 4),
+            child: SpeakButton(text, size: 17),
+          ),
+        ),
+      ]),
       style: (style ?? theme.textTheme.bodyMedium)?.copyWith(
         fontStyle: FontStyle.italic,
         height: 1.5,
@@ -1115,6 +1125,13 @@ class WordDetails extends StatelessWidget {
                           ),
                         ),
                       ),
+                      WidgetSpan(
+                        alignment: PlaceholderAlignment.middle,
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 4),
+                          child: SpeakButton(p.example, size: 17),
+                        ),
+                      ),
                     ]),
                     style: theme.textTheme.bodyMedium?.copyWith(height: 1.5),
                   ),
@@ -1181,6 +1198,13 @@ class WordDetails extends StatelessWidget {
                   Text.rich(
                     TextSpan(children: [
                       ..._emphasise(c, word, bold),
+                      WidgetSpan(
+                        alignment: PlaceholderAlignment.middle,
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 2),
+                          child: SpeakButton(c, size: 16),
+                        ),
+                      ),
                       WidgetSpan(
                         alignment: PlaceholderAlignment.middle,
                         child: Padding(
