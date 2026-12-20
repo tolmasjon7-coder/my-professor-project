@@ -7,11 +7,13 @@ word correctly; up to three voices are tried per accent.
 
 Usage: python record.py CHUNK CHUNKS PART PARTS OUTDIR
 """
-import sys, re, json, subprocess
+import sys, re, json, subprocess, shutil
 from pathlib import Path
 import numpy as np, onnxruntime as ort, sherpa_onnx
 from kokoro_onnx import Kokoro
 
+if not shutil.which('ffmpeg'):
+    sys.exit('ffmpeg is missing')
 chunk, chunks, part, parts, out = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), Path(sys.argv[5])
 so = ort.SessionOptions(); so.intra_op_num_threads = 1; so.inter_op_num_threads = 1
 k = Kokoro.from_session(ort.InferenceSession('models/kokoro-v1.0.onnx', so, providers=['CPUExecutionProvider']), 'models/voices-v1.0.bin')
