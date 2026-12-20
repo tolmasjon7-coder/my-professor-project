@@ -72,6 +72,17 @@ jobs:
         with:
           name: english-with-me-windows
           path: app/build/windows/x64/runner/Release/
+      - name: Build the Windows installer
+        shell: pwsh
+        run: |
+          choco install innosetup -y --no-progress
+          $version = (Select-String -Path pubspec.yaml -Pattern '^version:\s*([0-9.]+)').Matches[0].Groups[1].Value
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DAppVersion=$version" windows\installer.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v5
+        with:
+          name: english-with-me-setup
+          path: app/build/installer/english-with-me-setup.exe
 
   publish:
     needs: [android, windows]
@@ -88,6 +99,7 @@ jobs:
       - name: Package files
         run: |
           mv dist/english-with-me-android/english-with-me.apk english-with-me.apk
+          mv dist/english-with-me-setup/english-with-me-setup.exe english-with-me-setup.exe
           (cd dist/english-with-me-windows && zip -qr ../../english-with-me-windows.zip .)
       - name: Publish the "latest" release
         env:
@@ -95,8 +107,8 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           gh release delete latest --yes --cleanup-tag || true
-          gh release create latest english-with-me.apk english-with-me-windows.zip \
+          gh release create latest english-with-me.apk english-with-me-setup.exe english-with-me-windows.zip \
             --target "${{ github.sha }}" \
             --title "English with me (latest build)" \
-            --notes "Android: download english-with-me.apk and install it on the phone. Windows: download english-with-me-windows.zip, unzip it and run english_with_me.exe." \
+            --notes "Android: download english-with-me.apk and install it on the phone. Windows: download english-with-me-setup.exe and run it; it adds Start menu and desktop shortcuts. (english-with-me-windows.zip is the same app without an installer.)" \
             --prerelease
