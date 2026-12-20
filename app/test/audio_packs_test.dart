@@ -10,6 +10,11 @@ void main() {
     expect(PronunciationAudio.fileNameFor('Cause-and-effect'), 'cause_and_effect');
   });
 
+  test('phrase ids match the recording server (FNV-1a 64)', () {
+    expect(AudioPacks.phraseId('deplete natural resources'), '7919c4ffebc866aa');
+    expect(AudioPacks.phraseId('Café – naïve'), 'e0804d03f5bb0c00');
+  });
+
   test('a pack reads from the manifest', () {
     final p = AudioPack.fromJson('uk-s', {
       'accent': 'uk',

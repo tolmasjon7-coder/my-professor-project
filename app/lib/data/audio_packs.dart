@@ -69,6 +69,17 @@ class AudioPacks extends ChangeNotifier {
   /// Set when the last manifest or download failed (e.g. offline).
   String? error;
 
+  /// Stable id of a phrase recording: FNV-1a 64-bit of its UTF-8 text, as
+  /// 16 hex digits (the same function names the files on the server).
+  static String phraseId(String text) {
+    var h = -3750763034362895579; // 0xcbf29ce484222325
+    for (final b in utf8.encode(text)) {
+      h ^= b;
+      h *= 1099511628211; // 0x100000001b3, wraps modulo 2^64
+    }
+    return BigInt.from(h).toUnsigned(64).toRadixString(16).padLeft(16, '0');
+  }
+
   static String letterOf(String slug) {
     final c = slug.isEmpty ? '0' : slug[0];
     return RegExp(r'[a-z]').hasMatch(c) ? c : '0';
@@ -161,6 +172,34 @@ class AudioPacks extends ChangeNotifier {
     }
   }
 
+  /// The recording of a sentence or collocation: from the device, or
+  /// downloaded now. Null when there is no recording; throws when offline.
+  Future<File?> fetchPhrase(String text, Accent accent) async {
+    await ensureReady();
+    final id = phraseId(text);
+    final f = File('${_dir!.path}/phrases/${accent.name}/$id.mp3');
+    if (await f.exists()) return f;
+    final key = 'p/${accent.name}/$id';
+    if (_missing.contains(key)) return null;
+    final client = HttpClient();
+    try {
+      final req = await client.getUrl(Uri.parse(
+          '$files/phrases/${accent.name}/${id.substring(0, 2)}/$id.mp3'));
+      final res = await req.close();
+      if (res.statusCode == 404) {
+        await res.drain<void>();
+        _missing.add(key);
+        return null;
+      }
+      if (res.statusCode != 200) throw HttpException('HTTP ${res.statusCode}');
+      await f.parent.create(recursive: true);
+      await res.pipe(f.openWrite());
+      return f;
+    } finally {
+      client.close();
+    }
+  }
+
   /// Downloads and unpacks one pack.
   Future<bool> download(AudioPack pack) async {
     await ensureReady();
@@ -173,7 +212,11 @@ class AudioPacks extends ChangeNotifier {
         downloading[pack.id] = p;
         notifyListeners();
       });
-      final out = Directory('${_dir!.path}/${pack.accent.name}');
+      // Word packs are named by letter; phrase packs ("p0"–"pf") hold the
+      // sentence and collocation readings.
+      final out = Directory(pack.letter.startsWith('p') && pack.letter.length == 2
+          ? '${_dir!.path}/phrases/${pack.accent.name}'
+          : '${_dir!.path}/${pack.accent.name}');
       await out.create(recursive: true);
       await extractFileToDisk(tmp.path, out.path);
       _installed[pack.id] = pack.version;

@@ -1,7 +1,9 @@
+import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'audio_packs.dart';
 import 'pronunciation_audio.dart';
 
 /// Reads collocations, phrases and example sentences aloud with the
@@ -16,6 +18,7 @@ class ReadAloud extends ChangeNotifier {
   static const _accentKey = 'readAloudAccent';
 
   FlutterTts? _tts;
+  AudioPlayer? _player;
   Accent accent = Accent.uk;
   bool _loaded = false;
 
@@ -33,6 +36,10 @@ class ReadAloud extends ChangeNotifier {
       !kIsWeb &&
       (defaultTargetPlatform == TargetPlatform.android ||
           defaultTargetPlatform == TargetPlatform.windows);
+
+  AudioPlayer get _audio => _player ??= (AudioPlayer()
+    ..setReleaseMode(ReleaseMode.stop)
+    ..onPlayerComplete.listen((_) => _done()));
 
   Future<void> _ensure() async {
     if (_tts != null) return;
@@ -76,10 +83,29 @@ class ReadAloud extends ChangeNotifier {
     final accent = voice ?? this.accent;
     if (isSpeaking(text, accent)) {
       await tts.stop();
+      await _player?.stop();
       _done();
       return;
     }
     await tts.stop();
+    await _player?.stop();
+    problem = null;
+    speaking = text;
+    speakingAccent = accent;
+    notifyListeners();
+    // A recorded reading (Kokoro voices, checked) if there is one;
+    // otherwise the device's own voice.
+    try {
+      final file = await AudioPacks.instance.fetchPhrase(text, accent);
+      if (file != null) {
+        if (!isSpeaking(text, accent)) return;
+        await _audio.play(DeviceFileSource(file.path));
+        return;
+      }
+    } catch (_) {
+      // Offline or not downloadable: fall back to the device voice.
+    }
+    if (!isSpeaking(text, accent)) return;
     final lang = accent == Accent.uk ? 'en-GB' : 'en-US';
     problem = null;
     // Each setting is tried on its own: if one is not supported on this
