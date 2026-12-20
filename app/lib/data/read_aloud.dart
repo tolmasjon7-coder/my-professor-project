@@ -74,23 +74,55 @@ class ReadAloud extends ChangeNotifier {
     }
     await tts.stop();
     final lang = accent == Accent.uk ? 'en-GB' : 'en-US';
+    problem = null;
+    // Each setting is tried on its own: if one is not supported on this
+    // platform, the text is still read.
     try {
-      final ok = await tts.isLanguageAvailable(lang);
-      if (ok == false) {
-        problem = 'This device has no ${accent == Accent.uk ? 'British' : 'American'} '
-            'voice. Install one in the system text-to-speech settings.';
+      if (defaultTargetPlatform == TargetPlatform.windows) {
+        await _chooseWindowsVoice(tts, lang);
       } else {
-        problem = null;
+        if (await tts.isLanguageAvailable(lang) == false) {
+          problem = _noVoice;
+        }
+        await tts.setLanguage(lang);
       }
-      await tts.setLanguage(lang);
+    } catch (_) {}
+    try {
       // Android's normal rate is 0.5; Windows uses 1.0 for normal.
       await tts.setSpeechRate(
           defaultTargetPlatform == TargetPlatform.android ? 0.45 : 0.9);
-      speaking = text;
-      notifyListeners();
+    } catch (_) {}
+    speaking = text;
+    notifyListeners();
+    try {
       await tts.speak(_clean(text));
     } catch (_) {
       _done();
+    }
+  }
+
+  String get _noVoice =>
+      'This device has no ${accent == Accent.uk ? 'British' : 'American'} '
+      'voice, so another English voice is used. You can add one in the '
+      'system speech settings.';
+
+  /// Windows: pick a voice for [lang] ("en-GB"/"en-US") from the installed
+  /// voices, else any English voice.
+  Future<void> _chooseWindowsVoice(FlutterTts tts, String lang) async {
+    final voices = [
+      for (final v in (await tts.getVoices as List? ?? const []))
+        if (v is Map) {for (final e in v.entries) '${e.key}': '${e.value}'},
+    ];
+    String norm(String? l) => (l ?? '').toLowerCase().replaceAll('_', '-');
+    Map<String, String>? pick = voices
+        .where((v) => norm(v['locale']) == lang.toLowerCase())
+        .firstOrNull;
+    if (pick == null) {
+      problem = _noVoice;
+      pick = voices.where((v) => norm(v['locale']).startsWith('en')).firstOrNull;
+    }
+    if (pick != null) {
+      await tts.setVoice({'name': pick['name']!, 'locale': pick['locale']!});
     }
   }
 
