@@ -67,10 +67,15 @@ jobs:
     needs: record
     if: always()
     runs-on: ubuntu-latest
+    concurrency:
+      group: audio-branch-writes
+      cancel-in-progress: false
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: refs/heads/audio-packs
       - uses: actions/download-artifact@v5
         with:
           path: dl
@@ -88,7 +93,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add uk us recording/logs
           git commit -q -m "Add recordings from run ${{ github.run_number }}" || exit 0
-          for i in 1 2 3 4; do git pull -q --rebase origin audio-packs && git push -q origin HEAD:audio-packs && break; sleep 10; done
+          for i in 1 2 3 4; do git pull -q --rebase origin refs/heads/audio-packs && git push -q origin HEAD:refs/heads/audio-packs && break; sleep 10; done
       - run: python3 recording/build_packs.py
       - run: recording/publish.sh
         env:

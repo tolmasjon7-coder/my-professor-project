@@ -5,7 +5,7 @@ name: Pronunciation packs
 on:
   push:
     branches: [audio-packs]
-    paths: ['uk/**', 'us/**']
+    paths: ['uk/**', 'us/**', 'phrases/**']
   workflow_dispatch:
 
 concurrency:

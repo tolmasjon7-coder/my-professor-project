@@ -1,0 +1,53 @@
+name: Add clips from an earlier run
+
+# Adds the clips saved as artifacts by an earlier "Record pronunciations" run
+# whose collect step failed. The run id is in recording/recover-request.txt.
+on:
+  push:
+    branches: [audio-packs]
+    paths: ['recording/recover-request.txt']
+
+concurrency:
+  group: audio-branch-writes
+  cancel-in-progress: false
+
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/heads/audio-packs
+      - name: Which run
+        id: run
+        run: echo "id=$(grep -o '[0-9]\{6,\}' recording/recover-request.txt | head -1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v5
+        with:
+          run-id: ${{ steps.run.outputs.id }}
+          github-token: ${{ github.token }}
+          pattern: clips-*
+          path: dl
+      - name: Add the clips to the branch
+        run: |
+          mkdir -p recording/logs
+          for d in dl/clips-*; do
+            for acc in uk us; do
+              [ -d "$d/$acc" ] && cp -rn "$d/$acc" .
+            done
+            cp -n "$d"/log_*.jsonl recording/logs/ 2>/dev/null || true
+          done
+          rm -rf dl
+          echo "uk: $(find uk -name '*.mp3' | wc -l)  us: $(find us -name '*.mp3' | wc -l)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add uk us recording/logs
+          git commit -q -m "Add recordings from run ${{ steps.run.outputs.id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin refs/heads/audio-packs && git push -q origin HEAD:refs/heads/audio-packs && break; sleep 15; done
+      - run: python3 recording/build_packs.py
+      - run: recording/publish.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
