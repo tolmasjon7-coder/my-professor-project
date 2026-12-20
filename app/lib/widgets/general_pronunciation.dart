@@ -98,10 +98,10 @@ class _PronunciationPacksCardState extends State<PronunciationPacksCard> {
                   ? (packs.error ?? 'Checking which recordings are available…')
                   : 'Recordings of about '
                       '${all.where((p) => p.accent == Accent.uk).fold(0, (n, p) => n + p.count)}'
-                      ' words in each accent, in packs by first letter. A '
-                      'pack downloads by itself the first time you play a '
-                      'word from it; or download everything now to use the '
-                      'dictionary offline.',
+                      ' words, example sentences and collocations in each '
+                      'accent so far. A recording downloads by itself the '
+                      'first time you play it; download the packs to hear '
+                      'everything offline.',
               style: theme.textTheme.bodySmall
                   ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
             ),
