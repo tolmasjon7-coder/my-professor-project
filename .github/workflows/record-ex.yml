@@ -87,7 +87,9 @@ jobs:
           path: dl
       - name: Shards for the release
         run: |
-          b=$(head -1 recording/ex-request.txt); echo "b=$b" >> "$GITHUB_ENV"
+          # the batch this run recorded, even if the branch already asks for the next
+          git fetch -q --depth 1 origin ${{ github.sha }}
+          b=$(git show FETCH_HEAD:recording/ex-request.txt | head -1); echo "b=$b" >> "$GITHUB_ENV"
           python3 recording/build_shards.py "$b" dl dist
           mkdir -p recording/logs
           cat dl/ex-clips-*/ex*log_*.jsonl | gzip -9 > "recording/logs/ex${b}log.jsonl.gz"
