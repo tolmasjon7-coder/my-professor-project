@@ -76,12 +76,14 @@ class AudioPacks extends ChangeNotifier {
   /// Stable id of a phrase recording: FNV-1a 64-bit of its UTF-8 text, as
   /// 16 hex digits (the same function names the files on the server).
   static String phraseId(String text) {
-    var h = -3750763034362895579; // 0xcbf29ce484222325
+    // FNV-1a, 64-bit; BigInt keeps it exact on every platform
+    final mask = (BigInt.one << 64) - BigInt.one;
+    final prime = BigInt.from(1099511628211);
+    var h = BigInt.parse('cbf29ce484222325', radix: 16);
     for (final b in utf8.encode(text)) {
-      h ^= b;
-      h *= 1099511628211; // 0x100000001b3, wraps modulo 2^64
+      h = ((h ^ BigInt.from(b)) * prime) & mask;
     }
-    return BigInt.from(h).toUnsigned(64).toRadixString(16).padLeft(16, '0');
+    return h.toRadixString(16).padLeft(16, '0');
   }
 
   static String letterOf(String slug) {

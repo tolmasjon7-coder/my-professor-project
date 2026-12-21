@@ -2,35 +2,89 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/audio_availability.dart';
 import '../data/audio_packs.dart';
+import '../data/dictionary_ipa.dart';
 import '../data/pronunciation_audio.dart';
 import '../theme.dart';
 
-/// UK and US play buttons for a general-dictionary word. A recording is
-/// downloaded the first time it is played (a few kilobytes) and kept on the
-/// device; whole packs can be downloaded from the Dictionary page.
+/// UK and US pronunciation of a general-dictionary word: the IPA, and a play
+/// button where a checked recording exists. A recording is downloaded the
+/// first time it is played (a few kilobytes) and kept on the device; whole
+/// packs can be downloaded from the Dictionary page.
 class GeneralPronunciation extends StatelessWidget {
-  const GeneralPronunciation({super.key, required this.word, this.onHero = false});
+  const GeneralPronunciation({
+    super.key,
+    required this.word,
+    this.onHero = false,
+    this.partsOfSpeech = const [],
+    this.buttons = true,
+  });
+
+  /// Whether to show play buttons (the IPA is always shown).
+  final bool buttons;
 
   final String word;
   final bool onHero;
 
+  /// The entry's parts of speech, to label pronunciations that differ by
+  /// part of speech (record: noun /ˈrekɔːd/, verb /rɪˈkɔːd/).
+  final List<String> partsOfSpeech;
+
   @override
   Widget build(BuildContext context) {
-    if (!AudioPacks.instance.supported) return const SizedBox.shrink();
     final audio = PronunciationAudio.instance;
     final available = AudioAvailability.instance;
+    final ipa = DictionaryIpa.instance;
+    ipa.load();
+    final canPlay = buttons && AudioPacks.instance.supported;
     return ListenableBuilder(
-      listenable: Listenable.merge([audio, available]),
+      listenable: Listenable.merge([audio, available, ipa]),
       builder: (context, _) => Wrap(
-        spacing: 8,
-        runSpacing: 6,
+        spacing: 18,
+        runSpacing: 8,
+        crossAxisAlignment: WrapCrossAlignment.center,
         children: [
           for (final accent in Accent.values)
-            if (available.hasWord(word, accent))
-              _button(context, accent, audio.isPlaying(word, accent)),
+            if (canPlay && available.hasWord(word, accent) ||
+                ipa.of(word, accent).isNotEmpty)
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  if (canPlay && available.hasWord(word, accent))
+                    _button(context, accent, audio.isPlaying(word, accent))
+                  else
+                    _accentLabel(context, accent),
+                  const SizedBox(width: 8),
+                  Flexible(
+                    child: _ipaText(context,
+                        ipa.of(word, accent, partsOfSpeech: partsOfSpeech)),
+                  ),
+                ],
+              ),
         ],
       ),
     );
+  }
+
+  Widget _accentLabel(BuildContext context, Accent accent) => Text(
+        accent == Accent.uk ? 'UK' : 'US',
+        style: Theme.of(context).textTheme.labelLarge?.copyWith(
+            color: AppColors.ink, fontWeight: FontWeight.w700),
+      );
+
+  Widget _ipaText(BuildContext context, List<IpaVariant> variants) {
+    if (variants.isEmpty) return const SizedBox.shrink();
+    final theme = Theme.of(context);
+    final ipaStyle = theme.textTheme.titleMedium?.copyWith(
+        color: AppColors.ink, fontWeight: FontWeight.w500, height: 1.3);
+    final labelStyle = theme.textTheme.labelMedium?.copyWith(
+        color: AppColors.ink.withValues(alpha: 0.65), fontStyle: FontStyle.italic);
+    return SelectableText.rich(TextSpan(children: [
+      for (final (i, v) in variants.indexed) ...[
+        if (i > 0) TextSpan(text: '  ·  ', style: labelStyle),
+        TextSpan(text: '/${v.ipa}/', style: ipaStyle),
+        if (v.label.isNotEmpty) TextSpan(text: ' ${v.label}', style: labelStyle),
+      ],
+    ]));
   }
 
   Widget _button(BuildContext context, Accent accent, bool playing) {
