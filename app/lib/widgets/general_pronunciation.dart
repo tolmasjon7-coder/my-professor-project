@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/audio_availability.dart';
 import '../data/audio_packs.dart';
 import '../data/pronunciation_audio.dart';
 import '../theme.dart';
@@ -17,14 +18,16 @@ class GeneralPronunciation extends StatelessWidget {
   Widget build(BuildContext context) {
     if (!AudioPacks.instance.supported) return const SizedBox.shrink();
     final audio = PronunciationAudio.instance;
+    final available = AudioAvailability.instance;
     return ListenableBuilder(
-      listenable: audio,
+      listenable: Listenable.merge([audio, available]),
       builder: (context, _) => Wrap(
         spacing: 8,
         runSpacing: 6,
         children: [
           for (final accent in Accent.values)
-            _button(context, accent, audio.isPlaying(word, accent)),
+            if (available.hasWord(word, accent))
+              _button(context, accent, audio.isPlaying(word, accent)),
         ],
       ),
     );

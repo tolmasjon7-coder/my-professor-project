@@ -1,11 +1,13 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/audio_availability.dart';
 import '../data/pronunciation_audio.dart';
 import '../data/read_aloud.dart';
 import '../theme.dart';
 
-/// Two small buttons, UK and US, that read [text] aloud with the device's
-/// British or American voice. Tapping the one that is playing stops it.
+/// Small UK and US buttons that play the verified recording of [text];
+/// an accent without a clear recording has no button. Tapping the one that
+/// is playing stops it.
 class SpeakButton extends StatelessWidget {
   const SpeakButton(this.text, {super.key, this.size = 18, this.color});
 
@@ -16,15 +18,22 @@ class SpeakButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final reader = ReadAloud.instance;
+    final available = AudioAvailability.instance;
     if (!reader.supported) return const SizedBox.shrink();
     return ListenableBuilder(
-      listenable: reader,
-      builder: (context, _) => Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          for (final a in Accent.values) _one(context, reader, a),
-        ],
-      ),
+      listenable: Listenable.merge([reader, available]),
+      builder: (context, _) {
+        // Only accents with a verified recording get a button.
+        final accents = [
+          for (final a in Accent.values)
+            if (available.hasPhrase(text, a)) a,
+        ];
+        if (accents.isEmpty) return const SizedBox.shrink();
+        return Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [for (final a in accents) _one(context, reader, a)],
+        );
+      },
     );
   }
 

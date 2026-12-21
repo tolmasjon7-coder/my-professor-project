@@ -41,8 +41,6 @@ dependencies:
   android_intent_plus: ^6.1.0
   archive: ^4.7.1
   path_provider: ^2.1.7
-  flutter_tts: ^4.2.5
-
 dev_dependencies:
   flutter_test:
     sdk: flutter

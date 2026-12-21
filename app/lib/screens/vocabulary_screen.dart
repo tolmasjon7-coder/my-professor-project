@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/audio_availability.dart';
 import '../data/audio_packs.dart';
 import 'dictionary_screen.dart';
 import '../widgets/level_badge.dart';
@@ -1502,13 +1503,16 @@ class Pronunciation extends StatelessWidget {
     final audio = PronunciationAudio.instance;
     audio.load();
     return ListenableBuilder(
-      listenable: audio,
+      listenable: Listenable.merge([audio, AudioAvailability.instance]),
       builder: (context, _) {
         // A word without a bundled recording can still be heard: its
         // recording is downloaded from the pronunciation server if it has one.
         final online = AudioPacks.instance.supported;
-        final hasUk = audio.has(word.word, Accent.uk) || online;
-        final hasUs = audio.has(word.word, Accent.us) || online;
+        final available = AudioAvailability.instance;
+        final hasUk = audio.has(word.word, Accent.uk) ||
+            (online && available.hasWord(word.word, Accent.uk));
+        final hasUs = audio.has(word.word, Accent.us) ||
+            (online && available.hasWord(word.word, Accent.us));
         final showUs = word.ipaUs != null &&
             (word.ipaUs != word.ipaUk || hasUs);
         return Wrap(

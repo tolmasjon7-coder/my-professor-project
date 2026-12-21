@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'app_scope.dart';
+import 'data/audio_availability.dart';
 import 'data/cefr_levels.dart';
 import 'data/content_repository.dart';
 import 'data/progress_store.dart';
@@ -12,6 +13,8 @@ Future<void> main() async {
   AppBinding.ensureInitialized();
   final content = await ContentRepository.load();
   await CefrLevels.load(content);
+  // Which recordings exist; play buttons appear once it is read.
+  AudioAvailability.instance.load();
   final progress = await ProgressStore.load();
   final zoom = await ZoomController.load();
   runApp(EnglishWithMeApp(content: content, progress: progress, zoom: zoom));
