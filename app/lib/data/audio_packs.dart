@@ -55,6 +55,10 @@ class AudioPacks extends ChangeNotifier {
   static const files = 'https://raw.githubusercontent.com/tolmasjon7-coder/'
       'my-professor-project/audio-packs';
 
+  /// Local folder of sentence readings. Its name changes when readings on the
+  /// server were improved, so older copies on the device are not used.
+  static const phraseDir = 'phrases-v2';
+
   /// Words already looked for online without a recording (this session).
   final Set<String> _missing = {};
 
@@ -177,7 +181,7 @@ class AudioPacks extends ChangeNotifier {
   Future<File?> fetchPhrase(String text, Accent accent) async {
     await ensureReady();
     final id = phraseId(text);
-    final f = File('${_dir!.path}/phrases/${accent.name}/$id.mp3');
+    final f = File('${_dir!.path}/$phraseDir/${accent.name}/$id.mp3');
     if (await f.exists()) return f;
     final key = 'p/${accent.name}/$id';
     if (_missing.contains(key)) return null;
@@ -215,7 +219,7 @@ class AudioPacks extends ChangeNotifier {
       // Word packs are named by letter; phrase packs ("p0"–"pf") hold the
       // sentence and collocation readings.
       final out = Directory(pack.letter.startsWith('p') && pack.letter.length == 2
-          ? '${_dir!.path}/phrases/${pack.accent.name}'
+          ? '${_dir!.path}/$phraseDir/${pack.accent.name}'
           : '${_dir!.path}/${pack.accent.name}');
       await out.create(recursive: true);
       await extractFileToDisk(tmp.path, out.path);
