@@ -1,0 +1,148 @@
+"""Last pass for every remaining gap (recording/gaps.json): words never
+reached by the second pass, the app's IELTS words without a clip, and
+sentence/collocation readings that failed their check.
+
+Same Kokoro model, speed, trimming and MP3 settings as the first pass, but
+all six voices of the accent are tried and a stronger recogniser (Whisper
+medium.en) judges: a clip is kept when it hears the word exactly, or when
+what it heard sounds the same (espeak phonemes at least 85% alike), as in
+the second pass used for the app's IELTS words. An extra sound before the
+word ("a component") is always rejected.
+
+Usage: python fill_gaps.py CHUNK CHUNKS PART PARTS OUTDIR
+"""
+import sys, re, json, subprocess, shutil, difflib
+from pathlib import Path
+import numpy as np, onnxruntime as ort, sherpa_onnx
+from kokoro_onnx import Kokoro
+
+if not shutil.which('ffmpeg'):
+    sys.exit('ffmpeg is missing')
+chunk, chunks, part, parts, out = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), Path(sys.argv[5])
+so = ort.SessionOptions(); so.intra_op_num_threads = 1; so.inter_op_num_threads = 1
+k = Kokoro.from_session(ort.InferenceSession('models/kokoro-v1.0.onnx', so, providers=['CPUExecutionProvider']), 'models/voices-v1.0.bin')
+M = 'models/sherpa-onnx-whisper-medium.en/medium.en-'
+asr = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=M+'encoder.int8.onnx', decoder=M+'decoder.int8.onnx',
+        tokens=M+'tokens.txt', num_threads=1, language='en', task='transcribe')
+VOICES = {'uk': ['bf_emma', 'bm_george', 'bf_isabella', 'bm_lewis', 'bf_alice', 'bm_daniel'],
+          'us': ['af_heart', 'am_michael', 'af_bella', 'am_fenrir', 'af_nicole', 'am_puck']}
+LANG = {'uk': 'en-gb', 'us': 'en-us'}
+PRE = re.compile(r"^(a|an|the|i|uh|um)\b", re.I)
+
+def norm(s):
+    s = s.lower().replace('24', 'twenty four').replace('-', ' ')
+    s = re.sub(r"[^a-z' ]+", ' ', s)
+    s = re.sub(r'\s+', ' ', s).strip()
+    for a, b in (('yze', 'yse'), ('iza', 'isa'), ('ize', 'ise'), ('izi', 'isi'), ('our', 'or'), ('ll', 'l'), ('tre', 'ter')):
+        s = s.replace(a, b)
+    s = re.sub(r"^(a|an|the) (?!.*\bthe\b)", '', s) if not s.startswith('the ') else s
+    return s
+
+
+def trim(a, sr):
+    env = np.abs(a); thr = max(env.max() * 0.02, 1e-4)
+    idx = np.where(env > thr)[0]
+    a = a[max(0, idx[0] - int(sr*.03)): idx[-1] + int(sr*.06)]
+    a = a / (np.abs(a).max() + 1e-9) * 0.89
+    return np.concatenate([np.zeros(int(sr*.05)), a, np.zeros(int(sr*.08))])
+
+
+def loose(s):
+    s = s.lower().replace('24', 'twentyfour')
+    s = re.sub(r'[^a-z]', '', s)
+    for a, b in (('ae', 'e'), ('oe', 'e'), ('eing', 'ing'), ('eable', 'able'), ('ogue', 'og'), ('yse', 'yze'),
+                 ('ise', 'ize'), ('isa', 'iza'), ('our', 'or'), ('ll', 'l'), ('tre', 'ter'), ('ence', 'ense')):
+        s = s.replace(a, b)
+    return re.sub(r'^(a|an|the)', '', s)
+
+
+
+def heard(a, sr):
+    a = np.concatenate([np.zeros(int(sr*.3), 'float32'), a.astype('float32'), np.zeros(int(sr*.3), 'float32')])
+    s = asr.create_stream(); s.accept_waveform(sr, a); asr.decode_stream(s); return s.result.text.strip()
+
+def phon(t, lang):
+    t = re.sub(r"[^A-Za-z0-9' -]", ' ', t).strip()
+    return re.sub(r'[ˈˌ ː.]', '', k.tokenizer.phonemize(t, lang)) if t else ''
+
+def mp3(a, sr, path):
+    pcm = (np.clip(a, -1, 1) * 32767).astype('<i2').tobytes()
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-',
+                    '-ar', '24000', '-b:a', '32k', '-c:a', 'libmp3lame', '-map_metadata', '-1', str(path)],
+                   input=pcm, check=True)
+
+def letter(slug):
+    c = slug[:1]
+    return c if 'a' <= c <= 'z' else '0'
+
+# British and American spellings of the same word count as the same word
+# (the recogniser writes American spelling, the app's texts are British).
+SPELL = {'ageing': 'aging', 'programme': 'program', 'programmes': 'programs', 'grey': 'gray',
+         'tyre': 'tire', 'tyres': 'tires', 'cheque': 'check', 'kerb': 'curb', 'mould': 'mold',
+         'plough': 'plow', 'storey': 'story', 'storeys': 'stories', 'sceptical': 'skeptical',
+         'licence': 'license', 'defence': 'defense', 'offence': 'offense', 'practise': 'practice',
+         'manoeuvre': 'maneuver', 'aluminium': 'aluminum', 'judgement': 'judgment',
+         'enrol': 'enroll', 'fulfil': 'fulfill', 'distil': 'distill', 'instil': 'instill',
+         'catalogue': 'catalog', 'dialogue': 'dialog', 'analogue': 'analog', 'pyjamas': 'pajamas',
+         'whilst': 'while', 'amongst': 'among', 'percent': 'per cent'}
+
+def spelling(w):
+    w = SPELL.get(w, w)
+    for a, b in (('ae', 'e'), ('oe', 'e'), ('ise', 'ize'), ('isa', 'iza'), ('yse', 'yze'),
+                 ('our', 'or'), ('ll', 'l'), ('tre', 'ter'), ('ogue', 'og')):
+        w = w.replace(a, b)
+    return w
+
+def words(s):
+    return [spelling(w) for w in re.sub(r'[^a-z0-9 ]', ' ', norm(s).replace('-', ' ')).split()]
+
+# Phrases try the voices the first pass did not use first.
+PHRASE_VOICES = {'uk': ['bf_isabella', 'bm_lewis', 'bf_alice', 'bm_daniel', 'bf_emma', 'bm_george'],
+                 'us': ['af_bella', 'am_fenrir', 'af_nicole', 'am_puck', 'af_heart', 'am_michael']}
+
+tasks = json.load(open('recording/gaps.json'))
+mine = [r for i, r in enumerate(tasks) if i % chunks == chunk]
+mine = [r for i, r in enumerate(mine) if i % parts == part]
+out.mkdir(parents=True, exist_ok=True)
+log = open(out / f'glog_{chunk}_{part}.jsonl', 'a')
+for kind, text, key, acc, spoken in mine:
+    lang = LANG[acc]; best = None
+    if kind == 'word':
+        target = phon(text, lang)
+        for v in VOICES[acc]:
+            try:
+                a, sr = k.create(text, voice=v, speed=0.9, lang=lang)
+            except Exception:
+                break
+            a = trim(a, sr); got = heard(a, sr)
+            if PRE.match(re.sub(r'^[^A-Za-z]+', '', got)) and not PRE.match(text):
+                sim = 0.0
+            else:
+                exact = loose(got) == loose(text) or norm(got) == norm(text)
+                sim = 1.0 if exact else difflib.SequenceMatcher(None, target, phon(got, lang)).ratio()
+            if best is None or sim > best[0]:
+                best = (sim, a, sr, v, got)
+            if sim >= 1.0:
+                break
+        ok = best is not None and best[0] >= 0.85
+        dst = out / acc / letter(key) / f'{key}.mp3'
+    else:
+        for v in PHRASE_VOICES[acc]:
+            try:
+                a, sr = k.create(spoken, voice=v, speed=0.95, lang=lang)
+            except Exception:
+                break
+            a = trim(a, sr); got = heard(a, sr)
+            x, y = words(got), words(spoken)
+            sim = difflib.SequenceMatcher(None, x, y).ratio() if x and y else 0.0
+            if best is None or sim > best[0]:
+                best = (sim, a, sr, v, got)
+            if sim >= 0.9:
+                break
+        ok = best is not None and best[0] >= 0.9
+        dst = out / 'phrases' / acc / key[:2] / f'{key}.mp3'
+    if ok:
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        mp3(best[1], best[2], dst)
+    log.write(json.dumps({'kind': kind, 'key': key, 'acc': acc, 'ok': ok, 'voice': best and best[3],
+                          'sim': best and round(best[0], 3), 'heard': best and best[4]}) + '\n'); log.flush()

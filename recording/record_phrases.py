@@ -57,8 +57,29 @@ def heard(a, sr):
     a = np.concatenate([np.zeros(int(sr*.3), 'float32'), a.astype('float32'), np.zeros(int(sr*.3), 'float32')])
     s = asr.create_stream(); s.accept_waveform(sr, a); asr.decode_stream(s); return s.result.text.strip()
 
+# British and American spellings of the same word count as the same word
+# (the recogniser writes American spelling, the app's texts are British).
+SPELL = {'ageing': 'aging', 'programme': 'program', 'programmes': 'programs', 'grey': 'gray',
+         'tyre': 'tire', 'tyres': 'tires', 'cheque': 'check', 'kerb': 'curb', 'mould': 'mold',
+         'plough': 'plow', 'storey': 'story', 'storeys': 'stories', 'sceptical': 'skeptical',
+         'licence': 'license', 'defence': 'defense', 'offence': 'offense', 'practise': 'practice',
+         'manoeuvre': 'maneuver', 'aluminium': 'aluminum', 'judgement': 'judgment',
+         'enrol': 'enroll', 'fulfil': 'fulfill', 'distil': 'distill', 'instil': 'instill',
+         'catalogue': 'catalog', 'dialogue': 'dialog', 'analogue': 'analog', 'pyjamas': 'pajamas',
+         'whilst': 'while', 'amongst': 'among', 'percent': 'per cent'}
+
+def spelling(w):
+    w = SPELL.get(w, w)
+    for a, b in (('ae', 'e'), ('oe', 'e'), ('ise', 'ize'), ('isa', 'iza'), ('yse', 'yze'),
+                 ('our', 'or'), ('ll', 'l'), ('tre', 'ter'), ('ogue', 'og')):
+        w = w.replace(a, b)
+    return w
+
+def words(s):
+    return [spelling(w) for w in re.sub(r'[^a-z0-9 ]', ' ', norm(s).replace('-', ' ')).split()]
+
 def score(h, w):
-    a, b = norm(h).split(), norm(w).split()
+    a, b = words(h), words(w)
     return difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0.0
 
 def mp3(a, sr, path):
@@ -67,11 +88,12 @@ def mp3(a, sr, path):
                     '-ar', '24000', '-b:a', '32k', '-c:a', 'libmp3lame', '-map_metadata', '-1', str(path)],
                    input=pcm, check=True)
 
-rows = json.load(open('recording/phrases.json'))
+import os
+rows = json.load(open(os.environ.get('PHRASES', 'recording/phrases.json')))
 mine = [r for i, r in enumerate(rows) if i % chunks == chunk]
 mine = [r for i, r in enumerate(mine) if i % parts == part]
 out.mkdir(parents=True, exist_ok=True)
-log = open(out / f'plog_{chunk}_{part}.jsonl', 'a')
+log = open(out / f"{os.environ.get('LOG_PREFIX', 'plog')}_{chunk}_{part}.jsonl", 'a')
 for pid, text, spoken in mine:
     for acc in ('uk', 'us'):
         if Path('phrases', acc, pid[:2], pid + '.mp3').exists():
