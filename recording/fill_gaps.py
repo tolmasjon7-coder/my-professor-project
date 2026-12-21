@@ -100,7 +100,8 @@ def words(s):
 PHRASE_VOICES = {'uk': ['bf_isabella', 'bm_lewis', 'bf_alice', 'bm_daniel', 'bf_emma', 'bm_george'],
                  'us': ['af_bella', 'am_fenrir', 'af_nicole', 'am_puck', 'af_heart', 'am_michael']}
 
-tasks = json.load(open('recording/gaps.json'))
+import os
+tasks = json.load(open(os.environ.get('GAPS', 'recording/gaps.json')))
 mine = [r for i, r in enumerate(tasks) if i % chunks == chunk]
 mine = [r for i, r in enumerate(mine) if i % parts == part]
 out.mkdir(parents=True, exist_ok=True)

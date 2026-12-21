@@ -1,0 +1,110 @@
+name: Fill gaps (retry chunk)
+
+# Last pass for every remaining gap (recording/gaps.json, recording/fill_gaps.py):
+# words, IELTS words and failed sentence readings; six voices, Whisper medium.en.
+# Runs when recording/gaps-request.txt changes.
+on:
+  push:
+    branches: [audio-packs]
+    paths: ['recording/gaps-retry-request.txt']
+  workflow_dispatch:
+
+concurrency:
+  group: fill-gaps-retry
+  cancel-in-progress: false
+
+env:
+  CHUNKS: 20
+  LOG_PREFIX: glog3
+  GAPS: recording/gaps_retry.json
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Tools
+        run: |
+          # A broken third-party apt source must not stop ffmpeg from installing.
+          sudo apt-get update -q || true
+          sudo apt-get install -y -q ffmpeg
+          ffmpeg -version | head -1
+          pip install -q -r recording/requirements.txt
+      - name: Models (checked against the ones used before)
+        run: |
+          mkdir -p models && cd models
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-medium.en.tar.bz2 | tar xj
+          sha256sum -c - <<'SUMS'
+          7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
+          5a8e3a36619e0b67db9320eef3152db59d4b440f5ce0212d2c162a61b750bf80  sherpa-onnx-whisper-medium.en/medium.en-encoder.int8.onnx
+          7303be339ed4e51f4ffb7ae84f3803b10cf8e67e1dcf8a98cb4d843f0dea0141  sherpa-onnx-whisper-medium.en/medium.en-decoder.int8.onnx
+          306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930  sherpa-onnx-whisper-medium.en/medium.en-tokens.txt
+          SUMS
+      - name: Record (4 processes)
+        run: |
+          for p in 0 1 2 3; do
+            python recording/fill_gaps.py ${{ matrix.chunk }} $CHUNKS $p 4 out > rec_$p.out 2>&1 &
+          done
+          wait
+          echo "kept: $(find out -name '*.mp3' | wc -l)"
+          tail -n 3 rec_0.out
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: retry-clips-${{ matrix.chunk }}
+          path: out/
+          retention-days: 7
+
+  collect:
+    needs: record
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency:
+      group: audio-branch-writes
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/heads/audio-packs
+      - uses: actions/download-artifact@v5
+        with:
+          path: dl
+      - name: Add the clips to the branch
+        run: |
+          mkdir -p recording/logs
+          for d in dl/retry-clips-*; do
+            for acc in uk us; do
+              [ -d "$d/$acc" ] && cp -rn "$d/$acc" .
+            done
+            [ -d "$d/phrases" ] && cp -rn "$d/phrases" .
+            # Verified-and-improved readings replace the old ones; readings that
+            # failed the stronger check with every voice are removed.
+            [ -d "$d/replace" ] && cp -r "$d/replace/." .
+            cat "$d"/remove_*.txt 2>/dev/null | while read f; do git rm -q --ignore-unmatch "$f"; done
+            cp -n "$d"/glog3_*.jsonl recording/logs/ 2>/dev/null || true
+          done
+          rm -rf dl
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A uk us phrases recording/logs
+          git commit -q -m "Fill gaps (retry): add recordings from run ${{ github.run_number }}" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase origin refs/heads/audio-packs && git push -q origin HEAD:refs/heads/audio-packs && break; sleep 10; done
+      - run: python3 recording/build_packs.py
+      - run: recording/publish.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
