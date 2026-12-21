@@ -13,6 +13,12 @@ def fnv64(s):
     return f'{h:016x}'
 
 
+def ids(e):
+    """Ids a recording can have (see AudioPacks.phraseIds in the app)."""
+    forms = [e] + ([e[:-1]] if e.endswith('.') else [])
+    return {fnv64(x) for f in forms for x in (f, f[0].lower() + f[1:]) if f}
+
+
 wn, branch, dst, *rest = sys.argv[1:]
 only = None
 if rest:
@@ -30,7 +36,7 @@ rows = []
 for e in shown:
     if only is None or e in only:
         i = fnv64(e)
-        if i not in tried:
+        if not ids(e) & tried:
             rows.append([i, e, e])
 json.dump(rows, open(dst, 'w', encoding='utf-8'), ensure_ascii=False)
 print(len(shown), 'sentences shown;', len(rows), 'to record')

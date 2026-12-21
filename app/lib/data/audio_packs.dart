@@ -76,6 +76,21 @@ class AudioPacks extends ChangeNotifier {
   /// Set when the last manifest or download failed (e.g. offline).
   String? error;
 
+  /// Ids a recording of [text] can have. The dictionary's older examples were
+  /// recorded before they got a capital letter and a full stop, which does not
+  /// change how they are read.
+  static List<String> phraseIds(String text) {
+    final forms = {text};
+    for (final t in [
+      text,
+      if (text.endsWith('.')) text.substring(0, text.length - 1),
+    ]) {
+      forms.add(t);
+      if (t.isNotEmpty) forms.add(t[0].toLowerCase() + t.substring(1));
+    }
+    return [for (final f in forms) phraseId(f)];
+  }
+
   /// Stable id of a phrase recording: FNV-1a 64-bit of its UTF-8 text, as
   /// 16 hex digits (the same function names the files on the server).
   static String phraseId(String text) {
@@ -185,7 +200,8 @@ class AudioPacks extends ChangeNotifier {
   /// downloaded now. Null when there is no recording; throws when offline.
   Future<File?> fetchPhrase(String text, Accent accent) async {
     await ensureReady();
-    final id = phraseId(text);
+    final id = AudioAvailability.instance.phraseIdOf(text, accent) ??
+        phraseId(text);
     final f = File('${_dir!.path}/$phraseDir/${accent.name}/$id.mp3');
     if (await f.exists()) return f;
     final batch = AudioAvailability.instance.sentenceBatch(id, accent);

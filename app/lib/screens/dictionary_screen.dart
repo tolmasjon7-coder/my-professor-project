@@ -939,11 +939,16 @@ class OpenEntryScreen extends StatelessWidget {
                         child: Row(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Expanded(child: EmphasisText('“$e”',
-                            words: {entry.headword},
-                            style: theme.textTheme.bodyMedium?.copyWith(
-                                fontStyle: FontStyle.italic,
-                                color: theme.colorScheme.onSurfaceVariant))),
+                            Expanded(
+                              child: Text.rich(TextSpan(
+                                style: theme.textTheme.bodyMedium?.copyWith(
+                                    fontStyle: FontStyle.italic,
+                                    color: theme.colorScheme.onSurfaceVariant),
+                                children: headwordSpans(
+                                    '“${e.replaceAll('--', ' – ')}”',
+                                    entry.headword),
+                              )),
+                            ),
                             SpeakButton(e, size: 17),
                           ],
                         ),

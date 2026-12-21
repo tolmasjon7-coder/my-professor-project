@@ -92,6 +92,63 @@ List<InlineSpan> emphasisSpans(
   return spans;
 }
 
+/// An example sentence with only [headword] in bold, in any regular form
+/// (murmur: murmured; carry on: carried on).
+List<InlineSpan> headwordSpans(String text, String headword) {
+  final word = RegExp(r"[\p{L}\p{N}]+", unicode: true);
+  final parts = [
+    for (final m in word.allMatches(headword.toLowerCase())) m.group(0)!
+  ];
+  final tokens = word.allMatches(text).toList();
+  final bold = <RegExpMatch>[];
+  if (parts.length == 1) {
+    bold.addAll(tokens.where((t) => _isFormOf(t.group(0)!, parts.single)));
+  } else if (parts.isNotEmpty) {
+    // The parts in order, close together: "turned the offer down".
+    for (var from = 0; from < tokens.length; from++) {
+      final found = <RegExpMatch>[];
+      for (var k = from;
+          k < tokens.length && found.length < parts.length;
+          k++) {
+        if (found.isEmpty && k > from) break;
+        if (found.isNotEmpty && tokens[k].start - found.last.end > 30) break;
+        if (_isFormOf(tokens[k].group(0)!, parts[found.length])) {
+          found.add(tokens[k]);
+        }
+      }
+      if (found.length == parts.length) {
+        bold.addAll(found);
+        break;
+      }
+    }
+  }
+  const strong = TextStyle(fontWeight: FontWeight.w700);
+  final spans = <InlineSpan>[];
+  var at = 0;
+  for (final m in bold) {
+    if (m.start > at) spans.add(TextSpan(text: text.substring(at, m.start)));
+    spans.add(TextSpan(text: m.group(0), style: strong));
+    at = m.end;
+  }
+  if (at < text.length) spans.add(TextSpan(text: text.substring(at)));
+  return spans;
+}
+
+bool _isFormOf(String token, String word) {
+  final t = token.toLowerCase();
+  if (t == word) return true;
+  if (word.length < 3) return false;
+  const endings = ['s', 'es', 'ed', 'ing', 'er', 'est'];
+  bool ends(String stem, [List<String> e = endings]) =>
+      t.startsWith(stem) && e.contains(t.substring(stem.length));
+  final last = word[word.length - 1];
+  final cut = word.substring(0, word.length - 1);
+  return ends(word) ||
+      (last == 'e' && ends(cut, const ['ed', 'ing', 'er', 'est'])) ||
+      (last == 'y' && ends(cut, const ['ies', 'ied', 'ier', 'iest'])) ||
+      ends('$word$last', const ['ed', 'ing', 'er', 'est']);
+}
+
 /// [Text] with [emphasisSpans] applied.
 class EmphasisText extends StatelessWidget {
   const EmphasisText(

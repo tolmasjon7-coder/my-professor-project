@@ -131,10 +131,17 @@ class AudioAvailability extends ChangeNotifier {
           false);
 
   /// A sentence, collocation or pattern has a verified reading.
-  bool hasPhrase(String text, Accent a) {
-    final id = AudioPacks.phraseId(text);
-    return (_sets['phrases-${a.name}']?.contains(id) ?? false) ||
-        sentenceBatch(id, a) != null;
+  bool hasPhrase(String text, Accent a) => phraseIdOf(text, a) != null;
+
+  /// The id of the verified recording of [text], if there is one.
+  String? phraseIdOf(String text, Accent a) {
+    for (final id in AudioPacks.phraseIds(text)) {
+      if ((_sets['phrases-${a.name}']?.contains(id) ?? false) ||
+          sentenceBatch(id, a) != null) {
+        return id;
+      }
+    }
+    return null;
   }
 
   /// The release batch whose shards hold recording [id], if any.
