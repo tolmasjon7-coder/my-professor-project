@@ -1,0 +1,575 @@
+{"slug": "first", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "First"}
+{"slug": "ever", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "ever"}
+{"slug": "given_name", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.947, "heard": "Given names."}
+{"slug": "buy_at", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Buy at"}
+{"slug": "rest", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Rest."}
+{"slug": "for_certain", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "for certain."}
+{"slug": "man_about_town", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Man about town."}
+{"slug": "john_l_h_down", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "John L H down"}
+{"slug": "one_percent", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.5, "heard": "1%"}
+{"slug": "allow", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Allow"}
+{"slug": "sister", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.909, "heard": "Sisto."}
+{"slug": "co_star", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "COSTAR"}
+{"slug": "hard_drug", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Hard drug"}
+{"slug": "set_square", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Set Square"}
+{"slug": "adult", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "adult"}
+{"slug": "fellow_feeling", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "fellow feeling"}
+{"slug": "two_iron", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "2 iron"}
+{"slug": "approach_path", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Approach path."}
+{"slug": "tech", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Tech"}
+{"slug": "advance_death_benefit", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Advance death benefit."}
+{"slug": "factor_iii", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Factor Roman 3"}
+{"slug": "rights_offering", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Rights offering"}
+{"slug": "teeth", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "teeth"}
+{"slug": "joy", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "JOY"}
+{"slug": "switch_hit", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Switch hit"}
+{"slug": "stephen", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Stephen."}
+{"slug": "grey_market", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Grey Market"}
+{"slug": "fort_worth", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Fort Worth"}
+{"slug": "inner_ear", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "inner ear"}
+{"slug": "saint_joseph", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Saint Joseph"}
+{"slug": "gun_for_hire", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Gun for hire."}
+{"slug": "canada_jay", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Canada J"}
+{"slug": "st_patrick", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.9, "heard": "SENT PATRIC"}
+{"slug": "television_camera_tube", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Television camera TUBE"}
+{"slug": "fee_tail", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.833, "heard": "detail"}
+{"slug": "rick", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Rick"}
+{"slug": "carrier_bag", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.875, "heard": "Carry a bag."}
+{"slug": "fire_alarm", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Fire alarm"}
+{"slug": "autumn", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "autumn"}
+{"slug": "fastest", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "fastest"}
+{"slug": "shed_blood", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "shed blood"}
+{"slug": "distinguished_service_cross", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Distinguished Service Cross"}
+{"slug": "poster_board", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "poster board"}
+{"slug": "twenty_two_rifle", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "22 rifle"}
+{"slug": "two_tier_bid", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.875, "heard": "Two-tier bed."}
+{"slug": "one_hundred_fifteen", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "115"}
+{"slug": "learned_profession", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "learned profession"}
+{"slug": "est", "acc": "us", "ok": true, "voice": "af_bella", "sim": 0.909, "heard": "VST"}
+{"slug": "forty_fifth", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "45th"}
+{"slug": "vi", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Roman six"}
+{"slug": "petty_jury", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "Petty jury."}
+{"slug": "group_ab", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Group AB"}
+{"slug": "two_man_tent", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "2 man tent"}
+{"slug": "twelve_tribes_of_israel", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Twelve tribes of Israel."}
+{"slug": "arch", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Arch."}
+{"slug": "thumb", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.667, "heard": "some"}
+{"slug": "thomas_reid", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Thomas Reid"}
+{"slug": "cart_away", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Cart away."}
+{"slug": "rub_along", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Rub along"}
+{"slug": "european_white_lily", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "European white lily"}
+{"slug": "plea_bargain", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "plea bargain"}
+{"slug": "investment_adviser", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Investment Advisor"}
+{"slug": "hart_crane", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Heart Crane"}
+{"slug": "hay", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Hey."}
+{"slug": "horizontal_section", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.0, "heard": "A horizontal section."}
+{"slug": "mosque", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Mosque"}
+{"slug": "sour_grass", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Sour grass."}
+{"slug": "curtain", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Curtain"}
+{"slug": "necklace", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "necklace"}
+{"slug": "sea_mat", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "C-mat"}
+{"slug": "sinking_spell", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Sinking spell"}
+{"slug": "alt", "acc": "uk", "ok": false, "voice": "bf_isabella", "sim": 0.571, "heard": "Alti"}
+{"slug": "altar", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "Alter."}
+{"slug": "curb_roof", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.857, "heard": "Kerberoofs"}
+{"slug": "push_down_queue", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Push down Q."}
+{"slug": "packet", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Pack it."}
+{"slug": "ooh", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.667, "heard": "Ew."}
+{"slug": "tended_to", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Tended 2"}
+{"slug": "viral_pneumonia", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Viral pneumonia"}
+{"slug": "golf_glove", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Golf glove"}
+{"slug": "gram_atom", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Gram atom"}
+{"slug": "hooker", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.667, "heard": "Hook it."}
+{"slug": "haired", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.6, "heard": "Hey, Red."}
+{"slug": "factor_ix", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Factor Roman 9"}
+{"slug": "ale", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Ale"}
+{"slug": "glass_fibre", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "glass fiber"}
+{"slug": "polar_hare", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Polar hair"}
+{"slug": "ruthless", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Ruthless."}
+{"slug": "pup_tent", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Pup tent"}
+{"slug": "gee", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "G"}
+{"slug": "armored_sea_robin", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Armored C. Robin"}
+{"slug": "hay_bale", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Hey bail"}
+{"slug": "de_la_mare", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.769, "heard": "De la Mer"}
+{"slug": "half_caste", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Half cast."}
+{"slug": "mosaic_culture", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "mosaic culture."}
+{"slug": "wee_wee", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.8, "heard": "Zwee Zwee"}
+{"slug": "carry_amelia_moore_nation", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.947, "heard": "Carrie Amelia Mor nation"}
+{"slug": "tuck", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Tuck!"}
+{"slug": "front_burner", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Front burner"}
+{"slug": "vat", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.75, "heard": "Uvat"}
+{"slug": "insurer", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "insurer"}
+{"slug": "flag_of_truce", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Flag of Truce"}
+{"slug": "perennial_pea", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Perennial P"}
+{"slug": "four_hitter", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "4-hitter"}
+{"slug": "automatic_teller_machine", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Automatic teller machine"}
+{"slug": "colorado_fir", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Colorado Fir"}
+{"slug": "genus_lama", "acc": "us", "ok": true, "voice": "af_bella", "sim": 0.9, "heard": "Janus Llama"}
+{"slug": "musk_ox", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Musk Ox"}
+{"slug": "roam", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Rome"}
+{"slug": "reigning", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Raining."}
+{"slug": "orderly_sergeant", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Orderly Sergeant."}
+{"slug": "chaplain", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Chaplain"}
+{"slug": "hemp", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 0.889, "heard": "Hemper"}
+{"slug": "hoop", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "hoop"}
+{"slug": "a_d", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "AD"}
+{"slug": "yarn_dye", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 1.0, "heard": "Yarn die!"}
+{"slug": "wooded", "acc": "us", "ok": false, "voice": "af_nicole", "sim": 0.6, "heard": "Would it?"}
+{"slug": "tack_hammer", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Tack hammer"}
+{"slug": "rule_of_cy_pres", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.957, "heard": "Rule of Cyprese"}
+{"slug": "fourteenth", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "14th"}
+{"slug": "ax_handle", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Axe handle."}
+{"slug": "tea_parlor", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Tea parlour"}
+{"slug": "terra_alba", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Terra Alba"}
+{"slug": "nip", "acc": "uk", "ok": false, "voice": "bf_alice", "sim": 0.75, "heard": "nipple"}
+{"slug": "mens_rea", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Menzrea"}
+{"slug": "four_footed_butterfly", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Four-footed butterfly"}
+{"slug": "lady_s_finger", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Lady's finger"}
+{"slug": "skid", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Skid"}
+{"slug": "comma_butterfly", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Comma butterfly."}
+{"slug": "sob_stuff", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.857, "heard": "ZOBSTUFF"}
+{"slug": "alfred_alistair_cooke", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.938, "heard": "Alfred Alastair Cooke"}
+{"slug": "field_balm", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.857, "heard": "Field bomb"}
+{"slug": "victor_emanuel_ii", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.88, "heard": "Victor Emmanuel Roman II"}
+{"slug": "wax_myrtle_family", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Wax-Myrtle family"}
+{"slug": "sash_lock", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Sashlock"}
+{"slug": "sea_squirt", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 1.0, "heard": "sea squirt"}
+{"slug": "gall_berry", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.714, "heard": "Golberry"}
+{"slug": "terence", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Terrence"}
+{"slug": "salah", "acc": "us", "ok": true, "voice": "af_bella", "sim": 0.857, "heard": "Sal\u00e9"}
+{"slug": "nodding_onion", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Nodding Onion"}
+{"slug": "britt", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Brit"}
+{"slug": "berlin_doughnut", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Berlin Donut"}
+{"slug": "slant_eye", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "SLANTEYE"}
+{"slug": "quasi_ngo", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Quasi-N-Go"}
+{"slug": "fore_and_aft_rig", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "4 and Aft Rig"}
+{"slug": "black_billed_cuckoo", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Black build cuckoo"}
+{"slug": "eyre", "acc": "uk", "ok": false, "voice": "bf_alice", "sim": 0.75, "heard": "Diet"}
+{"slug": "bakersfield", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Bacchus Field"}
+{"slug": "professed", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "professed"}
+{"slug": "enigmatic_canon", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Enigmatic Cannon"}
+{"slug": "ballerina", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Ballerina"}
+{"slug": "sine_die", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Sign DIE."}
+{"slug": "gait", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Gate"}
+{"slug": "wren", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Wren"}
+{"slug": "mackerel", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Mackerel"}
+{"slug": "lerner", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "learner"}
+{"slug": "thyme", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Time."}
+{"slug": "false_truffle", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "False truffle."}
+{"slug": "qin", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "kin"}
+{"slug": "spinach_beet", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Spinach Beat"}
+{"slug": "genus_sus", "acc": "us", "ok": false, "voice": "af_nicole", "sim": 0.778, "heard": "Janus Sos"}
+{"slug": "henry_martyn_robert", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Henry Martin Robert"}
+{"slug": "scion", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 1.0, "heard": "SCION"}
+{"slug": "tuscan", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Tuscan"}
+{"slug": "titus_oates", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Titus Oats"}
+{"slug": "saucepan", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.667, "heard": "source been"}
+{"slug": "buck_toothed", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "buck-toothed"}
+{"slug": "sieve_tube", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.923, "heard": "Civ2b"}
+{"slug": "footpath", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "footpath"}
+{"slug": "chou_en_lai", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.824, "heard": "Chew and lie."}
+{"slug": "savor", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Saver"}
+{"slug": "dogged", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 1.0, "heard": "Dogged"}
+{"slug": "geiger_counter", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 0.96, "heard": "Jyga counters"}
+{"slug": "prune_cake", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "prune cake"}
+{"slug": "liege", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 0.857, "heard": "lead"}
+{"slug": "cleft", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Cleft."}
+{"slug": "agra", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "Agra"}
+{"slug": "orca", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 0.857, "heard": "Walker"}
+{"slug": "ashram", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Ashram"}
+{"slug": "emile_zola", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.952, "heard": "Amy Lzola"}
+{"slug": "hurl", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 0.857, "heard": "HURLED"}
+{"slug": "assemblyman", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Assembliman"}
+{"slug": "wetting_agent", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.917, "heard": "Wedding agent"}
+{"slug": "black_mangrove", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Black mangrove"}
+{"slug": "chisholm_trail", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.857, "heard": "Kishom Trail"}
+{"slug": "genus_drosophila", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Genus drosophila"}
+{"slug": "ptolemy_i", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Toelme I."}
+{"slug": "meatball", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Meatball"}
+{"slug": "kingdom_of_lesotho", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Kingdom of Lesotho"}
+{"slug": "sea_dahlia", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "See Dahlia."}
+{"slug": "blackish", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Blackish"}
+{"slug": "trouser_leg", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "trouser leg"}
+{"slug": "grainy", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "grainy"}
+{"slug": "karl_friedrich_gauss", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Carl Friedrich Gauss"}
+{"slug": "pout", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Pout"}
+{"slug": "rostov_on_don", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Rostov on Don"}
+{"slug": "southland", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.941, "heard": "Southlandy"}
+{"slug": "airstrip", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "airstrip"}
+{"slug": "stiff_aster", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.75, "heard": "Stiff asstu"}
+{"slug": "cassava_starch", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Cassava starch"}
+{"slug": "squint", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "Squint"}
+{"slug": "allot", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.0, "heard": "A lot."}
+{"slug": "secede", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.833, "heard": "Assess seed."}
+{"slug": "bridle_up", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Bridal up."}
+{"slug": "three_lipped", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "3-Lipped"}
+{"slug": "auger", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Augur"}
+{"slug": "stanhope", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Stanhope"}
+{"slug": "bawling", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Balling"}
+{"slug": "shriek", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Shriek"}
+{"slug": "blonde_lilian", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "blonde Lillian"}
+{"slug": "sulfuric", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Sulfuric"}
+{"slug": "bodega", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Bodega"}
+{"slug": "barnum", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "Barnum"}
+{"slug": "flour_weevil", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Flower Weevil"}
+{"slug": "bladder_campion", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Bladder Campion"}
+{"slug": "tightrope_walker", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Tightrope Walker"}
+{"slug": "diction", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Diction"}
+{"slug": "berber", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Berber"}
+{"slug": "eon", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "Eon"}
+{"slug": "trinket", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.857, "heard": "Drink it!"}
+{"slug": "diurnal", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.667, "heard": "Deannal"}
+{"slug": "spinster", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.933, "heard": "Spinstow"}
+{"slug": "xerxes_i", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Xerxes Eye"}
+{"slug": "squaw_man", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Squaw Man"}
+{"slug": "fal_la", "acc": "us", "ok": false, "voice": "am_michael", "sim": 0.5, "heard": "Faule"}
+{"slug": "boleyn", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.833, "heard": "Bowling"}
+{"slug": "pearly_shelled_mussel", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "pearly shelled muscle"}
+{"slug": "nova_scotia_lox", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Nova Scotia Locks"}
+{"slug": "genus_staphylococcus", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.944, "heard": "Janus Staphelococcus"}
+{"slug": "cote_d_azur", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.875, "heard": "Coat Dazzer"}
+{"slug": "hare_wallaby", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Hair wallaby."}
+{"slug": "david_john_moore_cornwell", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "David John Moore Cornwell"}
+{"slug": "genus_maja", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.909, "heard": "Janus Marja"}
+{"slug": "zillion", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Zillion"}
+{"slug": "goldilocks_aster", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "Goldilocksaster"}
+{"slug": "guinean_franc", "acc": "us", "ok": true, "voice": "am_puck", "sim": 1.0, "heard": "Guinean Frank"}
+{"slug": "genus_glycine", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Genus glycine"}
+{"slug": "georg_friedrich_bernhard_riemann", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Jorg Friedrich Bernhard Riemann"}
+{"slug": "downy_woodpecker", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Downy Woodpecker"}
+{"slug": "burgoyne", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Burgoyne"}
+{"slug": "douse", "acc": "us", "ok": true, "voice": "af_bella", "sim": 0.857, "heard": "DAOs"}
+{"slug": "sulphate", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Sulfate"}
+{"slug": "common_valerian", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Common Valerian"}
+{"slug": "valerian_family", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Valerian family"}
+{"slug": "fata_morgana", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Fata Morgana"}
+{"slug": "hessian_boot", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Hessian Boot"}
+{"slug": "pecs", "acc": "us", "ok": false, "voice": "am_michael", "sim": 0.75, "heard": "Packs"}
+{"slug": "teng_hsiao_ping", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 0.938, "heard": "Tang Hsiao Ping"}
+{"slug": "subsist", "acc": "uk", "ok": false, "voice": "bm_daniel", "sim": 0.8, "heard": "Some assist."}
+{"slug": "casein", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 0.909, "heard": "Calcine"}
+{"slug": "statin_drug", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Statin Drug"}
+{"slug": "tokio", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Tokyo"}
+{"slug": "rosin", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "rosin"}
+{"slug": "battle_of_boyne", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Battle of Boyne"}
+{"slug": "spider_s_web", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Spider's Web"}
+{"slug": "klee", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Klee"}
+{"slug": "grater", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Greater"}
+{"slug": "abidjan", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Abidjan"}
+{"slug": "nanna", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 0.889, "heard": "Nannous"}
+{"slug": "nguyen_tat_thanh", "acc": "us", "ok": false, "voice": "af_bella", "sim": 0.818, "heard": "new yin tat fan"}
+{"slug": "sulla", "acc": "us", "ok": false, "voice": "am_puck", "sim": 0.75, "heard": "Sully."}
+{"slug": "quercus_alba", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Quercus Alba"}
+{"slug": "peeler", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Pila"}
+{"slug": "angiotensin_ii_inhibitor", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "angiotensin roman 2 inhibitor"}
+{"slug": "penne", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "pen"}
+{"slug": "zr", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "ZR"}
+{"slug": "sailor_s_choice", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Sailor's Choice"}
+{"slug": "populus", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Populous"}
+{"slug": "prater", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 1.0, "heard": "Prater"}
+{"slug": "saint_brigid", "acc": "us", "ok": true, "voice": "am_michael", "sim": 0.87, "heard": "St. Brigid"}
+{"slug": "phonemic_system", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Phonemic system"}
+{"slug": "william_hazlitt", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.917, "heard": "William Haslett"}
+{"slug": "leucine", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Leucine"}
+{"slug": "gish", "acc": "uk", "ok": false, "voice": "bf_isabella", "sim": 0.5, "heard": "drish drish"}
+{"slug": "hake", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Hake"}
+{"slug": "espana", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.923, "heard": "Lespana"}
+{"slug": "elegiac", "acc": "us", "ok": true, "voice": "am_puck", "sim": 1.0, "heard": "Elegiac."}
+{"slug": "trespasser", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.933, "heard": "Trespass\u00e9."}
+{"slug": "dummy_whist", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Dummy whist"}
+{"slug": "tarred_and_feathered", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Tarred and feathered."}
+{"slug": "wiesel", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.8, "heard": "Weasel"}
+{"slug": "greedily", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 1.0, "heard": "Greedily."}
+{"slug": "spruce_gall_aphid", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Spruce gall aphid"}
+{"slug": "thoth", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.0, "heard": "Exhaust"}
+{"slug": "publicise", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Publicize"}
+{"slug": "pentateuch", "acc": "us", "ok": false, "voice": "af_nicole", "sim": 0.842, "heard": "Penta Tewch"}
+{"slug": "ivy_arum", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Ivy Arum"}
+{"slug": "georges_cuvier", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.957, "heard": "George's cover"}
+{"slug": "ghat", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "GATT"}
+{"slug": "bibb_lettuce", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Bibb lettuce"}
+{"slug": "deaconess", "acc": "us", "ok": false, "voice": "am_puck", "sim": 0.8, "heard": "D-cones"}
+{"slug": "squelch", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Squelch"}
+{"slug": "arial_mosaic", "acc": "us", "ok": true, "voice": "am_puck", "sim": 1.0, "heard": "Aerial mosaic."}
+{"slug": "seif_dune", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Safe Dune"}
+{"slug": "priam", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Priam"}
+{"slug": "samsara", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Samsara"}
+{"slug": "uighur", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.8, "heard": "We gooah"}
+{"slug": "internist", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.875, "heard": "Internest"}
+{"slug": "lake_leman", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Lake Lemon"}
+{"slug": "forty_niner", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.889, "heard": "49er"}
+{"slug": "cheyne_stokes_respiration", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Chain Stokes Respiration"}
+{"slug": "diddly_squat", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Diddley squat"}
+{"slug": "sockeye", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "SOKAI"}
+{"slug": "otto_frisch", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.824, "heard": "Lotto Fresh"}
+{"slug": "hoary_willow", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Hori Willow"}
+{"slug": "carl_sandburg", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Carl Sandburg"}
+{"slug": "glioma", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "glioma"}
+{"slug": "assamese", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Assamese"}
+{"slug": "immodest", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Immodest"}
+{"slug": "iditarod_trail", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.0, "heard": "I did a rod trail."}
+{"slug": "gallus", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Gallus"}
+{"slug": "cather", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.889, "heard": "Scather"}
+{"slug": "chaise_longue", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Shays Long"}
+{"slug": "soh", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "So..."}
+{"slug": "skagit", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.857, "heard": "Skadjet"}
+{"slug": "palmar", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 0.889, "heard": "Palmers"}
+{"slug": "jocasta", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Jocasta"}
+{"slug": "clunk", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Klunk"}
+{"slug": "spendthrift_trust", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "spendthrift trust"}
+{"slug": "richard_upjohn", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Richard Upjohn"}
+{"slug": "haft", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.667, "heard": "Have to."}
+{"slug": "gide", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "guide"}
+{"slug": "felonious", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.889, "heard": "Phelonius."}
+{"slug": "wrack", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Rack"}
+{"slug": "casbah", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 0.909, "heard": "IKASBA"}
+{"slug": "ringgit", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Ringgit"}
+{"slug": "zea_mays", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "ZMAZE"}
+{"slug": "operand", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "operand"}
+{"slug": "old_world_leishmaniasis", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.878, "heard": "Old world leshmaniases"}
+{"slug": "leishmaniasis_americana", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.923, "heard": "Leshmaneosse Americana"}
+{"slug": "carex", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Carex"}
+{"slug": "even_pinnate", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Even pin 8."}
+{"slug": "totemic", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "totemic"}
+{"slug": "saint_elmo_s_fire", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Saint Elmo's Fire"}
+{"slug": "hypotenuse", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "hypotenuse"}
+{"slug": "heinrich_von_kleist", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Heinrich von Klest"}
+{"slug": "coccyx", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 0.923, "heard": "Car kicks."}
+{"slug": "rancour", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Ranker"}
+{"slug": "typhon", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.833, "heard": "Typhoon"}
+{"slug": "hame", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "HAME"}
+{"slug": "two_baser", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "2 Baser"}
+{"slug": "epochal", "acc": "uk", "ok": false, "voice": "bf_alice", "sim": 0.714, "heard": "Zeportial"}
+{"slug": "weeny", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "weenie"}
+{"slug": "rattus_rattus", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 1.0, "heard": "Rattus rattus"}
+{"slug": "loth", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.857, "heard": "Lothu"}
+{"slug": "guillain_barre_syndrome", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Guillain-Barre syndrome."}
+{"slug": "carob_bar", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Carob Bar"}
+{"slug": "sandlot", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Sandlot"}
+{"slug": "lota_lota", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.8, "heard": "Loada loada."}
+{"slug": "fetter", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "fetter"}
+{"slug": "trivialize", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "trivial eyes"}
+{"slug": "sunna", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.667, "heard": "Asana"}
+{"slug": "hellion", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Hellion"}
+{"slug": "douala", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.667, "heard": "To Dwalla."}
+{"slug": "detent", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "detent"}
+{"slug": "tortious", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.769, "heard": "Torsious"}
+{"slug": "carrell", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Carol"}
+{"slug": "scopolamine", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Scopolamine"}
+{"slug": "honiara", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.75, "heard": "Asone Ara"}
+{"slug": "fisc", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.889, "heard": "Fisker"}
+{"slug": "aave", "acc": "us", "ok": false, "voice": "am_fenrir", "sim": 0.5, "heard": "of"}
+{"slug": "blandly", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Blandly."}
+{"slug": "ptarmigan", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "ptarmigan"}
+{"slug": "mount_bartle_frere", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.867, "heard": "Mount Bartle Freer"}
+{"slug": "genus_viburnum", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.846, "heard": "Janice Viburnham"}
+{"slug": "uveitis", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "You've 80s."}
+{"slug": "biggin", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Begin."}
+{"slug": "nester", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Nestor"}
+{"slug": "enl", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "Enel"}
+{"slug": "articled", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Articled"}
+{"slug": "shinny", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.75, "heard": "SHINee"}
+{"slug": "robert_jemison_van_de_graaff", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Robert Jemison Van de Graaff"}
+{"slug": "gummed_label", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "gummed label"}
+{"slug": "erik_satie", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Eric Satie"}
+{"slug": "basilar_artery", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Basillar artery"}
+{"slug": "pannier", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Pannier"}
+{"slug": "manuel_rodriquez_patriotic_front", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.931, "heard": "Manuel Rodriguez, Patriotic Front"}
+{"slug": "hurler", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.667, "heard": "Hurleys"}
+{"slug": "vireo", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.923, "heard": "Viro"}
+{"slug": "evince", "acc": "uk", "ok": false, "voice": "bf_isabella", "sim": 0.727, "heard": "events"}
+{"slug": "sylph", "acc": "us", "ok": false, "voice": "am_michael", "sim": 0.75, "heard": "ZILF"}
+{"slug": "st_polycarp", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.909, "heard": "Scent Polycarp"}
+{"slug": "gip", "acc": "uk", "ok": false, "voice": "bf_isabella", "sim": 0.75, "heard": "drip"}
+{"slug": "vena_tibialis", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.833, "heard": "Vena Tibiales"}
+{"slug": "villon", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Villain"}
+{"slug": "schmooze", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 0.889, "heard": "Ashmouz"}
+{"slug": "max_bruch", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Max Brutch"}
+{"slug": "donee", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Doni"}
+{"slug": "verapamil", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Verapamil"}
+{"slug": "caftan", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.667, "heard": "Captain"}
+{"slug": "pawl", "acc": "uk", "ok": false, "voice": "bf_isabella", "sim": 0.667, "heard": "Pause."}
+{"slug": "nicolas_leonard_sadi_carnot", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.952, "heard": "Nicholas Leonard Sadi Carnot"}
+{"slug": "draughty", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "drafty"}
+{"slug": "sulfa", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "Sulphur"}
+{"slug": "tangshan", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "TANGSHAN"}
+{"slug": "metathesis", "acc": "us", "ok": false, "voice": "am_puck", "sim": 0.778, "heard": "Merithesis."}
+{"slug": "antonio_allegri_da_correggio", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.941, "heard": "Antonio Allegri da Corregio"}
+{"slug": "airworthy", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Airworthy"}
+{"slug": "psoas", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.727, "heard": "So was."}
+{"slug": "fyodor_mikhailovich_dostoevsky", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Fyodor Mikhailovich Dostoevsky"}
+{"slug": "fundament", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Fundament"}
+{"slug": "sweet_calamus", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Sweet Calamus"}
+{"slug": "lee_strasberg", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Lee Strasburg"}
+{"slug": "helianthus", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Hellianthus"}
+{"slug": "water_horsetail", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Water Horsetail"}
+{"slug": "ulmus_laevis", "acc": "us", "ok": false, "voice": "am_michael", "sim": 0.7, "heard": "Almas Levis"}
+{"slug": "kachina", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Cat Shiner"}
+{"slug": "cornus_mas", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Cornus Mass"}
+{"slug": "clamorous", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 0.941, "heard": "Eclamorous"}
+{"slug": "quizzically", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Quizically"}
+{"slug": "nanning", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "NANNING"}
+{"slug": "genus_senecio", "acc": "us", "ok": true, "voice": "am_michael", "sim": 0.857, "heard": "Jenis Senecio"}
+{"slug": "uranyl", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 0.889, "heard": "You're an isle."}
+{"slug": "tampax", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Tampax"}
+{"slug": "lycee", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Lycee"}
+{"slug": "dowding", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.833, "heard": "Doubting"}
+{"slug": "fluorouracil", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "Fluororacil"}
+{"slug": "syntagma", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Syntagma"}
+{"slug": "oryza_sativa", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.783, "heard": "or is it sativa?"}
+{"slug": "genus_oryza", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.909, "heard": "Janus Oryza"}
+{"slug": "whang", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.857, "heard": "Wang"}
+{"slug": "adventuress", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Adventuresse"}
+{"slug": "pluperfect", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "Pluperfect"}
+{"slug": "bercy", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Bursey"}
+{"slug": "silene_latifolia", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Silene Latifolia"}
+{"slug": "genus_vicia", "acc": "us", "ok": false, "voice": "af_bella", "sim": 0.8, "heard": "Janus Visscher"}
+{"slug": "issus", "acc": "us", "ok": false, "voice": "af_bella", "sim": 0.667, "heard": "Essence"}
+{"slug": "eukaryote", "acc": "us", "ok": false, "voice": "am_fenrir", "sim": 0.842, "heard": "Yukariote"}
+{"slug": "sphenoid_fontanelle", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Sphenoid fontanelle"}
+{"slug": "medicago_sativa", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Medicago sativa"}
+{"slug": "footrest", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "footrest"}
+{"slug": "shorthorn", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.8, "heard": "Shorthon"}
+{"slug": "murrumbidgee_river", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Murrumbidge River"}
+{"slug": "genus_amaranthus", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.933, "heard": "Janus Amaranthus"}
+{"slug": "achaean", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "ACHEAN!"}
+{"slug": "urmia", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.889, "heard": "Zermia"}
+{"slug": "jodhpurs", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Jodhpur's"}
+{"slug": "john_hanning_speke", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "John Hanning speak."}
+{"slug": "descant_on", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Desk Anton"}
+{"slug": "peroneal", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 0.941, "heard": "peroneals"}
+{"slug": "ojibway", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.8, "heard": "Ojibwe"}
+{"slug": "fabulist", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Fabulist"}
+{"slug": "silents", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.933, "heard": "Silence."}
+{"slug": "mola_lanceolata", "acc": "us", "ok": true, "voice": "am_michael", "sim": 0.933, "heard": "molar lanceolata"}
+{"slug": "gavotte", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Gavott"}
+{"slug": "tuberculin_test", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "tuberculin test"}
+{"slug": "thomas_bowdler", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.909, "heard": "Thomas Boadley"}
+{"slug": "impecunious", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Impeccunious"}
+{"slug": "carex_arenaria", "acc": "us", "ok": true, "voice": "am_michael", "sim": 0.88, "heard": "Kerx arenaria"}
+{"slug": "armourer", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.833, "heard": "Armory"}
+{"slug": "linocut", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.857, "heard": "Line cut"}
+{"slug": "undyed", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Undied."}
+{"slug": "al_aksa_martyrs_brigades", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Al-Aqsa Martyrs Brigades"}
+{"slug": "imposture", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "imposture"}
+{"slug": "copt", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.889, "heard": "copter"}
+{"slug": "cascara_sagrada", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Cascara Sagrada"}
+{"slug": "orchiectomy", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.8, "heard": "or chyctomy."}
+{"slug": "hsuan_chiao", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 0.929, "heard": "H soon chai Oh"}
+{"slug": "chicot", "acc": "us", "ok": false, "voice": "am_fenrir", "sim": 0.833, "heard": "Chikat."}
+{"slug": "oafish", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Oh fish"}
+{"slug": "knut_hamsun", "acc": "us", "ok": true, "voice": "am_puck", "sim": 0.889, "heard": "Not Ham-sun."}
+{"slug": "dodder", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.5, "heard": "Daughter"}
+{"slug": "reabsorb", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 0.857, "heard": "Reabsorb it."}
+{"slug": "novocain", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Novocain"}
+{"slug": "incus", "acc": "us", "ok": false, "voice": "am_michael", "sim": 0.8, "heard": "In cuss."}
+{"slug": "finnic", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Finnick"}
+{"slug": "crested_myna", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Crested Mina"}
+{"slug": "neuroanatomical", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.897, "heard": "Neuron atomical"}
+{"slug": "john_van_vleck", "acc": "us", "ok": true, "voice": "am_michael", "sim": 0.917, "heard": "John van Velek"}
+{"slug": "diuresis", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.941, "heard": "Deuresis"}
+{"slug": "pericarp", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.75, "heard": "Paracarp"}
+{"slug": "heliothis_zia", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Heliothis Zia"}
+{"slug": "caravanserai", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Caravanserai"}
+{"slug": "ileal_artery", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Ileal artery"}
+{"slug": "unexpurgated", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "Unexpurgated"}
+{"slug": "viola_odorata", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Viola Odorata"}
+{"slug": "genus_passiflora", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.968, "heard": "Genus Passifloro"}
+{"slug": "tappet", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Tap it."}
+{"slug": "typha", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Typha"}
+{"slug": "hotchpotch", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.75, "heard": "Hotch Party"}
+{"slug": "unarguable", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "unarguable"}
+{"slug": "zocor", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Zocker"}
+{"slug": "genus_potamogeton", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.722, "heard": "Janice Potter-Mojsten"}
+{"slug": "tadalafil", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Tadalafil"}
+{"slug": "sciurus", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.769, "heard": "ZEURUS"}
+{"slug": "faddish", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Faddish"}
+{"slug": "palmy", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Pommy"}
+{"slug": "edouard_vuillard", "acc": "us", "ok": false, "voice": "af_nicole", "sim": 0.696, "heard": "Edouard Villard"}
+{"slug": "tenniel", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.667, "heard": "Tenial"}
+{"slug": "genus_ricinus", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "genus ricinus"}
+{"slug": "skirmisher", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "skirmisher"}
+{"slug": "odesa", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Odessa"}
+{"slug": "festal", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.833, "heard": "Vestal"}
+{"slug": "settlor", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "settler"}
+{"slug": "shrovetide", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Shrove tied."}
+{"slug": "genus_physalis", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Genus Physalis"}
+{"slug": "stonefish", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Stonefish"}
+{"slug": "giovanni_cimabue", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.889, "heard": "Giovanni Simobu"}
+{"slug": "deodar_cedar", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Deodar Cida"}
+{"slug": "noncommunicable", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "non-communicable"}
+{"slug": "carya_glabra", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Carya glabra"}
+{"slug": "anole", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.8, "heard": "Annals"}
+{"slug": "hypoglossal", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Hypoglossal."}
+{"slug": "tonsured", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Tonsured"}
+{"slug": "pavo_cristatus", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Pavo cristatus."}
+{"slug": "flukey", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Fluki"}
+{"slug": "palmately", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Pommately"}
+{"slug": "felis_silvestris", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Felis Silvestris"}
+{"slug": "coquetry", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Coquetry"}
+{"slug": "programma", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Programmer"}
+{"slug": "jagannatha", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.842, "heard": "JAGANATHAN"}
+{"slug": "flyswatter", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.889, "heard": "Flice water."}
+{"slug": "splodge", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Splodge"}
+{"slug": "mainer", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Mayna"}
+{"slug": "fustian", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 1.0, "heard": "Fustian"}
+{"slug": "tricorne", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Tricorn"}
+{"slug": "adsorbate", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.875, "heard": "Add sorbate"}
+{"slug": "lateen", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 0.909, "heard": "latina"}
+{"slug": "unguent", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.462, "heard": "Angent"}
+{"slug": "mimir", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 0.909, "heard": "Mimea"}
+{"slug": "cholecalciferol", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.929, "heard": "Coal Kelsiferol"}
+{"slug": "hypochlorous_acid", "acc": "uk", "ok": false, "voice": "bf_emma", "sim": 0.0, "heard": "A bipolaro acid"}
+{"slug": "bellis_perennis", "acc": "uk", "ok": false, "voice": "bm_lewis", "sim": 0.8, "heard": "Bellies Peronese"}
+{"slug": "arborvitae", "acc": "uk", "ok": false, "voice": "bm_george", "sim": 0.8, "heard": "\"Arbovitee!\""}
+{"slug": "glyburide", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Glyburide"}
+{"slug": "tinner", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "TINNER"}
+{"slug": "python_variegatus", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Python variegatus"}
+{"slug": "fumaric_acid", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Fumaric acid"}
+{"slug": "veery", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.75, "heard": "Very."}
+{"slug": "pimenta_officinalis", "acc": "us", "ok": false, "voice": "am_michael", "sim": 0.8, "heard": "Pimenta of Ficinales"}
+{"slug": "genus_camponotus", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 0.938, "heard": "Janus Camponotus"}
+{"slug": "saxifrage_family", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Saxifridge family"}
+{"slug": "irtysh_river", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 1.0, "heard": "Urtish River"}
+{"slug": "contrariness", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Contrariness"}
+{"slug": "mischievousness", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "MISCHIEVOUSNESS"}
+{"slug": "aralia_racemosa", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.688, "heard": "Aurelia racemosa"}
+{"slug": "scirpus_acutus", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Serpus Acutus"}
+{"slug": "genus_gavia", "acc": "uk", "ok": false, "voice": "bm_daniel", "sim": 0.783, "heard": "Janusz Gavia"}
+{"slug": "shuteye", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Shut eye."}
+{"slug": "laptev_sea", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Laptev Sea"}
+{"slug": "bottlebrush_buckeye", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Bottle brush buckeye"}
+{"slug": "genus_odocoileus", "acc": "us", "ok": false, "voice": "am_puck", "sim": 0.848, "heard": "Genus otocoilius"}
+{"slug": "subaqueous", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Subaqueous."}
+{"slug": "plevna", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Plevner"}
+{"slug": "gadabout", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 1.0, "heard": "Gaddabout."}
+{"slug": "paramecia", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Paramecia"}
+{"slug": "esox_lucius", "acc": "uk", "ok": true, "voice": "bm_daniel", "sim": 1.0, "heard": "S. ox lucius"}
+{"slug": "cannel_coal", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Cannell Cole"}
+{"slug": "mucuna", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Myukuna"}
+{"slug": "dryopteris_fragrans", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Dryopteris fragrans"}
+{"slug": "bootblack", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Boot black."}
+{"slug": "linage", "acc": "us", "ok": true, "voice": "af_bella", "sim": 0.923, "heard": "lineage"}
+{"slug": "wannabee", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.833, "heard": "Wannabe"}
+{"slug": "lemna_minor", "acc": "uk", "ok": true, "voice": "bf_emma", "sim": 0.952, "heard": "Lemna minus"}
+{"slug": "eparchy", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "Eparchy"}
+{"slug": "polyandrous", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "polyandrous"}
+{"slug": "chrysanthemum_frutescens", "acc": "us", "ok": true, "voice": "af_bella", "sim": 1.0, "heard": "chrysanthemum frutescens"}
+{"slug": "bald_pated", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 0.857, "heard": "Bald Pateid"}
+{"slug": "hypochondriasis", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.848, "heard": "Hypochondriases."}
+{"slug": "tungstate", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Tongue state"}
+{"slug": "venus_s_flytraps", "acc": "us", "ok": true, "voice": "am_michael", "sim": 1.0, "heard": "Venus's fly traps"}
+{"slug": "genus_paronychia", "acc": "us", "ok": true, "voice": "am_fenrir", "sim": 0.903, "heard": "genus parenchyia"}
+{"slug": "throughway", "acc": "uk", "ok": true, "voice": "bm_george", "sim": 1.0, "heard": "Thruway"}
+{"slug": "populus_tremuloides", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Populace tremuloids"}
+{"slug": "dentifrice", "acc": "us", "ok": true, "voice": "af_heart", "sim": 0.889, "heard": "Dentifress"}
+{"slug": "neuroethics", "acc": "uk", "ok": true, "voice": "bf_alice", "sim": 0.9, "heard": "New row fix"}
+{"slug": "echium_vulgare", "acc": "us", "ok": true, "voice": "am_puck", "sim": 0.917, "heard": "Echium Volgare"}
+{"slug": "currawong", "acc": "us", "ok": false, "voice": "af_heart", "sim": 0.632, "heard": "Kurawangi"}
+{"slug": "obstruent", "acc": "uk", "ok": true, "voice": "bf_isabella", "sim": 0.941, "heard": "Obstreunti"}
+{"slug": "argiope", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Argyope"}
+{"slug": "west_tocharian", "acc": "us", "ok": true, "voice": "am_michael", "sim": 0.923, "heard": "West Ticharian"}
+{"slug": "hyoscine", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 0.857, "heard": "Hyacine"}
+{"slug": "stonecrop", "acc": "uk", "ok": true, "voice": "bm_lewis", "sim": 1.0, "heard": "Stonecrop"}
+{"slug": "korsakov_s_syndrome", "acc": "us", "ok": true, "voice": "af_nicole", "sim": 1.0, "heard": "Korsakov's Syndrome"}
+{"slug": "agentive_role", "acc": "us", "ok": true, "voice": "af_heart", "sim": 1.0, "heard": "Agentive role"}
