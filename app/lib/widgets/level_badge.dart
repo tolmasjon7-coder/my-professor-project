@@ -22,12 +22,12 @@ class LevelBadge extends StatelessWidget {
   final String? tooltip;
 
   static Color colorOf(String level) => switch (level) {
-        'A1' => const Color(0xFF2E7D32),
-        'A2' => const Color(0xFF689F38),
-        'B1' => const Color(0xFF00897B),
-        'B2' => const Color(0xFF2F6FB0),
-        'C1' => const Color(0xFF8E3FB0),
-        _ => const Color(0xFFB0307A),
+        'A1' => const Color(0xFFFD7B02), // orange
+        'A2' => const Color(0xFF009EA0), // teal
+        'B1' => const Color(0xFFF80201), // red
+        'B2' => const Color(0xFF037D3F), // green
+        'C1' => const Color(0xFF2E60FD), // blue
+        _ => const Color(0xFF9F2DA3), // C2: purple
       };
 
   @override
