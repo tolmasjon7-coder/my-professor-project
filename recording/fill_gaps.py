@@ -104,7 +104,8 @@ tasks = json.load(open('recording/gaps.json'))
 mine = [r for i, r in enumerate(tasks) if i % chunks == chunk]
 mine = [r for i, r in enumerate(mine) if i % parts == part]
 out.mkdir(parents=True, exist_ok=True)
-log = open(out / f'glog_{chunk}_{part}.jsonl', 'a')
+import os
+log = open(out / f"{os.environ.get('LOG_PREFIX', 'glog')}_{chunk}_{part}.jsonl", 'a')
 for kind, text, key, acc, spoken in mine:
     lang = LANG[acc]; best = None
     if kind == 'word':
@@ -126,6 +127,43 @@ for kind, text, key, acc, spoken in mine:
                 break
         ok = best is not None and best[0] >= 0.85
         dst = out / acc / letter(key) / f'{key}.mp3'
+    elif kind == 'verify':
+        # Re-check an existing short reading with the stronger recogniser.
+        src = Path('phrases', acc, key[:2], key + '.mp3')
+        pcm = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(src), '-f', 'f32le', '-ac', '1',
+                              '-ar', '24000', '-'], capture_output=True, check=True).stdout
+        old = np.frombuffer(pcm, dtype='<f4')
+        got = heard(old, 24000)
+        x, y = words(got), words(spoken)
+        sim = difflib.SequenceMatcher(None, x, y).ratio() if x and y else 0.0
+        if sim >= 0.9:
+            log.write(json.dumps({'kind': kind, 'key': key, 'acc': acc, 'ok': True, 'voice': 'kept',
+                                  'sim': round(sim, 3), 'heard': got}) + '\n'); log.flush()
+            continue
+        best = None
+        for v in PHRASE_VOICES[acc]:
+            try:
+                a, sr = k.create(spoken, voice=v, speed=0.95, lang=lang)
+            except Exception:
+                break
+            a = trim(a, sr); h = heard(a, sr)
+            x2 = words(h)
+            s2 = difflib.SequenceMatcher(None, x2, y).ratio() if x2 and y else 0.0
+            if best is None or s2 > best[0]:
+                best = (s2, a, sr, v, h)
+            if s2 >= 1.0:
+                break
+        ok = best is not None and best[0] >= 0.9
+        if ok:
+            dst = out / 'replace' / 'phrases' / acc / key[:2] / f'{key}.mp3'
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            mp3(best[1], best[2], dst)
+        else:
+            with open(out / f'remove_{chunk}_{part}.txt', 'a') as rm:
+                rm.write(f'phrases/{acc}/{key[:2]}/{key}.mp3\n')
+        log.write(json.dumps({'kind': kind, 'key': key, 'acc': acc, 'ok': ok, 'voice': best and best[3],
+                              'sim': best and round(best[0], 3), 'heard': best and best[4], 'was': got}) + '\n'); log.flush()
+        continue
     else:
         for v in PHRASE_VOICES[acc]:
             try:

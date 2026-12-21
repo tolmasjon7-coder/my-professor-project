@@ -15,6 +15,7 @@ concurrency:
 
 env:
   CHUNKS: 20
+  LOG_PREFIX: glog2
 
 jobs:
   record:
@@ -89,12 +90,16 @@ jobs:
               [ -d "$d/$acc" ] && cp -rn "$d/$acc" .
             done
             [ -d "$d/phrases" ] && cp -rn "$d/phrases" .
-            cp -n "$d"/glog_*.jsonl recording/logs/ 2>/dev/null || true
+            # Verified-and-improved readings replace the old ones; readings that
+            # failed the stronger check with every voice are removed.
+            [ -d "$d/replace" ] && cp -r "$d/replace/." .
+            cat "$d"/remove_*.txt 2>/dev/null | while read f; do git rm -q --ignore-unmatch "$f"; done
+            cp -n "$d"/glog*_*.jsonl recording/logs/ 2>/dev/null || true
           done
           rm -rf dl
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add uk us phrases recording/logs
+          git add -A uk us phrases recording/logs
           git commit -q -m "Fill gaps: add recordings from run ${{ github.run_number }}" || exit 0
           for i in 1 2 3 4; do git pull -q --rebase origin refs/heads/audio-packs && git push -q origin HEAD:refs/heads/audio-packs && break; sleep 10; done
       - run: python3 recording/build_packs.py
