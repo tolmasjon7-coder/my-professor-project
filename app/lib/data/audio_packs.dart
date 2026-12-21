@@ -5,7 +5,9 @@ import 'package:archive/archive_io.dart';
 import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'audio_availability.dart';
 import 'pronunciation_audio.dart';
+import 'sentence_shards.dart';
 
 /// One downloadable pack: the recordings of one accent for the words whose
 /// file name starts with one letter (or a digit: "0").
@@ -62,6 +64,7 @@ class AudioPacks extends ChangeNotifier {
   /// Words already looked for online without a recording (this session).
   final Set<String> _missing = {};
 
+  SentenceShards? _shards;
   Map<String, AudioPack>? _remote;
   Map<String, int> _installed = {};
   Directory? _dir;
@@ -185,6 +188,14 @@ class AudioPacks extends ChangeNotifier {
     final id = phraseId(text);
     final f = File('${_dir!.path}/$phraseDir/${accent.name}/$id.mp3');
     if (await f.exists()) return f;
+    final batch = AudioAvailability.instance.sentenceBatch(id, accent);
+    if (batch != null) {
+      final shards = _shards ??= SentenceShards(Directory('${_dir!.path}/shards'));
+      final data = await shards.read(batch, accent.name, id);
+      if (data == null) return null;
+      await f.parent.create(recursive: true);
+      return f.writeAsBytes(data, flush: true);
+    }
     final key = 'p/${accent.name}/$id';
     if (_missing.contains(key)) return null;
     final client = HttpClient();

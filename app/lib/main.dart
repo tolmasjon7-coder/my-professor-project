@@ -14,7 +14,7 @@ Future<void> main() async {
   final content = await ContentRepository.load();
   await CefrLevels.load(content);
   // Which recordings exist; play buttons appear once it is read.
-  AudioAvailability.instance.load();
+  AudioAvailability.instance.refresh();
   final progress = await ProgressStore.load();
   final zoom = await ZoomController.load();
   runApp(EnglishWithMeApp(content: content, progress: progress, zoom: zoom));
