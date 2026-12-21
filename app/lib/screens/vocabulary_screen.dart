@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/audio_packs.dart';
 import 'dictionary_screen.dart';
 import '../widgets/level_badge.dart';
 import '../widgets/speak_button.dart';
@@ -1503,8 +1504,11 @@ class Pronunciation extends StatelessWidget {
     return ListenableBuilder(
       listenable: audio,
       builder: (context, _) {
-        final hasUk = audio.has(word.word, Accent.uk);
-        final hasUs = audio.has(word.word, Accent.us);
+        // A word without a bundled recording can still be heard: its
+        // recording is downloaded from the pronunciation server if it has one.
+        final online = AudioPacks.instance.supported;
+        final hasUk = audio.has(word.word, Accent.uk) || online;
+        final hasUs = audio.has(word.word, Accent.us) || online;
         final showUs = word.ipaUs != null &&
             (word.ipaUs != word.ipaUk || hasUs);
         return Wrap(
@@ -1619,7 +1623,21 @@ class _AccentLine extends StatelessWidget {
         message: 'Listen ($label)',
         child: InkWell(
           borderRadius: BorderRadius.circular(20),
-          onTap: () => audio.play(word, accent),
+          onTap: () async {
+            if (audio.has(word, accent)) return audio.play(word, accent);
+            final messenger = ScaffoldMessenger.of(context);
+            try {
+              final f = await AudioPacks.instance.fetch(word, accent);
+              if (f != null) return await audio.playFile(word, accent, f.path);
+              messenger.showSnackBar(SnackBar(
+                  content: Text('There is no clear $label recording of '
+                      '"$word" yet.')));
+            } catch (_) {
+              messenger.showSnackBar(const SnackBar(
+                  content: Text('Connect to the internet once to hear this '
+                      'word; it then plays offline.')));
+            }
+          },
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 2),
             child: row,
