@@ -1,0 +1,111 @@
+name: Re-record single words cleanly
+
+# Re-records every single word without the extra sound before it ("a hitch"),
+# see recording/record_words2.py. recording/words2-request.txt names the list:
+# ielts (the app's own words, collected in ielts/ for bundling) or general.
+on:
+  push:
+    branches: [audio-packs]
+    paths: ['recording/words2-request.txt']
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.p.outputs.list }}
+      chunks: ${{ steps.p.outputs.chunks }}
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: recording
+      - id: p
+        run: |
+          l=$(head -1 recording/words2-request.txt); n=60; [ "$l" = ielts ] && n=8
+          { echo "list=$l"; echo "chunks=$n"; echo "matrix=[$(seq -s, 0 $((n-1)))]"; } >> "$GITHUB_OUTPUT"
+
+  record:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: recording
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Tools
+        run: |
+          # A broken third-party apt source must not stop ffmpeg from installing.
+          sudo apt-get update -q || true
+          sudo apt-get install -y -q ffmpeg
+          ffmpeg -version | head -1
+          pip install -q -r recording/requirements-words2.txt
+      - name: Models (checked against the ones used before)
+        run: |
+          mkdir -p models && cd models
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-medium.en.tar.bz2 | tar xj
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.en.tar.bz2 | tar xj
+          sha256sum -c - <<'SUMS'
+          7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
+          5a8e3a36619e0b67db9320eef3152db59d4b440f5ce0212d2c162a61b750bf80  sherpa-onnx-whisper-medium.en/medium.en-encoder.int8.onnx
+          7303be339ed4e51f4ffb7ae84f3803b10cf8e67e1dcf8a98cb4d843f0dea0141  sherpa-onnx-whisper-medium.en/medium.en-decoder.int8.onnx
+          306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930  sherpa-onnx-whisper-medium.en/medium.en-tokens.txt
+          8bdac288f369aa94ee2194059238c465ed82ea9d47ee8fa4a8c0a891873e462f  sherpa-onnx-whisper-small.en/small.en-encoder.int8.onnx
+          710ccf890e10f3faa15f51ec346081a2723c9f3adb6e4da81c6573a5a6f877fb  sherpa-onnx-whisper-small.en/small.en-decoder.int8.onnx
+          SUMS
+      - name: Record (4 processes)
+        run: |
+          for p in 0 1 2 3; do
+            python recording/record_words2.py recording/words2_${{ needs.plan.outputs.list }}.json ${{ matrix.chunk }} ${{ needs.plan.outputs.chunks }} $p 4 out > rec_$p.out 2>&1 &
+          done
+          wait
+          echo "kept: $(find out -name '*.mp3' | wc -l) of $(cat out/*.jsonl | wc -l)"
+          tail -n 3 rec_?.out
+          [ "$(cat out/*.jsonl | wc -l)" -gt 0 ]
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: w2-clips-${{ matrix.chunk }}
+          path: out/
+          retention-days: 7
+
+  collect:
+    needs: [plan, record]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      LIST: ${{ needs.plan.outputs.list }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/heads/audio-packs
+      - uses: actions/download-artifact@v5
+        with:
+          path: dl
+      - name: Put the clean recordings in place of the old ones
+        run: |
+          python3 recording/collect_words2.py "$LIST" dl
+          rm -rf dl
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A uk us recording/logs
+          [ -d ielts ] && git add -A ielts
+          git commit -q -m "Clean single-word recordings ($LIST)" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase origin refs/heads/audio-packs && git push -q origin HEAD:refs/heads/audio-packs && exit 0; sleep 10; done; exit 1
+      - if: needs.plan.outputs.list == 'general'
+        run: python3 recording/build_packs.py && recording/publish.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
