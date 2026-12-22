@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:english_with_me/data/dictionary_ipa.dart';
@@ -24,6 +25,27 @@ void main() {
     expect(n.map((v) => '${v.label}:${v.ipa}'), [':ˈrekɔːd']);
     final l = ipa.of('lead', Accent.us, partsOfSpeech: ['noun', 'verb']);
     expect(l.map((v) => v.label), ['to guide', 'the metal']);
+  });
+
+  test('a word with capitals does not replace the plain word', () {
+    final ipa = DictionaryIpa.instance
+      ..loadText('bed\tbed\tbed\nBEd\tˌbiːˈed\tˌbiːˈed\nParis\tˈpærɪs\tˈperɪs\n');
+    expect(ipa.of('bed', Accent.uk).single.ipa, 'bed');
+    expect(ipa.of('BEd', Accent.uk).single.ipa, 'ˌbiːˈed');
+    expect(ipa.of('Bed', Accent.uk).single.ipa, 'bed');
+    expect(ipa.of('paris', Accent.uk).single.ipa, 'ˈpærɪs');
+  });
+
+  test('everyday words have their usual pronunciation', () {
+    final text = utf8.decode(gzip.decode(
+        File('assets/dictionary/ipa.txt.gz').readAsBytesSync()));
+    final ipa = DictionaryIpa.instance..loadText(text);
+    const uk = {'bed': 'bed', 'more': 'mɔː', 'stung': 'stʌŋ', 'fur': 'fɜː',
+        'nephew': 'ˈnefjuː', 'mobile': 'ˈməʊbaɪl'};
+    const us = {'bed': 'bed', 'more': 'mɔːr', 'terminate': 'ˈtɜːrməˌneɪt',
+        'worldwide': 'ˈwɜːrlˌdwaɪd', 'installation': 'ˌɪnstəˈleɪʃən'};
+    uk.forEach((w, p) => expect(ipa.of(w, Accent.uk).first.ipa, p, reason: w));
+    us.forEach((w, p) => expect(ipa.of(w, Accent.us).first.ipa, p, reason: w));
   });
 
   test('the bundled file covers the dictionary', () {

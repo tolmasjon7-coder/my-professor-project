@@ -48,7 +48,12 @@ class DictionaryIpa extends ChangeNotifier {
     final out = <String, (String, String)>{};
     for (final line in const LineSplitter().convert(text)) {
       final p = line.split('\t');
-      if (p.length == 3) out[p[0].toLowerCase()] = (p[1], p[2]);
+      if (p.length == 3) out[p[0]] = (p[1], p[2]);
+    }
+    // Any other spelling with capitals finds the word too, but "bed" and
+    // "BEd" keep their own pronunciations.
+    for (final MapEntry(:key, :value) in out.entries.toList()) {
+      out.putIfAbsent(key.toLowerCase(), () => value);
     }
     return out;
   }
@@ -58,7 +63,8 @@ class DictionaryIpa extends ChangeNotifier {
   /// other variant names.
   List<IpaVariant> of(String word, Accent accent,
       {Iterable<String> partsOfSpeech = const []}) {
-    final pair = _byWord[word.trim().toLowerCase()];
+    final pair =
+        _byWord[word.trim()] ?? _byWord[word.trim().toLowerCase()];
     if (pair == null) return const [];
     final field = accent == Accent.uk ? pair.$1 : pair.$2;
     if (field.isEmpty) return const [];

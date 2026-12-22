@@ -14,7 +14,7 @@ Usage (with a Python that has phonemizer + espeakng_loader installed):
 Output lines: headword TAB uk TAB us; a field with several pronunciations by
 part of speech reads "noun=…;verb=…".
 """
-import gzip, json, re, sys
+import gzip, json, os, re, sys
 
 MISAKI = {'A': 'eɪ', 'I': 'aɪ', 'W': 'aʊ', 'Y': 'ɔɪ', 'ʤ': 'dʒ', 'ʧ': 'tʃ',
           'ᵊ': 'ə', 'ᵻ': 'ɪ', 'ɐ': 'ə'}
@@ -37,6 +37,9 @@ OVERRIDES = {
     'wound': ('an injury=wuːnd;past of wind=waʊnd', 'an injury=wuːnd;past of wind=waʊnd'),
     'tear': ('from the eye=tɪə;to rip=teə', 'from the eye=tɪr;to rip=ter'),
     'bow': ('to bend, front of a ship=baʊ;a weapon, a knot=bəʊ', 'to bend, front of a ship=baʊ;a weapon, a knot=boʊ'),
+    # entries that hold both a capitalised and a plain word
+    'august': ('the month=ˈɔːɡəst;impressive=ɔːˈɡʌst', 'the month=ˈɔːɡəst;impressive=ɔːˈɡʌst'),
+    'polish': ('to make shine=ˈpɒlɪʃ;of Poland=ˈpəʊlɪʃ', 'to make shine=ˈpɑːlɪʃ;of Poland=ˈpoʊlɪʃ'),
     'sow': ('to plant seeds=səʊ;a female pig=saʊ', 'to plant seeds=soʊ;a female pig=saʊ'),
 }
 
@@ -99,7 +102,17 @@ def tidy(raw, accent, spelling):
         if sum(1 for t in tokens(s) if is_vowel(t)) == 1:
             s = re.sub(r'i(?!ː)', 'iː', s); s = re.sub(r'(?<![aoə])u(?!ː)', 'uː', s)
     s = s.replace('ːː', 'ː')
-    return stress(s)
+    s = stress(s)
+    if accent == 'us':
+        # minority variants of the American lexicon -> the usual pronunciation
+        s = re.sub(r'h([ˈˌ]?)w', r'\1w', s)                      # hw-heel
+        if re.search(r'[aeiou]rl', spelling):
+            s = re.sub(r'ɜːrə([ˈˌ]?)l', r'ɜːr\1l', s)            # wor-uld
+        if 'mph' in spelling:
+            s = re.sub(r'mp([ˈˌ]?)f', r'm\1f', s)                # am-p-phibian
+        if re.search(r'ns[tk]', spelling):
+            s = re.sub(r'nz([ˈˌ]?[tk])', r'ns\1', s)             # in-z-tall
+    return s
 
 
 def stress(s):
@@ -146,10 +159,15 @@ def stress(s):
 def main(mdir, wn_path, out_path):
     lex = {}
     for acc, files in (('uk', ['gb_gold', 'gb_silver']), ('us', ['us_gold', 'us_silver'])):
+        data = [json.load(open(f'{mdir}/{f}.json', encoding='utf-8')) for f in files]
         d = {}
-        for f in files:
-            for k, v in json.load(open(f'{mdir}/{f}.json', encoding='utf-8')).items():
-                d.setdefault(k, v); d.setdefault(k.lower(), v)
+        for one in data:
+            for k, v in one.items():
+                d.setdefault(k, v)
+        # "Bed" may stand in for "bed" only when there is no "bed" itself
+        for one in data:
+            for k, v in one.items():
+                d.setdefault(k.lower(), v)
         lex[acc] = d
 
     heads = [l.split('\t', 1)[0] for l in gzip.open(wn_path, 'rt', encoding='utf-8')]
@@ -163,7 +181,16 @@ def main(mdir, wn_path, out_path):
         d = lambda v: v.get('DEFAULT') if isinstance(v, dict) else v
         return word in g and d(g[word]) != d(g.get(word.lower()))
 
+    # Slips in the lexicons, found by comparing with independent dictionaries
+    # (tool/audio/pronunciation_diff.py): word TAB accent TAB IPA.
+    fixed = {}
+    for l in open(f'{os.path.dirname(__file__)}/ipa_overrides.tsv', encoding='utf-8'):
+        w, a, p = l.rstrip('\n').split('\t')
+        fixed[(w, a)] = p
+
     def from_lex(word, acc):
+        if (word, acc) in fixed:
+            return {'': fixed[(word, acc)]}
         if re.fullmatch(r'[A-Z]{2,5}', word) and not acronym_said_as_word(word, acc) \
                 and not (len(word) >= 4 and word in gold[acc]):
             return {'': spell(word, acc)}
