@@ -18,3 +18,14 @@ kokoro-onnx, soundfile and sherpa-onnx):
 4. `fixa.py PART PARTS` re-records clips heard with an extra sound before the word.
 5. `finalize.py --write` converts the chosen clips to 40 kbps mono MP3 and writes
    the index. `manual_ok.json` and `manual_reject.json` hold the final decisions.
+
+## Single words read cleanly (December 2026)
+
+Read on its own, a word often got a short "uh" before it ("a hitch"). All single
+words were recorded again with `recording/record_words2.py` on the audio-packs
+branch, which reads them after a short sentence and cuts them out.
+
+- `bundle_words.py` puts the collected IELTS words into the app.
+- `pronunciation_diff.py` lists words the model pronounces differently from the
+  IPA in the app; `ipa_phonemes.py` turns that IPA into the model's phonemes.
+- `apply_fixes.py` puts the words read from their IPA into the app.
