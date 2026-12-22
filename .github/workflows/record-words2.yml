@@ -2,7 +2,8 @@ name: Re-record single words cleanly
 
 # Re-records every single word without the extra sound before it ("a hitch"),
 # see recording/record_words2.py. recording/words2-request.txt names the list:
-# ielts (the app's own words, collected in ielts/ for bundling) or general.
+# ielts (the app's own words, collected in ielts/ for bundling), general, or
+# general_fix (words the model pronounced wrongly, read from their IPA).
 on:
   push:
     branches: [audio-packs]
@@ -21,7 +22,7 @@ jobs:
           sparse-checkout: recording
       - id: p
         run: |
-          l=$(head -1 recording/words2-request.txt); n=60; [ "$l" = ielts ] && n=8
+          l=$(head -1 recording/words2-request.txt); n=60; [ "$l" = ielts ] && n=8; [ "$l" = general_fix ] && n=18
           { echo "list=$l"; echo "chunks=$n"; echo "matrix=[$(seq -s, 0 $((n-1)))]"; } >> "$GITHUB_OUTPUT"
 
   record:
@@ -104,7 +105,7 @@ jobs:
           [ -d ielts ] && git add -A ielts
           git commit -q -m "Clean single-word recordings ($LIST)" || exit 0
           for i in 1 2 3 4; do git pull -q --rebase origin refs/heads/audio-packs && git push -q origin HEAD:refs/heads/audio-packs && exit 0; sleep 10; done; exit 1
-      - if: needs.plan.outputs.list == 'general'
+      - if: needs.plan.outputs.list != 'ielts'
         run: python3 recording/build_packs.py && recording/publish.sh
         env:
           GH_TOKEN: ${{ github.token }}

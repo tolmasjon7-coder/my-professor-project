@@ -12,7 +12,8 @@ kept only when
     without an extra "a", "an" or "the".
 
 Usage: python record_words2.py LIST.json CHUNK CHUNKS PART PARTS OUTDIR
-LIST.json: [[text, slug, accent], ...]
+LIST.json: [[text, slug, accent], ...]; a fourth item gives the phonemes to
+read, for words the model would pronounce wrongly.
 """
 import sys, re, os, json, subprocess, shutil, difflib
 from pathlib import Path
@@ -153,8 +154,16 @@ def cut(a, s, e):
     return np.concatenate([np.zeros(int(SR*.05)), a, np.zeros(int(SR*.08))])
 
 
+def plain(p):
+    for a, b in (('ɐ', 'ə'), ('ᵻ', 'ɪ'), ('ɾ', 't'), ('æ', 'a'), ('i', 'ɪ')):
+        p = p.replace(a, b)
+    return p
+
 def same(got, text, target, lang):
     """1.0: the word itself; otherwise how alike the two sound; 0: extra word."""
+    # "a lot" for "allot", "pigeon" for "pidgin": other letters, same sounds
+    if got and plain(phon(got, lang)) == plain(target):
+        return 1.0
     if PRE.match(re.sub(r'^[^A-Za-z]+', '', got)) and not PRE.match(text):
         return 0.0
     if loose(got) == loose(text) or norm(got) == norm(text):
@@ -166,8 +175,9 @@ tasks = [t for i, t in enumerate(json.load(open(lst))) if i % chunks == chunk]
 tasks = [t for i, t in enumerate(tasks) if i % parts == part]
 out.mkdir(parents=True, exist_ok=True)
 log = open(out / f'w2log_{chunk}_{part}.jsonl', 'a')
-for text, slug, acc in tasks:
-    lang = LANG[acc]; ph = k.tokenizer.phonemize(text, lang); target = phon(text, lang)
+for text, slug, acc, *given in tasks:
+    lang = LANG[acc]; ph = given[0] if given else k.tokenizer.phonemize(text, lang)
+    target = re.sub(r'[ˈˌ ː.]', '', ph)
     # The voices take turns, so words are read by women and men alike.
     n = sum(slug.encode()) % len(VOICES[acc]); order = VOICES[acc][n:] + VOICES[acc][:n] + SPARE[acc]
     kept, why = None, []
