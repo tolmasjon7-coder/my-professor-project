@@ -1,0 +1,2 @@
+# Data files are read by the app as they are: no Windows line ends.
+app/assets/** -text

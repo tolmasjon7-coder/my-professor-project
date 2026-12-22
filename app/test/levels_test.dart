@@ -9,6 +9,15 @@ void main() {
     frequency: File('assets/dictionary/levels.txt').readAsStringSync(),
   );
 
+  test('Windows line ends do not get into levels or sources', () {
+    final l = CefrLevels.fromText(
+      list: 'skill\tnoun\tA1\tCEFR-J\r\n',
+      frequency: 'expertise\tB2\r\n',
+    );
+    expect(l.ofWord('skill'), (level: 'A1', source: 'CEFR-J'));
+    expect(l.ofWord('expertise'), (level: 'B2', source: 'estimate'));
+  });
+
   test('listed words take the level and source of the CEFR lists', () {
     final abandon = levels.ofWord('Abandon')!;
     expect(abandon.source, 'CEFR-J');

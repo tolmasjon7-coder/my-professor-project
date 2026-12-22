@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/services.dart';
 
 import '../models/content.dart';
@@ -45,7 +47,7 @@ class CefrLevels {
   }) {
     // word → easiest level over its parts of speech.
     final byWord = <String, LevelInfo>{};
-    for (final line in list.split('\n')) {
+    for (final line in const LineSplitter().convert(list)) {
       final f = line.split('\t');
       if (f.length < 4) continue;
       final cur = byWord[f[0]];
@@ -54,7 +56,7 @@ class CefrLevels {
       }
     }
     final freq = <String, String>{};
-    for (final line in frequency.split('\n')) {
+    for (final line in const LineSplitter().convert(frequency)) {
       final tab = line.indexOf('\t');
       if (tab > 0) freq[line.substring(0, tab)] = line.substring(tab + 1);
     }
