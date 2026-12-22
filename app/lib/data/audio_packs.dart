@@ -127,7 +127,46 @@ class AudioPacks extends ChangeNotifier {
       _installed = Map<String, int>.from(
           jsonDecode(await state.readAsString()) as Map<String, dynamic>);
     }
+    await AudioAvailability.instance.load();
+    await _dropOldWords();
     await refreshManifest();
+  }
+
+  /// Removes single-word recordings kept from an earlier edition, so the
+  /// better ones on the server are fetched instead.
+  Future<void> dropOldWords() async {
+    if (!supported) return;
+    await ensureReady();
+    await _dropOldWords();
+    notifyListeners();
+  }
+
+  Future<void> _dropOldWords() async {
+    if (await dropWordsBefore(
+        _dir!, AudioAvailability.instance.wordEdition, _installed)) {
+      _missing.removeWhere((k) => !k.startsWith('p/'));
+    }
+  }
+
+  /// Clears the word recordings in [dir] when they are older than [edition];
+  /// sentence readings stay. Word packs are taken off [installed].
+  @visibleForTesting
+  static Future<bool> dropWordsBefore(
+      Directory dir, int edition, Map<String, int> installed) async {
+    final mark = File('${dir.path}/word-edition.txt');
+    final have =
+        await mark.exists() ? int.tryParse(await mark.readAsString()) ?? 1 : 1;
+    if (have >= edition) return false;
+    for (final a in Accent.values) {
+      final d = Directory('${dir.path}/${a.name}');
+      if (await d.exists()) await d.delete(recursive: true);
+    }
+    // Word packs are named by one character, sentence packs by two ("p0").
+    installed.removeWhere((id, _) => id.split('-').last.length == 1);
+    await File('${dir.path}/installed.json')
+        .writeAsString(jsonEncode(installed), flush: true);
+    await mark.writeAsString('$edition', flush: true);
+    return true;
   }
 
   /// Fetches the list of packs. Without internet, installed packs still work.

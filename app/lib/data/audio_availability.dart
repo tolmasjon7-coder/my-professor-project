@@ -17,7 +17,9 @@ import 'pronunciation_audio.dart';
 /// fetches it, so newly made recordings appear without reinstalling the app.
 ///
 /// Format: "#version N", then sections "#words-uk", "#phrases-uk" and, for
-/// recordings kept in release shards, `#sentences-<batch>-uk`.
+/// recordings kept in release shards, `#sentences-<batch>-uk`. "#edition N"
+/// goes up when all single words were recorded again: copies of the earlier
+/// recordings on the device are then dropped (see [AudioPacks]).
 class AudioAvailability extends ChangeNotifier {
   AudioAvailability._();
 
@@ -55,6 +57,10 @@ class AudioAvailability extends ChangeNotifier {
   int get version => _version;
   int _version = 0;
 
+  /// Edition of the single-word recordings on the server.
+  int get wordEdition =>
+      int.tryParse(_sets['edition']?.firstOrNull ?? '') ?? 1;
+
   static Future<File> _file() async => File(
       '${(await getApplicationSupportDirectory()).path}/pronunciation/available.txt.gz');
 
@@ -80,6 +86,7 @@ class AudioAvailability extends ChangeNotifier {
       final f = await _file();
       await f.parent.create(recursive: true);
       await f.writeAsBytes(gz, flush: true);
+      await AudioPacks.instance.dropOldWords();
       notifyListeners();
     } catch (_) {
       // Offline or not published yet.
@@ -114,6 +121,8 @@ class AudioAvailability extends ChangeNotifier {
     for (final line in const LineSplitter().convert(text)) {
       if (line.startsWith('#version ')) {
         sets['version'] = {line.substring(9).trim()};
+      } else if (line.startsWith('#edition ')) {
+        sets['edition'] = {line.substring(9).trim()};
       } else if (line.startsWith('#')) {
         current = sets.putIfAbsent(line.substring(1), () => <String>{});
       } else if (line.isNotEmpty) {

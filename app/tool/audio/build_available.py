@@ -12,7 +12,10 @@ import glob, gzip, os, re, shutil, sys
 src = sys.argv[1]
 vf = f'{src}/available/version.txt'
 version = (int(open(vf).read()) if os.path.exists(vf) else 1) + 1
-out = [f'#version {version}']
+# Raised by hand after all single words were recorded again (the app then drops
+# its copies of the earlier ones).
+ef = f'{src}/recording/words-edition.txt'
+out = [f'#version {version}', '#edition ' + (open(ef).read().strip() if os.path.exists(ef) else '1')]
 for acc in ('uk', 'us'):
     out.append(f'#words-{acc}')
     out += sorted(os.path.basename(p)[:-4] for p in glob.glob(f'{src}/{acc}/*/*.mp3'))
