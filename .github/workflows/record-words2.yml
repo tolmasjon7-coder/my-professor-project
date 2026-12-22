@@ -3,7 +3,8 @@ name: Re-record single words cleanly
 # Re-records every single word without the extra sound before it ("a hitch"),
 # see recording/record_words2.py. recording/words2-request.txt names the list:
 # ielts (the app's own words, collected in ielts/ for bundling), general, or
-# general_fix (words the model pronounced wrongly, read from their IPA).
+# general_fix (words the model pronounced wrongly, read from their IPA), or
+# general_left (words of a chunk whose runner was lost).
 on:
   push:
     branches: [audio-packs]
@@ -22,7 +23,7 @@ jobs:
           sparse-checkout: recording
       - id: p
         run: |
-          l=$(head -1 recording/words2-request.txt); n=60; [ "$l" = ielts ] && n=8; [ "$l" = general_fix ] && n=18
+          l=$(head -1 recording/words2-request.txt); n=60; [ "$l" = ielts ] && n=8; [ "$l" = general_fix ] && n=18; [ "$l" = general_left ] && n=8
           { echo "list=$l"; echo "chunks=$n"; echo "matrix=[$(seq -s, 0 $((n-1)))]"; } >> "$GITHUB_OUTPUT"
 
   record:
