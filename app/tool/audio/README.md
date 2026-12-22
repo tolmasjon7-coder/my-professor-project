@@ -29,3 +29,7 @@ branch, which reads them after a short sentence and cuts them out.
 - `pronunciation_diff.py` lists words the model pronounces differently from the
   IPA in the app; `ipa_phonemes.py` turns that IPA into the model's phonemes.
 - `apply_fixes.py` puts the words read from their IPA into the app.
+
+`spoken.py` turns numerals and abbreviations into what is said ("Henry the
+fourth", "E-E-G"); it is used for the IPA, for the lists of recordings and by
+the recorders (copy it to `recording/spoken.py` on `audio-packs`).

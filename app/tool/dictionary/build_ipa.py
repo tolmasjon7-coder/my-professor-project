@@ -16,6 +16,9 @@ part of speech reads "noun=…;verb=…".
 """
 import gzip, json, os, re, sys
 
+sys.path.insert(0, f'{os.path.dirname(os.path.abspath(__file__))}/../audio')
+from spoken import WORDS, numerals
+
 MISAKI = {'A': 'eɪ', 'I': 'aɪ', 'W': 'aʊ', 'Y': 'ɔɪ', 'ʤ': 'dʒ', 'ʧ': 'tʃ',
           'ᵊ': 'ə', 'ᵻ': 'ɪ', 'ɐ': 'ə'}
 VOWELS = ['aɪ', 'aʊ', 'eɪ', 'oʊ', 'əʊ', 'ɔɪ', 'ɪə', 'eə', 'ʊə', 'iː', 'uː', 'ɑː',
@@ -40,6 +43,7 @@ OVERRIDES = {
     # entries that hold both a capitalised and a plain word
     'august': ('the month=ˈɔːɡəst;impressive=ɔːˈɡʌst', 'the month=ˈɔːɡəst;impressive=ɔːˈɡʌst'),
     'polish': ('to make shine=ˈpɒlɪʃ;of Poland=ˈpəʊlɪʃ', 'to make shine=ˈpɑːlɪʃ;of Poland=ˈpoʊlɪʃ'),
+    'xi': ('Greek letter=ksaɪ;eleven=ɪˈlevən', 'Greek letter=zaɪ;eleven=ɪˈlevən'),
     'sow': ('to plant seeds=səʊ;a female pig=saʊ', 'to plant seeds=soʊ;a female pig=saʊ'),
 }
 
@@ -191,7 +195,7 @@ def main(mdir, wn_path, out_path):
     def from_lex(word, acc):
         if (word, acc) in fixed:
             return {'': fixed[(word, acc)]}
-        if re.fullmatch(r'[A-Z]{2,5}', word) and not acronym_said_as_word(word, acc) \
+        if re.fullmatch(r'[A-Z]{2,5}', word) and word not in WORDS and not acronym_said_as_word(word, acc) \
                 and not (len(word) >= 4 and word in gold[acc]):
             return {'': spell(word, acc)}
         v = lex[acc].get(word, lex[acc].get(word.lower()))
@@ -212,9 +216,9 @@ def main(mdir, wn_path, out_path):
     result = {}
     for h in heads:
         for acc in ('uk', 'us'):
-            r = from_lex(h, acc)
+            r = from_lex(h, acc) if numerals(h) == h else None
             if r is None:
-                parts = [p for p in re.split(r'[\s\-]+', h) if p]
+                parts = [p for p in re.split(r'[\s\-]+', numerals(h)) if p]
                 got = [from_lex(p, acc) for p in parts]
                 if len(parts) > 1 and all(got):
                     r = {'': ' '.join(g.get('', next(iter(g.values()))) for g in got)}
@@ -230,7 +234,7 @@ def main(mdir, wn_path, out_path):
     EspeakWrapper.set_data_path(espeakng_loader.get_data_path())
     from phonemizer.backend import EspeakBackend
     for acc, lang in (('uk', 'en-gb'), ('us', 'en-us')):
-        words = sorted({p for h in todo[acc] for p in re.split(r'[\s\-]+', h) if p})
+        words = sorted({p for h in todo[acc] for p in re.split(r'[\s\-]+', numerals(h)) if p})
         words = [w for w in words if from_lex(w, acc) is None]
         be = EspeakBackend(lang, with_stress=True, preserve_punctuation=False)
         es = {}
@@ -239,7 +243,7 @@ def main(mdir, wn_path, out_path):
             for w, p in zip(chunk, be.phonemize(chunk, strip=True)):
                 es[w] = tidy(p, acc, w.lower())
         for h in todo[acc]:
-            parts = [p for p in re.split(r'[\s\-]+', h) if p]
+            parts = [p for p in re.split(r'[\s\-]+', numerals(h)) if p]
             bits = []
             for p in parts:
                 g = from_lex(p, acc)
@@ -258,6 +262,8 @@ def main(mdir, wn_path, out_path):
     with gzip.open(out_path, 'wt', encoding='utf-8', compresslevel=9) as f:
         for h in heads:
             uk, us = field(result.get((h, 'uk'))), field(result.get((h, 'us')))
+            if h in ('OR', 'IN'):  # Oregon, Indiana: not the words
+                uk, us = spell(h, 'uk'), spell(h, 'us')
             if h in OVERRIDES:
                 uk, us = OVERRIDES[h]
             if uk or us:

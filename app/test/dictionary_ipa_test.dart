@@ -41,7 +41,8 @@ void main() {
         File('assets/dictionary/ipa.txt.gz').readAsBytesSync()));
     final ipa = DictionaryIpa.instance..loadText(text);
     const uk = {'bed': 'bed', 'more': 'mɔː', 'stung': 'stʌŋ', 'fur': 'fɜː',
-        'nephew': 'ˈnefjuː', 'mobile': 'ˈməʊbaɪl'};
+        'nephew': 'ˈnefjuː', 'mobile': 'ˈməʊbaɪl',
+        'World War II': 'wɜːld wɔː tuː', 'George V': 'dʒɔːdʒ ðə fɪfθ'};
     const us = {'bed': 'bed', 'more': 'mɔːr', 'terminate': 'ˈtɜːrməˌneɪt',
         'worldwide': 'ˈwɜːrlˌdwaɪd', 'installation': 'ˌɪnstəˈleɪʃən'};
     uk.forEach((w, p) => expect(ipa.of(w, Accent.uk).first.ipa, p, reason: w));

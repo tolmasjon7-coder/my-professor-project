@@ -14,6 +14,7 @@ from multiprocessing import Pool
 
 sys.path.insert(0, os.path.dirname(__file__))
 from ipa_phonemes import conv
+from spoken import numerals
 
 LANG = {'uk': 'en-gb', 'us': 'en-us'}
 V='aeiouɑɒɔəɛɜʌʊɪæɐɚɝᵻɨʉ'
@@ -86,6 +87,6 @@ if __name__ == '__main__':
         if not d and field and (text, acc) in failed:
             d = field.split(';')[0].split('=')[-1]
         if d:
-            out.append([text, slug, acc, conv(d, acc)])
+            out.append([numerals(text), slug, acc, conv(d, acc)])
     json.dump(out, open(sys.argv[2], 'w'), ensure_ascii=False)
     print(len(out), 'of', len(words), 'to be read from their IPA')
