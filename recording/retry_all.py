@@ -15,9 +15,11 @@ word ("a component") is always rejected.
 
 Usage: python retry_all.py CHUNK CHUNKS PART PARTS OUTDIR
 """
-import sys, re, json, subprocess, shutil, difflib
+import os, sys, re, json, subprocess, shutil, difflib
 from pathlib import Path
 import numpy as np, onnxruntime as ort, sherpa_onnx
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spoken import canon
 from kokoro_onnx import Kokoro
 
 if not shutil.which('ffmpeg'):
@@ -193,9 +195,9 @@ for kind, text, key, acc, spoken in mine:
             except Exception:
                 break
             a = trim(a, sr); got = heard(a, sr)
-            x, y = words(got), words(spoken)
+            x, y = words(canon(got)), words(canon(text))
             sim = difflib.SequenceMatcher(None, x, y).ratio() if x and y else 0.0
-            if sim < 0.9 and target and sounds_same(got, spoken, lang):
+            if sim < 0.9 and target and sounds_same(canon(got), canon(text), lang):
                 sim = 0.95
             if best is None or sim > best[0]:
                 best = (sim, a, sr, v, got)

@@ -1,0 +1,111 @@
+name: Retry dictionary sentences
+
+# Second chance for sentences: the readings rejected in the earlier batches and
+# those whose numerals or abbreviations were misread (recording/spoken.py).
+# recording/ex-retry-request.txt names the new batch, recording/ex_retry_<batch>.json
+# its tasks; the clips go into the release audio-sentences-<batch>.
+on:
+  push:
+    branches: [audio-packs]
+    paths: ['recording/ex-retry-request.txt']
+
+concurrency:
+  group: retry-ex
+  cancel-in-progress: false
+
+env:
+  CHUNKS: 20
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Tools
+        run: |
+          # A broken third-party apt source must not stop ffmpeg from installing.
+          sudo apt-get update -q || true
+          sudo apt-get install -y -q ffmpeg
+          ffmpeg -version | head -1
+          pip install -q -r recording/requirements.txt
+      - name: Models (checked against the ones used before)
+        run: |
+          mkdir -p models && cd models
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          curl -sSLf --retry 5 --retry-all-errors --retry-delay 5 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-medium.en.tar.bz2 | tar xj
+          sha256sum -c - <<'SUMS'
+          7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
+          5a8e3a36619e0b67db9320eef3152db59d4b440f5ce0212d2c162a61b750bf80  sherpa-onnx-whisper-medium.en/medium.en-encoder.int8.onnx
+          7303be339ed4e51f4ffb7ae84f3803b10cf8e67e1dcf8a98cb4d843f0dea0141  sherpa-onnx-whisper-medium.en/medium.en-decoder.int8.onnx
+          306cd27f03c1a714eca7108e03d66b7dc042abe8c258b44c199a7ed9838dd930  sherpa-onnx-whisper-medium.en/medium.en-tokens.txt
+          SUMS
+      - name: Record (4 processes)
+        run: |
+          b=$(head -1 recording/ex-retry-request.txt)
+          export GAPS=recording/ex_retry_$b.json LOG_PREFIX=ex${b}log
+          for p in 0 1 2 3; do
+            python recording/retry_all.py ${{ matrix.chunk }} $CHUNKS $p 4 out > rec_$p.out 2>&1 &
+          done
+          wait
+          echo "kept: $(find out -name '*.mp3' | wc -l)"
+          tail -n 3 rec_0.out
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: ex-clips-${{ matrix.chunk }}
+          path: out/
+          retention-days: 7
+
+  collect:
+    needs: record
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency:
+      group: audio-branch-writes
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/heads/audio-packs
+      - uses: actions/download-artifact@v5
+        with:
+          path: dl
+      - name: Shards for the release
+        run: |
+          # the batch this run recorded, even if the branch already asks for the next
+          git fetch -q --depth 1 origin ${{ github.sha }}
+          b=$(git show FETCH_HEAD:recording/ex-retry-request.txt | head -1); echo "b=$b" >> "$GITHUB_ENV"
+          python3 recording/build_shards.py "$b" dl dist
+          mkdir -p recording/logs
+          cat dl/ex-clips-*/ex*log_*.jsonl | gzip -9 > "recording/logs/ex${b}log.jsonl.gz"
+          rm -rf dl
+          du -sh dist; ls dist | wc -l
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          t=audio-sentences-$b
+          gh release view "$t" >/dev/null 2>&1 || gh release create "$t" --prerelease --title "Sentence recordings ($b)" \
+            --notes "Readings of the dictionary's example sentences for the English with me app, in shard files (see recording/build_shards.py). Synthetic voices: Kokoro-82M (Apache 2.0)." --target audio-packs
+          ls dist/*.bin | xargs -n 40 -P 3 sh -c 'for i in 1 2 3 4; do gh release upload "$0" "$@" --clobber && exit 0; sleep 20; done; exit 1' "$t"
+      - name: Record what exists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recording/ids recording/logs
+          git commit -q -m "Sentence recordings, batch $b: ids and check log" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase origin refs/heads/audio-packs && git push -q origin HEAD:refs/heads/audio-packs && break; sleep 10; done

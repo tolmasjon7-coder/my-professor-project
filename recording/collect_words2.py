@@ -21,7 +21,7 @@ for d in sorted(glob.glob(f'{dl}/w2-clips-*')):
     for f in sorted(glob.glob(f'{d}/w2log_*.jsonl')):
         for l in open(f):
             j = json.loads(l); lines.append(l)
-            s = slug(j['word'])
+            s = j.get('slug') or slug(j['word'])
             if (j['acc'], s) in other:
                 continue
             rel = f"{j['acc']}/{letter(s)}/{s}.mp3"; dst = root + rel

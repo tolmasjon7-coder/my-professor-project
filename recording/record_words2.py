@@ -18,6 +18,8 @@ read, for words the model would pronounce wrongly.
 import sys, re, os, json, subprocess, shutil, difflib
 from pathlib import Path
 import numpy as np, onnx, onnxruntime as ort, sherpa_onnx
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spoken import canon
 from kokoro_onnx import Kokoro
 
 if not shutil.which('ffmpeg'):
@@ -161,6 +163,7 @@ def plain(p):
 
 def same(got, text, target, lang):
     """1.0: the word itself; otherwise how alike the two sound; 0: extra word."""
+    got, text = canon(got), canon(text)
     # "a lot" for "allot", "pigeon" for "pidgin": other letters, same sounds
     if got and plain(phon(got, lang)) == plain(target):
         return 1.0
@@ -198,5 +201,5 @@ for text, slug, acc, *given in tasks:
     if kept:
         dst = out / acc / letter(slug) / f'{slug}.mp3'; dst.parent.mkdir(parents=True, exist_ok=True)
         mp3(kept[0], SR, dst)
-    log.write(json.dumps({'word': text, 'acc': acc, 'ok': bool(kept), 'voice': kept and kept[1], 'heard': kept and kept[2],
+    log.write(json.dumps({'word': text, 'slug': slug, 'acc': acc, 'ok': bool(kept), 'voice': kept and kept[1], 'heard': kept and kept[2],
                           'sim': kept and round(kept[3], 3), 'why': why}) + '\n'); log.flush()
