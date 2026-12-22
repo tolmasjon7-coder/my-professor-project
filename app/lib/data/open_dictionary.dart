@@ -111,6 +111,10 @@ class OpenDictionary {
 
   bool contains(String word) => _lines.containsKey(word.trim().toLowerCase());
 
+  /// [word] as the dictionary writes it (olympic games → Olympic Games).
+  String? headword(String word) =>
+      _lines[word.trim().toLowerCase()]?.split('\t').first;
+
   /// Headwords starting with [query] (case ignored), shortest first.
   List<String> startingWith(String query, {int limit = 40}) {
     final q = query.trim().toLowerCase();

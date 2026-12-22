@@ -346,7 +346,7 @@
               "prompt": "Uzbek has separate third-person pronouns for men and women.",
               "answer": "False",
               "evidence": "Languages such as Turkish, Hungarian and Uzbek use a single third-person pronoun regardless of gender",
-              "explanation": "The passage states the opposite: Uzbek uses 'a single' pronoun 'regardless of gender' (as Uzbek speakers know, 'u' means both 'he' and 'she'). That is exactly why English output has to guess."
+              "explanation": "The passage states the opposite: Uzbek uses 'a single' pronoun 'regardless of gender'. That is exactly why English output has to guess."
             },
             {
               "prompt": "Neural translation systems make a larger number of errors overall than earlier systems did.",

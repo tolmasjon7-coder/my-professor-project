@@ -1,0 +1,174 @@
+import 'dart:io';
+
+import 'package:english_with_me/app_scope.dart';
+import 'package:english_with_me/data/content_repository.dart';
+import 'package:english_with_me/data/open_dictionary.dart';
+import 'package:english_with_me/data/progress_store.dart';
+import 'package:english_with_me/data/word_links.dart';
+import 'package:english_with_me/theme.dart';
+import 'package:english_with_me/screens/dictionary_screen.dart';
+import 'package:english_with_me/screens/vocabulary_screen.dart';
+import 'package:english_with_me/zoom.dart';
+import 'package:flutter/gestures.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+/// The recognizer of the link with exactly [text], and where it is.
+(TapGestureRecognizer, Finder)? link(WidgetTester tester, String text) {
+  final all = find.byWidgetPredicate((w) => w is RichText || w is EditableText);
+  for (final e in all.evaluate()) {
+    final w = e.widget;
+    final span = w is RichText ? w.text : null;
+    TapGestureRecognizer? hit;
+    span?.visitChildren((s) {
+      if (s is TextSpan &&
+          s.text == text &&
+          s.recognizer is TapGestureRecognizer) {
+        hit = s.recognizer! as TapGestureRecognizer;
+        return false;
+      }
+      return true;
+    });
+    if (hit != null) return (hit!, find.byWidget(w));
+  }
+  return null;
+}
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  late ContentRepository content;
+  late WordLinks links;
+
+  setUpAll(() async {
+    content = await ContentRepository.load();
+    links = WordLinks(
+      content,
+      OpenDictionary.fromGzip(
+          File('assets/dictionary/wordnet.txt.gz').readAsBytesSync()),
+      WordLinks.parseForms(
+          File('assets/dictionary/forms.txt.gz').readAsBytesSync()),
+    );
+  });
+
+  test('a form opens the entry of its word', () {
+    const expected = {
+      'scholarship': 'scholarship', 'Nations': 'nation', 'earned': 'earn',
+      'studies': 'study', 'saw': 'see', 'leaves': 'leaf', 'lives': 'life',
+      'children': 'child', 'left': 'leave', 'using': 'use', 'went': 'go',
+      // Words in their own right keep their entry.
+      'better': 'better', 'limited': 'limited', 'glasses': 'glasses',
+      'wrestling': 'wrestling', 'data': 'data',
+      "country's": 'country', 'country’s': 'country',
+    };
+    expect({for (final w in expected.keys) w: links.entryFor(w)?.toLowerCase()},
+        expected);
+    for (final w in ['the', 'of', 'something', 'its', 'does', 'x', 'qwertyzz']) {
+      expect(links.entryFor(w), isNull, reason: w);
+    }
+  });
+
+  test('cutting a text loses nothing', () {
+    const t = "Low-income families' children (aged 5–7) can't pay £10; café.";
+    final p = links.split(t);
+    expect(p.map((x) => x.text).join(), t);
+    expect(p.where((x) => x.entry != null).map((x) => x.text),
+        containsAll(['income', 'children', 'pay', 'café']));
+  });
+
+  test('nearly every content word of the IELTS entries has a page', () {
+    var linked = 0, missing = 0;
+    for (final w in content.allWords) {
+      for (final t in [w.definition, w.example, ...w.extraExamples]) {
+        for (final m in RegExp(r"[A-Za-z]+").allMatches(t)) {
+          final s = m.group(0)!;
+          if (WordLinks.functionWords.contains(s.toLowerCase())) continue;
+          links.entryFor(s) == null ? missing++ : linked++;
+        }
+      }
+    }
+    expect(linked / (linked + missing), greaterThan(0.97));
+  });
+
+  testWidgets('tapping a word opens its page and back returns', (tester) async {
+    tester.view.physicalSize = const Size(900, 1600);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    SharedPreferences.setMockInitialValues({});
+    final progress = await ProgressStore.load();
+    WordLinks.ready.value = links;
+    addTearDown(() => WordLinks.ready.value = null);
+    await tester.runAsync(() => OpenDictionary.instance());
+    final word = content.lookupWord('prowess')!;
+    await tester.pumpWidget(AppScope(
+      content: content,
+      progress: progress,
+      zoom: ZoomController(),
+      child: MaterialApp(
+        theme: buildTheme(Brightness.light),
+        home: WordDetailScreen(word: word),
+      ),
+    ));
+    await tester.pumpAndSettle();
+
+    // The word itself is not a link; a synonym and an example word are.
+    expect(link(tester, 'prowess'), isNull);
+    expect(link(tester, 'expertise'), isNotNull);
+
+    // A real tap at the place of the word.
+    await tester.tapOnText(find.textRange.ofSubstring('scholarship'));
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(AppBar, 'scholarship'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(AppBar, 'prowess'), findsOneWidget);
+
+    // A word that only the general dictionary has.
+    await tester.tapOnText(find.textRange.ofSubstring('showcase').first);
+    await tester.pumpAndSettle();
+    expect(find.byType(OpenEntryScreen), findsOneWidget);
+    expect(find.widgetWithText(AppBar, 'showcase'), findsOneWidget);
+
+    // Its definition is selectable text; its words open too.
+    final sel = find.byType(SelectableText).first;
+    final box = tester.getRect(sel);
+    await tester.tapAt(box.topLeft + const Offset(70, 10)); // "a setting …"
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(AppBar, 'setting'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(AppBar, 'prowess'), findsOneWidget);
+
+    // The word under the mouse is highlighted.
+    Color? background() {
+      Color? c;
+      for (final e in find.byType(RichText).evaluate()) {
+        (e.widget as RichText).text.visitChildren((s) {
+          if (s is TextSpan && s.text == 'expertise') {
+            c ??= s.style?.backgroundColor;
+          }
+          return true;
+        });
+      }
+      return c;
+    }
+
+    expect(background(), isNull);
+    final mouse = await tester.createGesture(kind: PointerDeviceKind.mouse);
+    await mouse.addPointer(location: Offset.zero);
+    final rich = link(tester, 'expertise')!.$2;
+    final para = tester.renderObject<RenderParagraph>(rich);
+    final at = para.text.toPlainText().indexOf('expertise') + 3;
+    final o = para.getOffsetForCaret(TextPosition(offset: at), Rect.zero);
+    await mouse.moveTo(para.localToGlobal(o + const Offset(2, 8)));
+    await tester.pumpAndSettle();
+    expect(background(), isNotNull);
+    await mouse.moveTo(Offset.zero);
+    await tester.pumpAndSettle();
+    expect(background(), isNull);
+    await mouse.removePointer();
+  });
+}

@@ -4,6 +4,7 @@ import '../data/audio_availability.dart';
 import '../data/audio_packs.dart';
 import 'dictionary_screen.dart';
 import '../widgets/level_badge.dart';
+import '../widgets/linked_text.dart';
 import '../widgets/speak_button.dart';
 
 import '../app_scope.dart';
@@ -975,8 +976,8 @@ class WordDetails extends StatelessWidget {
     final hasSenses = word.senses.isNotEmpty;
 
     // An example sentence with the word in bold.
-    Widget exampleText(String text, {TextStyle? style}) => Text.rich(
-      TextSpan(children: [
+    Widget exampleText(String text, {TextStyle? style}) => LinkedText(
+      [
         ..._emphasise(text, word, bold),
         WidgetSpan(
           alignment: PlaceholderAlignment.middle,
@@ -985,7 +986,8 @@ class WordDetails extends StatelessWidget {
             child: SpeakButton(text, size: 17),
           ),
         ),
-      ]),
+      ],
+      current: word.word,
       style: (style ?? theme.textTheme.bodyMedium)?.copyWith(
         fontStyle: FontStyle.italic,
         height: 1.5,
@@ -1041,8 +1043,8 @@ class WordDetails extends StatelessWidget {
           children: [
             if (hasSenses) number(1),
             Expanded(
-              child: Text.rich(
-                TextSpan(children: [
+              child: LinkedText(
+                [
                   if (word.level != null)
                     WidgetSpan(
                       alignment: PlaceholderAlignment.middle,
@@ -1052,7 +1054,7 @@ class WordDetails extends StatelessWidget {
                       ),
                     ),
                   if (word.register != null)
-                    TextSpan(
+                    PlainSpan(
                       text: '${word.register!.toUpperCase()}  ',
                       style: theme.textTheme.labelMedium?.copyWith(
                         color: muted,
@@ -1060,7 +1062,8 @@ class WordDetails extends StatelessWidget {
                       ),
                     ),
                   TextSpan(text: word.definition),
-                ]),
+                ],
+                current: word.word,
                 style: theme.textTheme.bodyLarge?.copyWith(height: 1.5),
               ),
             ),
@@ -1069,9 +1072,9 @@ class WordDetails extends StatelessWidget {
         if (word.synonyms.isNotEmpty && !_compact)
           Padding(
             padding: EdgeInsets.only(top: 8, left: hasSenses ? 36 : 0),
-            child: Text.rich(
-              TextSpan(children: [
-                TextSpan(
+            child: LinkedText(
+              [
+                PlainSpan(
                   text: 'SYNONYM${word.synonyms.length > 1 ? 'S' : ''}  ',
                   style: theme.textTheme.labelSmall?.copyWith(
                     color: muted,
@@ -1080,7 +1083,7 @@ class WordDetails extends StatelessWidget {
                 ),
                 for (final (i, syn) in word.synonyms.indexed) ...[
                   if (i > 0) const TextSpan(text: ',  '),
-                  TextSpan(
+                  PhraseSpan(
                     text: syn,
                     style: const TextStyle(
                       color: Color(0xFF2F6FB0),
@@ -1095,7 +1098,8 @@ class WordDetails extends StatelessWidget {
                     ),
                   ),
                 ],
-              ]),
+              ],
+              current: word.word,
               style: theme.textTheme.bodyMedium,
             ),
           ),
@@ -1106,8 +1110,8 @@ class WordDetails extends StatelessWidget {
             children: [
               for (final p in _compact ? word.patterns.take(1) : word.patterns)
                 bullet(
-                  Text.rich(
-                    TextSpan(children: [
+                  LinkedText(
+                    [
                       TextSpan(
                         text: p.pattern,
                         style: const TextStyle(fontWeight: FontWeight.w800),
@@ -1134,7 +1138,8 @@ class WordDetails extends StatelessWidget {
                           child: SpeakButton(p.example, size: 17),
                         ),
                       ),
-                    ]),
+                    ],
+                    current: word.word,
                     style: theme.textTheme.bodyMedium?.copyWith(height: 1.5),
                   ),
                 ),
@@ -1197,8 +1202,8 @@ class WordDetails extends StatelessWidget {
             children: [
               for (final c in word.collocations)
                 pill(
-                  Text.rich(
-                    TextSpan(children: [
+                  LinkedText(
+                    [
                       ..._emphasise(c, word, bold),
                       WidgetSpan(
                         alignment: PlaceholderAlignment.middle,
@@ -1214,7 +1219,8 @@ class WordDetails extends StatelessWidget {
                           child: WordLevelBadge(c, phrase: true),
                         ),
                       ),
-                    ]),
+                    ],
+                    current: word.word,
                     style: theme.textTheme.bodyMedium,
                   ),
                   bg: scheme.surface,
@@ -1225,8 +1231,9 @@ class WordDetails extends StatelessWidget {
         if (word.usage != null) ...[
           label('Which word when?', Icons.lightbulb_outline_rounded),
           block(
-            EmphasisText(
-              word.usage!,
+            LinkedText(
+              emphasisSpans(word.usage!),
+              current: word.word,
               style: theme.textTheme.bodyMedium?.copyWith(height: 1.55),
             ),
             color: AppColors.lilac,
@@ -1279,15 +1286,15 @@ class WordDetails extends StatelessWidget {
                     children: [
                       for (final f in word.family)
                         pill(
-                          Text.rich(
-                            TextSpan(children: [
-                              TextSpan(
+                          LinkedText(
+                            [
+                              PhraseSpan(
                                 text: f.word,
                                 style: const TextStyle(
                                   fontWeight: FontWeight.w700,
                                 ),
                               ),
-                              TextSpan(
+                              PlainSpan(
                                 text: '  ${f.pos}',
                                 style: TextStyle(
                                   color: muted,
@@ -1301,7 +1308,8 @@ class WordDetails extends StatelessWidget {
                                   child: WordLevelBadge(f.word),
                                 ),
                               ),
-                            ]),
+                            ],
+                            current: word.word,
                             style: theme.textTheme.bodyMedium,
                           ),
                           bg: scheme.surface,
@@ -1459,10 +1467,10 @@ class _SenseView extends StatelessWidget {
           children: [
             number(index),
             Expanded(
-              child: Text.rich(
-                TextSpan(children: [
+              child: LinkedText(
+                [
                   if (labels.isNotEmpty)
-                    TextSpan(
+                    PlainSpan(
                       text: '${labels.join(' · ').toUpperCase()}  ',
                       style: theme.textTheme.labelMedium?.copyWith(
                         color: muted,
@@ -1470,7 +1478,8 @@ class _SenseView extends StatelessWidget {
                       ),
                     ),
                   TextSpan(text: sense.definition),
-                ]),
+                ],
+                current: word.word,
                 style: theme.textTheme.bodyLarge?.copyWith(height: 1.5),
               ),
             ),

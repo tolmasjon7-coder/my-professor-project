@@ -11,7 +11,7 @@ class QuizItem {
 }
 
 /// Builds varied memorisation drills from vocabulary entries:
-/// meaning → word, Uzbek → word, collocation gap, example-sentence gap and
+/// meaning → word, collocation gap, example-sentence gap and
 /// spelling (typed).
 class QuizGenerator {
   QuizGenerator(this.pool, {Random? random}) : _rnd = random ?? Random();

@@ -6,12 +6,14 @@ import '../data/cefr_levels.dart';
 import '../data/content_repository.dart';
 import '../data/dictionary_apps.dart';
 import '../data/open_dictionary.dart';
+import '../data/word_links.dart';
 import '../models/content.dart';
 import '../theme.dart';
 import '../widgets/speak_button.dart';
 import '../widgets/common.dart';
 import '../widgets/general_pronunciation.dart';
 import '../widgets/level_badge.dart';
+import '../widgets/linked_text.dart';
 import '../zoom.dart';
 import 'vocabulary_screen.dart';
 
@@ -307,7 +309,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
     final entry = _open?.lookup(headword);
     if (entry == null) return;
     Navigator.of(context).push(MaterialPageRoute(
-      builder: (_) => OpenEntryScreen(entry: entry, onSearch: _search),
+      builder: (_) => OpenEntryScreen(entry: entry),
     ));
   }
 
@@ -552,6 +554,20 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
 /// Opens the app's own entry for [word].
 void openWord(BuildContext context, Word word) => Navigator.of(context).push(
     MaterialPageRoute(builder: (_) => WordDetailScreen(word: word)));
+
+/// Opens the entry of [headword]: the app's own if it has one, otherwise the
+/// general dictionary's. Going back returns to the same place in the text.
+Future<void> openEntry(BuildContext context, String headword) async {
+  final ours = AppScope.of(context).content.lookupWord(headword);
+  if (ours != null) return openWord(context, ours);
+  final links = WordLinks.ready.value;
+  final entry = links != null
+      ? links.general(headword)
+      : (await OpenDictionary.instance()).lookup(headword);
+  if (entry == null || !context.mounted) return;
+  Navigator.of(context).push(
+      MaterialPageRoute(builder: (_) => OpenEntryScreen(entry: entry)));
+}
 
 class _SourceCard extends StatelessWidget {
   const _SourceCard({
@@ -837,12 +853,9 @@ class DictionaryLookupButtons extends StatelessWidget {
 /// A general-dictionary entry: meanings by part of speech, examples,
 /// synonyms and opposites.
 class OpenEntryScreen extends StatelessWidget {
-  const OpenEntryScreen({super.key, required this.entry, this.onSearch});
+  const OpenEntryScreen({super.key, required this.entry});
 
   final OpenEntry entry;
-
-  /// Searches another word in the dictionary (tapping a synonym).
-  final void Function(String word)? onSearch;
 
   @override
   Widget build(BuildContext context) {
@@ -927,7 +940,9 @@ class OpenEntryScreen extends StatelessWidget {
                         ),
                         const SizedBox(width: 10),
                         Expanded(
-                          child: SelectableText(s.definition,
+                          child: LinkedText([TextSpan(text: s.definition)],
+                              current: entry.headword,
+                              selectable: true,
                               style: theme.textTheme.bodyLarge
                                   ?.copyWith(height: 1.45)),
                         ),
@@ -940,14 +955,14 @@ class OpenEntryScreen extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Expanded(
-                              child: Text.rich(TextSpan(
+                              child: LinkedText(
+                                headwordSpans('“${e.replaceAll('--', ' – ')}”',
+                                    entry.headword),
+                                current: entry.headword,
                                 style: theme.textTheme.bodyMedium?.copyWith(
                                     fontStyle: FontStyle.italic,
                                     color: theme.colorScheme.onSurfaceVariant),
-                                children: headwordSpans(
-                                    '“${e.replaceAll('--', ' – ')}”',
-                                    entry.headword),
-                              )),
+                              ),
                             ),
                             SpeakButton(e, size: 17),
                           ],
@@ -999,12 +1014,7 @@ class OpenEntryScreen extends StatelessWidget {
       side: BorderSide.none,
       labelStyle: theme.textTheme.bodySmall
           ?.copyWith(color: AppColors.ink, fontWeight: FontWeight.w600),
-      onPressed: onSearch == null
-          ? null
-          : () {
-              Navigator.of(context).pop();
-              onSearch!(w);
-            },
+      onPressed: () => openEntry(context, w),
     );
   }
 }
