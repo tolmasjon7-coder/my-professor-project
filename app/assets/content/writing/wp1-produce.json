@@ -11,7 +11,8 @@
           "prompt": "Car ownership rose s______ (= quickly and by a large amount) between 1990 and 2000.",
           "answer": "sharply",
           "accept": [
-            "sharply"
+            "sharply",
+            "steeply"
           ],
           "explanation": "'Rise sharply' is the standard collocation for a big, fast increase. Band 6 writers say 'went up a lot' or 'rose very much', which sound vague and informal."
         },
@@ -29,7 +30,7 @@
           "accept": [
             "slightly"
           ],
-          "explanation": "Use 'slightly' (or 'marginally') for very small changes. Choose the adverb that matches the size of the change: slightly < gradually < significantly < sharply."
+          "explanation": "Use 'slightly' (or 'marginally') for very small changes. Choose the adverb that matches the size of the change: slightly < moderately < significantly < dramatically. ('Gradually' describes speed, not size.)"
         },
         {
           "prompt": "Change the verb + adverb into an adjective + noun. 'Unemployment fell dramatically in 2009.' becomes: 2009 saw a ______ in unemployment. (two words)",
@@ -38,7 +39,8 @@
             "dramatic fall",
             "dramatic drop",
             "dramatic decline",
-            "dramatic decrease"
+            "dramatic decrease",
+            "dramatic reduction"
           ],
           "explanation": "The adverb 'dramatically' becomes the adjective 'dramatic' (never 'dramatical') before a noun of change. Switching between 'fell dramatically' and 'a dramatic fall' gives you grammatical range."
         },
@@ -55,7 +57,9 @@
           "answer": "levelled off",
           "accept": [
             "levelled off",
-            "leveled off"
+            "leveled off",
+            "levelled out",
+            "leveled out"
           ],
           "explanation": "'Level off' describes the end of a rise or fall, when the line becomes flat. British spelling doubles the l (levelled); American spelling has one l (leveled)."
         },
@@ -344,7 +348,8 @@
           "prompt": "Replace 'shows' in the introduction with a verb beginning with 'i': The line graph i______ how many tourists visited three cities.",
           "answer": "illustrates",
           "accept": [
-            "illustrates"
+            "illustrates",
+            "indicates"
           ],
           "explanation": "Paraphrase the reporting verb: shows becomes illustrates, compares, gives information about or provides data on. Copying 'shows' from the question does not demonstrate your own language."
         },
@@ -512,7 +517,8 @@
           "prompt": "Plastic waste p______ a serious threat to marine life.",
           "answer": "poses",
           "accept": [
-            "poses"
+            "poses",
+            "presents"
           ],
           "explanation": "We 'pose a threat / risk / challenge to' something. 'Make a threat' means to threaten someone verbally, and 'gives a threat' is a translation error."
         },
@@ -783,7 +789,8 @@
           "prompt": "Many experts argue that prisons should focus on the r______ of offenders (= helping them return to a normal life).",
           "answer": "rehabilitation",
           "accept": [
-            "rehabilitation"
+            "rehabilitation",
+            "reintegration"
           ],
           "explanation": "'The rehabilitation of offenders' is the standard phrase; the verb is 'rehabilitate'. It is the usual counter-argument to punishment."
         },
@@ -1080,7 +1087,8 @@
           "prompt": "Replace 'bad for': Junk food is d______ t______ children's health.",
           "answer": "detrimental to",
           "accept": [
-            "detrimental to"
+            "detrimental to",
+            "damaging to"
           ],
           "explanation": "'Detrimental to' means harmful to. Note the preposition 'to'. The opposite is 'beneficial to', which replaces 'good for'."
         },
@@ -1146,7 +1154,8 @@
               "a sizeable number of",
               "numerous",
               "the majority of",
-              "a majority of"
+              "a majority of",
+              "many people"
             ],
             [
               "essential",

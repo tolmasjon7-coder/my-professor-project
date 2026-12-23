@@ -680,7 +680,8 @@
           "prompt": "Type the missing preposition: Smoking has a negative effect ______ health.",
           "answer": "on",
           "accept": [
-            "on"
+            "on",
+            "upon"
           ],
           "explanation": "We say 'an effect on' and 'an impact on'."
         },
@@ -1302,7 +1303,8 @@
           "prompt": "Many inner-city areas suffer from o______, with too many people living in too little space. (noun, one word)",
           "answer": "overcrowding",
           "accept": [
-            "overcrowding"
+            "overcrowding",
+            "overpopulation"
           ],
           "explanation": "'Overcrowding' is the uncountable noun for having too many people in a place."
         },
@@ -1425,7 +1427,7 @@
             "must"
           ],
           "answer": "could",
-          "explanation": "Modal verbs such as could, may and might soften a claim. 'Will' and 'must' present it as certain, and 'definitely' needs a verb."
+          "explanation": "Modal verbs such as could, may and might soften a claim. 'Will', 'must' and 'definitely' all present it as certain."
         },
         {
           "prompt": "Choose the most formal option: 'The government should ______ the problem of youth unemployment.'",
@@ -2929,7 +2931,7 @@
             "Smoking damages almost every organ in the body."
           ],
           "answer": "Smoking damages almost every organ in the body.",
-          "explanation": "The first sentence is clear and precise. The others use inflated vocabulary and awkward phrases such as 'vis-à-vis'."
+          "explanation": "The sentence 'Smoking damages almost every organ in the body' is clear and precise. The others use inflated vocabulary and awkward phrases such as 'vis-à-vis'."
         },
         {
           "prompt": "Which sentence is best for an IELTS essay?",
@@ -2949,7 +2951,7 @@
             "It is incumbent upon governmental entities to augment the pecuniary resources apportioned to mental health."
           ],
           "answer": "Governments should increase funding for mental health services.",
-          "explanation": "The first sentence is formal and direct. The second is over-inflated ('pecuniary resources'), and the third is informal and misuses the idiom 'hot potato'."
+          "explanation": "The best sentence ('Governments should increase funding...') is formal and direct. 'Pecuniary resources' is over-inflated, while 'pump much more cash into' is informal and that option also misuses the idiom 'hot potato'."
         },
         {
           "prompt": "Which sentence is best for an IELTS essay?",
@@ -3021,7 +3023,7 @@
             "Zoos are cruel according to some, whilst others promulgate that they safeguard species extinction."
           ],
           "answer": "Some people argue that zoos are cruel, while others believe that they help to protect endangered species.",
-          "explanation": "The first sentence is balanced and clear. The second is ornate, and the third misuses 'promulgate' and says zoos 'safeguard extinction', the opposite of the intended meaning."
+          "explanation": "The best sentence ('... while others believe that they help to protect endangered species') is balanced and clear. The version with 'the bulwark against the extinction of imperilled fauna' is ornate, and the last one misuses 'promulgate' and says zoos 'safeguard extinction', the opposite of the intended meaning."
         }
       ]
     },
@@ -3192,7 +3194,8 @@
           "answer": "irreplaceable",
           "accept": [
             "irreplaceable",
-            "irretrievable"
+            "irretrievable",
+            "irrecoverable"
           ],
           "explanation": "'Irreplaceable' (cannot be replaced) and 'irretrievable' (cannot be recovered) both collocate naturally with 'loss'."
         },

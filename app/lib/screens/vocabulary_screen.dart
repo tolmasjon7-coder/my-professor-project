@@ -14,6 +14,7 @@ import '../widgets/common.dart';
 import '../data/progress_store.dart';
 import '../data/pronunciation_audio.dart';
 import '../data/quiz_generator.dart';
+import '../data/word_forms.dart';
 import 'exercise_screen.dart';
 import 'flashcards_screen.dart';
 import 'size_test_screen.dart';
@@ -839,54 +840,11 @@ class WordDetailScreen extends StatelessWidget {
   }
 }
 
-/// Pattern that finds [word] (or an inflected form) inside a sentence.
-String _wordPatternSource(String word) {
-  String stem(String p) {
-    if (p.length > 6) return p.substring(0, p.length - 2);
-    if (p.length > 4 && (p.endsWith('e') || p.endsWith('y'))) {
-      return p.substring(0, p.length - 1);
-    }
-    return p;
-  }
-
-  final parts = word
-      .trim()
-      .split(RegExp(r'[\s-]+'))
-      .where((p) => p.isNotEmpty)
-      .map((p) => '${RegExp.escape(stem(p))}\\w*');
-  return '\\b${parts.join(r'[\s-]+')}';
-}
-
-/// The headword and its listed forms, e.g. "fall", "fell", "fallen".
-List<String> _formsOf(Word w) {
-  final forms = [w.word];
-  for (final part in (w.forms ?? '').split(RegExp('[,;]'))) {
-    final f = part
-        .replaceFirst(RegExp(r'^[^:]*:'), '') // "plural: criteria"
-        .replaceAll(RegExp(r'\(.*?\)'), '')
-        .trim();
-    if (f.isNotEmpty && f.split(' ').length <= 6) forms.add(f);
-  }
-  return forms;
-}
-
-final _patterns = <String, RegExp>{};
-
-RegExp _patternFor(Word w) => _patterns.putIfAbsent(
-  w.key,
-  () => RegExp(
-    (_formsOf(w)..sort((a, b) => b.length.compareTo(a.length)))
-        .map(_wordPatternSource)
-        .join('|'),
-    caseSensitive: false,
-  ),
-);
-
 /// Splits [text] into spans with every form of [word] in [bold].
 List<TextSpan> _emphasise(String text, Word word, TextStyle bold) {
   final spans = <TextSpan>[];
   var pos = 0;
-  for (final m in _patternFor(word).allMatches(text)) {
+  for (final m in WordForms.of(word).allIn(text)) {
     if (m.start < pos || m.end == m.start) continue;
     if (m.start > pos) spans.add(TextSpan(text: text.substring(pos, m.start)));
     spans.add(TextSpan(text: m.group(0), style: bold));

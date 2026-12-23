@@ -69,7 +69,7 @@
           "explanation": "'Marginally higher / lower' describes a very small difference; it is more precise and formal than 'a bit'."
         },
         {
-          "prompt": "The figure fell to its lowest point, a t______ (noun, = the low point between two rises) of 2.1 million, in 2009, before recovering.",
+          "prompt": "The figure fell to its lowest point, a t______ (noun, = the low point between two peaks) of 2.1 million, in 2009, before recovering.",
           "answer": "trough",
           "accept": [
             "trough"
@@ -333,7 +333,8 @@
           "prompt": "Once the mixture has been heated, the r______ (= produced by the previous step) liquid is poured into moulds.",
           "answer": "resulting",
           "accept": [
-            "resulting"
+            "resulting",
+            "resultant"
           ],
           "explanation": "'The resulting + noun' links a stage to the one before it without repeating the whole description."
         },
@@ -464,7 +465,8 @@
           "prompt": "Many health problems ______ (2 words, s... f..., = originate in) a lack of exercise.",
           "answer": "stem from",
           "accept": [
-            "stem from"
+            "stem from",
+            "spring from"
           ],
           "explanation": "'X stems from Y' means Y is the cause of X. The cause comes after the verb."
         },
@@ -795,7 +797,8 @@
           "answer": "instil",
           "accept": [
             "instil",
-            "instill"
+            "instill",
+            "inculcate"
           ],
           "explanation": "'Instil values / discipline in children'. British spelling: instil; American: instill."
         },

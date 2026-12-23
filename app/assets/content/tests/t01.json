@@ -252,9 +252,10 @@
                   "prompt": "This effect is especially strong when the light contains a high proportion of blue ______.",
                   "answer": "wavelengths",
                   "evidence": "light rich in blue wavelengths has a particularly strong effect",
-                  "explanation": "'Contains a high proportion of' paraphrases 'rich in'; 'especially strong' = 'particularly strong'. 'Light' cannot fit because the sentence already refers to the light.",
+                  "explanation": "'Contains a high proportion of' paraphrases 'rich in'; 'especially strong' = 'particularly strong'. 'Light' is also accepted, because 'blue light' gives the same meaning, but 'wavelengths' is the exact word used in the passage.",
                   "accept": [
-                    "wavelengths"
+                    "wavelengths",
+                    "light"
                   ]
                 },
                 {
@@ -398,7 +399,7 @@
                   "prompt": "What does the writer say about FOXP2?",
                   "answer": "Its importance for language has been exaggerated.",
                   "evidence": "The label is misleading",
-                  "explanation": "Calling FOXP2 a 'language gene' is 'misleading', because the gene 'influences many aspects of development in many species'; it is not specific to language, so its importance was exaggerated. A contradicts 'many species'; C contradicts the Neanderthal evidence; D is the opposite of the writer's conclusion that it 'reveals little'.",
+                  "explanation": "Calling FOXP2 a 'language gene' is 'misleading', because the gene 'influences many aspects of development in many species'; it is not specific to language, so its importance was exaggerated. B contradicts 'many species'; C contradicts the Neanderthal evidence; D is the opposite of the writer's conclusion that it 'reveals little'.",
                   "options": [
                     "Its importance for language has been exaggerated.",
                     "It is found only in humans and their closest relatives.",

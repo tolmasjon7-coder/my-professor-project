@@ -20,7 +20,8 @@
           "prompt": "After years of rapid growth, sales began to ______ in 2015, rising only slightly thereafter. (phrasal verb, 2 words, t... o...: 'gradually become slower or smaller')",
           "answer": "taper off",
           "accept": [
-            "taper off"
+            "taper off",
+            "tail off"
           ],
           "explanation": "'Taper off' describes growth or decline that slowly loses strength; it is ideal for the end of a curve that flattens."
         },
@@ -85,7 +86,9 @@
               "collapsed",
               "plummeting",
               "plunging",
-              "slumping"
+              "slumping",
+              "plummet",
+              "plunge"
             ]
           ],
           "answer": "Visitor numbers plummeted in 2020, from 40 million to just 12 million.",
@@ -101,13 +104,18 @@
               "steady growth",
               "a gradual rise",
               "a gradual increase",
-              "a period of steady growth"
+              "a period of steady growth",
+              "steady rise",
+              "steady increase"
             ],
             [
               "gave way to",
               "giving way to",
               "was followed by",
-              "followed by"
+              "followed by",
+              "surged",
+              "surge",
+              "soared"
             ]
           ],
           "answer": "A steady rise in car sales between 2010 and 2015 gave way to a sudden surge in 2016.",
@@ -142,7 +150,8 @@
               "from then on",
               "from that point on",
               "for the rest of the period",
-              "for the remainder of the period"
+              "for the remainder of the period",
+              "until the end of the period"
             ]
           ],
           "answer": "In 2016, wind power eclipsed coal as the largest source of electricity, a position it held thereafter.",
@@ -230,7 +239,8 @@
             [
               "accounting for",
               "making up",
-              "representing"
+              "representing",
+              "used by"
             ],
             [
               "respectively"
@@ -249,7 +259,8 @@
               "paled into insignificance",
               "pales into insignificance",
               "was dwarfed by",
-              "dwarfed by"
+              "dwarfed by",
+              "dwarfed"
             ]
           ],
           "answer": "Spending on the arts paled in comparison with spending on health, at just £1 billion against £40 billion.",
@@ -265,7 +276,10 @@
               "an inverse correlation",
               "inversely related",
               "inversely correlated",
-              "negatively correlated"
+              "negatively correlated",
+              "inverse relationship",
+              "inverse correlation",
+              "negative correlation"
             ]
           ],
           "answer": "The data reveal an inverse relationship between fuel prices and the number of car journeys.",
@@ -370,7 +384,9 @@
             [
               "after which",
               "following which",
-              "whereupon"
+              "whereupon",
+              "before being",
+              "and finally"
             ]
           ],
           "answer": "Once collected, the sand is washed, after which it is dried in a large oven.",
@@ -391,7 +407,8 @@
             [
               "to make way for",
               "making way for",
-              "to make room for"
+              "to make room for",
+              "to make space for"
             ]
           ],
           "answer": "The woodland to the south was cleared to make way for a car park.",
@@ -419,10 +436,14 @@
               "underwent",
               "had undergone",
               "has undergone",
-              "undergoing"
+              "undergoing",
+              "experienced",
+              "saw"
             ],
             [
-              "at the expense of"
+              "at the expense of",
+              "loss of",
+              "reduction in"
             ]
           ],
           "answer": "Overall, the town underwent extensive urbanisation, largely at the expense of farmland.",
@@ -449,7 +470,8 @@
           "prompt": "Rigid exam systems can ______ creativity in the classroom. (verb, 6 letters, s...: 'prevent from developing')",
           "answer": "stifle",
           "accept": [
-            "stifle"
+            "stifle",
+            "stymie"
           ],
           "explanation": "'Stifle' collocates with creativity, innovation, debate and competition."
         },
@@ -473,7 +495,8 @@
           "prompt": "Targeted grants could help to ______ the imbalance between rich and poor students. (verb, 7 letters, r...: 'correct something unfair')",
           "answer": "redress",
           "accept": [
-            "redress"
+            "redress",
+            "rectify"
           ],
           "explanation": "'Redress the balance/imbalance/injustice' is a fixed collocation for putting right an unfair situation."
         },
@@ -520,7 +543,9 @@
               "intensify",
               "intensifies",
               "worsen",
-              "worsens"
+              "worsens",
+              "deepen",
+              "deepens"
             ]
           ],
           "answer": "Cutting mental health budgets is likely to exacerbate the crisis in schools.",
@@ -558,7 +583,8 @@
               "undermined"
             ],
             [
-              "trust in"
+              "trust in",
+              "confidence in"
             ]
           ],
           "answer": "Social media is gradually eroding public trust in democratic institutions.",
@@ -575,7 +601,9 @@
               "bars",
               "barred",
               "rules out",
-              "rule out"
+              "rule out",
+              "prevents",
+              "disqualifies"
             ]
           ],
           "answer": "A criminal record often precludes people from working as teachers.",
@@ -664,7 +692,8 @@
               "that is not to say",
               "this is not to say",
               "it does not follow that",
-              "it does not necessarily follow that"
+              "it does not necessarily follow that",
+              "it does not follow"
             ]
           ],
           "answer": "Exams undoubtedly cause stress; that is not to say, however, that they should be abolished.",
@@ -687,7 +716,8 @@
               "to support",
               "to substantiate",
               "supporting",
-              "substantiating"
+              "substantiating",
+              "evidence for"
             ]
           ],
           "answer": "Some commentators claim that video games make children violent, yet there is scant evidence to support this view.",
@@ -723,7 +753,11 @@
               "lends credence to",
               "lends further credence to",
               "lend weight to",
-              "lent weight to"
+              "lent weight to",
+              "adds weight to",
+              "adds further weight to",
+              "provides further evidence",
+              "provides further support for"
             ]
           ],
           "answer": "This new study lends further weight to the theory that sleep improves memory.",
@@ -816,7 +850,8 @@
               "beyond doubt",
               "beyond reasonable doubt",
               "incontrovertibly",
-              "incontrovertible"
+              "incontrovertible",
+              "definitively"
             ]
           ],
           "answer": "The research demonstrates unequivocally that smoking causes lung cancer.",
@@ -838,7 +873,9 @@
               "perpetuates",
               "reinforcing",
               "reinforce",
-              "reinforces"
+              "reinforces",
+              "trapped in",
+              "from one generation to the next"
             ]
           ],
           "answer": "Poverty and lack of education form a vicious circle, each perpetuating the other across generations.",
@@ -856,7 +893,8 @@
             [
               "unforeseen",
               "unintended",
-              "unanticipated"
+              "unanticipated",
+              "unexpected"
             ]
           ],
           "answer": "The policy could have far-reaching and unforeseen consequences.",
@@ -869,7 +907,9 @@
             [
               "catalyst for",
               "impetus for",
-              "trigger for"
+              "trigger for",
+              "catalysts for",
+              "triggers for"
             ]
           ],
           "answer": "Rising inequality acted as a catalyst for the protests.",
@@ -969,7 +1009,12 @@
               "fuels",
               "driven",
               "drives",
-              "drove"
+              "drove",
+              "leading to",
+              "contributing to",
+              "resulting in",
+              "fuelling",
+              "driving"
             ]
           ],
           "answer": "The overuse of antibiotics has led to a rise in antimicrobial resistance.",
@@ -987,12 +1032,15 @@
               "surge in",
               "marked increase in",
               "marked rise in",
-              "substantial increase in"
+              "substantial increase in",
+              "dramatic growth in"
             ],
             [
               "occurred",
               "took place",
-              "came"
+              "came",
+              "there was",
+              "was concentrated"
             ]
           ],
           "answer": "The dramatic increase in the number of students studying abroad occurred mainly between 2005 and 2010.",
@@ -1012,7 +1060,8 @@
               "led to",
               "contributed to",
               "sparked",
-              "brought about"
+              "brought about",
+              "resulted in"
             ]
           ],
           "answer": "The government's failure to regulate the banks precipitated the financial crisis.",
@@ -1027,7 +1076,9 @@
               "urbanisation",
               "urbanization",
               "urban sprawl",
-              "expansion of cities"
+              "expansion of cities",
+              "urban growth",
+              "growth of cities"
             ],
             [
               "loss of"
@@ -1128,7 +1179,9 @@
               "tackle",
               "address",
               "combat",
-              "confront"
+              "confront",
+              "tackling",
+              "addressing"
             ]
           ],
           "answer": "Governments must take decisive action to tackle homelessness.",
@@ -1147,7 +1200,8 @@
               "that keeps",
               "that discourages",
               "which stops",
-              "which prevents"
+              "which prevents",
+              "that deters"
             ]
           ],
           "answer": "It is the lack of affordable childcare, rather than the cost of transport, that stops many mothers returning to work.",
@@ -1160,7 +1214,8 @@
             [
               "had governments",
               "had the government",
-              "had the authorities"
+              "had the authorities",
+              "had there been"
             ]
           ],
           "answer": "Had governments invested in flood defences earlier, the damage would have been far less severe.",
@@ -1174,7 +1229,9 @@
               "not only is"
             ],
             [
-              "also"
+              "also",
+              "as well",
+              "too"
             ]
           ],
           "answer": "Not only is online learning cheaper, but it is also more flexible.",

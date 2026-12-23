@@ -135,8 +135,14 @@ class ProgressStore extends ChangeNotifier {
   static Map<String, dynamic> _decodeMap(String? raw) =>
       raw == null ? {} : Map<String, dynamic>.from(jsonDecode(raw) as Map);
 
-  static int today() =>
-      DateTime.now().difference(DateTime(2020)).inDays;
+  static int today() => dayNumber(DateTime.now());
+
+  /// Days since 1 January 2020 on the learner's calendar. Counted in UTC so
+  /// that a change to summer time does not move midnight.
+  static int dayNumber(DateTime local) =>
+      DateTime.utc(local.year, local.month, local.day)
+          .difference(DateTime.utc(2020))
+          .inDays;
 
   // ---- Stage --------------------------------------------------------------
 

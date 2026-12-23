@@ -110,7 +110,7 @@
             {
               "label": "✗",
               "text": "Governments should fund research, otherwise the disease will spread.",
-              "note": "'Otherwise' is an adverb, not a conjunction, so it cannot join two sentences with only a comma. Use a semicolon or a full stop."
+              "note": "In formal writing, 'otherwise' is treated as an adverb, not a conjunction, so it should not join two sentences with only a comma. Use a semicolon or a full stop."
             },
             {
               "label": "✓",
@@ -317,7 +317,7 @@
               "explanation": "Mixed conditional: a present, permanent situation (past simple) with a past result (would have + past participle). 'Were' is preferred in formal writing; 'was' is also used."
             },
             {
-              "prompt": "Which sentence is correctly punctuated?",
+              "prompt": "Which sentence is correctly punctuated for formal writing?",
               "options": [
                 "Governments should subsidise electric cars; otherwise, transport emissions will keep rising.",
                 "Governments should subsidise electric cars, otherwise transport emissions will keep rising.",
@@ -415,7 +415,10 @@
                   "would be much less",
                   "would be far less",
                   "would be lower",
-                  "would be milder"
+                  "would be milder",
+                  "would now be less",
+                  "would now be much less",
+                  "would not now be"
                 ]
               ],
               "answer": "If the city had built a metro system in the 1980s, traffic congestion would not be so severe now.",
@@ -830,7 +833,15 @@
                   "may leave",
                   "might leave",
                   "could leave",
-                  "can leave"
+                  "can leave",
+                  "may feel",
+                  "might feel",
+                  "could feel",
+                  "can feel",
+                  "may cause",
+                  "might cause",
+                  "could cause",
+                  "can cause"
                 ],
                 [
                   "some"
@@ -1117,7 +1128,9 @@
               "mustUse": [
                 [
                   "reduction in speed limits",
-                  "reduction of speed limits"
+                  "reduction of speed limits",
+                  "reduction in accidents",
+                  "reduction in the number of accidents"
                 ],
                 [
                   "led to",
@@ -1233,7 +1246,10 @@
                   "there was a steep decline in",
                   "there was a dramatic fall in",
                   "there was a dramatic drop in",
-                  "there was a dramatic decline in"
+                  "there was a dramatic decline in",
+                  "there was a sharp reduction in",
+                  "there was a steep decrease in",
+                  "there was a dramatic decrease in"
                 ]
               ],
               "answer": "There was a sharp fall in the number of visitors in 2020.",
@@ -1249,7 +1265,9 @@
                   "the government's failure to invest",
                   "the lack of investment",
                   "the lack of government investment",
-                  "the absence of investment"
+                  "the absence of investment",
+                  "a lack of investment",
+                  "a lack of government investment"
                 ],
                 [
                   "made the damage worse",
@@ -1283,7 +1301,7 @@
                 ]
               ],
               "answer": "Households need to reduce their energy consumption.",
-              "explanation": "Turning 'reduction' back into the verb 'reduce' and making 'households' the subject removes three 'of' phrases and makes the sentence clear."
+              "explanation": "Turning 'reduction' back into the verb 'reduce' and making 'households' the subject removes the chain of nouns and prepositional phrases and makes the sentence clear."
             }
           ]
         }
@@ -1874,7 +1892,8 @@
               "prompt": "Type the reporting verb beginning 'ac-' that concedes a point against your own view: Although I support nuclear power, I ac______ that waste disposal remains a serious problem.",
               "answer": "acknowledge",
               "accept": [
-                "acknowledge"
+                "acknowledge",
+                "accept"
               ],
               "explanation": "'Acknowledge that…' shows you accept a point that weakens your own position: a mature, balanced move in Task 2."
             },
@@ -2100,7 +2119,9 @@
                   "while",
                   "whilst",
                   "yet",
-                  "nevertheless"
+                  "nevertheless",
+                  "though",
+                  "nonetheless"
                 ]
               ],
               "answer": "It must be acknowledged that electric cars are expensive, but they save money in the long run.",

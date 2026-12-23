@@ -136,7 +136,7 @@
               ],
               "answer": "containers",
               "evidence": "were valued for brewing or as containers rather than as staple foods",
-              "explanation": "'Prized' = 'valued'; 'making drinks' = 'brewing'. 'Staple foods' is wrong: the passage says these plants were valued rather than as staple foods."
+              "explanation": "'Prized' = 'valued'; 'making drinks' = 'brewing'. 'Staple foods' is wrong: the passage says these plants were valued for brewing or as containers 'rather than as staple foods'."
             }
           ]
         }
@@ -424,7 +424,7 @@
               ],
               "answer": "to show that the features which make memory fallible also serve useful purposes",
               "evidence": "the same flexibility that allows memories to be distorted also allows people to extract general lessons from particular events and to imagine situations they have never encountered",
-              "explanation": "The point supports the opening claim that 'memory is not badly designed': flexibility causes distortion but also enables learning and imagination. Nothing suggests that imagination improves witness accuracy (C) or explains wrongful convictions (D)."
+              "explanation": "The point supports the paragraph's opening claim that memory is not 'badly designed': flexibility causes distortion but also enables learning and imagination. Nothing suggests that imagination improves witness accuracy (C) or explains wrongful convictions (D)."
             },
             {
               "prompt": "Which of the following best describes the writer's attitude to eyewitness testimony?",
@@ -577,7 +577,7 @@
               ],
               "answer": "They form a deliberately designed legal framework.",
               "evidence": "The movement thus rests on a legal architecture, built from copyright itself, that is considerably more deliberate than the image of carefree sharing suggests.",
-              "explanation": "'Deliberately designed legal framework' paraphrases 'legal architecture ... considerably more deliberate'. Option C is true only of copyleft licences and false for permissive ones; option D contradicts 'built from copyright itself'."
+              "explanation": "'Deliberately designed legal framework' paraphrases 'legal architecture ... considerably more deliberate'. Option C is false: permissive licences allow code to be used in commercial software, and copyleft licences only stop modified versions from being enclosed in proprietary products, which is not a ban on all commercial use; option D contradicts 'built from copyright itself'."
             },
             {
               "prompt": "What is the writer's view of the claim that giving away software is a puzzle?",

@@ -102,7 +102,7 @@
             "The majority of those taking part enjoyed the new way of teaching more than the old one."
           ],
           "answer": "The majority of those taking part enjoyed the new way of teaching more than the old one.",
-          "explanation": "'Most of the participants' = 'the majority of those taking part', 'method' = 'way', 'traditional' = 'old'. 'All' changes 'most'; 'learned more' changes enjoyment into learning, which is not stated; the last option reuses 'traditional' with a new meaning."
+          "explanation": "'Most of the participants' = 'the majority of those taking part', 'method' = 'way', 'traditional' = 'old'. 'All' changes 'most'; 'learned more' changes enjoyment into learning, which is not stated; the 'more traditional than expected' option reuses 'traditional' with a new meaning."
         },
         {
           "prompt": "Passage: \"Scientists are attempting to identify the genes responsible for the plant's resistance to drought.\"\nFind ONE word in the sentence that means 'trying'.",
@@ -195,7 +195,7 @@
             "Electric bicycles cost almost as much as cars."
           ],
           "answer": "E-bikes cost much more to buy than standard bikes, yet much less to use than cars.",
-          "explanation": "'considerably more expensive' = 'cost much more', 'ordinary' = 'standard', 'far cheaper to run' = 'much less to use'. The second and third options reverse one of the comparisons; the last compares the price of e-bikes and cars, which the sentence does not do."
+          "explanation": "'considerably more expensive' = 'cost much more', 'ordinary' = 'standard', 'far cheaper to run' = 'much less to use'. The 'cars are cheaper to run' and 'cheaper than ordinary bicycles' options each reverse one of the comparisons; the 'almost as much as cars' option compares the price of e-bikes and cars, which the sentence does not do."
         },
         {
           "prompt": "Passage: \"The number of applicants for teaching courses fell to its lowest level in twenty years.\"\nWhich words in the passage mean the same as 'a twenty-year low'?",
@@ -331,7 +331,7 @@
             "Students who performed badly in the exam slept less afterwards."
           ],
           "answer": "A lack of sleep before the exam was associated with lower scores.",
-          "explanation": "'slept less than six hours' = 'a lack of sleep', 'tended to perform worse' = 'was associated with lower scores'. The second option reverses the order of events; the third invents a cause; 'all passed' is far stronger than 'tended to'."
+          "explanation": "'slept less than six hours' = 'a lack of sleep', 'tended to perform worse' = 'was associated with lower scores'. The 'slept less afterwards' option reverses the order of events; the 'because the exam was difficult' option invents a cause; 'all passed' is far stronger than 'tended to'."
         },
         {
           "prompt": "Passage: \"The decline of the local fishing industry was largely the result of overfishing by large foreign fleets.\"\nWhich words in the passage mean the same as 'mainly caused by'?",
@@ -406,7 +406,7 @@
             "Refrigeration was invented because food spoiled on long journeys."
           ],
           "answer": "Thanks to refrigeration, food could be carried far without going bad.",
-          "explanation": "'allowed' = 'thanks to', 'transported over long distances' = 'carried far', 'spoiling' = 'going bad'. The second option invents a reason for the invention (not stated); the others reverse or contradict the effect."
+          "explanation": "'allowed' = 'thanks to', 'transported over long distances' = 'carried far', 'spoiling' = 'going bad'. The 'was invented because' option adds a reason for the invention (not stated); the others reverse or contradict the effect."
         }
       ]
     },
@@ -448,7 +448,7 @@
             "Many commuters prefer private cars to public transport."
           ],
           "answer": "Because transport provision has not kept pace with population growth, numerous commuters depend on cars.",
-          "explanation": "'grown far more rapidly than its public transport network' = 'transport has not kept pace with population growth'; 'reliant on' = 'depend on'. 'Prefer' changes necessity into choice; the second option reverses the comparison; the last one reuses 'grown rapidly' for something not mentioned."
+          "explanation": "'grown far more rapidly than its public transport network' = 'transport has not kept pace with population growth'; 'reliant on' = 'depend on'. 'Prefer' changes necessity into choice; the 'expanded faster' option reverses the comparison; the 'car parks' option reuses 'grown rapidly' for something not mentioned."
         },
         {
           "prompt": "Passage: \"The archaeologists concluded that the settlement had been abandoned suddenly, as cooking pots were found still containing food.\"\nWhich words in the passage mean the same as 'deserted without warning'?",
@@ -489,7 +489,7 @@
             "Most historians today believe that the fall of the empire had more than one cause."
           ],
           "answer": "Most historians today believe that the fall of the empire had more than one cause.",
-          "explanation": "'Few accept that it collapsed solely because of invasion' = most think there was 'more than one cause'. 'Played no part' goes too far — invasion may still be one cause; the third option copies the words but drops 'few' and 'solely'; the last changes 'accept' into 'have studied'."
+          "explanation": "'Few accept that it collapsed solely because of invasion' = most think there was 'more than one cause'. 'Played no part' goes too far — invasion may still be one cause; the 'Historians now accept' option copies the words but drops 'few' and 'solely'; the 'Few historians have studied' option changes 'accept' into 'have studied'."
         },
         {
           "prompt": "Passage: \"Volunteers who kept a daily gratitude journal reported feeling more optimistic after eight weeks than those who did not.\"\nWhich word fits the gap in the summary?\nSummary: Recording things they were thankful for each day appeared to make participants more ______ about the future.",
@@ -542,7 +542,7 @@
             "Contrary to popular opinion, growing up with two languages does not inevitably delay a child's speech."
           ],
           "answer": "Contrary to popular opinion, growing up with two languages does not inevitably delay a child's speech.",
-          "explanation": "'not necessarily' = 'not inevitably', 'raised in bilingual homes' = 'growing up with two languages', 'a common belief' = 'popular opinion'. The last option copies the passage but drops 'not necessarily'; 'always ... earlier' is too strong; the common belief is that they speak later, not earlier."
+          "explanation": "'not necessarily' = 'not inevitably', 'raised in bilingual homes' = 'growing up with two languages', 'a common belief' = 'popular opinion'. The 'learn to speak later' option copies the passage but drops 'not necessarily'; 'always ... earlier' is too strong; the common belief is that they speak later, not earlier."
         }
       ]
     },
@@ -603,7 +603,7 @@
             "Farmers in the region have encouraged the government to plant drought-resistant crops."
           ],
           "answer": "The authorities have urged local farmers to grow crops that can survive dry conditions.",
-          "explanation": "Passive 'farmers have been encouraged by the government' ↔ active 'the authorities have urged farmers'; 'drought-resistant' = 'can survive dry conditions'. The second option swaps who encourages whom; the third changes who plants; 'forced by law' is much stronger than 'encouraged'."
+          "explanation": "Passive 'farmers have been encouraged by the government' ↔ active 'the authorities have urged farmers'; 'drought-resistant' = 'can survive dry conditions'. The 'farmers ... have encouraged the government' option swaps who encourages whom; the 'government has planted' option changes who plants; 'forced by law' is much stronger than 'encouraged'."
         },
         {
           "prompt": "Passage: \"It is widely believed among economists that the policy contributed to rising inflation.\"\nWhich words in the passage mean the same as 'many experts think'?",
@@ -678,7 +678,7 @@
             "The rules were made stricter after small businesses complained."
           ],
           "answer": "Small firms complained, and as a result the regulations were made less strict.",
-          "explanation": "Passive 'complaints were received from small businesses' ↔ active 'small firms complained'; 'relaxed' = 'made less strict'. The second and last options swap who complained and who acted; 'stricter' is the opposite of 'relaxed'."
+          "explanation": "Passive 'complaints were received from small businesses' ↔ active 'small firms complained'; 'relaxed' = 'made less strict'. The 'relaxed the rules after receiving complaints' and 'received complaints' options swap who complained and who acted; 'stricter' is the opposite of 'relaxed'."
         }
       ]
     },
@@ -739,7 +739,7 @@
             "Tourism and agriculture employ equal numbers of residents."
           ],
           "answer": "Most local people have jobs in tourism, but a considerable number work in farming.",
-          "explanation": "'the majority' = 'most', 'a significant minority' = 'a considerable number' (but fewer than half), 'agriculture' = 'farming'. 'Equal numbers' contradicts majority/minority; the third option swaps the two sectors; the last turns residents into tourists."
+          "explanation": "'the majority' = 'most', 'a significant minority' = 'a considerable number' (but fewer than half), 'agriculture' = 'farming'. 'Equal numbers' contradicts majority/minority; the 'most residents work in agriculture' option swaps the two sectors; the 'minority of tourists' option turns residents into tourists."
         },
         {
           "prompt": "Passage: \"The link between screen time and poor sleep is by no means proven, although several studies point in that direction.\"\nWhich words in the passage mean the same as 'certainly not established'?",
@@ -813,7 +813,7 @@
             "The disease used to be widespread nationally but is now limited to a small number of remote places."
           ],
           "answer": "The disease used to be widespread nationally but is now limited to a small number of remote places.",
-          "explanation": "'once common throughout the country' = 'used to be widespread nationally', 'confined to' = 'limited to', 'isolated' = 'remote'. 'Spreading' contradicts 'confined'; 'disappeared entirely' ignores the few remaining areas; the last option moves 'isolated areas' into the past."
+          "explanation": "'once common throughout the country' = 'used to be widespread nationally', 'confined to' = 'limited to', 'isolated' = 'remote'. 'Spreading' contradicts 'confined'; 'disappeared entirely' ignores the few remaining areas; the 'once found only in isolated areas' option moves 'isolated areas' into the past."
         }
       ]
     },
@@ -833,7 +833,7 @@
             "The cost of sensors has risen as ecologists monitor more remote habitats."
           ],
           "answer": "Because inexpensive sensors have become so widespread, ecologists now track distant environments very differently.",
-          "explanation": "Noun 'proliferation' ↔ clause 'have become so widespread'; 'transformed the way ... monitor' = 'track ... very differently'; 'remote habitats' = 'distant environments'. The second option changes what was transformed (the habitats, not the method); the others invent a price rise and tourists."
+          "explanation": "Noun 'proliferation' ↔ clause 'have become so widespread'; 'transformed the way ... monitor' = 'track ... very differently'; 'remote habitats' = 'distant environments'. The 'transformed remote habitats' option changes what was transformed (the habitats, not the method); the others invent a price rise and tourists."
         },
         {
           "prompt": "Passage: \"The reluctance of farmers to adopt the new irrigation system stemmed largely from its high initial cost.\"\nWhich words in the passage mean the same as 'farmers were unwilling to'?",
@@ -874,7 +874,7 @@
             "That the myth has survived even after being disproved many times reveals how easily people believe attractive narratives."
           ],
           "answer": "That the myth has survived even after being disproved many times reveals how easily people believe attractive narratives.",
-          "explanation": "Noun 'persistence' ↔ clause 'the myth has survived'; noun 'refutation' ↔ passive verb 'being disproved'; 'readily' = 'easily', 'appealing stories' = 'attractive narratives'. The second option makes scientists the believers; 'never tested' contradicts 'repeated refutation'; the last reverses what people accept."
+          "explanation": "Noun 'persistence' ↔ clause 'the myth has survived'; noun 'refutation' ↔ passive verb 'being disproved'; 'readily' = 'easily', 'appealing stories' = 'attractive narratives'. The 'scientists have repeatedly accepted' option makes scientists the believers; 'never been scientifically tested' contradicts 'repeated scientific refutation'; the 'accept scientific refutations' option reverses what people accept."
         },
         {
           "prompt": "Passage: \"The emergence of agriculture brought about a marked shift in the size and structure of human communities.\"\nWhich words in the passage mean the same as 'when farming first appeared'?",
@@ -907,7 +907,7 @@
             "Several fish species have caused sea temperatures to rise in the north."
           ],
           "answer": "As the ocean has warmed, a number of fish species have come to be found further north.",
-          "explanation": "'Rising sea temperatures' = 'the ocean has warmed'; abstract 'a northward shift in the distribution' ↔ 'have come to be found further north'. The second option reverses cause and effect; the third invents a fall in numbers; the last reverses the direction."
+          "explanation": "'Rising sea temperatures' = 'the ocean has warmed'; abstract 'a northward shift in the distribution' ↔ 'have come to be found further north'. The 'caused sea temperatures to rise' option reverses cause and effect; the 'reduced the number' option invents a fall in numbers; the 'moved south' option reverses the direction."
         },
         {
           "prompt": "Passage: \"The novelty of the approach lies in its reliance on volunteers rather than trained staff.\"\nFind ONE word in the sentence that means 'dependence'.",
@@ -948,7 +948,7 @@
             "Scientists have demonstrated how to store carbon on a small scale."
           ],
           "answer": "It has not been shown that carbon can practically be stored underground in large quantities.",
-          "explanation": "'has yet to be demonstrated' = 'has not been shown'; noun 'feasibility' ↔ 'can practically be'. 'Not yet shown to be possible' is different from 'shown to be impossible'; the third option contradicts the sentence; small-scale storage is not mentioned."
+          "explanation": "'has yet to be demonstrated' = 'has not been shown'; noun 'feasibility' ↔ 'can practically be'. 'Not yet shown to be possible' is different from 'shown to be impossible'; the 'for many years' option contradicts the sentence; small-scale storage is not mentioned."
         }
       ]
     },
@@ -1009,7 +1009,7 @@
             "Most of the original forest survives, and so do many bird species."
           ],
           "answer": "Although almost all of the original woodland has disappeared, the area still has a wide variety of birds.",
-          "explanation": "'Hardly any ... survives' = 'almost all ... has disappeared' (negative ↔ positive); 'yet' = 'although'; 'rich in bird species' = 'a wide variety of birds'. The second option ignores 'hardly'; the third moves 'hardly' to the birds; the last invents birds that cannot live elsewhere."
+          "explanation": "'Hardly any ... survives' = 'almost all ... has disappeared' (negative ↔ positive); 'yet' = 'although'; 'rich in bird species' = 'a wide variety of birds'. The 'most of the original forest survives' option ignores 'hardly'; the 'have hardly survived' option moves 'hardly' to the birds; the 'cannot survive elsewhere' option invents birds that cannot live elsewhere."
         },
         {
           "prompt": "Passage: \"The scheme was not without its critics, who argued that it favoured wealthier districts.\"\nWhich words in the passage mean the same as 'some people objected to the scheme'?",
@@ -1083,7 +1083,7 @@
             "The better results cannot be explained by extra money or reduced class sizes on their own."
           ],
           "answer": "The better results cannot be explained by extra money or reduced class sizes on their own.",
-          "explanation": "'Neither X nor Y alone accounts for' = 'cannot be explained by X or Y on their own'; 'increased funding' = 'extra money'. The second and last options make one factor a sufficient explanation; the third denies that results improved."
+          "explanation": "'Neither X nor Y alone accounts for' = 'cannot be explained by X or Y on their own'; 'increased funding' = 'extra money'. The 'increased funding alone' and 'smaller classes, but not increased funding' options make one factor a sufficient explanation; the 'have not improved' option denies that results improved."
         }
       ]
     },
@@ -1103,7 +1103,7 @@
             "Over ten years, library use among those surveyed dropped from roughly 65 per cent to slightly above 33 per cent."
           ],
           "answer": "Over ten years, library use among those surveyed dropped from roughly 65 per cent to slightly above 33 per cent.",
-          "explanation": "'almost two-thirds' ≈ 65 per cent, 'just over a third' = 'slightly above 33 per cent', 'the decade' = 'ten years'. The second option counts libraries, not users; 'under a third' contradicts 'just over a third'; the last confuses a starting share with the number who stopped."
+          "explanation": "'almost two-thirds' ≈ 65 per cent, 'just over a third' = 'slightly above 33 per cent', 'the decade' = 'ten years'. The 'number of public libraries' option counts libraries, not users; 'under a third' contradicts 'just over a third'; the 'stopped using libraries' option confuses a starting share with the number who stopped."
         },
         {
           "prompt": "Passage: \"Energy consumption per household has remained broadly stable, even though the total number of households has risen considerably.\"\nWhich words in the passage mean the same as 'the average home uses about the same amount of power as before'?",
@@ -1145,7 +1145,7 @@
             "One in ten seedlings died in the first winter, a lower rate than before."
           ],
           "answer": "Ninety per cent of the young plants died during their first winter, and survival was much poorer than in the earlier experiment.",
-          "explanation": "'only one in ten ... survived' = 'ninety per cent ... died' (positive ↔ negative figure); 'seedlings' = 'young plants'; 'a far lower rate than in the previous trial' = 'much poorer than in the earlier experiment'. 'Ten seedlings' is a number, not a rate; 'one in ten died' reverses the figure; the last option moves the rate to the wrong trial."
+          "explanation": "'only one in ten ... survived' = 'ninety per cent ... died' (positive ↔ negative figure); 'seedlings' = 'young plants'; 'a far lower rate than in the previous trial' = 'much poorer than in the earlier experiment'. 'Ten seedlings' is a number, not a rate; 'one in ten died' reverses the figure; the 'previous trial had a survival rate' option moves the rate to the wrong trial."
         },
         {
           "prompt": "Passage: \"In the region studied, the gap between the incomes of the richest and poorest households has widened steadily since the 1990s.\"\nWhich words in the passage mean the same as 'the difference in earnings'?",
@@ -1178,7 +1178,7 @@
             "Infant mortality in the region rose by about ten per cent."
           ],
           "answer": "People in the region came to live about ten years longer on average, and the death rate among babies was more than halved.",
-          "explanation": "'rose by roughly a decade' = 'about ten years longer'; 'infant mortality' = 'the death rate among babies'; 'fell by more than half' = 'was more than halved'. The third option swaps the two figures; the last turns 'a decade' into the time period and changes 'more than half' to 'exactly half'."
+          "explanation": "'rose by roughly a decade' = 'about ten years longer'; 'infant mortality' = 'the death rate among babies'; 'fell by more than half' = 'was more than halved'. The 'rose by more than half' option swaps the two figures; the 'over a decade' option turns 'a decade' into the time period and changes 'more than half' to 'exactly half'."
         },
         {
           "prompt": "Passage: \"The cost of solar panels has plummeted over the past fifteen years, making solar power competitive with fossil fuels in many markets.\"\nFind ONE word in the sentence that means 'fallen very quickly and by a large amount'.",
@@ -1220,7 +1220,7 @@
             "Women made up almost half of the applicants but only a fifth of those hired."
           ],
           "answer": "Although only about 20 per cent of the candidates were female, women were close to 50 per cent of the people given jobs.",
-          "explanation": "'a mere fifth' = 'only about 20 per cent', 'applicants' = 'candidates', 'almost half of those ... hired' = 'close to 50 per cent of the people given jobs'. The last two options swap the figures; 'half of the women who applied' is a different calculation that the sentence does not give."
+          "explanation": "'a mere fifth' = 'only about 20 per cent', 'applicants' = 'candidates', 'almost half of those ... hired' = 'close to 50 per cent of the people given jobs'. The 'a fifth of the people hired' and 'almost half of the applicants' options swap the figures; 'half of the women who applied' is a different calculation that the sentence does not give."
         }
       ]
     }

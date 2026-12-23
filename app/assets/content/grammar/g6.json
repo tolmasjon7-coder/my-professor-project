@@ -496,7 +496,7 @@
             {
               "label": "✗",
               "text": "The city centre car park charge increase plans were rejected.",
-              "note": "Five nouns in a row: the reader cannot see the structure."
+              "note": "Seven nouns in a row: the reader cannot see the structure."
             },
             {
               "label": "✓",
@@ -1283,7 +1283,8 @@
                   "a substantial part of",
                   "a considerable part of",
                   "a significant part of",
-                  "a significant proportion of"
+                  "a significant proportion of",
+                  "a large amount of"
                 ]
               ],
               "answer": "Teenagers tend to spend much of their free time on their phones.",
@@ -2113,7 +2114,9 @@
                 "considerably",
                 "significantly",
                 "substantially",
-                "markedly"
+                "markedly",
+                "noticeably",
+                "vastly"
               ],
               "explanation": "'Very' cannot modify a comparative; use much, far, considerably or a similar degree word."
             },

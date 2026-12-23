@@ -99,9 +99,10 @@
                   "prompt": "At night, sailors could tell one light from another by checking its pattern of flashes in ______.",
                   "answer": "published lists",
                   "evidence": "which sailors could identify using published lists",
-                  "explanation": "'Tell one light from another' paraphrases 'identify', and the sailors did this 'using published lists'. 'A central lens' or 'clockwork machinery' produce the pattern but do not help sailors to identify it.",
+                  "explanation": "'Tell one light from another' paraphrases 'identify', and the sailors did this 'using published lists'. 'Clockwork machinery' and 'screens' help to produce the pattern, but they do not help sailors to identify it.",
                   "accept": [
-                    "published lists"
+                    "published lists",
+                    "lists"
                   ]
                 }
               ]
@@ -206,7 +207,7 @@
                   "prompt": "Paragraph G",
                   "answer": "i  Practical steps that deserve more attention",
                   "evidence": "In the end, the most effective interventions may be the least glamorous.",
-                  "explanation": "'The least glamorous' suggests these measures attract little attention, yet they 'may be the most effective'. Simple storage bags and coolers have not 'failed to deliver' (viii); the writer says they 'can make a considerable difference'."
+                  "explanation": "'The least glamorous' suggests these measures attract little attention, yet they may be 'the most effective interventions'. Simple storage bags and coolers have not 'failed to deliver' (viii); the writer says they 'can make a considerable difference'."
                 }
               ]
             },
@@ -405,7 +406,9 @@
                   "evidence": "tend to skip the redundant steps and go straight to the reward",
                   "explanation": "'See-through' = 'transparent'; 'leave out' = 'skip'; 'head directly for the food' = 'go straight to the reward'. The adjective needed is 'redundant'.",
                   "accept": [
-                    "redundant"
+                    "redundant",
+                    "unnecessary",
+                    "visibly unnecessary"
                   ]
                 },
                 {

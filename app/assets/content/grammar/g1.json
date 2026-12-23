@@ -410,7 +410,9 @@
                   "has gone down",
                   "has been falling",
                   "has been decreasing",
-                  "has been declining"
+                  "has been declining",
+                  "has been going down",
+                  "has been dropping"
                 ],
                 [
                   "since then",
@@ -926,12 +928,12 @@
             {
               "label": "Task 1",
               "text": "Japan had the highest proportion of people over 65 in the chart.",
-              "note": "Superlative + an \"of\" phrase: the … the."
+              "note": "A superlative takes \"the\": the highest proportion of …"
             },
             {
               "label": "Task 1",
               "text": "In the 1990s, car ownership rose in all five countries.",
-              "note": "\"The\" with a decade; no article with general plural nouns."
+              "note": "\"The\" with a decade; no article with a general uncountable noun (car ownership)."
             },
             {
               "label": "Task 2",
@@ -1555,7 +1557,11 @@
                 "a great deal of research",
                 "lots of research",
                 "plenty of research",
-                "extensive research"
+                "extensive research",
+                "a large amount of research",
+                "a considerable amount of research",
+                "a good deal of research",
+                "considerable research"
               ],
               "explanation": "\"Research\" is uncountable: it has no plural and is used with quantifiers such as \"a lot of\" or \"a great deal of\"."
             },
@@ -1640,7 +1646,7 @@
               "explanation": "\"Damage\" (harm) is uncountable. \"Damages\" means money paid after a court case."
             },
             {
-              "prompt": "Type one word: The city has invested a great ______ of money in cycle lanes.",
+              "prompt": "Type one word (begins with 'd'): The city has invested a great ______ of money in cycle lanes.",
               "answer": "deal",
               "accept": [
                 "deal"
@@ -1718,7 +1724,9 @@
                   "is wasted",
                   "is thrown away",
                   "goes to waste",
-                  "is lost"
+                  "is lost",
+                  "waste a large proportion of",
+                  "throw away a large proportion of"
                 ]
               ],
               "answer": "A large proportion of the food bought in cities is wasted.",
@@ -1959,7 +1967,8 @@
               "prompt": "Type the missing preposition: A long period without rain was the main reason ______ the poor harvest.",
               "answer": "for",
               "accept": [
-                "for"
+                "for",
+                "behind"
               ],
               "explanation": "\"The reason for\" + noun (compare \"the cause of\")."
             },
@@ -1967,9 +1976,10 @@
               "prompt": "Find and correct the error. Type the corrected word only: The number of cars on the road depends from the cost of fuel.",
               "answer": "on",
               "accept": [
-                "on"
+                "on",
+                "upon"
               ],
-              "explanation": "\"Depend\" always takes \"on\"."
+              "explanation": "\"Depend\" takes \"on\" (or, more formally, \"upon\"), never \"from\"."
             },
             {
               "prompt": "Find and correct the error. Type the corrected word only: Regular exercise can contribute for better mental health.",
@@ -2334,7 +2344,9 @@
                 "but",
                 "yet",
                 "while",
-                "whereas"
+                "whereas",
+                "though",
+                "although"
               ],
               "explanation": "A comma + a conjunction (but, yet) or a subordinator (while, whereas) correctly joins two clauses."
             },

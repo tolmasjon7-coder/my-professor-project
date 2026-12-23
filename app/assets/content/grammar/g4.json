@@ -228,7 +228,8 @@
               "accept": [
                 "reduced",
                 "less",
-                "lower"
+                "lower",
+                "reducing"
               ],
               "explanation": "'To' in 'lead to' is a preposition, so it is followed by a noun phrase: 'lead to reduced/less traffic congestion'."
             },
@@ -348,7 +349,8 @@
                 "As a consequence",
                 "As a result",
                 "As a consequence of",
-                "As a result of"
+                "As a result of",
+                "Because"
               ],
               "explanation": "'Consequently' is an adverb and cannot be followed by 'of'. The prepositional phrases are 'as a consequence of' and 'as a result of'."
             },
@@ -466,7 +468,7 @@
             "Clauses: Critics argue that the scheme is expensive and that it benefits only drivers.",
             "Paired conjunctions (also called correlative conjunctions): both X and Y; not only X but (also) Y; either X or Y; neither X nor Y. X and Y have the same form, and the first word goes directly before X.",
             "Comparisons compare like with like: The population of A is larger than that of B. Walking is cheaper than driving.",
-            "would rather / prefer to + verb … rather than + verb: Many students prefer to study online rather than attend lectures."
+            "prefer to + verb … rather than + verb; would rather + verb … than + verb: Many students prefer to study online rather than attend lectures."
           ]
         },
         {
@@ -1107,7 +1109,12 @@
                   "nearly half",
                   "almost half",
                   "slightly under half",
-                  "slightly less than half"
+                  "slightly less than half",
+                  "about half",
+                  "around half",
+                  "roughly half",
+                  "approximately half",
+                  "just below half"
                 ]
               ],
               "answer": "Just under half of the students lived at home.",
@@ -1222,7 +1229,16 @@
                   "approximately a third",
                   "roughly a third",
                   "around a third",
-                  "about a third"
+                  "about a third",
+                  "just under one third",
+                  "nearly one third",
+                  "almost one third",
+                  "slightly under one third",
+                  "slightly less than one third",
+                  "approximately one third",
+                  "roughly one third",
+                  "around one third",
+                  "about one third"
                 ]
               ],
               "answer": "The proportion of respondents who exercised daily was just under a third.",
@@ -1482,7 +1498,7 @@
               "explanation": "Present perfect continuous = have/has been + -ing; it stresses a process that has lasted a long time and is still going on."
             },
             {
-              "prompt": "Type ONE word: ______ the end of the period, the figure had reached 80%.",
+              "prompt": "Type ONE word (2 letters, = at or before a point): ______ the end of the period, the figure had reached 80%.",
               "answer": "By",
               "accept": [
                 "By",
@@ -1609,13 +1625,13 @@
               "explanation": "'By' + a past point needs the past perfect: the fall was complete at that point."
             },
             {
-              "prompt": "Find and correct the error. Type the corrected word only: Until 2030, half of all new cars will have been electric.",
+              "prompt": "Find and correct the error. Type the corrected word only: Until 2030, the number of electric cars on the road will have doubled.",
               "answer": "By",
               "accept": [
                 "By",
                 "by"
               ],
-              "explanation": "A deadline for a completed situation needs 'by', not 'until'."
+              "explanation": "A deadline for a completed change needs 'by', not 'until'."
             },
             {
               "prompt": "Find and correct the error. Type the corrected word(s) only: Over the last ten years, governments spent more on mental health than ever before.",
@@ -2034,7 +2050,9 @@
                 "While",
                 "Whilst",
                 "Despite the fact that",
-                "In spite of the fact that"
+                "In spite of the fact that",
+                "supporting",
+                "Despite most people supporting"
               ],
               "explanation": "'Most people support the plan' is a clause, so use 'although' (or 'despite the fact that')."
             },
@@ -2355,7 +2373,8 @@
               "prompt": "Rewrite as ONE sentence with a non-defining relative clause (use 'which' and two commas): The new library opened in 2019. It has 200 study spaces.",
               "mustUse": [
                 [
-                  "which opened"
+                  "which opened",
+                  "which has"
                 ]
               ],
               "answer": "The new library, which opened in 2019, has 200 study spaces.",

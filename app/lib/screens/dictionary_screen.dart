@@ -1006,7 +1006,8 @@ class OpenEntryScreen extends StatelessWidget {
     final theme = Theme.of(context);
     return ActionChip(
       label: Row(mainAxisSize: MainAxisSize.min, children: [
-        Text('$prefix$w'),
+        // A long phrase wraps instead of running off a phone screen.
+        Flexible(child: Text('$prefix$w', softWrap: true, maxLines: 4)),
         const SizedBox(width: 6),
         WordLevelBadge(w),
       ]),

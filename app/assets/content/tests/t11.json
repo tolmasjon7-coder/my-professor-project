@@ -130,7 +130,8 @@
                   "prompt": "The heavy use of motorised pumps has lowered the ______ in many areas, leaving traditional channels dry.",
                   "answer": "water table",
                   "accept": [
-                    "water table"
+                    "water table",
+                    "groundwater levels"
                   ],
                   "evidence": "this has lowered the water table so much that traditional channels have run dry",
                   "explanation": "'Leaving traditional channels dry' paraphrases 'traditional channels have run dry'. 'Groundwater' does not fit: it is what the pumps draw out, while the water table is the level that has fallen."

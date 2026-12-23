@@ -103,7 +103,8 @@
                   "prompt": "The ancient Egyptians used a natural mixture of salts to ______ the bodies of the dead before they were buried.",
                   "answer": "dry out",
                   "accept": [
-                    "dry out"
+                    "dry out",
+                    "dry"
                   ],
                   "evidence": "in ancient Egypt a naturally occurring salt mixture known as natron was used to dry out bodies before burial",
                   "explanation": "'A natural mixture of salts' = 'a naturally occurring salt mixture'; 'before they were buried' = 'before burial'. The gap needs a verb, so the answer is 'dry out'."
@@ -125,17 +126,17 @@
                     "seas"
                   ],
                   "evidence": "the remains of ancient seas that dried up millions of years ago",
-                  "explanation": "'Were left behind' paraphrases 'the remains of'. 'Seas' alone is incomplete; the passage specifies 'ancient seas', which fits the two-word limit."
+                  "explanation": "'Were left behind' paraphrases 'the remains of'. The passage specifies 'ancient seas', which fits the two-word limit; 'seas' alone is also accepted."
                 },
                 {
-                  "prompt": "Most of the salt produced today is used not as food but by the ______.",
+                  "prompt": "Far more of the salt produced today is used by the ______ than is eaten as food.",
                   "answer": "chemical industry",
                   "accept": [
                     "chemical industry",
                     "the chemical industry"
                   ],
                   "evidence": "Far more is used by the chemical industry to manufacture products such as chlorine and caustic soda",
-                  "explanation": "'Most ... not as food' paraphrases 'only a modest share ... ends up on dinner tables' and 'far more'. Roads are another use, but the passage says 'far more' goes to the chemical industry."
+                  "explanation": "The passage says 'only a modest share' of salt 'ends up on dinner tables' and that 'far more is used by the chemical industry'. Roads are another use, but the comparison with food is made with the chemical industry."
                 }
               ]
             }
@@ -248,7 +249,7 @@
                   ],
                   "answer": "Most of the river's water comes from rainfall.",
                   "evidence": "meltwater makes up a relatively small proportion of total river flow, and changes in rainfall are likely to matter more",
-                  "explanation": "The Ganges region is 'dominated by monsoon rains', so meltwater is only 'a relatively small proportion' of the flow. The passage does not compare the speed of glacier retreat there (A), mention reservoirs there (C) or groundwater (D)."
+                  "explanation": "The Ganges region is 'dominated by monsoon rains', so meltwater is only 'a relatively small proportion' of the flow. The passage does not compare the speed of glacier retreat there (A), mention reservoirs there (B) or groundwater (D)."
                 },
                 {
                   "prompt": "What is the writer's view of the ice stupas built in Ladakh?",

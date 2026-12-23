@@ -416,7 +416,9 @@
                   "report the government published",
                   "report that the government published",
                   "report which the government published",
-                  "report published by the government"
+                  "report published by the government",
+                  "report that was published by the government",
+                  "report which was published by the government"
                 ],
                 [
                   "recommends"
@@ -691,9 +693,10 @@
               "prompt": "Find the error. One word must be deleted. Type that word only: Although the scheme was expensive, but it was very successful.",
               "answer": "but",
               "accept": [
-                "but"
+                "but",
+                "although"
               ],
-              "explanation": "'Although' already links the two clauses, so 'but' must be removed. Use either 'although' or 'but', never both."
+              "explanation": "'Although' already links the two clauses, so remove 'but' (or keep 'but' and remove 'although'). Use one of them, never both."
             },
             {
               "prompt": "Find and correct the error. Type the corrected linking word(s) only: Because of the factory closed, many people lost their jobs.",
@@ -821,7 +824,8 @@
                 "even after",
                 "even if",
                 "while",
-                "whilst"
+                "whilst",
+                "even as"
               ],
               "explanation": "'Even' alone is not a conjunction. 'Even though' (or 'although', 'even when') introduces a contrasting clause."
             },
@@ -829,9 +833,10 @@
               "prompt": "Find the error. One word must be deleted. Type that word only: While house prices in the north rose by 5%, but those in the south fell.",
               "answer": "but",
               "accept": [
-                "but"
+                "but",
+                "while"
               ],
-              "explanation": "'While' already joins the two contrasting clauses, so 'but' must be removed."
+              "explanation": "'While' already joins the two contrasting clauses, so remove 'but' (or keep 'but' and remove 'while'). Never use both."
             },
             {
               "kind": "rewrite",
@@ -1138,7 +1143,7 @@
             },
             {
               "kind": "rewrite",
-              "prompt": "Rewrite using 'twice as … as': Town A had 40,000 visitors. Town B had 20,000 visitors.",
+              "prompt": "Rewrite using 'twice as many … as': Town A had 40,000 visitors. Town B had 20,000 visitors.",
               "mustUse": [
                 [
                   "twice as many"
@@ -2104,7 +2109,9 @@
               "accept": [
                 "that people eat",
                 "that people should eat",
-                "eating"
+                "eating",
+                "people eat",
+                "people should eat"
               ],
               "explanation": "'Suggest' cannot take object + to-infinitive. Use 'suggest that people (should) eat' or 'suggest eating'."
             },
@@ -2118,7 +2125,9 @@
                   "require"
                 ],
                 [
-                  "to have"
+                  "to have",
+                  "that all new buildings have",
+                  "that all new buildings should have"
                 ]
               ],
               "answer": "The law requires all new buildings to have solar panels.",
@@ -2433,7 +2442,9 @@
               "mustUse": [
                 [
                   "will have completed",
-                  "will have finished"
+                  "will have finished",
+                  "will have been completed",
+                  "will have been finished"
                 ],
                 [
                   "by 2030"
@@ -2496,7 +2507,8 @@
               "prompt": "Type ONE word starting with 's' (= planned and almost certain): The new airport is s______ to open in 2028.",
               "answer": "set",
               "accept": [
-                "set"
+                "set",
+                "scheduled"
               ],
               "explanation": "'Be set to' + base form describes something planned or very likely to happen soon."
             },
@@ -2512,7 +2524,8 @@
               "prompt": "Type ONE word (= not likely): According to the report, it is ______ that oil will remain the main source of energy in the long term.",
               "answer": "unlikely",
               "accept": [
-                "unlikely"
+                "unlikely",
+                "improbable"
               ],
               "explanation": "'It is unlikely that' + clause is a hedged way of predicting that something will probably not happen."
             },
@@ -2530,7 +2543,7 @@
               "accept": [
                 "will rise"
               ],
-              "explanation": "Will + base form: will rise. 'Will be' is only used before a past participle (passive), an -ing form or an adjective."
+              "explanation": "Will + base form: will rise. 'Will be' can be followed by a past participle (passive), an -ing form, an adjective or a noun, but not by another base verb."
             },
             {
               "prompt": "Find and correct the error. In the chart, 2050 is a projected year. Type the corrected verb phrase only, using 'is projected': The proportion of older people rose to 30% in 2050.",

@@ -40,13 +40,15 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   late ContentRepository content;
   late WordLinks links;
+  late OpenDictionary dict;
 
   setUpAll(() async {
     content = await ContentRepository.load();
+    dict = OpenDictionary.fromGzip(
+        File('assets/dictionary/wordnet.txt.gz').readAsBytesSync());
     links = WordLinks(
       content,
-      OpenDictionary.fromGzip(
-          File('assets/dictionary/wordnet.txt.gz').readAsBytesSync()),
+      dict,
       WordLinks.parseForms(
           File('assets/dictionary/forms.txt.gz').readAsBytesSync()),
     );
@@ -89,6 +91,28 @@ void main() {
       }
     }
     expect(linked / (linked + missing), greaterThan(0.97));
+  });
+
+  testWidgets('a very long synonym fits on a phone screen', (tester) async {
+    tester.view.physicalSize = const Size(360, 2000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    SharedPreferences.setMockInitialValues({});
+    final progress = await ProgressStore.load();
+    // Loaded outside the test clock; the page itself also asks for it.
+    await tester.runAsync(() => OpenDictionary.instance());
+    await tester.pumpWidget(AppScope(
+      content: content,
+      progress: progress,
+      zoom: ZoomController(),
+      child: MaterialApp(
+        theme: buildTheme(Brightness.light),
+        home: OpenEntryScreen(entry: dict.lookup('BOLD FMRI')!),
+      ),
+    ));
+    await tester.pump(const Duration(milliseconds: 600));
+    expect(find.textContaining('blood-oxygenation level'), findsWidgets);
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets('tapping a word opens its page and back returns', (tester) async {

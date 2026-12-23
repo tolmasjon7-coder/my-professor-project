@@ -135,6 +135,13 @@ void main() {
     });
   });
 
+  test('the day changes at local midnight', () {
+    expect(ProgressStore.dayNumber(DateTime(2020)), 0);
+    final d = ProgressStore.dayNumber(DateTime(2026, 7, 1, 0, 1));
+    expect(ProgressStore.dayNumber(DateTime(2026, 6, 30, 23, 59)), d - 1);
+    expect(ProgressStore.dayNumber(DateTime(2026, 7, 1, 23, 59)), d);
+  });
+
   group('quiz generator', () {
     test('blanks inflected forms and phrases', () {
       expect(QuizGenerator.blankOut('deplete',
@@ -144,6 +151,44 @@ void main() {
               'Schools rely on rote learning methods.'),
           'Schools rely on ______ methods.');
       expect(QuizGenerator.blankOut('mitigate', 'Nothing here.'), isNull);
+      expect(
+          QuizGenerator.blankOut(
+              'wither', 'Without rain, the crops began to wither.'),
+          'Without rain, the crops began to ______.');
+      expect(
+          QuizGenerator.blankOut(
+              'yearn', 'After years in exile, many yearn to return.'),
+          'After years in exile, many ______ to return.');
+    });
+
+    test('no question about any word has two right answers or none', () {
+      final content = _content();
+      final byName = {
+        for (final w in content.allWords) w.word.toLowerCase(): w
+      };
+      final generator = QuizGenerator(content.allWords, random: Random(7));
+      final words = [...content.allWords]..shuffle(Random(7));
+      // Each round of five covers the five kinds of question.
+      for (final q in generator.build(words.take(400).toList(), count: 400)) {
+        final item = q.item;
+        if (!item.isChoice) continue;
+        expect(item.options.where((o) => o == item.answer), hasLength(1),
+            reason: item.prompt);
+        if (item.prompt.startsWith('Which meaning')) continue;
+        for (final o in item.options.where((o) => o != item.answer)) {
+          expect(QuizGenerator.tooClose(q.word, byName[o.toLowerCase()]!),
+              isFalse, reason: '${item.prompt} / $o');
+        }
+      }
+      final many = content.allWords.where((w) => w.senses.length > 3).toList();
+      expect(many, isNotEmpty);
+      for (var i = 0; i < 20; i++) {
+        for (final q in generator.build(many, count: many.length)) {
+          if (q.item.isChoice) {
+            expect(q.item.options, contains(q.item.answer));
+          }
+        }
+      }
     });
 
     test('every quiz item has a valid answer', () {

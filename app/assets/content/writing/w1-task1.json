@@ -556,7 +556,7 @@
             },
             {
               "label": "Band 8",
-              "text": "Newspaper readership increased in every age group, from 12% of the youngest adults to 63% of the over-65s.",
+              "text": "Newspaper readership increased with each successive age group, from 12% of the youngest adults to 63% of the over-65s.",
               "note": "Precise groups and a clear trend across the table."
             },
             {
@@ -765,7 +765,7 @@
           "examples": [
             {
               "label": "Overview",
-              "text": "Overall, cinema attendance declined considerably over the period, and by 2020 going to the cinema was one of the least common ways of watching new films, with streaming accounting for the clear majority of viewing.",
+              "text": "Overall, cinema attendance declined considerably over the period, and by 2020 going to the cinema was one of the least common ways of watching new films, with a clear majority of adults relying mainly on streaming.",
               "note": "One sentence that covers and connects both visuals."
             },
             {
@@ -795,12 +795,12 @@
             },
             {
               "label": "Band 8",
-              "text": "The fall in ticket sales is reflected in the pie chart, where cinemas accounted for just 15% of viewing in 2020.",
+              "text": "The fall in ticket sales is reflected in the pie chart, where cinemas were the usual choice of just 15% of adults in 2020.",
               "note": "An explicit, accurate link between the two data sets."
             },
             {
               "label": "Band 9",
-              "text": "The pie chart puts the falling ticket sales in context: by 2020, cinemas accounted for just 15% of viewing, a quarter of the share held by streaming services.",
+              "text": "The pie chart puts the falling ticket sales in context: by 2020, cinemas were the usual choice of just 15% of adults, a quarter of the proportion who relied on streaming services.",
               "note": "Connects the visuals and adds a precise comparison (15% is a quarter of 60%)."
             }
           ]
@@ -1000,7 +1000,7 @@
           "heading": "Which, with and participle clauses",
           "uz": "Ikki mustaqil gapni faqat vergul bilan bog'lash xato (comma splice). Buning o'rniga ', which', 'with + -ing' yoki '-ing' bo'lagidan foydalaning.",
           "bullets": [
-            "', which' can refer back to a whole clause: Sales peaked at 9 million in 2018, which was the highest figure in the period.",
+            "', which' can refer back to a whole clause: Sales reached 9 million in 2018, which made it the best year of the period.",
             "with + noun + -ing: Gas was the largest source, with coal accounting for a further 30%.",
             "Participle clauses: Sales rose steadily, reaching 8 million by 2019. Having peaked in 2010, prices fell.",
             "Avoid the comma splice: 'Gas was the largest source, it accounted for 45%' is an error."
@@ -1333,7 +1333,7 @@
           "prompt": "The number of farms showed a ______ downward trend over the century.",
           "options": [
             "consistence",
-            "consistently",
+            "consistency",
             "consist",
             "consistent"
           ],
@@ -1684,7 +1684,7 @@
             "Two-third of the budget went on salaries."
           ],
           "answer": "Two-thirds of the budget went on salaries.",
-          "explanation": "Fractions above one take a plural: two-thirds, three-quarters. No article is needed before the fraction."
+          "explanation": "A fraction is plural when its top number is more than one: two-thirds, three-quarters. No article is needed before the fraction."
         },
         {
           "prompt": "(1 in 5) ______ adults smoked.",
@@ -2129,7 +2129,7 @@
             "This essay will discuss research spending by four companies."
           ],
           "answer": "The bar chart compares how much four companies invested in research in 2019.",
-          "explanation": "Task 1 is a report, not an essay. Profits are not research spending, and the last option is copied."
+          "explanation": "Task 1 is a report, not an essay. Profits are not research spending, and the first option is copied from the task prompt."
         }
       ]
     },
@@ -3058,7 +3058,7 @@
             "Sales reached 9 million in 2018 which it was the highest figure in the period."
           ],
           "answer": "Sales reached 9 million in 2018, which was the highest figure in the period.",
-          "explanation": "', which' can refer back to a whole idea. 'That' cannot follow a comma in this way, and 'it' repeats the subject."
+          "explanation": "', which' adds a comment on what has just been said (here, the figure of 9 million). 'That' cannot follow a comma in this way, and 'it' repeats the subject."
         },
         {
           "prompt": "Which is the most concise correct version of 'Women made up 60% of students, and men made up the rest'?",
@@ -3081,7 +3081,9 @@
             "small fall",
             "small drop",
             "small decline",
-            "small decrease"
+            "small decrease",
+            "slight reduction",
+            "slight dip"
           ],
           "explanation": "The adverb 'slightly' becomes the adjective 'slight', and the verb 'fell' becomes a noun: a slight fall."
         },

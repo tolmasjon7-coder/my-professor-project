@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import '../models/content.dart';
+import 'word_forms.dart';
 
 /// A quiz question generated from a vocabulary word.
 class QuizItem {
@@ -38,36 +39,40 @@ class QuizGenerator {
     return out.toList();
   }
 
-  /// Replaces the word (or an inflected form of it) in [text] with a blank.
-  /// Returns null if the word cannot be found.
-  static String? blankOut(String word, String text) {
-    final parts = word.toLowerCase().split(RegExp(r'\s+'));
-    final stems = parts.map((p) {
-      if (p.length > 5) return p.substring(0, p.length - 2);
-      if (p.length > 3) return p.substring(0, p.length - 1);
-      return p;
-    }).toList();
-    final pattern = RegExp(
-      r'\b' + stems.map(RegExp.escape).join(r"[\w'-]*\W+") + r"[\w'-]*",
-      caseSensitive: false,
-    );
-    final m = pattern.firstMatch(text);
-    if (m == null) return null;
-    return text.replaceRange(m.start, m.end, blank);
+  /// Replaces every form of the word in [text] with a blank. Returns null if
+  /// the word cannot be found. With [exact], related words do not count
+  /// ("persistent" for persist).
+  static String? blankOut(String word, String text,
+      {String? forms, bool exact = false}) {
+    final find = WordForms(word, forms: forms);
+    if (exact && !find.exact(text)) return null;
+    final hits = find.allIn(text);
+    if (hits.isEmpty) return null;
+    var out = text;
+    for (final m in hits.reversed) {
+      out = out.replaceRange(m.start, m.end, blank);
+    }
+    return out;
+  }
+
+  /// Whether [a] and [b] are too close in meaning to be options of the same
+  /// question: both could be right.
+  static bool tooClose(Word a, Word b) {
+    final wa = a.word.toLowerCase(), wb = b.word.toLowerCase();
+    if (wa == wb) return true;
+    final sa = {for (final s in a.synonyms) s.toLowerCase()};
+    final sb = {for (final s in b.synonyms) s.toLowerCase()};
+    return sa.contains(wb) ||
+        sb.contains(wa) ||
+        sa.intersection(sb).isNotEmpty ||
+        a.definition.toLowerCase() == b.definition.toLowerCase();
   }
 
   /// Four options: [target] plus three distractors of the same part of
   /// speech where possible. With [sameTopic], distractors come from the
-  /// target's own topic first, so the feedback compares close words. Only
-  /// used where a definition singles out the answer; in gap questions a
-  /// related word might also fit.
+  /// target's own topic first, so the feedback compares related words.
   List<String> _options(Word target, {bool sameTopic = false}) {
-    final others = pool
-        .where((w) =>
-            w.word.toLowerCase() != target.word.toLowerCase() &&
-            !target.synonyms
-                .any((s) => s.toLowerCase() == w.word.toLowerCase()))
-        .toList()
+    final others = pool.where((w) => !tooClose(target, w)).toList()
       ..shuffle(_rnd);
     int rank(Word w) =>
         (w.pos == target.pos ? 0 : 2) +
@@ -81,17 +86,23 @@ class QuizGenerator {
     return options.toList()..shuffle(_rnd);
   }
 
+  /// The definition as a clue, without giving the word away.
+  static String _clue(Word w) =>
+      blankOut(w.word, w.definition, forms: w.forms, exact: true) ??
+      w.definition;
+
   QuizItem _make(Word w, int kind) {
     final explanation = '${w.word} (${w.pos}): ${w.definition}.'
         '${w.collocations.isEmpty ? '' : '\nCollocations: ${w.collocations.join(' · ')}'}';
     switch (kind) {
       case 0:
-        final gap = blankOut(w.word, w.example);
+        final gap = blankOut(w.word, w.example, forms: w.forms);
         if (gap != null) {
           return QuizItem(
             w,
             ExerciseItem(
-              prompt: 'Complete the sentence (the form may change):\n$gap',
+              prompt: 'Complete the sentence (the form may change):\n$gap\n'
+                  'Meaning: “${_clue(w)}”',
               options: _options(w),
               answer: w.word,
               accept: [w.word],
@@ -102,7 +113,7 @@ class QuizGenerator {
         return _make(w, 2);
       case 1:
         final col = w.collocations
-            .map((c) => blankOut(w.word, c))
+            .map((c) => blankOut(w.word, c, forms: w.forms, exact: true))
             .whereType<String>()
             .toList();
         if (col.isNotEmpty) {
@@ -110,7 +121,8 @@ class QuizGenerator {
             w,
             ExerciseItem(
               prompt: 'Which word completes this collocation?\n'
-                  '${col[_rnd.nextInt(col.length)]}',
+                  '${col[_rnd.nextInt(col.length)]}\n'
+                  'Meaning: “${_clue(w)}”',
               options: _options(w),
               answer: w.word,
               accept: [w.word],
@@ -123,7 +135,7 @@ class QuizGenerator {
         return QuizItem(
           w,
           ExerciseItem(
-            prompt: 'Which word means:\n“${w.definition}”?',
+            prompt: 'Which word means:\n“${_clue(w)}”?',
             options: _options(w, sameTopic: true),
             answer: w.word,
             accept: [w.word],
@@ -131,12 +143,16 @@ class QuizGenerator {
           ),
         );
       case 3:
+        final hints = [
+          for (final s in w.synonyms)
+            if (blankOut(w.word, s, forms: w.forms) == null) s,
+        ];
         return QuizItem(
           w,
           ExerciseItem(
-            prompt: w.synonyms.isEmpty
-                ? 'Which word means:\n“${w.definition}”?'
-                : 'Which word is closest in meaning to “${w.synonyms.join('” / “')}”?',
+            prompt: hints.isEmpty
+                ? 'Which word means:\n“${_clue(w)}”?'
+                : 'Which word is closest in meaning to “${hints.join('” / “')}”?',
             options: _options(w, sameTopic: true),
             answer: w.word,
             accept: [w.word],
@@ -147,7 +163,7 @@ class QuizGenerator {
         return QuizItem(
           w,
           ExerciseItem(
-            prompt: 'Type the word (${w.pos}):\n“${w.definition}”\n'
+            prompt: 'Type the word (${w.pos}):\n“${_clue(w)}”\n'
                 'First letter: ${w.word[0]} · '
                 '${w.word.contains(' ') ? '${w.word.split(' ').length} words' : '${w.word.length} letters'}',
             options: const [],
@@ -170,7 +186,11 @@ class QuizGenerator {
     ];
     if (meanings.length < 2) return null;
     final pick = meanings[_rnd.nextInt(meanings.length)];
-    final options = {for (final m in meanings) m.$1}.take(4).toList();
+    // The right meaning first, so that a word with five or more meanings
+    // never loses it.
+    final rest = [for (final m in meanings) if (m.$1 != pick.$1) m.$1]
+      ..shuffle(_rnd);
+    final options = {pick.$1, ...rest}.take(4).toList();
     // With only two meanings, add one from another word to make three.
     if (options.length < 3) {
       final other = (pool.where((o) => o.word != w.word && o.pos == w.pos)

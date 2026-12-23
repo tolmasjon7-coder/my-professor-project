@@ -214,7 +214,9 @@
               "prompt": "Type ONE auxiliary verb: Only after the data had been checked twice ______ the team publish the report.",
               "answer": "did",
               "accept": [
-                "did"
+                "did",
+                "could",
+                "would"
               ],
               "explanation": "After 'Only after + clause', invert the main clause. Past simple 'published' becomes 'did the team publish'."
             },
@@ -338,7 +340,7 @@
                 "The figure for France never exceeded 30%."
               ],
               "answer": "The figure for France never exceeded 30%.",
-              "explanation": "The inverted version is grammatical but sounds forced in a neutral data description; the third is wrong. Save inversion for real emphasis in Task 2."
+              "explanation": "The inverted version ('Never did the figure…') is grammatical but sounds forced in a neutral data description; 'Never exceeded the figure…' has the wrong word order. Save inversion for real emphasis in Task 2."
             },
             {
               "prompt": "Type the missing FOUR words (= If the council were to): ______ ban cars from the city centre, local shops might lose customers.",
@@ -1092,7 +1094,7 @@
                 "It is surprising that so few people use the new cycle lanes."
               ],
               "answer": "It is surprising that so few people use the new cycle lanes.",
-              "explanation": "The second sentence is grammatical but top-heavy; extraposition with 'It is' puts the long clause at the end."
+              "explanation": "The first sentence ('That so few people…') is grammatical but top-heavy; extraposition with 'It is' puts the long clause at the end."
             },
             {
               "kind": "rewrite",
@@ -1909,7 +1911,9 @@
               "answer": "most",
               "accept": [
                 "most",
-                "the majority"
+                "the majority",
+                "over half",
+                "a majority"
               ],
               "explanation": "Quantifier + of whom: 'most of whom' or 'the majority of whom'."
             },
