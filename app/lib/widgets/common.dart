@@ -231,7 +231,12 @@ class AppCard extends StatelessWidget {
               : null,
           gradient: gradient,
           borderRadius: r,
-          border: border,
+          // A thin line keeps white cards visible on the white page.
+          border: border ??
+              (gradient == null && color == null
+                  ? Border.all(
+                      color: Theme.of(context).colorScheme.outlineVariant)
+                  : null),
           boxShadow: softShadow(context, strength: 0.8),
         ),
         child: Material(

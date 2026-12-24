@@ -8,6 +8,7 @@ import 'package:english_with_me/data/word_links.dart';
 import 'package:english_with_me/theme.dart';
 import 'package:english_with_me/screens/dictionary_screen.dart';
 import 'package:english_with_me/screens/vocabulary_screen.dart';
+import 'package:english_with_me/widgets/dictionary_look.dart';
 import 'package:english_with_me/zoom.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
@@ -35,6 +36,10 @@ import 'package:shared_preferences/shared_preferences.dart';
   }
   return null;
 }
+
+/// The word page showing [word].
+Finder page(String word) =>
+    find.byWidgetPredicate((w) => w is DictHeadword && w.word == word);
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -115,6 +120,32 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('a Dictionary page: white, sections fold, tidy quotes',
+      (tester) async {
+    tester.view.physicalSize = const Size(393, 6000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    SharedPreferences.setMockInitialValues({});
+    final progress = await ProgressStore.load();
+    await tester.runAsync(() => OpenDictionary.instance());
+    await tester.pumpWidget(AppScope(
+      content: content,
+      progress: progress,
+      zoom: ZoomController(),
+      child: MaterialApp(
+        theme: buildTheme(Brightness.light),
+        home: OpenEntryScreen(entry: dict.lookup('record')!),
+      ),
+    ));
+    await tester.pump(const Duration(milliseconds: 600));
+    expect(Theme.of(tester.element(find.byType(Scaffold))).scaffoldBackgroundColor,
+        Colors.white);
+    expect(find.textContaining('The gauge read ‘empty’'), findsOneWidget);
+    await tester.tap(find.text('verb'));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.textContaining('The gauge read'), findsNothing);
+  });
+
   testWidgets('tapping a word opens its page and back returns', (tester) async {
     tester.view.physicalSize = const Size(900, 1600);
     tester.view.devicePixelRatio = 1;
@@ -143,28 +174,28 @@ void main() {
     // A real tap at the place of the word.
     await tester.tapOnText(find.textRange.ofSubstring('scholarship'));
     await tester.pumpAndSettle();
-    expect(find.widgetWithText(AppBar, 'scholarship'), findsOneWidget);
+    expect(page('scholarship'), findsOneWidget);
     await tester.pageBack();
     await tester.pumpAndSettle();
-    expect(find.widgetWithText(AppBar, 'prowess'), findsOneWidget);
+    expect(page('prowess'), findsOneWidget);
 
     // A word that only the general dictionary has.
     await tester.tapOnText(find.textRange.ofSubstring('showcase').first);
     await tester.pumpAndSettle();
     expect(find.byType(OpenEntryScreen), findsOneWidget);
-    expect(find.widgetWithText(AppBar, 'showcase'), findsOneWidget);
+    expect(page('showcase'), findsOneWidget);
 
     // Its definition is selectable text; its words open too.
     final sel = find.byType(SelectableText).first;
     final box = tester.getRect(sel);
     await tester.tapAt(box.topLeft + const Offset(70, 10)); // "a setting …"
     await tester.pumpAndSettle();
-    expect(find.widgetWithText(AppBar, 'setting'), findsOneWidget);
+    expect(page('setting'), findsOneWidget);
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.pageBack();
     await tester.pumpAndSettle();
-    expect(find.widgetWithText(AppBar, 'prowess'), findsOneWidget);
+    expect(page('prowess'), findsOneWidget);
 
     // The word under the mouse is highlighted.
     Color? background() {

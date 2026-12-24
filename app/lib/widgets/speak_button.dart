@@ -4,16 +4,20 @@ import '../data/audio_availability.dart';
 import '../data/pronunciation_audio.dart';
 import '../data/read_aloud.dart';
 import '../theme.dart';
+import 'dictionary_look.dart';
 
 /// Small UK and US buttons that play the verified recording of [text];
 /// an accent without a clear recording has no button. Tapping the one that
 /// is playing stops it.
 class SpeakButton extends StatelessWidget {
-  const SpeakButton(this.text, {super.key, this.size = 18, this.color});
+  const SpeakButton(this.text, {super.key, this.size = 18, this.color, this.plain = false});
 
   final String text;
   final double size;
   final Color? color;
+
+  /// Bare blue (UK) and red (US) speakers, as on a word's page.
+  final bool plain;
 
   @override
   Widget build(BuildContext context) {
@@ -37,10 +41,33 @@ class SpeakButton extends StatelessWidget {
     );
   }
 
+  Future<void> _play(BuildContext context, ReadAloud reader, Accent a) async {
+    await reader.toggle(text, a);
+    final p = reader.problem;
+    if (p != null && context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(p)));
+    }
+  }
+
   Widget _one(BuildContext context, ReadAloud reader, Accent a) {
     final on = reader.isSpeaking(text, a);
     final c = color ?? AppColors.accent;
     final label = a == Accent.uk ? 'UK' : 'US';
+    if (plain) {
+      return Tooltip(
+        message: a == Accent.uk ? 'Listen (British)' : 'Listen (American)',
+        child: InkWell(
+          onTap: () => _play(context, reader, a),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
+            child: Icon(on ? Icons.stop_rounded : Icons.volume_up,
+                size: 24,
+                color: a == Accent.uk ? DictLook.uk : DictLook.us,
+                semanticLabel: on ? 'Stop' : 'Read aloud ($label)'),
+          ),
+        ),
+      );
+    }
     return Padding(
       padding: const EdgeInsets.only(left: 4),
       child: Material(
@@ -48,14 +75,7 @@ class SpeakButton extends StatelessWidget {
         borderRadius: BorderRadius.circular(8),
         child: InkWell(
           borderRadius: BorderRadius.circular(8),
-          onTap: () async {
-            await reader.toggle(text, a);
-            final p = reader.problem;
-            if (p != null && context.mounted) {
-              ScaffoldMessenger.of(context)
-                  .showSnackBar(SnackBar(content: Text(p)));
-            }
-          },
+          onTap: () => _play(context, reader, a),
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
             child: Row(

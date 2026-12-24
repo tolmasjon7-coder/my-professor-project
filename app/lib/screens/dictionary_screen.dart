@@ -9,6 +9,7 @@ import '../data/open_dictionary.dart';
 import '../data/word_links.dart';
 import '../models/content.dart';
 import '../theme.dart';
+import '../widgets/dictionary_look.dart';
 import '../widgets/speak_button.dart';
 import '../widgets/common.dart';
 import '../widgets/general_pronunciation.dart';
@@ -859,137 +860,75 @@ class OpenEntryScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
+    final theme = DictLook.theme(Theme.of(context));
     final content = AppScope.of(context).content;
     final ours = content.lookupWord(entry.headword);
     final byPos = <String, List<OpenSense>>{};
     for (final s in entry.senses) {
       (byPos[s.pos] ??= []).add(s);
     }
-    return Scaffold(
+    return Theme(
+      data: theme,
+      child: Scaffold(
       appBar: AppBar(
-        title: Text(entry.headword),
         actions: const [ZoomButton(), SizedBox(width: 8)],
       ),
       body: PageBody(
         maxWidth: 820,
         children: [
-          AppCard(
-            gradient: AppColors.heroGradient,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Flexible(
-                      child: Text(entry.headword,
-                          style: theme.textTheme.headlineMedium
-                              ?.copyWith(color: AppColors.ink)),
-                    ),
-                    const SizedBox(width: 10),
-                    WordLevelBadge(entry.headword),
-                  ],
-                ),
-                const SizedBox(height: 10),
-                GeneralPronunciation(
-                  word: entry.headword,
-                  onHero: true,
-                  partsOfSpeech: byPos.keys.toList(),
-                  // IELTS words play their recordings on the IELTS entry
-                  buttons: ours == null,
-                ),
-                const SizedBox(height: 6),
-                Wrap(spacing: 6, runSpacing: 6, children: [
-                  for (final p in byPos.keys)
-                    Tag(p, color: AppColors.ink, background: Colors.white),
-                  Tag(plural(entry.senses.length, 'meaning'),
-                      color: AppColors.ink, background: Colors.white),
-                ]),
-                if (ours != null) ...[
-                  const SizedBox(height: 12),
-                  FilledButton.icon(
-                    onPressed: () => openWord(context, ours),
-                    icon: const Icon(Icons.school_rounded),
-                    label: const Text('Open the IELTS entry'),
-                  ),
-                ],
-              ],
-            ),
+          const SizedBox(height: 14),
+          DictHeadword(entry.headword, pos: byPos.keys.join(', ')),
+          const SizedBox(height: 12),
+          GeneralPronunciation(
+            word: entry.headword,
+            partsOfSpeech: byPos.keys.toList(),
+            // IELTS words play their recordings on the IELTS entry
+            buttons: ours == null,
           ),
+          const SizedBox(height: 12),
+          Wrap(
+            spacing: 6,
+            runSpacing: 6,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              WordLevelBadge(entry.headword),
+              Tag(plural(entry.senses.length, 'meaning'),
+                  color: AppColors.ink, background: AppColors.cool),
+            ],
+          ),
+          if (ours != null) ...[
+            const SizedBox(height: 12),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: FilledButton.icon(
+                onPressed: () => openWord(context, ours),
+                icon: const Icon(Icons.school_rounded),
+                label: const Text('Open the IELTS entry'),
+              ),
+            ),
+          ],
           for (final MapEntry(key: pos, value: senses) in byPos.entries) ...[
-            SectionTitle(pos),
-            for (final (i, s) in senses.indexed)
-              AppCard(
-                padding: const EdgeInsets.all(16),
+            if (byPos.length > 1)
+              DictSection(
+                title: pos,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Container(
-                          width: 24,
-                          height: 24,
-                          alignment: Alignment.center,
-                          decoration: BoxDecoration(
-                              color: Accents.blue.$1, shape: BoxShape.circle),
-                          child: Text('${i + 1}',
-                              style: theme.textTheme.labelMedium?.copyWith(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.w700)),
-                        ),
-                        const SizedBox(width: 10),
-                        Expanded(
-                          child: LinkedText([TextSpan(text: s.definition)],
-                              current: entry.headword,
-                              selectable: true,
-                              style: theme.textTheme.bodyLarge
-                                  ?.copyWith(height: 1.45)),
-                        ),
-                      ],
-                    ),
-                    for (final e in s.examples)
-                      Padding(
-                        padding: const EdgeInsets.only(left: 34, top: 6),
-                        child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Expanded(
-                              child: LinkedText(
-                                headwordSpans('“${e.replaceAll('--', ' – ')}”',
-                                    entry.headword),
-                                current: entry.headword,
-                                style: theme.textTheme.bodyMedium?.copyWith(
-                                    fontStyle: FontStyle.italic,
-                                    color: theme.colorScheme.onSurfaceVariant),
-                              ),
-                            ),
-                            SpeakButton(e, size: 17),
-                          ],
-                        ),
-                      ),
-                    if (s.synonyms.isNotEmpty || s.antonyms.isNotEmpty)
-                      Padding(
-                        padding: const EdgeInsets.only(left: 34, top: 10),
-                        child: Wrap(
-                          spacing: 6,
-                          runSpacing: 6,
-                          crossAxisAlignment: WrapCrossAlignment.center,
-                          children: [
-                            for (final w in s.synonyms)
-                              _wordChip(context, w, Accents.lilac),
-                            for (final w in s.antonyms)
-                              _wordChip(context, w, Accents.orange,
-                                  prefix: 'opposite: '),
-                          ],
-                        ),
-                      ),
+                    for (final (i, s) in senses.indexed)
+                      _sense(theme, s, senses.length > 1 ? i + 1 : null),
                   ],
                 ),
-              ),
+              )
+            else ...[
+              const SizedBox(height: 14),
+              for (final (i, s) in senses.indexed)
+                _sense(theme, s, senses.length > 1 ? i + 1 : null),
+            ],
           ],
-          const SizedBox(height: 6),
-          _LookUpElsewhere(word: entry.headword),
+          DictSection(
+            title: 'Look it up in your dictionaries',
+            child: DictionaryLookupButtons(word: entry.headword),
+          ),
           Padding(
             padding: const EdgeInsets.fromLTRB(4, 16, 4, 4),
             child: Text('Source: ${OpenDictionary.sourceName}.',
@@ -998,24 +937,94 @@ class OpenEntryScreen extends StatelessWidget {
           ),
         ],
       ),
+      ),
     );
   }
 
-  Widget _wordChip(BuildContext context, String w, (Color, Color) accent,
-      {String prefix = ''}) {
-    final theme = Theme.of(context);
-    return ActionChip(
-      label: Row(mainAxisSize: MainAxisSize.min, children: [
-        // A long phrase wraps instead of running off a phone screen.
-        Flexible(child: Text('$prefix$w', softWrap: true, maxLines: 4)),
-        const SizedBox(width: 6),
-        WordLevelBadge(w),
-      ]),
-      backgroundColor: accent.$2,
-      side: BorderSide.none,
-      labelStyle: theme.textTheme.bodySmall
-          ?.copyWith(color: AppColors.ink, fontWeight: FontWeight.w600),
-      onPressed: () => openEntry(context, w),
-    );
-  }
+  /// WordNet's typewriter marks (`word', --) as ordinary punctuation.
+  static String _tidy(String s) =>
+      s.replaceAllMapped(RegExp("`+([^`']*)'+"), (m) => '‘${m[1]}’')
+          .replaceAll('`', '‘')
+          .replaceAll(RegExp(r'\s*--\s*'), ' – ');
+
+  /// One meaning: definition, synonyms, opposites and examples.
+  Widget _sense(ThemeData theme, OpenSense s, int? number) => Padding(
+        padding: const EdgeInsets.only(bottom: 16),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (number != null)
+              SizedBox(
+                width: number > 9 ? 32 : 24,
+                child: Text('$number',
+                    style: theme.textTheme.bodyLarge
+                        ?.copyWith(fontWeight: FontWeight.w700, height: 1.45)),
+              ),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  LinkedText([TextSpan(text: _tidy(s.definition))],
+                      current: entry.headword,
+                      selectable: true,
+                      style: theme.textTheme.bodyLarge?.copyWith(height: 1.45)),
+                  if (s.synonyms.isNotEmpty)
+                    _related(theme, 'SYNONYM', s.synonyms),
+                  if (s.antonyms.isNotEmpty)
+                    _related(theme, 'OPPOSITE', s.antonyms),
+                  for (final e in s.examples)
+                    DictBullet(
+                      child: LinkedText(
+                        [
+                          ...headwordSpans(
+                              _tidy(e), entry.headword),
+                          WidgetSpan(
+                            alignment: PlaceholderAlignment.middle,
+                            child: Padding(
+                              padding: const EdgeInsets.only(left: 4),
+                              child: SpeakButton(e, plain: true),
+                            ),
+                          ),
+                        ],
+                        current: entry.headword,
+                        style: theme.textTheme.bodyMedium?.copyWith(
+                            fontStyle: FontStyle.italic, height: 1.5),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      );
+
+  Widget _related(ThemeData theme, String label, List<String> words) => Padding(
+        padding: const EdgeInsets.only(top: 6),
+        child: LinkedText(
+          [
+            PlainSpan(
+              text: '$label${words.length > 1 ? 'S' : ''}  ',
+              style: theme.textTheme.labelSmall
+                  ?.copyWith(color: DictLook.muted, letterSpacing: 0.8),
+            ),
+            for (final (i, w) in words.indexed) ...[
+              if (i > 0) const TextSpan(text: ',  '),
+              PhraseSpan(
+                text: w,
+                style: const TextStyle(
+                    color: DictLook.link, fontWeight: FontWeight.w700),
+              ),
+              WidgetSpan(
+                alignment: PlaceholderAlignment.middle,
+                child: Padding(
+                  padding: const EdgeInsets.only(left: 4),
+                  child: WordLevelBadge(w),
+                ),
+              ),
+            ],
+          ],
+          current: entry.headword,
+          style: theme.textTheme.bodyMedium?.copyWith(height: 1.5),
+        ),
+      );
 }

@@ -5,6 +5,7 @@ import '../data/audio_packs.dart';
 import '../data/dictionary_ipa.dart';
 import '../data/pronunciation_audio.dart';
 import '../theme.dart';
+import 'dictionary_look.dart';
 
 /// UK and US pronunciation of a general-dictionary word: the IPA, and a play
 /// button where a checked recording exists. A recording is downloaded the
@@ -14,7 +15,6 @@ class GeneralPronunciation extends StatelessWidget {
   const GeneralPronunciation({
     super.key,
     required this.word,
-    this.onHero = false,
     this.partsOfSpeech = const [],
     this.buttons = true,
   });
@@ -23,7 +23,6 @@ class GeneralPronunciation extends StatelessWidget {
   final bool buttons;
 
   final String word;
-  final bool onHero;
 
   /// The entry's parts of speech, to label pronunciations that differ by
   /// part of speech (record: noun /ˈrekɔːd/, verb /rɪˈkɔːd/).
@@ -38,46 +37,69 @@ class GeneralPronunciation extends StatelessWidget {
     final canPlay = buttons && AudioPacks.instance.supported;
     return ListenableBuilder(
       listenable: Listenable.merge([audio, available, ipa]),
-      builder: (context, _) => Wrap(
-        spacing: 18,
-        runSpacing: 8,
-        crossAxisAlignment: WrapCrossAlignment.center,
-        children: [
-          for (final accent in Accent.values)
-            if (canPlay && available.hasWord(word, accent) ||
-                ipa.of(word, accent).isNotEmpty)
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  if (canPlay && available.hasWord(word, accent))
-                    _button(context, accent, audio.isPlaying(word, accent))
-                  else
-                    _accentLabel(context, accent),
-                  const SizedBox(width: 8),
-                  Flexible(
-                    child: _ipaText(context,
-                        ipa.of(word, accent, partsOfSpeech: partsOfSpeech)),
-                  ),
-                ],
-              ),
-        ],
+      builder: (context, _) => LayoutBuilder(
+        builder: (context, box) => _lines(
+            context, audio, available, ipa, canPlay, box.maxWidth),
       ),
     );
   }
 
-  Widget _accentLabel(BuildContext context, Accent accent) => Text(
+  Widget _lines(
+    BuildContext context,
+    PronunciationAudio audio,
+    AudioAvailability available,
+    DictionaryIpa ipa,
+    bool canPlay,
+    double width,
+  ) => Wrap(
+        direction: Axis.vertical,
+        spacing: 6,
+        children: [
+          for (final accent in Accent.values)
+            if (canPlay && available.hasWord(word, accent) ||
+                ipa.of(word, accent).isNotEmpty)
+              ConstrainedBox(
+                // A vertical Wrap has no width limit of its own.
+                constraints: BoxConstraints(maxWidth: width),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    if (canPlay && available.hasWord(word, accent)) ...[
+                      _button(context, accent, audio.isPlaying(word, accent)),
+                      const SizedBox(width: 6),
+                    ],
+                    if (ipa.of(word, accent).isNotEmpty) ...[
+                      Flexible(
+                        child: _ipaText(context,
+                            ipa.of(word, accent, partsOfSpeech: partsOfSpeech)),
+                      ),
+                      const SizedBox(width: 8),
+                    ],
+                    _accentLabel(accent),
+                  ],
+                ),
+              ),
+        ],
+      );
+
+  static Color _ink(Accent a) => a == Accent.uk ? DictLook.uk : DictLook.us;
+
+  Widget _accentLabel(Accent accent) => Text(
         accent == Accent.uk ? 'UK' : 'US',
-        style: Theme.of(context).textTheme.labelLarge?.copyWith(
-            color: AppColors.ink, fontWeight: FontWeight.w700),
+        style: TextStyle(
+            fontSize: 13, fontWeight: FontWeight.w700, color: _ink(accent)),
       );
 
   Widget _ipaText(BuildContext context, List<IpaVariant> variants) {
-    if (variants.isEmpty) return const SizedBox.shrink();
-    final theme = Theme.of(context);
-    final ipaStyle = theme.textTheme.titleMedium?.copyWith(
-        color: AppColors.ink, fontWeight: FontWeight.w500, height: 1.3);
-    final labelStyle = theme.textTheme.labelMedium?.copyWith(
-        color: AppColors.ink.withValues(alpha: 0.65), fontStyle: FontStyle.italic);
+    const ipaStyle = TextStyle(
+        fontFamily: DictLook.serif,
+        fontSize: 18,
+        height: 1.35,
+        color: DictLook.text);
+    final labelStyle = Theme.of(context)
+        .textTheme
+        .labelMedium
+        ?.copyWith(fontStyle: FontStyle.italic, color: DictLook.muted);
     return SelectableText.rich(TextSpan(children: [
       for (final (i, v) in variants.indexed) ...[
         if (i > 0) TextSpan(text: '  ·  ', style: labelStyle),
@@ -87,21 +109,18 @@ class GeneralPronunciation extends StatelessWidget {
     ]));
   }
 
-  Widget _button(BuildContext context, Accent accent, bool playing) {
-    final theme = Theme.of(context);
-    return OutlinedButton.icon(
-      style: OutlinedButton.styleFrom(
-        visualDensity: VisualDensity.compact,
-        backgroundColor: onHero ? Colors.white.withValues(alpha: 0.7) : null,
-        side: BorderSide(color: AppColors.ink.withValues(alpha: 0.15)),
-      ),
-      onPressed: () => _play(context, accent),
-      icon: Icon(playing ? Icons.graphic_eq_rounded : Icons.volume_up_rounded,
-          size: 18, color: AppColors.accent),
-      label: Text(accent == Accent.uk ? 'UK' : 'US',
-          style: theme.textTheme.labelLarge?.copyWith(color: AppColors.ink)),
-    );
-  }
+  Widget _button(BuildContext context, Accent accent, bool playing) => Tooltip(
+        message:
+            'Listen (${accent == Accent.uk ? 'British' : 'American'})',
+        child: InkWell(
+          onTap: () => _play(context, accent),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 2),
+            child: Icon(playing ? Icons.graphic_eq_rounded : Icons.volume_up,
+                size: 30, color: _ink(accent)),
+          ),
+        ),
+      );
 
   Future<void> _play(BuildContext context, Accent accent) async {
     final messenger = ScaffoldMessenger.of(context);

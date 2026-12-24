@@ -5,6 +5,7 @@ import '../data/audio_packs.dart';
 import 'dictionary_screen.dart';
 import '../widgets/level_badge.dart';
 import '../widgets/linked_text.dart';
+import '../widgets/dictionary_look.dart';
 import '../widgets/speak_button.dart';
 
 import '../app_scope.dart';
@@ -810,9 +811,10 @@ class WordDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final progress = AppScope.of(context).progress;
-    return Scaffold(
+    return Theme(
+      data: DictLook.theme(Theme.of(context)),
+      child: Scaffold(
       appBar: AppBar(
-        title: Text(word.word),
         actions: [
           ListenableBuilder(
             listenable: progress,
@@ -835,6 +837,7 @@ class WordDetailScreen extends StatelessWidget {
       body: PageBody(
         maxWidth: 760,
         children: [WordDetails(word: word, showDictionaries: true)],
+      ),
       ),
     );
   }
@@ -884,7 +887,7 @@ class WordDetails extends StatelessWidget {
     final scheme = theme.colorScheme;
     final bold = TextStyle(
       fontWeight: FontWeight.w800,
-      color: _compact ? scheme.onSurface : AppColors.accentInk,
+      color: scheme.onSurface,
     );
 
     Widget label(String text, IconData icon) => Padding(
@@ -917,7 +920,7 @@ class WordDetails extends StatelessWidget {
             ),
             child: child,
           )
-        : AppCard(margin: EdgeInsets.zero, color: color, child: child);
+        : child;
 
     Widget pill(Widget child, {required Color bg}) => Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
@@ -941,7 +944,7 @@ class WordDetails extends StatelessWidget {
           alignment: PlaceholderAlignment.middle,
           child: Padding(
             padding: const EdgeInsets.only(left: 4),
-            child: SpeakButton(text, size: 17),
+            child: SpeakButton(text, size: 17, plain: !_compact),
           ),
         ),
       ],
@@ -953,7 +956,9 @@ class WordDetails extends StatelessWidget {
     );
 
     // A bulleted line, like the example list of a learner's dictionary.
-    Widget bullet(Widget child) => Padding(
+    Widget bullet(Widget child) => !_compact
+        ? DictBullet(child: child)
+        : Padding(
       padding: const EdgeInsets.only(top: 6),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -974,7 +979,14 @@ class WordDetails extends StatelessWidget {
       ),
     );
 
-    Widget number(int n) => Container(
+    Widget number(int n) => !_compact
+        ? SizedBox(
+            width: 24,
+            child: Text('$n',
+                style: theme.textTheme.bodyLarge?.copyWith(
+                    fontWeight: FontWeight.w700, height: 1.5)),
+          )
+        : Container(
       width: 26,
       height: 26,
       margin: const EdgeInsets.only(right: 10, top: 1),
@@ -1029,7 +1041,7 @@ class WordDetails extends StatelessWidget {
         ),
         if (word.synonyms.isNotEmpty && !_compact)
           Padding(
-            padding: EdgeInsets.only(top: 8, left: hasSenses ? 36 : 0),
+            padding: EdgeInsets.only(top: 8, left: hasSenses ? (_compact ? 36 : 24) : 0),
             child: LinkedText(
               [
                 PlainSpan(
@@ -1044,7 +1056,7 @@ class WordDetails extends StatelessWidget {
                   PhraseSpan(
                     text: syn,
                     style: const TextStyle(
-                      color: Color(0xFF2F6FB0),
+                      color: DictLook.link,
                       fontWeight: FontWeight.w700,
                     ),
                   ),
@@ -1062,7 +1074,7 @@ class WordDetails extends StatelessWidget {
             ),
           ),
         Padding(
-          padding: EdgeInsets.only(left: hasSenses ? 36 : 0, top: 4),
+          padding: EdgeInsets.only(left: hasSenses ? (_compact ? 36 : 24) : 0, top: 4),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -1093,7 +1105,7 @@ class WordDetails extends StatelessWidget {
                         alignment: PlaceholderAlignment.middle,
                         child: Padding(
                           padding: const EdgeInsets.only(left: 4),
-                          child: SpeakButton(p.example, size: 17),
+                          child: SpeakButton(p.example, size: 17, plain: !_compact),
                         ),
                       ),
                     ],
@@ -1109,6 +1121,11 @@ class WordDetails extends StatelessWidget {
         ),
       ],
     );
+
+    // On the word's page a section has a pink bar; on a card, a small label.
+    List<Widget> section(String title, IconData icon, Widget child) => _compact
+        ? [label(title, icon), child]
+        : [DictSection(title: title, child: child)];
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -1130,10 +1147,13 @@ class WordDetails extends StatelessWidget {
           ],
         ] else
           _WordHero(word: word, stage: stage),
-        label(
-          hasSenses ? 'Meanings' : 'Meaning',
-          Icons.menu_book_rounded,
-        ),
+        if (_compact)
+          label(
+            hasSenses ? 'Meanings' : 'Meaning',
+            Icons.menu_book_rounded,
+          )
+        else
+          const SizedBox(height: 18),
         block(mainMeaning),
         if (hasSenses) ...[
           const SizedBox(height: 10),
@@ -1153,8 +1173,7 @@ class WordDetails extends StatelessWidget {
           ],
         ],
         if (word.collocations.isNotEmpty) ...[
-          label('Collocations', Icons.link_rounded),
-          Wrap(
+          ...section('Collocations', Icons.link_rounded, Wrap(
             spacing: 8,
             runSpacing: 8,
             children: [
@@ -1167,7 +1186,7 @@ class WordDetails extends StatelessWidget {
                         alignment: PlaceholderAlignment.middle,
                         child: Padding(
                           padding: const EdgeInsets.only(left: 2),
-                          child: SpeakButton(c, size: 16),
+                          child: SpeakButton(c, size: 17, plain: !_compact),
                         ),
                       ),
                       WidgetSpan(
@@ -1184,18 +1203,17 @@ class WordDetails extends StatelessWidget {
                   bg: scheme.surface,
                 ),
             ],
-          ),
+          )),
         ],
         if (word.usage != null) ...[
-          label('Which word when?', Icons.lightbulb_outline_rounded),
-          block(
+          ...section('Which word when?', Icons.lightbulb_outline_rounded, block(
             LinkedText(
               emphasisSpans(word.usage!),
               current: word.word,
               style: theme.textTheme.bodyMedium?.copyWith(height: 1.55),
             ),
             color: AppColors.lilac,
-          ),
+          )),
         ],
         if (_compact && word.synonyms.isNotEmpty) ...[
           label('Synonyms', Icons.swap_horiz_rounded),
@@ -1216,8 +1234,7 @@ class WordDetails extends StatelessWidget {
           ),
         ],
         if (!_compact && (word.forms != null || word.family.isNotEmpty)) ...[
-          label('Word forms & family', Icons.account_tree_outlined),
-          block(
+          ...section('Word forms & family', Icons.account_tree_outlined, block(
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -1276,11 +1293,10 @@ class WordDetails extends StatelessWidget {
                   ),
               ],
             ),
-          ),
+          )),
         ],
         if (showDictionaries) ...[
-          label('Look it up in your dictionaries', Icons.public_rounded),
-          DictionaryLookupButtons(word: word.word),
+          ...section('Look it up in your dictionaries', Icons.public_rounded, DictionaryLookupButtons(word: word.word)),
           const SizedBox(height: 16),
           const LevelLegend(),
           const SizedBox(height: 8),
@@ -1301,35 +1317,33 @@ class _WordHero extends StatelessWidget {
   Widget build(BuildContext context) {
     final progress = AppScope.of(context).progress;
     final theme = Theme.of(context);
-    final glass = Colors.white.withValues(alpha: 0.6);
     return ListenableBuilder(
       listenable: progress,
       builder: (context, _) {
         final status = _statusStyle(progress, word);
-        return Container(
-          width: double.infinity,
-          margin: const EdgeInsets.only(top: 6),
-          padding: const EdgeInsets.all(22),
-          decoration: BoxDecoration(
-            gradient: AppColors.heroGradient,
-            borderRadius: BorderRadius.circular(28),
-            boxShadow: softShadow(context),
-          ),
+        return Padding(
+          padding: const EdgeInsets.only(top: 14),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              DictHeadword(word.word, pos: word.pos),
+              if (word.ipaUk != null) ...[
+                const SizedBox(height: 14),
+                Pronunciation(word: word, onHero: true),
+              ],
+              const SizedBox(height: 14),
               Wrap(
                 spacing: 6,
                 runSpacing: 6,
+                crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
-                  Tag(word.pos, color: AppColors.ink, background: glass),
                   if (word.level != null) EntryLevelBadge(word),
                   if (word.register != null)
-                    Tag(word.register!, color: AppColors.ink, background: glass),
+                    Tag(word.register!, color: AppColors.ink, background: AppColors.cool),
                   Tag(
                     'Band ${stage.short}',
                     color: AppColors.ink,
-                    background: glass,
+                    background: AppColors.cool,
                   ),
                   if (progress.isStarred(word))
                     const Tag(
@@ -1339,51 +1353,20 @@ class _WordHero extends StatelessWidget {
                     ),
                 ],
               ),
-              const SizedBox(height: 14),
-              Text(
-                word.word,
-                style: theme.textTheme.displaySmall?.copyWith(
-                  color: AppColors.ink,
-                  fontWeight: FontWeight.w800,
+              const SizedBox(height: 10),
+              Row(children: [
+                Container(
+                  width: 9,
+                  height: 9,
+                  decoration: BoxDecoration(
+                      color: status.color, shape: BoxShape.circle),
                 ),
-              ),
-              if (word.ipaUk != null) ...[
-                const SizedBox(height: 6),
-                Pronunciation(word: word, onHero: true),
-              ],
-              const SizedBox(height: 12),
-              Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 12,
-                  vertical: 8,
+                const SizedBox(width: 8),
+                Flexible(
+                  child: Text(progress.statusOf(word),
+                      style: theme.textTheme.labelMedium),
                 ),
-                decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: 0.55),
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Container(
-                      width: 9,
-                      height: 9,
-                      decoration: BoxDecoration(
-                        color: status.color,
-                        shape: BoxShape.circle,
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    Flexible(
-                      child: Text(
-                        progress.statusOf(word),
-                        style: theme.textTheme.labelLarge?.copyWith(
-                          color: AppColors.ink,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
+              ]),
             ],
           ),
         );
@@ -1444,7 +1427,7 @@ class _SenseView extends StatelessWidget {
           ],
         ),
         Padding(
-          padding: const EdgeInsets.only(left: 36, top: 4),
+          padding: EdgeInsets.only(left: compact ? 36 : 24, top: 4),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -1483,9 +1466,12 @@ class Pronunciation extends StatelessWidget {
         final showUs = word.ipaUs != null &&
             (word.ipaUs != word.ipaUk || hasUs);
         return Wrap(
-          spacing: 16,
+          direction: onHero ? Axis.vertical : Axis.horizontal,
+          spacing: onHero ? 10 : 16,
           runSpacing: 6,
-          crossAxisAlignment: WrapCrossAlignment.center,
+          crossAxisAlignment: onHero
+              ? WrapCrossAlignment.start
+              : WrapCrossAlignment.center,
           children: [
             if (word.ipaUk != null || hasUk)
               _AccentLine(
@@ -1539,7 +1525,25 @@ class _AccentLine extends StatelessWidget {
     final audio = PronunciationAudio.instance;
     final playing = audio.isPlaying(word, accent);
     final label = accent == Accent.uk ? 'British' : 'American';
-    final row = Row(
+    final ink = accent == Accent.uk ? DictLook.uk : DictLook.us;
+    final row = onHero ? Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        if (canPlay)
+          Icon(playing ? Icons.graphic_eq_rounded : Icons.volume_up,
+              size: 30, color: ink),
+        const SizedBox(width: 6),
+        Text(ipa,
+            style: const TextStyle(
+                fontFamily: DictLook.serif,
+                fontSize: 18,
+                color: DictLook.text)),
+        const SizedBox(width: 8),
+        Text(flag,
+            style: TextStyle(
+                fontSize: 13, fontWeight: FontWeight.w700, color: ink)),
+      ],
+    ) : Row(
       mainAxisSize: MainAxisSize.min,
       children: [
         if (canPlay) ...[

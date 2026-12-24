@@ -87,14 +87,11 @@ class _AppShellState extends State<AppShell> {
           final body = IndexedStack(index: tab.index, children: _pages);
           if (wide) {
             return Scaffold(
-              body: DecoratedBox(
-                decoration: const BoxDecoration(gradient: AppColors.pageWash),
-                child: Row(
-                  children: [
-                    _Sidebar(selected: tab, onSelect: (t) => _tab.value = t),
-                    Expanded(child: body),
-                  ],
-                ),
+              body: Row(
+                children: [
+                  _Sidebar(selected: tab, onSelect: (t) => _tab.value = t),
+                  Expanded(child: body),
+                ],
               ),
             );
           }

@@ -1,7 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
-/// Design tokens for English with me: warm neutral surfaces, white rounded
-/// cards with soft shadows, a vivid orange accent and an ink-navy text colour.
+/// Design tokens for English with me: white pages, white rounded cards with a
+/// thin line and a soft shadow, a vivid orange accent and an ink text colour.
+/// Word pages have their own look: see DictLook.
 abstract final class AppColors {
   static const accent = Color(0xFFF26B1D);
   static const accentSoft = Color(0xFFFFE9DB);
@@ -10,7 +11,7 @@ abstract final class AppColors {
   static const inkSoft = Color(0xFF2A3147);
   static const muted = Color(0xFF6B6F7A);
   static const line = Color(0xFFE7E4DF);
-  static const background = Color(0xFFF3F1ED);
+  static const background = Colors.white;
   static const card = Colors.white;
   static const cardSunken = Color(0xFFF7F5F2);
   static const cool = Color(0xFFEDF0F5);
@@ -37,13 +38,6 @@ abstract final class AppColors {
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
     colors: [Color(0xFF5A2A14), Color(0xFF3A2433), Color(0xFF26243E)],
-  );
-
-  /// Soft peach-to-lilac wash for page backgrounds on wide screens.
-  static const pageWash = LinearGradient(
-    begin: Alignment.topCenter,
-    end: Alignment.bottomCenter,
-    colors: [Color(0xFFF3F1ED), Color(0xFFF6EEE9), Color(0xFFF7E5DA)],
   );
 }
 
