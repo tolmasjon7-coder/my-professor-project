@@ -146,6 +146,9 @@ class AudioPacks extends ChangeNotifier {
         _dir!, AudioAvailability.instance.wordEdition, _installed)) {
       _missing.removeWhere((k) => !k.startsWith('p/'));
     }
+    final list = AudioAvailability.instance;
+    await dropRedone(_dir!, list.redoneEdition,
+        {for (final a in Accent.values) a: list.redone(a)});
   }
 
   /// Clears the word recordings in [dir] when they are older than [edition];
@@ -167,6 +170,33 @@ class AudioPacks extends ChangeNotifier {
         .writeAsString(jsonEncode(installed), flush: true);
     await mark.writeAsString('$edition', flush: true);
     return true;
+  }
+
+  /// Deletes this device's copies of recordings that were replaced on the
+  /// server ([redone]: `p/<phrase id>`, `w/<word file name>`), once for each
+  /// [edition] of that list.
+  @visibleForTesting
+  static Future<int> dropRedone(
+      Directory dir, int edition, Map<Accent, Set<String>> redone) async {
+    final mark = File('${dir.path}/redone-edition.txt');
+    final have =
+        await mark.exists() ? int.tryParse(await mark.readAsString()) ?? 0 : 0;
+    if (have >= edition) return 0;
+    var n = 0;
+    for (final MapEntry(key: a, value: names) in redone.entries) {
+      for (final name in names) {
+        final id = name.substring(2);
+        final f = File(name.startsWith('p/')
+            ? '${dir.path}/$phraseDir/${a.name}/$id.mp3'
+            : '${dir.path}/${a.name}/$id.mp3');
+        if (await f.exists()) {
+          await f.delete();
+          n++;
+        }
+      }
+    }
+    await mark.writeAsString('$edition', flush: true);
+    return n;
   }
 
   /// Fetches the list of packs. Without internet, installed packs still work.

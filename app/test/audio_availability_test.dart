@@ -47,6 +47,27 @@ void main() {
     expect(word.existsSync(), isTrue);
   });
 
+  test('replaced recordings are fetched again, once', () async {
+    final dir = await Directory.systemTemp.createTemp('redone');
+    addTearDown(() => dir.delete(recursive: true));
+    final id = AudioPacks.phraseId('He read the letter absently.');
+    Future<File> put(String p) => File('${dir.path}/$p').create(recursive: true);
+    final wrong = await put('${AudioPacks.phraseDir}/uk/$id.mp3');
+    final word = await put('us/bass_drum.mp3');
+    final other = await put('us/hitch.mp3');
+    final a = AudioAvailability.instance
+      ..loadText('#version 9\n#redone 1\n#redone-uk\np/$id\n'
+          '#redone-us\nw/bass_drum\n#phrases-uk\n$id\n');
+    expect(a.hasPhrase('He read the letter absently.', Accent.uk), isTrue);
+    final redone = {for (final x in Accent.values) x: a.redone(x)};
+    expect(await AudioPacks.dropRedone(dir, a.redoneEdition, redone), 2);
+    expect(wrong.existsSync() || word.existsSync(), isFalse);
+    expect(other.existsSync(), isTrue);
+    await put('${AudioPacks.phraseDir}/uk/$id.mp3');
+    expect(await AudioPacks.dropRedone(dir, a.redoneEdition, redone), 0);
+    expect(wrong.existsSync(), isTrue);
+  });
+
   test('the bundled list covers the recordings', () {
     final text = utf8.decode(const GZipDecoder()
         .decodeBytes(File('assets/audio/available.txt.gz').readAsBytesSync()));

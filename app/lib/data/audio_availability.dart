@@ -19,7 +19,10 @@ import 'pronunciation_audio.dart';
 /// Format: "#version N", then sections "#words-uk", "#phrases-uk" and, for
 /// recordings kept in release shards, `#sentences-<batch>-uk`. "#edition N"
 /// goes up when all single words were recorded again: copies of the earlier
-/// recordings on the device are then dropped (see [AudioPacks]).
+/// recordings on the device are then dropped (see [AudioPacks]). "#redone N"
+/// with "#redone-uk" and "#redone-us" (`p/<phrase id>`, `w/<word file name>`)
+/// does the same for single recordings that were replaced because they were
+/// wrong.
 class AudioAvailability extends ChangeNotifier {
   AudioAvailability._();
 
@@ -60,6 +63,13 @@ class AudioAvailability extends ChangeNotifier {
   /// Edition of the single-word recordings on the server.
   int get wordEdition =>
       int.tryParse(_sets['edition']?.firstOrNull ?? '') ?? 1;
+
+  /// Goes up with every group of replaced recordings; see [redone].
+  int get redoneEdition =>
+      int.tryParse(_sets['redone']?.firstOrNull ?? '') ?? 0;
+
+  /// Replaced recordings: `p/<phrase id>` and `w/<word file name>`.
+  Set<String> redone(Accent a) => _sets['redone-${a.name}'] ?? const {};
 
   static Future<File> _file() async => File(
       '${(await getApplicationSupportDirectory()).path}/pronunciation/available.txt.gz');
@@ -123,6 +133,8 @@ class AudioAvailability extends ChangeNotifier {
         sets['version'] = {line.substring(9).trim()};
       } else if (line.startsWith('#edition ')) {
         sets['edition'] = {line.substring(9).trim()};
+      } else if (line.startsWith('#redone ')) {
+        sets['redone'] = {line.substring(8).trim()};
       } else if (line.startsWith('#')) {
         current = sets.putIfAbsent(line.substring(1), () => <String>{});
       } else if (line.isNotEmpty) {

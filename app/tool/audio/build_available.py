@@ -19,7 +19,20 @@ out = [f'#version {version}', '#edition ' + (open(ef).read().strip() if os.path.
 # Readings replaced by a later batch, or dropped because they were wrong.
 sf = f'{src}/recording/superseded.txt'
 gone = set(open(sf).read().split()) if os.path.exists(sf) else set()
+# Recordings replaced on the server because a word was read wrongly: devices
+# drop their copies (recording/redone.txt: "uk p/<id>" or "us w/<file name>";
+# the number in its first line goes up with every new group). Batches a to c no
+# longer count for those sentences.
+redone = {'uk': [], 'us': []}
+rf = f'{src}/recording/redone.txt'
+if os.path.exists(rf):
+    lines = open(rf).read().split('\n')
+    out.append('#redone ' + lines[0].strip())
+    for l in filter(None, lines[1:]):
+        redone[l[:2]].append(l[3:])
 for acc in ('uk', 'us'):
+    out += [f'#redone-{acc}', *redone[acc]]
+    again = {x[2:] for x in redone[acc] if x.startswith('p/')}
     out.append(f'#words-{acc}')
     out += sorted(os.path.basename(p)[:-4] for p in glob.glob(f'{src}/{acc}/*/*.mp3'))
     out.append(f'#phrases-{acc}')
@@ -28,6 +41,8 @@ for acc in ('uk', 'us'):
         batch = re.fullmatch(r'ex_(.+)_' + acc, os.path.basename(f)[:-7]).group(1)
         out.append(f'#sentences-{batch}-{acc}')
         ids = gzip.open(f, 'rt').read().split()
+        if batch in 'abc':
+            ids = [i for i in ids if i not in again]
         out += ids if batch not in ('a', 'b') else [i for i in ids if i not in gone]
 with gzip.open('assets/audio/available.txt.gz', 'wb', 9) as f:
     f.write(('\n'.join(out) + '\n').encode())
