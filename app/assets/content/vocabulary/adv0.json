@@ -162,8 +162,7 @@
           ],
           "example": "As the oceans absorb more carbon dioxide, seawater is becoming slightly more acidic.",
           "synonyms": [
-            "acid",
-            "sour"
+            "acid"
           ],
           "ipa": {
             "uk": "/əˈsɪdɪk/",
@@ -224,7 +223,7 @@
           "example": "Twin studies help scientists separate the effects of heredity from those of upbringing.",
           "synonyms": [
             "inheritance",
-            "genetics"
+            "genetic transmission"
           ],
           "ipa": {
             "uk": "/həˈredəti/",
@@ -376,7 +375,7 @@
           "word": "ferment",
           "pos": "verb",
           "stage": 2,
-          "definition": "(of food or drink) to change chemically through the action of yeast or bacteria, often producing alcohol or acid",
+          "definition": "to change chemically, or make food or drink change, through the action of yeast or bacteria, often producing alcohol or acid",
           "uz": "achimoq, bijg'imoq; achitmoq",
           "collocations": [
             "ferment sugar",
@@ -1141,6 +1140,13 @@
               "definition": "the area of land or floor space that a building or machine covers",
               "examples": [
                 "The new factory has a footprint of about ten hectares."
+              ]
+            },
+            {
+              "label": "computing",
+              "definition": "the information about a person that stays on the internet as a result of what they do online (usually 'digital footprint')",
+              "examples": [
+                "Employers sometimes examine an applicant's digital footprint before offering an interview."
               ]
             }
           ],
@@ -2658,7 +2664,15 @@
             "People with paranoid schizophrenia may believe that they are being followed or watched.",
             "The regime's paranoid leadership saw spies everywhere."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "medical",
+              "definition": "having or connected with a mental illness that makes a person falsely believe that others want to harm them",
+              "examples": [
+                "The patient had suffered from paranoid delusions for several years before he received treatment."
+              ]
+            }
+          ],
           "usage": "In medicine, paranoid refers to a mental illness involving false beliefs of being persecuted; in everyday English it is often used loosely for 'too worried or suspicious'. Suspicious is the neutral word and the feeling may be fully justified.",
           "family": [
             {
@@ -2683,7 +2697,7 @@
           "example": "Low turnout in the local elections was blamed on voter apathy.",
           "synonyms": [
             "indifference",
-            "lethargy"
+            "unconcern"
           ],
           "ipa": {
             "uk": "/ˈæpəθi/",
@@ -3044,7 +3058,14 @@
             "Emotional outbursts in toddlers are a normal part of development.",
             "Teachers are trained to respond calmly to outbursts in the classroom."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "a sudden short period of violent or intense activity",
+              "examples": [
+                "The largely peaceful protest was interrupted by isolated outbursts of violence."
+              ]
+            }
+          ],
           "usage": "An outburst is short and sudden, usually of anger or strong feeling; outbreak is used for wars and diseases ('an outbreak of cholera'). Do not say 'an outburst of disease'.",
           "family": [
             {
@@ -3188,7 +3209,7 @@
           "word": "flair",
           "pos": "noun",
           "stage": 3,
-          "definition": "a natural ability to do something well, or an attractive and original style",
+          "definition": "a natural ability to do something well",
           "uz": "tug'ma qobiliyat, iste'dod; o'ziga xos uslub",
           "collocations": [
             "a flair for",
@@ -3216,7 +3237,14 @@
             "The architect's designs combine practicality with creative flair.",
             "The team played with flair and imagination."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "an original and attractive way of doing things that shows imagination",
+              "examples": [
+                "The interior was designed with flair, combining old brickwork with brightly coloured glass."
+              ]
+            }
+          ],
           "usage": "Flair is used in the singular ('a flair for', not 'flairs'). Talent and aptitude stress ability; flair also suggests style and originality. Do not confuse it with flare, a sudden flame or light.",
           "family": [],
           "levelSource": "estimate"
@@ -3722,8 +3750,7 @@
           ],
           "example": "The playwright based the drama on interviews with workers at the closed factory.",
           "synonyms": [
-            "dramatist",
-            "scriptwriter"
+            "dramatist"
           ],
           "ipa": {
             "uk": "/ˈpleɪraɪt/",
@@ -3894,6 +3921,18 @@
               "examples": [
                 "You should receive an acknowledgement of your application within five days."
               ]
+            },
+            {
+              "definition": "a public expression of thanks or praise for what somebody has done",
+              "examples": [
+                "The prize was a fitting acknowledgement of her forty years of work with refugees."
+              ]
+            },
+            {
+              "definition": "a movement, sign or word that shows you have noticed or heard somebody",
+              "examples": [
+                "He raised a hand in acknowledgement as the audience began to applaud."
+              ]
             }
           ],
           "usage": "Acknowledgement (spelled acknowledgment in American English) often suggests admitting something, sometimes reluctantly; recognition is more positive. In books, the acknowledgements section thanks the people who helped.",
@@ -3909,7 +3948,7 @@
           "word": "panorama",
           "pos": "noun",
           "stage": 2,
-          "definition": "a wide view of a large area of land, or a broad description of a whole subject",
+          "definition": "a wide view of a large area of land",
           "uz": "panorama, keng manzara",
           "collocations": [
             "a panorama of",
@@ -3937,7 +3976,14 @@
             "The painting presents a sweeping panorama of the battle.",
             "The observation deck provides a 360-degree panorama of the city."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "a broad description or picture of a whole subject, period or society",
+              "examples": [
+                "The novel offers a vivid panorama of city life in the 1920s."
+              ]
+            }
+          ],
           "usage": "Panorama suggests a wide, complete view; vista is a long, often beautiful view seen along or through something. The adjective panoramic is common in travel writing ('panoramic views').",
           "family": [
             {
@@ -4126,7 +4172,15 @@
             "Mountain goats are remarkably agile on steep, rocky slopes.",
             "Agile software development breaks a project into short cycles of work and testing."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "business",
+              "definition": "(of a way of managing projects) dividing work into short stages, with regular checks and changes to the plan",
+              "examples": [
+                "The software team adopted agile methods so that it could respond to customer feedback every fortnight."
+              ]
+            }
+          ],
           "usage": "Agile can describe physical movement, quick thinking or flexible organizations. Nimble is close but more often physical. In business and IT, 'agile' is also a technical term for flexible project management.",
           "family": [
             {
@@ -4695,6 +4749,21 @@
                 "Water cascaded down the hillside after the storm."
               ],
               "pos": "verb"
+            },
+            {
+              "pos": "verb",
+              "definition": "(of a problem or effect) to spread from one part of a system to the next, each stage causing another",
+              "examples": [
+                "A fault at one power station cascaded through the network and left millions without electricity."
+              ]
+            },
+            {
+              "pos": "verb",
+              "label": "business",
+              "definition": "to pass information or skills down through the levels of an organization",
+              "examples": [
+                "Senior managers are expected to cascade the new safety guidelines to their teams."
+              ]
             }
           ],
           "usage": "In academic writing cascade usually means a chain of effects, each causing the next; chain reaction is a close everyday equivalent. Literally it describes water falling in steps, and as a verb it can also mean passing information down through levels of an organization.",
@@ -4740,7 +4809,7 @@
           ],
           "senses": [
             {
-              "definition": "to become gradually smaller in amount or strength (often 'taper off')",
+              "definition": "to become gradually smaller in amount or strength, or to reduce something in this way (often 'taper off')",
               "examples": [
                 "Demand for the product tapered off after the initial excitement.",
                 "Doctors usually taper the dose gradually rather than stopping a drug suddenly."
@@ -4854,6 +4923,14 @@
                 "Seabirds can tangle themselves in plastic rings and drown."
               ],
               "pos": "verb"
+            },
+            {
+              "pos": "verb",
+              "label": "informal",
+              "definition": "(tangle with) to become involved in an argument or fight with somebody",
+              "examples": [
+                "Few local politicians were brave enough to tangle with the powerful mining company."
+              ]
             }
           ],
           "usage": "As a noun, tangle is usually followed by of ('a tangle of wires'); the adjective tangled is very common and also figurative ('a tangled history'). A knot is a single twisted point; a tangle is a whole confused mass.",
@@ -5211,7 +5288,15 @@
             "The fort was assailed from every side but never fell.",
             "Travellers were assailed by the noise and smells of the crowded market."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "formal",
+              "definition": "(of doubts, fears, smells, etc.) to affect or trouble somebody suddenly and strongly (usually passive)",
+              "examples": [
+                "On the night before the trial, the witness was assailed by doubts about what she had seen."
+              ]
+            }
+          ],
           "usage": "Assail is formal and literary, often used in the passive: assailed by critics, doubts or fears. In everyday English, attack or criticize is more natural. The noun assailant means a person who attacks someone physically.",
           "family": [
             {
@@ -5354,7 +5439,16 @@
             "Residents who heeded the evacuation order escaped the floods unharmed.",
             "The report urges policymakers to heed the lessons of the last financial crisis."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "pos": "noun",
+              "label": "formal",
+              "definition": "careful attention to advice or a warning (in 'pay heed to' and 'take heed of')",
+              "examples": [
+                "The committee paid little heed to the concerns raised by local residents."
+              ]
+            }
+          ],
           "usage": "Heed is formal and is used mainly with warnings, advice, calls and lessons; in everyday English, say listen to or follow. 'Take heed of' and 'pay heed to' are fixed noun phrases. The adjective heedless means not paying attention.",
           "family": [
             {

@@ -117,7 +117,15 @@
             "In the body, this molecule acts as a precursor to several important hormones.",
             "Some historians regard the medieval guilds as precursors of modern trade unions."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "chemistry",
+              "definition": "a substance from which another substance is formed in a chemical reaction",
+              "examples": [
+                "The body uses this amino acid as a precursor of serotonin."
+              ]
+            }
+          ],
           "usage": "Precursor is formal and is used for things, events or substances that come before and lead to something else; forerunner is very similar. Predecessor usually refers to a person who held a job before someone else, or an earlier model of a product.",
           "family": [],
           "levelSource": "estimate"
@@ -345,6 +353,12 @@
                 "The report distils the findings of more than two hundred studies.",
                 "She distilled her argument into three key points."
               ]
+            },
+            {
+              "definition": "to make a strong alcoholic drink, such as whisky, by heating a liquid and cooling the gas it gives off",
+              "examples": [
+                "The family has distilled whisky on the island for more than two centuries."
+              ]
             }
           ],
           "usage": "Distil is the British spelling (US distill). In science it means to purify a liquid by evaporation and condensation; figuratively, it means to summarize the most important points ('distil the findings'). Refine is used for oil, sugar and metals.",
@@ -488,7 +502,14 @@
             "Severe diarrhoea can dehydrate a patient within hours.",
             "Alcohol dehydrates the body, which partly explains the symptoms of a hangover."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "to remove the water from food so that it lasts longer or weighs less",
+              "examples": [
+                "The factory dehydrates vegetables for use in instant soups."
+              ]
+            }
+          ],
           "usage": "Dehydrate is most often used in the passive form 'be/become dehydrated' about people. Desiccate is a technical word for removing all moisture, and 'dry out' is the informal choice. The noun is dehydration.",
           "family": [
             {
@@ -975,7 +996,7 @@
           "example": "Scientists estimate that thousands of species become extinct every year as habitats are destroyed.",
           "synonyms": [
             "vanished",
-            "died out"
+            "wiped out"
           ],
           "ipa": {
             "uk": "/ɪkˈstɪŋkt/",
@@ -1001,6 +1022,12 @@
               "definition": "(of a volcano) no longer active",
               "examples": [
                 "Edinburgh Castle stands on the remains of an extinct volcano."
+              ]
+            },
+            {
+              "definition": "(of a language, job, custom, etc.) no longer used or practised",
+              "examples": [
+                "Linguists are recording the last speakers before the language becomes extinct."
               ]
             }
           ],
@@ -1155,6 +1182,19 @@
               "pos": "noun",
               "examples": [
                 "Deer feed on the young sprouts of trees."
+              ]
+            },
+            {
+              "definition": "to appear or develop suddenly, often in large numbers",
+              "examples": [
+                "Cafés and small galleries have sprouted all over the old docks."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a small round green vegetable like a tiny cabbage (short for 'Brussels sprout')",
+              "examples": [
+                "Roast turkey is often served with potatoes, carrots and sprouts."
               ]
             }
           ],
@@ -1570,7 +1610,7 @@
           ],
           "senses": [
             {
-              "definition": "in the US, one of the districts into which a city is divided for policing",
+              "definition": "one of the districts into which a city is divided for policing, or the police station in it",
               "label": "US",
               "examples": [
                 "Crime fell sharply in the city's busiest precinct after more officers were assigned there."
@@ -1581,6 +1621,13 @@
               "label": "US",
               "examples": [
                 "Turnout in some rural precincts was below thirty per cent."
+              ]
+            },
+            {
+              "label": "formal",
+              "definition": "(usually plural) the area around an important building or group of buildings, often inside a wall",
+              "examples": [
+                "Visitors may walk freely within the precincts of the cathedral."
               ]
             }
           ],
@@ -1870,7 +1917,15 @@
             "Stealth aircraft are designed to be difficult to detect by radar.",
             "Leopards rely on stealth rather than speed when hunting."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "pos": "adjective",
+              "definition": "(of an aircraft, ship, etc.) designed so that it is difficult for radar to detect",
+              "examples": [
+                "The air force has ordered twelve new stealth bombers."
+              ]
+            }
+          ],
           "usage": "Stealth stresses acting or moving without being noticed and can be neutral or negative; secrecy is about keeping information hidden. 'By stealth' is the most common phrase in news writing.",
           "family": [
             {
@@ -2393,7 +2448,22 @@
             "Several banks underwrote the company's share issue.",
             "Public money underwrites much of the country's scientific research."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "insurance",
+              "definition": "to accept responsibility for an insurance policy, agreeing to pay if there is loss or damage",
+              "examples": [
+                "Few companies were willing to underwrite policies for homes on the flood plain."
+              ]
+            },
+            {
+              "label": "finance",
+              "definition": "to agree to buy any new shares that the public does not buy",
+              "examples": [
+                "Two large banks underwrote the company's share issue."
+              ]
+            }
+          ],
           "usage": "Underwrite is a formal business and insurance term meaning to promise to pay if needed; guarantee is more general. In insurance, the underwriter decides whether to accept a risk and at what price.",
           "family": [
             {
@@ -2513,8 +2583,8 @@
           ],
           "example": "Striking nurses formed a picket outside the hospital gates.",
           "synonyms": [
-            "striker",
-            "demonstrator"
+            "picketer",
+            "protester"
           ],
           "ipa": {
             "uk": "/ˈpɪkɪt/",
@@ -2721,7 +2791,15 @@
             "A wave of layoffs in the technology sector worried economists.",
             "Temporary layoffs are common in industries that depend on the seasons."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "British",
+              "definition": "a period when somebody, especially a sports player, cannot work or play because of injury or illness",
+              "examples": [
+                "The striker returned to the team after a three-month layoff with a knee injury."
+              ]
+            }
+          ],
           "usage": "Layoff (also lay-off) is especially common in American English and in news reports; British English often uses redundancy. 'Job cuts' is the usual headline phrase. The phrasal verb is 'lay somebody off'.",
           "family": [
             {
@@ -3173,6 +3251,12 @@
               "examples": [
                 "The company was besieged with complaints after the price rise."
               ]
+            },
+            {
+              "definition": "to crowd closely around somebody or something in large numbers",
+              "examples": [
+                "Reporters besieged the minister as she left the building."
+              ]
             }
           ],
           "usage": "Besiege is used for armies surrounding a city ('lay siege to' is a common alternative). Figuratively, 'be besieged by/with' means to receive an overwhelming number of people, questions or complaints.",
@@ -3222,6 +3306,12 @@
               "label": "medical",
               "examples": [
                 "Infections of the labyrinth can cause severe dizziness."
+              ]
+            },
+            {
+              "definition": "something that is extremely complicated and difficult to understand or deal with",
+              "examples": [
+                "Small firms struggle to find their way through the labyrinth of tax rules."
               ]
             }
           ],
@@ -3555,7 +3645,15 @@
             "Few dieters can resist cravings indefinitely; most eventually succumb.",
             "The patient succumbed to his injuries two days after the accident."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "formal",
+              "definition": "to die from an illness or injury",
+              "examples": [
+                "Two of the firefighters later succumbed to their injuries in hospital."
+              ]
+            }
+          ],
           "usage": "Succumb is formal and is almost always followed by 'to'. Use it for giving in to pressure, temptation or illness; in news reports 'succumb to injuries' is a polite way of saying 'die'. 'Give in' is the everyday phrasal verb.",
           "family": [],
           "levelSource": "Octanove"
@@ -4152,6 +4250,12 @@
               "examples": [
                 "The team won an emphatic victory by five goals."
               ]
+            },
+            {
+              "definition": "(of a person) saying something very firmly and leaving no doubt about it",
+              "examples": [
+                "The head teacher was emphatic that the school would not close."
+              ]
             }
           ],
           "usage": "Emphatic describes statements or opinions expressed very strongly and clearly; categorical stresses that there is no doubt or exception. In sport and elections, an emphatic win is a very clear one. The verb is emphasize.",
@@ -4371,6 +4475,24 @@
               "examples": [
                 "The charity offers shelter to teenage runaways."
               ]
+            },
+            {
+              "definition": "(of a vehicle or an animal) no longer under the control of its driver or rider",
+              "examples": [
+                "A runaway lorry rolled down the hill and crashed into a wall."
+              ]
+            },
+            {
+              "definition": "(of a success or victory) achieved very easily or much greater than expected",
+              "examples": [
+                "Her first novel was a runaway success and was translated into thirty languages."
+              ]
+            },
+            {
+              "definition": "(of a person) having secretly left home or escaped from a place",
+              "examples": [
+                "The film tells the story of a runaway teenager in London."
+              ]
             }
           ],
           "usage": "Runaway is used only before a noun. It describes something out of control or extremely fast ('runaway inflation'), or, in 'a runaway success', something far more successful than expected. Rampant is more negative and is used for crime, disease, etc.",
@@ -4465,6 +4587,12 @@
               "pos": "verb",
               "examples": [
                 "The press lavished attention on the young scientist."
+              ]
+            },
+            {
+              "definition": "giving or spending very generously",
+              "examples": [
+                "Reviewers were lavish in their praise of the young pianist."
               ]
             }
           ],
@@ -4813,7 +4941,7 @@
           "word": "modernize",
           "pos": "verb",
           "stage": 2,
-          "definition": "to make something more up to date by using new methods, equipment or ideas",
+          "definition": "to make something more up to date, or to become more up to date, by using new methods, equipment or ideas",
           "uz": "zamonaviylashtirmoq, modernizatsiya qilmoq",
           "collocations": [
             "modernize the economy",
@@ -4947,10 +5075,18 @@
           ],
           "senses": [
             {
-              "definition": "a large basket with a lid, used for carrying food",
+              "definition": "a large basket with a lid for carrying food, or, in British English, a box of food sent as a present",
               "pos": "noun",
               "examples": [
                 "They packed a picnic hamper with sandwiches and fruit."
+              ]
+            },
+            {
+              "pos": "noun",
+              "label": "American",
+              "definition": "a large container in which dirty clothes are kept until they are washed",
+              "examples": [
+                "He dropped his muddy socks into the laundry hamper."
               ]
             }
           ],
@@ -5004,6 +5140,12 @@
               "pos": "noun",
               "examples": [
                 "Smoke poured from the ship's funnels."
+              ]
+            },
+            {
+              "definition": "to move, or to make something move, through a narrow space",
+              "examples": [
+                "Cold wind funnelled between the tall buildings and into the square."
               ]
             }
           ],
@@ -5099,7 +5241,14 @@
             "As support for the government collapsed, the coalition quickly disintegrated.",
             "Plastic bags can take centuries to disintegrate in landfill sites."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "to become much weaker or less united and gradually fail",
+              "examples": [
+                "The coalition disintegrated within months of winning the election."
+              ]
+            }
+          ],
           "usage": "Disintegrate is used both for physical objects and for organizations, societies or relationships that break apart. Crumble is used for dry, solid things breaking into small bits; 'break up' is the everyday phrasal verb.",
           "family": [
             {
@@ -5237,6 +5386,13 @@
               "examples": [
                 "The tanks formed the spearhead of the attack."
               ]
+            },
+            {
+              "pos": "noun",
+              "definition": "the sharp, pointed end of a spear",
+              "examples": [
+                "Archaeologists found a bronze spearhead near the river."
+              ]
             }
           ],
           "usage": "Spearhead is common in journalism for leading a campaign or project from the front; it suggests energy and initiative. Lead is more neutral, and head often means being formally in charge of an organization.",
@@ -5280,7 +5436,14 @@
             "Storms that veer north can bring heavy rain to the coast.",
             "The debate veered away from economics towards questions of national identity."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "(of a discussion, opinion or mood) to change suddenly to something very different",
+              "examples": [
+                "The conversation veered from local politics to the price of fish."
+              ]
+            }
+          ],
           "usage": "Veer means to change direction suddenly and is used for vehicles, storms and winds, and figuratively for opinions or discussions ('veer towards', 'veer between'). Swerve suggests a sudden turn to avoid hitting something.",
           "family": [],
           "levelSource": "estimate"
@@ -5481,6 +5644,13 @@
               "examples": [
                 "They hitched across Europe one summer."
               ]
+            },
+            {
+              "pos": "verb",
+              "definition": "to pull up a piece of clothing with a quick movement",
+              "examples": [
+                "She hitched up her long skirt and ran across the wet grass."
+              ]
             }
           ],
           "usage": "A hitch is a small, temporary problem; 'without a hitch' means that everything went smoothly. Snag is similar and slightly informal; a setback is more serious and delays progress.",
@@ -5579,7 +5749,14 @@
             "The building exemplifies the Art Deco style of the 1930s.",
             "The author uses three case studies to exemplify her argument."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "to give an example in order to make something clearer",
+              "examples": [
+                "The lecturer exemplified each grammar rule with sentences from real newspapers."
+              ]
+            }
+          ],
           "usage": "Exemplify is formal and has two uses: to be a typical example ('this building exemplifies Art Deco') and to give examples of something ('exemplify an argument'). Illustrate is very similar; typify only means 'be typical of'.",
           "family": [
             {

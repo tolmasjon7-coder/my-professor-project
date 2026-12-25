@@ -315,9 +315,7 @@
             "a competitive spirit"
           ],
           "example": "Competitive sport can teach children how to cope with both success and failure.",
-          "synonyms": [
-            "cut-throat"
-          ],
+          "synonyms": [],
           "ipa": {
             "uk": "/kəmˈpetətɪv/",
             "us": "/kəmˈpetətɪv/"
@@ -2096,6 +2094,19 @@
               "examples": [
                 "The product launch attracted journalists from around the world."
               ]
+            },
+            {
+              "definition": "to put a ship or boat into the water, especially for the first time",
+              "examples": [
+                "Thousands of people watched as the new ferry was launched from the shipyard."
+              ]
+            },
+            {
+              "label": "computing",
+              "definition": "to start a computer program or app",
+              "examples": [
+                "The app asks for permission to use your location when you launch it for the first time."
+              ]
             }
           ],
           "usage": "In IELTS essays launch is most often used for campaigns, schemes and products (launch an initiative), which is more formal than start. With rockets, the noun launch also works before other nouns (launch site, launch costs).",
@@ -2172,7 +2183,7 @@
           "word": "colonise",
           "pos": "verb",
           "stage": 1,
-          "definition": "to send people to live permanently in a new place, especially one with no people, and to take control of it",
+          "definition": "to send people to live permanently in a new place, especially one where nobody lives yet",
           "uz": "o'zlashtirib joylashmoq, mustamlakaga aylantirmoq",
           "collocations": [
             "colonise Mars",
@@ -2209,6 +2220,12 @@
               "definition": "(of plants or animals) to start living and growing in a new area",
               "examples": [
                 "After the volcanic eruption, mosses and lichens were the first organisms to colonise the bare rock."
+              ]
+            },
+            {
+              "definition": "to take political control of another country or region, often sending people from your own country to live there",
+              "examples": [
+                "European powers colonised most of Africa in the late nineteenth century."
               ]
             }
           ],
@@ -2828,7 +2845,7 @@
           "word": "opportunity cost",
           "pos": "noun phrase",
           "stage": 3,
-          "definition": "the value of the other things you lose when you choose to spend money or time on one thing",
+          "definition": "the value of the best alternative that you give up when you choose to spend money or time on one thing",
           "uz": "boy berilgan imkoniyat narxi (muqobil xarajat)",
           "collocations": [
             "the opportunity cost of",
@@ -6145,7 +6162,13 @@
             {
               "definition": "to give something such as land, power or a right to someone else, often unwillingly",
               "examples": [
-                "The company finally conceded a pay rise after a month of strikes.",
+                "The company finally conceded a pay rise after a month of strikes."
+              ]
+            },
+            {
+              "label": "sport",
+              "definition": "to allow the other team or player to score a goal or point",
+              "examples": [
                 "The team conceded two goals in the first half."
               ]
             }

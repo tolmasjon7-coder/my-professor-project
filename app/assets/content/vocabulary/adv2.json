@@ -159,6 +159,13 @@
               "examples": [
                 "A beam of white light passing through a prism separates into a band of colours."
               ]
+            },
+            {
+              "label": "mathematics",
+              "definition": "a solid shape with two identical, parallel ends and flat sides",
+              "examples": [
+                "Students were asked to calculate the volume of a triangular prism."
+              ]
             }
           ],
           "usage": "In academic writing, prism is mostly used in the fixed phrase 'through the prism of', meaning from a particular viewpoint; 'lens' is used in the same way. Say 'through the prism of', not 'in the prism of'.",
@@ -209,9 +216,10 @@
           ],
           "senses": [
             {
-              "definition": "to produce a substance artificially by combining simpler chemical substances",
+              "definition": "to produce a substance by combining simpler substances, either artificially or inside a living thing",
               "examples": [
-                "Chemists first synthesized aspirin in the late nineteenth century."
+                "Chemists first synthesized aspirin in the late nineteenth century.",
+                "The human body can synthesize vitamin D when the skin is exposed to sunlight."
               ]
             },
             {
@@ -304,8 +312,7 @@
           ],
           "example": "Climate systems are nonlinear, so warming may trigger sudden rather than gradual changes.",
           "synonyms": [
-            "irregular",
-            "disproportionate"
+            "non-proportional"
           ],
           "ipa": {
             "uk": "/ˌnɒnˈlɪniə(r)/",
@@ -1402,6 +1409,13 @@
               "examples": [
                 "The data were culled from hospital records in five countries."
               ]
+            },
+            {
+              "pos": "noun",
+              "definition": "the planned killing of some of the animals in a group in order to reduce their numbers or stop disease",
+              "examples": [
+                "Farmers welcomed the badger cull, but animal charities strongly opposed it."
+              ]
             }
           ],
           "usage": "Cull is used for planned, official killing of animals to control numbers or disease; it is more neutral and technical than 'slaughter'. It is also a noun (a badger cull). The meaning 'to select from sources' is common in academic writing.",
@@ -2045,6 +2059,12 @@
               "definition": "knowing very little about a particular subject",
               "examples": [
                 "Many voters are economically illiterate and cannot judge the candidates' claims."
+              ]
+            },
+            {
+              "definition": "(of a piece of writing) full of mistakes in spelling and grammar",
+              "examples": [
+                "The company received an almost illiterate letter of complaint."
               ]
             }
           ],
@@ -2913,6 +2933,12 @@
                 "They were aroused from sleep by the sound of the alarm."
               ],
               "label": "formal"
+            },
+            {
+              "definition": "to make someone feel sexually excited",
+              "examples": [
+                "The study examined which kinds of images aroused the volunteers."
+              ]
             }
           ],
           "usage": "Arouse is usually followed by a noun for a feeling or reaction (interest, suspicion, anger). It is more formal than 'cause' or 'stir up'; do not confuse it with 'arise', which has no object and means to happen or appear.",
@@ -3638,6 +3664,12 @@
                 "She manoeuvred herself into a position of power within the company."
               ],
               "pos": "verb"
+            },
+            {
+              "definition": "(plural) large training exercises in which soldiers, ships or aircraft practise fighting",
+              "examples": [
+                "The army is holding manoeuvres near the northern border this week."
+              ]
             }
           ],
           "usage": "Manoeuvre is the British spelling; American English uses maneuver. 'Room for manoeuvre' means freedom to change plans, and 'military manoeuvres' are large training exercises.",
@@ -3915,6 +3947,12 @@
                 "Gothic writers made frequent use of the grotesque."
               ],
               "pos": "noun"
+            },
+            {
+              "definition": "so wrong, unfair or unreasonable that it is shocking",
+              "examples": [
+                "It is a grotesque injustice that the victims have never been paid."
+              ]
             }
           ],
           "usage": "Grotesque combines ugliness with strangeness or exaggeration, so it is more specific than 'ugly'. It is also used to criticize something as shockingly unreasonable (grotesque inequality).",
@@ -4230,7 +4268,14 @@
             "The new software is incompatible with older computers.",
             "A blood transfusion can be fatal if the donor's blood type is incompatible with the patient's."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "(of machines, software, blood types, etc.) not able to be used or combined together",
+              "examples": [
+                "The new software is incompatible with older versions of the operating system."
+              ]
+            }
+          ],
           "usage": "Incompatible is usually followed by 'with' and can describe ideas, people, machines or blood types. 'Inconsistent' is used for facts or statements that do not agree, while incompatible suggests they cannot work together at all.",
           "family": [
             {
@@ -4447,7 +4492,14 @@
             "The handover of power was surprisingly seamless.",
             "Good design creates a seamless experience across phones and computers."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "made without a line of stitches or a join where two pieces meet",
+              "examples": [
+                "Runners often prefer seamless socks because they do not rub the skin."
+              ]
+            }
+          ],
           "usage": "Seamless is common in technology and business writing to describe smooth processes or transitions; 'smooth' is more general. Literally, it describes clothing made without seams.",
           "family": [
             {
@@ -5281,6 +5333,20 @@
                 "Medieval armies used catapults to hurl rocks over castle walls."
               ],
               "pos": "noun"
+            },
+            {
+              "definition": "to throw someone or something suddenly and with great force through the air",
+              "examples": [
+                "The force of the crash catapulted the cyclist over the bonnet of the car."
+              ]
+            },
+            {
+              "pos": "noun",
+              "label": "British",
+              "definition": "a Y-shaped stick with a rubber band fixed to it, used by children for shooting small stones",
+              "examples": [
+                "The boys were using a catapult to fire stones at empty cans."
+              ]
             }
           ],
           "usage": "Catapult (verb) describes a sudden, dramatic rise, so it is stronger than 'propel' or 'launch'. It is often used in the passive (be catapulted into the spotlight).",
@@ -5748,7 +5814,14 @@
             "The army made a hasty retreat when reinforcements failed to arrive.",
             "A hasty generalization is a conclusion based on too few examples."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "(of a person) acting or deciding too quickly, without enough thought",
+              "examples": [
+                "Let's not be too hasty; we should read the contract again before we sign it."
+              ]
+            }
+          ],
           "usage": "Hasty is usually negative, suggesting a lack of thought, while 'quick' and 'rapid' are neutral. Use it with decisions, judgements and conclusions; 'rash' is stronger and suggests recklessness.",
           "family": [
             {

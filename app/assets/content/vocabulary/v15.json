@@ -68,6 +68,12 @@
                 "The steady climb in fuel prices worried many drivers.",
                 "It was a long climb to the top of the hill."
               ]
+            },
+            {
+              "definition": "to move to a higher position in a list, a career or society",
+              "examples": [
+                "The university has climbed from twentieth to eighth place in the national rankings."
+              ]
             }
           ],
           "usage": "Climb suggests a steady, gradual rise; for a very fast rise use soar or rocket. In this sense it has no object (prices climbed to £5, not they climbed prices), and you do not need 'up': write climbed to 40%, not climbed up to 40%.",
@@ -134,9 +140,10 @@
               ]
             },
             {
-              "definition": "to let something fall, often by accident",
+              "definition": "to fall, or to let something fall, often by accident",
               "examples": [
-                "She dropped her phone and the screen cracked."
+                "She dropped her phone and the screen cracked.",
+                "Ripe apples were dropping from the trees."
               ]
             },
             {
@@ -151,6 +158,19 @@
               "definition": "a very small amount of liquid that forms a round shape",
               "examples": [
                 "A few drops of rain began to fall."
+              ]
+            },
+            {
+              "definition": "to take somebody or something to a place, usually by car, and leave them there on the way to somewhere else",
+              "examples": [
+                "Could you drop me at the station on your way to work?"
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "the distance down from a high place to the ground or water below",
+              "examples": [
+                "Beyond the fence there is a drop of sixty metres to the beach."
               ]
             }
           ],
@@ -681,6 +701,20 @@
               "examples": [
                 "Travellers sometimes pick up infections abroad.",
                 "The radio could not pick up a signal in the mountains."
+              ]
+            },
+            {
+              "label": "informal",
+              "definition": "to answer a telephone call",
+              "examples": [
+                "I rang the office three times, but nobody picked up."
+              ]
+            },
+            {
+              "label": "informal",
+              "definition": "to buy or get something, especially cheaply or by chance",
+              "examples": [
+                "Students can often pick up second-hand textbooks for a few pounds."
               ]
             }
           ],
@@ -1393,7 +1427,7 @@
             },
             {
               "pos": "noun",
-              "definition": "a person who looks exactly like another person",
+              "definition": "a person who looks exactly like another person, or who takes an actor's place in some scenes",
               "examples": [
                 "The actor's double performed all the dangerous scenes."
               ]
@@ -2235,7 +2269,15 @@
             "City residents produced far more waste per person than people in rural areas.",
             "The project took far more time and money than anyone had expected."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "pos": "adverb phrase",
+              "definition": "to a much greater degree; used before an adjective or adverb, or with a verb",
+              "examples": [
+                "Rail travel is far more efficient than driving when large numbers of people commute."
+              ]
+            }
+          ],
           "usage": "Far is used to strengthen comparatives, like much or considerably; do not say 'very more'. With countable nouns the opposite is far fewer, and with uncountable nouns far less.",
           "levelSource": "estimate"
         },
@@ -2285,6 +2327,13 @@
               "definition": "the smallest amount of something",
               "examples": [
                 "The new engine produces the least pollution of any model on the market."
+              ]
+            },
+            {
+              "pos": "pronoun",
+              "definition": "a smaller amount than any other person or thing",
+              "examples": [
+                "Of the five age groups, teenagers spent the least on transport."
               ]
             }
           ],
@@ -2463,6 +2512,12 @@
               "definition": "to pull something behind you, or to walk slowly behind somebody",
               "examples": [
                 "The tired children trailed behind their parents."
+              ]
+            },
+            {
+              "definition": "to follow somebody secretly, or by looking for the signs they have left",
+              "examples": [
+                "Detectives trailed the suspect across the city for three days."
               ]
             }
           ],
@@ -3222,6 +3277,13 @@
               "examples": [
                 "The family lived in a quarter known for its narrow streets and markets."
               ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a coin worth 25 cents in the United States and Canada",
+              "examples": [
+                "The old parking meters accept only a quarter or a dollar coin."
+              ]
             }
           ],
           "usage": "After a quarter of, the verb agrees with the noun: a quarter of the land was, but a quarter of the students were. Vary it in Task 1 with 25% or one in four, and use three quarters for 75%.",
@@ -3938,7 +4000,7 @@
               ]
             },
             {
-              "definition": "to deserve and receive respect, attention or support",
+              "definition": "to deserve and receive something such as respect, attention, support or a high price",
               "examples": [
                 "The plan commands wide support among teachers."
               ]
@@ -3955,6 +4017,20 @@
               "definition": "an order, or the control of a group of soldiers",
               "examples": [
                 "The general took command of the army in 1942."
+              ]
+            },
+            {
+              "definition": "to be in charge of a group of soldiers, a ship or a military operation",
+              "examples": [
+                "At the age of thirty he commanded a ship with a crew of two hundred."
+              ]
+            },
+            {
+              "pos": "noun",
+              "label": "computing",
+              "definition": "an instruction that makes a computer do something",
+              "examples": [
+                "Type the command and press the return key to start the program."
               ]
             }
           ],
@@ -4145,8 +4221,7 @@
           ],
           "example": "The molten metal is cooled rapidly by jets of water and hardens into sheets.",
           "synonyms": [
-            "is chilled",
-            "is refrigerated"
+            "is chilled"
           ],
           "ipa": {
             "uk": "/ɪz ˈkuːld/",
@@ -4419,7 +4494,7 @@
           "word": "simultaneously",
           "pos": "adverb",
           "stage": 2,
-          "definition": "at the same time as another step",
+          "definition": "at exactly the same time as something else",
           "uz": "bir vaqtning o'zida",
           "collocations": [
             "occur simultaneously",
@@ -5195,6 +5270,13 @@
               "examples": [
                 "Hot is the opposite of cold."
               ]
+            },
+            {
+              "pos": "adverb",
+              "definition": "on the other side of a road, room or table, facing the person or thing mentioned",
+              "examples": [
+                "The couple who live opposite have offered to water our plants."
+              ]
             }
           ],
           "usage": "As a preposition, opposite is followed directly by a noun: opposite the station, not 'opposite of the station'. American English often uses across from. Do not confuse it with next to, which means beside, not facing.",
@@ -5333,8 +5415,7 @@
           ],
           "example": "The area beside the river was planted with trees to create a small park.",
           "synonyms": [
-            "was landscaped",
-            "was forested"
+            "was landscaped"
           ],
           "ipa": {
             "uk": "/wəz ˈplɑːntɪd/",
@@ -6080,6 +6161,19 @@
               "definition": "something that you give to somebody; a gift",
               "examples": [
                 "He bought a birthday present for his sister."
+              ]
+            },
+            {
+              "definition": "to explain a plan, an idea or the results of your work to a group of people",
+              "examples": [
+                "She will present her research findings at a conference in Vienna next month."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "(usually 'the present') the period of time that is happening now",
+              "examples": [
+                "The museum tells the story of the city from Roman times to the present."
               ]
             }
           ],

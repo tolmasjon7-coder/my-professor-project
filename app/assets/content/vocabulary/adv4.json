@@ -509,7 +509,14 @@
             "Graphene consists of a single layer of carbon atoms arranged in a hexagonal lattice.",
             "Salt crystals have a cube-shaped lattice structure."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "a frame of crossed wooden or metal strips with spaces between them, used as a fence or screen",
+              "examples": [
+                "Climbing roses covered the wooden lattice beside the garden gate."
+              ]
+            }
+          ],
           "usage": "Lattice describes a regular criss-cross or repeating pattern; in science it usually refers to the ordered arrangement of atoms in a crystal. 'Grid' suggests straight lines at right angles, and 'network' is looser and less regular.",
           "family": [
             {
@@ -669,7 +676,14 @@
             "The documentary offers a rare look at the inner workings of a busy hospital.",
             "Economists still disagree about the precise workings of financial markets."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "the parts of a mine or quarry where coal, metal or stone is or was dug out",
+              "examples": [
+                "Water from the abandoned mine workings has polluted several nearby streams."
+              ]
+            }
+          ],
           "usage": "Workings is always plural and almost always followed by 'of' (the workings of the economy); 'inner workings' stresses hidden details. 'Mechanism' is more technical and refers to a specific process, while 'operation' is a more general word.",
           "family": [
             {
@@ -922,7 +936,6 @@
           ],
           "example": "Athletes often increase their carbohydrate intake before a long-distance race.",
           "synonyms": [
-            "starch",
             "carbs"
           ],
           "ipa": {
@@ -940,7 +953,14 @@
             "Complex carbohydrates release energy more slowly than refined sugar.",
             "Rice provides the main source of carbohydrate for over half of the world's population."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "(usually plural) food that contains a lot of this substance, such as bread, pasta or rice",
+              "examples": [
+                "Her doctor advised her to eat fewer carbohydrates and more fresh vegetables."
+              ]
+            }
+          ],
           "usage": "Carbohydrate can be countable (types of carbohydrate) or uncountable (the nutrient in general). In informal English people say 'carbs'. 'Starch' and 'sugar' are both kinds of carbohydrate, so they are narrower in meaning.",
           "family": [
             {
@@ -1433,6 +1453,13 @@
               "examples": [
                 "She burrowed into the archives in search of the original letters."
               ]
+            },
+            {
+              "pos": "verb",
+              "definition": "to push yourself under or into something soft, especially to feel warm or safe",
+              "examples": [
+                "The child burrowed under the blankets and refused to get up."
+              ]
             }
           ],
           "usage": "A burrow is a hole or tunnel dug by a small animal such as a rabbit, mole or badger; a 'den' or 'lair' is the home of a larger wild animal and may be a cave rather than a dug tunnel. As a verb, burrow is followed by into, through or under.",
@@ -1557,6 +1584,13 @@
               "examples": [
                 "Relations between the two governments began to thaw after the trade agreement."
               ]
+            },
+            {
+              "pos": "noun",
+              "definition": "an improvement in relations between countries or groups that were unfriendly before",
+              "examples": [
+                "The leaders' meeting marked a thaw in relations after decades of hostility."
+              ]
             }
           ],
           "usage": "Thaw is used for ice, snow, frozen ground and frozen food becoming soft or liquid; 'melt' is more general and also used for metal, chocolate and so on, while 'defrost' is used for food and freezers. In politics, 'a thaw' is an improvement in relations after a cold period.",
@@ -1606,6 +1640,13 @@
               "label": "disapproving",
               "examples": [
                 "Some websites spew misinformation about vaccines."
+              ]
+            },
+            {
+              "label": "informal",
+              "definition": "to bring food up from the stomach through the mouth; to vomit",
+              "examples": [
+                "He felt so seasick that he spewed over the side of the boat."
               ]
             }
           ],
@@ -1738,7 +1779,15 @@
             "Conservationists are trying to remove feral goats that destroy native vegetation.",
             "Packs of feral dogs roam the edges of some cities."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "disapproving",
+              "definition": "(of people, especially young people) wild, badly behaved and out of control",
+              "examples": [
+                "The newspaper claimed that feral teenagers were terrorizing the neighbourhood."
+              ]
+            }
+          ],
           "usage": "Feral is used for domestic animals, or their descendants, that now live in the wild, such as feral cats or pigs; 'wild' describes animals that were never domesticated. Applied to people, feral is strongly disapproving and suggests uncontrolled, violent behaviour.",
           "family": [],
           "levelSource": "estimate"
@@ -1804,7 +1853,7 @@
           "word": "polarize",
           "pos": "verb",
           "stage": 2,
-          "definition": "to divide people into two groups with completely opposite opinions",
+          "definition": "to divide people, or to become divided, into two groups with completely opposite opinions",
           "uz": "qutblashtirmoq, ikki qarama-qarshi guruhga bo'lib yubormoq",
           "collocations": [
             "deeply polarized",
@@ -1899,10 +1948,16 @@
               ]
             },
             {
-              "definition": "(in physics) the amount of water that a floating object pushes aside, equal to its weight",
+              "definition": "the amount of water, measured by weight, that a ship or other floating object pushes aside",
               "label": "technical",
               "examples": [
                 "The ship has a displacement of 40,000 tonnes."
+              ]
+            },
+            {
+              "definition": "the process in which one person or thing is pushed out and replaced by another",
+              "examples": [
+                "Many economists fear the displacement of office workers by artificial intelligence."
               ]
             }
           ],
@@ -2337,7 +2392,14 @@
             "Governments must ensure that resettled communities have access to land and jobs.",
             "The plan to resettle nomadic herders in permanent towns proved controversial."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "to go and live permanently in a new country or area",
+              "examples": [
+                "After the war, thousands of families left the capital and resettled in the north."
+              ]
+            }
+          ],
           "usage": "Resettle is used for officially moving people, often refugees or communities displaced by war, disaster or development projects; 'relocate' is more general and is also used for companies, and 'rehouse' means giving people a new home, usually in the same area.",
           "family": [
             {
@@ -2431,6 +2493,14 @@
               "label": "informal",
               "examples": [
                 "He got a clout on the head from a falling branch."
+              ]
+            },
+            {
+              "pos": "verb",
+              "label": "informal",
+              "definition": "to hit somebody hard, especially with the hand",
+              "examples": [
+                "She threatened to clout him if he touched her bag again."
               ]
             }
           ],
@@ -2583,6 +2653,12 @@
               "pos": "noun",
               "examples": [
                 "The referee separated the boxers when they fell into a clinch."
+              ]
+            },
+            {
+              "definition": "to be the final fact that settles an argument or makes somebody decide",
+              "examples": [
+                "We already liked the flat, but the view from the balcony clinched it."
               ]
             }
           ],
@@ -2926,6 +3002,12 @@
               "examples": [
                 "Volunteers spent the afternoon shelving returned library books."
               ]
+            },
+            {
+              "definition": "(of land) to slope downwards gradually",
+              "examples": [
+                "The beach shelves gently into the sea, so it is safe for small children."
+              ]
             }
           ],
           "usage": "Shelve is very common in news writing for plans or projects that are stopped, often with no clear date to restart; 'postpone' means delaying until a later, usually stated time, and 'cancel' or 'abandon' means stopping for good.",
@@ -3081,8 +3163,7 @@
           ],
           "example": "Early nautical charts were often inaccurate, which made long ocean voyages extremely dangerous.",
           "synonyms": [
-            "maritime",
-            "naval"
+            "maritime"
           ],
           "ipa": {
             "uk": "/ˈnɔːtɪkl/",
@@ -3506,7 +3587,7 @@
           "word": "frantic",
           "pos": "adjective",
           "stage": 3,
-          "definition": "done quickly and with a lot of activity, but in a worried or disorganized way; extremely worried",
+          "definition": "done quickly and with a lot of activity, but in a worried or disorganized way",
           "uz": "sarosimali, alg'ov-dalg'ov; qattiq xavotirdagi",
           "collocations": [
             "frantic search",
@@ -3542,7 +3623,14 @@
             "The city's construction boom continued at a frantic pace throughout the decade.",
             "A frantic search was launched after the hiker failed to come back."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "so worried or frightened that you cannot control your behaviour",
+              "examples": [
+                "His parents were frantic with worry when he did not come home from school."
+              ]
+            }
+          ],
           "usage": "Frantic combines speed with anxiety or panic; 'hectic' describes a very busy situation without necessarily involving fear (a hectic schedule), while 'frenzied' is stronger and suggests wild, uncontrolled activity.",
           "family": [
             {
@@ -4102,6 +4190,14 @@
               "examples": [
                 "The female broods the eggs while the male brings food."
               ]
+            },
+            {
+              "pos": "noun",
+              "label": "humorous",
+              "definition": "all the children in one family",
+              "examples": [
+                "Our neighbours have taken their brood of five to the seaside for the week."
+              ]
             }
           ],
           "usage": "Brood suggests unhappy thinking that goes round in circles, usually followed by 'over' or 'about'; 'dwell on' is similar and more neutral, and 'ruminate' is the technical term used in psychology. The adjective 'brooding' can also describe a dark, threatening atmosphere.",
@@ -4210,6 +4306,12 @@
               "definition": "to turn a discussion about general issues into one about individuals, often unfairly",
               "examples": [
                 "Politicians should debate policies rather than personalize the argument."
+              ]
+            },
+            {
+              "definition": "to mark something with your name or initials, or change it, to show that it belongs to you",
+              "examples": [
+                "Guests received glasses personalized with their initials as a wedding gift."
               ]
             }
           ],
@@ -5386,7 +5488,15 @@
             "Sand dunes gradually engulfed the ancient city, preserving its buildings for centuries.",
             "White blood cells engulf and destroy harmful bacteria."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "(of a feeling or a bad situation) to affect somebody or something very strongly",
+              "examples": [
+                "A wave of panic engulfed the crowd when the lights went out.",
+                "The whole region was soon engulfed by civil war."
+              ]
+            }
+          ],
           "usage": "Engulf is used both literally (fire, water or sand engulfing something) and figuratively (a country engulfed by war or panic). 'Swamp' is used mainly for water or for too much work, and 'overwhelm' for strong emotions or too much of something.",
           "family": [],
           "levelSource": "CEFR-J"
@@ -5864,7 +5974,7 @@
           "example": "The economy has confounded expectations by growing strongly despite high interest rates.",
           "synonyms": [
             "defy",
-            "baffle"
+            "contradict"
           ],
           "ipa": {
             "uk": "/kənˈfaʊnd/",
@@ -5893,6 +6003,12 @@
               "examples": [
                 "Smoking may confound the link between coffee drinking and heart disease.",
                 "Age is a common confounding variable in health research."
+              ]
+            },
+            {
+              "definition": "to confuse and surprise somebody by being difficult to understand or explain",
+              "examples": [
+                "The strange illness confounded doctors for several months."
               ]
             }
           ],

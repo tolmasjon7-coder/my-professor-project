@@ -65,7 +65,7 @@
           "example": "Supporters of free trade argue that it lowers prices and widens choice for consumers.",
           "synonyms": [
             "open trade",
-            "trade liberalisation"
+            "unrestricted trade"
           ],
           "ipa": {
             "uk": "/ˌfriː ˈtreɪd/",
@@ -326,7 +326,7 @@
           "word": "domestic",
           "pos": "adjective",
           "stage": 1,
-          "definition": "relating to a country's own economy or affairs rather than to foreign countries",
+          "definition": "existing, happening or produced inside a particular country, not in or between foreign countries",
           "uz": "mahalliy, ichki (mamlakat ichidagi)",
           "collocations": [
             "domestic industries",
@@ -1685,8 +1685,8 @@
           ],
           "example": "Many people find unsolicited advertising on their phones intrusive and annoying.",
           "synonyms": [
-            "unwanted",
-            "unrequested"
+            "unrequested",
+            "uninvited"
           ],
           "ipa": {
             "uk": "/ˌʌnsəˈlɪsɪtɪd/",
@@ -1941,7 +1941,7 @@
           "example": "Highly partisan news channels may deepen the polarisation of public opinion.",
           "synonyms": [
             "division",
-            "divisiveness"
+            "split"
           ],
           "ipa": {
             "uk": "/ˌpəʊləraɪˈzeɪʃn/",
@@ -2408,7 +2408,7 @@
           ],
           "example": "Rising rents are one of the main causes of homelessness in large cities.",
           "synonyms": [
-            "rough sleeping"
+            "lack of a home"
           ],
           "ipa": {
             "uk": "/ˈhəʊmləsnəs/",
@@ -3044,8 +3044,7 @@
           ],
           "example": "Soaring house prices in many capitals have been fuelled by property speculation rather than genuine demand.",
           "synonyms": [
-            "real-estate speculation",
-            "profiteering"
+            "real-estate speculation"
           ],
           "ipa": {
             "uk": "/ˈprɒpəti ˌspekjuˈleɪʃn/",
@@ -3530,6 +3529,13 @@
               "examples": [
                 "The book makes complex economic ideas accessible to ordinary readers."
               ]
+            },
+            {
+              "label": "of a person",
+              "definition": "friendly and easy to meet, talk to or ask for help",
+              "examples": [
+                "The new head teacher is far more accessible to parents than the last one."
+              ]
             }
           ],
           "usage": "Accessible is followed by 'to' for people (accessible to all) and 'by' for a means of transport (accessible by car). When it describes buildings or services it often means suitable for disabled people.",
@@ -3693,7 +3699,7 @@
           ],
           "example": "A high-speed rail network could replace many short domestic flights.",
           "synonyms": [
-            "bullet train"
+            "high-speed railway"
           ],
           "ipa": {
             "uk": "/ˌhaɪ spiːd ˈreɪl/",
@@ -4138,6 +4144,14 @@
               "definition": "a careful examination of a machine or vehicle, with repairs where needed",
               "examples": [
                 "The aircraft is grounded for a full overhaul."
+              ]
+            },
+            {
+              "pos": "verb",
+              "label": "British",
+              "definition": "to catch up with and pass a competitor, for example in a race, a league or sales",
+              "examples": [
+                "The Kenyan runner overhauled the leader just two hundred metres from the finish."
               ]
             }
           ],
@@ -4878,7 +4892,15 @@
             "A good hypothesis must be possible to prove wrong.",
             "Several competing hypotheses have been put forward to explain the extinction of the dinosaurs."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "uncountable",
+              "definition": "guesses and ideas about something when the real facts are not known",
+              "examples": [
+                "Without any written records, everything we say about the tomb's owner is pure hypothesis."
+              ]
+            }
+          ],
           "usage": "A hypothesis is an idea that has not yet been tested; a theory is a well-supported explanation based on a large amount of evidence, so the two words are not identical in scientific writing. The plural is hypotheses (/haɪˈpɒθəsiːz/).",
           "family": [
             {
@@ -4927,8 +4949,16 @@
             "The groundbreaking study changed how doctors treat heart attacks.",
             "Her groundbreaking novel was the first to describe life in the new industrial cities."
           ],
-          "senses": [],
-          "usage": "Groundbreaking is always positive and is used for research, discoveries and works of art; pioneering is very close. It is also written ground-breaking in British English.",
+          "senses": [
+            {
+              "label": "North American",
+              "definition": "connected with the ceremony that marks the start of work on a new building",
+              "examples": [
+                "The mayor attended the groundbreaking ceremony for the new children's hospital."
+              ]
+            }
+          ],
+          "usage": "In its main meaning groundbreaking is always positive and is used for research, discoveries and works of art; pioneering is very close. It is also written ground-breaking in British English.",
           "family": [
             {
               "word": "break new ground",
@@ -5174,7 +5204,7 @@
           "word": "serendipity",
           "pos": "noun",
           "stage": 3,
-          "definition": "the fact of making a useful discovery by chance",
+          "definition": "the way in which lucky or pleasant things, especially useful discoveries, happen by chance",
           "uz": "tasodifiy omadli kashfiyot (baxtli tasodif)",
           "collocations": [
             "by serendipity",

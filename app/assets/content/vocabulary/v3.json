@@ -202,6 +202,14 @@
               "examples": [
                 "She makes apricot preserves every summer."
               ]
+            },
+            {
+              "pos": "noun",
+              "label": "North American",
+              "definition": "an area of land where wild animals and plants are protected",
+              "examples": [
+                "Hunting is strictly forbidden inside the wildlife preserve."
+              ]
             }
           ],
           "usage": "Preserve stresses keeping something unchanged and protected; conserve is very close but is preferred for natural resources such as energy and water, while maintain means keeping something at the same level or in good condition. Do not confuse preserve with reserve, which means to keep something for later use or to book it.",
@@ -346,8 +354,15 @@
             "Universities benefit from having students from diverse backgrounds.",
             "The region's diverse landscape includes deserts, mountains and fertile valleys."
           ],
-          "senses": [],
-          "usage": "Use diverse to describe a group or place that contains a lot of variety; use various before a plural noun simply to mean 'several different' (various reasons, not diverse reasons in neutral contexts). Heterogeneous is more formal and technical.",
+          "senses": [
+            {
+              "definition": "(of two or more people or things) very different from each other",
+              "examples": [
+                "The course brings together students with diverse interests, from ancient poetry to robotics."
+              ]
+            }
+          ],
+          "usage": "Use diverse to describe a group or place that contains a lot of variety, or a plural noun when you want to stress how different the things are (diverse opinions); use various simply to mean 'several different' (for various reasons). Heterogeneous is more formal and technical.",
           "family": [
             {
               "word": "diversity",
@@ -517,7 +532,7 @@
           "word": "assimilate",
           "pos": "verb",
           "stage": 2,
-          "definition": "to become part of a new society by adopting its language, customs and way of life",
+          "definition": "to become part of a new society, or make somebody do this, by adopting its language, customs and way of life",
           "uz": "(yangi jamiyatga) singib ketmoq, moslashmoq",
           "collocations": [
             "assimilate into society",
@@ -902,8 +917,8 @@
           ],
           "example": "Young people in major cities tend to have a more cosmopolitan outlook than their grandparents.",
           "synonyms": [
-            "worldly",
-            "international"
+            "international",
+            "outward-looking"
           ],
           "ipa": {
             "uk": "/ˌkɒzməˈpɒlɪtən/",
@@ -1377,6 +1392,21 @@
               "pos": "verb",
               "examples": [
                 "Two employees were disciplined for breaking safety rules."
+              ]
+            },
+            {
+              "label": "sport",
+              "definition": "one of the different events or types of activity within a sport",
+              "examples": [
+                "Ski jumping is one of the most dangerous disciplines in winter sport."
+              ]
+            },
+            {
+              "pos": "verb",
+              "label": "discipline yourself",
+              "definition": "to control your behaviour so that you do what you should, even when it is difficult",
+              "examples": [
+                "She disciplined herself to write five hundred words every morning before breakfast."
               ]
             }
           ],
@@ -2166,7 +2196,14 @@
             "Sociologists distinguish between primary socialisation in the family and secondary socialisation at school and work.",
             "Some parents worry that home-schooled children miss out on important socialisation with peers."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "the process of getting a young animal used to people, other animals and new situations",
+              "examples": [
+                "Early socialisation makes puppies calmer and less likely to bite strangers."
+              ]
+            }
+          ],
           "usage": "Socialisation is a sociology term for learning the norms of society; it does not mean simply meeting friends, which is socialising. American English spells it socialization.",
           "family": [
             {
@@ -2669,8 +2706,7 @@
           ],
           "example": "Because tourism is highly seasonal, many local workers are unemployed for half of the year.",
           "synonyms": [
-            "periodic",
-            "temporary"
+            "periodic"
           ],
           "ipa": {
             "uk": "/ˈsiːzənl/",
@@ -2723,7 +2759,7 @@
           "example": "Many travellers now seek an authentic experience rather than a standard package holiday.",
           "synonyms": [
             "genuine",
-            "original"
+            "real"
           ],
           "ipa": {
             "uk": "/ɔːˈθentɪk/",
@@ -2866,11 +2902,44 @@
               ]
             },
             {
-              "definition": "to make great efforts, or to put too much pressure on something so that it may fail",
+              "definition": "to put so much pressure on something that it may fail or stop working well",
               "pos": "verb",
               "examples": [
-                "The increase in demand is straining the electricity supply.",
+                "The increase in demand is straining the electricity supply."
+              ]
+            },
+            {
+              "pos": "verb",
+              "definition": "to make a great physical or mental effort to do something",
+              "examples": [
                 "She strained to hear the speaker at the back of the hall."
+              ]
+            },
+            {
+              "pos": "verb",
+              "definition": "to injure a muscle or part of your body by using it too much or stretching it too far",
+              "examples": [
+                "He strained his back while lifting a heavy box of books."
+              ]
+            },
+            {
+              "pos": "verb",
+              "definition": "to pour food or liquid through something with small holes to separate the solid part from the liquid",
+              "examples": [
+                "Strain the soup through a fine sieve before you serve it."
+              ]
+            },
+            {
+              "definition": "the physical force that pulls or presses on something",
+              "examples": [
+                "The rope snapped under the strain of the heavy load."
+              ]
+            },
+            {
+              "label": "formal, strains",
+              "definition": "the sound of music being played or sung",
+              "examples": [
+                "The strains of a violin drifted through the open window."
               ]
             }
           ],
@@ -3397,7 +3466,21 @@
             {
               "definition": "happening or developing naturally and gradually, rather than being forced or planned",
               "examples": [
-                "The company has grown through organic growth rather than by buying other businesses."
+                "The directors prefer organic growth to buying other businesses."
+              ]
+            },
+            {
+              "label": "marketing",
+              "definition": "(of online visitors, views or search results) gained naturally, without paying for advertising",
+              "examples": [
+                "Half of the site's visitors come from organic search rather than paid adverts."
+              ]
+            },
+            {
+              "label": "formal",
+              "definition": "made up of parts that fit together naturally to form a whole",
+              "examples": [
+                "The architect wanted the house and garden to form an organic whole."
               ]
             }
           ],

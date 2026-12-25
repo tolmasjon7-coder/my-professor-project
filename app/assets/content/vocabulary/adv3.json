@@ -559,6 +559,12 @@
               "examples": [
                 "The mayor was accused of graft and abuse of office."
               ]
+            },
+            {
+              "definition": "a piece cut from one plant and fixed onto another so that it grows there",
+              "examples": [
+                "The gardener tied the graft firmly to the young apple tree."
+              ]
             }
           ],
           "usage": "In medicine, a graft is usually a small piece of tissue such as skin, bone or a blood vessel, while a 'transplant' normally means a whole organ such as a kidney. Note the unrelated meanings 'hard graft' (British, hard work) and 'graft' (corruption).",
@@ -663,10 +669,7 @@
             "use ultrasound"
           ],
           "example": "An ultrasound scan allows doctors to check the development of a baby before birth.",
-          "synonyms": [
-            "sonogram",
-            "scan"
-          ],
+          "synonyms": [],
           "ipa": {
             "uk": "/ˈʌltrəsaʊnd/",
             "us": "/ˈʌltrəsaʊnd/"
@@ -682,7 +685,14 @@
             "Bats and dolphins use ultrasound to locate objects around them.",
             "Ultrasound is considered safer than X-rays because it does not involve radiation."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "a medical test that uses these sound waves to produce an image of the inside of the body",
+              "examples": [
+                "She had an ultrasound when she was twelve weeks pregnant."
+              ]
+            }
+          ],
           "usage": "Ultrasound is uncountable when it means the sound waves or the technique, and countable when it means a scan ('have an ultrasound'). In British English 'ultrasound scan' or simply 'scan' is common.",
           "family": [],
           "levelSource": "estimate"
@@ -1087,7 +1097,7 @@
           ],
           "senses": [
             {
-              "definition": "to disappear gradually",
+              "definition": "(of a feeling, hope or support) to disappear, often quickly",
               "examples": [
                 "Public support for the plan evaporated once the true costs became clear."
               ]
@@ -1576,6 +1586,13 @@
               "examples": [
                 "The newspaper dredged up details of a scandal from twenty years earlier."
               ]
+            },
+            {
+              "label": "cooking",
+              "definition": "to cover food lightly with flour, sugar or another powder",
+              "examples": [
+                "Dredge the fish in flour before frying it in hot oil."
+              ]
             }
           ],
           "usage": "Dredge is a fairly technical word for clearing or deepening waterways with machines; 'excavate' is used for digging on land. The phrasal verb 'dredge up' means to bring back an old or unpleasant fact or memory.",
@@ -1640,7 +1657,7 @@
           "word": "scorch",
           "pos": "verb",
           "stage": 3,
-          "definition": "to burn or damage the surface of something with strong heat",
+          "definition": "to burn the surface of something, or to dry out and damage plants, with strong heat",
           "uz": "kuydirmoq, qovjiratmoq (issiqdan)",
           "collocations": [
             "scorched earth",
@@ -1673,7 +1690,22 @@
             "Temperatures reached a scorching 48°C in parts of the region.",
             "Retreating armies once followed a 'scorched earth' policy, destroying anything the enemy could use."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "pos": "noun",
+              "definition": "a brown or black mark left on a surface by burning",
+              "examples": [
+                "The hot iron had left an ugly scorch mark on the sleeve of his shirt."
+              ]
+            },
+            {
+              "label": "informal",
+              "definition": "to move or win extremely fast",
+              "examples": [
+                "The young sprinter scorched to victory in the final of the 200 metres."
+              ]
+            }
+          ],
           "usage": "Scorch means to burn the surface rather than destroy something completely; 'singe' is lighter and used for hair or cloth. The adjective 'scorching' (very hot) is common in weather reports, and 'scorched-earth policy' is a fixed military phrase.",
           "family": [],
           "levelSource": "estimate"
@@ -1732,7 +1764,6 @@
           ],
           "example": "Twelve countries abstained when the resolution was put to a vote.",
           "synonyms": [
-            "refrain",
             "decline to vote"
           ],
           "ipa": {
@@ -1928,7 +1959,9 @@
             "a wave of conservatism"
           ],
           "example": "Rural voters tend to show stronger social conservatism than those living in large cities.",
-          "synonyms": [],
+          "synonyms": [
+            "traditionalism"
+          ],
           "ipa": {
             "uk": "/kənˈsɜːvətɪzəm/",
             "us": "/kənˈsɜːrvətɪzəm/"
@@ -1944,6 +1977,13 @@
               "definition": "a general dislike of change or new ideas",
               "examples": [
                 "The conservatism of the medical profession slowed the acceptance of the new treatment."
+              ]
+            },
+            {
+              "label": "politics",
+              "definition": "the political ideas of a Conservative party, such as low taxes and support for private business",
+              "examples": [
+                "British Conservatism changed greatly under the leadership of Margaret Thatcher."
               ]
             }
           ],
@@ -2026,7 +2066,7 @@
           "word": "libel",
           "pos": "noun",
           "stage": 3,
-          "definition": "the act of publishing false statements that damage someone's reputation",
+          "definition": "the act of publishing a false statement, in writing or another lasting form, that damages somebody's reputation",
           "uz": "tuhmat (yozma ravishda), bo'hton",
           "collocations": [
             "sue for libel",
@@ -2036,8 +2076,7 @@
           ],
           "example": "The newspaper was forced to pay damages after losing a libel case brought by a former minister.",
           "synonyms": [
-            "defamation",
-            "slander"
+            "defamation"
           ],
           "ipa": {
             "uk": "/ˈlaɪbl/",
@@ -2444,6 +2483,13 @@
               "examples": [
                 "The regime liquidated thousands of its opponents in the 1930s."
               ]
+            },
+            {
+              "label": "finance",
+              "definition": "to sell something you own, such as shares or property, in order to get cash",
+              "examples": [
+                "She had to liquidate some of her investments to pay for the medical treatment."
+              ]
             }
           ],
           "usage": "Liquidate is a financial and legal term: a liquidated company stops trading and its assets are sold ('go into liquidation'). To liquidate assets means to turn them into cash. The meaning 'to kill' is a cold euphemism found in historical writing.",
@@ -2493,7 +2539,14 @@
             "The health benefits of regular exercise accrue gradually over many years.",
             "Unpaid fines continued to accrue, leaving him with a large debt."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "to gradually collect an amount of something, such as debts, savings or benefits, over time",
+              "examples": [
+                "The airline had accrued debts of over two billion dollars by the end of the year."
+              ]
+            }
+          ],
           "usage": "Accrue is formal and common in finance and economics. It describes gradual build-up over time, often of interest, debts or benefits; 'accumulate' is more general and can be used for physical things such as dust or rubbish.",
           "family": [],
           "levelSource": "Octanove"
@@ -2657,7 +2710,7 @@
           "word": "descendants",
           "pos": "noun",
           "stage": 2,
-          "definition": "people or animals that are related to someone who lived long ago",
+          "definition": "the children, grandchildren and later generations that come from a particular person or animal of the past",
           "uz": "avlodlar, zurriyot",
           "collocations": [
             "direct descendants",
@@ -3083,6 +3136,13 @@
               "definition": "detailed knowledge or understanding of something",
               "examples": [
                 "Her intimacy with the archive allowed her to find documents others had missed."
+              ]
+            },
+            {
+              "label": "formal",
+              "definition": "sexual activity, used as a polite expression",
+              "examples": [
+                "The film handles scenes of physical intimacy between the couple with great care."
               ]
             }
           ],
@@ -3629,7 +3689,15 @@
             "The bells were cast in a foundry that has operated for more than four hundred years.",
             "Taiwan is home to the world's largest semiconductor foundry, which manufactures chips for other companies."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "technology",
+              "definition": "a factory that makes computer chips designed by other companies",
+              "examples": [
+                "Many phone companies design their own chips but rely on a foundry in Taiwan to produce them."
+              ]
+            }
+          ],
           "usage": "A foundry casts metal by melting it and pouring it into moulds; in electronics a foundry is a factory that makes chips for other firms. A 'forge' shapes metal by heating and hammering, and 'works' or 'mill' is a more general word for a factory.",
           "family": [],
           "levelSource": "estimate"
@@ -3758,6 +3826,12 @@
               "examples": [
                 "The celebrations climaxed with a fireworks display over the river."
               ]
+            },
+            {
+              "definition": "the point of greatest pleasure during sexual activity; an orgasm",
+              "examples": [
+                "The survey asked couples how often they reached climax during sex."
+              ]
             }
           ],
           "usage": "Climax refers to the highest point of excitement or importance, especially in a story; 'peak' is more common for numbers and activity, and 'culmination' is a formal word for the final result of a long process. The adjective is 'climactic', not 'climatic', which relates to climate.",
@@ -3811,6 +3885,12 @@
               "examples": [
                 "Stagehands lowered a backdrop showing a city at night."
               ]
+            },
+            {
+              "definition": "the view or scenery that can be seen behind a place, person or event",
+              "examples": [
+                "The snow-covered mountains provided a spectacular backdrop for the outdoor concert."
+              ]
             }
           ],
           "usage": "Backdrop often means the background situation of an event, especially in the phrase 'against a backdrop of'. 'Background' is the general word, and 'setting' is more common for the time and place of a story.",
@@ -3850,7 +3930,15 @@
             "Folk tales from many cultures share the same archetypes, such as the wise old man and the trickster.",
             "The psychologist Carl Jung argued that archetypes are part of a shared human unconscious."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "literature",
+              "definition": "a type of character, image or theme that appears again and again in stories from different cultures",
+              "examples": [
+                "The wise old teacher is an archetype found in myths all over the world."
+              ]
+            }
+          ],
           "usage": "Archetype is formal and common in literature, psychology and cultural studies. It suggests an original model that later examples follow; a 'prototype' is the first version of a product or machine, and a 'stereotype' is a fixed, often unfair idea about a group.",
           "family": [
             {
@@ -4037,6 +4125,13 @@
               "examples": [
                 "The shop sells souvenirs and novelties for tourists."
               ]
+            },
+            {
+              "pos": "adjective",
+              "definition": "(only before a noun) unusual and meant to be amusing or to attract attention",
+              "examples": [
+                "He wore a novelty tie that played a tune whenever somebody touched it."
+              ]
             }
           ],
           "usage": "Novelty means the quality of being new and unusual, which often does not last ('the novelty wears off'). 'Innovation' suggests a useful new idea or method, while 'originality' is about being creative and not copied.",
@@ -4154,7 +4249,7 @@
           "word": "superficial",
           "pos": "adjective",
           "stage": 2,
-          "definition": "considering only the obvious features of something, without looking at it deeply",
+          "definition": "seeming real or important at first, but not when you look more closely",
           "uz": "yuzaki, sayoz",
           "collocations": [
             "a superficial understanding",
@@ -4164,8 +4259,8 @@
           ],
           "example": "Despite superficial similarities, the two languages have very different grammatical structures.",
           "synonyms": [
-            "shallow",
-            "cursory"
+            "surface",
+            "apparent"
           ],
           "ipa": {
             "uk": "/ˌsuːpəˈfɪʃl/",
@@ -4197,6 +4292,12 @@
               "definition": "(of a person) not interested in serious or important things",
               "examples": [
                 "He was criticised as superficial and interested only in appearances."
+              ]
+            },
+            {
+              "definition": "not thorough or complete, and dealing only with what is obvious",
+              "examples": [
+                "The article gives only a superficial account of the causes of the war."
               ]
             }
           ],
@@ -4249,7 +4350,20 @@
             "Funerals in many cultures are solemn occasions marked by silence and prayer.",
             "The treaty was signed in a solemn atmosphere in the presence of both kings."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "(of a person or their face) looking serious, without smiling",
+              "examples": [
+                "The doctor's solemn expression told them that the news was bad."
+              ]
+            },
+            {
+              "definition": "(of a promise or statement) made in a serious and completely sincere way",
+              "examples": [
+                "He made a solemn promise to his mother that he would finish his degree."
+              ]
+            }
+          ],
           "usage": "Solemn describes serious, formal occasions, promises or expressions. 'Serious' is the general word; 'grave' suggests worry about something dangerous, and 'sombre' suggests sadness or darkness.",
           "family": [
             {
@@ -4295,7 +4409,14 @@
             "The surname is passed down through the paternal line.",
             "In seahorses it is the male who carries the eggs, an unusual form of paternal investment."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "kind and protective in the way that a good father is",
+              "examples": [
+                "The old professor took a paternal interest in the careers of his students."
+              ]
+            }
+          ],
           "usage": "Paternal is formal and used before a noun. It means 'of a father' or 'on the father's side' ('paternal uncle'); the mother's side is 'maternal'. 'Paternity' is the state of being a father ('paternity leave'), and 'paternalistic' means controlling people supposedly for their own good.",
           "family": [
             {
@@ -4687,6 +4808,12 @@
               "examples": [
                 "Critics accused the country of becoming inward-looking after the referendum."
               ]
+            },
+            {
+              "definition": "directed towards the inside or centre of something",
+              "examples": [
+                "A gentle inward push is enough to open the cupboard door."
+              ]
             }
           ],
           "usage": "Inward describes what happens inside someone's mind ('inward thoughts') or movement towards the inside; the opposite is 'outward'. In economics, 'inward investment' means money coming into a country, and 'inward-looking' is negative, meaning not interested in the outside world.",
@@ -4805,7 +4932,7 @@
           ],
           "senses": [
             {
-              "definition": "to make something physically deeper",
+              "definition": "to become physically deeper, or to make something deeper",
               "examples": [
                 "The authorities plan to deepen the harbour so that larger ships can dock."
               ]
@@ -4814,6 +4941,12 @@
               "definition": "(of a voice or sound) to become lower",
               "examples": [
                 "His voice deepened as he grew older."
+              ]
+            },
+            {
+              "definition": "(of a colour) to become darker or stronger",
+              "examples": [
+                "The orange of the sky deepened to red as the sun went down."
               ]
             }
           ],
@@ -5272,7 +5405,7 @@
           ],
           "example": "The prisoners contrived to escape by digging a tunnel under the wall.",
           "synonyms": [
-            "devise",
+            "manage",
             "engineer"
           ],
           "ipa": {
@@ -5302,6 +5435,12 @@
               "pos": "adjective",
               "examples": [
                 "Critics complained that the film's happy ending felt contrived."
+              ]
+            },
+            {
+              "definition": "to invent or make something in a clever way, often using whatever is available",
+              "examples": [
+                "The climbers contrived a stretcher from two jackets and a pair of poles."
               ]
             }
           ],
@@ -5543,6 +5682,13 @@
               "pos": "adjective",
               "examples": [
                 "Modern navigation systems can locate a ship with pinpoint accuracy."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a very small point of something, especially light",
+              "examples": [
+                "From the hilltop, the distant villages were only pinpoints of light in the darkness."
               ]
             }
           ],

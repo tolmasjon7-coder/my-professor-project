@@ -120,8 +120,7 @@
           ],
           "example": "Sailors once used familiar constellations to work out their position at sea.",
           "synonyms": [
-            "star pattern",
-            "asterism"
+            "star pattern"
           ],
           "ipa": {
             "uk": "/ˌkɒnstəˈleɪʃn/",
@@ -171,7 +170,6 @@
           ],
           "example": "Cattle farming is a major source of methane, a gas that traps far more heat than carbon dioxide over a short period.",
           "synonyms": [
-            "natural gas",
             "marsh gas"
           ],
           "ipa": {
@@ -208,8 +206,7 @@
           ],
           "example": "Rust is the result of the slow oxidation of iron when it is exposed to air and moisture.",
           "synonyms": [
-            "oxidization",
-            "corrosion"
+            "oxidization"
           ],
           "ipa": {
             "uk": "/ˌɒksɪˈdeɪʃn/",
@@ -263,8 +260,8 @@
           ],
           "example": "Advances in biotechnology have made it possible to produce insulin using genetically modified bacteria.",
           "synonyms": [
-            "bioengineering",
-            "genetic engineering"
+            "biotech",
+            "bioengineering"
           ],
           "ipa": {
             "uk": "/ˌbaɪəʊtekˈnɒlədʒi/",
@@ -686,7 +683,15 @@
             "The study measured how much lead people ingested through drinking water.",
             "Fish that ingest microplastics may pass them up the food chain to humans."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "computing",
+              "definition": "to take data into a system so that it can be stored or processed",
+              "examples": [
+                "The platform ingests data from thousands of weather sensors every minute."
+              ]
+            }
+          ],
           "usage": "Ingest is formal and technical, used in science and medicine; eat or swallow are the everyday words. It is often used about harmful or unintended substances ('ingest toxins'). The noun is ingestion.",
           "family": [
             {
@@ -868,8 +873,7 @@
           ],
           "example": "Fertiliser running off farmland can cause serious harm to aquatic life in rivers and lakes.",
           "synonyms": [
-            "water-dwelling",
-            "marine"
+            "water-dwelling"
           ],
           "ipa": {
             "uk": "/əˈkwætɪk/",
@@ -967,7 +971,9 @@
             "protect raptors"
           ],
           "example": "Pesticides that built up in the food chain caused raptor populations to collapse in the 1960s.",
-          "synonyms": [],
+          "synonyms": [
+            "bird of prey"
+          ],
           "ipa": {
             "uk": "/ˈræptə(r)/",
             "us": "/ˈræptər/"
@@ -1042,6 +1048,13 @@
               "examples": [
                 "The minister faced a torrent of criticism after the announcement.",
                 "The internet produces a constant torrent of information."
+              ]
+            },
+            {
+              "label": "computing",
+              "definition": "a small file used to download films, games or other large files from many users' computers at once",
+              "examples": [
+                "He downloaded the free software as a torrent because the official website was so slow."
               ]
             }
           ],
@@ -1554,6 +1567,13 @@
               "examples": [
                 "She acts as a liaison between the university and local businesses."
               ]
+            },
+            {
+              "label": "formal",
+              "definition": "a sexual relationship between two people, especially a secret one",
+              "examples": [
+                "The biography reveals the poet's secret liaison with a married actress."
+              ]
             }
           ],
           "usage": "Liaison is a formal word for communication and cooperation between organizations; cooperation is more general. It is often used before nouns ('liaison officer'). Remember the spelling with two i's: li-ai-son.",
@@ -1843,8 +1863,7 @@
           ],
           "example": "India has overtaken China as the world's most populous country.",
           "synonyms": [
-            "densely populated",
-            "crowded"
+            "heavily populated"
           ],
           "ipa": {
             "uk": "/ˈpɒpjələs/",
@@ -1868,7 +1887,7 @@
             "The state is less populous than its neighbours but much richer."
           ],
           "senses": [],
-          "usage": "Populous is a formal adjective meaning 'with many people'; in everyday English 'densely populated' is more common. Do not confuse it with popular (liked by many people) or 'populist' (appealing to ordinary people in politics).",
+          "usage": "Populous is a formal adjective about the total number of people in a place, often used in the superlative ('the most populous city'). Densely populated is different: it means that many people live in each square kilometre, so a small country can be densely populated without being populous. Do not confuse it with popular (liked by many people) or 'populist' (appealing to ordinary people in politics).",
           "family": [
             {
               "word": "population",
@@ -2211,7 +2230,7 @@
           "example": "New entrants to the airline market have forced established carriers to cut their fares.",
           "synonyms": [
             "newcomer",
-            "beginner"
+            "new arrival"
           ],
           "ipa": {
             "uk": "/ˈentrənt/",
@@ -2294,6 +2313,12 @@
               "examples": [
                 "The city rationed water during the long drought.",
                 "Some health systems ration expensive treatments."
+              ]
+            },
+            {
+              "definition": "(rations) the food supplied regularly to soldiers or to people in an emergency",
+              "examples": [
+                "The soldiers survived for a week on emergency rations of biscuits and dried meat."
               ]
             }
           ],
@@ -2660,7 +2685,6 @@
           ],
           "example": "Medieval theologians debated whether reason and faith could ever be in conflict.",
           "synonyms": [
-            "divine",
             "religious scholar"
           ],
           "ipa": {
@@ -3870,7 +3894,14 @@
             "The researchers deactivated a single gene to see how the plant would respond.",
             "Bomb disposal experts spent hours deactivating the device."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "to close an online account so that it can no longer be used or seen, sometimes only temporarily",
+              "examples": [
+                "She deactivated her social media accounts while she was preparing for her exams."
+              ]
+            }
+          ],
           "usage": "Deactivate is formal and technical; switch off or turn off are everyday phrases. Disable often suggests making something unable to function, sometimes on purpose for safety. The opposite is activate.",
           "family": [
             {
@@ -4049,8 +4080,7 @@
           ],
           "example": "Archaeologists have found graffiti on the walls of Pompeii that tell us about daily life in Roman times.",
           "synonyms": [
-            "street art",
-            "vandalism"
+            "street art"
           ],
           "ipa": {
             "uk": "/ɡrəˈfiːti/",
@@ -4258,7 +4288,7 @@
           "example": "It has become a cliche to say that the world is getting smaller.",
           "synonyms": [
             "platitude",
-            "stereotype"
+            "commonplace"
           ],
           "ipa": {
             "uk": "/ˈkliːʃeɪ/",
@@ -4381,6 +4411,13 @@
               "definition": "(of a place) unattractive and depressing",
               "examples": [
                 "The town's grim concrete housing estates were built in the 1960s."
+              ]
+            },
+            {
+              "label": "British, informal",
+              "definition": "of very poor quality, or ill",
+              "examples": [
+                "The hotel was cheap and clean, but the food was pretty grim."
               ]
             }
           ],
@@ -4585,6 +4622,12 @@
               "definition": "(of quality) good in some parts and bad in others",
               "examples": [
                 "Critics found the novel's writing uneven."
+              ]
+            },
+            {
+              "definition": "not following a regular pattern or rhythm",
+              "examples": [
+                "The nurse noticed that the patient's breathing had become uneven."
               ]
             }
           ],
@@ -5191,9 +5234,16 @@
               "examples": [
                 "When the lease ends, the land reverts to the government."
               ]
+            },
+            {
+              "label": "computing",
+              "definition": "to change a document, page or program back to an earlier version",
+              "examples": [
+                "The editor reverted the page after someone had added false information."
+              ]
             }
           ],
-          "usage": "Revert is always followed by 'to' ('revert to'); do not say 'revert back', which is repetitive. It is more formal than go back or return. In some countries 'revert' is used to mean 'reply', but this is not standard English.",
+          "usage": "In its main meaning, revert is followed by 'to' ('revert to'); avoid 'revert back', which many people consider repetitive. It is more formal than go back or return. In some countries 'revert' is used to mean 'reply', but this is not standard in British or American English.",
           "family": [
             {
               "word": "reversion",
@@ -5892,7 +5942,7 @@
           "senses": [
             {
               "pos": "adjective",
-              "definition": "consisting of four parts, people or groups",
+              "definition": "consisting of four parts, people or groups, or four times as much or as many",
               "examples": [
                 "The device has a quadruple layer of insulation."
               ]

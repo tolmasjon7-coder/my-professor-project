@@ -44,23 +44,8 @@ class WordLinks {
           if (line.split('\t') case [final form, final entry]) form: entry,
       };
 
-  /// Words that only hold a sentence together; they are not linked.
-  static const functionWords = {
-    'a', 'an', 'the', 'of', 'to', 'in', 'on', 'at', 'for', 'by', 'with',
-    'from', 'and', 'or', 'but', 'as', 'if', 'so', 'than', 'then', 'that',
-    'this', 'these', 'those', 'it', 'its', 'he', 'him', 'his', 'she', 'her',
-    'hers', 'they', 'them', 'their', 'theirs', 'we', 'us', 'our', 'ours',
-    'you', 'your', 'yours', 'i', 'me', 'my', 'mine', 'who', 'whom', 'whose',
-    'which', 'what', 'when', 'where', 'why', 'how', 'be', 'am', 'is', 'are',
-    'was', 'were', 'been', 'being', 'do', 'does', 'did', 'has', 'have',
-    'had', 'having', 'can', 'could', 'will', 'would', 'shall', 'should',
-    'may', 'might', 'must', 'not', 'no', 'nor', 'there', 'here', 'very',
-    'too', 'also', 'into', 'onto', 'because', 'while', 'about', 'any',
-    'some', 'each', 'every', 'both', 'either', 'neither', 'all', 'such',
-    'other', 'others', 'another', 'more', 'most', 'less', 'least', 'much',
-    'many', 'few', 'own', 'same', 'just', 'only', 'one', "one's", 'sb',
-    'sth', 'something', 'somebody', 'someone', 'e.g', 'eg', 'etc',
-  };
+  /// Dictionary shorthand, not words to look up.
+  static const _shorthand = {'sb', 'sth', 'e.g', 'eg', "one's"};
 
   static final _word =
       RegExp(r"[\p{L}\p{M}]+(?:[-'’][\p{L}\p{M}]+)*", unicode: true);
@@ -71,17 +56,21 @@ class WordLinks {
   String? entryFor(String text) {
     // An abbreviation is not the common word: AIDS, LED, US, WHO.
     final caps = text.trim().replaceFirst(RegExp("['’]s\$"), '');
-    if (_abbreviation.hasMatch(caps) && _headword(caps.toLowerCase()) == caps) {
+    if (_abbreviation.hasMatch(caps) && _headword(caps) == caps) {
       return caps;
     }
     var t = text.trim().toLowerCase().replaceAll('’', "'");
     if (t.endsWith("'s")) t = t.substring(0, t.length - 2);
     if (t.endsWith("'")) t = t.substring(0, t.length - 1);
-    if (t.length < 2 || functionWords.contains(t)) return null;
+    if (_shorthand.contains(t)) return null;
+    // The article and the pronoun, not "Option A" or "Figure i".
+    if (t.length < 2) {
+      return text == 'a' || text == 'I' ? _headword(text) : null;
+    }
     final own = _content.lookupWord(t);
     if (own != null) return own.word;
     final base = _forms[t];
-    if (base != null && !functionWords.contains(base)) {
+    if (base != null) {
       final hit = _content.lookupWord(base)?.word ?? _headword(base);
       if (hit != null) return hit;
     }

@@ -4,19 +4,23 @@ vocabulary entries and to the key words of the model answers.
 A phrase is often harder than its words ("bottom out" is not A1), so phrases
 and compounds that are in neither CEFR list get a level judged one by one:
 tool/levels/estimates.txt, lines "B2: word; phrase; ...". The app shows them
-as estimates. Words in the lists are never changed.
+as estimates. Words in the lists are never changed. tool/levels/added.txt does
+the same for the words added to the general dictionary ("app", "in line with").
 
   python3 tool/levels/build_estimates.py     (after build_levels.py)
 """
 import collections, glob, json
 
-judged, twice = {}, []
-for line in open('tool/levels/estimates.txt', encoding='utf-8'):
-    level, _, items = line.strip().partition(': ')
-    for item in items.split('; '):
-        if judged.get(item, level) != level:
-            twice.append((item, judged[item], level))
-        judged[item] = level
+judged, added, twice = {}, set(), []
+for path in ('tool/levels/estimates.txt', 'tool/levels/added.txt'):
+    for line in open(path, encoding='utf-8'):
+        level, _, items = line.strip().partition(': ')
+        for item in items.split('; '):
+            if judged.get(item, level) != level:
+                twice.append((item, judged[item], level))
+            judged[item] = level
+            if 'added' in path:
+                added.add(item)
 assert not twice, twice
 
 listed = {}
@@ -55,6 +59,7 @@ for w in key_words:
         level = table[h] = judged.get(h, 'C1')
     changed['key words'] += w['level'] != level
     w['level'] = level
+table.update({h: judged[h] for h in added if h not in listed and h not in entries})
 for n, d in zip((1, 2), answers):
     with open(f'assets/model_answers/task{n}.json', 'w', encoding='utf-8') as out:
         json.dump(d, out, ensure_ascii=False, separators=(',', ':'))

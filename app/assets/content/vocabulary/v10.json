@@ -133,9 +133,17 @@
               ]
             },
             {
-              "definition": "to say that you deserve something such as credit or responsibility",
+              "definition": "to say that you did or achieved something, especially when others might doubt it",
               "examples": [
                 "No group has claimed responsibility for the attack."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a formal request for money or something else that you believe you have a right to",
+              "examples": [
+                "She made a claim on her travel insurance after her bags were stolen.",
+                "The airline rejected his claim for compensation."
               ]
             }
           ],
@@ -205,7 +213,7 @@
               ]
             }
           ],
-          "usage": "Point out introduces a fact you want the reader to notice, often one that others have overlooked; it is less forceful than emphasise or argue. Use 'point out that', not 'point that out that'.",
+          "usage": "Point out introduces a fact you want the reader to notice, often one that others have overlooked; it is less forceful than emphasise or argue. Say 'point out that + clause' or 'point out + noun', and do not leave out 'out': 'he points that' is wrong.",
           "family": [
             {
               "word": "point",
@@ -276,6 +284,13 @@
               "definition": "to show that you have noticed or recognised someone, for example by smiling or nodding",
               "examples": [
                 "He walked past without even acknowledging me."
+              ]
+            },
+            {
+              "definition": "to accept that somebody or something has a particular status, quality or authority",
+              "examples": [
+                "She is widely acknowledged as the leading expert on coral reefs.",
+                "The rebels refused to acknowledge the new government."
               ]
             }
           ],
@@ -638,6 +653,29 @@
               "pos": "noun",
               "examples": [
                 "The singer struggled to reach the high notes."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a short comment in a book or article that explains something or gives extra information",
+              "examples": [
+                "The notes at the back of the book explain the historical terms."
+              ]
+            },
+            {
+              "pos": "noun",
+              "label": "British",
+              "definition": "a piece of paper money",
+              "examples": [
+                "The machine does not accept fifty-pound notes."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a particular quality or feeling that something has or expresses",
+              "examples": [
+                "There was a note of panic in his voice when he called.",
+                "The report ends on an optimistic note."
               ]
             }
           ],
@@ -1216,6 +1254,21 @@
               "definition": "to test someone's skills or abilities in an interesting way",
               "examples": [
                 "Good teachers challenge their students without discouraging them."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "an action or statement that questions somebody's authority or asks whether something is right or legal",
+              "examples": [
+                "The new airport is facing a legal challenge from local residents.",
+                "The strike was seen as a direct challenge to the government."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "an invitation to somebody to compete or fight against you",
+              "examples": [
+                "The village chess club accepted a challenge from its old rivals."
               ]
             }
           ],
@@ -1939,7 +1992,7 @@
           "word": "survey",
           "pos": "noun",
           "stage": 1,
-          "definition": "a set of questions asked to many people in order to find out their opinions or behaviour",
+          "definition": "an investigation in which many people are asked questions in order to find out their opinions or behaviour",
           "uz": "so'rovnoma, so'rov",
           "collocations": [
             "carry out a survey",
@@ -1950,7 +2003,7 @@
           "example": "A nationwide survey found that most commuters would cycle if roads were safer.",
           "synonyms": [
             "poll",
-            "questionnaire"
+            "opinion poll"
           ],
           "ipa": {
             "uk": "/ˈsɜːveɪ/",
@@ -3012,7 +3065,7 @@
           "example": "Electric cars produce no exhaust fumes. However, the electricity they use is not always generated cleanly.",
           "synonyms": [
             "nevertheless",
-            "but"
+            "nonetheless"
           ],
           "ipa": {
             "uk": "/haʊˈevə(r)/",
@@ -3670,7 +3723,7 @@
           "example": "Every child should have access to high-quality education, regardless of their family's income.",
           "synonyms": [
             "irrespective of",
-            "notwithstanding"
+            "without regard to"
           ],
           "ipa": {
             "uk": "/rɪˈɡɑːdləs əv/",
@@ -3714,8 +3767,8 @@
           ],
           "example": "Contrary to popular belief, children raised with two languages do not fall behind their peers in language development.",
           "synonyms": [
-            "in opposition to",
-            "against"
+            "in contradiction to",
+            "at odds with"
           ],
           "ipa": {
             "uk": "/ˈkɒntrəri tə/",
@@ -3932,8 +3985,15 @@
             "No matter how hard they work, many low-paid employees cannot afford to buy a home.",
             "A theory is only useful if it can be tested, no matter how elegant it is."
           ],
-          "senses": [],
-          "usage": "No matter how stresses that the result is the same whatever the degree of something; it is followed by an adjective or adverb and then a clause. Do not add 'even': 'even no matter how' is wrong. No matter what / who / where work in the same way.",
+          "senses": [
+            {
+              "definition": "used to say that something is true or happens in whatever way somebody does it",
+              "examples": [
+                "No matter how you calculate it, the project will lose money."
+              ]
+            }
+          ],
+          "usage": "No matter how stresses that the result is the same whatever the degree or manner of something; it is followed by an adjective or adverb and then a clause (no matter how hard they try), or directly by a clause (no matter how you do it). Do not add 'even': 'even no matter how' is wrong. No matter what / who / where work in the same way.",
           "family": [],
           "levelSource": "estimate"
         },
@@ -3978,14 +4038,14 @@
           "word": "much as",
           "pos": "conjunction",
           "stage": 3,
-          "definition": "means 'although', usually when admitting a strong feeling or fact before a contrasting point",
+          "definition": "means 'although', used when admitting a strong feeling before a contrasting point",
           "uz": "... qanchalik ... bo'lmasin, garchi",
           "collocations": [
             "Much as + clause, + main clause",
             "much as one may wish",
             "much as it is tempting to"
           ],
-          "example": "Much as online learning offers flexibility, it cannot fully replace the experience of a real classroom.",
+          "example": "Much as students enjoy the freedom of learning online, they often miss the experience of a real classroom.",
           "synonyms": [
             "although",
             "while"
@@ -4669,7 +4729,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "to some extent",
@@ -6220,6 +6280,13 @@
               "examples": [
                 "Judges are addressed as 'Your Honour'."
               ]
+            },
+            {
+              "label": "formal",
+              "definition": "to say or write something directly to a particular person",
+              "examples": [
+                "Please address your complaints to the hotel manager, not to the staff."
+              ]
             }
           ],
           "usage": "In IELTS writing, address means to start dealing seriously with a problem; it is a strong, formal alternative to deal with or tackle. Note that it takes a direct object: 'address the problem', not 'address to the problem'.",
@@ -6274,6 +6341,12 @@
               "label": "formal",
               "examples": [
                 "The regime eliminated many of its political rivals."
+              ]
+            },
+            {
+              "definition": "to decide that somebody or something can no longer be considered as a possibility",
+              "examples": [
+                "The police have eliminated two of the five suspects from their inquiry."
               ]
             }
           ],
@@ -6998,7 +7071,7 @@
           "word": "entrench",
           "pos": "verb",
           "stage": 3,
-          "definition": "to establish an attitude, habit or inequality so firmly that it is very difficult to change",
+          "definition": "to establish something, such as an attitude, a right or an inequality, so firmly that it is very difficult to change",
           "uz": "chuqur o'rnashtirmoq, mustahkam qaror toptirmoq",
           "collocations": [
             "deeply entrenched",
@@ -7032,7 +7105,7 @@
             "Once bad habits become entrenched, they are very hard to change."
           ],
           "senses": [],
-          "usage": "Entrench is most often used in the passive or as the adjective entrenched (entrenched attitudes, deeply entrenched); it describes something negative that is very hard to change. Embed is close but more neutral.",
+          "usage": "Entrench is most often used in the passive or as the adjective entrenched (entrenched attitudes, deeply entrenched). It usually describes something negative that is very hard to change, but in law and politics rights can also be entrenched in a constitution. Embed is close but more neutral.",
           "family": [
             {
               "word": "entrenched",
@@ -7081,7 +7154,7 @@
             {
               "definition": "to feel unable to breathe, or to make someone unable to breathe, because of heat or lack of air",
               "examples": [
-                "The heat in the crowded room was stifling.",
+                "We were stifling in the tiny attic room, so we slept on the balcony.",
                 "Passengers were stifled by the smoke."
               ]
             },

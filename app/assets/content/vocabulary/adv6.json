@@ -103,6 +103,12 @@
               "examples": [
                 "Road workers wear fluorescent jackets so that drivers can see them at night."
               ]
+            },
+            {
+              "definition": "(of a light or lamp) consisting of a gas-filled glass tube that gives a hard, bright light",
+              "examples": [
+                "Many office workers complain that fluorescent lighting gives them headaches."
+              ]
             }
           ],
           "usage": "Fluorescent describes something that glows because it absorbs light or other radiation, and is common in biology and lighting. Luminous is more general (anything that gives off light); phosphorescent things keep glowing after the light source is removed. Note the spelling: fluor-, not flour-.",
@@ -210,7 +216,15 @@
             "Lithium-ion batteries contain a liquid electrolyte that allows charge to flow between the electrodes.",
             "Sports drinks are marketed as a way to restore electrolytes after exercise."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "technical",
+              "definition": "a liquid or other material inside a battery through which electrically charged particles move",
+              "examples": [
+                "In a lithium-ion battery, charged particles travel through the electrolyte from one side to the other."
+              ]
+            }
+          ],
           "usage": "Electrolyte is a technical term from chemistry and medicine; in health texts it usually refers to minerals such as sodium and potassium in body fluids. In everyday speech people may simply say salts or minerals.",
           "family": [
             {
@@ -912,8 +926,7 @@
           ],
           "example": "Cholera spread quickly through camps where sanitary conditions were poor.",
           "synonyms": [
-            "hygienic",
-            "clean"
+            "hygienic"
           ],
           "ipa": {
             "uk": "/ˈsænətri/",
@@ -934,7 +947,20 @@
             "Improvements in sanitary engineering did more to extend life expectancy in the 1800s than medicine did.",
             "Inspectors found that the kitchen did not meet sanitary standards."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "clean and not likely to cause disease",
+              "examples": [
+                "Food must be prepared in a sanitary kitchen by staff who wash their hands regularly."
+              ]
+            },
+            {
+              "definition": "(used before a noun) connected with the products women use during their monthly period",
+              "examples": [
+                "The charity provides free sanitary products to girls who would otherwise miss school."
+              ]
+            }
+          ],
           "usage": "Sanitary relates to public health systems and cleanliness (sanitary conditions); the noun is sanitation. Hygienic describes something that is clean and free of germs. Do not confuse sanitary with sanity, which is about mental health.",
           "family": [
             {
@@ -1044,6 +1070,13 @@
                 "Delays at the mine had downstream effects on steel production."
               ],
               "label": "technical"
+            },
+            {
+              "pos": "adjective",
+              "definition": "situated further along a river in the direction in which it flows",
+              "examples": [
+                "The dam has reduced the water supply to downstream communities."
+              ]
             }
           ],
           "usage": "Downstream means in the direction the water flows; the opposite is upstream. In business and science it also describes later stages of a process (downstream industries such as refining), again contrasting with upstream.",
@@ -4117,6 +4150,12 @@
                 "The manager had been skimming money from the accounts for years."
               ],
               "label": "informal"
+            },
+            {
+              "definition": "to secretly copy the details of a bank card in order to steal money from the account",
+              "examples": [
+                "Criminals had fitted a device to the cash machine that skimmed customers' cards."
+              ]
             }
           ],
           "usage": "In reading, skim means reading quickly for the main idea, while scan means searching quickly for specific information such as a name or number; IELTS advice often contrasts the two. In other contexts skim means removing something from a surface (skimmed milk).",
@@ -5109,7 +5148,7 @@
           "word": "disparate",
           "pos": "adjective",
           "stage": 3,
-          "definition": "made up of parts or people that are very different from each other",
+          "definition": "so different from each other in kind that they are hard to compare or combine",
           "uz": "turli xil, bir-biriga o'xshamaydigan",
           "collocations": [
             "disparate groups",
@@ -5138,7 +5177,14 @@
             "The museum's collection links disparate cultures through shared themes.",
             "Researchers struggled to make sense of such disparate results."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "made up of people or parts that are very different from each other",
+              "examples": [
+                "The project was run by a disparate team of farmers, engineers and artists."
+              ]
+            }
+          ],
           "usage": "Disparate is formal and stresses that things are so different that they are hard to combine or compare (disparate groups, sources). Diverse is more positive and suggests variety. The noun disparity means an unfair difference (income disparity).",
           "family": [
             {

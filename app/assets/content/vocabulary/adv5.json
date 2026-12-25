@@ -373,8 +373,7 @@
           ],
           "example": "Lavender grows best in dry, slightly alkaline soil.",
           "synonyms": [
-            "basic",
-            "non-acidic"
+            "basic"
           ],
           "ipa": {
             "uk": "/ˈælkəlaɪn/",
@@ -733,9 +732,7 @@
             "ligament injury"
           ],
           "example": "The footballer will miss the rest of the season after tearing a ligament in his knee.",
-          "synonyms": [
-            "connective tissue"
-          ],
+          "synonyms": [],
           "ipa": {
             "uk": "/ˈlɪɡəmənt/",
             "us": "/ˈlɪɡəmənt/"
@@ -766,7 +763,7 @@
           "word": "asbestos",
           "pos": "noun",
           "stage": 3,
-          "definition": "a grey mineral that does not burn, once widely used in buildings but now known to cause serious lung disease",
+          "definition": "a mineral made of thin fibres that does not burn, once widely used in buildings but now known to cause serious lung disease",
           "uz": "asbest",
           "collocations": [
             "exposure to asbestos",
@@ -906,6 +903,12 @@
               ],
               "pos": "verb",
               "label": "medical"
+            },
+            {
+              "definition": "a rapid loss of a large number of people or a large amount of money",
+              "examples": [
+                "Low pay has caused a hemorrhage of experienced nurses from public hospitals."
+              ]
             }
           ],
           "usage": "Hemorrhage is the American spelling; British texts write haemorrhage. It is a medical word for heavy bleeding, stronger than bleeding. As a verb it is also used about money or people being lost quickly: 'the company is hemorrhaging cash'.",
@@ -1210,6 +1213,12 @@
                 "In summer the old town swarms with visitors."
               ],
               "pos": "verb"
+            },
+            {
+              "definition": "a large number of people all moving quickly in the same direction",
+              "examples": [
+                "A swarm of reporters followed the actor to his car."
+              ]
             }
           ],
           "usage": "Swarm is used for large moving groups of insects, and by extension for crowds of people moving busily ('swarms of tourists'). A flock is used for birds or sheep, a herd for cattle and a school or shoal for fish.",
@@ -1365,7 +1374,7 @@
           "word": "rainforest",
           "pos": "noun",
           "stage": 3,
-          "definition": "a thick forest of tall trees in a tropical area where it rains a lot",
+          "definition": "a thick forest of tall trees in an area, usually a tropical one, where it rains a lot",
           "uz": "tropik yomg'ir o'rmoni",
           "collocations": [
             "tropical rainforest",
@@ -1417,8 +1426,7 @@
           ],
           "example": "Fish and seabirds abound in the cold, nutrient-rich waters off the coast.",
           "synonyms": [
-            "be plentiful",
-            "proliferate"
+            "be plentiful"
           ],
           "ipa": {
             "uk": "/əˈbaʊnd/",
@@ -1913,7 +1921,7 @@
           "example": "Under the peace agreement, both militias agreed to disarm within six months.",
           "synonyms": [
             "demilitarize",
-            "demobilize"
+            "lay down arms"
           ],
           "ipa": {
             "uk": "/dɪsˈɑːm/",
@@ -2016,7 +2024,7 @@
           "word": "adjourn",
           "pos": "verb",
           "stage": 3,
-          "definition": "to stop a meeting, trial or official discussion for a period of time",
+          "definition": "to stop a meeting, trial or official discussion for a period of time, or to be stopped in this way",
           "uz": "(majlis, sudni) to'xtatib turmoq, keyinga qoldirmoq",
           "collocations": [
             "adjourn the meeting",
@@ -2026,8 +2034,7 @@
           ],
           "example": "The judge adjourned the trial until next week so that new evidence could be examined.",
           "synonyms": [
-            "suspend",
-            "postpone"
+            "suspend"
           ],
           "ipa": {
             "uk": "/əˈdʒɜːn/",
@@ -2050,7 +2057,15 @@
             "The hearing was adjourned after the defendant fell ill.",
             "Talks were adjourned without any agreement being reached."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "formal or humorous",
+              "definition": "(followed by 'to') to go to another place together, especially in order to relax",
+              "examples": [
+                "After the lecture, we adjourned to a nearby café."
+              ]
+            }
+          ],
           "usage": "Adjourn is formal and used for official meetings, courts and parliaments; it means stopping now and continuing later. Postpone means moving an event to a later time before it starts; cancel means it will not happen at all.",
           "family": [
             {
@@ -2743,7 +2758,15 @@
             "Many graduates now do a short stint abroad to improve their job prospects.",
             "During his stint in the army, he learned to speak three languages."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "pos": "verb",
+              "definition": "(usually in negative sentences, followed by 'on') to provide or use only a small amount of something",
+              "examples": [
+                "The hosts certainly did not stint on food at the wedding."
+              ]
+            }
+          ],
           "usage": "Stint refers to a limited period in a job or role, often temporary. Spell is a similar but more general word ('a spell of bad weather'); term is used for official fixed periods, such as a term of office.",
           "family": [],
           "levelSource": "estimate"
@@ -3523,9 +3546,9 @@
           ],
           "senses": [
             {
-              "definition": "to officially make someone a bishop or priest",
+              "definition": "to officially make somebody a bishop in a religious ceremony",
               "examples": [
-                "She was the first woman to be consecrated in the diocese."
+                "She was consecrated as a bishop in front of a congregation of two thousand people."
               ]
             },
             {
@@ -3994,7 +4017,7 @@
           "word": "hypnosis",
           "pos": "noun",
           "stage": 3,
-          "definition": "an artificially produced state like sleep, in which a person's mind is very open to suggestions",
+          "definition": "a state like deep sleep in which a person's mind is very open to suggestions, or the practice of putting people into this state",
           "uz": "gipnoz",
           "collocations": [
             "under hypnosis",
@@ -4075,7 +4098,14 @@
             "Advertisers use nostalgic images to make products seem familiar and trustworthy.",
             "Psychologists have found that nostalgic thinking can reduce feelings of loneliness."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "(of a place, object, song or event) making you remember a happy time in the past",
+              "examples": [
+                "The exhibition offers a nostalgic look at seaside holidays in the 1950s."
+              ]
+            }
+          ],
           "usage": "Nostalgic is usually positive or neutral, mixing pleasure and sadness. Sentimental suggests too much emotion, often in a weak or silly way; wistful suggests quiet sadness about something you cannot have.",
           "family": [
             {
@@ -4609,6 +4639,13 @@
               "definition": "a large public exhibition of art, products or achievements",
               "examples": [
                 "The Paris exposition of 1889 gave the world the Eiffel Tower."
+              ]
+            },
+            {
+              "label": "literature",
+              "definition": "the part of a story, play or film that gives background information about the characters and situation",
+              "examples": [
+                "The first chapter is mostly exposition, introducing the family and the troubled history of their farm."
               ]
             }
           ],
@@ -5168,7 +5205,15 @@
             "Migrating birds feel an irresistible urge to fly south as the days shorten.",
             "The argument for change was presented as irresistible."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "so attractive or enjoyable that you cannot stop yourself from wanting it",
+              "examples": [
+                "The smell of fresh bread from the bakery was irresistible.",
+                "Low prices and warm weather make the island irresistible to tourists."
+              ]
+            }
+          ],
           "usage": "Irresistible can describe strong forces or pressures ('irresistible pressure') and also things that are very attractive ('an irresistible offer'). Compelling is used more for arguments and evidence.",
           "family": [
             {
@@ -5430,7 +5475,7 @@
           "word": "normalize",
           "pos": "verb",
           "stage": 2,
-          "definition": "to make something seem normal or acceptable, or to return to a normal situation",
+          "definition": "to make something, especially something bad or unusual, begin to seem normal and acceptable",
           "uz": "me'yorlashtirmoq, odatiy holga keltirmoq",
           "collocations": [
             "normalize relations",
@@ -5440,8 +5485,7 @@
           ],
           "example": "Critics argue that some video games normalize violence among young players.",
           "synonyms": [
-            "standardize",
-            "regularize"
+            "legitimize"
           ],
           "ipa": {
             "uk": "/ˈnɔːməlaɪz/",
@@ -5463,7 +5507,22 @@
             "Campaigners want to normalize conversations about mental health in the workplace.",
             "Researchers normalized the data to allow fair comparisons between countries of different sizes."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "to return to a normal or friendly state, or to make a situation do this",
+              "examples": [
+                "The two countries agreed to normalize relations after decades of hostility.",
+                "Prices are expected to normalize once supplies recover."
+              ]
+            },
+            {
+              "label": "technical",
+              "definition": "to adjust data to a common scale so that different results can be compared fairly",
+              "examples": [
+                "The researchers normalized the test scores so that students from different countries could be compared."
+              ]
+            }
+          ],
           "usage": "Normalize has three common uses: making something socially acceptable (often critical: 'normalize hate speech'), restoring normal relations between countries, and adjusting data in statistics. British texts may spell it normalise.",
           "family": [
             {
@@ -5619,9 +5678,10 @@
           ],
           "senses": [
             {
-              "definition": "to cause a train to leave the rails",
+              "definition": "(of a train) to come off the rails, or to make a train do this",
               "examples": [
-                "The train was derailed by a landslide near the tunnel."
+                "The train was derailed by a landslide near the tunnel.",
+                "Two carriages derailed as the train entered the station, but nobody was hurt."
               ]
             }
           ],

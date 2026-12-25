@@ -49,6 +49,12 @@
               "examples": [
                 "Many readers were repelled by the violence described in the novel."
               ]
+            },
+            {
+              "definition": "to fight an attacker successfully and force them to go back",
+              "examples": [
+                "The small garrison repelled three attacks before help arrived."
+              ]
             }
           ],
           "usage": "Repel is used in science for forces and substances that push things away (magnets, electric charges, water, insects) and in military contexts for fighting off an attack. Do not confuse it with 'repeal', which means to cancel a law.",
@@ -884,10 +890,7 @@
             "administer anesthesia"
           ],
           "example": "Before the discovery of anesthesia in the 1840s, surgery was performed on fully conscious patients.",
-          "synonyms": [
-            "sedation",
-            "narcosis"
-          ],
+          "synonyms": [],
           "ipa": {
             "uk": "/ˌænəsˈθiːziə/",
             "us": "/ˌænəsˈθiːʒə/"
@@ -904,7 +907,15 @@
             "Local anesthesia numbs only a small area, so the patient stays awake.",
             "Advances in anesthesia allowed surgeons to perform longer and more complex operations."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "medical",
+              "definition": "the state of being unable to feel anything, especially pain",
+              "examples": [
+                "The injection produces complete anesthesia of the lower jaw."
+              ]
+            }
+          ],
           "usage": "Anesthesia is the American spelling; British English uses 'anaesthesia'. 'General anesthesia' makes the patient unconscious, while 'local anesthesia' numbs one part of the body. The drug itself is an 'anesthetic'.",
           "family": [
             {
@@ -933,7 +944,7 @@
           "example": "If left untreated, high blood pressure can lead to heart attacks and strokes.",
           "synonyms": [
             "unprocessed",
-            "neglected"
+            "raw"
           ],
           "ipa": {
             "uk": "/ʌnˈtriːtɪd/",
@@ -1065,6 +1076,20 @@
               "examples": [
                 "The report did not offer a solitary piece of evidence for its claims."
               ]
+            },
+            {
+              "definition": "(of an activity) done alone, without other people",
+              "examples": [
+                "Writing a novel is a solitary occupation that can take years."
+              ]
+            },
+            {
+              "pos": "noun",
+              "label": "informal",
+              "definition": "solitary confinement, a punishment in which a prisoner is kept alone in a separate cell",
+              "examples": [
+                "After the fight, he spent two weeks in solitary."
+              ]
             }
           ],
           "usage": "Solitary is more formal than 'alone' or 'lonely'. It describes a habit or state, not a feeling: a solitary person may be perfectly happy, while a 'lonely' one is sad. In zoology it is the opposite of 'social'.",
@@ -1090,8 +1115,7 @@
           ],
           "example": "The seeds will only germinate if the soil is kept moist.",
           "synonyms": [
-            "damp",
-            "humid"
+            "damp"
           ],
           "ipa": {
             "uk": "/mɔɪst/",
@@ -1182,9 +1206,7 @@
             "at a latitude of"
           ],
           "example": "Days are much longer in summer at high latitudes near the poles.",
-          "synonyms": [
-            "parallel"
-          ],
+          "synonyms": [],
           "ipa": {
             "uk": "/ˈlætɪtjuːd/",
             "us": "/ˈlætɪtuːd/"
@@ -1207,6 +1229,12 @@
                 "Teachers were given considerable latitude in how they taught the curriculum."
               ],
               "label": "formal"
+            },
+            {
+              "definition": "latitudes: regions that are a particular distance from the equator",
+              "examples": [
+                "Few trees can survive the long winters of these northern latitudes."
+              ]
             }
           ],
           "usage": "In geography latitude means north–south position and 'longitude' means east–west position; a simple trick is that lines of latitude lie 'flat' around the globe. In formal writing latitude can also mean freedom to act.",
@@ -1359,8 +1387,8 @@
           ],
           "example": "As top carnivores, wolves help to control deer populations.",
           "synonyms": [
-            "predator",
-            "meat-eater"
+            "meat-eater",
+            "flesh-eater"
           ],
           "ipa": {
             "uk": "/ˈkɑːnɪvɔː(r)/",
@@ -1488,7 +1516,14 @@
             "The train left the tracks and rolled down a steep embankment.",
             "Rising sea levels mean that coastal embankments must be raised and strengthened."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "a steep slope of earth at the side of a road or railway",
+              "examples": [
+                "The bus left the road and rolled down a steep embankment."
+              ]
+            }
+          ],
           "usage": "An embankment is any raised bank of earth or stone, used for flood defence or to carry roads and railways. 'Levee' is the usual American word for a river flood bank, and 'dyke' is common for sea defences in the Netherlands and Britain.",
           "family": [
             {
@@ -1652,8 +1687,8 @@
           ],
           "example": "The suspect was arrested in Spain and extradited to Britain to face trial.",
           "synonyms": [
-            "deport",
-            "hand over"
+            "hand over",
+            "surrender"
           ],
           "ipa": {
             "uk": "/ˈekstrədaɪt/",
@@ -1746,8 +1781,7 @@
           ],
           "example": "The government imposed a night-time curfew after several days of riots.",
           "synonyms": [
-            "restriction",
-            "lockdown"
+            "restriction"
           ],
           "ipa": {
             "uk": "/ˈkɜːfjuː/",
@@ -1764,7 +1798,14 @@
             "Some towns have introduced a curfew for teenagers to reduce late-night crime.",
             "Anyone found on the streets after the curfew could be arrested."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "a time set by parents or a school by which a young person must be home",
+              "examples": [
+                "Her parents gave her a ten o'clock curfew on school nights."
+              ]
+            }
+          ],
           "usage": "A curfew sets a time after which people must stay at home; a 'lockdown' is wider and stops people leaving home at almost any time. Common verbs are 'impose', 'lift' and 'break'. Parents may also set a curfew for their children.",
           "levelSource": "estimate"
         },
@@ -1934,7 +1975,15 @@
             "Companies that pollute rivers will be heavily penalized under the new law.",
             "The current system penalizes people who work part-time."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "sport",
+              "definition": "to punish a player or team for breaking a rule by giving an advantage to the other side",
+              "examples": [
+                "The referee penalized the defender for holding his opponent's shirt."
+              ]
+            }
+          ],
           "usage": "Penalize is used both for official punishment (fines, points taken away) and for rules that unfairly disadvantage a group, which is common in argument essays. British English may spell it 'penalise'. 'Punish' is stronger and more personal.",
           "family": [
             {
@@ -2400,7 +2449,15 @@
             "Several hospitals were downgraded after inspectors found serious failings.",
             "Investors sold their shares when analysts downgraded the company."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "pos": "noun",
+              "definition": "a change to a lower rank, level or value",
+              "examples": [
+                "The bank's shares fell sharply after the ratings downgrade."
+              ]
+            }
+          ],
           "usage": "Downgrade is common in economics and news for ratings, forecasts, storms and jobs; the opposite is 'upgrade'. 'Demote' is used mainly for people moved to a lower job.",
           "levelSource": "estimate"
         },
@@ -2527,7 +2584,14 @@
             "The style of pottery helps archaeologists date the layers of a site.",
             "The village has been famous for its blue-glazed pottery for centuries."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "a workshop or factory where clay pots and dishes are made",
+              "examples": [
+                "Tourists can visit a small pottery on the edge of the village."
+              ]
+            }
+          ],
           "usage": "Pottery is uncountable; say 'a piece of pottery' or 'a pot', not 'a pottery' (except for a workshop where pots are made). 'Ceramics' is broader and more technical, including tiles and industrial materials.",
           "family": [
             {
@@ -2814,6 +2878,13 @@
                 "Many small firms feel shackled by complex regulations."
               ],
               "pos": "verb"
+            },
+            {
+              "pos": "verb",
+              "definition": "to fasten metal rings and chains on a prisoner's wrists or ankles",
+              "examples": [
+                "Guards shackled the two men together before moving them to another prison."
+              ]
             }
           ],
           "usage": "Shackles is usually plural. It is very common figuratively in 'the shackles of' (poverty, tradition, debt) and 'throw off the shackles'. As a verb, 'be shackled by' means to be held back by rules or circumstances.",
@@ -3257,8 +3328,7 @@
           ],
           "example": "Advances in robotics have allowed car factories to operate with very few workers.",
           "synonyms": [
-            "robot engineering",
-            "automation"
+            "robot engineering"
           ],
           "ipa": {
             "uk": "/rəʊˈbɒtɪks/",
@@ -3437,7 +3507,6 @@
           ],
           "example": "In her speech, the minister alluded to problems within the party without naming anyone.",
           "synonyms": [
-            "refer to",
             "hint at"
           ],
           "ipa": {
@@ -3796,8 +3865,7 @@
           ],
           "example": "In the foreground of the painting, two farmers are resting under a tree.",
           "synonyms": [
-            "front",
-            "forefront"
+            "front"
           ],
           "ipa": {
             "uk": "/ˈfɔːɡraʊnd/",
@@ -3821,6 +3889,12 @@
                 "The exhibition foregrounds the role of women in the independence movement."
               ],
               "pos": "verb"
+            },
+            {
+              "definition": "an important position that people notice most",
+              "examples": [
+                "The scandal has kept the issue of data privacy in the foreground."
+              ]
             }
           ],
           "usage": "Foreground is the opposite of 'background' in pictures and views. In academic writing, the verb 'foreground' (to give something special attention) is common in the humanities and social sciences. 'Forefront' is used for positions of leadership: at the forefront of research.",
@@ -3951,7 +4025,15 @@
             "The country's economy was in a dire state after years of war.",
             "Ignoring the problem could have dire consequences for future generations."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "British, informal",
+              "definition": "of very poor quality",
+              "examples": [
+                "The acting was dire, and half the audience left before the end."
+              ]
+            }
+          ],
           "usage": "Dire is used for serious situations, warnings and needs, and it is common in fixed phrases such as 'dire consequences', 'in dire need' and 'in dire straits'. It is stronger than 'bad' and more formal than 'terrible'. It is not normally used to describe people.",
           "levelSource": "estimate"
         },
@@ -4142,7 +4224,7 @@
           "example": "Snow leopards are elusive animals that are rarely seen in the wild.",
           "synonyms": [
             "hard to find",
-            "intangible"
+            "hard to catch"
           ],
           "ipa": {
             "uk": "/iˈluːsɪv/",
@@ -4226,7 +4308,7 @@
           "example": "Sand carried by the wind is highly abrasive and slowly wears down rocks.",
           "synonyms": [
             "rough",
-            "harsh"
+            "scratchy"
           ],
           "ipa": {
             "uk": "/əˈbreɪsɪv/",
@@ -4248,6 +4330,13 @@
               "definition": "rude and unkind in a way that may upset people",
               "examples": [
                 "His abrasive manner made him unpopular with colleagues."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a rough substance used for cleaning a surface or making it smooth",
+              "examples": [
+                "Sand was once used as an abrasive for cleaning pots."
               ]
             }
           ],
@@ -4493,6 +4582,12 @@
                 "Wind rippled the surface of the lake."
               ],
               "pos": "verb"
+            },
+            {
+              "definition": "a sound or feeling that spreads gently through a group of people",
+              "examples": [
+                "A ripple of laughter ran through the audience."
+              ]
             }
           ],
           "usage": "Ripple literally means a small wave on water, but in academic and news writing the phrase 'ripple effect' is extremely common for a chain of indirect consequences. 'A ripple of' can also describe a sound or feeling spreading through a group.",
@@ -4579,6 +4674,12 @@
               "definition": "an upward slope or path",
               "examples": [
                 "The road makes a steep ascent through the forest."
+              ]
+            },
+            {
+              "definition": "the process of becoming more powerful, important or successful",
+              "examples": [
+                "The book describes her ascent from junior clerk to prime minister."
               ]
             }
           ],
@@ -4819,6 +4920,25 @@
               ],
               "pos": "noun",
               "label": "business"
+            },
+            {
+              "definition": "(of your stomach) to feel unpleasant because you are nervous, disgusted or ill",
+              "examples": [
+                "My stomach churned as I waited outside the interview room."
+              ]
+            },
+            {
+              "definition": "to turn and shake milk or cream until it becomes butter",
+              "examples": [
+                "On many farms, women churned butter by hand every week."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a container in which milk or cream is shaken to make butter",
+              "examples": [
+                "The museum displays a wooden churn from the eighteenth century."
+              ]
             }
           ],
           "usage": "Churn literally describes violent movement of liquid, but in journalism it is very common in 'churn out', which is slightly negative and suggests mass production with little care for quality. In business, 'churn' is the rate of losing customers. If your stomach churns, you feel nervous or sick.",
@@ -4932,6 +5052,29 @@
                 "The carpet was tacked down at the edges."
               ],
               "pos": "verb"
+            },
+            {
+              "pos": "verb",
+              "definition": "(usually 'tack on') to add something extra at the end, often without much planning or care",
+              "examples": [
+                "A short section on costs was tacked on at the end of the report."
+              ]
+            },
+            {
+              "pos": "verb",
+              "label": "sailing",
+              "definition": "to sail in a series of changing directions so that a boat can move towards the wind",
+              "examples": [
+                "The yacht had to tack several times before it reached the harbour."
+              ]
+            },
+            {
+              "pos": "verb",
+              "label": "sewing",
+              "definition": "to join pieces of cloth temporarily with long, loose stitches",
+              "examples": [
+                "Tack the lining in place first, then sew it with small stitches."
+              ]
             }
           ],
           "usage": "Tack meaning 'approach' is common in journalism in fixed phrases such as 'change tack' and 'take a different tack'; it comes from sailing, where boats change direction to use the wind. 'Approach' is the neutral academic equivalent. It is 'tack', not 'tact'.",
@@ -5328,7 +5471,15 @@
             "Few historians had firsthand knowledge of the archives before they were opened.",
             "Journalists who witnessed the events firsthand described scenes of chaos."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "pos": "adverb",
+              "definition": "by seeing, doing or experiencing something yourself, not by being told about it",
+              "examples": [
+                "The journalists wanted to see firsthand how the flood had affected local families."
+              ]
+            }
+          ],
           "usage": "Firsthand (also written 'first-hand') can be an adjective (firsthand experience) or an adverb (see it firsthand). It is the opposite of 'secondhand' information. In research, a 'firsthand account' is a primary source.",
           "levelSource": "estimate"
         },

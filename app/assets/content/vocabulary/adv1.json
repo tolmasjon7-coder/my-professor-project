@@ -19,10 +19,7 @@
             "infrared images"
           ],
           "example": "Snakes such as pythons can detect the infrared radiation given off by warm-blooded prey.",
-          "synonyms": [
-            "thermal",
-            "heat-sensing"
-          ],
+          "synonyms": [],
           "ipa": {
             "uk": "/ˌɪnfrəˈred/",
             "us": "/ˌɪnfrəˈred/"
@@ -153,7 +150,7 @@
           "word": "aperture",
           "pos": "noun",
           "stage": 3,
-          "definition": "a small opening, especially the adjustable hole in a camera or telescope that controls how much light passes through",
+          "definition": "a small opening, or the opening that lets light into a camera, telescope or similar instrument",
           "uz": "teshik, tirqish; (kamera) diafragma",
           "collocations": [
             "a narrow aperture",
@@ -225,15 +222,7 @@
             "Relying on simple metrics can encourage employees to meet targets rather than do good work.",
             "The study proposed new metrics for comparing biodiversity across habitats."
           ],
-          "senses": [
-            {
-              "definition": "relating to the system of measurement based on metres, kilograms and litres",
-              "examples": [
-                "Most countries adopted the metric system during the nineteenth and twentieth centuries."
-              ],
-              "pos": "adjective"
-            }
-          ],
+          "senses": [],
           "usage": "Metrics is common in business, science and policy writing for numbers that track performance; indicators is a close, slightly more general synonym. Do not confuse metrics with metric (adjective), as in 'the metric system'.",
           "family": [
             {
@@ -251,7 +240,7 @@
           "word": "dorsal",
           "pos": "adjective",
           "stage": 3,
-          "definition": "on or relating to the back or upper surface of an animal, fish or plant",
+          "definition": "on or relating to the back or upper side of an animal or of a part of its body",
           "uz": "orqa tomondagi, dorsal",
           "collocations": [
             "dorsal fin",
@@ -887,7 +876,7 @@
           "word": "uptake",
           "pos": "noun",
           "stage": 3,
-          "definition": "the process by which a substance is taken in by a plant, animal or body; also, the rate at which people start to use something new",
+          "definition": "the process by which a substance is taken in by a plant, an animal or part of the body",
           "uz": "o'zlashtirish, so'rilish; qabul qilinishi",
           "collocations": [
             "the uptake of",
@@ -898,7 +887,7 @@
           "example": "Warmer soil temperatures can increase the uptake of nitrogen by plant roots.",
           "synonyms": [
             "absorption",
-            "take-up"
+            "intake"
           ],
           "ipa": {
             "uk": "/ˈʌpteɪk/",
@@ -919,7 +908,21 @@
             "The government introduced subsidies to encourage the uptake of electric vehicles.",
             "Measuring oxygen uptake is a standard way to assess an athlete's fitness."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "the number of people who accept or start to use something new that is offered to them",
+              "examples": [
+                "Uptake of the free training courses was much higher among women than men."
+              ]
+            },
+            {
+              "label": "informal",
+              "definition": "(quick/slow on the uptake) quick or slow to understand something",
+              "examples": [
+                "He was a little slow on the uptake, so she explained the rules again."
+              ]
+            }
+          ],
           "usage": "In science, uptake means absorption of a substance by cells, roots or organs; in policy writing, it means how many people start using a service or product ('the uptake of the vaccine'). Take-up is a common British synonym for the second meaning.",
           "family": [],
           "levelSource": "estimate"
@@ -1740,7 +1743,7 @@
           "word": "caucus",
           "pos": "noun",
           "stage": 2,
-          "definition": "a group of members of a political party or organization who share particular interests, or a meeting at which such members choose candidates or decide policy",
+          "definition": "a group of members of a political party or organization who share particular interests or act together",
           "uz": "kokus (partiya a'zolari guruhi yoki yig'ilishi)",
           "collocations": [
             "the party caucus",
@@ -1778,6 +1781,13 @@
               ],
               "pos": "verb",
               "label": "politics"
+            },
+            {
+              "label": "American politics",
+              "definition": "a local meeting at which members of a political party help to choose a candidate for an election",
+              "examples": [
+                "Party members gathered in school halls across the state for the first caucus of the campaign."
+              ]
             }
           ],
           "usage": "Caucus is used mainly in American, Canadian, Australian and New Zealand politics. A faction is any group within a party with its own aims, often in conflict with others; a caucus can be an official group or a formal meeting.",
@@ -2337,6 +2347,12 @@
                 "Governments are under pressure to rein in public spending."
               ],
               "pos": "phrasal verb"
+            },
+            {
+              "definition": "(free rein) complete freedom to act or decide as you like",
+              "examples": [
+                "The architects were given free rein to design the museum as they wished."
+              ]
             }
           ],
           "usage": "In academic and news writing, rein appears mainly in fixed expressions: take the reins, free rein, keep a tight rein on, and the phrasal verb rein in. Do not confuse it with reign (a king's period of rule) or rain; the idiom is 'free rein', not 'free reign'.",
@@ -3311,6 +3327,13 @@
                 "Loyalist newspapers condemned the uprising."
               ],
               "pos": "adjective"
+            },
+            {
+              "label": "politics",
+              "definition": "(often Loyalist) in Northern Ireland, a person who strongly supports remaining part of the United Kingdom",
+              "examples": [
+                "The peace talks in Belfast brought together republicans and loyalists for the first time."
+              ]
             }
           ],
           "usage": "Loyalist is used in politics and history for supporters of an existing ruler or government, especially during rebellions. With a capital letter, it often refers to specific historical groups. Supporter is the neutral everyday word.",
@@ -3510,6 +3533,20 @@
                 "The novel was published under a small literary imprint."
               ],
               "label": "technical"
+            },
+            {
+              "pos": "verb",
+              "definition": "to fix an idea, image or experience firmly in somebody's mind or memory",
+              "examples": [
+                "The sight of the burning theatre was imprinted on her memory for ever."
+              ]
+            },
+            {
+              "pos": "verb",
+              "definition": "to press or print a mark or design onto a surface",
+              "examples": [
+                "Each clay tile was imprinted with the maker's initials before it was fired."
+              ]
             }
           ],
           "usage": "Imprint (noun) is stressed on the first syllable, and the verb on the second (/ɪmˈprɪnt/). It suggests a deep, long-lasting influence; impression is lighter and is often about the effect someone or something has on your opinion.",
@@ -3863,6 +3900,12 @@
               "examples": [
                 "Both armies agreed to disengage and pull back from the border."
               ]
+            },
+            {
+              "definition": "to separate a part of a machine from another part, or to free something from what is holding it",
+              "examples": [
+                "The driver must disengage the clutch smoothly to avoid damaging the gears."
+              ]
             }
           ],
           "usage": "Disengage is common in education and workplace research for losing interest or involvement; the noun disengagement and adjective disengaged are frequent. Withdraw is more general; detach suggests physical or emotional separation.",
@@ -4149,6 +4192,13 @@
                 "The government won the vote with a wafer-thin majority."
               ],
               "pos": "adjective"
+            },
+            {
+              "label": "religion",
+              "definition": "a thin, round piece of special bread given to people during a Christian church service",
+              "examples": [
+                "The priest placed a wafer in the hands of each worshipper."
+              ]
             }
           ],
           "usage": "In technology, wafer refers to the thin disc of silicon on which chips are built; in everyday English, it is a light biscuit. 'Wafer-thin' is a common expression in journalism for a very small margin.",
@@ -4245,6 +4295,13 @@
                 "The small boat keeled over in the storm."
               ],
               "pos": "phrasal verb"
+            },
+            {
+              "pos": "phrase",
+              "definition": "(on an even keel) steady and calm, without sudden changes or problems",
+              "examples": [
+                "The new finance minister managed to put the economy back on an even keel."
+              ]
             }
           ],
           "usage": "Keel is a technical shipbuilding word, but learners mainly meet it in the idiom 'on an even keel', meaning steady and without sudden changes, which is common in economic and political writing. Do not confuse keel with hull, which is the whole outer body of a ship.",
@@ -4356,6 +4413,19 @@
               "definition": "an attractive appearance that hides something less good",
               "examples": [
                 "The new figures put a positive gloss on a very difficult year."
+              ]
+            },
+            {
+              "pos": "verb",
+              "definition": "to add a short note or translation explaining a difficult word or passage",
+              "examples": [
+                "The editor has glossed all the unfamiliar dialect words at the foot of each page."
+              ]
+            },
+            {
+              "definition": "a type of paint or make-up that gives a shiny surface",
+              "examples": [
+                "The doors were painted in white gloss, while the walls had a matt finish."
               ]
             }
           ],
@@ -5152,6 +5222,13 @@
               ],
               "pos": "noun",
               "label": "British"
+            },
+            {
+              "pos": "noun",
+              "definition": "an occasion when you try on clothes that are being made or altered for you, to check the size",
+              "examples": [
+                "The bride had three fittings before her dress was finally ready."
+              ]
             }
           ],
           "usage": "Fitting is formal and is often used about tributes, memorials and endings that are morally or emotionally right. Appropriate and suitable are more general and practical.",
@@ -5475,6 +5552,12 @@
                 "Her membership lapsed when she forgot to pay the fee."
               ],
               "pos": "verb"
+            },
+            {
+              "definition": "a period of time that passes between two events",
+              "examples": [
+                "After a lapse of twenty years, the two scientists began working together again."
+              ]
             }
           ],
           "usage": "Lapse suggests a temporary failure, usually by someone who normally does things well. Slip is less formal and is often used for small mistakes. As a verb, lapse into describes moving into a worse state, such as silence, poverty or disuse.",
@@ -5577,6 +5660,12 @@
               "examples": [
                 "The report distills ten years of research into twenty pages.",
                 "Her advice was distilled from decades of experience."
+              ]
+            },
+            {
+              "definition": "to make a strong alcoholic drink, or a substance such as an oil, by heating a liquid and cooling the gas",
+              "examples": [
+                "The island's farmers have distilled whisky from local barley for centuries."
               ]
             }
           ],
@@ -5686,7 +5775,7 @@
           ],
           "senses": [
             {
-              "definition": "(in statistics, of a distribution) to have more values on one side of the average than the other",
+              "definition": "(in statistics, usually passive) to make a distribution uneven, with a long tail of values on one side",
               "examples": [
                 "Income data are usually skewed to the right, with a long tail of very high earners."
               ],
@@ -5861,6 +5950,12 @@
                 "On hot days, a large tree can transpire hundreds of litres of water."
               ],
               "label": "biology"
+            },
+            {
+              "definition": "to happen",
+              "examples": [
+                "Neither side would reveal what had transpired during the private meeting."
+              ]
             }
           ],
           "usage": "Transpire is formal and mainly used in 'it transpired that ...' to mean a fact became known. Some careful writers object to using it simply to mean 'happen', so prefer occur or take place in essays. In biology, transpiration is the loss of water through leaves.",
@@ -5972,6 +6067,13 @@
               "definition": "(of a person) not sure whether something is good or true",
               "examples": [
                 "Local residents were dubious about the benefits of the new airport."
+              ]
+            },
+            {
+              "label": "ironic",
+              "definition": "(of an honour or distinction) not really something to be proud of or pleased about",
+              "examples": [
+                "The city has the dubious distinction of having the most polluted air in the region."
               ]
             }
           ],

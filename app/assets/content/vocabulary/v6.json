@@ -1811,7 +1811,7 @@
             "Scheduled power cuts were introduced to save electricity during the energy crisis."
           ],
           "senses": [],
-          "usage": "Power cut is the common British phrase; power outage is more American and more formal, and blackout usually suggests a total loss of power over a wide area. Do not say 'electricity was cut off' unless the supplier stopped it on purpose, for example because a bill was unpaid.",
+          "usage": "Power cut is the common British phrase; power outage is more American and more formal, and blackout usually suggests a total loss of power over a wide area. When people say that their electricity was cut off, they often mean that the supplier stopped it on purpose, for example because a bill was unpaid.",
           "family": [
             {
               "word": "power outage",
@@ -4496,7 +4496,7 @@
             "Road charges are highest during the evening rush hour."
           ],
           "senses": [],
-          "usage": "Rush hour usually takes 'the' (in the rush hour) and is hyphenated before a noun (rush-hour traffic). Peak hours or peak times is more formal and is also used for electricity and phone networks.",
+          "usage": "Rush hour is used with or without 'the' (in the rush hour, during rush hour, at rush hour) and is hyphenated before a noun (rush-hour traffic). Peak hours or peak times is more formal and is also used for electricity and phone networks.",
           "family": [
             {
               "word": "rush",
@@ -5027,7 +5027,14 @@
             "Park-and-ride buses run every ten minutes to the city centre.",
             "Park-and-ride works best when parking in the centre is expensive and limited."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "a car park of this kind, where drivers change to a bus or train",
+              "examples": [
+                "We left the car at the park-and-ride and took a bus to the cathedral."
+              ]
+            }
+          ],
           "usage": "Park-and-ride is written with hyphens and can be used as a noun (use park-and-ride) or before another noun (a park-and-ride scheme). It is a British term mostly used in planning and transport policy.",
           "family": [
             {
@@ -5723,7 +5730,7 @@
           "example": "Restricting vehicular access to the old town has made it quieter and more attractive to visitors.",
           "synonyms": [
             "motor",
-            "automotive"
+            "motorised"
           ],
           "ipa": {
             "uk": "/vəˈhɪkjələ(r)/",

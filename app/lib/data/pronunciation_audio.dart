@@ -27,10 +27,26 @@ class PronunciationAudio extends ChangeNotifier {
   String? playingWord;
   Accent? playingAccent;
 
-  static String fileNameFor(String word) => word
-      .toLowerCase()
-      .replaceAll(RegExp(r'[^a-z0-9]+'), '_')
-      .replaceAll(RegExp(r'^_+|_+$'), '');
+  static String fileNameFor(String word) =>
+      _ownFile[word] ??
+      word
+          .toLowerCase()
+          .replaceAll(RegExp(r'[^a-z0-9]+'), '_')
+          .replaceAll(RegExp(r'^_+|_+$'), '');
+
+  /// Words whose plain name belongs to another reading ("us" and "US").
+  static const _ownFile = {
+    'it': 'it_word', // IT
+    'us': 'us_word', // US
+    'who': 'who_word', // WHO
+    'am': 'am_word', // AM
+    'an': 'an_word', // AN
+    'me': 'me_word', // ME
+    'or': 'or_word', // OR
+    'Ms.': 'ms_title', // ms
+    'no.': 'number',
+    'var.': 'variety', // var
+  };
 
   /// Reads the list of recordings. Safe to call more than once.
   Future<void> load([AssetBundle? bundle]) =>

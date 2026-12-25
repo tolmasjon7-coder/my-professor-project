@@ -71,7 +71,11 @@ void main() {
     };
     expect({for (final w in expected.keys) w: links.entryFor(w)?.toLowerCase()},
         expected);
-    for (final w in ['the', 'of', 'something', 'its', 'does', 'x', 'qwertyzz']) {
+    // The small words have a page too.
+    for (final w in ['the', 'of', 'because', 'during', 'which', 'its', 'a']) {
+      expect(links.entryFor(w)?.toLowerCase(), w);
+    }
+    for (final w in ['sth', 'x', 'qwertyzz']) {
       expect(links.entryFor(w), isNull, reason: w);
     }
   });
@@ -85,8 +89,13 @@ void main() {
       'US': 'US', "US's": 'US', 'WHO': 'WHO', 'SOS': 'SOS',
     };
     expect({for (final w in expected.keys) w: links.entryFor(w)}, expected);
-    for (final w in ['us', 'who', 'it', 'NOT', 'AND', 'OR']) {
-      expect(links.entryFor(w), isNull, reason: w);
+    for (final w in ['us', 'who', 'it', 'am', 'me']) {
+      expect(links.entryFor(w), w);
+      expect(dict.lookup(w)!.headword, w);
+      expect(dict.lookup(w.toUpperCase())!.headword, w.toUpperCase());
+    }
+    for (final w in ['NOT', 'AND', 'OR']) {
+      expect(links.entryFor(w), w.toLowerCase());
     }
   });
 
@@ -98,18 +107,18 @@ void main() {
         containsAll(['income', 'children', 'pay', 'café']));
   });
 
-  test('nearly every content word of the IELTS entries has a page', () {
+  test('nearly every word of the IELTS entries has a page', () {
     var linked = 0, missing = 0;
     for (final w in content.allWords) {
       for (final t in [w.definition, w.example, ...w.extraExamples]) {
         for (final m in RegExp(r"[A-Za-z]+").allMatches(t)) {
           final s = m.group(0)!;
-          if (WordLinks.functionWords.contains(s.toLowerCase())) continue;
+          if (s.length < 2) continue;
           links.entryFor(s) == null ? missing++ : linked++;
         }
       }
     }
-    expect(linked / (linked + missing), greaterThan(0.97));
+    expect(linked / (linked + missing), greaterThan(0.985));
   });
 
   testWidgets('a very long synonym fits on a phone screen', (tester) async {
@@ -148,16 +157,16 @@ void main() {
       zoom: ZoomController(),
       child: MaterialApp(
         theme: buildTheme(Brightness.light),
-        home: OpenEntryScreen(entry: dict.lookup('record')!),
+        home: OpenEntryScreen(entry: dict.lookup('abstract')!),
       ),
     ));
     await tester.pump(const Duration(milliseconds: 600));
     expect(Theme.of(tester.element(find.byType(Scaffold))).scaffoldBackgroundColor,
         Colors.white);
-    expect(find.textContaining('The gauge read ‘empty’'), findsOneWidget);
-    await tester.tap(find.text('verb'));
+    expect(find.textContaining('abstract words like ‘truth’'), findsOneWidget);
+    await tester.tap(find.text('adjective'));
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.textContaining('The gauge read'), findsNothing);
+    expect(find.textContaining('abstract words like'), findsNothing);
   });
 
   testWidgets('tapping a word opens its page and back returns', (tester) async {
@@ -202,9 +211,9 @@ void main() {
     // Its definition is selectable text; its words open too.
     final sel = find.byType(SelectableText).first;
     final box = tester.getRect(sel);
-    await tester.tapAt(box.topLeft + const Offset(70, 10)); // "a setting …"
+    await tester.tapAt(box.topLeft + const Offset(70, 10)); // "an event …"
     await tester.pumpAndSettle();
-    expect(page('setting'), findsOneWidget);
+    expect(page('event'), findsOneWidget);
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.pageBack();

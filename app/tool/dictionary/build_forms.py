@@ -34,15 +34,17 @@ lodging mining mistaken molten outraged overgrown penetrating piercing
 pressing prevailing promising railing recurring revolting rewarding rousing
 salaried satisfying shrunken spirited stimulating storied structured stunted
 sunken taxing touching towering trivia troubling trusting unified upsetting
-versed welcoming wording'''.split())
+versed welcoming wording networking martins pilates tees'''.split())
 # Names, not plurals of the common word.
 NAMES = set('''james wales mars alps ganges marseilles hermes hanks hayes hays
 parsons watts welles dawes thebes pyrenees rockies canaries cocos bayes debs
 raffles ceres ares evers'''.split())
 # WordNet's list has the noun only.
-FIX = {'relieves': 'relieve'}
-# Function words; the app does not link them (see WordLinks.functionWords).
-SKIP = set('does has was as his its us this'.split())
+FIX = {'relieves': 'relieve', 'does': 'do', 'has': 'have', 'was': 'be',
+       'cannot': 'can', 'ought': 'ought to', 'per': 'per head',
+       'others': 'other', 'apps': 'app', 'romans': 'roman', 'quakers': 'quaker', "let's": 'let'}
+# Not plurals of "a", "hi", "u".
+SKIP = set('as his its us this'.split())
 
 
 def own_word(w, base):
@@ -116,7 +118,8 @@ for w in words:
         continue
     b = bases(w)
     if w in FIX:
-        out[w] = FIX[w]
+        if known(FIX[w]):
+            out[w] = FIX[w]
     elif b and (w not in general or w in VERB or w not in listed) and not own_word(w, b[0]):
         out[w] = b[0]
 with gzip.open('assets/dictionary/forms.txt.gz', 'wb', 9) as f:

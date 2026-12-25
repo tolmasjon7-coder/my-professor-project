@@ -87,6 +87,19 @@
               "examples": [
                 "The novel tells the story of villagers who rise up against a cruel landowner."
               ]
+            },
+            {
+              "definition": "to move upwards",
+              "examples": [
+                "Thick black smoke was rising from the factory chimneys."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "the process of becoming more important, successful or powerful",
+              "examples": [
+                "The book describes the rise of the merchant class in medieval Italy."
+              ]
             }
           ],
           "usage": "Rise is intransitive: prices rise, rose, have risen; there is no passive, so never write 'were risen'. Use raise (raised, raised) when someone increases something: 'The bank raised interest rates.' The noun is followed by in before the thing that increases: 'a 10% rise in sales'.",
@@ -158,6 +171,12 @@
               "examples": [
                 "The minister declined to comment on the report.",
                 "She declined the invitation because of a prior commitment."
+              ]
+            },
+            {
+              "definition": "to become weaker or worse in quality or condition",
+              "examples": [
+                "Her grandfather's health declined rapidly after the operation."
               ]
             }
           ],
@@ -687,6 +706,19 @@
               "examples": [
                 "We went for a quick dip in the lake before breakfast."
               ]
+            },
+            {
+              "definition": "to move downwards, or to slope down",
+              "examples": [
+                "The sun dipped below the hills and the air turned cold."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a place where the surface of the ground is lower than the area around it",
+              "examples": [
+                "The cyclist disappeared for a moment into a dip in the road."
+              ]
             }
           ],
           "usage": "Dip describes a small, brief fall, so it is weaker than drop or fall and much weaker than plunge. It is often followed by a recovery ('dipped slightly before rising again'). In this meaning the verb is intransitive.",
@@ -696,7 +728,7 @@
           "word": "stabilise",
           "pos": "verb",
           "stage": 2,
-          "definition": "to stop changing and become steady, especially after a period of rapid or unpredictable change",
+          "definition": "to stop changing and become steady, or to make something do this, especially after a period of rapid or unpredictable change",
           "uz": "barqarorlashmoq",
           "collocations": [
             "stabilise at around 20%",
@@ -1682,7 +1714,7 @@
           "word": "accelerate",
           "pos": "verb",
           "stage": 2,
-          "definition": "to happen, develop or increase at a faster rate",
+          "definition": "to happen, develop or increase at a faster rate, or to make something do this",
           "uz": "tezlashmoq",
           "collocations": [
             "growth accelerated",
@@ -2358,8 +2390,7 @@
           ],
           "example": "France and Germany received 89 million and 39 million international visitors respectively in 2019.",
           "synonyms": [
-            "in that order",
-            "correspondingly"
+            "in that order"
           ],
           "ipa": {
             "uk": "/rɪˈspektɪvli/",
@@ -2425,7 +2456,7 @@
           ],
           "senses": [
             {
-              "definition": "to go beyond what is allowed, permitted or necessary",
+              "definition": "to go beyond a legal limit or what is allowed",
               "examples": [
                 "Drivers who exceed the speed limit face heavy fines."
               ]
@@ -3355,6 +3386,18 @@
               "definition": "make-up: substances such as powder and lipstick that people put on their face",
               "examples": [
                 "Actors spend an hour in make-up before every performance."
+              ]
+            },
+            {
+              "definition": "make up your mind: to decide something after thinking about it",
+              "examples": [
+                "She still has not made up her mind which university to apply to."
+              ]
+            },
+            {
+              "definition": "to work extra hours or do something later because you missed it before",
+              "examples": [
+                "Staff who leave early must make up the time later in the week."
               ]
             }
           ],
@@ -4789,7 +4832,7 @@
           "word": "expand",
           "pos": "verb",
           "stage": 1,
-          "definition": "to become larger in size, area or number",
+          "definition": "to become larger, or to make something larger, in size, area or number",
           "uz": "kengaymoq, kattalashmoq",
           "collocations": [
             "the town expanded",
@@ -5618,6 +5661,12 @@
               "examples": [
                 "Visitors often compare the city to Venice because of its canals."
               ]
+            },
+            {
+              "definition": "to look at two or more people or things to see how they are similar or different",
+              "examples": [
+                "The researchers compared the diets of children in urban and rural schools."
+              ]
             }
           ],
           "usage": "In Task 1, use compare when a chart sets two or more items side by side. 'Compare with' is used to examine similarities and differences, and 'compare to' is used to say that one thing is like another, although many writers use them in the same way. Contrast focuses only on differences.",
@@ -5927,6 +5976,13 @@
               "definition": "a period of mental illness caused by stress or anxiety",
               "examples": [
                 "He suffered a nervous breakdown after years of overwork."
+              ]
+            },
+            {
+              "label": "science",
+              "definition": "the process by which a substance separates into simpler parts",
+              "examples": [
+                "Enzymes in the stomach speed up the breakdown of proteins during digestion."
               ]
             }
           ],

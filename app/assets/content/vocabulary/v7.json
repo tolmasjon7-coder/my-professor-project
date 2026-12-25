@@ -192,7 +192,7 @@
             "In mixed-ability classes, teachers often prepare tasks at several levels of difficulty."
           ],
           "senses": [],
-          "usage": "Mixed-ability is an adjective that also combines with 'teaching', 'groups' and 'schools'. It is the opposite of streamed or setted classes, in which pupils are grouped by ability.",
+          "usage": "Mixed-ability is an adjective that also combines with 'teaching', 'groups' and 'schools'. The opposite is streaming or setting, in which pupils are grouped by ability.",
           "family": [
             {
               "word": "mixed-ability",
@@ -366,7 +366,15 @@
             "Fewer students are enrolling in modern language degrees than a decade ago.",
             "Online platforms have enrolled millions of learners from developing countries."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "definition": "to officially arrange for somebody to join a school, course or programme",
+              "examples": [
+                "The researchers enrolled two hundred volunteers in a six-month study of sleep and memory.",
+                "Many parents enrol their children in private language courses at an early age."
+              ]
+            }
+          ],
           "usage": "Enrol is the formal word for officially joining a course or institution; register is very close, and sign up is more informal. British English prefers 'enrol on a course' and spells the word with one l; American English uses 'enroll in'.",
           "family": [
             {
@@ -784,7 +792,7 @@
           "word": "spoon-feed",
           "pos": "verb",
           "stage": 2,
-          "definition": "to give students so much help that they do not need to think for themselves",
+          "definition": "to give students or other people so much help or information that they do not need to think for themselves",
           "uz": "og'ziga chaynab solmoq (hamma narsani tayyor holda berib, mustaqil fikrlashga o'rgatmaslik)",
           "collocations": [
             "spoon-feed students",
@@ -1882,6 +1890,14 @@
               "examples": [
                 "Thousands of voters spoiled their ballot papers in protest."
               ]
+            },
+            {
+              "pos": "noun",
+              "label": "formal",
+              "definition": "(the spoils) goods taken by the winners of a war, or the profits and advantages that somebody gains from success",
+              "examples": [
+                "The victorious generals divided the spoils of war among their loyal supporters."
+              ]
             }
           ],
           "usage": "In the family meaning, spoil is disapproving; indulge is more neutral and formal. British English uses both spoilt and spoiled as past forms, but 'spoilt child' is the usual adjective. Note that the most common general meaning is 'to ruin', as in 'spoil the view'.",
@@ -2755,7 +2771,7 @@
             "A childminder who acts in loco parentis must be able to respond quickly in an emergency."
           ],
           "senses": [],
-          "usage": "In loco parentis is a Latin legal phrase, usually after 'act' or 'stand'; it is not normally used in everyday conversation. It is written in italics in print and is never changed for number (not 'parentes').",
+          "usage": "In loco parentis is a Latin legal phrase, usually after 'act' or 'stand'; it is not normally used in everyday conversation. It is sometimes written in italics and is never changed for number (not 'parentes').",
           "levelSource": "estimate"
         },
         {
@@ -3437,7 +3453,7 @@
           "example": "Indigenous groups continue to campaign for the return of their ancestral land.",
           "synonyms": [
             "inherited",
-            "traditional"
+            "hereditary"
           ],
           "ipa": {
             "uk": "/ænˈsestrəl/",
@@ -3454,7 +3470,15 @@
             "Mining companies have been accused of destroying sites on ancestral land.",
             "Many migrants travel back to visit their ancestral homes at least once in their lives."
           ],
-          "senses": [],
+          "senses": [
+            {
+              "label": "biology",
+              "definition": "relating to the earlier form from which a later animal, plant or language developed",
+              "examples": [
+                "Birds and crocodiles share an ancestral species that lived more than 200 million years ago."
+              ]
+            }
+          ],
           "usage": "Ancestral is used only before a noun (ancestral home, land, traditions). It refers to ancestors, meaning people in your family who lived long ago; do not confuse it with 'descendant', which refers to later generations.",
           "family": [
             {
@@ -5160,6 +5184,12 @@
               "examples": [
                 "The gatekeeper checked every visitor's pass at the entrance."
               ]
+            },
+            {
+              "definition": "a person or organisation that decides who can receive a service or have access to something",
+              "examples": [
+                "Family doctors act as gatekeepers who decide which patients need to see a hospital specialist."
+              ]
             }
           ],
           "usage": "Gatekeeper is a metaphor for any person or organisation that controls access to information, services or opportunities. It is neutral, but writers often use it critically to suggest unfair control.",
@@ -5883,6 +5913,20 @@
               "definition": "an animal or plant on or in which another organism lives",
               "examples": [
                 "Mosquitoes carry the parasite from one host to another."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "a person who introduces a television or radio programme and talks to the guests",
+              "examples": [
+                "The host asked each guest to describe the best advice they had ever received."
+              ]
+            },
+            {
+              "label": "computing",
+              "definition": "to store a website or data on a computer so that people can reach it over the internet",
+              "examples": [
+                "The company hosts websites for thousands of small businesses."
               ]
             }
           ],

@@ -3175,7 +3175,8 @@
               "definition": "(of a page, screen or picture) taller than it is wide",
               "examples": [
                 "The poster should be printed in portrait format, not landscape."
-              ]
+              ],
+              "pos": "adjective"
             }
           ],
           "usage": "A portrait shows a particular person; a picture of yourself is a self-portrait. The verb portray means to show or describe somebody in a particular way, and its noun is portrayal.",
@@ -3351,6 +3352,27 @@
               "definition": "in/out of commission: working or not working",
               "examples": [
                 "Two of the hospital's scanners are out of commission until spare parts arrive."
+              ]
+            },
+            {
+              "definition": "to officially arrange and pay for a report, a study or a piece of equipment",
+              "examples": [
+                "The ministry commissioned an independent study of air quality in the capital."
+              ]
+            },
+            {
+              "pos": "noun",
+              "definition": "the position of an officer in the army, navy or air force",
+              "examples": [
+                "After two years of training, she received her commission as an officer in the navy."
+              ]
+            },
+            {
+              "pos": "noun",
+              "label": "formal",
+              "definition": "the act of doing something wrong or illegal",
+              "examples": [
+                "He was present at the scene but took no part in the commission of the crime."
               ]
             }
           ],
@@ -3571,6 +3593,12 @@
               "definition": "a set of ideas about what is beautiful or artistically important, or a particular style",
               "examples": [
                 "The building reflects the clean, industrial aesthetic of the 1920s."
+              ]
+            },
+            {
+              "definition": "designed to be beautiful and attractive to look at",
+              "examples": [
+                "The new bridge is not particularly aesthetic, but it is strong and cheap to maintain."
               ]
             }
           ],
@@ -4529,8 +4557,7 @@
           ],
           "example": "Engineers apply lubricants to moving parts to reduce friction and stop the parts from overheating.",
           "synonyms": [
-            "resistance",
-            "rubbing"
+            "resistance"
           ],
           "ipa": {
             "uk": "/ˈfrɪkʃn/",
@@ -4552,6 +4579,12 @@
               "definition": "disagreement or tension between people or groups who have different opinions",
               "examples": [
                 "The new rules caused friction between staff and management."
+              ]
+            },
+            {
+              "definition": "the action of one thing rubbing against another",
+              "examples": [
+                "The friction of a badly fitting shoe against the heel soon causes blisters."
               ]
             }
           ],
@@ -5242,7 +5275,7 @@
             "Jet engines contain a turbine that is turned by hot gases."
           ],
           "senses": [],
-          "usage": "A turbine converts the movement of a fluid (air, water, steam or gas) into turning motion; a generator then turns that motion into electricity. Use 'wind turbine', not 'wind mill', for modern machines that generate power.",
+          "usage": "A turbine converts the movement of a fluid (air, water, steam or gas) into turning motion; a generator then turns that motion into electricity. Use 'wind turbine', not 'windmill', for modern machines that generate power.",
           "family": [],
           "levelSource": "estimate"
         },
@@ -6770,8 +6803,7 @@
           ],
           "example": "Fertiliser washed off farmland can trigger algal blooms that block sunlight and use up the oxygen other aquatic life needs.",
           "synonyms": [
-            "algae bloom",
-            "red tide"
+            "algae bloom"
           ],
           "ipa": {
             "uk": "/ˌælɡl ˈbluːm/",
@@ -7043,8 +7075,7 @@
           ],
           "example": "The discovery of hydrothermal vents in the 1970s revealed entire ecosystems that depend on chemical energy rather than sunlight.",
           "synonyms": [
-            "deep-sea vent",
-            "black smoker"
+            "deep-sea vent"
           ],
           "ipa": {
             "uk": "/ˌhaɪdrəʊˌθɜːml ˈvent/",
