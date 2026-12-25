@@ -5,7 +5,9 @@ name: Re-record single words cleanly
 # ielts (the app's own words, collected in ielts/ for bundling), general, or
 # general_fix (words the model pronounced wrongly, read from their IPA), or
 # general_left (words of a chunk whose runner was lost), or general_homographs
-# (phrases with a word of two pronunciations: bass drum, lead glass).
+# (phrases with a word of two pronunciations: bass drum, lead glass), or
+# general_new (words added later, and phrases such as "vis-a-vis" read from
+# corrected IPA).
 on:
   push:
     branches: [audio-packs]
@@ -24,7 +26,7 @@ jobs:
           sparse-checkout: recording
       - id: p
         run: |
-          l=$(head -1 recording/words2-request.txt); n=60; [ "$l" = ielts ] && n=8; [ "$l" = general_fix ] && n=18; [ "$l" = general_left ] && n=8; [ "$l" = general_homographs ] && n=4
+          l=$(head -1 recording/words2-request.txt); n=60; [ "$l" = ielts ] && n=8; [ "$l" = general_fix ] && n=18; [ "$l" = general_left ] && n=8; [ "$l" = general_homographs ] && n=4; [ "$l" = general_new ] && n=14
           { echo "list=$l"; echo "chunks=$n"; echo "matrix=[$(seq -s, 0 $((n-1)))]"; } >> "$GITHUB_OUTPUT"
 
   record:
