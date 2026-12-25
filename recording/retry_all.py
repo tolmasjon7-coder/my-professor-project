@@ -13,6 +13,10 @@ what it heard sounds the same (espeak phonemes at least 85% alike), as in
 the second pass used for the app's IELTS words. An extra sound before the
 word ("a component") is always rejected.
 
+A task of kind "fixed" carries a sixth field, the phonemes to say: sentences
+with a word of two pronunciations that eSpeak reads wrongly ("a lead pipe",
+"she lives here"). The recogniser may spell that word as it sounds (HEARD_AS).
+
 Usage: python retry_all.py CHUNK CHUNKS PART PARTS OUTDIR
 """
 import os, sys, re, json, subprocess, shutil, difflib
@@ -118,6 +122,9 @@ def sounds_same(heard_text, spoken, lang):
 def words(s):
     return [spelling(w) for w in re.sub(r'[^a-z0-9 ]', ' ', norm(s).replace('-', ' ')).split()]
 
+HEARD_AS = {'lead': 'led', 'bow': 'bough', 'bows': 'boughs', 'tear': 'tare', 'read': 'red', 'sow': 'sough',
+            'wound': 'wowned', 'axes': 'axis', 'putting': 'putting'}
+
 # Phrases try the voices the first pass did not use first.
 PHRASE_VOICES = {'uk': ['bf_isabella', 'bm_lewis', 'bf_alice', 'bm_daniel', 'bf_emma', 'bm_george'],
                  'us': ['af_bella', 'am_fenrir', 'af_nicole', 'am_puck', 'af_heart', 'am_michael']}
@@ -129,8 +136,9 @@ mine = [r for i, r in enumerate(mine) if i % parts == part]
 out.mkdir(parents=True, exist_ok=True)
 import os
 log = open(out / f"{os.environ.get('LOG_PREFIX', 'glog')}_{chunk}_{part}.jsonl", 'a')
-for kind, text, key, acc, spoken in mine:
+for kind, text, key, acc, spoken, *more in mine:
     lang = LANG[acc]; best = None
+    say = more[0] if more else None
     if kind == 'word':
         target = phon(text, lang)
         for v, speed in [(v, sp) for sp in (0.9, 1.0) for v in VOICES[acc]]:
@@ -191,13 +199,17 @@ for kind, text, key, acc, spoken in mine:
         target = phon(spoken, lang)
         for v, speed in [(v, sp) for sp in (0.95, 0.85) for v in PHRASE_VOICES[acc]]:
             try:
-                a, sr = k.create(spoken, voice=v, speed=speed, lang=lang)
+                a, sr = (k.create(say, voice=v, speed=speed, lang=lang, is_phonemes=True) if say
+                         else k.create(spoken, voice=v, speed=speed, lang=lang))
             except Exception:
                 break
             a = trim(a, sr); got = heard(a, sr)
-            x, y = words(canon(got)), words(canon(text))
+            for w, sound in HEARD_AS.items() if say else ():
+                if re.search(rf'\b{w}\b', text, re.I) and not re.search(rf'\b{sound}\b', text, re.I):
+                    got = re.sub(rf'\b{sound}\b', w, got, flags=re.I)
+            x, y = words(canon(got)), words(canon(spoken if kind == 'fixed' else text))
             sim = difflib.SequenceMatcher(None, x, y).ratio() if x and y else 0.0
-            if sim < 0.9 and target and sounds_same(canon(got), canon(text), lang):
+            if sim < 0.9 and target and sounds_same(canon(got), canon(spoken if kind == 'fixed' else text), lang):
                 sim = 0.95
             if best is None or sim > best[0]:
                 best = (sim, a, sr, v, got)
