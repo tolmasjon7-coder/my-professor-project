@@ -76,6 +76,20 @@ void main() {
     }
   });
 
+  test('a form does not open an unrelated name, verb or word', () {
+    const expected = {
+      'laws': 'law', 'windows': 'window', 'sessions': 'session',
+      'relieves': 'relieve', 'aides': 'aide', 'leaves': 'leaf',
+      'mistaken': 'mistaken', 'fleeting': 'fleeting', 'pressing': 'pressing',
+      'james': 'James', 'AIDS': 'AIDS', 'LED': 'LED', 'led': 'lead',
+      'US': 'US', "US's": 'US', 'WHO': 'WHO', 'SOS': 'SOS',
+    };
+    expect({for (final w in expected.keys) w: links.entryFor(w)}, expected);
+    for (final w in ['us', 'who', 'it', 'NOT', 'AND', 'OR']) {
+      expect(links.entryFor(w), isNull, reason: w);
+    }
+  });
+
   test('cutting a text loses nothing', () {
     const t = "Low-income families' children (aged 5–7) can't pay £10; café.";
     final p = links.split(t);

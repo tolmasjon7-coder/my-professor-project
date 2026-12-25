@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:english_with_me/data/cefr_levels.dart';
@@ -45,6 +46,41 @@ void main() {
               .length,
           RegExp(r'"level": "').allMatches(text).length,
           reason: f.path);
+    }
+  });
+
+  test('a phrase is not as easy as its words', () {
+    final l = CefrLevels.fromText(
+      list: File('assets/dictionary/cefr_list.tsv').readAsStringSync(),
+      frequency: File('assets/dictionary/levels.txt').readAsStringSync(),
+      judged: File('assets/dictionary/estimates.tsv').readAsStringSync(),
+    );
+    expect(l.ofWord('put off'), (level: 'B1', source: 'estimate'));
+    expect(l.ofWord('break down'), (level: 'B1', source: 'estimate'));
+    expect(l.ofWord('go in for'), (level: 'B1', source: 'estimate'));
+    expect(l.ofWord('dress code')!.level, 'B2');
+    expect(l.ofWord('according to'), (level: 'B1', source: 'CEFR-J'));
+    expect(l.ofWord('red house'), (level: 'A1', source: 'derived'));
+  });
+
+  test('model answers show the same estimates as the Dictionary', () {
+    final judged = {
+      for (final x in File('assets/dictionary/estimates.tsv').readAsLinesSync())
+        x.split('\t').first: x.split('\t').last,
+    };
+    expect(judged['white elephant'] ?? 'C2', 'C2');
+    expect(judged['go on'], 'B1');
+    for (final n in [1, 2]) {
+      final d = jsonDecode(File('assets/model_answers/task$n.json')
+          .readAsStringSync()) as Map<String, dynamic>;
+      for (final a in d['answers'] as List) {
+        for (final w in a['words'] as List) {
+          final j = judged[(w['word'] as String).toLowerCase()];
+          if (j != null && w['rareSense'] != true) {
+            expect(w['level'], j, reason: w['word'] as String);
+          }
+        }
+      }
     }
   });
 }

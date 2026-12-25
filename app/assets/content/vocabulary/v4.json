@@ -310,7 +310,7 @@
             "uk": "/ˌlevl ˈɒf/",
             "us": "/ˌlevl ˈɔːf/"
           },
-          "level": "A2",
+          "level": "C1",
           "forms": "levels off, levelling off, levelled off (US leveling off, leveled off)",
           "patterns": [
             {
@@ -341,7 +341,7 @@
             }
           ],
           "usage": "Level off and level out are almost identical; both are intransitive and are used after a period of rising or falling. Plateau is used mainly after growth, and stabilise suggests settling after a period of unpredictable change. British English doubles the l (levelled, levelling); American English does not.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "downward trend",
@@ -364,7 +364,7 @@
             "uk": "/ˌdaʊnwəd ˈtrend/",
             "us": "/ˌdaʊnwərd ˈtrend/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a downward trend in something",
@@ -381,7 +381,7 @@
           ],
           "senses": [],
           "usage": "Use downward trend for a general fall over a long period, even if there are small rises along the way; for a single fall, use decrease or drop. The opposite is upward trend. Downward is the adjective before a noun; after a verb British English often uses downwards ('prices moved downwards').",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "surge",
@@ -768,7 +768,7 @@
             "uk": "/ˌbɒtəm ˈaʊt/",
             "us": "/ˌbɑːtəm ˈaʊt/"
           },
-          "level": "A1",
+          "level": "C2",
           "forms": "bottoms out, bottoming out, bottomed out",
           "patterns": [
             {
@@ -786,7 +786,7 @@
           ],
           "senses": [],
           "usage": "Use bottom out for a fall that stops at its lowest point, often with the idea that a recovery will follow; it is the opposite of peak. Hit a low and reach a trough are similar. Level off can follow either a rise or a fall and does not stress the lowest point.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "taper off",
@@ -809,7 +809,7 @@
             "uk": "/ˌteɪpər ˈɒf/",
             "us": "/ˌteɪpər ˈɔːf/"
           },
-          "level": "A2",
+          "level": "C2",
           "forms": "tapers off, tapering off, tapered off",
           "patterns": [
             {
@@ -835,7 +835,7 @@
             }
           ],
           "usage": "Taper off describes a gradual decrease that ends close to zero, and it is useful for growth that slowly loses speed. Dwindle is very similar but is used mostly for numbers or supplies; decline does not suggest that the fall ends. Note the spelling: tapered, tapering (one r).",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "edge up",
@@ -858,7 +858,7 @@
             "uk": "/ˌedʒ ˈʌp/",
             "us": "/ˌedʒ ˈʌp/"
           },
-          "level": "B1",
+          "level": "C1",
           "forms": "edges up, edging up, edged up",
           "patterns": [
             {
@@ -883,7 +883,7 @@
             }
           ],
           "usage": "Edge up is common in reports of figures that rise very slightly and slowly; creep up and inch up are similar, and the opposite is edge down. It has a journalistic feel, so in very formal writing 'increased slightly' is a safe alternative.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "slump",
@@ -2074,7 +2074,7 @@
             "uk": "/ˈfjuːə(r) ðən/",
             "us": "/ˈfjuːər ðən/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "fewer than + number",
@@ -2091,7 +2091,7 @@
           ],
           "senses": [],
           "usage": "Use fewer with plural countable nouns (fewer than 100 cars) and less with uncountable nouns (less than 2 litres of water). With sums of money, time and distance, 'less than' is normal: less than £20, less than ten miles. With percentages, both are used: 'fewer than 10% of the applicants' (countable), but 'less than 10% of the water' (uncountable). A common mistake is 'less people'; write 'fewer people'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "by contrast",
@@ -2113,7 +2113,7 @@
             "uk": "/baɪ ˈkɒntrɑːst/",
             "us": "/baɪ ˈkɑːntræst/"
           },
-          "level": "A2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "Sentence. By contrast, + clause",
@@ -2130,7 +2130,7 @@
           ],
           "senses": [],
           "usage": "By contrast and in contrast both introduce a clear difference; by contrast usually starts a new sentence or follows a semicolon. To join two contrasting clauses in one sentence, whereas or while is often smoother. On the other hand suits contrasting arguments better than contrasting figures.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "compared with",
@@ -2153,7 +2153,7 @@
             "uk": "/kəmˈpeəd wɪð/",
             "us": "/kəmˈperd wɪð/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "X, compared with Y",
@@ -2170,7 +2170,7 @@
           ],
           "senses": [],
           "usage": "Compared with and compared to are both correct and are used in the same way in modern English. Do not combine it with a comparative and than: write 'higher than in 2010' or 'high compared with 2010', not 'higher compared with 2010 than'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "twice as many",
@@ -2193,7 +2193,7 @@
             "uk": "/ˌtwaɪs əz ˈmeni/",
             "us": "/ˌtwaɪs əz ˈmeni/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "twice as many + plural noun + as",
@@ -2210,7 +2210,7 @@
           ],
           "senses": [],
           "usage": "Use twice as many with plural countable nouns and twice as much with uncountable nouns (twice as much water). Follow it with as, not than: 'twice as many as', not 'twice more than'. For larger multiples, use three times as many, four times as many, and so on.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "the highest proportion",
@@ -2475,7 +2475,7 @@
             "uk": "/ˌlæɡ bɪˈhaɪnd/",
             "us": "/ˌlæɡ bɪˈhaɪnd/"
           },
-          "level": "C1",
+          "level": "B2",
           "forms": "lags behind, lagging behind, lagged behind",
           "patterns": [
             {
@@ -2835,7 +2835,7 @@
             "uk": "/ðə rɪˈvɜːs wəz ˈtruː/",
             "us": "/ðə rɪˈvɜːrs wəz ˈtruː/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "the reverse was true for/of/in something",
@@ -2848,7 +2848,7 @@
           ],
           "senses": [],
           "usage": "Use the reverse was true to say that a second group or period showed the opposite pattern, which saves you repeating all the details. 'The opposite was true' and 'the opposite was the case' mean the same; for a general fact in the present, write 'the reverse is true'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "mirror",
@@ -2986,7 +2986,7 @@
             "uk": "/ˌdʒʌst ˈʌndə(r)/",
             "us": "/ˌdʒʌst ˈʌndər/"
           },
-          "level": "A1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "just under + number/fraction",
@@ -2999,7 +2999,7 @@
           ],
           "senses": [],
           "usage": "Just under means 'a little less than' and is ideal for rounding a figure such as 48% ('just under half'). The opposite is just over. Nearly and almost are similar, but just under is tied directly to a number.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "a third",
@@ -3022,7 +3022,7 @@
             "uk": "/ə ˈθɜːd/",
             "us": "/ə ˈθɜːrd/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "a third of + noun",
@@ -3039,7 +3039,7 @@
           ],
           "senses": [],
           "usage": "A third of is followed by a noun or pronoun ('a third of the budget'); one-third is a little more formal. The verb agrees with the noun after of: 'a third of the students were', 'a third of the land was'. For about 67%, write two-thirds, not 'two third'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "account for",
@@ -3062,7 +3062,7 @@
             "uk": "/əˈkaʊnt fə(r)/",
             "us": "/əˈkaʊnt fər/"
           },
-          "level": "A2",
+          "level": "B2",
           "forms": "accounts for, accounting for, accounted for",
           "patterns": [
             {
@@ -3094,7 +3094,7 @@
             }
           ],
           "usage": "In Task 1, use account for in the active ('cars accounted for 72%', not 'were accounted for'). In Task 2 it often means 'explain', which is very useful when discussing causes. Do not leave out for: 'account for 40%', not 'account 40%'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "percentage",
@@ -3213,7 +3213,7 @@
             "uk": "/ðə ˌvɑːst məˈdʒɒrəti/",
             "us": "/ðə ˌvæst məˈdʒɔːrəti/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "the vast majority of + plural noun",
@@ -3226,7 +3226,7 @@
           ],
           "senses": [],
           "usage": "The vast majority means almost all, so keep it for figures of roughly 80% or more; for 55–70%, the majority is more accurate. 'The overwhelming majority' is similar and even stronger. As with majority, use it with plural countable nouns.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "constitute",
@@ -3315,7 +3315,7 @@
             "uk": "/ˌmeɪk ˈʌp/",
             "us": "/ˌmeɪk ˈʌp/"
           },
-          "level": "A1",
+          "level": "B1",
           "forms": "makes up, making up, made up",
           "patterns": [
             {
@@ -3359,7 +3359,7 @@
             }
           ],
           "usage": "Make up is less formal than constitute or account for but is perfectly acceptable in Academic Writing. The passive 'be made up of' means 'consist of' ('The panel is made up of five experts'). Because make up has many meanings, make sure the context shows that you mean 'form part of a total'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "a small minority",
@@ -3382,7 +3382,7 @@
             "uk": "/ə ˌsmɔːl maɪˈnɒrəti/",
             "us": "/ə ˌsmɔːl maɪˈnɔːrəti/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a small minority of + plural noun",
@@ -3395,7 +3395,7 @@
           ],
           "senses": [],
           "usage": "A small minority is used for a small part of a group, usually well under a quarter; a minority on its own simply means less than half. 'A tiny minority' is even stronger. When the noun after of is plural, a plural verb is more common ('a small minority of students were').",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "well over",
@@ -3418,7 +3418,7 @@
             "uk": "/ˌwel ˈəʊvə(r)/",
             "us": "/ˌwel ˈoʊvər/"
           },
-          "level": "A1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "well over + number/fraction",
@@ -3431,7 +3431,7 @@
           ],
           "senses": [],
           "usage": "Well over means 'much more than'; for a figure only a little higher, use just over or slightly more than. It is followed directly by a number or fraction. The opposite is well under or well below.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "one in five",
@@ -3454,7 +3454,7 @@
             "uk": "/ˌwʌn ɪn ˈfaɪv/",
             "us": "/ˌwʌn ɪn ˈfaɪv/"
           },
-          "level": "A1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "one in five + plural noun",
@@ -3467,7 +3467,7 @@
           ],
           "senses": [],
           "usage": "One in five is a good way to vary percentages, and it is clearer than writing '20%' many times. The verb can be singular or plural ('one in five adults smokes/smoke'); the singular is more traditional in formal writing. Similar forms are one in three, one in ten, and so on.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "a fraction of",
@@ -3611,7 +3611,7 @@
             "uk": "/ə ˈmɪə(r)/",
             "us": "/ə ˈmɪr/"
           },
-          "level": "B1",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "a mere + number/amount",
@@ -3631,7 +3631,7 @@
             }
           ],
           "usage": "A mere goes directly before a figure to stress that it is surprisingly small ('a mere 3%'). It adds a note of opinion, so use it once or twice; only and just are more neutral. Note the word order: 'a mere 9%', not 'mere a 9%'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "the remainder",
@@ -3654,7 +3654,7 @@
             "uk": "/ðə rɪˈmeɪndə(r)/",
             "us": "/ðə rɪˈmeɪndər/"
           },
-          "level": "B1",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "the remainder of + noun",
@@ -3679,7 +3679,7 @@
             }
           ],
           "usage": "The remainder is a slightly formal way of saying the rest, and it is useful at the end of a pie-chart description ('the remainder came from...'). The verb agrees with the noun it refers to: 'the remainder of the students were', 'the remainder of the land was'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "in the region of",
@@ -3702,7 +3702,7 @@
             "uk": "/ɪn ðə ˈriːdʒən əv/",
             "us": "/ɪn ðə ˈriːdʒən əv/"
           },
-          "level": "B1",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "in the region of + number",
@@ -3722,7 +3722,7 @@
             }
           ],
           "usage": "In the region of means 'approximately' and is slightly formal; it goes before a number ('in the region of 20%') and suits large, rounded figures. Do not add about or around as well.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         }
       ]
     },
@@ -3808,7 +3808,7 @@
             "uk": "/ɪz kəˈlektɪd/",
             "us": "/ɪz kəˈlektɪd/"
           },
-          "level": "A1",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "something is collected from somewhere",
@@ -3845,7 +3845,7 @@
             }
           ],
           "usage": "The present simple passive (is/are collected) is the normal form for describing a process, because the focus is on the material, not on who does the action. Use are with plural subjects ('the bottles are collected'). Gather is a close synonym; pick up is less formal.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "is heated",
@@ -3868,7 +3868,7 @@
             "uk": "/ɪz ˈhiːtɪd/",
             "us": "/ɪz ˈhiːtɪd/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "something is heated to + temperature",
@@ -3893,7 +3893,7 @@
             }
           ],
           "usage": "Is heated is the standard passive for a heating stage; add the temperature with to ('is heated to 200°C') and the place with in ('in an oven'). Is warmed suggests a lower temperature. The opposite is 'is cooled'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "is transported",
@@ -4026,7 +4026,7 @@
             "uk": "/ðə ˌfaɪnl ˈsteɪdʒ/",
             "us": "/ðə ˌfaɪnl ˈsteɪdʒ/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "in the final stage (of something)",
@@ -4043,7 +4043,7 @@
           ],
           "senses": [],
           "usage": "In the final stage and finally are the clearest ways to introduce the last step of a process. Use in with stage when you describe what happens during it ('in the final stage'); at is also possible when you mean a point in the process ('at the final stage'). Vary it with lastly or finally rather than repeating it.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "subsequently",
@@ -4156,7 +4156,7 @@
             "uk": "/ɪz ˈfɪltəd/",
             "us": "/ɪz ˈfɪltərd/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "something is filtered through something",
@@ -4186,7 +4186,7 @@
             }
           ],
           "usage": "Is filtered means that a liquid or gas passes through a filter so that solid pieces are removed; is purified is wider and may involve chemicals or boiling. Use through for the material ('filtered through sand') and to remove for the purpose.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "prior to",
@@ -4249,7 +4249,7 @@
             "uk": "/ˈfɒləʊɪŋ ðɪs/",
             "us": "/ˈfɑːloʊɪŋ ðɪs/"
           },
-          "level": "A1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "Following this, + clause",
@@ -4266,7 +4266,7 @@
           ],
           "senses": [],
           "usage": "Following this introduces the next step and usually starts a sentence, followed by a comma. It is slightly more formal than after this or next. You can also use following + noun ('following the drying stage').",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "the cycle repeats",
@@ -4562,7 +4562,7 @@
             "uk": "/ˈbaɪ prɒdʌkt/",
             "us": "/ˈbaɪ prɑːdʌkt/"
           },
-          "level": "A2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "a by-product of something",
@@ -4582,7 +4582,7 @@
             }
           ],
           "usage": "A by-product is made alongside the main product, often as waste that can still be used; waste is more negative and suggests no use at all. In Task 2, by-product can also mean a side effect of a situation ('a by-product of economic growth'). Note the hyphen: by-product.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         }
       ]
     },
@@ -4671,7 +4671,7 @@
             "uk": "/wəz rɪˈpleɪst baɪ/",
             "us": "/wəz rɪˈpleɪst baɪ/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "X was replaced by Y",
@@ -4691,7 +4691,7 @@
             }
           ],
           "usage": "In map descriptions, was replaced by shows what now stands where something else used to be; the new thing comes after by. Check the order: 'the park was replaced by a car park' means the park has gone. When the same building is given a new use, was converted into or was turned into is more accurate.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "was constructed",
@@ -4766,7 +4766,7 @@
             "uk": "/tə ðə ˈnɔːθ əv/",
             "us": "/tə ðə ˈnɔːrθ əv/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "something is (located) to the north of somewhere",
@@ -4783,7 +4783,7 @@
           ],
           "senses": [],
           "usage": "To the north of means 'in the area north of a place' and is the standard map phrase; north of without 'to the' is also common. Use 'in the north of' for a part inside an area ('in the north of the town'). In formal writing, avoid 'above' and 'below' for map directions.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "expand",
@@ -5028,7 +5028,7 @@
             "uk": "/ˌmeɪk ˈweɪ fə(r)/",
             "us": "/ˌmeɪk ˈweɪ fər/"
           },
-          "level": "A1",
+          "level": "C1",
           "forms": "makes way for, making way for, made way for",
           "patterns": [
             {
@@ -5053,7 +5053,7 @@
             }
           ],
           "usage": "Make way for is often used after a verb of removal ('was demolished to make way for') and shows the purpose of the change. Make room for is similar but less formal. Give way to is close in meaning, but it often suggests gradual replacement rather than deliberate removal.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "was cleared",
@@ -5075,7 +5075,7 @@
             "uk": "/wəz ˈklɪəd/",
             "us": "/wəz ˈklɪrd/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "something was cleared of something",
@@ -5106,7 +5106,7 @@
             }
           ],
           "usage": "Was cleared means that trees, buildings or other objects were removed so that the land became empty, usually before new development. Use cleared of + what was removed and cleared for + the purpose. It does not say what replaced the features, so add that if the map shows it.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "was extended",
@@ -5235,7 +5235,7 @@
             "uk": "/ˌɡɪv ˈweɪ tə/",
             "us": "/ˌɡɪv ˈweɪ tə/"
           },
-          "level": "A1",
+          "level": "C1",
           "forms": "gives way to, giving way to, gave way to, given way to",
           "patterns": [
             {
@@ -5267,7 +5267,7 @@
             }
           ],
           "usage": "Give way to describes one thing being replaced by another, often gradually, and is a more elegant alternative to was replaced by. The old thing is the subject: 'the farmland gave way to houses'. On British road signs, give way means 'let other vehicles go first'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "encroach on",
@@ -5338,7 +5338,7 @@
             "uk": "/ɪn ˈpleɪs əv/",
             "us": "/ɪn ˈpleɪs əv/"
           },
-          "level": "A1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "something was built in place of something",
@@ -5351,7 +5351,7 @@
           ],
           "senses": [],
           "usage": "In place of means 'instead of' or 'where something else used to be', so in map descriptions it shows a replacement. On the site of is used only for places and buildings. Do not confuse it with 'in place', which means 'in the correct position' or 'ready'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "bisect",
@@ -5671,7 +5671,7 @@
           ],
           "senses": [],
           "usage": "In terms of introduces the aspect you are describing or comparing ('in terms of cost', 'in terms of numbers'). It is very common in academic writing, so avoid using it in every paragraph; regarding and with regard to are alternatives. Write 'in terms of', not 'in term of'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "it is clear that",
@@ -5693,7 +5693,7 @@
             "uk": "/ɪt ɪz ˈklɪə ðət/",
             "us": "/ɪt ɪz ˈklɪr ðət/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "Overall, it is clear that + clause",
@@ -5706,7 +5706,7 @@
           ],
           "senses": [],
           "usage": "It is clear that is a simple, reliable way to introduce the main point of a Task 1 overview. In Task 2, do not use it for opinions that are not obvious; 'it seems that' or 'arguably' may be more suitable. It is evident that and it is apparent that are more formal.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "the figure for",
@@ -5729,7 +5729,7 @@
             "uk": "/ðə ˈfɪɡə(r) fə(r)/",
             "us": "/ðə ˈfɪɡjər fər/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "the figure for + group/place/year",
@@ -5746,7 +5746,7 @@
           ],
           "senses": [],
           "usage": "The figure for helps you avoid repetition: instead of repeating 'the percentage of women who were employed', write 'the figure for women'. Use the figures for when you mean several numbers. Do not write 'the figure of women'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "it is evident that",
@@ -5768,7 +5768,7 @@
             "uk": "/ɪt ɪz ˈevɪdənt ðət/",
             "us": "/ɪt ɪz ˈevɪdənt ðət/"
           },
-          "level": "B1",
+          "level": "B2",
           "register": "formal",
           "patterns": [
             {
@@ -5782,7 +5782,7 @@
           ],
           "senses": [],
           "usage": "It is evident that is a more formal version of it is clear that and works well in an overview. Use it only for trends that are obvious from the data, not for guesses. Vary it with it is clear that and overall rather than repeating it.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "the most striking feature",
@@ -5954,7 +5954,7 @@
             "uk": "/baɪ ˈfɑː(r)/",
             "us": "/baɪ ˈfɑːr/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [
             {
               "pattern": "by far + the + superlative",
@@ -5971,7 +5971,7 @@
           ],
           "senses": [],
           "usage": "By far strengthens superlatives ('by far the largest') and can follow a comparative at the end of a clause ('better by far'). Before a comparative with than, use far or much instead: 'far higher than', not 'by far higher than'. Far and away is a more informal alternative.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "experience",
@@ -6124,7 +6124,7 @@
             "uk": "/wɪð ði ɪkˈsepʃn əv/",
             "us": "/wɪð ði ɪkˈsepʃn əv/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "With the exception of X, + clause",
@@ -6141,7 +6141,7 @@
           ],
           "senses": [],
           "usage": "With the exception of is a more formal way of saying except for or apart from, and it is ideal for pointing out the one item that does not follow the general trend. It can start a sentence (followed by a comma) or come after the main clause. Write 'the exception of', not 'the exception for'.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "notably",

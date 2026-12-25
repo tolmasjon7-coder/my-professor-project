@@ -27,7 +27,7 @@
             "uk": "/ˌækəˌdemɪk pəˈfɔːməns/",
             "us": "/ˌækəˌdemɪk pərˈfɔːrməns/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "academic performance in something",
@@ -50,7 +50,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "drop out",
@@ -73,7 +73,7 @@
             "uk": "/ˌdrɒp ˈaʊt/",
             "us": "/ˌdrɑːp ˈaʊt/"
           },
-          "level": "A1",
+          "level": "B2",
           "forms": "drops out, dropping out, dropped out",
           "patterns": [
             {
@@ -111,7 +111,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "distance learning",
@@ -180,7 +180,7 @@
             "uk": "/ˌmɪkst əˌbɪləti ˈklɑːsɪz/",
             "us": "/ˌmɪkst əˌbɪləti ˈklæsɪz/"
           },
-          "level": "A2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "teach (in) mixed-ability classes",
@@ -199,7 +199,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "hands-on experience",
@@ -222,7 +222,7 @@
             "uk": "/ˌhændz ɒn ɪkˈspɪəriəns/",
             "us": "/ˌhændz ɑːn ɪkˈspɪriəns/"
           },
-          "level": "A2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "hands-on experience of/in/with something",
@@ -241,7 +241,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "single-sex school",
@@ -719,7 +719,7 @@
             "uk": "/ˌkɒɡnətɪv dɪˈveləpmənt/",
             "us": "/ˌkɑːɡnətɪv dɪˈveləpmənt/"
           },
-          "level": "C2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Reading aloud to young children has a positive effect on their cognitive development.",
@@ -737,7 +737,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "truancy",
@@ -800,7 +800,7 @@
             "uk": "/ˈspuːn fiːd/",
             "us": "/ˈspuːn fiːd/"
           },
-          "level": "A2",
+          "level": "C1",
           "register": "disapproving",
           "forms": "spoon-feeds, spoon-feeding, spoon-fed",
           "patterns": [
@@ -836,7 +836,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "interdisciplinary",
@@ -901,7 +901,7 @@
             "uk": "/ˈɡreɪd ɪnfleɪʃn/",
             "us": "/ˈɡreɪd ɪnfleɪʃn/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "The sharp rise in top degree classifications has been blamed on grade inflation.",
@@ -919,7 +919,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "erudite",
@@ -1027,7 +1027,7 @@
             "uk": "/ˌtiːtʃ tə ðə ˈtest/",
             "us": "/ˌtiːtʃ tə ðə ˈtest/"
           },
-          "level": "A1",
+          "level": "C1",
           "forms": "teaches/teaching/taught to the test",
           "patterns": [
             {
@@ -1051,7 +1051,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "the hidden curriculum",
@@ -1073,7 +1073,7 @@
             "uk": "/ðə ˌhɪdn kəˈrɪkjələm/",
             "us": "/ðə ˌhɪdn kəˈrɪkjələm/"
           },
-          "level": "B1",
+          "level": "C1",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -1092,7 +1092,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "autodidact",
@@ -1267,7 +1267,7 @@
             "uk": "/ɪnˌkwaɪəri beɪst ˈlɜːnɪŋ/",
             "us": "/ˈɪŋkwəri beɪst ˈlɜːrnɪŋ/"
           },
-          "level": "B2",
+          "level": "C1",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -1286,7 +1286,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "meritocratic",
@@ -1548,7 +1548,7 @@
             "uk": "/ˈtʃaɪld rɪərɪŋ/",
             "us": "/ˈtʃaɪld rɪrɪŋ/"
           },
-          "level": "B2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Attitudes to child-rearing differ widely between cultures, especially on questions of discipline.",
@@ -1562,7 +1562,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "close-knit",
@@ -1585,7 +1585,7 @@
             "uk": "/ˌkləʊs ˈnɪt/",
             "us": "/ˌkloʊs ˈnɪt/"
           },
-          "level": "B1",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "close-knit + noun",
@@ -1608,7 +1608,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "divorce rate",
@@ -1671,7 +1671,7 @@
             "uk": "/pəˌrentl ˈɡaɪdns/",
             "us": "/pəˌrentl ˈɡaɪdns/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Teenagers still need parental guidance when making decisions about their future careers.",
@@ -1696,7 +1696,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "raise a family",
@@ -1719,7 +1719,7 @@
             "uk": "/ˌreɪz ə ˈfæməli/",
             "us": "/ˌreɪz ə ˈfæməli/"
           },
-          "level": "A2",
+          "level": "B1",
           "forms": "raises/raising/raised a family",
           "patterns": [
             {
@@ -1743,7 +1743,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "bond",
@@ -1959,7 +1959,7 @@
             "uk": "/pəˌrentl ˈliːv/",
             "us": "/pəˌrentl ˈliːv/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "be on parental leave",
@@ -1982,7 +1982,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "foster care",
@@ -2779,7 +2779,7 @@
             "uk": "/ðə dəˌmestɪk ˈsfɪə(r)/",
             "us": "/ðə dəˌmestɪk ˈsfɪr/"
           },
-          "level": "B2",
+          "level": "C2",
           "register": "formal",
           "patterns": [],
           "extraExamples": [
@@ -2798,7 +2798,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "estranged",
@@ -2887,7 +2887,7 @@
             "uk": "/ˈkʌltʃə ʃɒk/",
             "us": "/ˈkʌltʃər ʃɑːk/"
           },
-          "level": "A2",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Universities run orientation programmes to help overseas students cope with culture shock.",
@@ -2905,7 +2905,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "mother tongue",
@@ -2928,7 +2928,7 @@
             "uk": "/ˌmʌðə ˈtʌŋ/",
             "us": "/ˌmʌðər ˈtʌŋ/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Research suggests that children learn to read more easily in their mother tongue.",
@@ -2936,7 +2936,7 @@
           ],
           "senses": [],
           "usage": "Mother tongue is slightly emotional or traditional; first language and native language are more neutral and are preferred in linguistics. Do not use mother tongue for a language someone learned later in life.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "way of life",
@@ -2959,7 +2959,7 @@
             "uk": "/ˌweɪ əv ˈlaɪf/",
             "us": "/ˌweɪ əv ˈlaɪf/"
           },
-          "level": "A1",
+          "level": "B1",
           "forms": "plural ways of life",
           "patterns": [
             {
@@ -2981,7 +2981,7 @@
             }
           ],
           "usage": "Way of life refers to the customs and habits of a whole group, while lifestyle is more often used about individual choices such as diet and exercise. The plural is ways of life.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "folk music",
@@ -3354,7 +3354,7 @@
             "uk": "/ˌkʌltʃərəl ɪksˈtʃeɪndʒ/",
             "us": "/ˌkʌltʃərəl ɪksˈtʃeɪndʒ/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "cultural exchange between A and B",
@@ -3373,7 +3373,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "die out",
@@ -3396,7 +3396,7 @@
             "uk": "/ˌdaɪ ˈaʊt/",
             "us": "/ˌdaɪ ˈaʊt/"
           },
-          "level": "A2",
+          "level": "B2",
           "forms": "dies out, dying out, died out",
           "patterns": [
             {
@@ -3420,7 +3420,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "ancestral",
@@ -3538,7 +3538,7 @@
             "uk": "/ˌɔːrəl trəˈdɪʃn/",
             "us": "/ˌɔːrəl trəˈdɪʃn/"
           },
-          "level": "B1",
+          "level": "C1",
           "patterns": [
             {
               "pattern": "through/by oral tradition",
@@ -3561,7 +3561,7 @@
               "pos": "adverb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "endangered language",
@@ -3584,7 +3584,7 @@
             "uk": "/ɪnˌdeɪndʒəd ˈlæŋɡwɪdʒ/",
             "us": "/ɪnˌdeɪndʒərd ˈlæŋɡwɪdʒ/"
           },
-          "level": "A2",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "When an endangered language disappears, much local knowledge about plants and animals is lost with it.",
@@ -3598,7 +3598,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "stereotype",
@@ -4127,7 +4127,7 @@
             "uk": "/ˌkʌltʃərəl ˈkæpɪtl/",
             "us": "/ˌkʌltʃərəl ˈkæpɪtl/"
           },
-          "level": "B1",
+          "level": "C2",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -4149,7 +4149,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "venerate",
@@ -4394,7 +4394,7 @@
             "uk": "/ˌbrænd ˈlɔɪəlti/",
             "us": "/ˌbrænd ˈlɔɪəlti/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "brand loyalty among/to...",
@@ -4417,7 +4417,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "press freedom",
@@ -4440,7 +4440,7 @@
             "uk": "/ˌpres ˈfriːdəm/",
             "us": "/ˌpres ˈfriːdəm/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "International organisations rank countries according to their level of press freedom.",
@@ -4458,7 +4458,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "tabloid",
@@ -4684,7 +4684,7 @@
             "uk": "/ˈvjuːɪŋ ˌfɪɡəz/",
             "us": "/ˈvjuːɪŋ ˌfɪɡjərz/"
           },
-          "level": "A2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "viewing figures for something",
@@ -4703,7 +4703,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "public opinion",
@@ -4726,7 +4726,7 @@
             "uk": "/ˌpʌblɪk əˈpɪnjən/",
             "us": "/ˌpʌblɪk əˈpɪnjən/"
           },
-          "level": "A2",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "public opinion on/about something",
@@ -4749,7 +4749,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "investigative journalism",
@@ -4933,7 +4933,7 @@
             "uk": "/ðə ˌtwenti fɔːr aʊə ˈnjuːz saɪkl/",
             "us": "/ðə ˌtwenti fɔːr aʊər ˈnuːz saɪkl/"
           },
-          "level": "B1",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Politicians now have to respond to the 24-hour news cycle within minutes.",
@@ -4941,7 +4941,7 @@
           ],
           "senses": [],
           "usage": "The 24-hour news cycle is usually mentioned critically, to suggest pressure, haste and superficial coverage. It is normally used with 'the'; rolling news refers more specifically to continuous news channels.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "influencer marketing",
@@ -5502,7 +5502,7 @@
             "uk": "/əˈdʒendə ˌsetɪŋ/",
             "us": "/əˈdʒendə ˌsetɪŋ/"
           },
-          "level": "B1",
+          "level": "C2",
           "register": "technical",
           "patterns": [],
           "extraExamples": [
@@ -5517,7 +5517,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "hyperbole",
@@ -5709,7 +5709,7 @@
             "uk": "/prəˌfeʃənl ˈæθliːt/",
             "us": "/prəˌfeʃənl ˈæθliːt/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Professional athletes often retire in their thirties and must then find a new career.",
@@ -5727,7 +5727,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "leisure activities",
@@ -5750,7 +5750,7 @@
             "uk": "/ˈleʒər ækˌtɪvətiz/",
             "us": "/ˈliːʒər ækˌtɪvətiz/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "The pie chart shows how much time adults spend on various leisure activities each week.",
@@ -5768,7 +5768,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "physical education",
@@ -5791,7 +5791,7 @@
             "uk": "/ˌfɪzɪkl edʒuˈkeɪʃn/",
             "us": "/ˌfɪzɪkl edʒuˈkeɪʃn/"
           },
-          "level": "A2",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Physical education should teach lifelong habits rather than focus only on competitive games.",
@@ -5809,7 +5809,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "host",
@@ -5959,7 +5959,7 @@
             "uk": "/ˈfæn beɪs/",
             "us": "/ˈfæn beɪs/"
           },
-          "level": "A2",
+          "level": "B2",
           "patterns": [],
           "extraExamples": [
             "Social media allows clubs to communicate directly with their fan base.",
@@ -5973,7 +5973,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "work out",
@@ -5996,7 +5996,7 @@
             "uk": "/ˌwɜːk ˈaʊt/",
             "us": "/ˌwɜːrk ˈaʊt/"
           },
-          "level": "A1",
+          "level": "B1",
           "forms": "works out, working out, worked out",
           "patterns": [
             {
@@ -6052,7 +6052,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "sporting event",
@@ -6075,7 +6075,7 @@
             "uk": "/ˈspɔːtɪŋ ɪˌvent/",
             "us": "/ˈspɔːrtɪŋ ɪˌvent/"
           },
-          "level": "A1",
+          "level": "B1",
           "patterns": [],
           "extraExamples": [
             "Tickets for major sporting events are often too expensive for ordinary families.",
@@ -6093,7 +6093,7 @@
               "pos": "adjective"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "doping",
@@ -6165,7 +6165,7 @@
             "uk": "/ˈmætʃ fɪksɪŋ/",
             "us": "/ˈmætʃ fɪksɪŋ/"
           },
-          "level": "A2",
+          "level": "C1",
           "patterns": [],
           "extraExamples": [
             "Players found guilty of match-fixing can be banned from the sport for life.",
@@ -6179,7 +6179,7 @@
               "pos": "verb"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "hooliganism",
@@ -6285,7 +6285,7 @@
             "uk": "/ˈbrɔːdkɑːstɪŋ raɪts/",
             "us": "/ˈbrɔːdkæstɪŋ raɪts/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "broadcasting rights to/for something",
@@ -6308,7 +6308,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "extreme sports",
@@ -6510,7 +6510,7 @@
             "uk": "/ˈtrænsfɜː fiː/",
             "us": "/ˈtrænsfɜːr fiː/"
           },
-          "level": "B1",
+          "level": "B2",
           "patterns": [
             {
               "pattern": "a transfer fee of + amount",
@@ -6533,7 +6533,7 @@
               "pos": "noun"
             }
           ],
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "prowess",
@@ -6668,7 +6668,7 @@
             "uk": "/ˌwaɪt ˈelɪfənt/",
             "us": "/ˌwaɪt ˈelɪfənt/"
           },
-          "level": "A2",
+          "level": "C2",
           "register": "informal",
           "patterns": [],
           "extraExamples": [
@@ -6677,7 +6677,7 @@
           ],
           "senses": [],
           "usage": "White elephant is an idiom for something costly that brings little benefit; it is normally used critically about buildings and large projects. It is countable: a white elephant, white elephants.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "physical literacy",
@@ -6838,7 +6838,7 @@
             "uk": "/ˈkʌt θrəʊt/",
             "us": "/ˈkʌt θroʊt/"
           },
-          "level": "B2",
+          "level": "C2",
           "patterns": [
             {
               "pattern": "cut-throat + noun",
@@ -6866,7 +6866,7 @@
             }
           ],
           "usage": "Cut-throat is used before nouns such as competition, business and world and is stronger than competitive, suggesting that people ignore fairness to win. It is informal-neutral and is also spelled cutthroat, especially in American English.",
-          "levelSource": "derived"
+          "levelSource": "estimate"
         },
         {
           "word": "marginal gains",

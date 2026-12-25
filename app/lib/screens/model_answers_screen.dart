@@ -401,9 +401,7 @@ class _KeyWordView extends StatelessWidget {
     if (!word.estimated) return LevelBadge(word.level);
     if (word.rareSense) return LevelBadge(word.level, estimated: true);
     final own = CefrLevels.instance?.ofWord(word.word);
-    // A phrase is not as easy as its words ("put off" is not A1), so a level
-    // derived from them is no better than the guess.
-    return own != null && !const {'estimate', 'derived'}.contains(own.source)
+    return own != null && CefrLevels.listed(own.source)
         ? LevelBadge.info(own)
         : LevelBadge(word.level, estimated: true);
   }

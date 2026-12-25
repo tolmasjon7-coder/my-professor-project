@@ -65,8 +65,15 @@ class WordLinks {
   static final _word =
       RegExp(r"[\p{L}\p{M}]+(?:[-'’][\p{L}\p{M}]+)*", unicode: true);
 
+  static final _abbreviation = RegExp(r'^(?!(?:OR|AN|IN)$)[A-Z]{2,6}$');
+
   /// The headword to open for a word or phrase, or null when there is none.
   String? entryFor(String text) {
+    // An abbreviation is not the common word: AIDS, LED, US, WHO.
+    final caps = text.trim().replaceFirst(RegExp("['’]s\$"), '');
+    if (_abbreviation.hasMatch(caps) && _headword(caps.toLowerCase()) == caps) {
+      return caps;
+    }
     var t = text.trim().toLowerCase().replaceAll('’', "'");
     if (t.endsWith("'s")) t = t.substring(0, t.length - 2);
     if (t.endsWith("'")) t = t.substring(0, t.length - 1);

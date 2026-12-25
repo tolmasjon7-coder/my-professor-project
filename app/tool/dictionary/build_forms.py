@@ -22,7 +22,25 @@ paid used earned left kept held said seen shown grown thrown chosen spoken'''.sp
 # Forms better served by their own entry.
 KEEP = set('''best better worse worst born bound ground grounds wound thought
 housing james lay united lower data media may might rent bore shot
-according during evening'''.split())
+according during evening broker flyer tanner collier mater
+abiding accounting ageing aging alarming alluring appealing auspices belonging
+biased blurred brethren briefing budding casing chilling clad coating
+comforting compelling conflicting contented contrasting convincing daring
+deserving determined dignified disadvantaged discerning disciplined
+diversified dogged doomed engaging enlightening enticing esteemed fated
+fleeting flooring footing forbidding forgiving harrowing horrified
+illuminating insulting intervening jaded jagged laden landscaping lining
+lodging mining mistaken molten outraged overgrown penetrating piercing
+pressing prevailing promising railing recurring revolting rewarding rousing
+salaried satisfying shrunken spirited stimulating storied structured stunted
+sunken taxing touching towering trivia troubling trusting unified upsetting
+versed welcoming wording'''.split())
+# Names, not plurals of the common word.
+NAMES = set('''james wales mars alps ganges marseilles hermes hanks hayes hays
+parsons watts welles dawes thebes pyrenees rockies canaries cocos bayes debs
+raffles ceres ares evers'''.split())
+# WordNet's list has the noun only.
+FIX = {'relieves': 'relieve'}
 # Function words; the app does not link them (see WordLinks.functionWords).
 SKIP = set('does has was as his its us this'.split())
 
@@ -34,10 +52,14 @@ def own_word(w, base):
             and zipf_frequency(w, 'en') > zipf_frequency(base, 'en'))
 
 
-general = {}
+general, plain, caps = {}, set(), set()
 for line in gzip.open('assets/dictionary/wordnet.txt.gz', 'rt'):
     f = line.rstrip('\n').split('\t')
     general[f[0].lower()] = [x.split('|') for x in f[1:]]
+    if f[0] == f[0].lower():
+        plain.add(f[0])
+    elif f[0].isupper():
+        caps.add(f[0].lower())  # SOS, RES: not plurals
 ielts, texts = set(), []
 for path in glob.glob('assets/content/vocabulary/*.json'):
     for t in json.load(open(path))['topics']:
@@ -52,6 +74,12 @@ for path in glob.glob('assets/content/vocabulary/*.json'):
 for senses in general.values():
     for s in senses:
         texts += s[1:4]
+for path in glob.glob('assets/model_answers/task*.json'):
+    for a in json.load(open(path))['answers']:
+        texts += [a['title'], a['task'], *a['paragraphs']]
+        for w in a['words']:
+            texts += [w['word'], w['meaning'], *w['synonyms'], *w['collocations']]
+only_names = general.keys() - plain - caps - NAMES
 listed = {l.split('\t')[0].lower() for l in open('assets/dictionary/cefr_list.tsv')}
 known = lambda w: w in ielts or w in general
 
@@ -71,7 +99,11 @@ def bases(w):
     """Base forms with an entry; the noun first for a plural, else the verb."""
     out = []
     for p in ('nva' if w.endswith('s') or w in EXC['n'] else 'vna'):
-        for m in EXC[p].get(w) or [wn.morphy(w, p)]:
+        # "laws" is only an entry as a name (Laws): look past it to "law".
+        name = w in only_names
+        for m in EXC[p].get(w) or (
+                [m for m in wn._morphy(w, p) if m in plain]
+                if name else [wn.morphy(w, p)]):
             if m and m != w and known(m) and m not in out:
                 out.append(m)
     # An IELTS entry says more than a general one.
@@ -83,7 +115,9 @@ for w in words:
     if w in ielts or w in KEEP or w in SKIP or len(w) < 3:
         continue
     b = bases(w)
-    if b and (w not in general or w in VERB or w not in listed) and not own_word(w, b[0]):
+    if w in FIX:
+        out[w] = FIX[w]
+    elif b and (w not in general or w in VERB or w not in listed) and not own_word(w, b[0]):
         out[w] = b[0]
 with gzip.open('assets/dictionary/forms.txt.gz', 'wb', 9) as f:
     f.write(''.join(f'{w}\t{out[w]}\n' for w in sorted(out)).encode())

@@ -17,12 +17,15 @@ typedef LevelInfo = ({String level, String source});
 /// * the Octanove Vocabulary Profile C1/C2 1.0, Octanove Labs (CC BY-SA 4.0).
 ///
 /// A phrase is as hard as its hardest listed word ("derived"). Words in
-/// neither list get an "estimate" from word frequency
+/// neither list get an "estimate": judged one by one
+/// (assets/dictionary/estimates.tsv) or from word frequency
 /// (assets/dictionary/levels.txt).
 class CefrLevels {
-  CefrLevels(this._list, this._frequency, this._entries);
+  CefrLevels(this._list, this._frequency, this._entries,
+      [this._judged = const {}]);
 
   static const listAsset = 'assets/dictionary/cefr_list.tsv';
+  static const judgedAsset = 'assets/dictionary/estimates.tsv';
   static const frequencyAsset = 'assets/dictionary/levels.txt';
   static const licenceAsset = 'assets/dictionary/CEFR_LISTS_LICENSE.txt';
   static const order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -36,6 +39,7 @@ class CefrLevels {
     return instance = CefrLevels.fromText(
       list: await b.loadString(listAsset),
       frequency: await b.loadString(frequencyAsset),
+      judged: await b.loadString(judgedAsset),
       words: content.allWords,
     );
   }
@@ -43,6 +47,7 @@ class CefrLevels {
   factory CefrLevels.fromText({
     required String list,
     String frequency = '',
+    String judged = '',
     Iterable<Word> words = const [],
   }) {
     // word → easiest level over its parts of speech.
@@ -55,11 +60,11 @@ class CefrLevels {
         byWord[f[0]] = (level: f[2], source: f[3]);
       }
     }
-    final freq = <String, String>{};
-    for (final line in const LineSplitter().convert(frequency)) {
-      final tab = line.indexOf('\t');
-      if (tab > 0) freq[line.substring(0, tab)] = line.substring(tab + 1);
-    }
+    Map<String, String> table(String text) => {
+          for (final line in const LineSplitter().convert(text))
+            if (line.indexOf('\t') case final tab when tab > 0)
+              line.substring(0, tab): line.substring(tab + 1),
+        };
     final entries = <String, LevelInfo>{
       for (final w in words)
         if (w.level != null)
@@ -68,12 +73,20 @@ class CefrLevels {
             source: w.levelSource ?? 'estimate'
           ),
     };
-    return CefrLevels(byWord, freq, entries);
+    return CefrLevels(byWord, table(frequency), entries, table(judged));
   }
 
   final Map<String, LevelInfo> _list;
   final Map<String, String> _frequency;
   final Map<String, LevelInfo> _entries;
+  final Map<String, String> _judged;
+
+  /// "break down", "put off with": a verb phrase that ends in one of these is
+  /// rarely as easy as its words.
+  static final _phrasal = RegExp(r"^[a-z'-]+( [a-z'-]+)? "
+      r'(up|down|out|off|on|in|over|away|back|through|along|around|round|'
+      r'about|across|apart|aside|by|for|with|to|into|upon|at|against|from|of|'
+      r'after|under|together|forward|ahead|behind)$');
 
   /// Function words and placeholders that do not make a phrase harder.
   static const _ignore = {
@@ -148,7 +161,14 @@ class CefrLevels {
     if (own != null) return own;
     final list = _list[w];
     if (list != null) return list;
-    if (RegExp(r"[\s\-/]").hasMatch(w)) return ofPhrase(w);
+    final judged = _judged[w];
+    if (judged != null) return (level: judged, source: 'estimate');
+    if (RegExp(r"[\s\-/]").hasMatch(w)) {
+      final info = ofPhrase(w);
+      return info != null && rank(info.level) < 2 && _phrasal.hasMatch(w)
+          ? (level: 'B1', source: 'estimate')
+          : info;
+    }
     final lemma = _listed(w);
     if (lemma != null) return lemma;
     return (level: _frequency[w] ?? 'C2', source: 'estimate');
