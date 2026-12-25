@@ -14,7 +14,19 @@ class PlainSpan extends TextSpan {
 /// Text that is one link when it has an entry as a whole ("natural
 /// selection"); otherwise its words are linked one by one.
 class PhraseSpan extends TextSpan {
-  const PhraseSpan({required String super.text, super.style});
+  const PhraseSpan({
+    required String super.text,
+    super.style,
+    this.lookup,
+    this.onMissing,
+  });
+
+  /// What to look up when it differs from the text ("held up" → hold up).
+  final String? lookup;
+
+  /// Called on a tap when the phrase has no entry; without it the words are
+  /// linked one by one.
+  final VoidCallback? onMissing;
 }
 
 /// Text in which every word that has an entry can be tapped to open it. The
@@ -42,7 +54,7 @@ class _LinkedTextState extends State<LinkedText> {
   /// One recognizer per link, kept between builds so that a rebuild (the
   /// highlight) does not break off a tap.
   final _recognizers = <TapGestureRecognizer>[];
-  final _entries = <String>[];
+  final _actions = <VoidCallback>[];
   int? _active;
 
   @override
@@ -67,16 +79,16 @@ class _LinkedTextState extends State<LinkedText> {
     if (_active == index) _highlight(null);
   }
 
-  TextSpan _link(String text, String entry) {
-    final i = _entries.length;
-    _entries.add(entry);
+  TextSpan _link(String text, VoidCallback action) {
+    final i = _actions.length;
+    _actions.add(action);
     if (_recognizers.length <= i) {
       _recognizers.add(TapGestureRecognizer()
         ..onTapDown = ((_) => _highlight(i))
         ..onTapCancel = (() => _leave(i))
         ..onTap = () {
           _leave(i);
-          openEntry(context, _entries[i]);
+          _actions[i]();
         });
     }
     return TextSpan(
@@ -101,18 +113,21 @@ class _LinkedTextState extends State<LinkedText> {
     }
     final text = span.text;
     final whole = span is PhraseSpan && text != null
-        ? links.entryFor(text)
+        ? links.entryFor(span.lookup ?? text)
         : null;
+    final missing = span is PhraseSpan ? span.onMissing : null;
     return TextSpan(
       style: span.style,
       children: [
         if (text != null)
           if (whole != null && !_isCurrent(whole))
-            _link(text, whole)
+            _link(text, () => openEntry(context, whole))
+          else if (whole == null && missing != null)
+            _link(text, missing)
           else
             for (final p in links.split(text))
               if (p.entry case final e? when !_isCurrent(e))
-                _link(p.text, e)
+                _link(p.text, () => openEntry(context, e))
               else
                 TextSpan(text: p.text),
         for (final c in span.children ?? const <InlineSpan>[])
@@ -125,7 +140,7 @@ class _LinkedTextState extends State<LinkedText> {
   Widget build(BuildContext context) => ValueListenableBuilder(
         valueListenable: WordLinks.ready,
         builder: (context, links, _) {
-          _entries.clear();
+          _actions.clear();
           final span = TextSpan(
             style: widget.style,
             children: links == null

@@ -7,6 +7,7 @@ import '../widgets/common.dart';
 import 'app_shell.dart';
 import 'exercise_screen.dart';
 import 'lesson_screen.dart';
+import 'model_answers_screen.dart';
 import 'vocabulary_screen.dart';
 
 /// Writing section: learn how to write at a higher band through lessons,
@@ -86,6 +87,35 @@ class _WritingScreenState extends State<WritingScreen> {
                     ),
                   ),
                   const Icon(Icons.arrow_forward_rounded, color: AppColors.ink),
+                ],
+              ),
+            ),
+            AppCard(
+              onTap: () => Navigator.of(context).push(MaterialPageRoute(
+                  builder: (_) =>
+                      ModelAnswersScreen(task: _task == 'Task 2' ? 2 : 1))),
+              child: Row(
+                children: [
+                  IconBubble(
+                    icon: Icons.auto_stories_rounded,
+                    color: Accents.lilac.$1,
+                    background: Accents.lilac.$2,
+                  ),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Model answers', style: theme.textTheme.titleMedium),
+                        Text(
+                            '200 Band 9 answers to read: 100 for Task 1 and '
+                            '100 for Task 2',
+                            style: theme.textTheme.bodySmall?.copyWith(
+                                color: theme.colorScheme.onSurfaceVariant)),
+                      ],
+                    ),
+                  ),
+                  const Icon(Icons.arrow_forward_rounded),
                 ],
               ),
             ),
