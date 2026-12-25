@@ -58,6 +58,8 @@ void main() {
     expect(l.ofWord('put off'), (level: 'B1', source: 'estimate'));
     expect(l.ofWord('break down'), (level: 'B1', source: 'estimate'));
     expect(l.ofWord('go in for'), (level: 'B1', source: 'estimate'));
+    // A pattern is never easier than the entry it belongs to.
+    expect(l.ofPhrase('bottom out in (a year)', atLeast: 'C2')!.level, 'C2');
     expect(l.ofWord('dress code')!.level, 'B2');
     expect(l.ofWord('according to'), (level: 'B1', source: 'CEFR-J'));
     expect(l.ofWord('red house'), (level: 'A1', source: 'derived'));

@@ -73,18 +73,22 @@ class EntryLevelBadge extends StatelessWidget {
 
 /// The level of any word or phrase, or nothing when it cannot be told.
 class WordLevelBadge extends StatelessWidget {
-  const WordLevelBadge(this.text, {super.key, this.phrase = false});
+  const WordLevelBadge(this.text, {super.key, this.phrase = false, this.atLeast});
 
   final String text;
 
   /// Treat [text] as a phrase (its hardest word decides).
   final bool phrase;
 
+  /// The level of the entry a pattern or collocation belongs to: "bottom out
+  /// at something" is not easier than "bottom out".
+  final String? atLeast;
+
   @override
   Widget build(BuildContext context) {
     final levels = CefrLevels.instance;
     if (levels == null) return const SizedBox.shrink();
-    final info = phrase ? levels.ofPhrase(text) : levels.ofWord(text);
+    final info = phrase ? levels.ofPhrase(text, atLeast: atLeast) : levels.ofWord(text);
     return info == null ? const SizedBox.shrink() : LevelBadge.info(info);
   }
 }

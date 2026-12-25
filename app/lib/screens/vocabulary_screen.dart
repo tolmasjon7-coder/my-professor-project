@@ -1090,7 +1090,8 @@ class WordDetails extends StatelessWidget {
                         alignment: PlaceholderAlignment.middle,
                         child: Padding(
                           padding: const EdgeInsets.symmetric(horizontal: 6),
-                          child: WordLevelBadge(p.pattern, phrase: true),
+                          child: WordLevelBadge(p.pattern,
+                              phrase: true, atLeast: word.level),
                         ),
                       ),
                       ..._emphasise(p.example, word, bold).map(
@@ -1193,7 +1194,8 @@ class WordDetails extends StatelessWidget {
                         alignment: PlaceholderAlignment.middle,
                         child: Padding(
                           padding: const EdgeInsets.only(left: 6),
-                          child: WordLevelBadge(c, phrase: true),
+                          child: WordLevelBadge(c,
+                              phrase: true, atLeast: word.level),
                         ),
                       ),
                     ],
