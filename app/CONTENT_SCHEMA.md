@@ -127,7 +127,7 @@ their definitions or examples):
 
 - `pos`: one of noun, verb, adjective, adverb, phrasal verb, noun phrase,
   verb phrase, adjective phrase, adverb phrase, prepositional phrase,
-  linking phrase, phrase, conjunction, preposition, determiner. It is the
+  linking phrase, phrase, conjunction, preposition, determiner, pronoun. It is the
   part of speech of the main meaning; other parts of speech go in `senses`.
 - `ipa`: British (`uk`) and American (`us`) pronunciation between slashes,
   with stress marks, as in a learner's dictionary. Phrases get the whole

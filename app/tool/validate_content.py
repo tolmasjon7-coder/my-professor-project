@@ -69,7 +69,7 @@ LEVEL_SOURCES = ("CEFR-J", "Octanove", "derived", "estimate")
 POS = ("noun", "verb", "adjective", "adverb", "phrasal verb", "noun phrase",
        "verb phrase", "adjective phrase", "adverb phrase",
        "prepositional phrase", "linking phrase", "phrase", "conjunction",
-       "preposition", "determiner")
+       "preposition", "determiner", "pronoun")
 PATTERN_POS = ("verb", "adjective", "phrasal verb")
 
 
