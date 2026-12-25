@@ -9,6 +9,7 @@ import '../widgets/common.dart';
 import '../widgets/dictionary_look.dart';
 import '../widgets/level_badge.dart';
 import '../widgets/linked_text.dart';
+import '../widgets/speak_button.dart';
 import '../zoom.dart';
 
 /// The library of Band 9 model answers: 100 for Task 1, 100 for Task 2.
@@ -421,6 +422,18 @@ class _KeyWordView extends StatelessWidget {
             ],
           ], style: t.bodyMedium),
         );
+    Widget example(String text) => Padding(
+          padding: const EdgeInsets.only(left: 4, top: 3),
+          child: LinkedText([
+            PlainSpan(text: '•  ', style: TextStyle(color: DictLook.muted)),
+            TextSpan(
+                text: text, style: const TextStyle(fontStyle: FontStyle.italic)),
+            WidgetSpan(
+              alignment: PlaceholderAlignment.middle,
+              child: SpeakButton(text, size: 17, plain: true),
+            ),
+          ], style: t.bodyMedium),
+        );
     final body = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -437,12 +450,24 @@ class _KeyWordView extends StatelessWidget {
         ], style: t.bodyMedium),
         const SizedBox(height: 2),
         LinkedText([TextSpan(text: word.meaning)], style: t.bodyLarge),
+        for (final e in word.examples) example(e),
         if (word.synonyms.isNotEmpty)
           list('SYNONYMS', word.synonyms,
               _bold.copyWith(color: DictLook.link, fontWeight: FontWeight.w600)),
         if (word.collocations.isNotEmpty)
           list('COLLOCATIONS', word.collocations,
               const TextStyle(fontStyle: FontStyle.italic)),
+        for (final o in word.others) ...[
+          const SizedBox(height: 6),
+          LinkedText([
+            PlainSpan(text: 'ALSO  ', style: label),
+            PlainSpan(
+                text: '${o.pos}  ',
+                style: const TextStyle(fontStyle: FontStyle.italic)),
+            TextSpan(text: o.meaning),
+          ], style: t.bodyMedium),
+          example(o.example),
+        ],
       ],
     );
     if (number == null) return body;

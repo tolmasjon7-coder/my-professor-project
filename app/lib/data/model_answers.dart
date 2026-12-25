@@ -12,7 +12,16 @@ class KeyWord {
         pos = j['pos'] as String,
         meaning = j['meaning'] as String,
         synonyms = (j['synonyms'] as List).cast<String>(),
-        collocations = (j['collocations'] as List).cast<String>();
+        collocations = (j['collocations'] as List).cast<String>(),
+        examples = (j['examples'] as List? ?? const []).cast<String>(),
+        others = [
+          for (final o in j['other'] as List? ?? const [])
+            (
+              pos: o['pos'] as String,
+              meaning: o['meaning'] as String,
+              example: o['example'] as String,
+            ),
+        ];
 
   final String word;
   final String level;
@@ -26,6 +35,12 @@ class KeyWord {
   final String meaning;
   final List<String> synonyms;
   final List<String> collocations;
+
+  /// Sentences that show the meaning the word has in the answer.
+  final List<String> examples;
+
+  /// Other common meanings of the word.
+  final List<({String pos, String meaning, String example})> others;
 }
 
 /// A chart (picture) or a table that a Task 1 answer describes.
