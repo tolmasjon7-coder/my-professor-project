@@ -23,7 +23,10 @@ import '../widgets/fx.dart';
 import '../zoom.dart';
 
 class VocabularyScreen extends StatelessWidget {
-  const VocabularyScreen({super.key});
+  const VocabularyScreen({super.key, this.topicsOnly = false});
+
+  /// Lists only the word topics (opened from the home page).
+  final bool topicsOnly;
 
   @override
   Widget build(BuildContext context) {
@@ -33,17 +36,7 @@ class VocabularyScreen extends StatelessWidget {
       builder: (context, _) {
         final progress = scope.progress;
         final all = scope.content.allWords;
-        // Reviews that are due, then the course's new words up to today.
-        final course = scope.content.course;
-        final today = course.currentDay(progress).number;
-        final due = [
-          ..._dueEasiestFirst(progress, [
-            for (final w in [...all, ...progress.myWords])
-              if (!progress.isNew(w)) w,
-          ]),
-          for (final w in course.wordsIntroducedBy(today))
-            if (progress.isNew(w)) w,
-        ];
+        final due = dueWords(scope);
         final newDue = due.where(progress.isNew).length;
 
         // One pass for the mastered counts, overall and per level.
@@ -60,24 +53,17 @@ class VocabularyScreen extends StatelessWidget {
         }
 
         final theme = Theme.of(context);
-        final starredKeys = progress.starredKeys;
-        final starred = <Word>[];
-        if (starredKeys.isNotEmpty) {
-          final byKey = {for (final w in all) w.key: w};
-          for (final k in starredKeys) {
-            final w = byKey[k];
-            if (w != null) starred.add(w);
-          }
-        }
+        final starred = starredWords(scope);
         final categories = [
           for (final c in TopicCategory.values)
             (category: c, topics: scope.content.topicsIn(c)),
         ];
 
         return SectionPage(
-          title: 'Vocabulary',
+          title: topicsOnly ? 'Word topics' : 'Vocabulary',
           subtitle: 'Words & collocations for Academic writing',
           children: [
+            if (!topicsOnly) ...[
             AppCard(
               color: AppColors.ink,
               padding: const EdgeInsets.all(20),
@@ -185,16 +171,7 @@ class VocabularyScreen extends StatelessWidget {
                         ),
                         onPressed: all.length < 4
                             ? null
-                            : () {
-                                final dueSet = due.toSet();
-                                openQuiz(context, 'Mixed quiz', [
-                                  ...due,
-                                  ...(all
-                                      .where((w) => !dueSet.contains(w))
-                                      .toList()
-                                    ..shuffle()),
-                                ]);
-                              },
+                            : () => openMixedQuiz(context),
                         icon: const Icon(Icons.quiz_rounded),
                         label: const Text('Quiz (12)'),
                       ),
@@ -235,6 +212,7 @@ class VocabularyScreen extends StatelessWidget {
                 subtitle: 'words you missed in the vocabulary size test',
                 icon: Icons.track_changes_rounded,
               ),
+            ],
             for (final (:category, :topics) in categories)
               if (topics.isNotEmpty) ...[
                 SectionTitle(
@@ -255,6 +233,40 @@ class VocabularyScreen extends StatelessWidget {
       },
     );
   }
+}
+
+/// Reviews that are due, then the course's new words up to today.
+List<Word> dueWords(AppScope scope) {
+  final progress = scope.progress;
+  final course = scope.content.course;
+  return [
+    ..._dueEasiestFirst(progress, [
+      for (final w in [...scope.content.allWords, ...progress.myWords])
+        if (!progress.isNew(w)) w,
+    ]),
+    for (final w in course.wordsIntroducedBy(course.currentDay(progress).number))
+      if (progress.isNew(w)) w,
+  ];
+}
+
+/// A quiz of the due words first, then random ones.
+Future<void> openMixedQuiz(BuildContext context) {
+  final scope = AppScope.of(context);
+  final due = dueWords(scope);
+  final dueSet = due.toSet();
+  return openQuiz(context, 'Mixed quiz', [
+    ...due,
+    ...(scope.content.allWords.where((w) => !dueSet.contains(w)).toList()
+      ..shuffle()),
+  ]);
+}
+
+/// The words the learner starred, in the order they were starred.
+List<Word> starredWords(AppScope scope) {
+  final keys = scope.progress.starredKeys;
+  if (keys.isEmpty) return const [];
+  final byKey = {for (final w in scope.content.allWords) w.key: w};
+  return [for (final k in keys) ?byKey[k]];
 }
 
 /// Words that are due today: reviews of weak words first, then new words

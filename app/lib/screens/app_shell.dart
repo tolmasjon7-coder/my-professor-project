@@ -7,6 +7,7 @@ import '../theme.dart';
 import 'course_screen.dart';
 import 'dictionary_screen.dart';
 import 'grammar_screen.dart';
+import 'home_screen.dart';
 import 'progress_screen.dart';
 import 'reading_list_screen.dart';
 import 'vocabulary_screen.dart';
@@ -14,6 +15,7 @@ import 'writing_screen.dart';
 import '../zoom.dart';
 
 enum AppTab {
+  home('Home', Icons.home_outlined, Icons.home_rounded),
   course('Course', Icons.route_outlined, Icons.route_rounded),
   reading('Reading', Icons.menu_book_outlined, Icons.menu_book_rounded),
   writing('Writing', Icons.edit_note_outlined, Icons.edit_note_rounded),
@@ -58,9 +60,10 @@ class AppShell extends StatefulWidget {
 }
 
 class _AppShellState extends State<AppShell> {
-  final _tab = ValueNotifier(AppTab.course);
+  final _tab = ValueNotifier(AppTab.home);
 
   static const _pages = [
+    HomeScreen(),
     CourseScreen(),
     ReadingListScreen(),
     WritingScreen(),
@@ -89,24 +92,28 @@ class _AppShellState extends State<AppShell> {
             return Scaffold(
               body: Row(
                 children: [
-                  _Sidebar(selected: tab, onSelect: (t) => _tab.value = t),
+                  // The home page shows every section itself.
+                  if (tab != AppTab.home)
+                    _Sidebar(selected: tab, onSelect: (t) => _tab.value = t),
                   Expanded(child: body),
                 ],
               ),
             );
           }
           return PopScope(
-            canPop: tab == AppTab.course,
+            canPop: tab == AppTab.home,
             onPopInvokedWithResult: (didPop, _) {
-              if (!didPop) _tab.value = AppTab.course;
+              if (!didPop) _tab.value = AppTab.home;
             },
             child: Scaffold(
               extendBody: true,
               body: body,
-              bottomNavigationBar: _FloatingNavBar(
-                selected: tab,
-                onSelect: (t) => _tab.value = t,
-              ),
+              bottomNavigationBar: tab == AppTab.home
+                  ? null
+                  : _FloatingNavBar(
+                      selected: tab,
+                      onSelect: (t) => _tab.value = t,
+                    ),
             ),
           );
         },
@@ -205,9 +212,9 @@ class _NavItem extends StatelessWidget {
           duration: const Duration(milliseconds: 220),
           curve: Curves.easeOutCubic,
           height: 52,
-          // Seven tabs share a phone's width: unselected icons stay compact
+          // Eight tabs share a phone's width: unselected icons stay compact
           // so the selected tab has room for its label.
-          padding: EdgeInsets.symmetric(horizontal: selected ? 12 : 6),
+          padding: EdgeInsets.symmetric(horizontal: selected ? 10 : 4),
           decoration: BoxDecoration(
             color: selected ? AppColors.accent : Colors.transparent,
             borderRadius: BorderRadius.circular(26),

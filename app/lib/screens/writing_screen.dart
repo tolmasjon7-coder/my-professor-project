@@ -10,17 +10,24 @@ import 'lesson_screen.dart';
 import 'model_answers_screen.dart';
 import 'vocabulary_screen.dart';
 
+enum WritingPart { lessons, exercises }
+
 /// Writing section: learn how to write at a higher band through lessons,
 /// exercises and vocabulary memorisation. No essays are submitted.
+///
+/// With [part] it lists only the lessons or only the exercises.
 class WritingScreen extends StatefulWidget {
-  const WritingScreen({super.key});
+  const WritingScreen({super.key, this.task = 'All', this.part});
+
+  final String task;
+  final WritingPart? part;
 
   @override
   State<WritingScreen> createState() => _WritingScreenState();
 }
 
 class _WritingScreenState extends State<WritingScreen> {
-  String _task = 'All';
+  late String _task = widget.task;
 
   bool _matches(String task) =>
       _task == 'All' || task == _task || task == 'Both';
@@ -34,11 +41,15 @@ class _WritingScreenState extends State<WritingScreen> {
         final progress = scope.progress;
         final lessons = {for (final s in Stage.values) s: <Lesson>[]};
         for (final l in scope.content.lessons) {
-          if (_matches(l.task)) lessons[Stage.fromNumber(l.stage)]!.add(l);
+          if (widget.part != WritingPart.exercises && _matches(l.task)) {
+            lessons[Stage.fromNumber(l.stage)]!.add(l);
+          }
         }
         final exercises = {for (final s in Stage.values) s: <Exercise>[]};
         for (final x in scope.content.exercises) {
-          if (_matches(x.task)) exercises[Stage.fromNumber(x.stage)]!.add(x);
+          if (widget.part != WritingPart.lessons && _matches(x.task)) {
+            exercises[Stage.fromNumber(x.stage)]!.add(x);
+          }
         }
         final allLessons = [for (final ls in lessons.values) ...ls];
         final exerciseCount =
@@ -46,7 +57,11 @@ class _WritingScreenState extends State<WritingScreen> {
         final theme = Theme.of(context);
 
         return SectionPage(
-          title: 'Writing',
+          title: switch (widget.part) {
+            null => 'Writing',
+            WritingPart.lessons => 'Writing lessons',
+            WritingPart.exercises => 'Writing exercises',
+          },
           subtitle: 'Task 1 & Task 2 · learn the language of Band 6 to 9',
           children: [
             SegmentedButton<String>(
@@ -60,6 +75,7 @@ class _WritingScreenState extends State<WritingScreen> {
               onSelectionChanged: (s) => setState(() => _task = s.first),
             ),
             const SizedBox(height: 10),
+            if (widget.part == null) ...[
             AppCard(
               gradient: AppColors.heroGradient,
               onTap: () => goToTab(
@@ -165,6 +181,7 @@ class _WritingScreenState extends State<WritingScreen> {
                     '${progress.lessonsDoneCount(allLessons.map((l) => l.id))} / '
                     '${allLessons.length} lessons learned · '
                     '${plural(exerciseCount, 'exercise set')} · instant feedback'),
+            ],
             if (allLessons.isEmpty && exerciseCount == 0)
               const Text('No lessons or exercises for this filter yet.'),
             for (final stage in Stage.values)

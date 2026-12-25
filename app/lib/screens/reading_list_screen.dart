@@ -7,9 +7,26 @@ import '../widgets/common.dart';
 import 'reading_practice_screen.dart';
 import 'writing_screen.dart';
 
+/// The sections of the Reading page that can be opened on their own.
+enum ReadingPart {
+  skills('Exam skills'),
+  band67('Band 6–7', Stage.s1),
+  band78('Band 7–8', Stage.s2),
+  band89('Band 8–9', Stage.s3),
+  tips('Strategy tips');
+
+  const ReadingPart(this.title, [this.stage]);
+  final String title;
+  final Stage? stage;
+}
+
 /// All practice passages, grouped by level from Band 6–7 to Band 8–9.
+///
+/// With [part] it shows one section only (opened from the home page).
 class ReadingListScreen extends StatelessWidget {
-  const ReadingListScreen({super.key});
+  const ReadingListScreen({super.key, this.part});
+
+  final ReadingPart? part;
 
   /// Advice that holds for every passage.
   static const _generalTips = [
@@ -55,17 +72,31 @@ class ReadingListScreen extends StatelessWidget {
             .where((p) => progress.bestScore(p.id) != null)
             .length;
         var index = 0;
+        final numbers = {
+          for (final ps in byLevel.values)
+            for (final p in ps) p.id: ++index,
+        };
+        bool shows(ReadingPart p) => part == null || part == p;
         return SectionPage(
-          title: 'Reading',
+          title: part?.title ?? 'Reading',
           subtitle: 'IELTS Academic · 60 min · 40 questions',
           children: [
-            _TipsCard(
-              title: 'Reading strategy',
-              subtitle: '$done of ${plural(total, 'passage')} done · '
-                  'from Band 6–7 to Band 8–9',
-              tips: _generalTips,
-            ),
-            if (scope.content.readingSkills.isNotEmpty) ...[
+            if (shows(ReadingPart.tips))
+              _TipsCard(
+                title: 'Reading strategy',
+                subtitle: '$done of ${plural(total, 'passage')} done · '
+                    'from Band 6–7 to Band 8–9',
+                tips: _generalTips,
+              ),
+            if (part == ReadingPart.tips)
+              for (final s in Stage.values)
+                _TipsCard(
+                  title: 'Focus at Band ${s.short}',
+                  tips: _levelTips[s]!,
+                  compact: true,
+                ),
+            if (shows(ReadingPart.skills) &&
+                scope.content.readingSkills.isNotEmpty) ...[
               SectionTitle(
                 'Exam skills',
                 subtitle: 'Short drills on paraphrase and True / False / '
@@ -83,7 +114,8 @@ class ReadingListScreen extends StatelessWidget {
             ],
             if (total == 0) const Text('No passages yet.'),
             for (final entry in byLevel.entries)
-              if (entry.value.isNotEmpty) ...[
+              if (entry.value.isNotEmpty &&
+                  (part == null || part!.stage == entry.key)) ...[
                 SectionTitle(
                   entry.key.long,
                   subtitle: '${plural(entry.value.length, 'passage')} · '
@@ -96,7 +128,7 @@ class ReadingListScreen extends StatelessWidget {
                   compact: true,
                 ),
                 for (final p in entry.value)
-                  _PassageCard(passage: p, index: ++index),
+                  _PassageCard(passage: p, index: numbers[p.id]!),
               ],
           ],
         );

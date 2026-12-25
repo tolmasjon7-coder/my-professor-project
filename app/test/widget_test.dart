@@ -7,6 +7,7 @@ import 'package:english_with_me/data/course.dart';
 import 'package:english_with_me/data/progress_store.dart';
 import 'package:english_with_me/data/quiz_generator.dart';
 import 'package:english_with_me/main.dart';
+import 'package:english_with_me/screens/home_screen.dart';
 import 'package:english_with_me/screens/app_shell.dart';
 import 'package:english_with_me/screens/exercise_screen.dart';
 import 'package:english_with_me/screens/day_screen.dart';
@@ -512,6 +513,10 @@ void main() {
 
   testWidgets('phone: bottom bar opens every section', (tester) async {
     final progress = await startApp(tester, const Size(400, 860));
+    // The home page opens the course; the bar appears inside the sections.
+    expect(find.byType(HomeScreen), findsOneWidget);
+    await tester.tap(find.text('Course'));
+    await tester.pumpAndSettle();
     expect(find.text('Band 6 → 9 course'), findsOneWidget);
 
     final headers = {
@@ -568,9 +573,111 @@ void main() {
     expect(progress.testAttempts, isEmpty);
   });
 
+  testWidgets('home: phone cards open each section and back returns',
+      (tester) async {
+    for (final width in [340.0, 393.0]) {
+      await startApp(tester, Size(width, 852));
+      for (final t in AppTab.values.skip(1)) {
+        final card = find.descendant(
+            of: find.byType(HomeScreen), matching: find.text(t.label));
+        await tester.ensureVisible(card);
+        await tester.pumpAndSettle();
+        await tester.tap(card);
+        await tester.pumpAndSettle();
+        expect(find.byType(HomeScreen), findsNothing, reason: t.label);
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+        expect(find.byType(HomeScreen), findsOneWidget, reason: t.label);
+      }
+    }
+  });
+
+  testWidgets('home: every link of the columns opens its own page',
+      (tester) async {
+    const pages = {
+      'Exam skills': 'Exam skills',
+      'Band 6–7': 'Band 6–7 level',
+      'Band 7–8': 'Band 7–8 level',
+      'Band 8–9': 'Band 8–9 level',
+      'Full Reading test': 'Day 7',
+      'Strategy tips': 'Reading strategy',
+      'Model answers': 'Model answers',
+      'Task 1 lessons': 'Writing lessons',
+      'Task 2 lessons': 'Writing lessons',
+      'Exercises': 'Writing exercises',
+      'Advice': 'Task 2 advice',
+      'Tenses': 'Tenses and time',
+      'Articles and nouns': 'Nouns, articles and quantity',
+      'Sentence structure': 'Sentence structure',
+      'Linking': 'Linking and cohesion',
+      'Punctuation': 'Punctuation',
+      'Mixed quiz': 'Mixed quiz',
+      'Topics': 'Word topics',
+      'Look up a word': 'Search a word or phrase',
+      'Collocations': 'Search a word or phrase',
+      'Thesaurus': 'Search a word or phrase',
+      'Pronunciation packs': 'Pronunciation packs',
+      'CEFR levels': 'CEFR levels',
+      'Daily goal': 'Daily goal',
+      'This week': 'XP this week',
+      'Band gates': 'Band gates',
+      'Why I lose marks': 'Why you lose marks',
+    };
+    await startApp(tester, const Size(1366, 900));
+    for (final e in pages.entries) {
+      await tester.tap(find.text(e.key).last);
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 1));
+      expect(find.textContaining(e.value), findsWidgets, reason: e.key);
+      expect(
+          tester
+              .state<NavigatorState>(find.byType(Navigator).first)
+              .canPop(),
+          isTrue,
+          reason: e.key);
+      tester.state<NavigatorState>(find.byType(Navigator).first).pop();
+      await tester.pumpAndSettle();
+      expect(find.byType(HomeScreen), findsOneWidget, reason: e.key);
+    }
+    // Lists that are still empty say so instead of opening.
+    for (final (link, text) in [
+      ('Mistake notebook', 'Your mistake notebook is empty.'),
+      ('Starred words', 'No starred words yet.'),
+      ('My words', 'Words you miss'),
+    ]) {
+      await tester.tap(find.text(link));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(find.textContaining(text), findsOneWidget, reason: link);
+    }
+    // One level only, and every grammar link has units.
+    for (final c in GrammarCategory.values) {
+      expect(_content().grammar.where((u) => u.category == c), isNotEmpty);
+    }
+  });
+
+  testWidgets('home: fits every window size and zoom', (tester) async {
+    for (final size in const [
+      Size(700, 900), Size(900, 700), Size(1080, 700), Size(1280, 640),
+      Size(1920, 1000),
+    ]) {
+      await startApp(tester, size);
+      expect(find.byType(HomeScreen), findsOneWidget);
+      expect(tester.takeException(), isNull, reason: '$size');
+    }
+    for (final size in const [Size(393, 852), Size(1366, 720)]) {
+      await startApp(tester, size,
+          zoom: ZoomController(null, ZoomController.max));
+      expect(tester.takeException(), isNull, reason: 'zoomed $size');
+    }
+  });
+
   testWidgets('desktop: sidebar and home tiles switch sections',
       (tester) async {
     await startApp(tester, const Size(1366, 900));
+    expect(find.text('MENU'), findsNothing); // home shows everything itself
+    await tester.tap(find.text('Course'));
+    await tester.pumpAndSettle();
     expect(find.text('MENU'), findsOneWidget);
 
     expect(find.text('Band 6 → 9 course'), findsOneWidget);
@@ -697,7 +804,9 @@ void main() {
     final mq = MediaQuery.of(tester.element(find.byType(AppShell)));
     expect(mq.size.width, greaterThanOrEqualTo(AppZoom.minLayoutWidth - 0.01));
     expect(mq.textScaler.scale(10), greaterThan(10));
-    for (final t in [...AppTab.values.skip(1), AppTab.course]) {
+    await tester.tap(find.text('Course'));
+    await tester.pumpAndSettle();
+    for (final t in [...AppTab.values.skip(2), AppTab.course]) {
       await tester.tap(find.byIcon(t.icon).hitTestable().first);
       await tester.pumpAndSettle();
     }

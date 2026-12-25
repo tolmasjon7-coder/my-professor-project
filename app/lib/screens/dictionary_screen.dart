@@ -32,7 +32,16 @@ enum DictionaryMode {
 /// dictionary and thesaurus (WordNet), collocations from the IELTS entries,
 /// and the learner's installed dictionary apps and publishers' websites.
 class DictionaryScreen extends StatefulWidget {
-  const DictionaryScreen({super.key});
+  const DictionaryScreen({
+    super.key,
+    this.mode = DictionaryMode.dictionary,
+    this.autofocus = false,
+  });
+
+  final DictionaryMode mode;
+
+  /// Opens the keyboard at once (the search field of the home page).
+  final bool autofocus;
 
   @override
   State<DictionaryScreen> createState() => _DictionaryScreenState();
@@ -40,7 +49,7 @@ class DictionaryScreen extends StatefulWidget {
 
 class _DictionaryScreenState extends State<DictionaryScreen> {
   final _query = TextEditingController();
-  var _mode = DictionaryMode.dictionary;
+  late var _mode = widget.mode;
   OpenDictionary? _open;
   Object? _openError;
 
@@ -75,6 +84,7 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
       children: [
         TextField(
           controller: _query,
+          autofocus: widget.autofocus,
           textInputAction: TextInputAction.search,
           autocorrect: false,
           decoration: InputDecoration(
@@ -569,6 +579,27 @@ Future<void> openEntry(BuildContext context, String headword) async {
   if (entry == null || !context.mounted) return;
   Navigator.of(context).push(
       MaterialPageRoute(builder: (_) => OpenEntryScreen(entry: entry)));
+}
+
+/// The dictionary apps or publishers' websites on a page of their own.
+class DictionaryAppsScreen extends StatelessWidget {
+  const DictionaryAppsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => SectionPage(
+        title: DictionaryApp.onAndroid ? 'Dictionary apps' : 'Dictionary websites',
+        children: [
+          ResponsiveGrid(
+            minItemWidth: 280,
+            maxColumns: 3,
+            children: [
+              for (final app in DictionaryApp.all)
+                if (DictionaryApp.onAndroid || app.web != null)
+                  _AppCard(app: app, word: ''),
+            ],
+          ),
+        ],
+      );
 }
 
 class _SourceCard extends StatelessWidget {

@@ -11,8 +11,21 @@ import '../widgets/goal.dart';
 import 'size_test_screen.dart';
 import 'writing_screen.dart';
 
+/// The sections of the Progress page that can be opened on their own.
+enum ProgressPart {
+  goal('Daily goal'),
+  week('This week'),
+  gates('Band gates'),
+  marks('Why you lose marks');
+
+  const ProgressPart(this.title);
+  final String title;
+}
+
 class ProgressScreen extends StatelessWidget {
-  const ProgressScreen({super.key});
+  const ProgressScreen({super.key, this.part});
+
+  final ProgressPart? part;
 
   @override
   Widget build(BuildContext context) {
@@ -32,6 +45,25 @@ class ProgressScreen extends StatelessWidget {
         final scored =
             content.passages.where((p) => progress.bestScore(p.id) != null);
 
+        if (part case final part?) {
+          return SectionPage(title: part.title, children: [
+            switch (part) {
+              ProgressPart.goal => const DailyGoalCard(),
+              ProgressPart.week =>
+                _WeekCard(week: week, goal: progress.dailyGoal),
+              ProgressPart.gates => ResponsiveGrid(
+                  minItemWidth: 300,
+                  maxColumns: 3,
+                  children: [
+                    for (final g in content.course.gates)
+                      _GateCard(gate: g, progress: progress),
+                  ],
+                ),
+              ProgressPart.marks =>
+                _MistakeAnalysisCard(progress: progress, content: content),
+            },
+          ]);
+        }
         return SectionPage(
           title: 'Progress',
           subtitle: 'Your activity and results',

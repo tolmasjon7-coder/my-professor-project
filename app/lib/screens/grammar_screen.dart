@@ -9,8 +9,12 @@ import 'lesson_screen.dart';
 
 /// Grammar section: English-only units on the structures that IELTS
 /// examiners reward under Grammatical Range and Accuracy, each with practice.
+///
+/// With [category] it lists the units of that category only.
 class GrammarScreen extends StatelessWidget {
-  const GrammarScreen({super.key});
+  const GrammarScreen({super.key, this.category});
+
+  final GrammarCategory? category;
 
   static IconData iconFor(GrammarCategory c) => switch (c) {
         GrammarCategory.tenses => Icons.schedule_rounded,
@@ -43,7 +47,10 @@ class GrammarScreen extends StatelessWidget {
       listenable: scope.progress,
       builder: (context, _) {
         final progress = scope.progress;
-        final units = scope.content.grammar;
+        final units = [
+          for (final u in scope.content.grammar)
+            if (category == null || u.category == category) u,
+        ];
         final theme = Theme.of(context);
         final learned = units.where((u) => progress.lessonDone(u.id)).length;
         final sets = [for (final u in units) ...u.exercises];
@@ -58,11 +65,12 @@ class GrammarScreen extends StatelessWidget {
         }
 
         return SectionPage(
-          title: 'Grammar',
+          title: category?.title ?? 'Grammar',
           subtitle: 'Range and accuracy for IELTS Writing · explained in '
               'English',
           children: [
-            AppCard(
+            if (category == null)
+              AppCard(
               gradient: AppColors.heroGradient,
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
