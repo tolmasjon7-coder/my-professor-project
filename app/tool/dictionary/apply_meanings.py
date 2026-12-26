@@ -8,6 +8,11 @@ one word per line: {"w": word, "s": [{"p", "d", "e", "y", "x"}, ...]} (part of
 speech, definition, examples, synonyms, opposites), most frequent meaning
 first. An entry replaces the word's WordNet entry; words WordNet lacks
 ("because", "during", "media") are added.
+
+tool/dictionary/thesaurus.jsonl.gz (same format, apply it second) does this
+for the IELTS words: the app opens their own IELTS entry and uses these
+meanings, synonyms and opposites on the Thesaurus page only, so meanings
+added there need no example.
 """
 import gzip
 import json

@@ -19,6 +19,15 @@ void main() {
     expect(dict.lookup('qwertyzz'), isNull);
   });
 
+  test('the thesaurus entries of IELTS words are the corrected ones', () {
+    final address = dict.lookup('address')!.senses.first;
+    expect(address.synonyms, containsAll(['tackle', 'deal with']));
+    expect(address.antonyms, contains('ignore'));
+    final biotech = dict.lookup('biotechnology')!;
+    expect([for (final s in biotech.senses) ...s.synonyms],
+        isNot(contains('ergonomics')));
+  });
+
   test('prefix search returns short matches first', () {
     final hits = dict.startingWith('sustain');
     expect(hits.first, 'sustain');
